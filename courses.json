@@ -1,0 +1,61 @@
+{
+  "site": {
+    "title": "KFUPM CS Syllabi",
+    "description": "Course and lab syllabi for KFUPM Computer Science. Find your course and download the latest available syllabus.",
+    "url": "https://syllabi.muaath.dev",
+    "current_term": "261",
+    "telegram_url": "https://t.me/Muaath_5"
+  },
+  "courses": [
+    {
+      "department": "ICS",
+      "number": "104",
+      "title": "Introduction to Programming in Python and C"
+    },
+    {
+      "department": "ICS",
+      "number": "108",
+      "title": "Object-Oriented Programming"
+    },
+    {
+      "department": "ICS",
+      "number": "202",
+      "title": "Data Structures and Algorithms"
+    },
+    {
+      "department": "ICS",
+      "number": "253",
+      "title": "Discrete Structures"
+    },
+    {
+      "department": "ICS",
+      "number": "321",
+      "title": "Database Systems"
+    },
+    {
+      "department": "ICS",
+      "number": "343",
+      "title": "Fundamentals of Computer Networks"
+    },
+    {
+      "department": "ICS",
+      "number": "344",
+      "title": "Information Security"
+    },
+    {
+      "department": "ICS",
+      "number": "381",
+      "title": "Principles of Artificial Intelligence"
+    },
+    {
+      "department": "ICS",
+      "number": "410",
+      "title": "Programming Languages"
+    },
+    {
+      "department": "ICS",
+      "number": "433",
+      "title": "Operating Systems"
+    }
+  ]
+}

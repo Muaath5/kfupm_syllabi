@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fafbf9">
+  <meta name="description" content="$description">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical_url">
+  <title>$title</title>
+  <link rel="canonical" href="$canonical_url">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <script>
+    (() => {
+      let theme;
+      try { theme = localStorage.getItem('syllabi-theme'); } catch (_) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#courses">Skip to courses</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./" aria-label="$title home">
+        <span class="brand-mark"><svg aria-hidden="true"><use href="assets/icons.svg#document"/></svg></span>
+        <span>$title</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a class="nav-link" href="#courses">Courses</a>
+        <a class="nav-link" href="#about">About</a>
+        <span class="nav-divider" aria-hidden="true"></span>
+        <button class="theme-toggle icon-button" type="button" aria-label="Switch to dark mode" hidden>
+          <svg class="moon-icon" aria-hidden="true"><use href="assets/icons.svg#moon"/></svg>
+          <svg class="sun-icon" aria-hidden="true"><use href="assets/icons.svg#sun"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="tiny-line" aria-hidden="true"></span> A RESOURCE FOR KFUPM STUDENTS</p>
+        <h1 id="page-title">Your courses.<br><span>Their syllabi.</span></h1>
+        <p class="hero-description">Course and lab syllabi, all in one place.<br>Find your course. Get the latest available PDF.</p>
+      </div>
+      <aside class="term-note" aria-label="Current academic term">
+        <span class="eyebrow">CURRENT TERM</span>
+        <p class="current-term">T$current_term<span class="term-asterisk" aria-hidden="true">✳</span></p>
+        <p class="semester">$term_description</p>
+        <span class="term-note-line"></span>
+        <p class="term-explainer">The term beside each course is its latest available syllabus.</p>
+      </aside>
+    </section>
+
+    <section class="catalog-section" id="courses" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div class="section-title"><h2 id="catalog-title">Course directory</h2><span class="count-pill">$course_count</span></div>
+        <p class="collection-stat">$document_count PDFs in the collection</p>
+      </div>
+      <div class="catalog-controls" hidden>
+        <div class="search-field">
+          <svg aria-hidden="true"><use href="assets/icons.svg#search"/></svg>
+          <label class="sr-only" for="search">Search by course code or title</label>
+          <input id="search" type="search" placeholder="Search by course code or name…" autocomplete="off" spellcheck="false">
+          <button id="clear-search" class="icon-button" type="button" aria-label="Clear search" hidden><svg aria-hidden="true"><use href="assets/icons.svg#close"/></svg></button>
+          <kbd aria-hidden="true">/</kbd>
+        </div>
+        <div class="filters">$department_filter
+          <label class="sr-only" for="availability">Syllabus availability</label>
+          <select id="availability"><option value="all">All courses</option><option value="available">With syllabi</option><option value="coming-soon">Coming soon</option></select>
+        </div>
+      </div>
+      <div class="results-bar"><p id="result-count" role="status" aria-live="polite" aria-atomic="true">Showing $course_count courses</p><span>$availability_summary</span></div>
+      <div class="course-grid">$cards</div>
+      <div class="empty-state" hidden><svg aria-hidden="true"><use href="assets/icons.svg#search"/></svg><h3>No matching courses</h3><p>Try a different course code, name, or filter.</p><button id="reset-filters" class="text-button" type="button">Clear search and filters</button></div>
+      <p class="catalog-note"><svg aria-hidden="true"><use href="assets/icons.svg#document"/></svg>Course and lab syllabi may be from different terms. Each download shows its own term.</p>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div><p class="eyebrow">A SMALL COLLECTION. A USEFUL START.</p><h2 id="about-title">Less searching.<br> More studying.</h2></div>
+      <div class="about-copy"><p>A simple home for KFUPM Computer Science syllabi. Download the latest available course and lab outlines, or choose an earlier term when you need it.</p><p>Missing a syllabus or have a newer version? Send it my way.</p>
+        <a class="contact-button" href="$telegram_url" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="assets/icons.svg#telegram"/></svg>Contact me on Telegram</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer container"><span>$title</span><p>Made for the next lecture.</p><a href="https://muaath.dev/blog/mustatic" target="_blank" rel="noopener noreferrer">Built with MuStatic</a></footer>
+</body>
+</html>
