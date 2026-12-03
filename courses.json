@@ -44,6 +44,11 @@
     },
     {
       "department": "ICS",
+      "number": "353",
+      "title": "Design and Analysis of Algorithms"
+    },
+    {
+      "department": "ICS",
       "number": "381",
       "title": "Principles of Artificial Intelligence"
     },
