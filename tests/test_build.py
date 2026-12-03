@@ -1,10 +1,12 @@
 """Behavior checks for publishing real files and selecting the correct terms."""
 
 import json
+import re
 import shutil
 import tempfile
 import unittest
 from pathlib import Path
+from xml.etree import ElementTree as ET
 
 from builder.build import CatalogError, build, discover, load_catalog, render_card
 
@@ -63,8 +65,9 @@ class CatalogTests(unittest.TestCase):
         latest_panel = card.split('data-term-panel="latest">', 1)[1].split('</div>', 1)[0]
         self.assertIn('href="syllabi/261/ics_344.pdf"', latest_panel)
         self.assertIn('href="syllabi/252/ics_344_lab.pdf"', latest_panel)
-        self.assertIn('>T252 · PDF<', latest_panel)
-        self.assertIn('[T261]', card)
+        self.assertIn('>252</span>', latest_panel)
+        self.assertNotIn('[T261]', card)
+        self.assertLess(latest_panel.index('ics_344_lab.pdf'), latest_panel.index('ics_344.pdf'))
         self.assertIn('<select', card)
 
     def test_term_selection_never_labels_an_older_file_as_a_newer_term(self):
@@ -73,8 +76,8 @@ class CatalogTests(unittest.TestCase):
         card = render_card(self.course())
         panel = card.split('data-term-panel="261" hidden>', 1)[1].split('</div>', 1)[0]
         self.assertIn('href="syllabi/261/ics_344.pdf"', panel)
-        self.assertIn('Lab syllabus', panel)
-        self.assertIn('Unavailable', panel)
+        self.assertIn('Lab</span>', panel)
+        self.assertIn('unavailable', panel)
         self.assertNotIn('252', panel)
         self.assertIn('<noscript><details', card)
 
@@ -142,6 +145,86 @@ class CatalogTests(unittest.TestCase):
         page = render_card(self.course())
         self.assertNotIn('<script>', page)
         self.assertIn('&lt;script&gt;', page)
+
+    def test_descriptions_survive_build_and_escape_html(self):
+        self.data['courses'][0]['description'] = 'Cryptography & <b>secure coding</b>'
+        self.data['courses'][0]['source_url'] = 'https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS344'
+        self.write_catalog()
+        build(self.project)
+        page = (self.project / 'root/index.html').read_text()
+        self.assertIn('Cryptography &amp; &lt;b&gt;secure coding&lt;/b&gt;', page)
+        manifest = json.loads((self.project / 'root/data/catalog.json').read_text())
+        self.assertEqual(manifest['courses'][0]['description'], self.data['courses'][0]['description'])
+
+    def test_executable_source_urls_are_rejected(self):
+        self.data['courses'][0]['source_url'] = 'javascript:alert(1)'
+        self.write_catalog()
+        with self.assertRaisesRegex(CatalogError, 'HTTPS URL'):
+            build(self.project)
+
+    def test_course_pages_keep_relative_assets_and_pdf_links(self):
+        self.pdf('261', 'ics_344.pdf')
+        build(self.project)
+        home = (self.project / 'root/index.html').read_text()
+        detail = (self.project / 'root/courses/ics344/index.html').read_text()
+        self.assertIn('href="courses/ics344/"', home)
+        self.assertIn('href="../../assets/style.css"', detail)
+        self.assertIn('src="../../assets/kfupm-logo-green.png"', detail)
+        self.assertIn('href="../../syllabi/261/ics_344.pdf"', detail)
+        self.assertIn('href="https://syllabi.muaath.dev/courses/ics344/"', detail)
+        self.assertIn('ICS344 Information Security Syllabus', detail)
+
+    def test_sitemap_uses_the_configured_base_path(self):
+        self.data['site']['url'] = 'https://example.org/kfupm_syllabi'
+        self.write_catalog()
+        self.pdf('261', 'ics_344.pdf')
+        build(self.project)
+        sitemap = ET.parse(self.project / 'root/sitemap.xml')
+        urls = [node.text for node in sitemap.findall('.//{*}loc')]
+        self.assertEqual(urls, [
+            'https://example.org/kfupm_syllabi/',
+            'https://example.org/kfupm_syllabi/courses/ics344/',
+            'https://example.org/kfupm_syllabi/syllabi/261/ics_344.pdf'])
+        self.assertIn('Sitemap: https://example.org/kfupm_syllabi/sitemap.xml',
+                      (self.project / 'root/robots.txt').read_text())
+
+    def test_analytics_is_opt_in_and_injected_once_on_each_page(self):
+        build(self.project)
+        home = self.project / 'root/index.html'
+        self.assertNotIn('googletagmanager.com', home.read_text())
+        self.data['site']['google_analytics_id'] = 'G-TEST123456'
+        self.data['site']['google_site_verification'] = 'example-verification-token'
+        self.write_catalog()
+        build(self.project)
+        for page in (self.project / 'root').rglob('*.html'):
+            content = page.read_text()
+            self.assertEqual(content.count('googletagmanager.com/gtag/js?id=G-TEST123456'), 1)
+            self.assertEqual(content.count("gtag('config', 'G-TEST123456')"), 1)
+            self.assertIn('content="example-verification-token"', content)
+
+    def test_analytics_id_cannot_inject_markup(self):
+        self.data['site']['google_analytics_id'] = "G-TEST'></script>"
+        self.write_catalog()
+        with self.assertRaisesRegex(CatalogError, 'measurement ID'):
+            build(self.project)
+
+    def test_jsonld_safely_encodes_editable_site_text(self):
+        value = '</script><img src=x onerror=alert(1)>'
+        self.data['site']['title'] = value
+        self.write_catalog()
+        build(self.project)
+        home = (self.project / 'root/index.html').read_text()
+        self.assertNotIn(value, home)
+        structured = re.search(r'<script type="application/ld\+json">(.*?)</script>', home, re.S)
+        graph = json.loads(structured[1])['@graph']
+        self.assertEqual(graph[0]['name'], value)
+        self.assertEqual(graph[1]['@type'], 'CollectionPage')
+
+    def test_canonical_base_does_not_accept_queries(self):
+        self.data['site']['url'] = 'https://example.org/?tracker=1'
+        self.write_catalog()
+        with self.assertRaisesRegex(CatalogError, 'query or fragment'):
+            build(self.project)
 
     def test_symlinked_pdf_is_rejected(self):
         target = self.project / "private.pdf"
