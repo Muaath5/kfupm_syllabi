@@ -1,0 +1,14 @@
+Latin Modern Roman web subsets
+
+Original family: Latin Modern Roman 10.
+Original authors: Boguslaw Jackowski and Janusz M. Nowacki.
+Source files: lmroman10-regular.otf, lmroman10-bold.otf from the TeX Live Latin Modern distribution.
+License: GUST Font License 1.0, based on the LaTeX Project Public License 1.3c or later; see LICENSE.txt.
+
+These web subsets contain basic Latin and selected punctuation. Hinting and unused OpenType layout data were removed. WOFF and WOFF2 are provided. Font generation is not part of the website build and requires no installed dependencies for users.
+
+Manifest:
+latin-modern-regular.woff
+latin-modern-regular.woff2
+latin-modern-bold.woff
+latin-modern-bold.woff2
