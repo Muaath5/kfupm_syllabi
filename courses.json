@@ -1,66 +1,118 @@
 {
   "site": {
     "title": "KFUPM CS Syllabi",
-    "description": "Course and lab syllabi for KFUPM Computer Science. Find your course and download the latest available syllabus.",
+    "description": "Download KFUPM ICS, SWE and COE course and lab syllabus PDFs. Browse course descriptions and available terms in this unofficial student-maintained archive.",
     "url": "https://syllabi.muaath.dev",
     "current_term": "261",
-    "telegram_url": "https://t.me/Muaath_5"
+    "telegram_url": "https://t.me/Muaath_5",
+    "google_analytics_id": "G-ZNK07Y9QQ0",
+    "google_site_verification": ""
   },
   "courses": [
     {
       "department": "ICS",
       "number": "104",
-      "title": "Introduction to Programming in Python and C"
+      "title": "Introduction to Programming in Python and C",
+      "description": "Build programs in Python and C while learning control flow, functions, collections, files, error handling, and basic object-oriented ideas. Apply these tools to introductory problems from science, engineering, and business.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS104"
     },
     {
       "department": "ICS",
       "number": "108",
-      "title": "Object-Oriented Programming"
+      "title": "Object-Oriented Programming",
+      "description": "Develop object-oriented applications using inheritance, polymorphism, interfaces, generics, and collections. Work with files and exceptions, build event-driven graphical interfaces, and practice recursion, searching, and sorting.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS108"
     },
     {
       "department": "ICS",
       "number": "202",
-      "title": "Data Structures and Algorithms"
+      "title": "Data Structures and Algorithms",
+      "description": "Explore how common data structures are implemented and used, from linked collections and stacks to trees, graphs, and hash tables. Compare algorithm efficiency and apply recursive and greedy methods to practical problems.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS202"
     },
     {
       "department": "ICS",
       "number": "253",
-      "title": "Discrete Structures"
+      "title": "Discrete Structures",
+      "description": "Develop mathematical tools for computing through logic, proofs, sets, functions, and sequences. Learn induction and recursion, counting and discrete probability, and techniques for working with recurrence relations.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS253"
     },
     {
       "department": "ICS",
       "number": "321",
-      "title": "Database Systems"
+      "title": "Database Systems",
+      "description": "Learn how to model, design, and query relational databases. Explore data models, relational theory, SQL, query execution, transaction concurrency, and recovery.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS321"
     },
     {
       "department": "ICS",
       "number": "343",
-      "title": "Fundamentals of Computer Networks"
+      "title": "Fundamentals of Computer Networks",
+      "description": "Study network layers from application protocols down to physical communication. Explore routing, addressing, reliable transport, congestion control, local networks, and the security mechanisms used to protect communication.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS343"
     },
     {
       "department": "ICS",
       "number": "344",
-      "title": "Information Security"
+      "title": "Information Security",
+      "description": "Examine threats to information systems and the controls used to protect them. Explore cryptography, authentication, secure coding, network defenses, risk assessment, and the ethical and legal context of security.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS344"
     },
     {
       "department": "ICS",
       "number": "353",
-      "title": "Design and Analysis of Algorithms"
+      "title": "Design and Analysis of Algorithms",
+      "description": "Analyze iterative and recursive algorithms using strategies such as divide-and-conquer, dynamic programming, and backtracking. Explore computational limits, the P and NP classes, and parallel approaches.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS353"
     },
     {
       "department": "ICS",
       "number": "381",
-      "title": "Principles of Artificial Intelligence"
+      "title": "Principles of Artificial Intelligence",
+      "description": "Learn how intelligent agents solve problems using search, planning, knowledge representation, and reasoning under uncertainty. Explore machine learning fundamentals and applications in language, vision, robotics, and expert systems.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS381"
     },
     {
       "department": "ICS",
       "number": "410",
-      "title": "Programming Languages"
+      "title": "Programming Languages",
+      "description": "Compare imperative, object-oriented, functional, and logic programming through application development. Examine how language syntax and meaning are defined, and how interpreters, compilers, and virtual machines implement languages.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS410"
     },
     {
       "department": "ICS",
       "number": "433",
-      "title": "Operating Systems"
+      "title": "Operating Systems",
+      "description": "Explore how operating systems coordinate processes, schedule work, manage memory, and organize files. Study synchronization, input/output, security, distributed systems, and design choices illustrated by real systems.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS433"
+    },
+    {
+      "department": "SWE",
+      "number": "206",
+      "title": "Introduction to Software Engineering",
+      "description": "Learn how software projects move from requirements to design through a defined development process. Explore the responsibilities, professional standards, and ethical decisions involved in software engineering.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE206"
+    },
+    {
+      "department": "SWE",
+      "number": "363",
+      "title": "Web Engineering & Development",
+      "description": "Build responsive web and mobile applications, connect interfaces to dynamic back ends and data sources, and explore development frameworks, application security, and solutions to practical problems.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE363"
+    },
+    {
+      "department": "COE",
+      "number": "202",
+      "title": "Digital Logic Design",
+      "description": "Represent digital information and simplify Boolean logic to design combinational and sequential circuits. Study gates, timing, flip-flops, registers, counters, and introductory Verilog.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE202"
+    },
+    {
+      "department": "COE",
+      "number": "301",
+      "title": "Computer Organization",
+      "description": "Explore machine instructions and assembly programming, then examine processor datapaths, control, pipelines, performance, and memory hierarchies. Learn how caches and pipeline hazards affect execution.",
+      "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE301"
     }
   ]
 }
