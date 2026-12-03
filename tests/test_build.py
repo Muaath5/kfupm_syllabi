@@ -7,6 +7,8 @@ import tempfile
 import unittest
 from pathlib import Path
 from xml.etree import ElementTree as ET
+from html.parser import HTMLParser
+from urllib.parse import urlsplit
 
 from builder.build import CatalogError, build, discover, load_catalog, render_card
 
@@ -65,7 +67,7 @@ class CatalogTests(unittest.TestCase):
         latest_panel = card.split('data-term-panel="latest">', 1)[1].split('</div>', 1)[0]
         self.assertIn('href="syllabi/261/ics_344.pdf"', latest_panel)
         self.assertIn('href="syllabi/252/ics_344_lab.pdf"', latest_panel)
-        self.assertIn('>252</span>', latest_panel)
+        self.assertIn('>Lab (252)</span>', latest_panel)
         self.assertNotIn('[T261]', card)
         self.assertLess(latest_panel.index('ics_344_lab.pdf'), latest_panel.index('ics_344.pdf'))
         self.assertIn('<select', card)
@@ -225,6 +227,43 @@ class CatalogTests(unittest.TestCase):
         self.write_catalog()
         with self.assertRaisesRegex(CatalogError, 'query or fragment'):
             build(self.project)
+
+    def test_generated_pages_and_styles_reference_existing_local_assets(self):
+        class AssetParser(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.references = []
+
+            def handle_starttag(self, tag, attrs):
+                values = dict(attrs)
+                if tag in {'img', 'script'} and values.get('src'):
+                    self.references.append(values['src'])
+                if tag == 'link' and values.get('rel') in {'stylesheet', 'icon', 'preload'}:
+                    self.references.append(values['href'])
+                if tag == 'meta' and values.get('property') == 'og:image':
+                    self.references.append(values['content'])
+
+        self.pdf('261', 'ics_344.pdf')
+        build(self.project)
+        root = self.project / 'root'
+        site_base = self.data['site']['url'].rstrip('/') + '/'
+        for page in root.rglob('*.html'):
+            parser = AssetParser()
+            parser.feed(page.read_text())
+            for reference in parser.references:
+                if reference.startswith(site_base):
+                    asset = root / reference[len(site_base):]
+                elif not urlsplit(reference).scheme:
+                    asset = page.parent / reference
+                else:
+                    continue
+                self.assertTrue(asset.is_file(), f'Missing asset in {page.name}: {reference}')
+        for style in (root / 'assets').rglob('*.css'):
+            for match in re.finditer(r'url\(["\']?([^\)"\']+)', style.read_text()):
+                reference = match[1]
+                if urlsplit(reference).scheme or reference.startswith('#'):
+                    continue
+                self.assertTrue((style.parent / reference).is_file(), f'Missing CSS asset: {reference}')
 
     def test_symlinked_pdf_is_rejected(self):
         target = self.project / "private.pdf"

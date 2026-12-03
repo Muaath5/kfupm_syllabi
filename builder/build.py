@@ -12,7 +12,9 @@ import sys
 import tempfile
 from pathlib import Path
 from string import Template
+from textwrap import shorten
 from urllib.parse import urlparse
+from xml.etree import ElementTree as ET
 
 
 PROJECT = Path(__file__).resolve().parents[1]
@@ -62,6 +64,16 @@ def load_catalog(project: Path) -> tuple[dict, list[dict]]:
         url = urlparse(site[field])
         if url.scheme != "https" or not url.hostname or url.username or url.password:
             raise CatalogError(f"site.{field} must be an absolute HTTPS URL.")
+    base_url = urlparse(site['url'])
+    if base_url.query or base_url.fragment:
+        raise CatalogError('site.url must be a base URL without a query or fragment.')
+    for field in ('google_analytics_id', 'google_site_verification'):
+        value = site.get(field, '')
+        if not isinstance(value, str):
+            raise CatalogError(f'site.{field} must be a string.')
+        site[field] = value.strip()
+    if site['google_analytics_id'] and not re.fullmatch(r'G-[A-Z0-9]+', site['google_analytics_id']):
+        raise CatalogError('site.google_analytics_id must be empty or a GA4 measurement ID starting G-.')
     if not isinstance(data.get("courses"), list) or not data["courses"]:
         raise CatalogError("courses must be a nonempty array.")
     courses, seen = [], set()
@@ -83,8 +95,19 @@ def load_catalog(project: Path) -> tuple[dict, list[dict]]:
             title = f"{department} {number}"
         else:
             title = text(title, f"{code}.title")
+        description = item.get("description", "")
+        if not isinstance(description, str):
+            raise CatalogError(f"{code}.description must be a string.")
+        source_url = item.get("source_url", "")
+        if source_url:
+            if not isinstance(source_url, str):
+                raise CatalogError(f"{code}.source_url must be an HTTPS URL.")
+            parsed = urlparse(source_url)
+            if parsed.scheme != "https" or not parsed.hostname or parsed.username or parsed.password:
+                raise CatalogError(f"{code}.source_url must be an HTTPS URL.")
         courses.append({"code": code, "department": department, "number": number,
-                        "title": title, "documents": []})
+                        "title": title, "description": description.strip(),
+                        "source_url": source_url, "documents": []})
     return site, sorted(courses, key=lambda course: (course["department"], course["number"]))
 
 
@@ -132,84 +155,180 @@ def size_label(byte_count: int) -> str:
     return f"{byte_count / 1024 / 1024:.1f} MB" if byte_count >= 1024 * 1024 else f"{max(1, round(byte_count / 1024))} KB"
 
 
-def download(course: dict, kind: str, doc: dict | None) -> str:
-    label = "Lab syllabus" if kind == "lab" else "Course syllabus"
+def download(course: dict, kind: str, doc: dict | None, prefix: str = '') -> str:
+    label = "Lab" if kind == "lab" else "Syllabus"
+    style = "download-button lab-button" if kind == "lab" else "download-button syllabus-button"
+    icon = DOWNLOAD_ICON.replace('href="assets/', f'href="{prefix}assets/')
     if doc is None:
-        return (f'<button class="download-button" type="button" disabled>'
-                f'{DOWNLOAD_ICON}<span>{label}</span><span class="file-meta">Unavailable</span></button>')
-    filename = f'{course["code"]}_T{doc["term"]}{"_lab" if kind == "lab" else ""}.pdf'
-    return (f'<a class="download-button available" href="{escape(doc["path"])}" '
+        return (f'<button class="{style}" type="button" disabled '
+                f'aria-label="{escape(course["code"])} {label.lower()} unavailable">'
+                f'{icon}<span>{label}</span></button>')
+    filename = f'{course["code"]}_{doc["term"]}{"_lab" if kind == "lab" else ""}.pdf'
+    return (f'<a class="{style} available" href="{prefix}{escape(doc["path"])}" '
+            f'data-course="{course["code"]}" data-term="{doc["term"]}" data-kind="{kind}" '
             f'download="{escape(filename)}" aria-label="Download {escape(course["code"])} '
-            f'{label.lower()}, T{doc["term"]}, PDF, {size_label(doc["bytes"])}">'
-            f'{DOWNLOAD_ICON}<span>{label}</span><span class="file-meta">T{doc["term"]} · PDF</span></a>')
+            f'{label.lower()}, term {doc["term"]}, PDF">'
+            f'{icon}<span>{label} ({doc["term"]})</span></a>')
 
 
-def download_panel(course: dict, term: str, *, fallback: bool = False) -> str:
+def download_panel(course: dict, term: str, *, fallback: bool = False, prefix: str = '') -> str:
     documents = course["documents"]
     selected = documents if term == "latest" else [doc for doc in documents if doc["term"] == term]
     course_doc = next((doc for doc in selected if doc["kind"] == "course"), None)
     lab_doc = next((doc for doc in selected if doc["kind"] == "lab"), None)
     has_lab = any(doc["kind"] == "lab" for doc in documents)
-    links = download(course, "course", course_doc)
-    if has_lab:
-        links += download(course, "lab", lab_doc)
+    links = download(course, "lab", lab_doc, prefix) if has_lab else ""
+    links += download(course, "course", course_doc, prefix)
     if fallback:
-        return f'<div class="archive-term"><h4>T{term} <span>{term_label(term)}</span></h4>{links}</div>'
+        return f'<div class="archive-term"><h4>{term} <span>{term_label(term)}</span></h4>{links}</div>'
     hidden = " hidden" if term != "latest" else ""
     return (f'<div class="download-panel" data-term-panel="{term}"{hidden}>{links}</div>')
 
 
-def render_card(course: dict) -> str:
+def render_card(course: dict, *, prefix: str = '', link_to_course: bool = True) -> str:
     code = course["code"]
     latest = course["latest_term"]
-    status = f"[T{latest}]" if latest else "[Coming Soon]"
-    badge_title = f"Latest available syllabus: T{latest}" if latest else "No syllabus uploaded yet"
-    status_class = "term-badge" if latest else "term-badge coming-soon"
-    documents = course["documents"]
-    tags = '<span class="course-type">Course + lab</span>' if any(doc["kind"] == "lab" for doc in documents) else ''
-    picker, panels = "", download_panel(course, "latest")
+    status = '<span class="coming-soon">[Coming Soon]</span>' if not latest else ''
+    picker, panels = "", download_panel(course, "latest", prefix=prefix)
     if len(course["terms"]) > 1:
-        options = ''.join(f'<option value="{term}">T{term} — {term_label(term)}</option>' for term in course["terms"])
+        options = ''.join(f'<option value="{term}">{term} — {term_label(term)}</option>' for term in course["terms"])
         picker = (f'<div class="term-picker" hidden><label class="sr-only" for="term-{code}">'
                   f'Syllabus term for {code}</label><select id="term-{code}" class="term-select">'
                   f'<option value="latest">Latest available</option>{options}</select></div>')
-        panels += ''.join(download_panel(course, term) for term in course["terms"])
-        archives = ''.join(download_panel(course, term, fallback=True) for term in course["terms"])
+        panels += ''.join(download_panel(course, term, prefix=prefix) for term in course["terms"])
+        archives = ''.join(download_panel(course, term, fallback=True, prefix=prefix) for term in course["terms"])
         panels += f'<noscript><details class="archive"><summary>All available terms</summary>{archives}</details></noscript>'
-    search = f'{code} {course["department"]} {course["number"]} {course["title"]}'
+    description = course.get("description", "")
+    search = f'{code} {course["department"]} {course["number"]} {course["title"]} {description}'
+    title = escape(course['title'])
+    if link_to_course:
+        title = f'<a href="courses/{code.lower()}/">{title}</a>'
+    elif course.get("source_url"):
+        title = (f'<a href="{escape(course["source_url"])}" target="_blank" '
+                 f'rel="noopener noreferrer" title="Official KFUPM Bulletin">{title}</a>')
     return f'''<article class="course-card{' has-files' if latest else ''}" id="{code.lower()}"
         data-search="{escape(search)}" data-department="{course['department']}"
         data-available="{'true' if latest else 'false'}" aria-labelledby="title-{code}">
-      <div class="card-top"><span class="course-code">{course['department']} {course['number']}</span>
-        <span class="{status_class}" title="{escape(badge_title)}">{status}</span></div>
-      <h3 id="title-{code}">{escape(course['title'])}</h3>
-      <div class="card-bottom"><div class="card-meta"><span>Syllabus collection</span>{tags}</div>
-        {picker}{panels}</div>
+      <div class="card-top"><span class="course-code">{code}</span>{status}</div>
+      <h2 id="title-{code}">{title}</h2>
+      <p class="course-description">{escape(description)}</p>
+      <div class="card-bottom">{picker}{panels}</div>
     </article>'''
+
+
+def course_url(site: dict, course: dict) -> str:
+    return site['url'].rstrip('/') + '/courses/' + course['code'].lower() + '/'
+
+
+def json_for_script(value: object) -> str:
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c').replace('>', '\\u003e').replace('&', '\\u0026')
+
+
+def analytics_tags(site: dict) -> str:
+    measurement_id = site.get('google_analytics_id', '')
+    if not measurement_id:
+        return ''
+    # GA4's documented direct-tag implementation; omit entirely until configured.
+    return f'''<!-- analytics:start -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={measurement_id}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){{dataLayer.push(arguments);}}
+    gtag('js', new Date());
+    gtag('config', '{measurement_id}');
+  </script>
+  <!-- analytics:end -->'''
+
+
+def render_page(project: Path, site: dict, courses: list[dict], course: dict | None = None) -> str:
+    base = site['url'].rstrip('/') + '/'
+    prefix = '../../' if course else ''
+    canonical = course_url(site, course) if course else base
+    website = {'@type': 'WebSite', '@id': base + '#website', 'name': site['title'],
+               'url': base, 'description': 'Unofficial student-maintained KFUPM syllabus archive.',
+               'inLanguage': 'en'}
+    webpage = {'@type': 'WebPage' if course else 'CollectionPage', '@id': canonical + '#webpage',
+               'url': canonical, 'isPartOf': {'@id': base + '#website'}, 'inLanguage': 'en'}
+    if course:
+        seo_title = f"{course['code']} {course['title']} Syllabus | {site['title']}"
+        if course['documents']:
+            description = f"Download {course['code']} {course['title']} syllabus PDFs for KFUPM. {course['description']}"
+        else:
+            description = f"View {course['code']} {course['title']} course details and syllabus availability at KFUPM. Unofficial student archive."
+        description = shorten(description, width=160, placeholder='…')
+        heading = f"<span class=\"course-heading-code\">{course['code']}</span> syllabus"
+        content = (f'<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">All course syllabi</a>'
+                   f'<span aria-hidden="true">/</span><span aria-current="page">{course["code"]}</span></nav>'
+                   f'<div class="single-course" id="courses">{render_card(course, prefix=prefix, link_to_course=False)}</div>')
+        course_entity = {'@type': 'Course', 'courseCode': course['code'], 'name': course['title'],
+                         'description': course['description'], 'provider': {
+                             '@type': 'CollegeOrUniversity', 'name': 'King Fahd University of Petroleum & Minerals',
+                             'url': 'https://www.kfupm.edu.sa/'}}
+        if course.get('source_url'):
+            course_entity['sameAs'] = course['source_url']
+        webpage['about'] = course_entity
+        webpage['hasPart'] = [{'@type': 'DigitalDocument',
+                              'name': f"{course['code']} {'Lab' if doc['kind'] == 'lab' else 'Course'} Syllabus — {doc['term']}",
+                              'url': base + doc['path'], 'encodingFormat': 'application/pdf'}
+                             for doc in course['documents']]
+        webpage['breadcrumb'] = {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': site['title'], 'item': base},
+            {'@type': 'ListItem', 'position': 2, 'name': course['code'], 'item': canonical}]}
+    else:
+        departments = ', '.join(sorted({item['department'] for item in courses}))
+        seo_title = f"{site['title']} | {departments} Course & Lab Syllabus PDFs"
+        description = site['description']
+        heading = 'Download KFUPM course syllabi.'
+        controls = department_filter(courses)
+        content = f'''<div class="catalog-controls" hidden>
+          <div class="search-field"><svg aria-hidden="true"><use href="assets/icons.svg#search"/></svg>
+            <label class="sr-only" for="search">Search courses</label>
+            <input id="search" type="search" placeholder="Search courses" autocomplete="off" spellcheck="false"></div>
+          {controls}{theme_button()}
+        </div><p id="result-count" class="sr-only" role="status" aria-live="polite" aria-atomic="true">{len(courses)} courses</p>
+        <div class="course-grid" id="courses">{''.join(render_card(item) for item in courses)}</div>
+        <p class="empty-state" hidden>No courses found.</p>'''
+        webpage['mainEntity'] = {'@type': 'ItemList', 'numberOfItems': len(courses),
+                                 'itemListElement': [{'@type': 'ListItem', 'position': index,
+                                                      'name': f"{item['code']} — {item['title']}",
+                                                      'url': course_url(site, item)}
+                                                     for index, item in enumerate(courses, 1)]}
+    webpage.update(name=seo_title, description=description)
+    verification = site.get('google_site_verification', '')
+    values = {key: escape(value) for key, value in site.items()}
+    values.update(seo_title=escape(seo_title), meta_description=escape(description),
+                  canonical_url=escape(canonical), image_url=escape(base + 'assets/social-card.png'),
+                  image_alt='KFUPM CS Syllabi — an unofficial course and lab syllabus archive',
+                  asset_prefix=prefix, heading=heading, page_content=content,
+                  detail_tools=(f'<div class="detail-tools">{theme_button(prefix)}</div>' if course else ''),
+                  analytics_tags=analytics_tags(site),
+                  verification_tag=(f'<meta name="google-site-verification" content="{escape(verification)}">' if verification else ''),
+                  structured_data=json_for_script({'@context': 'https://schema.org', '@graph': [website, webpage]}))
+    return Template((project / 'templates/index.html').read_text(encoding='utf-8')).substitute(values)
+
+
+def theme_button(prefix: str = '') -> str:
+    return (f'<button class="theme-toggle" type="button" aria-label="Switch to dark mode">'
+            f'<svg class="moon-icon" aria-hidden="true"><use href="{prefix}assets/icons.svg#moon"/></svg>'
+            f'<svg class="sun-icon" aria-hidden="true"><use href="{prefix}assets/icons.svg#sun"/></svg></button>')
+
+
+def department_filter(courses: list[dict]) -> str:
+    departments = sorted({course["department"] for course in courses})
+    if len(departments) > 1:
+        options = ''.join(f'<option value="{department}">{department}</option>' for department in departments)
+        return ('<label class="sr-only" for="department">Department</label>'
+                '<select id="department"><option value="all">All departments</option>' + options + '</select>')
+    return ''
 
 
 def build(project: Path = PROJECT) -> dict:
     project = project.resolve()
     site, courses = load_catalog(project)
     discover(project, courses)
-    documents = [document for course in courses for document in course["documents"]]
-    departments = sorted({course["department"] for course in courses})
-    department_filter = ''
-    if len(departments) > 1:
-        options = ''.join(f'<option value="{department}">{department}</option>' for department in departments)
-        department_filter = ('<label class="sr-only" for="department">Department</label>'
-                             '<select id="department"><option value="all">All departments</option>' + options + '</select>')
-    replacements = {key: escape(value) for key, value in site.items()}
-    replacements.update({
-        "canonical_url": escape(site["url"].rstrip("/") + "/"),
-        "term_description": term_label(site["current_term"]),
-        "course_count": str(len(courses)),
-        "document_count": str(len(documents)),
-        "department_filter": department_filter,
-        "cards": '\n'.join(render_card(course) for course in courses),
-        "availability_summary": f'{sum(bool(course["documents"]) for course in courses)} with syllabi',
-    })
-    page = Template((project / "templates" / "index.html").read_text(encoding="utf-8")).substitute(replacements)
+    documents = [document for course in courses for document in course['documents']]
+    page = render_page(project, site, courses)
+    detail_pages = {item['code'].lower(): render_page(project, site, courses, item) for item in courses}
     output = project / "root"
     if output.is_symlink():
         raise CatalogError("root/ must not be a symbolic link.")
@@ -217,6 +336,10 @@ def build(project: Path = PROJECT) -> dict:
     with tempfile.TemporaryDirectory(prefix=".syllabi-build-", dir=project) as temporary:
         staging = Path(temporary)
         (staging / "index.html").write_text(page, encoding="utf-8")
+        for code, detail_page in detail_pages.items():
+            folder = staging / 'courses' / code
+            folder.mkdir(parents=True)
+            (folder / 'index.html').write_text(detail_page, encoding='utf-8')
         shutil.copytree(project / "assets", staging / "assets")
         for document in documents:
             target = staging / document["path"]
@@ -227,6 +350,16 @@ def build(project: Path = PROJECT) -> dict:
             json.dumps({"site": site, "courses": courses}, ensure_ascii=False, indent=2) + '\n', encoding="utf-8")
         (staging / "courses.json").write_text((project / "courses.json").read_text(encoding="utf-8"), encoding="utf-8")
         (staging / ".nojekyll").touch()
+        base = site['url'].rstrip('/') + '/'
+        namespace = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+        ET.register_namespace('', namespace)
+        sitemap = ET.Element(f'{{{namespace}}}urlset')
+        urls = [base] + [course_url(site, item) for item in courses] + [base + doc['path'] for doc in documents]
+        for url in urls:
+            node = ET.SubElement(sitemap, f'{{{namespace}}}url')
+            ET.SubElement(node, f'{{{namespace}}}loc').text = url
+        ET.ElementTree(sitemap).write(staging / 'sitemap.xml', encoding='utf-8', xml_declaration=True)
+        (staging / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {base}sitemap.xml\n', encoding='utf-8')
         if output.exists():
             shutil.rmtree(output)
         shutil.copytree(staging, output)
