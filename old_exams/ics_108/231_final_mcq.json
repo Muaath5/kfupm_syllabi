@@ -1,0 +1,511 @@
+[
+  {
+    "question_text": "Which of the following statements is correct?",
+    "options": [
+      "Generics can help detect type errors at compile time, thus making programs more robust.",
+      "Generics can make programs easy to read.",
+      "Generics can avoid cumbersome castings.",
+      "All the above"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "The method header is left blank in the following code. Fill in the header.\n\n```java\npublic class GenericMethodDemo {\n  public static void main(String[] args ) {\n    Integer[] integers = {1, 2, 3, 4, 5};\n    String[] strings = {\"London\", \"Paris\", \"New York\", \"Austin\"};\n    print(integers);\n    print(strings);\n  }\n  __________________________________________ {\n    for (int i = 0; i < list.length; i++)\n      System.out.print(list[i] + \" \");\n    System.out.println();\n  }\n}\n```",
+    "options": [
+      "`public static void print(Integer[] list)`",
+      "`public static void print(String[] list)`",
+      "`public static void print(E[] list)`",
+      "`public static <E> void print(E[] list)`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Choose the correct option based on this program:\n\n```java\nimport java.util.*;\nclass UtilitiesTest {\npublic static void main(String[] args) {\nList<int> intList = new ArrayList<>();\nintList.add(10);\nintList.add(20);\nSystem.out.println(\"The list is: \" + intList);\n}\n}\n```",
+    "options": [
+      "It prints the following: The list is: [10, 20]",
+      "It prints the following: The list is: [20, 10]",
+      "It results in a compiler error",
+      "It results in a runtime exception"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "To declare a class named Pair that accepts (key, value) pairs of any data type, use:",
+    "options": [
+      "`public class Pair<K> { ... }`",
+      "`public class Pair<K, V> { ... }`",
+      "`public class Pair(V) { ... }`",
+      "`public class Pair(K, V) { ... }`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which of the following will result in a compilation error:",
+    "options": [
+      "```java\nArrayList dates = new ArrayList();\n  dates.add(new Date());\n  dates.add(new String());\n```",
+      "```java\nclass A<E> {\n     public static void m(E o1)\n   }\n```",
+      "When you use generic type without specifying an actual parameter.",
+      "All the above"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which of the following statements is correct?",
+    "options": [
+      "You cannot throw multiple exceptions in a single throw statement.",
+      "An unchecked exception does not need to be declared and does not need to be caught.",
+      "You can declare multiple exceptions, separated by commas.",
+      "All the above"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Suppose you run the following code:\n\n```java\npublic static void main(String[] args) throws Exception2 {\n  m();\n  statement7;\n}\npublic static void m() {\n  try {\n    statement1;\n    statement2;\n    statement3;\n  }\n  catch (Exception1 ex1) {\n    statement4;\n  }\n  finally {\n    statement5;\n  }\n  statement6;\n}\n```\n\nIf statement2 throws an exception of type Exception2, which statements are executed?",
+    "options": [
+      "statement1, statement2, statement3, statement5, statement6",
+      "statement1, statement2, statement4, statement5, statement6",
+      "statement1, statement2, statement5",
+      "statement1, statement2, statement6"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is displayed on the console when running the following program?\n\n```java\npublic class Test {\n  public static void main (String[] args) {\n    try {\n      System.out.println(\"Welcome to Java\");\n      return;\n    }\n    finally {\n      System.out.println(\"The finally clause is executed\");\n    }\n  }\n}\n```",
+    "options": [
+      "Welcome to Java",
+      "Welcome to Java followed by The finally clause is executed in the next line",
+      "The finally clause is executed",
+      "None of the above"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What does the following Java code demonstrate?\n\n```java\npublic static void count(int n) {\n    if (n > 0) {\n        System.out.println(n);\n        count(n - 1);\n    }\n}\n```",
+    "options": [
+      "Infinite loop.",
+      "Printing from n to 1.",
+      "Printing from 1 to n.",
+      "Printing the value of n repeatedly."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "The File class does not contain methods -",
+    "options": [
+      "for obtaining the properties of a file/directory.",
+      "for renaming and deleting a file/directory.",
+      "for reading and writing file contents.",
+      "for creating directories."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is displayed on the console when running the following program?\n\n```java\npublic class Test {\n  public static void main(String[] args) {\n    try {\n      method();\n      System.out.println(\"After the method call\");\n    }\n    catch (RuntimeException ex) {\n      System.out.println(\"Runtime_Exception\");\n    }\n    catch (Exception ex) {\n      System.out.println(\"Exception\");\n    }\n  }\n  static void method() throws Exception {\n    try {\n      String s = \"Java\";\n      Integer.parseInt(s);\n      int i = 0;\n      int y = 2 / i;\n      System.out.println(\"Welcome to Java\");\n    }\n    catch (NumberFormatException ex) {\n      System.out.println(\"NumberFormatException\");\n      throw ex;\n    }\n    catch (RuntimeException ex) {\n      System.out.println(\"RuntimeException\");\n    }\n  }\n}\n```",
+    "options": [
+      "The program displays NumberFormatException twice.",
+      "The program displays NumberFormatException followed by After the method call.",
+      "The program displays NumberFormatException followed by RuntimeException.",
+      "None of the above"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Analyze the following code:\n\n```java\npublic class Test {\n  public static void main(String[] args) {\n    try {\n      int zero = 0;\n      int y = 2/zero;\n      try {\n        String s = \"5.6\";\n        Integer.parseInt(s); // Cause a NumberFormatException\n      }\n      catch(Exception e) {\n      }\n    }\n    catch(RuntimeException e) {\n      System.out.println(e);\n    }\n  }\n}\n```",
+    "options": [
+      "A try-catch block cannot be embedded inside another try-catch block.",
+      "A good programming practice is to avoid nesting try-catch blocks, because nesting makes programs difficult to read. You can rewrite the program using only one try-catch block.",
+      "The program has a compile error because Exception appears before RuntimeException.",
+      "None of the above."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "For an application program to read data from a URL, you first need to create a URL object using the java.net.URL class with this constructor:",
+    "options": [
+      "`public URL(String spec) throws MalformedURLException`",
+      "`public URL(String spec) throws URLFormatException`",
+      "`public URL(String spec) throws FileIOException`",
+      "`public URL(String spec) throws WebException`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Invoking the constructor of PrintWriter will -",
+    "options": [
+      "create a new file if the file does not exist.",
+      "always throw an I/O exception and need to deal with that exception.",
+      "create a duplicate file if the file exists.",
+      "not discard the current file content if the file exists"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is displayed on the console when running the following program?\n\n```java\npublic class Test {\n  public static void main(String[] args) {\n    try {\n      System.out.println(\"Welcome to Java\");\n      int i = 0;\n      int y = 2/i;\n      System.out.println(\"Welcome to Java\");\n    }\n    catch (RuntimeException ex) {\n      System.out.println(\"Welcome to Java\");\n    }\n    finally {\n      System.out.println(\"End of the block\");\n    }\n    System.out.println(\"End of the block\");\n  }\n}\n```",
+    "options": [
+      "The program displays Welcome to Java three times followed by End of the block.",
+      "The program displays Welcome to Java two times followed by End of the block.",
+      "The program displays Welcome to Java two times followed by End of the block two times.",
+      "You cannot catch RuntimeException errors."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the content of test2.txt file if the following code executes on test1.txt containing the following contents -\n\n```text\n15\n23\n21\n19\n```\n\n```java\npublic static void printNums()\n    {\n        try {\n            Scanner inFile = new Scanner(new File(\"test1.txt\"));\n            java.io.PrintWriter outFile = new java.io.PrintWriter(\"test2.txt\");\n            int n;\n            String line;\n            line = inFile.nextLine();\n            if (line != null) { //If not EOF ..\n                n = Integer.valueOf(line).intValue();\n                outFile.print(inFile.nextLine());\n                outFile.print((n+1) + \" \");\n        }\n            inFile.close();\n            outFile.close();\n        }\n        catch(Exception e) {\n            System.out.println(\"Exception\");\n        }\n    }\n```",
+    "options": [
+      "`2316`",
+      "`1524`",
+      "`1522`",
+      "`2322`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Suppose a text file named test.txt contains the following line:\n\n```text\n34 567\n```\n\nAfter the following code is executed,\n\n```java\nScanner input = new Scanner(new File(\"test.txt\"));\nint intValue = input.nextInt();\nString line = input.nextLine();\n```",
+    "options": [
+      "intValue contains 3 and line contains the characters 4, ' ', 5, 6, and 7",
+      "intValue contains 3 and line contains the characters 4, 5, 6, and 7",
+      "intValue contains 34 and line contains the characters ' ', 5, 6, and 7",
+      "intValue contains 34 and line contains the characters 5, 6, and 7"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Show the contents of the file test.txt after the following program is executed:\n\n```java\npublic static void main(String[] args) {\n     try{\n        java.io.PrintWriter output = new java.io.PrintWriter(\"test.txt\");\n        output.println(\"result is \" + (1 > 2));\n        output.close();\n        }\n        catch(Exception e) {\n            System.out.println(\"Exception\");\n        }\n}\n```",
+    "options": [
+      "Exception",
+      "result is 0",
+      "result is false",
+      "Error"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What happens if the array is not sorted in binary search?",
+    "options": [
+      "The algorithm returns an error.",
+      "The algorithm cannot work correctly.",
+      "The algorithm enters an infinite loop.",
+      "The algorithm can find the searched value but will take longer time."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Given this sorted array: 1, 2, 4, 5, 6, 7, 8, 12, 14, 21, 22, 42, 53, 90 How many comparisons are required to find 42 using the Binary Search?",
+    "options": [
+      "`2`",
+      "`4`",
+      "`6`",
+      "`14`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "You are searching for an integer key in a sorted integer array that has n elements. Which of the following is TRUE if the key does not exist in the array.",
+    "options": [
+      "Linear Search be more efficient than Binary Search",
+      "Binary Search be more efficient than Linear Search",
+      "Binary Search and Linear Search both will make the same number of comparisons",
+      "Linear Search can not be applied on sorted data"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output of the following implementation of Linear Search:\n\n```java\npublic static void main(String args[]) {\n    int[] a = {2,3,4,5,6,7,7,8,9,0};\n    System.out.println(search(0,a,8));\n}\npublic static int search(int count, int[] arr, int target) {\n    if (arr[count+1] == target)\n        return arr[count];\n    else\n    {\n        return search(count++, arr, target);\n    }\n}\n```",
+    "options": [
+      "`6`",
+      "`7`",
+      "`8`",
+      "Unbounded recursion, eventually causing StackOverflowError."
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The argument count++ passes the old value of count to the recursive call. Each call therefore starts with count = 0 again and never advances to the target."
+    ]
+  },
+  {
+    "question_text": "Which of the following methods is NOT in the Collection interface?",
+    "options": [
+      "`add(o: E)`",
+      "`getSize()`",
+      "`isEmpty()`",
+      "`remove(o: Object): boolean`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which of the following statements are false?",
+    "options": [
+      "`ArrayList allows random access through an index and allows insertion of elements anywhere.`",
+      "An ArrayList can shrink automatically.",
+      "LinkedList is more efficient if your application requires the insertion or deletion of elements from any place in the list.",
+      "An element can be inserted anywhere in a linked list."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output of the following implementation of Binary Search:\n\n```java\npublic static void main(String[] args) {\n        int[] list = {2, 4, 7, 10, 11, 45, 50, 59, 60, 66, 69, 99};\n        newSearch(list, 12);\n    }\npublic static int newSearch(int[] list, int key) {\n    int low = 0;\n    int high = list.length - 1;\n    while (high >= low) {\n        int mid = (low + 3 * high) / 4;\n        if (key < list[mid])\n            high = mid - 1;\n        else if (key == list[mid])\n            return mid;\n        else\n            low = mid + 1;\n        System.out.println(list[mid]);\n    }\n    return -low - 1;\n }\n```",
+    "options": [
+      "`45 7 10 11`",
+      "`60 45 10 11`",
+      "`2, 4, 7, 10, 11`",
+      "infinite"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Given the following code, what statement is false:\n\n```java\nArrayList<String> fruits = new ArrayList<>(6);\nfruits.add(\"apple\");\nfruits.add(\"orange\");\nfruits.add(\"pear\");\nfruits.remove(2);\nSystem.out.print(fruits.size());\n```",
+    "options": [
+      "the fruits array list capacity is currently 6",
+      "adding fruits.set(5, “banana”) at the end will produce an error.",
+      "`fruits.remove(2) does not remove the element with value=2.`",
+      "the output of the code is 1."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the correct output for the following code:\n\n```java\nCollection<Integer> values = new ArrayList<>();\nvalues.add(1); values.add(2); values.add(3); values.add(4);\nvalues.remove(3);\nSystem.out.print(values);\n```",
+    "options": [
+      "`[1]`",
+      "`[1, 2, 3]`",
+      "`[1, 2, 4]`",
+      "Runtime error"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Suppose set s1 is [10, 100, 1000], and set s2 is [100, 200, 300]. After s1.addAll(s2), s1 is:",
+    "options": [
+      "`[10, 100, 1000]`",
+      "`[10, 100, 1000, 100, 200, 300]`",
+      "`[10, 100, 200, 300, 1000]`",
+      "`[100]`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following code:\n\n```java\nArrayList<String> list = new ArrayList<>();\nlist.add(\"ics\"); list.add(\"math\");\nlist.add(\"chem\"); list.add(\"math\");\nlist.remove(\"math\");\nSystem.out.print(list);\n```",
+    "options": [
+      "`[ics, chem, math]`",
+      "`[ics, chem]`",
+      "`[ics, math, chem]`",
+      "Runtime error"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the correct output for the following code:\n\n```java\nLinkedList<Integer> list = new LinkedList<>();\nlist.add(6); list.add(7); list.add(8);list.add(9);\nListIterator a = list.listIterator(list.size());\nif(a.previousIndex()!= -1){\n    while(a.hasPrevious())\n        System.out.print(a.previous() + \" \");\n}\nelse\n    System.out.print(\"EMPTY\");\n```",
+    "options": [
+      "`6 7 8 9`",
+      "EMPTY",
+      "6 7 8 9 EMPTY",
+      "`9 8 7 6`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following code:\n\n```java\npublic static void main(String[] args) {\nLinkedHashSet<String> set1 = new LinkedHashSet<>();\nset1.add(\"amani\");\nLinkedHashSet<String> set2 = set1;\nset1.add(\"ahmed\");\nset2.add(\"fatima\");\nSystem.out.println(set2);\n}\n```",
+    "options": [
+      "`[amani, ahmed, fatima]`",
+      "`[ahmed, amani, fatima]`",
+      "`[amani, ahmed]`",
+      "`[amani, fatima]`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following code:\n\n```java\nimport java.util.*;\npublic class Test {\n  public static void main(String[] args) {\n    Set<Foo> set = new LinkedHashSet<>();\n    set.add(new Foo(6));\n    set.add(new Foo());\n    set.add(new Foo(2));\n    set.add(new Foo());\n    System.out.println(set);\n  }\n}\nclass Foo {\n  int r ;\n  public Foo(){ r = 4; }\n  public Foo(int r){\n      this.r = r;\n  }\n    public String toString() {\n    return r + \"\";\n  }\n  public int hashCode() {\n    return this.r;\n  }\n}\n```",
+    "options": [
+      "`[6, 4, 2]`",
+      "`[2, 4, 6]`",
+      "`[6, 4, 2, 4]`",
+      "`[2, 4, 4, 6]`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What does the following Java method return when called with a non-negative exponent `e`? Assume the calculation fits in an int.\n\n```java\npublic static int p(int b, int e) {\n    if (e == 0) {\n        return 1;\n    } else {\n        return b * p(b, e - 1);\n    }\n}\n```",
+    "options": [
+      "`0`",
+      "`1`",
+      "`The power of base to exponent (if e >= 0)`",
+      "`Infinite loop (if e < 0)`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "For e >= 0, the base case returns 1 and each recursive step multiplies by b, so the method returns b raised to e. The PDF highlights both C and D; the question is restricted here to non-negative exponents so C is the single correct answer."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following code:\n\n```java\nimport java.util.*;\npublic class Test {\n    public static void main(String[] args) {\n    TreeSet<A> set = new TreeSet<>();\n    set.add(new A(\"New York\", \"JFK\"));\n    set.add(new A(\"Paris\", \"CDG\"));\n    set.add(new A(\"Montreal\", \"YUL\"));\n    System.out.println(set);\n  }  }\nclass A implements Comparable<A>{\n  String city;\n  String airport;\n  public A(String name, String code){\n    this.city = name;\n    this.airport = code;\n  }\n  public String toString() {\n    return city + \"(\" + airport+\")\";\n  }\n  @Override\n  public int compareTo(A that) {\n    return this.airport.compareTo(that.airport);\n  }\n}\n```",
+    "options": [
+      "`[New York(JFK), Paris(CDG), Montreal(YUL)]`",
+      "`[Paris(CDG), New York(JFK), Montreal(YUL)]`",
+      "`[Montreal(YUL), New York(JFK), Paris(CDG)]`",
+      "Error"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What happens if there is no base case in a recursive method?",
+    "options": [
+      "Compilation error",
+      "Infinite recursion (stack overflow)",
+      "No output is generated",
+      "Runtime exception"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following recursive function?\n\n```java\npublic static int sum(int n) {\n if (n <= 0) {\n  return 0;\n } else {\n  return n + sum(n - 1);\n }\n}\n```",
+    "options": [
+      "Compilation error",
+      "`1`",
+      "Sum of numbers from 1 to n",
+      "Infinite loop"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following Java code?\n\n```java\npublic static void printNumbers(int n) {\n    if (n > 0) {\n        System.out.print(n + \" \");\n        printNumbers(n - 1);\n    }\n}\npublic static void main(String[] args) {\n    printNumbers(5);\n}\n```",
+    "options": [
+      "`5 4 3 2 1`",
+      "`1 2 3 4 5`",
+      "`1 1 1 1 1`",
+      "`5 5 5 5 5`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the data types below could be used to store unordered non-duplicate elements?",
+    "options": [
+      "HashSet",
+      "TreeSet",
+      "LinkedHashSet",
+      "LinkedList"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following Java code?\n\n```java\npublic static void mystery(int n) {\n    if (n > 0) {\n        mystery(n - 1);\n        System.out.print(n + \" \");\n    }\n}\npublic static void main(String[] args) {\n    mystery(3);\n}\n```",
+    "options": [
+      "`1 2 3`",
+      "`3 2 1`",
+      "`1 2`",
+      "`3 3 3`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following Java code?\n\n```java\npublic static void printSequence(int n) {\n    if (n > 0) {\n        printSequence(n - 1);\n        System.out.print(n + \" \");\n        printSequence(n - 1);\n    }\n}\npublic static void main(String[] args) {\n    printSequence(3);\n}\n```",
+    "options": [
+      "`1 2 3`",
+      "`1 2 3 3 2 1`",
+      "`3 2 1`",
+      "`1 2 1 3 1 2 1`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The traversal is printSequence(n - 1), then n, then printSequence(n - 1). For n = 3 the output is 1 2 1 3 1 2 1. The PDF has no matching option or marked key; option D was corrected to contain this output."
+    ]
+  },
+  {
+    "question_text": "What does the following Java code do?\n\n```java\npublic static int mysteryFunction(int x, int y) {\n    if (y == 0) {\n        return x;\n    } else {\n        return mysteryFunction(y, x % y);\n    }\n}\npublic static void main(String[] args) {\n    int result = mysteryFunction(48, 18);\n    System.out.println(result);\n}\n```",
+    "options": [
+      "Calculates the product of x and y",
+      "Finds the greatest common divisor (GCD) of x and y",
+      "Computes the power of x to the exponent y",
+      "Reverses the digits of x"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "How many stars does the following Java code print? Ignore line breaks in the options.\n\n```java\npublic static void drawStars(int n) {\n    if (n > 0) {\n        drawStars(n - 1);\n        for (int i = 0; i < n; i++) {\n            System.out.print(\"* \");\n        }\n        System.out.println();\n    }\n}\npublic static void main(String[] args) {\n    drawStars(3);\n}\n```",
+    "options": [
+      "`* * * * * * * (7 stars)`",
+      "`* * * * * (5 stars)`",
+      "`* * * (3 stars)`",
+      "`* * * * * * (6 stars)`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Given the array `3 4 1 5`, what would the array look like after one iteration of Selection Sort?",
+    "options": [
+      "`3 4 1 5`",
+      "`1 4 3 5`",
+      "`1 3 4 5`",
+      "`3 1 4 3`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following code:\n\n```java\nLinkedHashMap<String, Integer> map = new LinkedHashMap<>();\nmap.put(\"ICS\", 1);\nmap.put(\"COE\", 2);\nSystem.out.println(map);\n```",
+    "options": [
+      "`{ICS=1, COE=2}`",
+      "`{COE=2, ICS=1}`",
+      "`{1=ICS, 2=COE}`",
+      "`{2=COE, 1=ICS}`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following code:\n\n```java\nTreeMap<String, Integer> map = new TreeMap<>();\nmap.put(\"ICS\", 1);\nmap.put(\"COE\", 2);\nSystem.out.println(map);\n```",
+    "options": [
+      "`{ICS=1, COE=2}`",
+      "`{COE=2, ICS=1}`",
+      "`{1=ICS, 2=COE}`",
+      "`{2=COE, 1=ICS}`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following code:\n\n```java\nTreeMap<String, Integer> map = new TreeMap<>((a, b) -> b.compareTo(a));\nmap.put(\"ICS\", 1);\nmap.put(\"COE\", 2);\nSystem.out.println(map);\n```",
+    "options": [
+      "`{ICS=1, COE=2}`",
+      "`{COE=2, ICS=1}`",
+      "`{1=ICS, 2=COE}`",
+      "`{2=COE, 1=ICS}`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which option represents the printed map entries? Ignore their order:\n\n```java\nHashMap<String, Integer> map = new HashMap<>();\nmap.put(\"ICS\", 1);\nmap.put(\"COE\", 2);\nmap.put(\"COE\", 3);\nSystem.out.println(map);\n```",
+    "options": [
+      "`{ICS=1, COE=2}`",
+      "`{ICS=1, COE=3}`",
+      "`{ICS=1, COE=2, COE=3}`",
+      "`{ICS=1, COE=[2, 3]}`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following code:\n\n```java\nInteger[] arr= {3, 4, 1, 5};\nArrays.sort(arr, (a, b) -> b - a);\nSystem.out.println(Arrays.toString(arr));\n```",
+    "options": [
+      "`[3, 4, 1, 5]`",
+      "`[1, 3, 4, 5]`",
+      "`[5, 4, 3, 1]`",
+      "None of the above"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following code:\n\n```java\nInteger[] arr= {3, 4, 1, 5};\nArrays.sort(arr);\nSystem.out.println(Arrays.toString(arr));\n```",
+    "options": [
+      "`[3, 4, 1, 5]`",
+      "`[1, 3, 4, 5]`",
+      "`[5, 4, 3, 1]`",
+      "None of the above"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Given a map that has {ICS=1, COE=2}, what will map.get(\"SWE\") return?",
+    "options": [
+      "null",
+      "Error",
+      "`-1`",
+      "None of the above"
+    ],
+    "correct_index": 0
+  }
+]

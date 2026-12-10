@@ -1,0 +1,14 @@
+[
+  {
+    "question_text": "**Question 3**\n\nWrite a recursive method to compute $C(n,k)$, where $C(n,k)=1$ if $k=0$ or $k=n$, and $C(n,k)=C(n-1,k-1)+C(n-1,k)$ otherwise. Assume integers $0\\le k\\le n$.",
+    "solution": "```java\npublic int binomialC(int n, int k) {\n    if (k == 0 || k == n) return 1;\n    return binomialC(n - 1, k - 1) + binomialC(n - 1, k);\n}\n```"
+  },
+  {
+    "question_text": "**Question 6a**\n\nWrite `void reverse(Stack s)` to reverse the order of the elements of stack s.",
+    "solution": "```java\nvoid reverse(Stack s) {\n    Queue temp = new Queue();\n    while (!s.isEmpty()) temp.enqueue(s.pop());\n    while (!temp.isEmpty()) s.push(temp.dequeue());\n}\n```"
+  },
+  {
+    "question_text": "**Question 7**\n\nWrite a method that duplicates every node of a nonempty doubly linked list of integers. For example, `<5,7,3>` becomes `<5,5,7,7,3,3>`. Preserve both next and prev links and update tail. Assume the method is inside DLL and `new DLLNode(value,next,prev)` constructs a node.",
+    "solution": "```java\nvoid duplicate(DLL<Integer> list) {\n    DLLNode<Integer> current = list.head;\n    while (current != null) {\n        DLLNode<Integer> oldNext = current.next;\n        DLLNode<Integer> copy = new DLLNode<>(current.info, oldNext, current);\n        current.next = copy;\n        if (oldNext != null) oldNext.prev = copy;\n        else list.tail = copy;\n        current = oldNext;\n    }\n}\n```"
+  }
+]

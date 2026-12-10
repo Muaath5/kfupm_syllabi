@@ -1,0 +1,14 @@
+[
+  {
+    "question_text": "**Question 1**\n\nImplement `onlyOdd()` as a member of an integer singly linked list, leaving only odd values. For example, `<24,7,14,-1,6,11,2>` becomes `<7,-1,11>`. Maintain both head and tail.",
+    "solution": "```java\npublic void onlyOdd() {\n    while (head != null && head.info % 2 == 0) head = head.next;\n    if (head == null) {\n        tail = null;\n        return;\n    }\n    SLLNode<Integer> current = head;\n    while (current.next != null) {\n        if (current.next.info % 2 == 0)\n            current.next = current.next.next;\n        else\n            current = current.next;\n    }\n    tail = current;\n}\n```\n\nAfter deleting a successor, current stays in place so consecutive even nodes are also removed."
+  },
+  {
+    "question_text": "**Question 2**\n\nDevelop a recursive algorithm that returns the number of data nodes in a singly linked list with a dummy node. Do not count the dummy node. Use the supplied solution convention: tail is a terminal dummy node, and head points to the first data node, or to tail when empty.",
+    "solution": "```java\npublic int getSize(SLL<Integer> list) {\n    return getSize(list.head, list.tail);\n}\nprivate int getSize(SLL<Integer>.SLLNode<Integer> current, SLL<Integer>.SLLNode<Integer> dummyTail) {\n    if (current == dummyTail) return 0;\n    return 1 + getSize(current.next, dummyTail);\n}\n```"
+  },
+  {
+    "question_text": "**Question 6**\n\nExchange the contents of stack St and queue Qu so that both receive the other's elements in reverse order. Their lengths may differ. Use no additional stack, queue, array, or other data structure. For example, St bottom-to-top `<1,2,3,4>` and Qu front-to-rear `<10,20,30>` become St `<30,20,10>` and Qu `<4,3,2,1>`. Scalar variables are allowed.",
+    "solution": "```java\nvoid exchange(Stack<Integer> St, Queue<Integer> Qu) {\n    int originalQueueSize = 0;\n    while (!Qu.isEmpty()) {\n        St.push(Qu.dequeue());\n        originalQueueSize++;\n    }\n    while (!St.isEmpty()) Qu.enqueue(St.pop());\n    while (originalQueueSize > 0) {\n        St.push(Qu.dequeue());\n        originalQueueSize--;\n    }\n}\n```\n\nThe first loop appends the original queue to the stack. The second reverses the combined sequence into the queue. The last moves precisely the original queue's elements into the stack, leaving the reversed original stack in the queue."
+  }
+]

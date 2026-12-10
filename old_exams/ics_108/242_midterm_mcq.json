@@ -1,0 +1,218 @@
+[
+  {
+    "question_text": "Which XXX defines a public no-argument constructor that initializes the instance field mySalary to 10000?\n\n```java\npublic class Employee {\n   private double mySalary;\n   XXX\n}\n```",
+    "options": [
+      "```java\npublic Employee(double salary) {\n   mySalary = salary;\n}\n```",
+      "```java\npublic Employee( ) {\n   mySalary = 10000;\n}\n```",
+      "```java\npublic Employee( ) {\n   double mySalary = 10000;\n}\n```",
+      "```java\nprivate Employee( ) {\n   mySalary = 10000;\n}\n```"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which accesses the number of elements in groceryList?\n\n```java\nArrayList<String> groceryList = new ArrayList<>();\n```",
+    "options": [
+      "groceryList.size",
+      "groceryList.length",
+      "`groceryList.length( )`",
+      "`groceryList.size( )`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which XXX adds a student to the ArrayList?\n\n```java\npublic class Roster {\n   private ArrayList<Student> studentList;\n   public void addStudent(Student s){\n      XXX;\n   }\n}\n```",
+    "options": [
+      "`studentList = s;`",
+      "`addStudent(s)`",
+      "`add(s);`",
+      "`studentList.add(s);`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which calls increment() from outside class Inventory?\n\n```java\npublic class Inventory{\n   private void increment(){...};\n}\n```",
+    "options": [
+      "`increment();`",
+      "```java\nInventory widgets = new Inventory();\n   widgets.increment();\n```",
+      "The method cannot be called from outside the class",
+      "`Inventory.increment();`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Given that integer array x has elements 4, 7, 3, 0, 8, what are the elements in the array x after the loop?\n\n```java\nint i;\nfor (i = 0; i < 4; ++i) {\n   x[i + 1] = x[i];\n}\n```",
+    "options": [
+      "`4, 4, 4, 4, 4`",
+      "`4, 4, 7, 3, 0`",
+      "`7, 3, 0, 8, 8`",
+      "Error: Invalid access"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "This question is crossed out and has no marked answer in the supplied PDF. The archived answer was independently derived. Each assignment copies the already-updated value 4 to the next element, producing 4, 4, 4, 4, 4."
+    ]
+  },
+  {
+    "question_text": "Which statement declares a two-dimensional integer array called myArray with 3 rows and 4 columns?",
+    "options": [
+      "`int myArray[3, 4];`",
+      "`int[] myArray = new int[7];`",
+      "`int[][] myArray = new int[3][4];`",
+      "`int[] myArray = new int[4][3];`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "This question is crossed out and has no marked answer in the supplied PDF. The archived answer was independently derived. new int[3][4] creates a two-dimensional int array with 3 rows and 4 columns."
+    ]
+  },
+  {
+    "question_text": "Which is true about arrays and methods?",
+    "options": [
+      "Arrays cannot be passed to methods",
+      "Passing an array to a method creates a copy of the array within the method",
+      "A copy of the array reference is passed by value to the method.",
+      "A programmer must make a copy of an array before passing the array to a method"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Java passes all arguments by value. For an array, the value copied is its reference; the method can modify elements of the same array.",
+      "This question is crossed out and has no marked answer in the supplied PDF. The archived answer was independently derived. Java passes a copy of the array reference by value."
+    ]
+  },
+  {
+    "question_text": "What is the output when calling printName(\"Juan\", 429, 19)?\n\n```java\npublic static void printName(String name, int id) {\n   System.out.print(name + \" ID: \" + id);\n}\npublic static void printName(int id) {\n   System.out.print(\"Name\" + \" ID: \" + id);\n}\npublic static void printName(String name, int id, int age) {\n   System.out.print(name + \" ID: \" + id + \" age: \" + age);\n}\n```",
+    "options": [
+      "Juan ID: 429 age: 19",
+      "Juan ID: 429",
+      "There is no output",
+      "Name ID: 19 age: 429"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "This question is crossed out and has no marked answer in the supplied PDF. The archived answer was independently derived. The three arguments match printName(String, int, int), producing Juan ID: 429 age: 19."
+    ]
+  },
+  {
+    "question_text": "Which members of base class Players are accessible by SoccerPlayers?\n\n```java\npublic class Players {\n      public void setName(String newName) { … }\n      protected void setAge(int newAge) { … }\n      private void printDetails() { … }\n      private String playerName;\n      private int playerAge;\n}\npublic class SoccerPlayers extends Players {\n      public void setDetails(String newName) { … }\n      public String getLeague() { … }\n      private String teamName;\n}\n```",
+    "options": [
+      "playerName and playerAge",
+      "setName and setAge",
+      "setName, setAge, and setDetails",
+      "setName, setAge, printDetails, playerName, and playerAge"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which statement in main() generates an error?\n\n```java\npublic class Players {\n      public void setName(String newName) { … }\n      public void setAge(int newAge) { … }\n}\npublic class SoccerPlayers extends Players {\n      public void setDetails(String newName) { … }\n      public String getLeague() { … }\n}\npublic static void main(String args[]) {\n   String leagueName;\n   Players newPlayers = new Players();\n   SoccerPlayers playerObject = new SoccerPlayers();\n   playerObject.setName(\"Jessica Smith\");\n   playerObject.setAge(21);\n   leagueName = newPlayers.getLeague();\n}\n```",
+    "options": [
+      "`Players newPlayers = new Players();`",
+      "`playerObject.setName(\"Jessica Smith\");`",
+      "`leagueName = newPlayers.getLeague();`",
+      "`SoccerPlayers playerObject = new SoccerPlayers();`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "If class Animal can only be accessed by classes defined in the same package as Animal, which is the appropriate class definition?",
+    "options": [
+      "`public class Animal`",
+      "`class Animal`",
+      "`private class Animal`",
+      "`protected class Animal`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Autoboxing is ___.",
+    "options": [
+      "the automatic conversion of wrapper class objects to the corresponding primitive types",
+      "the use of a static method to convert a Double to an Integer",
+      "the automatic conversion of primitive types to the corresponding wrapper classes",
+      "the use of a static method to convert a String to an integer"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which lines cause a compile error?\n\n```java\npublic class Vehicle {\n   protected String name;\n   private int ID;\n   public void setID(int pID) { /* implementation omitted */ }\n}\npublic class Car extends Vehicle {\n   private int miles;\n   public Car() {\nmiles = 145; // line 1\nsetID(99); // line 2\nID = 47; // line 3\nname = \"Honda\"; // line 4\n   }\n}\n```",
+    "options": [
+      "lines 1 and 3",
+      "there are no errors",
+      "lines 3 and 4",
+      "line 3 only"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which option has the format of the output? The hexadecimal identity hash may vary.\n\n```java\npublic class Vehicle {\n   protected String vehicleName;\n   public void setName(String name) {\n      vehicleName = name;\n   }\n}\npublic class Boat extends Vehicle {\n   private int numEngines;\n}\nBoat fastBoat = new Boat();\nfastBoat.setName(\"Firebird\");\nSystem.out.println(fastBoat);\n```",
+    "options": [
+      "Firebird",
+      "Boat@f35a442b",
+      "Firebird 0",
+      "Syntax error"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which type of relationship is depicted between PhD and Student?\n\n```java\npublic class Student {\n}\npublic class PhD extends Student {\n}\n```",
+    "options": [
+      "Has-a",
+      "Is-a",
+      "Kind-of",
+      "There is no relationship between the two classes"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "mustang is an object of type Car. Which statement invokes the instance method drive()?",
+    "options": [
+      "`Car.drive(150);`",
+      "`drive(135);`",
+      "`mustang->drive(115);`",
+      "`mustang.drive(145);`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Given the following Student class, which XXX is the correct syntax for overriding the compareTo() method to compare the details of two students?\n\n```java\npublic class Student implements Comparable<Student> {\n   private String name;\n   private Integer grade;\n   Student(String name, Integer grade) {\n      this.name = name;\n      this.grade = grade;\n   }\n   @Override\n   public int compareTo(Student tempStud) {\n      int comparisonVal;\n      XXX\n      return comparisonVal;\n   }\n}\n```",
+    "options": [
+      "```java\ncomparisonVal = (this.grade == tempStud.grade);\nif (comparisonVal == 0) {\n    comparisonVal = (this.name == tempStud.name);\n}\n```",
+      "```java\ncomparisonVal = grade.compareTo(name);\nif (comparisonVal == 0) {\n    comparisonVal = name.compareTo(grade);\n}\n```",
+      "```java\ncomparisonVal = grade.compareTo(tempStud.grade);\nif (comparisonVal == 0) {\n    comparisonVal = name.compareTo(tempStud.name);\n}\n```",
+      "```java\ncomparisonVal = tempStud.grade.compareTo(tempStud.grade);\nif (comparisonVal == 0) {\n    comparisonVal = tempStud.name.compareTo(tempStud.name);\n}\n```"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Insert XXX to output the student's ID using its public getter.\n\n```java\npublic class Student {\n   private double myGPA;\n   private int myID;\n   // Other members omitted\n   public int getID( ) {\n      return myID;\n   }\n   public static void main(String[] args) {\n      Student s = new Student();\n      XXX\n   }\n}\n```",
+    "options": [
+      "`System.out.println(\"Student ID: \" + getID( ));`",
+      "`System.out.println(\"Student ID: \" + s.myID);`",
+      "`System.out.println(\"Student ID: \" + s.getID( ));`",
+      "`System.out.println(\"Student ID: \" + Student.getID( ));`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is stored in score1, score2, and grade?\n\n```java\nInteger score1 = 72;\nint score2 = 85;\nCharacter grade = 'C';\n```",
+    "options": [
+      "72, 85, C",
+      "obj reference, obj reference, C",
+      "obj reference, 85, obj reference",
+      "obj reference, obj reference, obj reference"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "While performing main(), what is the value of tripleValue at XXX?\n\n```java\npublic static int tripleTheValue(int val) {\n   int tripleValue;\n   tripleValue = val * 3;\n   return tripleValue;\n}\npublic static void main(String args[]) {\n   int result;\n   result = tripleTheValue(4);\n   XXX\n}\n```",
+    "options": [
+      "not defined",
+      "`4`",
+      "`3`",
+      "`12`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "This question is crossed out and has no marked answer in the supplied PDF. The archived answer was independently derived. tripleValue is local to tripleTheValue and is not in scope inside main."
+    ]
+  }
+]

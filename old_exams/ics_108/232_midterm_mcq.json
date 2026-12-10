@@ -1,0 +1,152 @@
+[
+  {
+    "question_text": "The following program generates an error. Why?\n\n```java\npublic static void printSum(int num1, int num2) {\n   System.out.print(num1 + num2);\n}\npublic static void main(String args[]) {\n   int y = printSum(4, 5);\n}\n```",
+    "options": [
+      "`printSum() is missing a \"return;\" statement.`",
+      "The values 4 and 5 cannot be passed directly to printSum()",
+      "No error",
+      "`printSum() has void return type, so cannot be assigned to a variable`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which assigns the array's last element with 99?\n\n```java\nint[] x = new int[3];\n```",
+    "options": [
+      "`x[0] = 99;`",
+      "`x[2] = 99;`",
+      "`x[3] = 99;`",
+      "`x[4] = 99;`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\npublic class Test {\n    public static void main(String[] args) {\n        int[] a = {1,2};\n        modify(a, a[1]);\n        System.out.print(a[0] + \" \" + a[1]);\n  }\n    public static void modify(int[] x, int y) {\n        y = x[0];\n        x[0] = x[1];\n    }\n}\n```",
+    "options": [
+      "`1 2`",
+      "`2 2`",
+      "`1 1`",
+      "`2 1`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Given the following classes:\n\n```java\nclass A {\n    public void method1() { System.out.println(\"A:m1\"); }\n    public void method2() { System.out.println(\"A:m2\"); }\n}\nclass B extends A {\n    public void method2() { System.out.println(\"B:m2\"); }\n}\nclass C extends B{\n    public void method1() { System.out.println(\"C:m1\"); }\n}\nclass Test {\n    public static void main(String[] args) {\n        A temp1 = new C();      // LINE 1\n        B temp2 = new C();   // LINE 2\n        C temp3 = new C();   // LINE 3\n        temp2.method1();   // LINE 4\n        temp3.method2();        // LINE 5\n    }\n}\n```\n\nWhich of the following statements is TRUE:",
+    "options": [
+      "LINE 1 will cause an error.",
+      "LINE 4 will cause an error.",
+      "LINE 5 will cause an error.",
+      "The program will run without errors."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Assume you have the following classes: Student, Undergraduate, and Graduate, both Undergraduate and Graduate extends Student; Which of the following statements generate an error? (assume ArrayList is imported, and all classes has a no-args constructor)",
+    "options": [
+      "`ArrayList<Student> arr = new ArrayList<>();arr.add(new Undergraduate());`",
+      "`ArrayList<Student> arr = new ArrayList<>();arr.add(new Graduate());`",
+      "`ArrayList<Graduate> arr = new ArrayList<>();arr.add(new Undergraduate());`",
+      "All statements generate an error."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which statement declares a two-dimensional integer array called myArray with 3 rows and 4 columns?",
+    "options": [
+      "`int myArray[3, 4];`",
+      "`int[] myArray = new int[12];`",
+      "`int[][] myArray = new int[3][4];`",
+      "`int[] myArray = new int[4][3];`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following code samples can be compiled successfully?\n\n**Sample1**\n\n```java\nabstract class AA {\n    public abstract void m();\n}\nclass BB extends AA {\n}\n```\n\n**Sample2**\n\n```java\nabstract class AA {\n    public abstract void m();\n}\nclass BB extends AA {\n    public void m(String i){}\n}\n```\n\n**Sample3**\n\n```java\nabstract class AA {\n    public abstract void m();\n}\nclass BB extends AA {\n    public void m(){}\n}\n```",
+    "options": [
+      "Sample2 and Sample3",
+      "Sample3",
+      "Sample2",
+      "All"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\nclass Employee {\n    public void m1() {\n        System.out.print(\"E.m1 \");\n    }\n    public void m3() {\n        System.out.print(\"E.m3 \");\n        m1();\n    }\n}\nclass PartTime extends Employee {\n    public void m1() {\n        System.out.print(\"P.m1 \");\n    }\n}\nclass Test {\n    public static void main(String[] args) {\n        PartTime temp = new PartTime();\n        temp.m3();\n    }\n}\n```",
+    "options": [
+      "E.m3 P.m1",
+      "E.m3 E.m1",
+      "E.m3",
+      "compile-time error."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Assume all classes are in the same package; what is the output of the following code:\n\n```java\n class Main {\n     public static void main(String args[]) {\n         B obj = new B();\n         obj.i=1;\n         obj.j=2;\n         obj.display();\n     }\n}\n class A {\n     protected int i;\n }\n class B extends A {\n     int j;\n     public void display() {\n         super.i = j + 1;\n         System.out.println(j + \" \" + i);\n     }\n }\n```",
+    "options": [
+      "error",
+      "`2 3`",
+      "`3 2`",
+      "`2 2`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Assume all classes are in the same package; what is the output of the following code:\n\n```java\nclass A {\n    public void show() {\n       System.out.println(\"A::show() called\");\n    }\n}\nclass B extends A {\n    public void show() {\n       System.out.println(\"B::show() called\");\n    }\n}\nclass Main {\n    public static void main(String[] args) {\n        A c = new B();\n        c.show();\n    }\n}\n```",
+    "options": [
+      "Compile time error",
+      "Runtime error",
+      "A::show() called",
+      "B::show() called"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Assume all classes are in the same package; what is the output of the following code:\n\n```java\nclass K {\n    public void kk() {\n        System.out.println(\"K\");\n    }\n}\npublic class D extends K {\n    public void kk() {\n        System.out.println(\"D\");\n    }\n    public static void main(String[] args) {\n        D obj = new K();\n        obj.kk();\n    }\n}\n```",
+    "options": [
+      "Compile-time error",
+      "Runtime error",
+      "K",
+      "D"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Assume all classes are in the same package; what is the output of the following code:\n\n```java\ninterface A {\n    void myMethod();\n}\nclass B {\n    public void myMethod(){\n        System.out.println(\"My Method1\");\n    }\n}\nclass C extends B implements A {\n    public void myMethod(){\n        System.out.println(\"My Method2\");\n    }\n}\nclass Main {\n    public static void main(String[] args) {\n        A a = new C();\n        a.myMethod();\n    }\n}\n```",
+    "options": [
+      "Compile-time error",
+      "Runtime error",
+      "My Method1",
+      "My Method2"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which statement replaces XXX to call the alternative constructor?\n\n```java\npublic class Student {\n   private double gpa;\n   public Student(double gpa) {\n      this.gpa = gpa;\n   }\n   public Student() {\n      XXX\n   }\n}\n```",
+    "options": [
+      "`this();`",
+      "`Student(0.0);`",
+      "`Student.this(0.0);`",
+      "`this(0.0);`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which element is stored at index 1 after the following sequence?\n\n```java\nArrayList<String> groceryList = new ArrayList<>();\ngroceryList.add(\"Bread\");\ngroceryList.add(\"Apples\");\ngroceryList.add(\"Grape Jelly\");\ngroceryList.add(1,\"Peanut Butter\");\ngroceryList.set(1, \"Frozen Pizza\");\ngroceryList.remove(1);\n```",
+    "options": [
+      "Bread",
+      "Peanut Butter",
+      "Apples",
+      "Frozen Pizza"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Assume all classes are in the same package; what is the output of the following code:\n\n```java\nclass Main {\n    public static void main(String[] args) {\n        Item jar = new Item();\n        Item ball = new Item();\n        System.out.println(Item.count);\n    }\n}\nclass Item{\n   public static int count = 1;\n   public Item(){\n      count++;\n   }\n}\n```",
+    "options": [
+      "`1`",
+      "`2`",
+      "`3`",
+      "Error: syntax error"
+    ],
+    "correct_index": 2
+  }
+]

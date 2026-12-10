@@ -1,0 +1,6 @@
+[
+  {
+    "question_text": "**Question 2**\n\nConsider the code below. Assuming $n$ is a positive power of 2, find the exact number of executions of (a) Statement 1 and (b) Statement 2.\n\n```java\nint sum = 0;\nfor (int i = 1; i <= n; i *= 2)\n    sum++; // Statement 1\nfor (int i = 1; i <= n; i *= 2)\n    for (int k = 1; k <= i; k *= 2)\n        sum++; // Statement 2\n```",
+    "solution": "Let $m=\\log_2 n$.\n\n**(a)** Set $i=2^j$. Then $j=0,\\ldots,m$, so Statement 1 executes\n\n$$\\sum_{j=0}^{m}1=m+1=\\log_2 n+1.$$\n\n**(b)** For $i=2^j$, the inner loop visits $k=1,2,\\ldots,2^j$ in powers of two, giving $j+1$ executions. Thus\n\n$$\\sum_{j=0}^{m}(j+1)=\\frac{(m+1)(m+2)}{2}=\\frac{(\\log_2 n+1)(\\log_2 n+2)}2.$$"
+  }
+]

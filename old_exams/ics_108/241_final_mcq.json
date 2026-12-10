@@ -1,0 +1,202 @@
+[
+  {
+    "question_text": "Assume ArrayList productList contains 10,000 items. Which operation is performed fastest?",
+    "options": [
+      "`productList.remove(0)`",
+      "`productList.remove(999)`",
+      "`productList.add(0, item)`",
+      "`productList.add(item)`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Assume Linked List productList contains 10,000 items. Which operation is performed slowest?",
+    "options": [
+      "`productList.get(5000)`",
+      "`productList.remove(0)`",
+      "`productList.add(0, item)`",
+      "`productList.remove(500)`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which line(s) immediately flush the output buffer?\n\n```java\nSystem.out.print(\"One for the money\"); // line 1\nSystem.out.print(\"Two for the show\\n\"); // line 2\nSystem.out.println(\"Three to get ready\"); // line 3\nSystem.out.print(\"And four to go\"); // line 4\nSystem.out.flush(); // line 5\n```",
+    "options": [
+      "line 5 only",
+      "lines 3 and 5",
+      "lines 2, 3 and 5",
+      "every line"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "A generic class has a special _____ that can be used in place of types in the class.",
+    "options": [
+      "return type",
+      "type inheritance",
+      "method",
+      "type parameter"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the correct syntax to define a generic class with a bounded parameter?",
+    "options": [
+      "`public class MyClass extends <T P> {...}`",
+      "`public class MyClass <T extends P> {...}`",
+      "`public class MyClass extends <T <P>> {...}`",
+      "`public class MyClass <T extends <P>> {...}`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which of the following is a checked exception?",
+    "options": [
+      "FileNotFoundException",
+      "NullPointerException",
+      "ArithmeticException",
+      "All the above"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is output?\n\n```java\npublic class FindSum {\n   public static int sum(int arr[]) {\n      int sum = 0;\n      try {\n         for (int i = 0; i < arr.length; i++)\n            sum +=  arr[i];\n      }\n      catch (Exception e) {\n         System.out.println(\"Exception\");\n      }\n      finally{\n         System.out.println(\"End\");\n      }\n      return sum;\n   }\n   public static void main(String[] args) {\n      int arr[] = {10,20,30};\n      System.out.println(sum(arr));\n   }\n}\n```",
+    "options": [
+      "`60`",
+      "End",
+      "```text\nEnd\n60\n```",
+      "```text\n60\nEnd\n```"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is output?\n\n```java\npublic class FindSum {\n   public static int sum(int arr[]) {\n      int sum = 0;\n      try {\n         for (int i = 0; i <= arr.length; i++)\n            sum +=  arr[i];\n      }\n      catch (Exception e) {\n         System.out.println(\"Exception\");\n      }\n      finally{\n         System.out.println(\"End\");\n      }\n      return sum;\n   }\n   public static void main(String[] args) {\n      int arr[] = {10,20,30};\n      System.out.println(sum(arr));\n   }\n}\n```",
+    "options": [
+      "```text\nException\n60\n```",
+      "```text\nException\nEnd\n```",
+      "```text\nEnd\n60\n```",
+      "```text\nException\nEnd\n60\n```"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Given `LinkedList<Integer>` list with elements [1, 4, 3, 5], what does the list contain after list.remove(4)is executed?",
+    "options": [
+      "Error",
+      "`[1, 3, 5]`",
+      "`[1, 4, 3]`",
+      "`[1, 4, 3, 5]`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Given `HashMap<String, Integer>` map, what is output?\n\n```java\nmap.put(\"A\", 10);\nmap.put(\"A\", 20);\nSystem.out.println(map);\n```",
+    "options": [
+      "`{A=10}`",
+      "`{A=10, 20}`",
+      "`{A=20}`",
+      "`{A=10, A=20}`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Given `TreeSet<Integer>` set, what is output?\n\n```java\nset.add(20);\nset.add(10);\nset.add(20);\nset.add(15);\nSystem.out.println(set);\n```",
+    "options": [
+      "`[20, 10, 15]`",
+      "`[10, 15, 20]`",
+      "`[20, 10, 20, 15]`",
+      "`[10, 15, 20, 20]`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will the method return when called with convert(13)?\n\n```java\npublic static int convert(int num) {\n   if (num == 0)\n      return 0;\n   else\n      return (num % 2 + 10 * convert(num / 2));\n}\n```",
+    "options": [
+      "`1101`",
+      "`1011`",
+      "`101`",
+      "`110`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "If a list has 1024 elements and each comparison takes 2 µs, then what is the longest possible runtime for linear search on this list?",
+    "options": [
+      "1024 µs",
+      "2048 µs",
+      "11 µs",
+      "22 µs"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "If a list has 1024 elements and if each comparison takes 2 µs, then what is the longest possible runtime for binary search on this list?",
+    "options": [
+      "1024 µs",
+      "2048 µs",
+      "11 µs",
+      "22 µs"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which are the correct low and high partitions of the array {10 20 80 40 90 70} assuming the middle element as pivot?",
+    "options": [
+      "`{10 40 20} and {80 90 70}`",
+      "`{10 20 40} and {80 70 90}`",
+      "`{10 20 70 40} and {90 80}`",
+      "`{10 20} and {80 40 90 70}`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "How many recursive levels are required for a list of 256 elements in merge sort?",
+    "options": [
+      "`9`",
+      "`7`",
+      "`8`",
+      "`6`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following recursive method when called with printNumbers(3)?\n\n```java\npublic static void printNumbers(int n){\n      if (n >= 0)\n         printNumbers(n-2);\n      else if(n > -5)\n         printNumbers(n-3);\n      System.out.print(n + \" \");\n}\n```",
+    "options": [
+      "3 1 -1 -4 -7",
+      "-5 -2 0 3",
+      "-7 -4 -1 1 3",
+      "`-1 1 3`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following recursive method when called with f(5)?\n\n```java\npublic static int f(int n){\n   if (n > 0)\n      return ( n + f(n-1) + (n-1) );\n   return(-1);\n}\n```",
+    "options": [
+      "`25`",
+      "`20`",
+      "`-1`",
+      "`24`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Consider an array of integers: int numbers [] = {64, 25, 12, 22, 11}; Which of the following represents the state of the array after two complete passes of the Selection Sort algorithm?",
+    "options": [
+      "`{11, 25, 12, 22, 64}`",
+      "`{11, 12, 25, 22, 64}`",
+      "`{11, 12, 22, 25, 64}`",
+      "None of the above"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Consider an array of integers: int numbers [] = {64, 25, 12, 22, 11}; Which of the following represents the state of the array after three complete passes of the Insertion Sort algorithm?",
+    "options": [
+      "`{11, 12, 22, 25, 64}`",
+      "`{25, 64, 12, 22, 11}`",
+      "`{12, 22, 25, 64, 11}`",
+      "None of the above"
+    ],
+    "correct_index": 2
+  }
+]

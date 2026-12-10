@@ -1,0 +1,277 @@
+[
+  {
+    "question_text": "Consider an implementation of Singly Linked List with two references head and tail, how many references you must change to delete a node from the end of a singly linked list?",
+    "options": [
+      "`0`",
+      "`1`",
+      "`2`",
+      "`3`",
+      "`4`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Consider an implementation of Singly Linked List where there is no tail reference, just a head reference. The concatenation of two lists can be performed in",
+    "options": [
+      "$\\Theta(1)$",
+      "$\\Theta(\\log  n)$",
+      "$\\Theta(n)$",
+      "$\\Theta(n \\log  n)$",
+      "$\\Theta(2^n)$"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "A circular singly linked list has one reference pointing to the last node. Consider an alternative implementation where two references first and last are pointing to the first node and the last node respectively. Which of the following statements is true?",
+    "options": [
+      "Deleting the last element and deleting the first element both cost $O(1)$.",
+      "Deleting the last element and deleting the first element both cost $O(n)$.",
+      "Deleting the last element and deleting the first element cost $O(n)$ and $O(1)$ respectively.",
+      "Deleting the last element and deleting the first element cost $O(1)$ and $O(n)$ respectively.",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following cannot be implemented efficiently using linked list?",
+    "options": [
+      "Stack.",
+      "Queue.",
+      "Priority Queue.",
+      "Linear search.",
+      "Binary search."
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Consider the Doubly Linked list below. What is the output of the following code:\n\n![Diagram](assets/232_midterm_mcq/q05_list.png)\n\n```java\ntmp = head;\nhead = tail;\ntail = tmp;\ntmp = head;\nwhile (tmp != null) {\n    System.out.print(tmp.info + \" \");\n    tmp = tmp.next;\n}\n```",
+    "options": [
+      "`1 2 3 4 5`",
+      "`5 4 3 2 1`",
+      "`1`",
+      "`5`",
+      "`5 1 2 3 4`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Why one might choose to use a singly linked list instead of a doubly linked list?",
+    "options": [
+      "Insert is not efficient for a doubly linked list.",
+      "Delete is not efficient for a doubly linked list.",
+      "A doubly linked list has a fixed size.",
+      "Memory usage is a big concern.",
+      "Remove takes constant time for a singly linked list."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following method if it is called with fun1(5,2).\n\n```java\nint fun1(int x, int y) {\n    if (x == 0) return y;\n    return fun1(x - 1, x + y);\n}\n```",
+    "options": [
+      "`15`",
+      "`16`",
+      "`17`",
+      "`18`",
+      "`19`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "How many times the print statement will be executed if the method is called with recurse(6)\n\n```java\nvoid recurse(int n) {\n    if (--n > 0) {\n        System.out.println(n);\n        recurse(n);\n    }\n}\n```",
+    "options": [
+      "`3`",
+      "`4`",
+      "`6`",
+      "`5`",
+      "Infinite number of times"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "When a method call is executed, which information is not saved in the activation record?",
+    "options": [
+      "Local variables.",
+      "Location where the method should return when done.",
+      "Formal parameters.",
+      "Current depth of recursion.",
+      "All the given answers are correct."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which of the following statements is true?",
+    "options": [
+      "Recursion is always better than iteration.",
+      "Recursion uses more memory compared to iteration.",
+      "Recursion uses less memory compared to iteration.",
+      "Iteration is always simpler than recursion.",
+      "Both (b) and (d) are correct."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which of the following about countChar method is true?\n\n```java\npublic static int countChar(String s, char ch, int count) {\n    if (s.length() == 0) return count;\n    if (s.charAt(0) == ch)\n        return countChar(s.substring(1), ch, count + 1);\n    return countChar(s.substring(1), ch, count);\n}\n```",
+    "options": [
+      "It is non-tail-recursive.",
+      "It is tail-recursive.",
+      "It is excessive-recursive.",
+      "Both (a) and (c) are correct.",
+      "Both (b) and (c) are correct."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Given an initially empty circular array-based queue Q capable of holding 7 elements, using the course convention front = rear = -1 when empty (front is the first occupied cell and rear is the last occupied cell). What are the values of front and rear after the following code is executed:\n\n```java\nfor (int k = 1; k <= 7; k++) Q.enqueue(k);\nfor (int k = 1; k <= 4; k++) {\n    Q.enqueue(Q.dequeue());\n    Q.dequeue();\n}\n```",
+    "options": [
+      "front = 0 and rear = 7",
+      "front = 2 and rear = 0",
+      "front = 4 and rear = 1",
+      "front = 1 and rear = 3",
+      "front = 6 and rear = 2"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Ahmed opted for a circular linked list with one reference P to represent queue making P pointing to the front of the queue. Ali suggests an alternative design, proposing P should point to the rear of the queue instead. Which approach, Ahmed’s or Ali’s, is considered better?",
+    "options": [
+      "Ahmed’s approach is better.",
+      "Ali’s approach is better.",
+      "Both are the same.",
+      "Both are no good. Instead, P should point to the middle node of the linked list.",
+      "Circular linked list cannot be used to represent queue."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "After running the code below, how many elements in the stack can also be found in the queue?\n\n```java\nint[] array = {1, 2, 3, 4, 5};\nStack<Integer> s = new Stack<>();\nfor (int i : array) {\n    s.push(i);\n    if (i % 2 == 0) s.pop();\n}\nQueue<Integer> q = new Queue<>();\nfor (int i : array) {\n    q.enqueue(i);\n    if (i % 2 == 0) q.dequeue();\n}\n```",
+    "options": [
+      "`0`",
+      "`1`",
+      "`2`",
+      "`3`",
+      "`4`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "The best case time complexity of removing the middle element of a sorted array is",
+    "options": [
+      "$\\Theta(1)$",
+      "$\\Theta(\\log  n)$",
+      "$\\Theta(\\sqrt n)$",
+      "$\\Theta(n)$",
+      "$\\Theta(n \\log  n)$"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Let $T(n)=n^2-2n+1$ and $S(n)=n\\log n+1000n+1$. Which statement is true?",
+    "options": [
+      "$T(n)\\in O(S(n))\\text{ and }S(n)\\in\\Omega(T(n))$",
+      "$T(n)\\in\\Theta(S(n))$",
+      "$S(n)\\in\\Theta(T(n))$",
+      "$T(n)\\in\\Omega(S(n))\\text{ and }S(n)\\in O(T(n))$",
+      "None of the given statements is correct."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "If positive constants $c\\in\\mathbb R$ and $N\\in\\mathbb N$ exist such that $f(n)\\ge cT(n)$ for every $n\\ge N$, we say that:",
+    "options": [
+      "$f(n)\\in\\Omega(T(n))$",
+      "$f(n)\\in O(T(n))$",
+      "$f(n)\\in\\Theta(T(n))$",
+      "$f(n)\\text{ is asymptotically equal to }T(n)$",
+      "None of the given statements is correct."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "The average case time complexity of a given algorithm is defined as",
+    "options": [
+      "the sum of the best case and the worst case, divided by 2.",
+      "the sum of the probability of occurrence of the best case multiplied by its cost, and the probability of occurrence of the worst case multiplied by its cost.",
+      "the sum of the probability of occurrence of each input multiplied by its cost.",
+      "the sum of all basic operations executed by the algorithm divided by the input size.",
+      "more than one given answers is correct."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Consider the following method (fun1): Method fun1 will run in\n\n```java\nint fun1(int n) {\n    int count = 0;\n    for (int i = n; i > 0; i /= 2)\n        for (int j = 0; j < i; j++) count += 1;\n    return count;\n}\n```",
+    "options": [
+      "$\\Theta(1)$ time.",
+      "$\\Theta(\\log  n)$ time.",
+      "$\\Theta(n)$ time.",
+      "$\\Theta(n \\log  n)$ time.",
+      "$\\Theta(n^2)$ time."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "The space complexity of the method fun2 is in\n\n```java\nvoid fun2(int[] A, int[] B, int m, int n) {\n    int[] count = new int[m];\n    for (int i = 0; i < m; i++) {\n        for (int j = 0; j < n; j++)\n            count[i] = A[i] + B[j];\n        System.out.println(count[i]);\n    }\n}\n```",
+    "options": [
+      "$\\Theta(1)$",
+      "$\\Theta(m)$",
+      "$\\Theta(m+n)$",
+      "$\\Theta(\\max(m,n))$",
+      "$\\Theta(mn)$"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "The asymptotic time complexity of an algorithm can be measured by counting",
+    "options": [
+      "the number of statements in the algorithm.",
+      "the number of variables in the algorithm.",
+      "microseconds.",
+      "the number of kilobytes of the algorithm.",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Suppose an initially empty stack S has performed a total of 25 push operations, 12 peek operations, and 10 pop operations, 3 of which generated StackEmptyExceptions to indicate an empty stack, which were caught and ignored. The current size of the stack is",
+    "options": [
+      "`3`",
+      "`6`",
+      "`27`",
+      "`30`",
+      "`18`"
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "If the number of additions carried out by method Weird when given a nonnegative integer n is T(n). Then, T(n) can be represented as:\n\n```java\nint Weird(int n) {\n    if (n == 0) return 1;\n    int val1 = Weird(n / 4);\n    int val2 = Weird(n / 2);\n    int val3 = Weird(3 * n / 4);\n    return val1 + 2 * val2 + val3;\n}\n```",
+    "options": [
+      "$T(0)=0;\\quad T(n)=\\frac32T(n/4)+2\\ (n>0)$",
+      "$T(0)=0;\\quad T(n)=\\frac32T(n/2)+2\\ (n>0)$",
+      "$T(0)=0;\\quad T(n)=T(n/4)+T(n/2)+T(3n/4)+2\\ (n>0)$",
+      "$T(0)=0;\\quad T(n)=2T(n/4)+T(n/2)+2\\ (n>0)$",
+      "$T(0)=0;\\quad T(n)=T(n/4)+2T(n/2)+T(3n/4)+2\\ (n>0)$"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "If the number of additions carried out by the recursive method sumRec when given an input array A of size n > 0 is S(n). Then, S(n) can be represented as:\n\n```java\nint sumRec(int[] A, int n) {\n    if (n == 1) return A[n - 1];\n    return sumRec(A, n - 1) + A[n - 1];\n}\n```",
+    "options": [
+      "$S(1)=0;\\quad S(n)=S(n-1)+1\\ (n>1)$",
+      "$S(1)=0;\\quad S(n)=S(n-1)+n\\ (n>1)$",
+      "$S(1)=0;\\quad S(n)=S(n-1)+S(n)\\ (n>1)$",
+      "$S(1)=0;\\quad S(n)=S(n-1)\\ (n>1)$",
+      "$S(1)=1;\\quad S(n)=S(n-1)+1\\ (n>1)$"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "The value of the postfix expression, 7 3 6 + - 6 8 4 / * *, is equal to",
+    "options": [
+      "`-24`",
+      "`6`",
+      "`24`",
+      "`-6`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 0
+  }
+]

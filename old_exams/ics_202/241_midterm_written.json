@@ -1,0 +1,18 @@
+[
+  {
+    "question_text": "**Question 3**\n\nUsing iteration, solve $T(n)=T(n-1)+2n$ for $n>0$, with $T(0)=0$. Show your work.",
+    "solution": "After $k$ expansions,\n\n$$T(n)=T(n-k)+2\\sum_{i=0}^{k-1}(n-i).$$\n\nSet $k=n$:\n\n$$T(n)=2\\sum_{j=1}^{n}j=n(n+1)=n^2+n\\in\\Theta(n^2).$$"
+  },
+  {
+    "question_text": "**Question 4**\n\nDelete node 10 from the following BST by merging and show the resulting BST.\n\n![Diagram](assets/241_midterm_written/q04_original.png)",
+    "solution": "Choose the left subtree as the replacement. Its rightmost node is 9; attach the original right subtree (root 15) as the right child of 9, and replace root 10 with root 5. All other links remain unchanged.\n\n![Diagram](assets/241_midterm_written/q04_merged.png)\n\nThe symmetric merge, attaching the left subtree below the minimum node of the right subtree and making 15 the root, is also valid."
+  },
+  {
+    "question_text": "**Question 5**\n\nInsert the keys `5,10,4,2,16,7,1,20,15,3`, in that order, into an empty BST. Show all steps.",
+    "solution": "| Insert | New node position |\n| --- | --- |\n| 5 | Root |\n| 10 | Right child of 5 |\n| 4 | Left child of 5 |\n| 2 | Left child of 4 |\n| 16 | Right child of 10 |\n| 7 | Left child of 10 |\n| 1 | Left child of 2 |\n| 20 | Right child of 16 |\n| 15 | Left child of 16 |\n| 3 | Right child of 2 |\n\nFinal BST:\n\n![Diagram](assets/241_midterm_written/q05_bst.png)"
+  },
+  {
+    "question_text": "**Question 7**\n\nProve that $n\\log n\\in O(n^{1.1})$.",
+    "solution": "Using natural logarithms (changing the logarithm base only multiplies by a constant),\n\n$$\\lim_{n\\to\\infty}\\frac{n\\ln n}{n^{1.1}}=\\lim_{n\\to\\infty}\\frac{\\ln n}{n^{0.1}}=\\lim_{n\\to\\infty}\\frac{1/n}{0.1n^{-0.9}}=\\lim_{n\\to\\infty}\\frac{10}{n^{0.1}}=0.$$\n\nThus $n\\log n\\in o(n^{1.1})$, which implies $n\\log n\\in O(n^{1.1})$."
+  }
+]

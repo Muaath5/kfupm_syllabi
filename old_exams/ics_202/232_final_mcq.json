@@ -1,0 +1,276 @@
+[
+  {
+    "question_text": "What is the space complexity of the adjacency matrix representation of a graph with $n$ vertices and $m$ edges? Express the answer solely in $n$.",
+    "options": [
+      "$\\Theta(nm)$",
+      "$\\Theta(n^2)$",
+      "$\\Theta(n+m)$",
+      "$\\Theta(n^2+m)$",
+      "$\\Theta(m^2)$"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "The load factor of this hash table is\n\n![Diagram](assets/232_final_mcq/hash_table.png)",
+    "options": [
+      "$1$",
+      "$\\frac23$",
+      "$\\frac47$",
+      "$\\frac76$",
+      "$\\frac12$"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Based on the current keys in the hash table, the key 41 would have been inserted into the linked list of index\n\n![Diagram](assets/232_final_mcq/hash_table.png)",
+    "options": [
+      "`2`",
+      "`3`",
+      "`4`",
+      "`5`",
+      "`6`"
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "In B-trees, deleting a key from a non-root leaf node that has the minimum number of keys, always results in",
+    "options": [
+      "Exactly one leaf merge or exactly one borrow, with no possibility of changes higher in the tree.",
+      "Merging with an adjacent sibling only.",
+      "Borrowing a key from adjacent sibling only.",
+      "Merging with an adjacent sibling and borrowing a key from adjacent sibling.",
+      "Merging with an adjacent sibling and/or borrowing a key from an adjacent sibling."
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "In a complete binary tree of height 3, the number of nodes is",
+    "options": [
+      "between 8 and 15, inclusive",
+      "exactly 8",
+      "exactly 15",
+      "exactly 7",
+      "between 4 and 7, inclusive"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following is an AVL tree:",
+    "options": [
+      "A complete Binary Search Tree",
+      "(c) and (a)",
+      "A perfect Binary Search Tree",
+      "(e) and (a)",
+      "A full Binary Search Tree"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Consider this open-addressing hash table. `O` means occupied, `D` deleted, and `E` empty. Which action is most appropriate to improve searching efficiency?\n\n| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Status | O | O | D | D | E | D | E | D | O | D | D | E | D | D | O | D | D |",
+    "options": [
+      "Rehashing the keys without changing the hash table size.",
+      "Rehashing the keys after the hash table is resized to 34.",
+      "Rehashing the keys after the hash table is resized to 43.",
+      "Rehashing the keys after the hash table is resized to 37.",
+      "No action needs to be done, as the load factor of the hash table is reasonable."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "How many strongly connected components are in the graph below?\n\n![Diagram](assets/232_final_mcq/q08.png)",
+    "options": [
+      "`2`",
+      "`3`",
+      "`1`",
+      "`4`",
+      "`5`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Suppose we run Kruskal’s MST algorithm on the graph below. What will be the order in which edges are added to the MST?\n\n![Diagram](assets/232_final_mcq/q09.png)",
+    "options": [
+      "e3, e4, e5, e2, e7",
+      "e2, e3, e4, e5, e7",
+      "e3, e4, e5, e6, e2, e7",
+      "e3, e4, e5, e6, e2, e1",
+      "e2, e3, e4, e5, e7"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Given the following encoding of a static Huffman Coding Tree, 1a1b1c001d01e00, where characters, instead of their ASCII codes are used. The character that has the maximum length codeword is",
+    "options": [
+      "c",
+      "b",
+      "d",
+      "a",
+      "more than one given answer is correct."
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Which represents the KMP next array (lps) of the following pattern, KKKKCDKK? Use the course convention for the shifted next-array: next[0] = -1, and next[j] is the longest proper prefix/suffix length for the first j pattern characters.",
+    "options": [
+      "`< 0, 1, 2, 3, 4, 0, 1, 2 >`",
+      "`< 0, 1, 2, 3, 4, 0, 0, 1 >`",
+      "`< -1, 0, 1, 2, 3, 0, 0, 1 >`",
+      "`< -1, 0, 1, 2, 3, 0, 1, 2 >`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "In deleting an arbitrary key from a min-heap, you may need to:",
+    "options": [
+      "percolate down",
+      "(a) or (e)",
+      "(a) or (e) or (d)",
+      "do nothing",
+      "percolate up"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following is correct about Prim's and Kruskal's Algorithms for finding the minimum spanning tree (MST)?",
+    "options": [
+      "In both algorithms, the generated MST may contain a cycle.",
+      "Prim's constructs MST by selecting edges in increasing order of their weights.",
+      "The tree that Prim's algorithm is generating always remains connected.",
+      "Both algorithms always generate the same MST.",
+      "Kruskal's algorithm might produce a non-minimal spanning tree."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "In B-trees, inserting a key into a leaf node that has the maximum number of keys, always results in adding",
+    "options": [
+      "one node only",
+      "at least two nodes",
+      "at most two nodes",
+      "two nodes only",
+      "at least one node"
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "The following LZ78 encoding (0,T),(0,I),(1,I),(3,) corresponds to a message with length equals to",
+    "options": [
+      "`5`",
+      "`6`",
+      "`3`",
+      "`4`",
+      "none of the given answers as there is a mistake in the encoding."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Consider the following Binary Search Tree (BST). Which traversal results in 17, 19, 20?\n\n![Diagram](assets/232_final_mcq/q16.png)",
+    "options": [
+      "Preorder traversal",
+      "Postorder traversal",
+      "Breadth-first traversal",
+      "Inorder traversal",
+      "None of the given answers is correct"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Using pre-order depth-first traversal, which one of the following is a possible order of visiting the nodes in the graph below? Use lexical ordering when processing nodes and adjacent vertices.\n\n![Diagram](assets/232_final_mcq/q17.png)",
+    "options": [
+      "`0 1 2 3 4 5`",
+      "`0 1 3 4 2 5`",
+      "`0 1 2 4 3 5`",
+      "`0 1 2 5 4 3`",
+      "`0 1 3 4 5 2`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "In static Huffman Coding, the prefix property",
+    "options": [
+      "ensures that there is no ambiguity in the decoding process.",
+      "means that no two character encodings have a common prefix.",
+      "ensures that the generated encoding has the minimum total number of bits.",
+      "ensures that characters with high frequency have large codewords.",
+      "more than one given answer is correct."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Consider the following Binary Search Tree (BST). Which traversal results in 15, 4, 20, 17, 19?\n\n![Diagram](assets/232_final_mcq/q19.png)",
+    "options": [
+      "Preorder traversal only",
+      "Breadth-first traversal only",
+      "Preorder and breadth-first traversals",
+      "Postorder traversal only",
+      "Inorder traversal only"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following is always correct for any two spanning trees for the same weighted undirected graph?",
+    "options": [
+      "They have the same number of edges.",
+      "They have the same number of edges and the the same sum of weights of edges.",
+      "They have the same number of vertices and the the same sum of weights of edges.",
+      "They have the same sum of weights of edges.",
+      "They have the same vertices and edges."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "A connected undirected graph with $n$ vertices must have at least how many edges?",
+    "options": [
+      "$2n$",
+      "$n^2$",
+      "$n-1$",
+      "$n$",
+      "$n/2$"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following is not a topological ordering of the graph given below?\n\n![Diagram](assets/232_final_mcq/q22.png)",
+    "options": [
+      "`1 3 2 4 5 6`",
+      "`1 3 2 4 6 5`",
+      "`1 2 3 4 5 6`",
+      "`1 2 4 3 5 6`",
+      "`1 2 3 4 6 5`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "The complexity of converting an array into a binary heap is Θ(n) in",
+    "options": [
+      "the Top-down algorithm only",
+      "None of the given answers is correct",
+      "the Bottom-up algorithm only",
+      "(c) and (a)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "In a perfect binary tree of height 3, the number of nodes is",
+    "options": [
+      "between 4 and 7, inclusive",
+      "between 8 and 15, inclusive",
+      "exactly 8",
+      "exactly 7",
+      "exactly 15"
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "The number of character comparisons carried out by the brute-force search algorithm to retrieve all occurrences of non-overlapping matches of Pattern atpa in the text aatpatpa equals to",
+    "options": [
+      "`7`",
+      "`9`",
+      "`5`",
+      "`6`",
+      "`8`"
+    ],
+    "correct_index": 3
+  }
+]

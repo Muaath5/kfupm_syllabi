@@ -1,0 +1,6 @@
+[
+  {
+    "question_text": "**Question 4**\n\nWrite a recursive method `public static <T> void reverseSLL(SLL<T> list)` that reverses a singly linked list using its public operations.",
+    "solution": "```java\npublic static <T> void reverseSLL(SLL<T> list) {\n    if (!list.isEmpty()) {\n        T element = list.deleteFromHead();\n        reverseSLL(list);\n        list.addToTail(element);\n    }\n}\n```"
+  }
+]

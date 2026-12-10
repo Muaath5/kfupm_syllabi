@@ -1,0 +1,202 @@
+[
+  {
+    "question_text": "What is the output?\n\n```java\npublic class Q1 {\n    public static void main(String[] args) {\n        try {\n            Integer.parseInt(\"10\"); // may throw NumberFormatException\n            System.out.print(\"A\");\n        } catch (NumberFormatException e) {\n            System.out.print(\"B\");\n        } finally {\n            System.out.print(\"C\");\n        }\n        System.out.print(\"D\");\n    }\n}\n```",
+    "options": [
+      "ACD",
+      "AD",
+      "A",
+      "D"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output?\n\n```java\npublic class Q2 {\n    public static void main(String[] args) {\n        try {\n            Integer.parseInt(\"10.0\"); // may throw NumberFormatException\n            System.out.print(\"A\");\n        } catch (NumberFormatException e) {\n            System.out.print(\"B\");\n        } finally {\n            System.out.print(\"C\");\n        }\n        System.out.print(\"D\");\n    }\n}\n```",
+    "options": [
+      "BD",
+      "BCD",
+      "BC",
+      "B"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output?\n\n```java\npublic class Q3 {\n    public static void main(String[] args) {\n        try {\n            Integer.parseInt(\"10.0\"); // may throw NumberFormatException\n            System.out.print(\"A\");\n        } catch (Exception e) {\n            System.out.print(\"B\");\n        } finally {\n            System.out.print(\"C\");\n        }\n        System.out.print(\"D\");\n    }\n}\n```",
+    "options": [
+      "BD",
+      "BCD",
+      "BC",
+      "CD"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output?\n\n```java\npublic class Q4 {\n    public static void main(String[] args) {\n        recursive(3);\n    }\n    public static void recursive(int n) {\n        if (n > 0) {\n            System.out.print(n + \" \");\n            recursive(n - 1);\n        }\n    }\n}\n```",
+    "options": [
+      "`1 2 3`",
+      "`3 2 1`",
+      "`1 2 3 3 2 1`",
+      "`3 2 1 1 2 3`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output?\n\n```java\npublic class Q5 {\n    public static void main(String[] args) {\n        recursive(3);\n    }\n    public static void recursive(int n) {\n        if (n > 0) {\n            recursive(n - 1);\n            System.out.print(n + \" \");\n        }\n    }\n}\n```",
+    "options": [
+      "`1 2 3`",
+      "`3 2 1`",
+      "`1 2 3 3 2 1`",
+      "`3 2 1 1 2 3`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output?\n\n```java\npublic class Q6 {\n    public static void main(String[] args) {\n        recursive(3);\n    }\n    public static void recursive(int n) {\n        if (n > 0) {\n            System.out.print(n + \" \");\n            recursive(n - 1);\n            System.out.print(n + \" \");\n        }\n    }\n}\n```",
+    "options": [
+      "`1 2 3`",
+      "`3 2 1`",
+      "`1 2 3 3 2 1`",
+      "`3 2 1 1 2 3`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output?\n\n```java\nimport java.util.LinkedList;\nimport java.util.Arrays;\npublic class Q7 {\n    public static void main(String[] args) {\n        LinkedList<String> list = new LinkedList<>(Arrays.asList(\"Python\", \"Java\", \"C\"));\n        list.add(2, \"C++\");\n        System.out.println(list);\n    }\n}\n```",
+    "options": [
+      "`[Python, Java, C++]`",
+      "`[Python, Java, C++, C]`",
+      "`[Python, Java, C, C++]`",
+      "`[Python, Java, C]`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output?\n\n```java\nimport java.util.TreeSet;\npublic class Q8 {\n    public static void main(String[] args) {\n        TreeSet<Character> alpha = new TreeSet<>();\n        alpha.add('T');\n        alpha.add('R');\n        alpha.add('I');\n        alpha.add('C');\n        alpha.add('K');\n        alpha.add('Y');\n        for (Character c : alpha.subSet('I','Y')) {\n            System.out.print(c);\n        }\n    }\n}\n```",
+    "options": [
+      "ICK",
+      "ICKY",
+      "IKRT",
+      "IKRTY"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output?\n\n```java\nimport java.util.LinkedList;\nimport java.util.Arrays;\npublic class Q9 {\n    public static void main(String[] args) {\n        LinkedList<String> list = new LinkedList<>(Arrays.asList(\"Python\", \"Java\", \"C\"));\n        list.remove(2);\n        System.out.println(list);\n    }\n}\n```",
+    "options": [
+      "`[Python, Java]`",
+      "`[Python, C]`",
+      "`[Python, Java, C]`",
+      "Error"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output?\n\n```java\nimport java.util.HashMap;\npublic class Q10 {\n    public static void main(String[] args) {\n        HashMap<String, Integer> map = new HashMap<>();\n        map.put(\"ICS\", 108);\n        map.put(\"ICS\", 202);\n        System.out.println(map);\n    }\n}\n```",
+    "options": [
+      "`{ICS=108}`",
+      "`{ICS=108, 202}`",
+      "`{ICS=202}`",
+      "`{ICS=108, ICS=202}`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is output?\n\n```java\nimport java.util.TreeSet;\npublic class Q11 {\n    public static void main(String[] args) {\n        TreeSet<Integer> set = new TreeSet<>();\n        set.add(108);\n        set.add(104);\n        set.add(202);\n        set.add(104);\n        System.out.print(set);\n    }\n}\n```",
+    "options": [
+      "`[108, 104, 202]`",
+      "`[104, 108, 202]`",
+      "`[104, 104, 108, 202]`",
+      "`[108, 104, 202, 104]`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "When using selection sort, what is the list after the first outer loop iteration? list is [9, 7, 4, 5, 3]",
+    "options": [
+      "`[7, 9, 4, 5, 3]`",
+      "`[3, 7, 4, 5, 9]`",
+      "`[3, 4, 5, 7, 9]`",
+      "`[3, 9, 7, 4, 5]`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "If a list has 64 elements and each comparison takes 2 µs, then what is the longest possible runtime for linear search on this list?",
+    "options": [
+      "64 µs",
+      "128 µs",
+      "7 µs",
+      "14 µs"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "If a list has 64 elements and if each comparison takes 2 µs, then what is the longest possible runtime for binary search on this list?",
+    "options": [
+      "64 µs",
+      "128 µs",
+      "7 µs",
+      "14 µs"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which are the correct low and high partitions of the array {50, 20, 60, 55, 40, 70} assuming the middle element as pivot?",
+    "options": [
+      "`{50, 20, 60} and {55, 40, 70}`",
+      "`{50, 20, 40} and {55, 60, 70}`",
+      "`{20, 40, 50} and {55, 60, 70}`",
+      "None of the above"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which are the correct left and right partitions of the array {50, 20, 60, 55, 40, 70} in merge sort?",
+    "options": [
+      "`{50, 20, 60} and {55, 40, 70}`",
+      "`{50, 20, 40} and {55, 60, 70}`",
+      "`{20, 40, 50} and {55, 60, 70}`",
+      "None of the above"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "How many recursive levels are required for a list of 64 elements in merge sort?",
+    "options": [
+      "`5`",
+      "`7`",
+      "`4`",
+      "`6`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Consider an array of integers: int numbers [] = {64, 25, 12, 22, 11}; Which of the following represents the state of the array after one complete pass of the Insertion Sort algorithm?",
+    "options": [
+      "`{11, 12, 22, 25, 64}`",
+      "`{25, 64, 12, 22, 11}`",
+      "`{11, 25, 12, 22, 64}`",
+      "None of the above"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which of the following statements is correct?",
+    "options": [
+      "Generics can help detect type errors at compile time, thus making programs more robust.",
+      "Generics can make programs easy to read.",
+      "Generics can avoid cumbersome castings.",
+      "All the above"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which of the following statements is false?",
+    "options": [
+      "`ArrayList allows random access through an index and allows insertion of elements anywhere.`",
+      "An ArrayList can shrink automatically.",
+      "LinkedList is more efficient if your application requires the insertion or deletion of elements from any place in the list.",
+      "An element can be inserted anywhere in a linked list."
+    ],
+    "correct_index": 1
+  }
+]

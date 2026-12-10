@@ -1,0 +1,22 @@
+[
+  {
+    "question_text": "**Question 1**\n\nFor the following expression tree, (a) give its depth-first inorder traversal and (b) evaluate the expression.\n\n![Diagram](assets/242_midterm_written/q01_expression.png)",
+    "solution": "**(a)** Inorder token sequence: `2 + 10 - 1 * 2 / 8 - 3`.\n\nWith parentheses preserving the tree, the expression is `(2 + ((10 - 1) * 2)) / (8 - 3)`.\n\n**(b)** $(2+9\\times2)/5=20/5=4$."
+  },
+  {
+    "question_text": "**Question 2**\n\nDetermine the minimum number of nodes in a complete binary tree of height 10. Justify your answer. The root has height/level 0.",
+    "solution": "Levels 0 through 9 must be full, and level 10 must contain at least one node. Therefore,\n\n$$\\sum_{i=0}^{9}2^i+1=(2^{10}-1)+1=2^{10}=1024.$$"
+  },
+  {
+    "question_text": "**Question 4**\n\nSolve $T(n)=2T(n/2)+n$ for $n>1$, with $T(1)=1$. Assume $n$ is a power of 2 and show your work.",
+    "solution": "After $i$ expansions, $T(n)=2^iT(n/2^i)+in$. With $i=\\log_2 n$,\n\n$$T(n)=nT(1)+n\\log_2 n=n+n\\log_2 n\\in\\Theta(n\\log n).$$"
+  },
+  {
+    "question_text": "**Question 5**\n\nConsider this method. (a) Express its time complexity for odd $n$ in Big-$\\Theta$ notation and justify it. (b) Count the executions of Statement 1 when $n=2^m$ with $m\\ge1$.\n\n```java\npublic void myMethod(int n) {\n    if (n % 2 == 0) {\n        for (int k = 1; k <= n * n; k++) {\n            int j = 1;\n            while (j <= n) {\n                System.out.println(k + j); // Statement 1\n                j *= 2;\n            }\n        }\n    } else {\n        SLL<Integer> list = new SLL<>();\n        for (int k = 1; k < 1000; k++) list.addToHead(k * k);\n    }\n}\n```",
+    "solution": "**(a)** For odd $n$, the else branch performs exactly 999 constant-time head insertions, independent of $n$, so the complexity is $\\Theta(1)$.\n\n**(b)** For powers of 2 with $n\\ge2$, the even branch executes. The outer loop has $n^2$ iterations; the inner loop visits $j=2^r$ for $r=0,\\ldots,\\log_2 n$. Thus\n\n$$\\sum_{k=1}^{n^2}\\sum_{r=0}^{\\log_2 n}1=n^2(\\log_2 n+1).$$\n\nFor the excluded edge case $n=1$, the else branch executes, so Statement 1 is never reached."
+  },
+  {
+    "question_text": "**Question 6b**\n\nEvaluate the postfix expression `6 2 * 10 2 / - 3 5 * +` using a stack. Show its contents after every token, bottom first, and give the fully parenthesized infix expression.",
+    "solution": "| Token | Stack (bottom to top) |\n| --- | --- |\n| 6 | 6 |\n| 2 | 6, 2 |\n| * | 12 |\n| 10 | 12, 10 |\n| 2 | 12, 10, 2 |\n| / | 12, 5 |\n| - | 7 |\n| 3 | 7, 3 |\n| 5 | 7, 3, 5 |\n| * | 7, 15 |\n| + | 22 |\n\nThe value is **22**. The fully parenthesized infix expression is `((6 * 2) - (10 / 2)) + (3 * 5)`.\n\nThe source stack drawing incorrectly carries 5 after the subtraction and ends at 20; the subtraction is 12 - 5 = 7."
+  }
+]

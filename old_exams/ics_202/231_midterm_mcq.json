@@ -1,0 +1,347 @@
+[
+  {
+    "question_text": "Which of the following statements is true about Singly Linked Lists?",
+    "options": [
+      "Random Access is possible using the node's index.",
+      "List size must be specified when the list is created.",
+      "To store n elements, a list will consume more space than an array of size n.",
+      "Creating and populating the list with n elements costs constant time $O(1)$.",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "For eventually nonnegative algorithm cost functions, which of the following statements is incorrect about Big-$\\Omega$?",
+    "options": [
+      "Big-Ω notation cannot compare algorithms in the same complexity class.",
+      "If $f(n)=g(n)+h(n)$, then $f(n)\\in\\Omega(\\max(g(n),h(n)))$.",
+      "If $f(n)=g(n)+h(n)$, then $f(n)\\in\\Omega(\\min(g(n),h(n)))$.",
+      "$n^2\\in\\Omega(n)$.",
+      "None of the given statements is incorrect about Big-Ω."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The source marks C, but if f(n) = g(n) + h(n) and the cost functions are nonnegative, f(n) is at least min(g(n), h(n)), so C is true. Big-Omega can compare functions even when they belong to the same asymptotic class; A is the false statement."
+    ]
+  },
+  {
+    "question_text": "A doubly linked list has a tail reference and no head reference. Which option gives the correct tight worst-case running time for the usual pointer-based implementation?",
+    "options": [
+      "Deleting the last element of the list costs $\\Theta(1)$ in the worst case.",
+      "Deleting the first element of the list costs $\\Theta(1)$ in the worst case.",
+      "Insertion to the end of the list costs $\\Theta(n)$ in the worst case.",
+      "Insertion to the beginning of the list costs $\\Theta(1)$ in the worst case.",
+      "Changing the info of the last element in the list costs $\\Theta(n)$ in the worst case."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "A circular singly linked list has one reference pointing to the last node. Consider an alternative implementation where the only reference pointing to the first node. Which of the following statements is true?",
+    "options": [
+      "Insert at the beginning and Insert at the end will both cost $O(1)$.",
+      "Insert at the beginning and Insert at the end will both cost $O(n)$.",
+      "Insert at the beginning and Insert at the end will cost $O(n)$ and $O(1)$ respectively.",
+      "Insert at the beginning and Insert at the end will cost $O(1)$ and $O(n)$ respectively.",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Consider the following method. Assume $n$ is a positive power of 2. The exact number of times Statement 1 executes is given by:\n\n```java\npublic static int f(int n) {\n    int sum = 0;\n    for (int i = 2; i <= n; i *= 2)\n        for (int j = 0; j <= i; j += 2)\n            sum++; // Statement 1\n    return sum;\n}\n```",
+    "options": [
+      "$\\sum_{r=0}^{\\log_2 n}\\sum_{s=1}^{i/2}1,\\quad r=\\log_2 i$",
+      "$\\sum_{r=1}^{\\log_2 n}\\sum_{s=1}^{i/2}1,\\quad r=\\log_2 i$",
+      "$\\sum_{r=1}^{\\log_2 n}\\sum_{s=0}^{\\log_2 n}1,\\quad r=\\log_2 i$",
+      "$\\sum_{r=1}^{\\log_2 n}\\sum_{s=0}^{\\log_2 i}1,\\quad r=\\log_2 i$",
+      "$\\sum_{r=1}^{\\log_2 n}\\sum_{s=0}^{i/2}1,\\quad r=\\log_2 i$"
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Which statements convert the doubly linked list of Figure 1 into Figure 2?\n\n![Diagram](assets/231_midterm_mcq/q06.png)",
+    "options": [
+      "```java\nhead.next = head.next.next.next;\nhead.next.prev = head.next.prev.next.next;\n```",
+      "```java\nhead.next = head.next.next;\nhead.next.prev = head.next.prev.prev;\n```",
+      "```java\nhead = head.next.next.next;\nhead.prev = head.next.prev.prev.prev;\n```",
+      "```java\nhead.next = head.next.next.next;\nhead.next.prev = head.next.prev.prev.prev;\n```",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "D makes head.next point from node 1 to node 8 and sets node 8.prev to node 1. The source marks E, but D performs the two pointer changes shown."
+    ]
+  },
+  {
+    "question_text": "Which of the following postfix expressions is equivalent to the infix expression (1 + 5 * 3) / (4 - 7) + 6?",
+    "options": [
+      "`1 5 3 * + 7 4 - / 6 +`",
+      "`1 5 3 * + 4 7 - / 6 +`",
+      "`1 5 3 + * 4 7 / 6 +`",
+      "`1 5 3 * + 4 7 / 6 +`",
+      "`5 3 * 1 + 4 7 / - 6 +`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Given nonempty queue q1 and stack s1 of equal length, with q2 and s2 initially empty, what is the effect of executing this code?\n\n```java\nwhile (!s1.isEmpty()) {\n    s2.push(q1.dequeue());\n    q2.enqueue(s1.pop());\n}\n```",
+    "options": [
+      "The front element of q1 becomes the top of s2, and the top element of s1 becomes the front of q2.",
+      "The rear element of q1 becomes the top of s2, and the top element of s1 becomes the front of q2.",
+      "The rear element of q1 becomes the top of s2, and the top element of s1 becomes the rear of q2.",
+      "The front element of q1 becomes the top of s2, and the top element of s1 becomes the rear of q2.",
+      "The rear element of q1 becomes the top of s2, and the rear element of q1 becomes the rear of q2."
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The rear element of q1 is the last one pushed onto s2, so it becomes its top. The original top of s1 is the first one enqueued into q2, so it becomes its front. The source marks A; B is correct."
+    ]
+  },
+  {
+    "question_text": "Which of the following is false about a Circular Doubly Linked List with one reference to last node?",
+    "options": [
+      "There are two ways to traverse from a current node to a target node.",
+      "Delete at the end will cost $O(1)$.",
+      "Delete at middle will cost $O(\\log  n)$.",
+      "Delete at the beginning will cost $O(1)$.",
+      "All given statements are false about a Circular Doubly Linked List."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Assume Stack S and Queue Q initially have the contents in Figure 1. Which sequence of numbered operations transforms them into Figure 2?\n\n![Diagram](assets/231_midterm_mcq/q10.png)\n\n```text\n1: x = S.pop()\n2: x = Q.dequeue()\n3: S.push(x)\n4: Q.enqueue(x)\n```",
+    "options": [
+      "`2 3 2 3 1 4 1 4`",
+      "`2 3 1 4 2 3 1 4`",
+      "`1 4 1 4 2 3 2 3`",
+      "`1 4 2 3 1 4 2 3`",
+      "`1 4 4 2 2 3 3`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Assume q is an integer queue. What is the output of the code below when n= 5?\n\n```java\nQueue<Integer> q = new Queue<>();\nq.enqueue(0);\nq.enqueue(1);\nfor (int i = 0; i < n; i++) {\n    int a = q.dequeue();\n    int b = q.dequeue();\n    q.enqueue(b);\n    q.enqueue(a + b);\n    System.out.println(a);\n}\n```",
+    "options": [
+      "`0 1 2 3 4`",
+      "`0 1 2 3 5`",
+      "`1 2 3 4 5`",
+      "`1 1 2 3 5`",
+      "`0 1 1 2 3`"
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Consider $f(n)=n^2\\log n+n^3+\\log n$ and $g(n)=2n^3-1$. Which statement is correct?",
+    "options": [
+      "$f(n)\\in O(g(n)),\\ f(n)\\notin\\Omega(g(n)),\\ f(n)\\notin\\Theta(g(n))$",
+      "$f(n)\\in O(g(n)),\\ f(n)\\in\\Omega(g(n)),\\ f(n)\\notin\\Theta(g(n))$",
+      "$f(n)\\in O(g(n)),\\ f(n)\\in\\Omega(g(n)),\\ f(n)\\in\\Theta(g(n))$",
+      "$f(n)\\notin O(g(n)),\\ f(n)\\in\\Omega(g(n)),\\ f(n)\\in\\Theta(g(n))$",
+      "$f(n)\\notin O(g(n)),\\ f(n)\\notin\\Omega(g(n)),\\ f(n)\\notin\\Theta(g(n))$"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which modification to a conventional singly linked list makes repeated deleteFromTail operations take worst-case $O(1)$ time, including maintaining all stored references?",
+    "options": [
+      "No modification is needed, deleting from tail already costs $O(1)$.",
+      "Add an additional reference to the second last node.",
+      "Removing the tail reference.",
+      "`Create a recursive method for deleting tail.`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "A cached second-last reference allows one deletion, but updating that reference for repeated deletions still requires finding its predecessor. None of these modifications gives worst-case constant-time repeated tail deletion in a singly linked list."
+    ]
+  },
+  {
+    "question_text": "Consider binomial(n, k) recursive implementation. Select the most suitable description:",
+    "options": [
+      "The method is non-tail-recursive.",
+      "The method cannot be converted into an iterative method.",
+      "The recursion is an indirect recursion.",
+      "The recursion is a nested recursion.",
+      "All given answers are correct."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Singly linked list `<3,4,5,6,7,8,9>`. If we run the following code fragment on the list, the resulting list is:\n\n```java\np = head;\nint i = 0;\nwhile (p.next != null) {\n    p = p.next;\n    if (i % 2 == 0)\n        p.next = p.next.next;\n    i++;\n}\n```",
+    "options": [
+      "`<3,4,5,8,9>`",
+      "`<3,4,6,8>`",
+      "`<3,5,7,9>`",
+      "`<3,4,6,7,9>`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Consider a method that attaches a mirror of a given list to its end, for example if the input list is `<1, 2, 3>`, then the output list will be `<1, 2, 3, 3, 2, 1>`. Which of the following is true about the time complexity of such method when the list is of one of the following types: Singly Linked List, Doubly Linked List, Circular Singly Linked List, Circular Doubly Linked List.",
+    "options": [
+      "Highest complexity when using a singly linked list.",
+      "Highest complexity when using a doubly linked list.",
+      "Highest complexity when using a circular singly linked list.",
+      "Highest complexity when using a circular doubly linked list.",
+      "The method will have the same complexity for all types of lists."
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "In proving $f(n)=n^2-20n\\in\\Omega(n^2)$, valid values of $c$ and $N$ are:",
+    "options": [
+      "$c=1,\\ N=1$",
+      "$c=2,\\ N=100$",
+      "$c=\\frac12,\\ N=50$",
+      "$c=\\frac12,\\ N=5$",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "When method midTerm(A=[5,4,3,2,1], n=2) is called, it outputs:\n\n```java\npublic void midTerm(int[] A, int n) {\n    if (n == 0) {\n        System.out.print(A[n] + \" \");\n        return;\n    }\n    midTerm(A, n - 1);\n    System.out.print(A[n - 1] + \" \");\n    midTerm(A, n - 1);\n}\n```",
+    "options": [
+      "`4 3 4 5 5 5`",
+      "`5 5 5 4 5 5 5`",
+      "`0 0 0 1 0 0 0 3 0 0 0 1 0 0 0`",
+      "`5 5 5 4 5 5 5 3 5 5 5 4 5 5 5`",
+      "`5 4 5 3 5 4 5`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "A priority queue is implemented using an unsorted array, where new entries are added at the end of the array, and entries with the highest priority are removed from the array. The time complexity of the enqueue and dequeue operations, respectively, are:",
+    "options": [
+      "$O(1)$, $O(1)$",
+      "$O(1)$, $O(\\log  n)$",
+      "$O(n)$, $O(1)$",
+      "$O(1)$, $O(n)$",
+      "$O(n)$, $O(n)$"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Consider the usual algorithm to evaluate postfix expression using stacks. Which of the following can be on the stack at any time when the algorithm evaluates the postfix expression: 5 7 2 + 12 6 * 4 + / -",
+    "options": [
+      "`5 7 2 12`",
+      "`5 7 2 72`",
+      "`5 9 12 72`",
+      "`5 9 72 4`",
+      "`70 12 6 4`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What value does fun return when called with a value of fun(3, 2)?\n\n```java\nint fun(int n, int k) {\n    if (k == 0 || k == n)\n        return 1;\n    return fun(n - 1, k - 1) + fun(n - 1, k);\n}\n```",
+    "options": [
+      "`3`",
+      "`1`",
+      "`2`",
+      "`6`",
+      "None of the given answers is correct"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Space complexity of a method is computed by finding:",
+    "options": [
+      "Storage consumed by all variables defined in the method.",
+      "Storage consumed by all variables except result(s).",
+      "Storage consumed by variables holding input(s).",
+      "Storage consumed by variables holding result(s).",
+      "Storage consumed by all variables except input(s)."
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Which of the following functions grows slowest?",
+    "options": [
+      "$n$",
+      "$\\log n$",
+      "$n\\log n$",
+      "$n-\\log n$",
+      "$2^n$"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which method is considered possible to compute the asymptotic time complexity of an algorithm?",
+    "options": [
+      "Counting the number of basic operations.",
+      "Counting the number of times a dominant basic statement is executed.",
+      "Using a stopwatch to find execution time.",
+      "Using built-in timer class/function to accurately measure execution time.",
+      "More than one answer given is correct."
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Average case time complexity of an algorithm is defined as:",
+    "options": [
+      "Average value of best case and worst case time complexity.",
+      "Time complexity when input size is n/2.",
+      "Time complexity when input size is (1 + n)/2.",
+      "∑ (Probability of input i * Cost of input i) for each input i.",
+      "More than one given answer is correct."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Given the following Circular Singly Linked List: `<4, 5, 6, 7, 8>` where the reference last points to the node with info 8, what will be the content of the list after executing the following method calls: deleteFirstNode(); insertAtEnd(1); InsertAtBeginning(9); deleteLastNode();",
+    "options": [
+      "`<1, 5, 6, 7, 8, 9>`",
+      "`<9, 5, 6, 7, 8>`",
+      "`<1, 5, 6, 7, 9>`",
+      "`<5, 6, 7, 1>`",
+      "`<1, 4, 5, 6, 7, 8, 9>`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which of the following is true about recursion?",
+    "options": [
+      "A recursive method may return without executing the recursive call.",
+      "A recursive method requires less space than an equivalent iterative method.",
+      "A recursive method requires less time to return output than an equivalent iterative method.",
+      "Non-tail recursive methods cannot be converted into loops.",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following is true about helper methods in recursion?",
+    "options": [
+      "None of the given answers is correct.",
+      "A helper method is used to perform the base case of a recursive solution.",
+      "A helper method can be used to simplify the interface of the recursive method.",
+      "A helper method makes the recursive method asymptotically slower.",
+      "A helper method is used to implement nested recursion."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Stack A has the entries 1, 2, 3, and 4 (with 4 on top). Stack B is empty. An entry popped out of stack A can be printed and discarded or pushed to stack B. An entry popped out of stack B can only be printed. In this arrangement, which of the following permutations of 1, 2, 3 and 4 is not a possible output?",
+    "options": [
+      "`1 2 3 4`",
+      "`2 1 3 4`",
+      "`2 3 1 4`",
+      "`1 3 2 4`",
+      "`3 4 2 1`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "No answer is marked in the source. To print 1 first, values 4, 3, and 2 must already have been pushed onto B in that order. Its top is then 2, which prevents printing 3 before 2; therefore D is impossible."
+    ]
+  },
+  {
+    "question_text": "Consider the usual algorithm that uses a Stack to check for unbalanced brackets. What is the maximum number of characters that will appear on the stack at any time when the algorithm analyzes the string: {{ }{{}}{{}}}?",
+    "options": [
+      "`2`",
+      "`3`",
+      "`4`",
+      "`5`",
+      "`6`"
+    ],
+    "correct_index": 1
+  }
+]

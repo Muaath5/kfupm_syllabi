@@ -1,0 +1,156 @@
+[
+  {
+    "question_text": "Which of the following is correct?",
+    "options": [
+      "`String[] arr = new String{\"apple\", \"orange\", \"grape\"};`",
+      "`String arr = {\"apple\", \"orange\", \"grape\"};`",
+      "`String arr = new String{\"apple\", \"orange\", \"grape\"};`",
+      "`String[] arr = {\"apple\", \"orange\", \"grape\"};`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\npublic class Foo {\n  public static void main(String[] args) {\n    int[] myList = {1, 2, 3, 4, 5};\n    int[] yourList = {1, 2, 3, 4, 5};\n    myList = yourList;\n    myList [0] = 5 ; myList [1] = 4; yourList [2] = 0;\n    for (int i = 0; i < myList.length; i++)\n      System.out.print(myList [i] + \" \");\n  }\n}\n```",
+    "options": [
+      "`1 2 3 4 5`",
+      "`5 4 3 2 1`",
+      "`5 4 0 4 5`",
+      "`5 4 3 4 5`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\npublic class Foo {\n    public static void main(String[] args) {\n        int[] a = {1};\n        increaseIntArray(a);\n        int[] b = {1};\n        increaseInt(b);\n        System.out.print(a[0] + \" \" + b[0]);\n  }\n    public static void increaseIntArray(int[] x) {\n        for (int i = 0; i < x.length; i++)\n          x[i]++;\n    }\n    public static void increaseInt(int[] y) {\n        y = new int[]{2};\n    }\n}\n```",
+    "options": [
+      "`2 1`",
+      "`1 2`",
+      "`2 2`",
+      "`1 1`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Given the following definitions of interfaces and classes:\n\n```java\ninterface IK {\n    abstract public void k();\n}\ninterface IM {\n    abstract public void m();\n}\nclass A implements IK, IM {\n    public void k() { System.out.println(\"A:k\"); }\n    public void m() { System.out.println(\"A:m\"); }\n}\nclass B implements IM {\n    public void k() { System.out.println(\"B:k\"); }\n    public void m() { System.out.println(\"B:m\"); }\n}\nclass C extends B implements IK {\n    public void k() { System.out.println(\"C:k\"); }\n}\nclass Test {\n    public static void main(String[] args) {\n        IK t;      // LINE 1\n        t = new A( );   // LINE 2\n        t = new B( );   // LINE 3\n        t = new C( );   // LINE 4\n        t.k( );        // LINE 5\n    }\n}\n```\n\nWhich of the following statements is TRUE:",
+    "options": [
+      "LINE 1 will cause an error.",
+      "LINE 3 will cause an error.",
+      "LINE 4 will cause an error.",
+      "LINE 5 will cause an error.",
+      "LINE 5 will output A:K"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Assume you have the array char[][] charArray; Which of the following statements is NOT correct?",
+    "options": [
+      "`charArray = new char[5][5];`",
+      "`int length = charArray.size();`",
+      "`charArray = new char[][]{{'a', 'b'}, {'c', 'd'}};`",
+      "All the above are correct."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\npublic class Toto {\n    private int x = 0;\n    public Toto() {\n        x = x + 1;\n    }\n    public static void main(String[] tutu) {\n        Toto t1 = new Toto();\n        Toto t2 = new Toto();\n        System.out.println(\"Toto: \" + x);\n    }\n}\n```",
+    "options": [
+      "Error",
+      "`2`",
+      "`1`",
+      "`0`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\npublic class Test {\n    private int i;\n    public Test(Test t) {\n        if (t == null)\n            this.i = 12;\n        else {\n            t.m();\n            this.i = t.i;\n        }\n    }\n    public void m() {\n        this.i++;\n        System.out.println(this.i);\n    }\n    public static void main(String[] toto) {\n        Test i = new Test(new Test(new Test(null)));\n    }\n}\n```",
+    "options": [
+      "```text\n13\n14\n```",
+      "```text\n12\n13\n```",
+      "`14`",
+      "Error"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\nclass AA {\n    private void f() {\n        System.out.print(\"AA.f \");\n    }\n    protected void g() {\n        System.out.print(\"AA.g \");\n    }\n    public void h() {\n        f();\n        g();\n        System.out.print(\"AA.h \");\n    }\n}\nclass BB extends AA {\n    private void f() {\n        System.out.print(\"BB.f \");\n    }\n    public void g() {\n        System.out.print(\"BB.g \");\n    }\n}\nclass Test {\n    public static void main(String[] args) {\n        BB bb = new BB();\n        bb.h();\n    }\n}\n```",
+    "options": [
+      "BB.f BB.g AA.h",
+      "BB.f AA.g AA.h",
+      "AA.f BB.g AA.h",
+      "The program causes a compile-time error."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\ninterface A {}\nclass C {}\nclass B extends D implements A {}\npublic class Test {\n    public static void main(String[] args) {\n        B b = new B();\n        if (b instanceof A)\n            System.out.print(\"b is an instance of A \");\n        if (b instanceof C)\n            System.out.print(\"b is an instance of C\");\n    }\n}\nclass D extends C {}\n```",
+    "options": [
+      "b is an instance of A",
+      "b is an instance of C",
+      "b is an instance of A b is an instance of C",
+      "Error because class D is defined out of scope."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following statements is FALSE regarding abstract methods:",
+    "options": [
+      "An abstract method cannot be contained in a concrete class.",
+      "A concrete subclass extended from an abstract class must implement all the abstract methods.",
+      "If a subclass of an abstract superclass does not implement all the abstract methods, the subclass must be defined as abstract.",
+      "Can be private."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\nclass Test {\n    public static void main(String[] args) {\n        java.util.ArrayList<String> list = new java.util.ArrayList<String>();\n        list.add(\"New York\");\n        java.util.ArrayList<String> list1 = list;\n        list.add(\"Atlanta\");\n        list1.add(\"Dallas\");\n        System.out.println(list1);\n    }\n}\n```",
+    "options": [
+      "`[New York, Atlanta, Dallas]`",
+      "`[New York, Dallas]`",
+      "`[New York, Atlanta]`",
+      "`[New York]`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\nclass NetworkDevice {\n    private String name;\n    public NetworkDevice(String name) {\n        this.name = name;\n    }\n    public String getName() {\n        return name;\n    }\n    public static void describe() {\n        System.out.print(\"Device is on. \");\n    }\n    public final void configure() {\n        System.out.println(getName() + \" is being configured.\");\n    }\n    public String toString() {\n        return \"This is a \" + name;\n    }\n}\nclass Router extends NetworkDevice {\n    public Router(String name) {\n        super(name);\n    }\n    public static void describe() {\n        System.out.print(\"Router is on. \");\n    }\n    public void shutdown() {\n        System.out.println(getName() + \" is being turned off.\");\n    }\n}\nclass Firewall extends Router {\n    public Firewall(String name) {\n        super(name);\n    }\n    public static void describe() {\n        System.out.print(\"Firewall is on. \");\n    }\n}\npublic class NetworkExample {\n    public static void main(String[] args) {\n        NetworkDevice[] middleBox = {new Firewall(\"Firewall\"), new Router(\"Router\")};\n        for (int i = 0; i < middleBox.length; i++) {\n            if (middleBox[i] instanceof Firewall) ((Firewall) middleBox[i]).describe();\n            else middleBox[i].describe();\n            System.out.println(middleBox[i]);\n        }\n    }\n}\n```",
+    "options": [
+      "```text\nFirewall is on. This is a Firewall\nDevice is on. This is a Router\n```",
+      "```text\nFirewall is on. This is a Firewall\nFirewall is on. This is a Router\n```",
+      "```text\nDevice is on. This is a Firewall\nRouter is on. This is a Router\n```",
+      "```text\nRouter is on. This is a Firewall\nFirewall is on. This is a Router\n```"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Using the following class definitions and the variable `NetworkDevice[] middleBox = {new Firewall(\"Firewall\"), new Router(\"Router\")}`, which statement inside a loop over valid indices `i` causes a compilation error?\n\n```java\nclass NetworkDevice {\n    private String name;\n    public NetworkDevice(String name) {\n        this.name = name;\n    }\n    public String getName() {\n        return name;\n    }\n    public static void describe() {\n        System.out.print(\"Device is on. \");\n    }\n    public final void configure() {\n        System.out.println(getName() + \" is being configured.\");\n    }\n    public String toString() {\n        return \"This is a \" + name;\n    }\n}\nclass Router extends NetworkDevice {\n    public Router(String name) {\n        super(name);\n    }\n    public static void describe() {\n        System.out.print(\"Router is on. \");\n    }\n    public void shutdown() {\n        System.out.println(getName() + \" is being turned off.\");\n    }\n}\nclass Firewall extends Router {\n    public Firewall(String name) {\n        super(name);\n    }\n    public static void describe() {\n        System.out.print(\"Firewall is on. \");\n    }\n}\n```",
+    "options": [
+      "`middleBox[i].shutdown();`",
+      "`((Router)middleBox[i]).shutdown();`",
+      "`((Firewall)middleBox[i]).shutdown();`",
+      "Both a and c"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The source key circles D, but only A fails to compile. NetworkDevice does not declare shutdown(). Router declares it, and Firewall inherits it, so both casts in B and C allow the call."
+    ]
+  },
+  {
+    "question_text": "Which statement causes a compilation error if added to the Firewall class below?\n\n```java\nclass NetworkDevice {\n    private String name;\n    public NetworkDevice(String name) {\n        this.name = name;\n    }\n    public String getName() {\n        return name;\n    }\n    public static void describe() {\n        System.out.print(\"Device is on. \");\n    }\n    public final void configure() {\n        System.out.println(getName() + \" is being configured.\");\n    }\n    public String toString() {\n        return \"This is a \" + name;\n    }\n}\nclass Router extends NetworkDevice {\n    public Router(String name) {\n        super(name);\n    }\n    public static void describe() {\n        System.out.print(\"Router is on. \");\n    }\n    public void shutdown() {\n        System.out.println(getName() + \" is being turned off.\");\n    }\n}\nclass Firewall extends Router {\n    public Firewall(String name) {\n        super(name);\n    }\n    public static void describe() {\n        System.out.print(\"Firewall is on. \");\n    }\n}\n```",
+    "options": [
+      "`public final void configure(){}`",
+      "`public int shutdown(int a){return 1;}`",
+      "`public int shutdown(){return 1;}`",
+      "Both A and C"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which of the following code samples can be compiled successfully? Assume the Java rules used in the exam: an explicit superclass constructor call must be the first statement in the constructor.\n\n**Sample1**\n\n```java\nclass AA {\n    public AA(int i) {\n        System.out.print(\"AA\");\n    }\n}\nclass BB extends AA {\n    public BB(int i) {\n        System.out.print(\"BB\");\n    }\n}\n```\n\n**Sample2**\n\n```java\nclass AA {\n    public AA(int i) {\n        System.out.print(\"AA\");\n    }\n}\nclass BB extends AA {\n    public BB(int i) {\n        super(i);\n        System.out.print(\"BB\");\n    }\n}\n```\n\n**Sample3**\n\n```java\nclass AA {\n    public AA(int i) {\n        System.out.print(\"AA\");\n    }\n}\nclass BB extends AA {\n    public BB(int i) {\n        System.out.print(\"BB\");\n        super(i);\n    }\n}\n```",
+    "options": [
+      "Sample1 and Sample2",
+      "Sample1",
+      "Sample2",
+      "All"
+    ],
+    "correct_index": 2
+  }
+]

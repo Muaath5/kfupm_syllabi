@@ -1,0 +1,205 @@
+[
+  {
+    "question_text": "What happens when you try to add a duplicate element to a HashSet?",
+    "options": [
+      "It replaces the existing element.",
+      "It adds the duplicate element at the end.",
+      "The HashSet throws an exception.",
+      "The duplicate element is ignored."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "In which scenario would you prefer LinkedList over ArrayList?",
+    "options": [
+      "When you need fast random access to elements.",
+      "When frequent insertions and deletions are required.",
+      "When memory usage needs to be minimized.",
+      "When you need to iterate through the items."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the purpose of the FileInputStream class in Java?",
+    "options": [
+      "To read characters from a file.",
+      "To read bytes from a file.",
+      "To write characters to a file.",
+      "To write bytes to a file."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will happen if you do not close a FileOutputStream?",
+    "options": [
+      "Nothing will happen, the file will automatically close.",
+      "The program will throw an error.",
+      "Data may not be saved.",
+      "It will automatically flush the data."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following statements is true regarding exception handling in Java?",
+    "options": [
+      "Checked exceptions are not detected during compilation and only occur during runtime.",
+      "Unchecked exceptions are mandatory to handle using try-catch blocks.",
+      "Checked exceptions are verified by the compiler during compilation, while unchecked exceptions are not.",
+      "Both checked and unchecked exceptions must be explicitly handled in all Java programs."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which option represents the contents printed by the following Java code? Ignore the order of elements in the set.\n\n```java\nHashSet<String> set = new HashSet<>();\nset.add(\"Apple\");\nset.add(\"Apple\");\nset.add(\"Mango\");\nSystem.out.println(set);\n```",
+    "options": [
+      "`[Apple, Apple, Mango]`",
+      "`[Apple, Mango]`",
+      "Runtime Error",
+      "Compilation Error"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "HashSet stores each distinct element once. The set contains Apple and Mango; their iteration/printing order is not guaranteed."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Java program?\n\n```java\nLinkedList<Integer> list = new LinkedList<>();\nlist.add(1);\nlist.add(2);\nlist.add(3);\nlist.add(4);\nlist.remove(2);\nSystem.out.println(list);\n```",
+    "options": [
+      "`[1, 2, 3, 4]`",
+      "`[1, 2, 4]`",
+      "`[1, 3, 4]`",
+      "`[2, 3, 4]`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following Java program?\n\n```java\npublic class FindProduct {\n   public static int multiply(int arr[]) {\n      int product = 1;\n      try {\n         for (int i = 0; i < arr.length; i++) {\n            product *= arr[i];\n            if (arr[i] == 5)\n               throw new Exception();\n         }\n      }\n      catch (Exception e) {\n         System.out.println(\"Exception\");\n      }\n      finally {\n         System.out.println(\"End\");\n      }\n      return product;\n   }\n   public static void main(String[] args) {\n      int arr[] = {2, 5, 3};\n      System.out.println(multiply(arr));\n   }\n}\n```",
+    "options": [
+      "```text\nException\nEnd\n10\n```",
+      "```text\nException\nEnd\n30\n```",
+      "```text\nEnd\n30\n```",
+      "```text\nException\nEnd\n```"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output of the following Java program?\n\n```java\npublic class ExceptionHandlingDemo {\n    public static void main(String args[]) {\n         try {\n             int a, b;\n             b = 0;\n             a = 5 / b;\n             System.out.print(\"A\");\n         }\n         catch(ArithmeticException e) {\n             System.out.print(\"B\");\n         }\n         finally {\n             System.out.print(\"C\");\n         }\n    }\n}\n```",
+    "options": [
+      "A",
+      "B",
+      "AC",
+      "BC"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following Java program?\n\n```java\nimport java.util.ArrayList;\nimport java.util.Arrays;\npublic class ExceptionHandlingDemo {\n   public static int safeRemove(ArrayList<Integer> list) {\n      int value = 0;\n      try {\n         value = list.get(1);\n         list.remove(1);\n         value += list.get(1);\n      }\n      catch (IndexOutOfBoundsException e) {\n         System.out.println(\"IndexOutOfBoundsException\");\n         value = -1;\n      }\n      finally {\n         System.out.println(\"End\");\n      }\n      return value;\n   }\n   public static void main(String[] args) {\n      ArrayList<Integer> list = new ArrayList<>(Arrays.asList(10, 20, 30));\n      System.out.println(safeRemove(list));\n   }\n}\n```",
+    "options": [
+      "```text\nEnd\n50\n```",
+      "```text\nIndexOutOfBoundsException\nEnd\n-1\n```",
+      "```text\nEnd\n30\n```",
+      "```text\nEnd\n20\n```"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Given the following code of a generic class, what should replace the blank to make it work correctly?\n\n```java\npublic class Container<_____> {\n    private T value;\n    public void setValue(T value) {\n        this.value = value;\n    }\n    public T getValue() {\n        return value;\n    }\n}\n```",
+    "options": [
+      "T",
+      "Object",
+      "E",
+      "Any of the above."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "For the list {12, 15, 13, 20, 23, 27, 25, 36, 40}, how many elements will be compared to find 25 using linear search?",
+    "options": [
+      "`6`",
+      "`2`",
+      "`7`",
+      "`3`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following correctly replaces the blank in the following code to make it work?\n\n```java\npublic class Pair_______ {\n    private U first;\n    private V second;\n    public Pair(U first, V second) {\n        this.first = first;\n        this.second = second;\n    }\n    public void display() {\n        System.out.println(\"First: \" + first + \", Second: \" + second);\n    }\n}\n```",
+    "options": [
+      "`<U, V>`",
+      "`<U>,<V>`",
+      "`<U><V>`",
+      "`<first, second>`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following Java program?\n\n```java\npublic class RecursionDemo {\n    public static void printPattern(int n) {\n        if (n > 0) {\n            System.out.print(n + \" \");\n            printPattern(n - 1);\n            System.out.print(n + \" \");\n        }\n    }\n    public static void main(String[] args) {\n        printPattern(3);\n    }\n}\n```",
+    "options": [
+      "`3 2 1`",
+      "`3 2 1 1 2 3`",
+      "`1 2 3`",
+      "`1 2 3 3 2 1`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following Java program?\n\n```java\npublic class RecursionDemo {\n    public static void triangularNumbers(int n) {\n        if (n > 0) {\n            triangularNumbers(n - 1);\n            System.out.print((n * (n + 1)) / 2 + \" \");\n       }\n    }\n    public static void main(String[] args) {\n        triangularNumbers(4);\n    }\n}\n```",
+    "options": [
+      "`1 3 6 10`",
+      "`10 6 3 1`",
+      "`1 2 3 4`",
+      "`4 3 2 1`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following Java program?\n\n```java\npublic class RecursionDemo {\n    public static int sum(int n) {\n        if (n < 10) {\n            return 0;\n        }\n        else {\n            return sum(n / 10) + (n % 10);\n        }\n    }\n    public static void main(String[] args) {\n        System.out.println(sum(1234));\n    }\n}\n```",
+    "options": [
+      "`10`",
+      "`0`",
+      "`9`",
+      "`1`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Given the following list of sorted elements, how many elements of the list will be checked to find 25 using binary search?\n\n```java\n{12, 13, 15, 20, 23, 24, 25, 36, 40}\n```",
+    "options": [
+      "`3`",
+      "`2`",
+      "`7`",
+      "`8`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "If the list {29 18 45 7 16} is sorted in ascending order using selection sort, what will be the value of the list after the first pass over the outer loop?",
+    "options": [
+      "`{18 29 45 7 16}`",
+      "`{7 18 45 29 16}`",
+      "`{7 16 18 29 45}`",
+      "`{7 29 18 45 16}`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which are the correct low and high partitions of the array {98 54 20 61 99 3 65} assuming the middle element as pivot in quick sort?",
+    "options": [
+      "`{98 54 20} and {61 99 3 65}`",
+      "`{3 54 20} and {61 99 98 65}`",
+      "`{3 20 54} and {61 65 98 99}`",
+      "`{3 20 54 61} and {65 98 99}`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "In a list {25 31 14 58 66 47 98 40}, what are the values stored in the left partition and the right partition after the first partition in merge sort.",
+    "options": [
+      "`Left Partition = {25 31 14 58} and Right partition = {66 47 98 40}`",
+      "`Left Partition = {25 31 14 40 47} and Right partition = {66 98 58}`",
+      "`Left Partition = {14 25 31 58} and Right partition = {40 47 66 98}`",
+      "`Left Partition = {14 25 31 40 47} and Right partition = {58 66 98}`"
+    ],
+    "correct_index": 0
+  }
+]

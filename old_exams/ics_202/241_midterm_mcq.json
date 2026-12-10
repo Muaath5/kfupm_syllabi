@@ -1,0 +1,277 @@
+[
+  {
+    "question_text": "What is the correct recurrence relation for the number of multiplications carried out by hypo?\n\n```java\nint hypo(int a, int n) {\n    if (n == 1) return 0;\n    return hypo(a - 1, n - 1) * hypo(a + 1, n - 1);\n}\n```",
+    "options": [
+      "$T(n)=T(n-1)+T(n+1),\\ T(1)=0$",
+      "$T(n)=2T(n-1)+1,\\ T(1)=0$",
+      "$T(n)=2T(n-1)+n,\\ T(1)=0$",
+      "$T(n)=T(a-1)+T(a+1)+1,\\ T(1)=0$",
+      "$T(n)=T(n-1)+T(n+1)+1,\\ T(1)=0$"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Assume that S is an initially empty stack, `<>`, that holds string values. Note that values are stored such that the top element of the stack is the last element. The contents of Stack S after carrying out the following operations S.push(\"apple\"), S.push(\"banana\"), S.push(\"cherry\"), S.push(\"date\"), S.peek(), S.push(\"elderberry\"), S.pop(), S.push(\"fig\"), S.pop(), S.push(\"grape\"), S.peek(), S.pop() in the given order are:",
+    "options": [
+      "`<\"apple\", \"banana\", \"cherry\", \"grape\">`",
+      "None of the given answers is correct",
+      "`<\"apple\", \"banana\", \"cherry\", \"date\", \"elderberry\">`",
+      "`<\"apple\", \"banana\", \"cherry\", \"date\">`",
+      "`<\"apple\", \"banana\", \"cherry\", \"fig\">`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is wrong with the following recursive method?\n\n```java\npublic static int product(int[] x, int index) {\n    int prod = 1;\n    if (index == 0) return prod;\n    prod = x[index] * prod;\n    return product(x, --index);\n}\n```",
+    "options": [
+      "It does not contain a stopping (base) case.",
+      "The stopping (base) case is not reached if the initial value of index is positive.",
+      "It results in an infinite loop due to the statement -index inside the recursive method call.",
+      "The result is being stored in a local variable of the recursive method.",
+      "The recursive call is unreachable. Therefore, the method is not considered recursive."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "A circular doubly linked list of size n has one reference pointing to the first node. Which of the following statements is true?",
+    "options": [
+      "None of the given statements is correct.",
+      "Inserting a first node and inserting a last node will cost $\\Theta(1)$ and $\\Theta(n)$, respectively.",
+      "Inserting a first node and inserting a last node will both cost $\\Theta(1)$.",
+      "Inserting a first node and inserting a last node will cost $\\Theta(n)$ and $\\Theta(1)$, respectively.",
+      "Inserting a first node and inserting a last node will both cost $\\Theta(n)$."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Consider a doubly linked list of size n that has only one reference pointing to tail (the last element of the list). Which of the following methods can be implemented in Θ(1) time complexity? 1. Insertion at the front of the doubly linked list. 2. Insertion at the end of the doubly linked list. 3. Deletion of the front node of the doubly linked list. 4. Deletion of the last node of the doubly linked list.",
+    "options": [
+      "1, 2 and 4.",
+      "2 and 4.",
+      "1, 3 and 4.",
+      "1 and 3.",
+      "None of the methods can be implemented in $\\Theta(1)$ time complexity."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Consider a singly linked list of size n that has only one reference pointing to tail (the last element of the list). Which of the following methods can be implemented in O(n) time complexity? 1. Insertion at the front of the singly linked list. 2. Insertion at the end of the singly linked list. 3. Deletion of the front node of the singly linked list. 4. Deletion of the last node of the singly linked list.",
+    "options": [
+      "1, 2 and 3.",
+      "`2.`",
+      "1 and 2.",
+      "1, 2, 3 and 4.",
+      "None of the methods can be implemented in $O(n)$ time complexity."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Assume that P is an initially empty priority queue, `<>`, that holds a pair of values (info, priority), where info is a string data value and priority is the priority of the element. Assume that a larger integer priority value indicates higher priority. Note that values are stored such that the dequeue removes the first element. The contents of Priority Queue P after carrying out the following operations: Q.enqueue((\"apple\",12)) , Q.enqueue((\"banana\",15)) , Q.enqueue((\"cherry\",13)) , Q.enqueue((\"date\",11)) , Q.enqueue((\"fig\",14)) , Q.peek() , Q.peek() , Q.dequeue() , Q.enqueue((\"grape\",19)) , Q.dequeue() , Q.enqueue((\"kiwi\",17)) , Q.enqueue((\"lemon\",18)) , Q.peek() in the given order are:",
+    "options": [
+      "`<(\"grape\",19), (\"kiwi\",17), (\"lemon\",18), (\"banana\",15)>`",
+      "`<(\"lemon\",18), (\"kiwi\",17)>`",
+      "`<(\"date\",11)>`",
+      "`<(\"fig\",14), (\"cherry\",13), (\"apple\",12), (\"date\",11)>`",
+      "None of the given answers is correct"
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Assume that Q is an initially empty queue, `<>`, that holds string values. Note that values are stored such that the front of the queue is the first element, and the rear of the queue is the last element. The contents of Queue Q after carrying out the following operations Q.enqueue(\"apple\"), Q.enqueue(\"banana\"), Q.enqueue(\"cherry\"), Q.peek(), Q.enqueue(\"date\"), Q.dequeue(), Q.enqueue(\"elderberry\"), Q.dequeue(), Q.enqueue(\"fig\"), Q.peek() in the given order are:",
+    "options": [
+      "`<\"banana\", \"cherry\", \"date\">`",
+      "`<\"cherry\", \"date\", \"elderberry\", \"fig\">`",
+      "`<\"banana\", \"cherry\", \"date\", \"elderberry\">`",
+      "`<\"cherry\", \"date\", \"elderberry\">`",
+      "None of the given answers is correct"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Consider the given binary search tree. if the root will be deleted, the new root can be\n\n![Diagram](assets/241_midterm_mcq/q09.png)",
+    "options": [
+      "73 or 91",
+      "40 or 73",
+      "20 or 91",
+      "53 or 58",
+      "58 or 69"
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Which of the following asymptotic expressions is not correct",
+    "options": [
+      "$n^2\\in O(n)$",
+      "$\\log n\\in\\Theta(\\log(n^2))$",
+      "$n^2\\in\\Omega(n^2)$",
+      "$n^2\\in\\Omega(n)$",
+      "$n\\in O(n)$"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following is True?",
+    "options": [
+      "$2^n\\in\\Theta(n^n)$",
+      "$n^2\\in\\Omega(n!)$",
+      "$2^n\\in\\Theta(3^n)$",
+      "$2^n\\in O(n^n)$",
+      "$n^2\\in\\Theta(2^n)$"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which statement is true regarding to recursive algorithms?",
+    "options": [
+      "Recursive algorithms can express some problems with less code.",
+      "Recursive algorithms are harder to understand.",
+      "Recursive algorithms have less memory requirements than iterative algorithms.",
+      "Recursive algorithms need not have a stopping criteria.",
+      "More than one given statement is true."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "We create a binary search tree B1 by inserting the numbers 1, 2, 3, 4, 5, respectively into an empty binary search tree. We create another binary search tree B2 by inserting the preceding numbers into an empty binary search tree in the reverse order. What is the value of the difference between the right-most element of B1 and the left-most element of B2?",
+    "options": [
+      "`5`",
+      "`2`",
+      "`4`",
+      "`3`",
+      "`1`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is a nested recursive method?",
+    "options": [
+      "A recursive method that contains a recursive call, in which one of its parameters is a recursive call.",
+      "A method x that contains a method call to a different method y that, in turn, calls method x.",
+      "A recursive method that contains a method call to a different recursive method.",
+      "A recursive method that is equivalent to an iterative method containing nested loops.",
+      "A recursive method that does not have an equivalent iterative method."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Formulate the running time of the following code in summation form. Assume $n$ is a positive power of 2.\n\n```java\nint count = 0;\nint i = 1;\nwhile (i <= n) {\n    for (int j = i; j >= 1; j--) count++;\n    i *= 2;\n}\n```",
+    "options": [
+      "$\\sum_{x=1}^{\\log_2 n}\\sum_{j=1}^{2^x}1$",
+      "$\\sum_{x=0}^{\\log_2 n}\\sum_{j=1}^{2^x}1$",
+      "$\\sum_{i=1}^{n}\\sum_{j=1}^{i}j$",
+      "$\\sum_{i=1}^{n}\\sum_{j=1}^{i}1$",
+      "$\\sum_{i=1}^{n}\\sum_{j=i}^{1}1$"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What are the best-case and worst-case time complexities of the following code?\n\n```java\nstatic int method(int n, int a) {\n    int sum = 0;\n    if (a == 1) {\n        for (int i = 1; i <= n; i++) sum += i;\n    } else {\n        for (int i = n; i >= 1; i /= 2) sum += i;\n    }\n    return sum;\n}\n```",
+    "options": [
+      "Best case $\\Theta(n)$, worst case $\\Theta(\\log  n)$",
+      "Best case $\\Theta(\\log  n)$, worst case $\\Theta(n \\log  n)$",
+      "Best case $\\Theta(\\log  n)$, worst case $\\Theta(n)$",
+      "Best case $\\Theta(n)$, worst case $\\Theta(n)$",
+      "Best case $\\Theta(n)$, worst case $\\Theta(n \\log  n)$"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "List the sequence of nodes visited by postorder traversals of the following tree?\n\n![Diagram](assets/241_midterm_mcq/q17.png)",
+    "options": [
+      "G D H I E B A J F C",
+      "A B D G E H I C F J",
+      "G D H I E B J F C A",
+      "G D B H E I A C J F",
+      "G D B H I E J F C A"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Consider the following expression that contains various delimiters: {[a + b ∗(c/d) -e] + (f + g ∗h)} A stack is used to check for matching delimiters , [], and () in the expression. Which of the following best describes the state of the stack at the moment when the first mismatch is detected, if any?",
+    "options": [
+      "The stack is empty, as all delimiters are correctly matched.",
+      "`The stack contains [ at the top and { at the bottom, indicating a mismatch.`",
+      "`The stack contains ( at the top and {, [, } below it, indicating a mismatch between [ and }.`",
+      "None of the given answers is correct.",
+      "`The stack contains ( at the top and [, { below it, with no mismatch detected yet.`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "How many times does Statement 1 execute when method1(n) is called?\n\n```java\nstatic int method1(int n) {\n    int result = 0;\n    for (int i = 0; i <= n; i++) result += method2(i);\n    return result;\n}\nstatic int method2(int n) {\n    int count = 0;\n    for (int i = 1; i <= n; i++)\n        count++; // Statement 1\n    return count;\n}\n```",
+    "options": [
+      "$n^2$",
+      "$\\frac{n(n-1)}2$",
+      "$\\frac{n(n+1)}2$",
+      "$n$",
+      "$\\frac{n(n+2)}2$"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "The binary search tree shown below was constructed by inserting a sequence of items into an empty tree. Which of the following input sequences will not produce this binary search tree?\n\n![Diagram](assets/241_midterm_mcq/q20.png)",
+    "options": [
+      "`5, 9, 3, 7, 6, 8, 4, 12, 20`",
+      "`5, 9, 3, 6, 7, 8, 4, 12, 20`",
+      "`5, 3, 4, 9, 12, 7, 8, 6, 20`",
+      "`5, 9, 7, 3, 8, 12, 6, 4, 20`",
+      "`5, 9, 7, 8, 6, 12, 20, 3, 4`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the correct recurrence relation for the number of additions carried out by triangular?\n\n```java\npublic static int triangular(int n) {\n    if (n == 0) return 0;\n    return n + triangular(n - 1);\n}\n```",
+    "options": [
+      "$T(n)=T(n-1)+n,\\ T(0)=1$",
+      "$T(n)=T(n-1)+T(n)+1,\\ T(0)=0$",
+      "$T(n)=T(n-1)+1,\\ T(0)=0$",
+      "$T(n)=T(n-1)+1,\\ T(0)=1$",
+      "$T(n)=T(n-1)+n,\\ T(0)=0$"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Consider that N distinct elements (N > 3) are inserted into an initially empty binary search tree (BST). Which of the following statements are true?",
+    "options": [
+      "The best-case height is $O(n)$.",
+      "The best-case height is $O(\\log n)$.",
+      "The worst-case height is $O(n)$.",
+      "The worst-case height is $O(\\log n)$.",
+      "More than one given answer is correct."
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "What is the output of the following Java code?\n\n```java\npublic class MyRecursion {\n    public static void main(String[] args) { f(\"KFUPM\", 4); }\n    public static void f(String s, int index) {\n        if (index > 0) {\n            System.out.print(s.charAt(index));\n            f(s, index - 1);\n            System.out.print(s.charAt(index - 1));\n            f(s, index - 2);\n        }\n    }\n}\n```",
+    "options": [
+      "`MPUFFUPFFMUFFU`",
+      "None of the given answers is correct.",
+      "No output is generated due to a runtime error.",
+      "`MUFFKPPFKUUFFK`",
+      "`MPUFKFUFKPUFKF`"
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Consider an implementation of Singly Linked List where there is no tail reference, just a head reference. The most efficient implementation of concatenating List b of size n at the end of List a of size m cannot be performed in less than",
+    "options": [
+      "$\\Theta(m\\log n)$",
+      "$\\Theta(m+n)$",
+      "$\\Theta(n)$",
+      "$\\Theta(mn)$",
+      "$\\Theta(m)$"
+    ],
+    "correct_index": 4
+  },
+  {
+    "question_text": "Which of the following is True?",
+    "options": [
+      "$\\lim_{n\\to\\infty}f(n)/g(n)=c\\in\\mathbb Z^+\\implies f(n)\\notin O(g(n))$",
+      "$\\lim_{n\\to\\infty}f(n)/g(n)=\\infty\\implies f(n)\\in O(g(n))$",
+      "$\\lim_{n\\to\\infty}f(n)/g(n)=0\\implies f(n)\\notin\\Omega(g(n))$",
+      "$\\lim_{n\\to\\infty}f(n)/g(n)=0\\implies f(n)\\notin o(g(n))$",
+      "$\\lim_{n\\to\\infty}f(n)/g(n)=\\infty\\implies f(n)\\notin\\Omega(g(n))$"
+    ],
+    "correct_index": 2
+  }
+]

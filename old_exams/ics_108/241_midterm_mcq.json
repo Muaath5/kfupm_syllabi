@@ -1,0 +1,202 @@
+[
+  {
+    "question_text": "How many elements does the array declaration create?\n\n```java\nint[] scores = new int[10];\nscores[0] = 25;\nscores[1] = 22;\nscores[2] = 18;\nscores[3] = 28;\n```",
+    "options": [
+      "`0`",
+      "`4`",
+      "`9`",
+      "`10`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which best describes what is output? Assume v is a large array of ints.\n\n```java\nint i;\nint s;\ns = v[0];\nfor (i = 0; i < N_SIZE; ++i) {\n   if (s > v[i]) {\n      s = v[i];\n   }\n}\nSystem.out.println(s);\n```",
+    "options": [
+      "first value in v",
+      "max value in v",
+      "min value in v",
+      "last value in v"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "How many references are declared?\n\n```java\nDog labrador = new Dog();\nDog poodle;\nDog beagle = new Dog();\npoodle = beagle;\n```",
+    "options": [
+      "`2`",
+      "`3`",
+      "`4`",
+      "Error: Illegal assignment statement"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Given two integer arrays, largerArray with 4 elements, and smallerArray with 3 elements. What is the result after this code executes?\n\n```java\nfor (i = 0; i < 4; ++i) {\n   largerArray[i] = smallerArray[i];\n}\n```",
+    "options": [
+      "All the elements of largerArray will get copied to smallerArray.",
+      "Some of the elements of largerArray will get copied to smallerArray.",
+      "All of the elements of smallerArray will get copied to largerArray.",
+      "Error: The two arrays are not the same size."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is output?\n\n```java\npublic static void changeRainfall(double [] dailyRain) {\n   dailyRain[0] = 0.1;\n}\npublic static void main(String args[]) {\n   double [] rainValues = new double[2];\n   rainValues[0] = 2.9;\n   rainValues[1] = 1.3;\n   changeRainfall(rainValues);\n   System.out.println(rainValues[0]);\n}\n```",
+    "options": [
+      "2.9",
+      "1.3",
+      "0.1",
+      "an array reference"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which XXX calls the alternative constructor?\n\n```java\npublic class Student {\n   private double myGPA;\n   private int myId;\n   public Student(int id, double gpa) {\n      myId = id;\n      myGPA = gpa;\n   }\n   public Student() {\n      XXX\n   }\n}\n```",
+    "options": [
+      "`this(0)`",
+      "`this(0.0);`",
+      "`this();`",
+      "`this(0, 0.0);`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Given an array with values 5, 10, 15, 20, 25, what are the fewest number of swaps needed to reverse the list?",
+    "options": [
+      "`2`",
+      "`3`",
+      "`4`",
+      "`5`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which is true?",
+    "options": [
+      "A private helper method can be called by a class user",
+      "A private helper method can call public methods in the same class",
+      "A private helper method can not call other private methods in the same class",
+      "A private helper method can be called from main( ) in another class"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output for the call displayTime(2, 24, 65)?\n\n```java\npublic static void displayTime(int hr, int min, int sec) {\n   if(hr < 1 || hr > 12) {\n      System.out.print(\"Error: hour \");\n      hr = 1;\n   }\n   if(min < 1 || min > 59) {\n      System.out.print(\"Error: minute \");\n      min = 1;\n   }\n   if(sec < 1 || sec > 59) {\n      System.out.print(\"Error: second \");\n      sec = 1;\n   }\n   System.out.println(hr + \":\" + min + \":\" + sec);\n}\n```",
+    "options": [
+      "2:24:65",
+      "2:24:1",
+      "Error: second 2:24:65",
+      "Error: second 2:24:1"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which XXX assigns the parameter to the instance member?\n\n```java\npublic class Student {\n   private double gpa;\n   public void setGPA(double gpa) {\n      XXX\n   }\n}\n```",
+    "options": [
+      "this = gpa",
+      "`this.gpa = gpa;`",
+      "`double gpa = this.gpa;`",
+      "`gpa = this.gpa;`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Select all lines that demonstrate unboxing.\n\n```java\nInteger intValue = Integer.valueOf(\"1999\"); // line 1\nDouble myScore = 30.2; // line 2\nint yourScore = myScore.intValue(); // line 3\nCharacter yourGrade = 'A'; // line 4\nchar myGrade = yourGrade; // line 6\n```",
+    "options": [
+      "`1, 2, 4`",
+      "`1, 3`",
+      "`3`",
+      "`6`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which XXX completes countProbation( ) to return the number of students with a GPA below parameter lowGrade?\n\n```java\npublic class Roster {\n   private ArrayList<Student> studentList;\n   public int countProbation(double lowGrade) {\n      int count = 0;\n      for(int i = 0; i < studentList.size(); ++i) {\n         Student s = studentList.get(i);\n         if (XXX < lowGrade){\n            ++count;\n         }\n      }\n      return count;\n   }\n}\n```",
+    "options": [
+      "`studentList.getGPA()`",
+      "`s.getGPA()`",
+      "`getGPA()`",
+      "s"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which is true?\n\n```java\npublic class Vehicle {\n   protected String name;\n   private int ID;\n}\npublic class Car extends Vehicle {\n   protected int miles;\n}\n```",
+    "options": [
+      "Car members have access to Vehicle ID",
+      "Vehicle members have access to Car miles",
+      "Car members do not have access to any Vehicle members",
+      "Car members have access to Vehicle name"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which signature declares a public no-argument constructor for a Student class?",
+    "options": [
+      "`public Student( )`",
+      "`public void Student( )`",
+      "`private void Student( )`",
+      "`private Student( )`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which type of relationship is depicted between Student and School?\n\n```java\npublic class Student {\n   private String name;\n}\npublic class School {\n   Student s;\n}\n```",
+    "options": [
+      "Has-a",
+      "Is-a",
+      "Kind-of",
+      "There is no relationship between the two classes"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is output?\n\n```java\npublic class KitchenAppliance {\n   protected String appName;\n   protected String appUse;\n   public void setDetails(String name, String use) {\n      appName = name;\n      appUse = use;\n   }\n   public void printDetails() {\n      System.out.println(\"Name: \" + appName);\n      System.out.println(\"Use: \" + appUse);\n   }\n}\npublic class Blender extends KitchenAppliance {\n   private double appPrice;\n   void setPrice(double price) {\n      appPrice = price;\n   }\n   public void printDetails () {\n      super.printDetails();\n      System.out.println(\"Price: $\" + appPrice);\n   }\n   public static void main(String [] args) {\n      Blender mxCompany = new Blender();\n      mxCompany.setDetails(\"Blender\", \"blends food\");\n      mxCompany.setPrice(145.99);\n      mxCompany.printDetails();\n   }\n}\n```",
+    "options": [
+      "```text\nName: Blender\nUse: blends food\n```",
+      "```text\nName: Blender\nPrice: $145.99\n```",
+      "```text\nName: Blender\nUse: blends food\nPrice: $145.99\n```",
+      "`Price: $145.99`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is output?\n\n```java\npublic class Vehicle {\n   public void drive(){\n      System.out.println(\"Driving vehicle\");\n   }\n}\npublic class Plane extends Vehicle {\n   @Override\n   public void drive(){\n      System.out.println(\"Flying plane\");\n   }\n   public static void main(String args[]) {\n      Vehicle myVehicle = new Plane();\n      myVehicle.drive();\n   }\n}\n```",
+    "options": [
+      "```text\nDriving vehicle\nFlying plane\n```",
+      "syntax error",
+      "Flying plane",
+      "Driving vehicle"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is output?\n\n```java\nInteger value1 = new Integer(20);\nInteger value2 = new Integer(20);\nif(value1 == value2) {\n   System.out.print(\"equal values\");\n}else {\n   System.out.print(\"not equal references\");\n}\nif(value1.equals(value2)) {\n   System.out.print(\" and equal values\");\n}else {\n   System.out.print(\" and not equal references\");\n}\n```",
+    "options": [
+      "equal values and not equal references",
+      "equal values and equal values",
+      "not equal references and not equal references",
+      "not equal references and equal values"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is output?\n\n```java\npublic abstract class People {\n   protected String name;\n   protected int age;\n   public abstract void PrintInfo();\n   public void PrintInformation() {\n      System.out.println(\"In Base Class People\");\n   }\n}\npublic class Teacher extends People {\n   private int experience;\n   public void PrintInfo() {\n      System.out.println(\"In Child Class Teacher\");\n   }\n}\npublic class Principal extends Teacher {\n   public void PrintInformation() {\n      System.out.println(\"In Child Class Principal\");\n  }\n   public static void main(String args[]) {\n      Principal tim;\n      tim = new Principal();\n      tim.PrintInfo();\n   }\n}\n```",
+    "options": [
+      "In Child Class Principal",
+      "In Child Class Teacher",
+      "In Base Class People",
+      "Error: Compiler error"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which is true?",
+    "options": [
+      "A class can implement only one interface",
+      "A class can inherit from multiple classes",
+      "An interface can implement multiple classes",
+      "A class can implement multiple interfaces"
+    ],
+    "correct_index": 3
+  }
+]

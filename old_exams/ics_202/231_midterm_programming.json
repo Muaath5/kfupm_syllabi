@@ -1,0 +1,14 @@
+[
+  {
+    "question_text": "**Question 1**\n\nDevelop a recursive method that receives a nonempty array of digits (0-9) and returns true if it is a palindrome, and false otherwise. A palindrome reads the same from left to right and right to left.",
+    "solution": "```java\npublic boolean isPalindrome(int[] input) {\n    return isPalindrome(input, 0, input.length - 1);\n}\nprivate boolean isPalindrome(int[] input, int low, int high) {\n    if (low >= high) return true;\n    if (input[low] != input[high]) return false;\n    return isPalindrome(input, low + 1, high - 1);\n}\n```"
+  },
+  {
+    "question_text": "**Question 3**\n\nDevelop `removeEven(DLL<Integer> list)` to remove all nodes containing even integers from a doubly linked list. Assume the method is defined inside DLL, so its private node fields are accessible.",
+    "solution": "```java\npublic void removeEven(DLL<Integer> list) {\n    DLL<Integer>.DLLNode<Integer> p = list.head;\n    while (p != null) {\n        DLL<Integer>.DLLNode<Integer> next = p.next;\n        if (p.info % 2 == 0) {\n            if (p.prev == null) list.head = p.next;\n            else p.prev.next = p.next;\n            if (p.next == null) list.tail = p.prev;\n            else p.next.prev = p.prev;\n        }\n        p = next;\n    }\n}\n```\n\nThis handles empty lists, consecutive even nodes, and removal of the head or tail."
+  },
+  {
+    "question_text": "**Question 4**\n\nGiven an integer x and a stack s containing n integers, write an algorithm that returns true if x occurs in s and false otherwise. Leave s unchanged and use only public stack operations.",
+    "solution": "```java\nboolean searchStack(int x, Stack<Integer> s) {\n    Stack<Integer> temp = new Stack<>();\n    boolean found = false;\n    while (!s.isEmpty() && !found) {\n        int value = s.pop();\n        temp.push(value);\n        if (value == x) found = true;\n    }\n    while (!temp.isEmpty()) s.push(temp.pop());\n    return found;\n}\n```"
+  }
+]

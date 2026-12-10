@@ -1,0 +1,205 @@
+[
+  {
+    "question_text": "What is the error in readFile()?\n\n```java\npublic void readFile(){\n   FileInputStream fbStream = null;\n   Scanner inFS = null;\n   int value = 0;\n   fbStream = new FileInputStream(\"data.txt\");\n   inFS = new Scanner(fbStream);\n   value = inFS.nextInt();\n   System.out.println(\"Value: \" + value);\n   fbStream.close();\n}\n```",
+    "options": [
+      "There is a data input mismatch.",
+      "`readFile( ) does not throw IOException.`",
+      "inFS is not closed.",
+      "The code has no errors."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is output given the user input three blind mice?\n\n```java\nSystem.out.print(\"Enter info: \");\nScanner keyboard = new Scanner(System.in);\nString info = keyboard.nextLine();\nScanner inputScnr = new Scanner(info);\nint item1 = inputScnr.nextInt();\nString item2 = inputScnr.next();\nString item3 = inputScnr.next();\nSystem.out.println(item1 + \" \" + item2 + \" \" + item3);\n```",
+    "options": [
+      "mice blind three",
+      "three blind mice",
+      "three three three",
+      "Error: input mismatch exception"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which XXX completes the code to read every integer from file \"data.txt\"?\n\n```java\nFileInputStream inputStream = null;\nScanner inFS = null;\nint total = 0;\ninputStream = new FileInputStream(\"data.txt\");\ninFS = new Scanner(inputStream);\nwhile(XXX){\n   total = total + inFS.nextInt();\n}\nSystem.out.println(\"Total: \" + total);\n```",
+    "options": [
+      "`inputStream.hasNextInt()`",
+      "total != 0",
+      "`inFS.hasNextInt( )`",
+      "`inFS.eof() == false`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the correct order of catch blocks when handling multiple exceptions?",
+    "options": [
+      "Specific exception first, then generic exception.",
+      "Generic exception first, then specific exception.",
+      "Order does not matter.",
+      "Only one catch block is allowed."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following is the conventional base class used to define a user-defined checked exception in Java?\n\n```java\npublic class MyException _____ {\n    public MyException(String message) {\n        super(message);\n    }\n}\n```",
+    "options": [
+      "extends Throwable",
+      "extends Exception",
+      "implements Exception",
+      "extends Error"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output of the following code snippet?\n\n```java\npublic class Test {\n    public static void main(String[] args) {\n        try {\n            validate(0);\n        } catch (Exception e) {\n            System.out.println(e.getMessage());\n        }\n    }\n    public static void validate(int num) throws Exception {\n        if (num < 0) {\n            throw new Exception(\"Negative number not allowed\");\n        }\n    }\n}\n```",
+    "options": [
+      "Negative number not allowed",
+      "MyException",
+      "No output",
+      "Runtime error"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "validate(0) does not enter the num < 0 branch, so nothing is printed. An extra closing brace in the source was removed."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code snippet?\n\n```java\npublic class Q {\n    public static void main(String[] args) {\n        method1();\n    }\n    public static void method1(){\ntry{\nint[] a = {1, 0, 8};\nfor (int i : a) {\nSystem.out.print( i/i + \" \");\n}\n}\ncatch(Exception e){ System.out.println(e);}\nfinally{ System.out.println(\"The end!\");}\n}\n}\n```",
+    "options": [
+      "1 NaN 1 The end!",
+      "1 NaN 1",
+      "1 java.lang.ArithmeticException: / by zero",
+      "1 java.lang.ArithmeticException: / by zero The end!"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output of the following code snippet?\n\n```java\npublic class Q {\n    public static void main(String[] args) {\n        method1(-5);\n    }\n    public static void method1(int x){\n        try{\n            System.out.print(method2(x));\n            System.out.print(\" success\");\n           }\n        catch(Exception e){\n           System.out.println(e.getMessage());\n        }\n    }\n    public static int method2(int a) throws Exception{\n        if(a < 0){\n            throw new Exception(\"Exception:negative number of \" + a);\n        }\n        return a;\n    }\n}\n```",
+    "options": [
+      "`-5`",
+      "-5 Exception:negative number of -5",
+      "Exception:negative number of -5 success",
+      "Exception:negative number of -5"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the purpose of the keyword ‘extends’ in Java Generics?",
+    "options": [
+      "It specifies an exception type",
+      "It indicates the superclass of a class",
+      "It restricts the generic type to be a subclass or the same as the specified type",
+      "It has no meaning in generics"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Would this code produce an error? If yes, in which line does the first error occur.\n\n```java\nList<int> list = new ArrayList<int>();\nlist.add(\"1\");\nlist.add(2)\nlist.add(3);\n```",
+    "options": [
+      "`1`",
+      "`2`",
+      "`3`",
+      "No error"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following recursive function when called with printNumbers(5)?\n\n```java\nvoid printNumbers(int n) {\n    if (n > 0)\n        printNumbers(n - 1);\n    System.out.print(n + \" \");\n}\n```",
+    "options": [
+      "`5 4 3 2 1 0`",
+      "`0 1 2 3 4 5`",
+      "`5`",
+      "`1`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following recursive function when called with printNumbers(5)?\n\n```java\nvoid printNumbers(int n) {\n    System.out.print(n + \" \");\n    if (n > 0)\n        printNumbers(n - 1);\n}\n```",
+    "options": [
+      "`5 4 3 2 1 0`",
+      "`0 1 2 3 4 5`",
+      "`5`",
+      "`1`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be printed after executing the following lines?\n\n```java\nSet<String> set = new TreeSet<>();\nset.add(\"A\");\nset.add(\"B\");\nset.add(\"C\");\nset.add(\"A\");\nset.add(\"B\");\nset.add(\"D\");\nSystem.out.println(set.size());\n```",
+    "options": [
+      "`3`",
+      "`4`",
+      "`5`",
+      "`6`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be printed after executing the following lines?\n\n```java\nHashMap<String, Integer> hashMap = new HashMap<>();\nhashMap.put(\"a\", 1);\nhashMap.put(\"b\", 1);\nhashMap.put(\"a\", hashMap.get(\"a\")+hashMap.get(\"b\"));\nhashMap.put(\"a\", hashMap.get(\"a\")+hashMap.get(\"b\"));\nSystem.out.println(hashMap.get(\"a\"));\n```",
+    "options": [
+      "`0`",
+      "`1`",
+      "`2`",
+      "`3`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which of the following best describes Linear Search?",
+    "options": [
+      "Searching through an array sequentially from start to end.",
+      "Dividing the array into halves and searching each half.",
+      "Repeatedly comparing target with the middle element.",
+      "Sorting the array before searching."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is a necessary condition for binary search to work correctly?",
+    "options": [
+      "The array must have an odd length.",
+      "The array must be sorted.",
+      "The array must contain only positive numbers.",
+      "The array must have an even length."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which of the following best describes selection sort?",
+    "options": [
+      "It selects an element and places it in the correct position within a sorted subarray.",
+      "It swaps adjacent elements if they are in the wrong order.",
+      "It divides the array into sorted and unsorted parts and repeatedly selects the minimum from the unsorted part.",
+      "It merges two sorted subarrays into a larger sorted array."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the main concept of insertion sort?",
+    "options": [
+      "Selecting the smallest element from the array and swapping it with the first element.",
+      "Inserting each element into its correct position within the already sorted part of the array.",
+      "Dividing the array into two halves and sorting them recursively.",
+      "Repeatedly partitioning the array into smaller subarrays and sorting them."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the fundamental technique used in Merge sort?",
+    "options": [
+      "Repeatedly inserting elements into their correct positions.",
+      "Partitioning the array and sorting each part separately.",
+      "Merging two sorted subarrays into a single sorted array.",
+      "Selecting the smallest element and swapping it to the front."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "How does merge sort handle merging two sorted subarrays?",
+    "options": [
+      "By comparing the smallest elements of each subarray and merging them in sorted order.",
+      "By swapping elements between the two subarrays until they are merged.",
+      "By finding a pivot and partitioning the subarrays around it.",
+      "By moving elements to their correct position directly."
+    ],
+    "correct_index": 0
+  }
+]

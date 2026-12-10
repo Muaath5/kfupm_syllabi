@@ -1,0 +1,255 @@
+[
+  {
+    "question_text": "Which of the following trees is a full binary tree, but is not a complete binary tree?",
+    "options": [
+      "![Diagram](assets/242_midterm_mcq/q01_a.png)",
+      "![Diagram](assets/242_midterm_mcq/q01_b.png)",
+      "![Diagram](assets/242_midterm_mcq/q01_c.png)",
+      "None of the answers given is correct."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following java code?\n\n```java\npublic class MyRecursion {\npublic static void main(String [ ] args) {\nf (\"KFUPM\", 4);\n}\npublic static void f(String s , int index) {\n if (index > 0) {\nSystem.out.print(s.charAt(index));\nf(s, index-1);\nSystem.out.print(s.charAt(index-1));\nf(s, index-2);\n}\n}\n}\n```",
+    "options": [
+      "`MUFFKPPFKUUFFK`",
+      "None of the answers given is correct.",
+      "`MPUFFUPFFMUFFU`",
+      "`MPUFKFUFKPUFKF`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which of the following asymptotic expressions is incorrect?",
+    "options": [
+      "$n^2+10n+1\\in\\Theta(n^2)$",
+      "$n^2+10n+1\\in O(n^2)$",
+      "$n^2+10n+1\\in\\Omega(n)$",
+      "$n^2+10n+1\\in o(n^2)$"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Consider a doubly linked list with head at 10, tail at 22, and elements `<10,12,14,16,18,20,22>`. After this code, the resulting list is:\n\n```java\np = tail.prev;\nwhile (p.prev != head) {\n    p.prev = p.prev.prev;\n    p.prev.next = p;\n    p = p.prev;\n}\n```",
+    "options": [
+      "None of the answers given is correct.",
+      "`<10,12,16,20,22>`",
+      "`<12,16,20>`",
+      "`<10,12,16,20>`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Consider this algorithm, whose two input arrays both have size $n$. Its best-case time complexity is:\n\n```java\nboolean arraysComparison(int[] arr1, int[] arr2) {\n    int n = arr1.length;\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < n; j++)\n            if (arr1[i] > arr2[j] && arr1[i] - arr2[j] > 5)\n                return true;\n    }\n    return false;\n}\n```",
+    "options": [
+      "$\\Theta(1)$.",
+      "$\\Theta(\\log  n)$.",
+      "$\\Theta(n)$.",
+      "$\\Theta(n^2)$."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Consider the following algorithm to multiply two n× n input matrices A and B:\n\n```java\npublic static int[][] multiplyMatrices(int[][] A, int[][] B) {\n    int n = A.length; // Size of the matrices\n    int[][] C = new int[n][n]; // Resultant matrix initialized to zero\n    // Perform matrix multiplication\n    for (int i = 0; i < n; i++) {\n        for (int j = 0; j < n; j++) {\n            for (int k = 0; k < n; k++) {\n                C[i][j] += A[i][k] * B[k][j]; // Multiply and accumulate\n            }\n        }\n    }\n    return C; // Return the resultant matrix\n}\n```\n\nThe space complexity of the above algorithm is",
+    "options": [
+      "$\\Theta(1)$.",
+      "$\\Theta(n)$.",
+      "$\\Theta(n^2)$.",
+      "$\\Theta(n^3)$."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "The depth-first pre-order traversal of the following general tree is:\n\n![Diagram](assets/242_midterm_mcq/general_tree.png)",
+    "options": [
+      "`CBDEAGFHKJLPMQN`",
+      "`ABCDEFGHJKLMNPQ`",
+      "`ABFJCDEGHKLMNPQ`",
+      "`ABCDEFGHJKLMPQN`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "The depth-first post-order traversal of the following general tree is:\n\n![Diagram](assets/242_midterm_mcq/general_tree.png)",
+    "options": [
+      "`CBDEAGFHKJLPMQN`",
+      "`PQCDEGHKLMNBFJA`",
+      "`CDEBGHFKLPQMNJA`",
+      "`CDEBAGHFKLPQMNJ`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Consider a circular singly linked list `<30,40,51,62,73,82,19>`, with last pointing to 19. After this code, the resulting list is:\n\n```java\np = last;\nint i = 0;\nwhile (p.next != last) {\n    p = p.next;\n    if (i % 2 == 0) p.next = p.next.next;\n    i++;\n}\n```",
+    "options": [
+      "`<30,51,62,82,19>`",
+      "`<30,40,62,82>`",
+      "`<30,51,62,82>`",
+      "`<30,40,62,82>`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following statements is correct, with respect to the average case time complexity of a given algorithm?",
+    "options": [
+      "The time complexity of the algorithm when the input size is (1 + n)/2.",
+      "The time complexity of the algorithm when the input size is $n/2$.",
+      "The expected amount of time an algorithm takes to complete, averaged over all inputs of size $n$.",
+      "The average value of the best case time complexity and the worst case time complexity."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Consider the following recursive factorial method:\n\n```java\nlong factorial(int n) {\n    if (n == 0) return 1;\n    return n * factorial(n - 1);\n}\n```\n\nIts multiplication count satisfies $T(0)=0$ and $T(n)=T(n-1)+1$ for $n>0$. Its time complexity is:",
+    "options": [
+      "$\\Theta(1)$",
+      "$\\Theta(n)$",
+      "$\\Theta(2^n)$",
+      "$\\Theta(n^2)$"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Assume that Q is an initially empty queue, `<>`, that holds integer values. Note that values are stored such that the front of the queue is the first element and the rear of the queue is the last element. The contents of Queue Q after carrying out the following operations Q.enqueue(13) , Q.enqueue(18) , Q.enqueue(4) , Q.enqueue(0) , Q.enqueue(5) , Q.peek() , Q.peek() , Q.enqueue(1) , Q.dequeue() , Q.dequeue() , Q.enqueue(16) ,  Q.enqueue(2) , Q.dequeue() , Q.enqueue(17) , Q.enqueue(10) , Q.peek() , Q.dequeue() , Q.dequeue(). in the given order are:",
+    "options": [
+      "`<1,16,2,17,10>`",
+      "`<13,18>`",
+      "`<13,8,4,0,16>`",
+      "`<7,10>`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "In the delimiter-matching algorithm, what is the stack after processing the second `[` (the one after the second `{`) in the sequence below? Show the bottom of the stack first.\n\n```text\n{ [ ( { } ) { [ ( ) } ] ] }\n```",
+    "options": [
+      "`{, [, (, {, }, ), {, [`",
+      "`}, )`",
+      "`{, [, (, {, {, [`",
+      "`{, [, {, [`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "In the following binary tree, where is node 31 located? Count the root as level 0 and a leaf as height 0.\n\n![Diagram](assets/242_midterm_mcq/q14_tree.png)",
+    "options": [
+      "level 2 with height 2.",
+      "level 1 with height 3.",
+      "level 1 with height 2.",
+      "level 2 with height 3."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Consider the following code snippet.\n\n```java\nvoid functionA() {\n   if (baseCondition) return;\n   functionB();\n}\nvoid functionB() {\n   if (baseCondition) return;\n   functionA();\n}\n```\n\nWhat type of recursion is illustrated here?",
+    "options": [
+      "Indirect recursion.",
+      "Nested recursion.",
+      "Direct recursion.",
+      "No recursion."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following modifications to the doubly Linked List class will make deleteFromTail operation cost constant time O(1)       ?",
+    "options": [
+      "No modification is needed, deleting from tail already costs $O(1)$.",
+      "Add an additional reference to the second last node.",
+      "Removing the tail reference.",
+      "`Create a recursive method for deleting tail.`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "With respect to the algorithm for adding large integers using stacks, which of the following statements is correct",
+    "options": [
+      "Each input stack has its least significant digit at the top.",
+      "Replacing the stacks with queues preserves correctness without changing digit order or any other part of the algorithm.",
+      "When adding two digits, the carry is pushed into the result stack.",
+      "We need only two stacks to add two integers."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "For column-by-column addition, the next digits processed must be the least significant remaining digits. The source highlights B, but replacing stacks with FIFO queues without changing how digits are stored reverses the processing order. A was corrected from \"most significant\" to \"least significant\" and is the single correct choice."
+    ]
+  },
+  {
+    "question_text": "Which of the following is a common error when writing recursive methods?",
+    "options": [
+      "Including a proper base case.",
+      "Using post-increment/decrement operators in the recursive call argument.",
+      "Isolating helper methods to manage initializations.",
+      "Placing the recursive call as the last statement in a tail recursive method."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "A circular singly linked list has one reference pointing to the last node. Consider an alternative implementation where two pointers first and last are pointing to the first node and the last node respectively. Which of the following statements is true?",
+    "options": [
+      "Deleting the last element and deleting the first element cost $\\Theta(1)$ and $\\Theta(n)$, respectively.",
+      "Deleting the last element and deleting the first element both cost $\\Theta(n)$.",
+      "Deleting the last element and deleting the first element cost $\\Theta(n)$ and $\\Theta(1)$, respectively.",
+      "Deleting the last element and deleting the first element both cost $\\Theta(1)$."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following asymptotic expressions is correct?",
+    "options": [
+      "$n^n\\in\\Omega(2^{n^2})$",
+      "$n^n\\in O(2^{n^2})$",
+      "$n^n\\in\\Theta(2^{n^2})$",
+      "All given expressions are correct."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Let Array A [1: 60] = 10, 12, 14, 16, ..., 126, 128. The number of element comparisons that are carried out by Algorithm BINARYSEARCH when searching for value 24 is equal to",
+    "options": [
+      "`2`",
+      "`3`",
+      "`5`",
+      "`6`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Consider the following code. How many times does Statement 1 execute when $n$ is a positive power of 2?\n\n```java\nsum = 0;\nfor (i = 1; i < n; i *= 2)\n    for (j = 1; j <= i; j++)\n        for (k = 1; k <= j; k++)\n            sum++; // Statement 1\n```",
+    "options": [
+      "$\\frac{n^2}{6}+\\frac{n}{2}-\\frac{2}{3}$",
+      "$n^2-1$",
+      "$n^2\\log n$",
+      "$n\\log n$"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following is an advantage of using recursion",
+    "options": [
+      "It always uses less memory than iteration.",
+      "It simplifies coding for problems defined on recursive data structures (e.g., trees, linked lists).",
+      "It removes the need for any base case.",
+      "It is always more efficient in terms of time complexity."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What defines a tail recursive method?",
+    "options": [
+      "The recursive call is the very last operation in the method.",
+      "The method makes multiple recursive calls before returning.",
+      "The recursive call is followed by additional operations.",
+      "The method does not use any conditional statements."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Suppose an initially empty stack S   has performed a total of 20 push operations, 7 peek operations, and 12 pop operations, 3 of which generated StackEmptyException to indicate an empty stack, which were caught and ignored. The current size of the stack is:",
+    "options": [
+      "`8`",
+      "`9`",
+      "`11`",
+      "`12`"
+    ],
+    "correct_index": 2
+  }
+]

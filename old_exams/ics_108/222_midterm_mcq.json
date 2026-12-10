@@ -1,0 +1,152 @@
+[
+  {
+    "question_text": "Analyze the following code.\n\n```java\npublic class Test {\n    public static void main(String[] args) {\n        int[] x = new int[3];\n        System.out.println(\"x[0] is \" + x[0]);\n    }\n}\n```",
+    "options": [
+      "The program has a compile error because the array elements are not initialized.",
+      "The program has a runtime error because the array elements are not initialized.",
+      "The program runs fine and displays x[0] is 0.",
+      "The program has a runtime error because the array element x[0] is not defined."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Analyze the following code.\n\n```java\npublic class Test {\n    public static void main(String[] args) {\n        int[] x = new int[5];\n        int i;\n        for (i = 0; i < x.length; i++)\n            x[i] = i;\n        System.out.println(x[i]);\n    }\n}\n```",
+    "options": [
+      "The program displays 0 1 2 3 4.",
+      "The program displays 4.",
+      "The program has a runtime error because the last statement in the main method causes ArrayIndexOutOfBoundsException.",
+      "The program has a compile error because i is not defined in the last statement in the main method."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "When you pass an array to a method, the method receives __________.",
+    "options": [
+      "a copy of the array",
+      "a copy of the first element",
+      "the reference of the array",
+      "the length of the array"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "The JVM stores the array in an area of memory, called _______, which is used for dynamic memory allocation where blocks of memory are allocated and freed in an arbitrary order.",
+    "options": [
+      "stack",
+      "heap",
+      "memory block",
+      "dynamic memory"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which of the following cannot be used directly in a static method without an explicit instance reference?",
+    "options": [
+      "this and super only",
+      "instance members only",
+      "static members only",
+      "this, super, and instance members"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which of the following statements is correct?",
+    "options": [
+      "`char[][] charArray = {'a', 'b'};`",
+      "`char[2][2] charArray = {{'a', 'b'}, {'c', 'd'}};`",
+      "`char[2][] charArray = {{'a', 'b'}, {'c', 'd'}};`",
+      "`char[][] charArray = {{'a', 'b'}, {'c', 'd'}};`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\npublic class M5Q1 {\n    public M5Q1() {\n        this(\"B\");\n        System.out.println(\"A\");\n    }\n    public M5Q1(String c){\n        System.out.println(c);\n    }\n    public static void main(String[] args) {\n        new M5Q1();\n    }\n}\n```",
+    "options": [
+      "A only",
+      "B only",
+      "A followed by B",
+      "B followed by A"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\npublic class M5Q2 {\n    private int x;\n    public M5Q2(int x) {\n       this.x = x;\n }\n    public static void main(String[] args) {\n        M5Q2[] a = { new M5Q2(1) , new M5Q2(2)};\n        method(a,a[1]);\n        System.out.println(a[0].x + \" \" + a[1].x);\n}\n    public static void method(M5Q2[] obj1, M5Q2 obj2) {\n        obj1[0] = new M5Q2(3);\n        obj2 = new M5Q2(4);\n    }\n}\n```",
+    "options": [
+      "`1 2`",
+      "`3 2`",
+      "`1 4`",
+      "`3 4`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following code?\n\n```java\npublic class M5Q3 {\n    private static int c;\n    public M5Q3(){\n        c++;\n    }\n    public static void main(String[] args) {\n        ArrayList<M5Q3> a = new ArrayList<>();\n        int s = 0;\n        for ( int i = 0 ; i < 5 ; i++){\n            s = s + M5Q3.c;\n            a.add( new M5Q3());\n        }\n        System.out.println(s);\n    }\n}\n```",
+    "options": [
+      "`0`",
+      "`5`",
+      "`10`",
+      "`15`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "If the requirement is that private variables of a class have to be modified by other classes, then the class has to provide __________.",
+    "options": [
+      "Getters",
+      "Setters",
+      "Constructors",
+      "Static methods"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Analyze the following code and select the correct answer.\n\n```java\nimport java.util.Date;\npublic class Test {\n    public static void main(String[] args) {\n        Date x = new Date();\n        Date y = x.clone();\n        System.out.println(x = y);\n    }\n}\n```",
+    "options": [
+      "A Date object is not cloneable.",
+      "x = y in System.out.println(x = y) causes a compile error because you cannot have an assignment statement inside a statement.",
+      "x = y in System.out.println(x = y) causes a runtime error because you cannot have an assignment statement inside a statement.",
+      "The program has a compile error because the return type of the clone() method is Object."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which of the following statements regarding abstract methods is false?",
+    "options": [
+      "An abstract class can have instances created using the constructor of the abstract class.",
+      "An abstract class can be extended.",
+      "A subclass of a non-abstract superclass can be abstract.",
+      "An abstract class can be used as a data type."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following statements regarding abstract methods is false?",
+    "options": [
+      "Abstract classes have constructors.",
+      "A class that contains abstract methods must be abstract.",
+      "It is possible to declare an abstract class that contains no abstract methods.",
+      "A data field can be declared abstract."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which of the following statements is true?",
+    "options": [
+      "A class should describe a single entity and all the class operations should logically fit together.",
+      "A class should always contain a no-argument constructor.",
+      "The constructors must always be public.",
+      "The constructors cannot be protected."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following statements is wrong:",
+    "options": [
+      "A class can implement Comparable to define a natural ordering for its objects.",
+      "The Comparator interface has the compare method for comparing two objects of the same type.",
+      "The comparable has the compareTo method for comparing two objects of different types.",
+      "Arrays. sort(Object[]) method uses the compareTo method to compare and sort the objects."
+    ],
+    "correct_index": 2
+  }
+]

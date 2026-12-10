@@ -1,0 +1,372 @@
+[
+  {
+    "question_text": "The number of rotations required to insert the following numbers 10, 7, 6, 9, 8, 11, respectively, into an initially empty AVL tree is",
+    "options": [
+      "`3`",
+      "`1`",
+      "`2`",
+      "`4`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the maximum height of any AVL tree with 7 nodes? Assume that the height of a tree with a single node is 0.",
+    "options": [
+      "`3`",
+      "`2`",
+      "`4`",
+      "`7`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "After deleting 47 from the following AVL tree, its root will be:\n\n![Diagram](assets/241_final_mcq/q03.png)",
+    "options": [
+      "`9`",
+      "`6`",
+      "`25`",
+      "`11`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "A max-heap is a heap where the value of each parent is greater than or equal to the values of its children. Which of the following is a max-heap?\n\n![Diagram](assets/241_final_mcq/q04.png)",
+    "options": [
+      "B only.",
+      "A only.",
+      "A and B.",
+      "C and D."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "A 3-ary max-heap is similar to a binary max-heap, but instead of each node having 2 children, each node has 3 children. A 3-ary heap can be represented by an array as follows: The root is stored in the first location, a[0], nodes in the next level, from left to right, are stored from a[1] to a[3]. The nodes from the second level of the tree from left to right are stored from a[4] location onward, etc. An item x can be inserted into a 3-ary heap containing n items by placing x in the location a[n] and pushing it up the tree to satisfy the heap property. Which of the following is a valid sequence of elements in an array representing 3-ary max-heap?",
+    "options": [
+      "`19, 15, 16, 18, 13, 11`",
+      "`19, 13, 16, 18, 15, 11`",
+      "`19, 16, 13, 11, 18, 15`",
+      "`11, 13, 15, 16, 18, 19`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "A priority queue is implemented as a max-heap. Initially, it has 5 elements. The breadthorder traversal of the heap is: 10, 8, 5, 3, 2. Two new elements 1 and 7 are inserted into the heap in that order. The breadth-order traversal of the heap after the insertion of the elements is",
+    "options": [
+      "`10, 8, 7, 3, 2, 1, 5`",
+      "`10, 8, 7, 2, 3, 1, 5`",
+      "`10, 8, 7, 1, 2, 3, 5`",
+      "`10, 8, 7, 5, 3, 2, 1`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "A B-tree of order 5 and height 2 has a maximum of ......... keys?",
+    "options": [
+      "`124`",
+      "`24`",
+      "`44`",
+      "`121`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "If a new key is inserted into a B-tree that has three levels, then the maximum number of extra nodes that will be created in the process is",
+    "options": [
+      "`4`",
+      "`3`",
+      "`2`",
+      "`1`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "B-Trees are considered BALANCED because",
+    "options": [
+      "the lengths of the paths from the root to all leaf nodes are all equal.",
+      "the lengths of the paths from the root to all leaf nodes differ from each other by at most 1.",
+      "the number of children of any two non-leaf sibling nodes differ by at most 1.",
+      "the number of keys in any two leaf nodes differ by at most 1."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Given the B-tree of order 3 below, which of the following keys if deleted will result in a B-tree with less number of levels?\n\n![Diagram](assets/241_final_mcq/q10.png)",
+    "options": [
+      "`22`",
+      "`11`",
+      "`30`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the primary data structure used in Dijkstra’s algorithm to efficiently find the vertex with the minimum distance?",
+    "options": [
+      "A priority queue (min-heap).",
+      "A stack.",
+      "An array.",
+      "A singly linked list."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following is true about Dijkstra’s algorithm?",
+    "options": [
+      "It works only for graphs with non-negative edge weights.",
+      "It works for graphs with negative weight cycles.",
+      "It is used for undirected weighted graphs only.",
+      "It computes the shortest path between every pair of vertices in weighted graphs."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following is true when comparing Prim’s and Kruskal’s algorithms?",
+    "options": [
+      "Prim’s algorithm works efficiently for dense graphs (graphs with many edges), while Kruskal’s algorithm works efficiently for sparse graphs (graphs with few edges).",
+      "Both algorithms require the graph to be represented as an adjacency matrix.",
+      "Prim’s algorithm always processes edges in sorted order, while Kruskal’s algorithm does not preocess edges in sorted order.",
+      "Kruskal’s algorithm is faster than Prim’s for all types of graphs."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following is a property of a Minimum Spanning Tree (MST)?",
+    "options": [
+      "An MST contains no cycles and spans all vertices of the graph.",
+      "An MST always has the same weight as the shortest path tree resulting from Dijkstra’s algorithm.",
+      "An MST can be formed only for weighted directed graphs.",
+      "An MST includes every edge of the graph."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following correctly describes the time complexity of Prim’s algorithm when implemented with a binary heap?",
+    "options": [
+      "$O((|V|+|E|)\\log|V|)$",
+      "$O(|V|^2)$",
+      "$O(|E|\\log|E|)$",
+      "$O(|V|\\log|V|+|E|)$"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "For simple undirected graphs, compare an adjacency matrix with unsorted adjacency lists. Assume insertion checks for duplicate edges, and use worst-case costs. Which statement is not true?",
+    "options": [
+      "The adjacency matrix representation is more efficient in finding adjacent vertices than adjacency list representation.",
+      "The adjacency matrix representation is more efficient in an edge lookup than adjacency list representation.",
+      "The adjacency matrix representation is more efficient in edge insertion than adjacency list representation.",
+      "The adjacency matrix representation is more efficient in edge deletion than adjacency list representation."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Consider the given graph, which of the following is the correct pre-order depth first traversal, starting from Vertex 1 and traversing neighbors of a vertex in numerical order?\n\n![Diagram](assets/241_final_mcq/q17.png)",
+    "options": [
+      "`1, 3, 6, 2, 7, 10, 4, 5, 9, 8`",
+      "`2, 5, 9, 4, 10, 7, 8, 6, 3, 1`",
+      "`2, 9, 5, 4, 10, 7, 8, 6, 3, 1`",
+      "`1, 2, 3, 6, 7, 4, 5, 9, 10, 8`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Consider the given graph, which of the following is the correct post-order depth first traversal, starting from Vertex 1 and traversing neighbors of a vertex in numerical order?\n\n![Diagram](assets/241_final_mcq/q18.png)",
+    "options": [
+      "`2, 5, 9, 4, 10, 7, 8, 6, 3, 1`",
+      "`1, 3, 6, 2, 7, 10, 4, 5, 9, 8`",
+      "`2, 9, 5, 4, 10, 7, 8, 6, 3, 1`",
+      "`2, 9, 4, 5, 10, 7, 6, 8, 3, 1`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Consider the given graph, which of the following is the correct breadth first traversal, starting from Vertex 1 and traversing the neighbors of a vertex in numerical order?\n\n![Diagram](assets/241_final_mcq/q19.png)",
+    "options": [
+      "`1, 3, 5, 8, 9, 6, 4, 10, 2, 7`",
+      "`1, 2, 8, 9, 5, 6, 4, 10, 3, 7`",
+      "`1, 3, 8, 9, 5, 6, 4, 10, 2, 7`",
+      "`1, 3, 5, 8, 9, 6, 10, 4, 2, 7`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following algorithms is the most efficient for finding a shortest path between two vertices, a and b in an unweighted graph?",
+    "options": [
+      "Breadth first search traversal starting from a.",
+      "Post-order depth first search traversal starting from a.",
+      "Pre-order depth first search traversal starting from a.",
+      "Dijkstra’s algorithm starting from a."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "In Kahn's topological-sort algorithm that repeatedly removes a source, which condition identifies when the next source-removal step is possible?",
+    "options": [
+      "The graph must have at least one vertex with an in-degree of 0 in every iteration of the topological sort algorithm.",
+      "The graph must be weakly connected.",
+      "The graph must have at least one vertex with an out-degree of 0 in every iteration of the topological sort algorithm.",
+      "The graph must be strongly connected."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which algorithm can be used to detect a cycle in a directed graph?",
+    "options": [
+      "Topological sort.",
+      "Krusakl’s algorithm.",
+      "Dijkstra’s algorithm.",
+      "Prim’s algorithm."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "To detect a cycle in an undirected graph, the algorithm needs to track",
+    "options": [
+      "The predecessor of each vertex.",
+      "The successor of each vertex.",
+      "The number of edges traversed so far.",
+      "The number of vertices visited so far."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Consider the given graph below. How many strongly connected components does it have and what is the size of the maximal one?\n\n![Diagram](assets/241_final_mcq/q24.png)",
+    "options": [
+      "4 strongly connected components and the maximal size is 6.",
+      "4 strongly connected components and the maximal size is 5.",
+      "3 strongly connected components and the maximal size is 6.",
+      "2 strongly connected components and the maximal size is 6."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "To determine if a directed graph with n vertices and m edges is strongly connected, we can use one of the following methods: (1) Check if every vertex is reachable from every other vertex using a graph traversal algorithm. (2) Check if the number of strongly connected components is one. What are the time complexities of these methods, viz. (1) and (2).",
+    "options": [
+      "$(1)\\ \\Theta(n^2+nm),\\quad(2)\\ \\Theta(n+m)$",
+      "$(1)\\ \\Theta(n+m),\\quad(2)\\ \\Theta(n+m)$",
+      "$(1)\\ \\Theta(n^2+nm),\\quad(2)\\ \\Theta(n^2+nm)$",
+      "$(1)\\ \\Theta(n+nm),\\quad(2)\\ \\Theta(n^2+nm)$"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "The number of hash table indexes inspected before inserting key 11 is\n\nKeys were inserted into this size-11 hash table using $h(k)=k\\bmod11$ and quadratic probing $c(i)=\\pm i^2$, with $+i^2$ tried before $-i^2$. `O`, `D`, and `E` mean occupied, deleted, and empty.\n\n| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| State | O | O | E | E | O | E | O | D | E | O | O |\n| Key | 22 | 34 | | | 15 | | 17 | 18 | | 9 | 0 |\n\nFor insertion, remember the first deleted slot but continue probing until an empty slot is found or the key is found to exist.",
+    "options": [
+      "`7`",
+      "`6`",
+      "`5`",
+      "`3`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Key 11 will be inserted into the hash table at Index\n\nKeys were inserted into this size-11 hash table using $h(k)=k\\bmod11$ and quadratic probing $c(i)=\\pm i^2$, with $+i^2$ tried before $-i^2$. `O`, `D`, and `E` mean occupied, deleted, and empty.\n\n| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| State | O | O | E | E | O | E | O | D | E | O | O |\n| Key | 22 | 34 | | | 15 | | 17 | 18 | | 9 | 0 |\n\nFor insertion, remember the first deleted slot but continue probing until an empty slot is found or the key is found to exist.",
+    "options": [
+      "`7`",
+      "`8`",
+      "`5`",
+      "`3`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Consider the following two statements regarding hashing: S1: In separate chaining using a hash function that distributes keys evenly among the hash table’s indexes, when the load factor approaches 1, the performance of searching will definitely become very bad. S2: In open addressing using a hash function that distributes keys evenly among the hash table’s indexes, the load factor cannot exceed 1. Then,",
+    "options": [
+      "S1 is false and S2 is true.",
+      "Both S1 and S2 are true.",
+      "Both S1 and S2 are false.",
+      "S1 is true and S2 is false."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "One of the following statements is incorrect with respect to separate chaining.",
+    "options": [
+      "Table size has to be a prime number.",
+      "Insertion costs $\\Theta(1)$ time complexity.",
+      "Keys can have duplicates in the hash table.",
+      "Extra space, in the form of additional references, is required for the linked lists."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following sets of characters and corresponding codewords cannot be the result of applying the static Huffman coding algorithm?",
+    "options": [
+      "a:00 , b:01 , c:010 , d:011 , e:10 , f:11",
+      "a:00 , b:01 , c:100 , d:1010 , e:1011 , f:11",
+      "a:11 , b:10 , c:011 , d:0101 , e:0100 , f:00",
+      "a:0 , b:10 , c:110 , d:1110 , e: 11110 , f:11111"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Suppose that you use Huffman coding to encode the message thisisthisisisss If the constructed Huffman coding tree is such that its edges to left children are always marked with 0 and its edges to right children are always marked with 1, the codeword representing the letter i is At each Huffman merge, place the lower-frequency subtree on the left; ties may be resolved arbitrarily.",
+    "options": [
+      "`11`",
+      "`0`",
+      "`101`",
+      "`100`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following statements is correct?",
+    "options": [
+      "There is no need to transmit the dictionary used in LZ78 compression algorithm to the recipient.",
+      "LZ78 is a 2-pass data compression algorithm.",
+      "LZ78 is a 1-pass string matching algorithm.",
+      "Each character in the text to be compressed corresponds to a specific binary code, where the binary code for each character has a fixed length."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following LZ78 encodings corresponds to the string ABBCBCABCA?",
+    "options": [
+      "(0, A) (0, B) (2, C) (3, A) (4, )",
+      "(0, A) (1, B) (2, C) (3, A) (4, )",
+      "(0, A) (1, B) (2, C) (3, C) (4, A)",
+      "(0, A) (0, B) (2, C) (3, A) (4, A)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Given a text message T of length n and a pattern P of length m with m < n, the cost of searching for pattern P in text T using the straight-forward brute-force search algorithm, in the worst case, is",
+    "options": [
+      "$\\Theta(nm)$",
+      "$\\Theta(n)$",
+      "$\\Theta(m)$",
+      "$\\Theta(m + n)$"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Given a text message T of length n and a pattern P of length m with m < n, the cost of searching for pattern P in text T using the KMP algorithm, in the worst case, is",
+    "options": [
+      "$\\Theta(n)$",
+      "$\\Theta(nm)$",
+      "$\\Theta(m)$",
+      "$\\Theta(m + \\log  n)$"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "The next-array corresponding to the pattern AAAABAACD in the KMP algorithm is Use the course convention for the shifted next-array: next[0] = -1, and next[j] is the longest proper prefix/suffix length for the first j pattern characters.",
+    "options": [
+      "`< -1, 0, 1, 2, 3, 0, 1, 2, 0 >`",
+      "`< -1, 0, 2, 3, 4, 0, 1, 2, 0 >`",
+      "`< -1, 0, 2, 3, 4, 3, 2, 1, 0 >`",
+      "`< 0, 1, 2, 3, 0, 0, 1, 2, 0 >`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "The number of character comparisons carried out by the KMP algorithm to find the first match of the pattern ACACAGT in the text ACACACAGTAC, where the next array of the pattern is `< -1, 0, 0, 1, 2, 3, 0 >`, is",
+    "options": [
+      "`10`",
+      "`14`",
+      "`13`",
+      "greater than 15"
+    ],
+    "correct_index": 0
+  }
+]

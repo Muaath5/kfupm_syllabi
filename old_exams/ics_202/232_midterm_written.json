@@ -1,0 +1,14 @@
+[
+  {
+    "question_text": "**Question 1**\n\nDetermine the asymptotic complexity of $T(n)=(\\log_2 n)^2+\\log_2(n^8)$ in Big-$\\Theta$ notation. Justify both bounds.",
+    "solution": "Since $\\log_2(n^8)=8\\log_2 n$, we have $T(n)=(\\log_2 n)^2+8\\log_2 n$.\n\nFor $n\\ge2$, $\\log_2 n\\ge1$, so\n\n$$(\\log_2 n)^2\\le T(n)\\le9(\\log_2 n)^2.$$\n\nTaking $c_1=1$, $c_2=9$, and $n_0=2$ proves $T(n)\\in\\Theta((\\log n)^2)$."
+  },
+  {
+    "question_text": "**Question 2**\n\nDetermine the fully parenthesized infix equivalent of the postfix expression `t u v x * y z / - + *`. Show your work.",
+    "solution": "Process operands on a stack. The successive compound expressions formed by the operators are:\n\n1. `v * x`\n2. `y / z`\n3. `(v * x) - (y / z)`\n4. `u + ((v * x) - (y / z))`\n5. `t * (u + ((v * x) - (y / z)))`\n\nThe fully parenthesized result is `t * (u + ((v * x) - (y / z)))`."
+  },
+  {
+    "question_text": "**Question 3**\n\nSolve $T(n)=2T(n/2)+n$ for $n>1$, with $T(1)=1$. Assume $n$ is a power of 2 and show your work.",
+    "solution": "After $i$ expansions,\n\n$$T(n)=2^iT(n/2^i)+in.$$\n\nStop when $i=\\log_2 n$. Therefore,\n\n$$T(n)=nT(1)+n\\log_2 n=n+n\\log_2 n\\in\\Theta(n\\log n).$$\n\nThe supplied solution drops the additive $n$ in its last line; it is retained here for the exact solution."
+  }
+]
