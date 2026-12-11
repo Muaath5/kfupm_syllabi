@@ -139,7 +139,7 @@ def validate_questions(questions, fmt, label, folder):
 
 
 def discover_course(root, cid, course):
-    folder = root / 'courses' / cid
+    folder = root / 'archive' / 'courses' / cid
     syllabi = []
     for path in sorted((folder / 'syllabi').glob('*.pdf')):
         match = re.fullmatch(r'(\d{3})(_lab)?\.pdf', path.name)
@@ -209,7 +209,7 @@ def check_link(folder, record, label, optional=False):
 
 
 def course_resources(root, cid, course):
-    folder = root / 'courses' / cid
+    folder = root / 'archive' / 'courses' / cid
     output = {}
     seen = set()
     for key, label in RESOURCE_FIELDS.items():
@@ -272,6 +272,20 @@ def course_resources(root, cid, course):
     for group in course.get('telegram_groups', []):
         require(web_url(group.get('url')) and urlsplit(group['url']).hostname == 't.me', f'{cid}: invalid Telegram URL')
         require('term' not in group or valid_term(group['term']), f'{cid}: invalid Telegram group term')
+    sections = course.get('sections', [])
+    require(isinstance(sections, list), f'{cid}: sections must be an array')
+    seen_sections = set()
+    for record in sections:
+        require(isinstance(record, dict) and valid_term(record.get('term')), f'{cid}: invalid section term')
+        label = record.get('section')
+        instructor = record.get('instructor')
+        kind = record.get('type', 'Lecture')
+        require(isinstance(label, str) and label.strip() and isinstance(instructor, str) and instructor.strip(), f'{cid}: section and instructor are required')
+        require(kind in ('Lecture', 'Lab', 'Recitation'), f'{cid}: invalid section type')
+        section_key = (record['term'], kind, label.casefold())
+        require(section_key not in seen_sections, f'{cid}: duplicate section {section_key}')
+        seen_sections.add(section_key)
+        check_link(folder, record, f'{cid} section {label}', optional=True)
     return output
 
 
@@ -289,6 +303,7 @@ def load(root=ROOT):
         require(department in departments and COURSE.fullmatch(cid) and cid not in courses, f'{code}: invalid or duplicate course')
         require(numeric(original.get('credits')) and original['credits'] >= 0, f'{code}: invalid credits')
         require(isinstance(original.get('title'), str) and original['title'].strip() and web_url(original.get('source_url')), f'{code}: missing title or official source URL')
+        require(isinstance(original.get('description'), str) and original['description'].strip(), f'{code}: missing description')
         for field in ('has_lab','has_recitation','core'):
             require(field not in original or type(original[field]) is bool, f'{code}: {field} must be a boolean')
         for field in ('prerequisites','corequisites'):
@@ -300,7 +315,7 @@ def load(root=ROOT):
     for cid, course in courses.items():
         for ref in course.get('prerequisites', []) + course.get('corequisites', []):
             require(ref in courses, f'{cid}: unknown course requirement {ref}')
-    for folder in (root/'courses').iterdir():
+    for folder in (root/'archive'/'courses').iterdir():
         require(folder.is_dir() and not folder.is_symlink() and folder.name in courses, f'{folder}: no matching course record')
     majors = read_json(directory / 'majors.json')
     major_ids = {m['id'] for m in majors}
@@ -323,7 +338,7 @@ def load(root=ROOT):
                     require(cid in courses and cid not in named, f'{path}: unknown or duplicate course {cid}')
                     course = courses[cid]
                     named[cid] = {key: course[key] for key in ('id','code','title')}
-                    named[cid].update(credits=hours, core=course.get('core', False))
+                    named[cid].update(credits=hours, core=course.get('core', False), number=int(course['number']), semester=semester['label'])
                 else:
                     require(item['kind'] == 'elective' and item.get('label') and not item.get('course_id'), f'{path}: invalid elective slot')
         require(numeric(plan['credits']) and math.isclose(count, plan['credits']), f'{path}: credits add up to {count}, expected {plan["credits"]}')
@@ -454,7 +469,7 @@ def course_page(course, courses):
     for group in sorted(course.get('telegram_groups', []), key=lambda item: -item.get('term',0)):
         name = 'Telegram group' + (f' ({group["term"]})' if 'term' in group else '')
         parts.append(action(group['url'], name))
-    parts.append('</div></section>')
+    parts.append('<a class="text-link" href="statistics/">Course statistics</a></div></section>')
     groups = {'Overview':'overview'}
     titles = {'exams':'Exams & Quizzes','coursework':'Coursework','materials':'Materials'}
     for key,fields in GROUPS.items():
@@ -509,6 +524,35 @@ def course_page(course, courses):
     return ''.join(parts)
 
 
+def statistics_page(course, plans):
+    cid = course['id']
+    matches = [(plan, item) for plan in plans for item in plan['courses'] if item['id'] == cid]
+    major_count = len({plan['major_id'] for plan, _ in matches})
+    major_label = 'major' if major_count == 1 else 'majors'
+    parts = [
+        f'<section class="page-intro course-intro"><a class="back-link" href="../">{course["code"]}</a>',
+        f'<h1>Course statistics</h1><p>{escape(course["title"])}</p></section>',
+        '<section class="course-section"><h2>Majors that list this course</h2>',
+    ]
+    if matches:
+        parts.append(f'<p class="meta">{major_count} {major_label} in the published plans covered by this archive.</p>')
+        rows = []
+        for plan, item in matches:
+            details = f'{plan["option"]} · {plan["revision_label"]}'
+            rows.append(f'<tr><th scope="row"><a href="{escape(plan["source_url"])}">{escape(plan["title"])}</a><small>{escape(details)}</small></th><td>{escape(item["semester"])}</td><td>{escape(item["credits"])}</td></tr>')
+        parts.append('<div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Major and plan</th><th scope="col">Scheduled term</th><th scope="col">Credits</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>')
+    else:
+        parts.append('<p class="meta">This course does not appear as a named requirement in the plans covered by this archive.</p>')
+    parts.append('</section>')
+    if course.get('sections'):
+        rows = []
+        for record in sorted(course['sections'], key=lambda row: (-row['term'], row.get('type','Lecture'), row['section'])):
+            source = local_link(cid, '../../../', record, 'Source')
+            rows.append(f'<tr><td>{record["term"]}</td><th scope="row">{escape(record["section"])}</th><td>{escape(record.get("type","Lecture"))}</td><td>{escape(record["instructor"])}</td><td>{source}</td></tr>')
+        parts.append('<section class="course-section"><h2>Archived sections</h2><div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Term</th><th scope="col">Section</th><th scope="col">Type</th><th scope="col">Instructor</th><th scope="col">Source</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div></section>')
+    return ''.join(parts)
+
+
 def catalog_page(courses, departments, majors, plans):
     memberships = defaultdict(set)
     for plan in plans:
@@ -516,7 +560,7 @@ def catalog_page(courses, departments, majors, plans):
             memberships[course['id']].add(plan['major_id'])
     cards = []
     index = {}
-    for course in sorted(courses.values(), key=lambda c:(not(c['syllabi'] or c['exams'] or c['resources']), c['code'])):
+    for course in sorted(courses.values(), key=lambda c:(int(c['number']), c['department'])):
         cid = course['id']
         groups = []
         titles = []
@@ -567,7 +611,7 @@ def shell(root, page, title, content, site, base='', data=None, canonical='', de
     scripts = ''
     if page=='exam':
         scripts = f'<script defer src="{base}assets/vendor/marked.umd.js"></script><script src="{base}assets/math-config.js"></script><script id="mathjax-script" defer src="{base}assets/vendor/mathjax-tex-svg.js"></script><script defer src="{base}assets/exam.js"></script>'
-    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course") and name=="catalog" else ""} href="{href}">{label}</a>' for name,href,label in [('catalog',base or './','Courses'),('compare',base+'compare/','Compare Majors')])
+    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics") and name=="catalog" else ""} href="{href}">{label}</a>' for name,href,label in [('catalog',base or './','Courses'),('compare',base+'compare/','Compare Majors')])
     tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
     template = (root/'layouts/base.html').read_text(encoding='utf-8')
     return re.sub(r'\{\{([A-Z_]+)\}\}', lambda match:tokens[match[1]], template)
@@ -587,9 +631,9 @@ def build(root=ROOT):
         shutil.rmtree(output)
     output.mkdir()
     shutil.copytree(root/'assets', output/'assets')
-    for item in (root/'courses').rglob('*'):
+    for item in (root/'archive'/'courses').rglob('*'):
         require(not item.is_symlink(), f'{item}: symlinks are forbidden')
-    shutil.copytree(root/'courses', output/'courses', ignore=shutil.ignore_patterns('.*','__pycache__'))
+    shutil.copytree(root/'archive'/'courses', output/'courses', ignore=shutil.ignore_patterns('.*','__pycache__'))
     shutil.copyfile(root/'CNAME', output/'CNAME')
     catalog, index = catalog_page(courses,departments,majors,plans)
     (output/'index.html').write_text(shell(root,'catalog','Courses',catalog,site,data=index),encoding='utf-8')
@@ -602,6 +646,9 @@ def build(root=ROOT):
         content = course_page(course,courses)
         title = course['code']+' · '+course['title']
         (path/'index.html').write_text(shell(root,'course',title,content,site,'../../',canonical=f'courses/{cid}/',desc=course.get('description') or f'{course["code"]} syllabi, past exams and course materials.'),encoding='utf-8')
+        (path/'statistics').mkdir()
+        stats = statistics_page(course, plans)
+        (path/'statistics/index.html').write_text(shell(root,'statistics',course['code']+' · Course statistics',stats,site,'../../../',canonical=f'courses/{cid}/statistics/',desc=f'Published degree plans and archived sections for {course["code"]}.'),encoding='utf-8')
         if any(any(fmt in exam['files'] for fmt in ('mcq','written','programming')) for exam in course['exams']):
             (path/'exam').mkdir()
             exercise = '<div id="exam-view"><p class="notice">Loading exam…</p></div><div id="print-area"></div>'

@@ -50,7 +50,26 @@ class BuildTests(unittest.TestCase):
         files = [file for course in self.courses.values() for exam in course['exams'] for file in exam['files'].values()]
         self.assertGreaterEqual(sum(item.get('count',0) for item in files),432)
         self.assertGreaterEqual(sum(item['file'].endswith('.pdf') for item in files),18)
-        self.assertTrue((ROOT/'courses/ics108/old_exams/241_midterm_programming.json').is_file())
+        self.assertTrue((ROOT/'archive/courses/ics108/old_exams/241_midterm_programming.json').is_file())
+
+    def test_recent_syllabi_and_completed_descriptions(self):
+        recent = 'chem101 coe292 ise291 math101 math102 math201 math208 phys101 phys102'.split()
+        self.assertTrue(all(c['description'].strip() for c in self.courses.values()))
+        for cid in recent:
+            with self.subTest(course=cid):
+                self.assertTrue((ROOT/f'dist/courses/{cid}/syllabi/261.pdf').is_file())
+                self.assertIn({'term':261,'lab':False,'file':'syllabi/261.pdf'}, self.courses[cid]['syllabi'])
+                self.assertTrue(self.courses[cid]['books'])
+
+    def test_course_stats_supports_sections(self):
+        course = {**self.courses['ics108'],'sections':[{'term':261,'section':'01','instructor':'Example lecturer','type':'Lecture'}]}
+        build.course_resources(ROOT,'ics108',course)
+        html = build.statistics_page(course,self.plans)
+        self.assertIn('3 majors',html)
+        self.assertIn('Example lecturer',html)
+        course['sections'] *= 2
+        with self.assertRaisesRegex(build.CatalogError,'duplicate section'):
+            build.course_resources(ROOT,'ics108',course)
 
     def test_invalid_key_and_missing_diagram(self):
         questions = [{'question_text':'Choose one','options':['A','B'],'correct_index':True}]
@@ -78,8 +97,8 @@ class BuildTests(unittest.TestCase):
     def test_rejects_invalid_syllabus_term(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder)
-            (path/'courses/ics108/syllabi').mkdir(parents=True)
-            (path/'courses/ics108/syllabi/264.pdf').write_bytes(b'%PDF-1')
+            (path/'archive/courses/ics108/syllabi').mkdir(parents=True)
+            (path/'archive/courses/ics108/syllabi/264.pdf').write_bytes(b'%PDF-1')
             with self.assertRaisesRegex(build.CatalogError,'invalid syllabus filename'):
                 build.discover_course(path,'ics108',{})
 

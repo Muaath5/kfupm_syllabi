@@ -1,5 +1,5 @@
-archive/dist/
-archive/dist.new/
-archive/.openai/
+/dist/
+/dist.new/
+/.openai/
 node_modules/
 __pycache__/

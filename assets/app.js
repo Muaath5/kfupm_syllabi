@@ -141,6 +141,12 @@
     const output = document.getElementById('comparison-result');
     const total = (courses, field='credits') => courses.reduce((sum,course)=>sum+course[field],0);
     const unit = hours => `${Number(hours.toFixed(6))} credit hours`;
+    const special = new Map([[399,'Summer Training'],[413,'Senior Project I'],[414,'Senior Project II']]);
+    const ordinary = course => !special.has(course.number);
+    function creditRange(courses) {
+      const first = total(courses), second = total(courses,'rightCredits');
+      return first===second ? unit(first) : `${first} / ${second} credit hours`;
+    }
     function group(title,courses) {
       return `<section class="compare-group"><h3>${title}</h3>${courses.length?`<ul class="compare-list">${courses.map(course=>`<li><a href="${escape(url('courses/'+course.id+'/'))}"><span class="mini-code">${course.code}</span><span>${escape(course.title)}</span></a><small>${course.rightCredits!=null&&course.credits!==course.rightCredits?`${course.credits} / ${course.rightCredits}`:course.credits} cr.</small></li>`).join('')}</ul>`:'<p class="meta">None</p>'}</section>`;
     }
@@ -148,22 +154,33 @@
       const core=courses.filter(c=>c.core), other=courses.filter(c=>!c.core);
       return `<div class="comparison-column"><h2>${escape(title)} <span class="meta">(${unit(total(courses))})</span></h2>${group('Core Courses',core)}${group('Other Courses',other)}</div>`;
     }
+    function specialCourses(first,second) {
+      function cell(plan,number) {
+        const matching = plan.courses.filter(course=>course.number===number);
+        return matching.map(course=>`<div><a class="mini-code" href="${escape(url(`courses/${course.id}/`))}">${course.code}</a> <small>${course.credits} cr.</small></div>`).join('') || '<span aria-label="No course listed">—</span>';
+      }
+      const rows = [...special].map(([number,label])=>`<tr><th scope="row">${label}</th><td>${cell(first,number)}</td><td>${cell(second,number)}</td></tr>`).join('');
+      return `<section class="comparison-column special-courses"><h2>Special Courses</h2><div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Requirement</th><th scope="col">${escape(first.title)}</th><th scope="col">${escape(second.title)}</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
+    }
     function render() {
       prefs.leftPlan=left.value; prefs.rightPlan=right.value; save();
       history.replaceState(null,'',`?${new URLSearchParams({left:left.value,right:right.value})}`);
       if (left.value===right.value) { output.innerHTML='<p class="notice">Select two different plans to compare.</p>'; return; }
       const a=find(left.value), b=find(right.value);
-      const leftCodes=new Set(a.courses.map(course=>course.id));
-      const rightCourses=new Map(b.courses.map(course=>[course.id,course]));
-      const common=a.courses.filter(course=>rightCourses.has(course.id)).map(course=>({...course,rightCredits:rightCourses.get(course.id).credits}));
-      const uniqueLeft=a.courses.filter(course=>!rightCourses.has(course.id));
-      const uniqueRight=b.courses.filter(course=>!leftCodes.has(course.id));
+      const aCourses=a.courses.filter(ordinary), bCourses=b.courses.filter(ordinary);
+      const leftCodes=new Set(aCourses.map(course=>course.id));
+      const rightCourses=new Map(bCourses.map(course=>[course.id,course]));
+      const common=aCourses.filter(course=>rightCourses.has(course.id)).map(course=>({...course,rightCredits:rightCourses.get(course.id).credits}));
+      const uniqueLeft=aCourses.filter(course=>!rightCourses.has(course.id));
+      const uniqueRight=bCourses.filter(course=>!leftCodes.has(course.id));
       const leftHours=total(common), rightHours=total(common,'rightCredits');
       const core=common.filter(course=>course.core);
-      const coreLeft=total(core), coreRight=total(core,'rightCredits');
+      const other=common.filter(course=>!course.core);
       const sharedHours=leftHours===rightHours ? `${unit(leftHours)} in common` : `${unit(leftHours)} in ${a.title} · ${unit(rightHours)} in ${b.title} for shared courses`;
-      const coreHours=coreLeft===coreRight?unit(coreLeft):`${coreLeft} / ${coreRight} credit hours`;
-      output.innerHTML=`<div class="compare-summary"><p><strong>${escape(sharedHours)}</strong></p></div><div class="comparison-column common-core">${group(`Common Core Courses <span class="meta">(${coreHours})</span>`,core)}</div><div class="unique-grid">${unique('Only '+a.title,uniqueLeft)}${unique('Only '+b.title,uniqueRight)}</div><div class="source-links"><a href="${escape(a.source_url)}">${escape(a.title)} official plan</a><a href="${escape(b.source_url)}">${escape(b.title)} official plan</a></div>`;
+      output.innerHTML=`<div class="compare-summary"><p><strong>${escape(sharedHours)}</strong></p></div>
+        <div class="unique-grid common-grid"><div class="comparison-column common-core">${group(`Common Core Courses <span class="meta">(${creditRange(core)})</span>`,core)}</div><div class="comparison-column other-common">${group(`Other Common Courses <span class="meta">(${creditRange(other)})</span>`,other)}</div></div>
+        ${specialCourses(a,b)}<div class="unique-grid">${unique('Only '+a.title,uniqueLeft)}${unique('Only '+b.title,uniqueRight)}</div>
+        <div class="source-links"><a href="${escape(a.source_url)}">${escape(a.title)} official plan</a><a href="${escape(b.source_url)}">${escape(b.title)} official plan</a></div>`;
     }
     left.onchange=render; right.onchange=render; render();
   }

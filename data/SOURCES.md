@@ -19,3 +19,5 @@ Existing original exam PDFs come from the user-supplied files and are unchanged.
 The rebuilt course reference links point to the department entries in the KFUPM undergraduate bulletin. Prerequisites were reviewed against those entries. A course’s requirement note preserves explicit alternatives and concurrent enrollment markers where a simple array would misrepresent them. The ICS381 term 261 and COE202 lab syllabi provide the indicated corequisite references. Book entries link to their syllabus sources.
 
 Exam durations cite original exam PDFs in the course metadata. The ICS108 252 final chapter tags are documented in `courses/ics108/old_exams/ICS108_252_CHAPTER_NOTES.md`. Student grade cutoff records are ready to add when survey data is supplied.
+
+The catalog descriptions were completed using the department entries in the KFUPM undergraduate bulletin. The nine additional term-261 syllabi from `main` at `17cc237c` were retained as uploaded. Syllabus references supplied the new book entries and the recitation flags for CHEM101, MATH101, PHYS101, and PHYS102. The physics syllabi also document their math corequisites.

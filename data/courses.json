@@ -4,7 +4,7 @@
     "department": "BUS",
     "number": "200",
     "title": "Business and Entrepreneurship",
-    "description": "",
+    "description": "Introduces how businesses operate, from economics and global markets to management, operations, marketing, accounting, and entrepreneurship. Examines the role of business ethics and social responsibility.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=BUS"
   },
   {
@@ -16,7 +16,7 @@
     "department": "CGS",
     "number": "392",
     "title": "Career Essentials",
-    "description": "",
+    "description": "Develops problem-solving and critical-thinking skills for work. Covers job searches, applications, interviews, workplace culture, performance expectations, and continuing professional development.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CGS"
   },
   {
@@ -26,8 +26,22 @@
     "department": "CHEM",
     "number": "101",
     "title": "Principles of Chemical Science I",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CHEM"
+    "description": "Covers atomic structure, periodic trends, chemical bonding, and quantitative relationships in reactions. Studies gases, liquids, solids, solutions, and heat changes, with laboratory work in general chemistry.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CHEM",
+    "books": [
+      {
+        "title": "Chemistry",
+        "authors": [
+          "Julia Burdge"
+        ],
+        "edition": "4th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ],
+    "has_recitation": true
   },
   {
     "credits": 3,
@@ -63,7 +77,7 @@
     "department": "COE",
     "number": "203",
     "title": "Digital Logic Laboratory",
-    "description": "",
+    "description": "Builds and tests digital circuits with logic components and FPGA boards. Introduces Verilog, schematic and HDL design entry, simulation, and hardware debugging.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
   },
   {
@@ -74,7 +88,7 @@
     "department": "COE",
     "number": "233",
     "title": "Digital Logic and Computer Organization",
-    "description": "",
+    "description": "Connects digital logic to computer organization. Covers combinational and sequential circuits, MIPS assembly, processor datapaths and pipelines, memory, caches, and performance.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
   },
   {
@@ -85,7 +99,7 @@
     "department": "COE",
     "number": "241",
     "title": "Data and Computer Communications",
-    "description": "",
+    "description": "Explains how data travels over communication channels. Studies bandwidth, noise, Fourier analysis, sampling, modulation, signal encoding, and physical and data-link protocols.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
   },
   {
@@ -94,9 +108,34 @@
     "department": "COE",
     "number": "292",
     "title": "Introduction to Artificial Intelligence",
-    "description": "",
+    "description": "Introduces AI through search, constraint problems, and logical reasoning. Studies classification, clustering, neural networks, computer vision, reinforcement learning, and ethical issues in AI.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
-    "requirements_note": "Pre-Requisites: ISE 291 Or DATA 211"
+    "requirements_note": "Pre-Requisites: ISE 291 Or DATA 211",
+    "books": [
+      {
+        "title": "Fundamentals of Artificial Intelligence",
+        "authors": [
+          "K. R. Chowdhary"
+        ],
+        "edition": "2020",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      },
+      {
+        "title": "Artificial Intelligence: A Modern Approach",
+        "authors": [
+          "Stuart Russell",
+          "Peter Norvig"
+        ],
+        "edition": "3rd edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
   },
   {
     "credits": 4,
@@ -127,7 +166,7 @@
     "department": "COE",
     "number": "302",
     "title": "Design and Modeling of Digital Systems",
-    "description": "",
+    "description": "Designs digital systems around datapaths and control units. Uses hardware description languages to model, synthesize, optimize, and implement designs on FPGAs.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
     "requirements_note": "Pre-Requisites: COE 202 Or CISE 204 Or CIE 204"
   },
@@ -137,7 +176,7 @@
     "department": "COE",
     "number": "306",
     "title": "Introduction to Embedded Systems",
-    "description": "",
+    "description": "Develops embedded systems with ARM microcontrollers. Covers memory and I/O, serial and parallel interfaces, pulse-width modulation, analog and digital conversion, and real-time operating system concepts.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
     "requirements_note": "Pre-Requisites: (EE 236 Or EE 203) And (COE 301 Or COE 233)"
   },
@@ -147,7 +186,7 @@
     "department": "COE",
     "number": "344",
     "title": "Computer Networks",
-    "description": "",
+    "description": "Studies Internet applications, socket programming, transport protocols, congestion control, routing, and link-layer communication. Includes local and wireless networks.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
     "requirements_note": "Pre-Requisites: (COE 241 Or COE 341 Or EE 207 Or CISE 315 Or CIE 315) And (STAT 319 Or EE 315 Or STAT 201 Or ISE 205)"
   },
@@ -156,7 +195,7 @@
     "department": "COE",
     "number": "346",
     "title": "Computer and Network Security",
-    "description": "",
+    "description": "Introduces security for computer systems and networks. Covers cryptographic protocols, access control, integrity checks, network monitoring, firewalls, malware, and hardware safeguards.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
     "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
   },
@@ -169,7 +208,7 @@
     "department": "COE",
     "number": "384",
     "title": "Fundamentals of Computer Engineering Design",
-    "description": "",
+    "description": "Introduces computer engineering design through projects. Teams define problems, analyze user needs, generate and assess concepts, evaluate feasibility, and document their decisions.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
   },
   {
@@ -180,7 +219,7 @@
     "department": "COE",
     "number": "399",
     "title": "Summer Training",
-    "description": "",
+    "description": "Provides supervised experience in a professional computer engineering setting. Students document what they learned and present their training experience.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
   },
   {
@@ -189,7 +228,7 @@
     "department": "COE",
     "number": "485",
     "title": "Senior Project",
-    "description": "",
+    "description": "Carries a computer engineering project from feasibility and specifications through implementation. Emphasizes testing, debugging, and documenting the finished design.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
   },
   {
@@ -201,7 +240,7 @@
     "department": "EE",
     "number": "236",
     "title": "Electronic Circuits",
-    "description": "",
+    "description": "Analyzes electrical and electronic circuits using circuit laws, equivalent networks, and superposition. Introduces operational amplifiers, semiconductor devices, and their applications.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=EE"
   },
   {
@@ -210,7 +249,7 @@
     "department": "EE",
     "number": "237",
     "title": "Electronic Circuits Laboratory",
-    "description": "",
+    "description": "Uses laboratory instruments to build and measure electronic circuits. Experiments apply diodes, transistors, and operational amplifiers in rectifiers, amplifiers, and digital logic.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=EE",
     "requirements_note": "Pre-Requisites: EE 236* Or EE 203*"
   },
@@ -220,7 +259,7 @@
     "department": "ENGL",
     "number": "101",
     "title": "Introduction to Academic Discourse",
-    "description": "",
+    "description": "Develops academic reading and writing through drafting, peer feedback, and revision. Students practice several forms of academic prose and build reading strategies and vocabulary.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL"
   },
   {
@@ -232,7 +271,7 @@
     "department": "ENGL",
     "number": "102",
     "title": "Introduction to Report Writing",
-    "description": "",
+    "description": "Prepares students to write research-based reports. Covers finding and evaluating sources, note-taking, APA documentation, drafting, revision, and academic integrity.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL"
   },
   {
@@ -244,7 +283,7 @@
     "department": "ENGL",
     "number": "214",
     "title": "Academic and Professional Communication",
-    "description": "",
+    "description": "Combines a discipline-specific research report and proposal with professional communication practice. Activities include source documentation, interviews, résumés, and group presentations.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL"
   },
   {
@@ -253,7 +292,7 @@
     "department": "IAS",
     "number": "111",
     "title": "Belief and Its Consequences",
-    "description": "",
+    "description": "Examines the foundations of Islamic belief and the six pillars of faith. Discusses how beliefs shape conduct and considers common questions about faith and moderation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS"
   },
   {
@@ -262,7 +301,7 @@
     "department": "IAS",
     "number": "121",
     "title": "Language Foundation",
-    "description": "",
+    "description": "Builds foundations in Arabic grammar and expression. Develops clear writing, speaking, and dialogue while examining contemporary issues in Arabic usage.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS"
   },
   {
@@ -274,7 +313,7 @@
     "department": "IAS",
     "number": "212",
     "title": "Ethics and Governance",
-    "description": "",
+    "description": "Studies professional ethics from an Islamic perspective through workplace cases. Covers employee responsibilities, misconduct, and the application of ethics in Saudi regulations and codes of conduct.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS"
   },
   {
@@ -677,7 +716,7 @@
     "department": "ICS",
     "number": "399",
     "title": "Summer Training",
-    "description": "",
+    "description": "Applies computer science coursework during an eight-week placement in industry, business, or government. Students report on their progress and present what they learned.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS"
   },
   {
@@ -715,7 +754,7 @@
     "department": "ICS",
     "number": "413",
     "title": "Senior Project I",
-    "description": "",
+    "description": "Begins the two-part computer science capstone. Students form multidisciplinary teams, define the project, and plan how to manage the work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS"
   },
   {
@@ -727,7 +766,7 @@
     "department": "ICS",
     "number": "414",
     "title": "Senior Project II",
-    "description": "",
+    "description": "Continues the computer science capstone from planning to implementation. Teams use a software development lifecycle to build and communicate a prototype solution.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS"
   },
   {
@@ -761,9 +800,25 @@
     "department": "ISE",
     "number": "291",
     "title": "Introduction to Data Science",
-    "description": "",
+    "description": "Introduces hands-on data science with statistics, programming, and SQL. Students prepare and visualize data, then fit and evaluate introductory regression, classification, and clustering models.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ISE",
-    "requirements_note": "Pre-Requisites: (MATH 102 Or MATH 106) And ICS 104"
+    "requirements_note": "Also requires MATH102 or MATH106.",
+    "books": [
+      {
+        "title": "A Hands-On Introduction to Data Science",
+        "authors": [
+          "Chirag Shah"
+        ],
+        "edition": "2020",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ],
+    "prerequisites": [
+      "ics104"
+    ]
   },
   {
     "credits": 4,
@@ -771,8 +826,23 @@
     "department": "MATH",
     "number": "101",
     "title": "Calculus I",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH"
+    "description": "Introduces limits, continuity, and derivatives of functions of one variable. Uses derivative tests and the mean value theorem to analyze curves and solve optimization problems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH",
+    "books": [
+      {
+        "title": "Calculus: Early Transcendental Functions",
+        "authors": [
+          "Ron Larson",
+          "Bruce Edwards"
+        ],
+        "edition": "7th edition, metric version",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ],
+    "has_recitation": true
   },
   {
     "credits": 4,
@@ -783,8 +853,22 @@
     "department": "MATH",
     "number": "102",
     "title": "Calculus II",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH"
+    "description": "Develops integration techniques and applies integrals to geometry. Covers improper integrals, convergence tests, and approximating functions with Taylor and Maclaurin series.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH",
+    "books": [
+      {
+        "title": "Calculus: Early Transcendental Functions",
+        "authors": [
+          "Ron Larson",
+          "Bruce Edwards"
+        ],
+        "edition": "7th edition, metric version",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
   },
   {
     "credits": 3,
@@ -794,8 +878,22 @@
     "department": "MATH",
     "number": "201",
     "title": "Calculus III",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH"
+    "description": "Extends calculus to several variables. Uses vectors, polar and spatial coordinates, partial derivatives, and multiple integrals to study curves, surfaces, extrema, and volume.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH",
+    "books": [
+      {
+        "title": "Calculus: Early Transcendental Functions",
+        "authors": [
+          "Ron Larson",
+          "Bruce Edwards"
+        ],
+        "edition": "7th edition, metric version",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
   },
   {
     "credits": 3,
@@ -805,15 +903,30 @@
     "department": "MATH",
     "number": "208",
     "title": "Introduction to Differential Equations and Linear Algebra",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH"
+    "description": "Combines linear algebra and differential equations. Covers linear systems, vector spaces, eigenvalues, and methods for solving first-order, higher-order, and systems of differential equations.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH",
+    "books": [
+      {
+        "title": "Differential Equations and Linear Algebra",
+        "authors": [
+          "C. Henry Edwards",
+          "David E. Penney",
+          "David T. Calvis"
+        ],
+        "edition": "4th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
   },
   {
     "credits": 1,
     "department": "PE",
     "number": "101",
     "title": "Health and Physical Education I",
-    "description": "",
+    "description": "Develops health-related fitness through assessment and physical activity. Students practice techniques and rules for selected sports and learn how to sustain fitness.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PE"
   },
   {
@@ -823,9 +936,27 @@
     "department": "PHYS",
     "number": "101",
     "title": "General Physics I",
-    "description": "",
+    "description": "Studies mechanics through motion, forces, energy, momentum, and rotation. Also covers gravitation, simple harmonic motion, and fluid mechanics, with recitation and laboratory work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS",
-    "requirements_note": "Pre-Requisites: MATH 101*"
+    "books": [
+      {
+        "title": "Principles of Physics",
+        "authors": [
+          "David Halliday",
+          "Robert Resnick",
+          "Jearl Walker"
+        ],
+        "edition": "10th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ],
+    "has_recitation": true,
+    "corequisites": [
+      "math101"
+    ]
   },
   {
     "credits": 4,
@@ -834,7 +965,7 @@
     "department": "PHYS",
     "number": "102",
     "title": "General Physics II",
-    "description": "",
+    "description": "Continues general physics with waves, sound, and thermodynamics, followed by electric fields, capacitance, DC circuits, magnetism, and induction. Includes recitations and lab work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS",
     "telegram_groups": [
       {
@@ -842,7 +973,28 @@
         "url": "https://t.me/PHYS102_KFUPM"
       }
     ],
-    "requirements_note": "Pre-Requisites: PHYS 101 And MATH 102*"
+    "books": [
+      {
+        "title": "Fundamentals of Physics",
+        "authors": [
+          "David Halliday",
+          "Robert Resnick",
+          "Jearl Walker"
+        ],
+        "edition": "10th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ],
+    "has_recitation": true,
+    "corequisites": [
+      "math102"
+    ],
+    "prerequisites": [
+      "phys101"
+    ]
   },
   {
     "credits": 3,
@@ -852,7 +1004,7 @@
     "department": "STAT",
     "number": "201",
     "title": "Probability and Statistics for Engineers and Scientists",
-    "description": "",
+    "description": "Uses probability distributions, estimation, hypothesis tests, and regression to analyze data. Software-based exercises apply these methods to practical problems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT"
   },
   {
@@ -863,7 +1015,7 @@
     "department": "STAT",
     "number": "319",
     "title": "Probability and Statistics for Engineers and Scientists",
-    "description": "",
+    "description": "Applies probability models, statistical inference, and linear regression to engineering problems. Covers one-sample testing and software-based data analysis.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT"
   },
   {
@@ -899,7 +1051,7 @@
     "department": "SWE",
     "number": "216",
     "title": "Software Requirements Engineering",
-    "description": "",
+    "description": "Covers how to elicit, analyze, validate, and document software requirements. A group project applies use cases, traceability, change management, and usability prototyping.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
   },
   {
@@ -910,7 +1062,7 @@
     "department": "SWE",
     "number": "316",
     "title": "Software Design and Construction",
-    "description": "",
+    "description": "Studies software architecture, design notations, and construction patterns. Explores how design decisions affect quality and how designs evolve as software changes.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
   },
   {
@@ -918,7 +1070,7 @@
     "department": "SWE",
     "number": "326",
     "title": "Software Testing",
-    "description": "",
+    "description": "Develops software test plans and cases throughout the development lifecycle. Covers coverage criteria, automation, static analysis, reviews, walkthroughs, and inspections.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE",
     "requirements_note": "Pre-Requisites: SWE 206 And (ICS 253 Or MATH 210)"
   },
@@ -941,7 +1093,7 @@
     "department": "SWE",
     "number": "387",
     "title": "Software Project Management",
-    "description": "",
+    "description": "Applies project management to software development. Covers scheduling, cost, changes, risk, quality, communication, staffing, and development standards.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
   },
   {
@@ -953,7 +1105,7 @@
     "department": "SWE",
     "number": "399",
     "title": "Summer Training",
-    "description": "",
+    "description": "Applies software engineering during an eight-week professional placement. Students contribute to software-related work and report on the tools, practices, and experience gained.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
   },
   {
@@ -965,7 +1117,7 @@
     "department": "SWE",
     "number": "413",
     "title": "Senior Design Project I",
-    "description": "",
+    "description": "Starts the two-part software engineering capstone. Multidisciplinary teams define their projects, assign responsibilities, and establish a management plan.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
   },
   {
@@ -977,7 +1129,7 @@
     "department": "SWE",
     "number": "414",
     "title": "Senior Design Project II",
-    "description": "",
+    "description": "Completes the software engineering capstone. Teams carry out their project plans and deliver a prototype through the software development lifecycle.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
   },
   {
@@ -985,7 +1137,7 @@
     "department": "SWE",
     "number": "439",
     "title": "Software Quality Engineering",
-    "description": "",
+    "description": "Studies how to measure software quality. Covers measurement theory, empirical experiments, software metrics, and interpreting the results of quality evaluations.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE",
     "requirements_note": "Pre-Requisites: SWE 316 And (STAT 319 Or STAT 201)"
   }

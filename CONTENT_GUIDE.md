@@ -2,20 +2,20 @@
 
 ## Apply the redesign
 
-The release patch targets `Muaath5/kfupm_syllabi` at commit `46545bb7defbdb4dc12e740ab823fe3e7f53dc00`. On a development branch with a clean working tree, run `git apply --check` with the downloaded patch, then `git apply --index` with the same patch. Review the staged changes, run the checks below, and commit. The patch handles deleted and moved files as well as additions. It fails safely if a change overlaps the current checkout.
+The release patch targets `Muaath5/kfupm_syllabi` at commit `17cc237cbc14868408a84d31ffcc4a135e764cf7`. On `main` with a clean working tree, run `git apply --check` with the downloaded patch, then `git apply --index` with the same patch. Review the staged changes, run the checks below, and commit. The patch handles deleted and moved files as well as additions. It fails safely if a change overlaps the current checkout.
 
-The source ZIP contains the complete resulting repository. For a manual upgrade, copy its `archive/` folder and replace the root README, root `.gitignore`, and `.github/workflows/pages-deploy.yml`. Remove the migrated root `CNAME`, `courses.json`, `assets/`, `builder/`, `templates/`, `tests/`, `syllabi/`, and `old_exams/` after reviewing the contents and reconciling any newer edits on your branch.
+The source ZIP contains the complete resulting repository. The patch moves the old `archive/` application directories and settings to the root. It keeps the contents of `archive/courses/` in place.
 
-Choose **GitHub Actions** as the Pages source. Keep the existing custom domain and DNS. The included workflow builds and runs checks on PRs. A push to `main` publishes `archive/dist/`. GitHub reads workflows from the repository-root `.github/workflows/`.
+Choose **GitHub Actions** as the Pages source. Keep the existing custom domain and DNS. The included workflow builds and runs checks on PRs. A push to `main` publishes `dist/`. GitHub reads workflows from the repository-root `.github/workflows/`.
 
 ```sh
-python3 archive/builder/build.py
-python3 -m unittest discover -s archive/tests -v
-npm ci --prefix archive --ignore-scripts --no-audit --no-fund
-npm test --prefix archive
+python3 builder/build.py
+python3 -m unittest discover -s tests -v
+npm ci --ignore-scripts --no-audit --no-fund
+npm test
 ```
 
-To preview locally, run `python3 -m http.server 8000 --directory archive/dist` and open `http://localhost:8000/`. HTTP is required for the browser to fetch question files. The generated output stays untracked.
+To preview locally, run `python3 -m http.server 8000 --directory dist` and open `http://localhost:8000/`. HTTP is required for the browser to fetch question files. The generated output stays untracked.
 
 ## What lives where
 
@@ -26,8 +26,8 @@ To preview locally, run `python3 -m http.server 8000 --directory archive/dist` a
 | `data/courses.json` | Course records and optional resource metadata |
 | `data/majors.json` | Major IDs and available plan IDs |
 | `data/plans/*.json` | Versioned degree plans with source links and semester credit totals |
-| `courses/ics108/syllabi/252.pdf` | A syllabus published at `/courses/ics108/syllabi/252.pdf` |
-| `courses/ics108/old_exams/252_final_mcq.json` | A question set published at `/courses/ics108/old_exams/252_final_mcq.json` |
+| `archive/courses/ics108/syllabi/252.pdf` | A syllabus published at `/courses/ics108/syllabi/252.pdf` |
+| `archive/courses/ics108/old_exams/252_final_mcq.json` | A question set published at `/courses/ics108/old_exams/252_final_mcq.json` |
 | `layouts/base.html` | The common page layout |
 | `builder/build.py` | Course discovery, validation, and static page generation |
 | `assets/` | CSS, browser code, brand assets, Markdown and LaTeX renderers |
@@ -38,9 +38,23 @@ The archive publishes course files under `/courses/<course>/`. The migration red
 
 Course identifiers are derived from `department` and `number`. The editor enters `"department": "ICS"` and `"number": "108"`, and the builder uses `ics108` for paths and references. Set `credits` to a number, including fractions where applicable. Use course ID arrays for `prerequisites` and `corequisites`. Put requirements with alternatives or cohort-specific wording in `requirements_note`. `has_lab`, `has_recitation`, and `core` are optional booleans that default to false. `core` affects major comparisons.
 
-Set `source_url` to the official course source. Use `description` for an optional short plain-text description. Add a department entry when introducing a new prefix. Plan credit values come from their respective degree plans, and the comparison uses those values. Elective slots contribute to plan credits. Shared and unique course lists use named course IDs.
+Set `source_url` to the official course source. Use `description` for a short plain-text description. Add a department entry when introducing a new prefix. Plan credit values come from their respective degree plans, and the comparison uses those values. Elective slots contribute to plan credits. Shared and unique course lists use exact course IDs and separate core and other courses. Course numbers 399, 413, and 414 have their own Special Courses table, with codes and plan credits side by side.
 
 Syllabi are discovered from `syllabi/261.pdf` and `syllabi/261_lab.pdf`. The latest available course and lab syllabus are selected independently. A course can have an academic lab before its lab syllabus is archived.
+
+## Course statistics
+
+Open **Course statistics** from a course page. The page lists the majors whose published plans explicitly name the course, the scheduled semester, and the credit hours assigned in each plan.
+
+To archive section history later, add an optional `sections` array to the course record. Use `term`, `section`, and `instructor`, with an optional `type` of `Lecture`, `Lab`, or `Recitation`. Link the reference using a course-relative `file` or HTTPS `url`, when available.
+
+```json
+"sections": [
+  {"term": 261, "section": "01", "instructor": "Instructor name", "type": "Lecture"}
+]
+```
+
+The archived sections table appears after section records are added.
 
 ## Resources
 

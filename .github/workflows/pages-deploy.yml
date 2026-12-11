@@ -29,16 +29,13 @@ jobs:
         with:
           node-version: '22'
           cache: npm
-          cache-dependency-path: archive/package-lock.json
       - name: Install check dependencies
-        working-directory: archive
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Build static site
-        run: python archive/builder/build.py
+        run: python builder/build.py
       - name: Test catalog and generated pages
-        run: python -m unittest discover -s archive/tests -v
+        run: python -m unittest discover -s tests -v
       - name: Test exam and catalog behavior
-        working-directory: archive
         run: npm test
       - name: Configure Pages
         if: github.event_name != 'pull_request'
@@ -47,7 +44,7 @@ jobs:
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v4
         with:
-          path: archive/dist
+          path: dist
 
   deploy:
     if: github.event_name != 'pull_request'
