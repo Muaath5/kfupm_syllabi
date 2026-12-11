@@ -1,0 +1,331 @@
+(() => {
+  'use strict';
+  const course = JSON.parse(document.getElementById('catalog-data').textContent);
+  const host = document.getElementById('exam-view');
+  const paper = document.getElementById('print-area');
+  const root = new URL(document.body.dataset.root, document.baseURI);
+  const courseRoot = new URL(`courses/${course.id}/`, root);
+  const query = new URLSearchParams(location.search);
+  const storageKey = `kfupm-exams:${course.id}`;
+  let saved = {};
+  let timer;
+  const loaded = new Map();
+  try { saved = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch {}
+  function persist() { try { localStorage.setItem(storageKey, JSON.stringify(saved)); } catch {} }
+  function escape(text) {
+    return String(text).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+  function buttonLink(href, text, primary = false) {
+    return `<a class="button ${primary ? 'primary' : 'quiet'}" href="${escape(href)}">${escape(text)}</a>`;
+  }
+  const examKey = exam => `${exam.term}-${exam.assessment}`;
+  const examByKey = new Map(course.exams.map(exam=>[examKey(exam), exam]));
+  function courseFile(path) { return new URL(path.split('/').map(encodeURIComponent).join('/'), courseRoot).href; }
+  function title(label, detail='') {
+    return `<section class="page-intro exam-intro"><a class="back-link" href="${courseRoot.href}#exams">${course.code} · Exams &amp; Quizzes</a><h1>${escape(label)}</h1>${detail?`<p class="meta">${escape(detail)}</p>`:''}</section>`;
+  }
+  function shuffle(source) {
+    const items = source.slice();
+    for (let i=items.length-1;i>0;i--) {
+      const pick=Math.floor(Math.random()*(i+1));
+      [items[i],items[pick]]=[items[pick],items[i]];
+    }
+    return items;
+  }
+  function dependentOptions(question) {
+    return [question.question_text,...question.options].some(text=>/\b(?:all|none)\s+(?:of\s+)?the above\b|\b(?:both|either)\s+[A-Z]\s+(?:and|or)\s+[A-Z]\b|\b[A-D]\s+and\s+[A-D]\s+(?:only|are)\b/i.test(text));
+  }
+  function optionOrder(question) {
+    const order=question.options.map((_,i)=>i);
+    return dependentOptions(question)?order:shuffle(order);
+  }
+  function secureUrl(value, base) {
+    if (!value) return null;
+    try {
+      const result = new URL(value,base);
+      return ['http:','https:','file:'].includes(result.protocol) && (result.protocol!=='file:'||result.href.startsWith(courseRoot.href)) ? result.href : null;
+    } catch { return null; }
+  }
+  function markdown(source, base) {
+    const math=[];
+    const input=String(source).replace(/```[^\n]*\n[\s\S]*?```|`+[^\n]+?`+|\\\([\s\S]*?\\\)|\\\[[\s\S]*?\\\]|\$\$[\s\S]*?\$\$|\$[^\n$]+\$/g, token=>{
+      if (token.startsWith('`')) return token;
+      return `ARCHIVEMATH${math.push(token)-1}X`;
+    });
+    const template=document.createElement('template');
+    template.innerHTML=marked.parse(input,{gfm:true});
+    const allowed=new Set(['P','BR','STRONG','EM','DEL','CODE','PRE','UL','OL','LI','BLOCKQUOTE','A','IMG','TABLE','THEAD','TBODY','TR','TH','TD','H1','H2','H3','H4','H5','H6','HR']);
+    const fragment=document.createElement('div');
+    function append(node,parent) {
+      if (node.nodeType===Node.TEXT_NODE) {
+        parent.append(document.createTextNode(node.textContent.replace(/ARCHIVEMATH(\d+)X/g,(_,i)=>math[i]??'')));
+        return;
+      }
+      if (node.nodeType!==Node.ELEMENT_NODE||!allowed.has(node.tagName)) return;
+      const result=document.createElement(node.tagName.toLowerCase());
+      if (node.tagName==='A') {
+        const href=secureUrl(node.getAttribute('href'),base);
+        if (href) result.href=href;
+      }
+      if (node.tagName==='IMG') {
+        const src=secureUrl(node.getAttribute('src'),base);
+        if (!src) return;
+        result.src=src;
+        result.alt=node.getAttribute('alt')||'Exam diagram';
+        result.className='exam-image';
+      }
+      if (node.tagName==='CODE'&&/^language-[\w-]+$/.test(node.className)) result.className=node.className;
+      if (node.tagName==='OL'&&/^\d+$/.test(node.getAttribute('start')||'')) result.start=Number(node.getAttribute('start'));
+      node.childNodes.forEach(child=>append(child,result));
+      parent.append(result);
+    }
+    template.content.childNodes.forEach(node=>append(node,fragment));
+    return fragment.innerHTML;
+  }
+  let mathQueue=Promise.resolve();
+  function typeset(element) {
+    mathQueue=mathQueue.catch(()=>{}).then(async()=>{
+      if (window.MathJax?.startup?.promise) {
+        await MathJax.startup.promise;
+        if (element.isConnected) await MathJax.typesetPromise([element]);
+      }
+    });
+    return mathQueue;
+  }
+  async function questionsFor(key, format) {
+    const id=`${key}:${format}`;
+    if (!loaded.has(id)) {
+      const exam=examByKey.get(key), file=exam?.files[format];
+      if (!file) throw new Error('Question set unavailable.');
+      const address=courseFile(file.file);
+      const response=await fetch(address);
+      if (!response.ok) throw new Error('Question file could not be loaded.');
+      const questions=await response.json();
+      if (!Array.isArray(questions)||questions.length!==file.count) throw new Error('The question file does not match the catalog.');
+      loaded.set(id,questions.map((q,index)=>({question:q,index,exam,file,base:new URL('.',address),format})));
+    }
+    return loaded.get(id);
+  }
+  function ref(item) {
+    return {exam:examKey(item.exam), index:item.index, revision:item.file.revision};
+  }
+  function findRef(reference,format='mcq') {
+    const item=loaded.get(`${reference.exam}:${format}`)?.[reference.index];
+    return item?.file.revision===reference.revision ? item : null;
+  }
+  function createAttempt(items, minutes) {
+    return {
+      refs:items.map(ref), orders:items.map(item=>optionOrder(item.question)), answers:items.map(()=>null),
+      startedAt:Date.now(), deadline:minutes ? Date.now()+minutes*60000 : null, submitted:false,
+    };
+  }
+  function attemptMatches(attempt, items) {
+    return attempt?.refs?.length===items.length && attempt.refs.every((reference,i)=>{
+      const current=ref(items[i]);
+      return reference.exam===current.exam&&reference.index===current.index&&reference.revision===current.revision;
+    }) && attempt.answers.length===items.length && attempt.orders.length===items.length;
+  }
+  function references(exam) {
+    const syllabus=course.syllabi.find(row=>row.term===exam.term&&!row.lab);
+    const books=course.books.filter(row=>row.terms?.includes(exam.term));
+    const links=[];
+    if (syllabus) links.push(buttonLink(courseFile(syllabus.file),`Syllabus (${exam.term})`));
+    for (const book of books) {
+      if (book.url||book.file||book.source_file) links.push(buttonLink(book.url||courseFile(book.file||book.source_file),book.title));
+    }
+    return links.length?`<div class="card-actions exam-references">${links.join('')}</div>`:'';
+  }
+  const letter = index => index < 26 ? String.fromCharCode(65+index) : String(index+1);
+  function printableQuestion(item,index,order,solutions) {
+    const {question,base}=item;
+    const rearranged=solutions&&item.format==='mcq'?[question.correct_index,...order.filter(i=>i!==question.correct_index)]:order;
+    const keepLetters=solutions&&item.format==='mcq'&&dependentOptions(question);
+    const body=item.format==='mcq'?`<ol type="A" ${keepLetters?'class="original-letters"':''}>${rearranged.map((option,position)=>`<li ${solutions&&position===0?'class="print-correct"':''}>${keepLetters?`<span class="option-letter">${letter(option)}.</span>`:''}<div class="markdown">${markdown(question.options[option],base)}</div></li>`).join('')}</ol>`:'';
+    const explanation=solutions ? (item.format==='mcq'?(question.explanation||[]).map(text=>markdown(text,base)).join(''):markdown(question.solution,base)) : '';
+    return `<section class="print-question"><h2>Question ${index+1}</h2><div class="markdown">${markdown(question.question_text,base)}</div>${body}${explanation?`<div class="markdown solution">${explanation}</div>`:''}</section>`;
+  }
+  async function print(config,items,orders,solutions) {
+    window.MathJax?.typesetClear?.([paper]);
+    paper.innerHTML=`<h1>${course.code} · ${escape(config.title)}</h1><p>${solutions?'Model solution':'Question paper'}</p>${items.map((item,i)=>printableQuestion(item,i,orders[i]||[],solutions)).join('')}`;
+    paper.classList.add('preparing-print');
+    try {
+      await typeset(paper);
+      await Promise.all([...paper.querySelectorAll('img')].map(image=>image.decode?.().catch(()=>{})));
+    } finally {
+      paper.classList.remove('preparing-print');
+      window.print();
+    }
+  }
+  function formatTime(seconds) {
+    const parts=[Math.floor(seconds/3600),Math.floor(seconds/60)%60,seconds%60];
+    return (parts[0] ? parts : parts.slice(1)).map(n=>String(n).padStart(2,'0')).join(':');
+  }
+  function saveAttempt(id, config, attempt) {
+    saved[id] = id.startsWith('builder:') ? {config,attempt} : attempt;
+    persist();
+  }
+  function showMCQ(config,items,attempt,storeId) {
+    clearInterval(timer);
+    function render() {
+      clearInterval(timer);
+      window.MathJax?.typesetClear?.([host]);
+      if (attempt.deadline&&Date.now()>=attempt.deadline) attempt.submitted=true;
+      const correct=attempt.answers.filter((value,i)=>value===items[i].question.correct_index).length;
+      const answered=()=>attempt.answers.filter(value=>value!==null).length;
+      const total=items.length;
+      const timing=config.minutes ? `${config.minutes} min${config.exam?' on the original paper':''}` : 'Untimed';
+      host.innerHTML=title(config.title,`${total} MCQs · ${timing}`)+
+        (config.exam?references(config.exam):'')+
+        `<div class="exam-bar"><div><span class="exam-clock" id="exam-clock" role="timer">${attempt.submitted?'Submitted':attempt.deadline?'':'Untimed'}</span><span id="exam-progress" class="meta">${answered()} / ${total} answered</span></div>${attempt.submitted?'<button id="retake" class="button quiet">Retake</button>':'<button id="submit-exam" class="button primary">Submit exam</button>'}</div>
+        ${attempt.submitted?`<section class="score-summary" id="score" role="status" tabindex="-1"><div><h2>Score · ${correct} / ${total}</h2><p>${Math.round(correct/total*100)}% · ${total-answered()} unanswered</p></div></section>`:''}
+        <form class="question-paper" id="question-paper">${items.map((item,index)=>{
+          const {question,base}=item;
+          const order=attempt.orders[index];
+          const chosen=attempt.answers[index];
+          const options=order.map((value,k)=>{
+            const id=`q${index}-a${k}`;
+            const selected=chosen===value;
+            const result=attempt.submitted&&value===question.correct_index?' correct':attempt.submitted&&selected?' incorrect':'';
+            return `<div class="exam-option${result}" data-answer-id="${id}"><input id="${id}" type="radio" name="q${index}" value="${value}" aria-labelledby="${id}-label ${id}-text" ${selected?'checked':''} ${attempt.submitted?'disabled':''}><label class="option-letter" id="${id}-label" for="${id}">${letter(k)}.</label><div class="option-content markdown" id="${id}-text">${markdown(question.options[value],base)}</div></div>`;
+          }).join('');
+          const status=chosen===null?'Unanswered':chosen===question.correct_index?'Correct':'Incorrect';
+          const label=letter(order.indexOf(question.correct_index));
+          const explanation=(question.explanation||[]).map(text=>markdown(text,base)).join('');
+          const hints=(question.hints||[]).map(text=>markdown(text,base)).join('');
+          return `<section class="exam-question" id="question-${index+1}"><h2>Question ${index+1}${question.section?` <small>· Section ${escape(question.section)}</small>`:''}</h2><div class="markdown exam-prompt" id="prompt-${index}">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="prompt-${index}">${options}</fieldset>
+            ${attempt.submitted?`<p class="answer-feedback">${status} · Correct answer ${label}</p>${explanation?`<div class="markdown explanation">${explanation}</div>`:''}`:attempt.deadline?'':`<details class="solution"><summary>Reveal answer</summary><p>Correct answer ${label}</p><div class="markdown">${explanation}</div></details>${hints?`<details class="solution"><summary>Hints</summary><div class="markdown">${hints}</div></details>`:''}`}</section>`;
+        }).join('')}</form><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button>${attempt.submitted||!attempt.deadline?'<button id="print-solution" class="button quiet">Print model solution</button>':''}</div>`;
+      function submit() {
+        if (attempt.submitted) return;
+        attempt.submitted=true;
+        persist(); render();
+        document.getElementById('score').focus();
+      }
+      const form=document.getElementById('question-paper');
+      form.onsubmit=event=>event.preventDefault();
+      form.onchange=event=>{
+        if (attempt.submitted||event.target.type!=='radio') return;
+        if (attempt.deadline&&Date.now()>=attempt.deadline) { submit(); return; }
+        attempt.answers[Number(event.target.name.slice(1))]=Number(event.target.value);
+        persist();
+        document.getElementById('exam-progress').textContent=`${answered()} / ${total} answered`;
+      };
+      form.onclick=event=>{
+        const row=event.target.closest('.exam-option');
+        if (!row||event.target.closest('input,label,a')||attempt.submitted) return;
+        const radio=document.getElementById(row.dataset.answerId);
+        radio.focus({preventScroll:true}); radio.click();
+      };
+      const submitButton=document.getElementById('submit-exam');
+      if (submitButton) submitButton.onclick=submit;
+      const retake=document.getElementById('retake');
+      if (retake) retake.onclick=()=>{
+        const next=createAttempt(items,config.minutes);
+        saveAttempt(storeId,config,next); showMCQ(config,items,next,storeId); window.scrollTo(0,0);
+      };
+      document.getElementById('print-exam').onclick=()=>print(config,items,attempt.orders,false);
+      const model=document.getElementById('print-solution');
+      if (model) model.onclick=()=>print(config,items,attempt.orders,true);
+      if (attempt.deadline&&!attempt.submitted) {
+        const clock=document.getElementById('exam-clock');
+        const tick=()=>{
+          const seconds=Math.ceil((attempt.deadline-Date.now())/1000);
+          if (seconds<=0) { submit(); return; }
+          clock.textContent=formatTime(seconds);
+          clock.classList.toggle('timer-low',seconds<=60);
+        };
+        timer=setInterval(tick,250); tick();
+      }
+      if (attempt.submitted) persist();
+      typeset(host).catch(console.error);
+    }
+    render();
+  }
+  function showWritten(config, items) {
+    host.innerHTML=title(config.title,`${items.length} ${items.length===1?'question':'questions'} · ${config.format==='programming'?'Programming':'Written'}`)+references(config.exam)+
+      `<div class="question-paper">${items.map(({question,base},i)=>`<section class="exam-question"><h2>Question ${i+1}</h2><div class="markdown">${markdown(question.question_text,base)}</div><details class="solution"><summary>Show solution</summary><div class="markdown">${markdown(question.solution,base)}</div></details></section>`).join('')}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button><button id="print-solution" class="button quiet">Print model solution</button></div>`;
+    document.getElementById('print-exam').onclick=()=>print(config,items,[],false);
+    document.getElementById('print-solution').onclick=()=>print(config,items,[],true);
+    typeset(host).catch(console.error);
+  }
+  function chapterPools(exams) {
+    const pools=new Map();
+    for (const exam of exams) {
+      const key=exam.chapter_set||examKey(exam);
+      const labels=course.chapter_sets[key]?.chapters||{};
+      const source=course.chapter_sets[key]?.title||exam.title;
+      for (const number of exam.files.mcq.chapters) {
+        const id=key+':'+number;
+        if (!pools.has(id)) pools.set(id,{number,title:`${labels[number]||'Chapter '+number} · ${source}`,exams:[]});
+        pools.get(id).exams.push(examKey(exam));
+      }
+    }
+    return pools;
+  }
+  async function setup(mode) {
+    const exams=course.exams.filter(exam=>exam.files.mcq);
+    const chapter=mode==='chapter';
+    const heading=chapter?'Exam by Chapter':'Custom Exam';
+    const pools=chapterPools(exams);
+    const storeId=`builder:${mode}`;
+    const prior=saved[storeId];
+    if (chapter&&!pools.size) {
+      host.innerHTML=title(heading)+'<p class="notice">No archived questions for this course have chapter tags yet.</p>'+buttonLink('?mode=custom','Build a custom exam');
+      return;
+    }
+    const selector=chapter ? `<label><span>Chapter</span><select id="chapter-select">${[...pools].map(([id,pool])=>`<option value="${escape(id)}">${escape(pool.title)}</option>`).join('')}</select></label>` : `<fieldset><legend>Past exams</legend><div class="source-checks">${exams.map(exam=>`<label><input type="checkbox" name="source" value="${examKey(exam)}" checked> ${escape(exam.title)} <small>· ${exam.files.mcq.count} MCQs</small></label>`).join('')}</div></fieldset>`;
+    host.innerHTML=title(heading)+`<form class="course-section exam-setup" id="exam-builder">${selector}<div class="setup-fields"><label><span>Questions</span><input type="number" id="question-count" min="1" placeholder="All available"></label><label><span>Time limit in minutes (optional)</span><input type="number" id="time-limit" min="1" step="1" placeholder="Untimed"></label></div><div class="card-actions"><button class="button primary" type="submit">Start exam</button>${prior?`<button id="resume-exam" class="button quiet" type="button">${prior.attempt.submitted?'Review last exam':'Resume exam'}</button>`:''}</div><p class="notice" id="builder-message" role="status" hidden></p></form>`;
+    const form=document.getElementById('exam-builder');
+    const message=document.getElementById('builder-message');
+    function setMessage(text) { message.hidden=!text;message.textContent=text; }
+    async function resume() {
+      try {
+        await Promise.all([...new Set(prior.attempt.refs.map(item=>item.exam))].map(key=>questionsFor(key,'mcq')));
+        const items=prior.attempt.refs.map(item=>findRef(item));
+        if (items.some(item=>!item)||!attemptMatches(prior.attempt,items)) { setMessage('The archived questions have changed. Start a new exam.'); return; }
+        showMCQ(prior.config,items,prior.attempt,storeId);
+      } catch (error) { setMessage(error.message); }
+    }
+    const resumeButton=document.getElementById('resume-exam');
+    if (resumeButton) resumeButton.onclick=resume;
+    form.onsubmit=async event=>{
+      event.preventDefault();
+      const start=form.querySelector('[type=submit]'); start.disabled=true;
+      const selected=chapter?pools.get(document.getElementById('chapter-select').value):null;
+      const keys=selected?.exams||[...form.querySelectorAll('input[name=source]:checked')].map(input=>input.value);
+      const count=Number(document.getElementById('question-count').value);
+      const minutes=Number(document.getElementById('time-limit').value);
+      try {
+        const all=(await Promise.all(keys.map(key=>questionsFor(key,'mcq')))).flat();
+        const pool=selected?all.filter(item=>item.question.section?.trim().match(/^\d+(?=\.|$)/)?.[0]===selected.number):all;
+        if (!pool.length) throw new Error('Choose a source with available questions.');
+        if (count>pool.length) throw new Error(`This selection has ${pool.length} questions.`);
+        const items=shuffle(pool).slice(0,count||pool.length);
+        const config={title:selected?selected.title:'Custom Exam',minutes};
+        const attempt=createAttempt(items,minutes);
+        saveAttempt(storeId,config,attempt);
+        showMCQ(config,items,attempt,storeId);
+      } catch (error) { setMessage(error.message);start.disabled=false; }
+    };
+
+  }
+  async function init() {
+    const mode=query.get('mode');
+    if (mode==='chapter'||mode==='custom') { await setup(mode); return; }
+    const key=query.get('exam');
+    const format=query.get('format')||'mcq';
+    const exam=examByKey.get(key);
+    if (!exam||!['mcq','written','programming'].includes(format)||!exam.files[format]) {
+      host.innerHTML=title('Exam practice')+'<p class="notice">Choose an archived exam from the course page.</p>';
+      return;
+    }
+    const items=await questionsFor(key,format);
+    const practice=query.get('practice')==='1';
+    const config={title:exam.title,format,exam,minutes:practice?null:exam.duration_minutes};
+    if (format!=='mcq') { showWritten(config,items); return; }
+    const id=`old:${key}:${practice?'practice':'exam'}`;
+    const attempt=attemptMatches(saved[id],items)?saved[id]:createAttempt(items,config.minutes);
+    saved[id]=attempt; persist(); showMCQ(config,items,attempt,id);
+  }
+  init().catch(error=>{host.innerHTML=title('Exam practice')+`<p class="notice">${escape(error.message)}</p>`});
+})();

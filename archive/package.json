@@ -1,0 +1,15 @@
+{
+  "name": "kfupm-course-archive",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Optional quality checks for the static archive; Python builds the website.",
+  "scripts": {
+    "test": "node tests/site.test.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

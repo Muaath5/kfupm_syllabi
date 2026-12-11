@@ -1,5 +1,5 @@
-/root/
+archive/dist/
+archive/dist.new/
+archive/.openai/
+node_modules/
 __pycache__/
-*.py[cod]
-.DS_Store
-.openai/

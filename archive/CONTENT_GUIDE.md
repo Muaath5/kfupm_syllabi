@@ -1,0 +1,122 @@
+# Course archive guide
+
+## Apply the redesign
+
+The release patch targets `Muaath5/kfupm_syllabi` at commit `46545bb7defbdb4dc12e740ab823fe3e7f53dc00`. On a development branch with a clean working tree, run `git apply --check` with the downloaded patch, then `git apply --index` with the same patch. Review the staged changes, run the checks below, and commit. The patch handles deleted and moved files as well as additions. It fails safely if a change overlaps the current checkout.
+
+The source ZIP contains the complete resulting repository. For a manual upgrade, copy its `archive/` folder and replace the root README, root `.gitignore`, and `.github/workflows/pages-deploy.yml`. Remove the migrated root `CNAME`, `courses.json`, `assets/`, `builder/`, `templates/`, `tests/`, `syllabi/`, and `old_exams/` after reviewing the contents and reconciling any newer edits on your branch.
+
+Choose **GitHub Actions** as the Pages source. Keep the existing custom domain and DNS. The included workflow builds and runs checks on PRs. A push to `main` publishes `archive/dist/`. GitHub reads workflows from the repository-root `.github/workflows/`.
+
+```sh
+python3 archive/builder/build.py
+python3 -m unittest discover -s archive/tests -v
+npm ci --prefix archive --ignore-scripts --no-audit --no-fund
+npm test --prefix archive
+```
+
+To preview locally, run `python3 -m http.server 8000 --directory archive/dist` and open `http://localhost:8000/`. HTTP is required for the browser to fetch question files. The generated output stays untracked.
+
+## What lives where
+
+| Source | Purpose |
+| --- | --- |
+| `data/site.json` | Site name, canonical domain, university name, contact, Analytics, and Search Console verification |
+| `data/departments.json` | Course prefixes and their display names |
+| `data/courses.json` | Course records and optional resource metadata |
+| `data/majors.json` | Major IDs and available plan IDs |
+| `data/plans/*.json` | Versioned degree plans with source links and semester credit totals |
+| `courses/ics108/syllabi/252.pdf` | A syllabus published at `/courses/ics108/syllabi/252.pdf` |
+| `courses/ics108/old_exams/252_final_mcq.json` | A question set published at `/courses/ics108/old_exams/252_final_mcq.json` |
+| `layouts/base.html` | The common page layout |
+| `builder/build.py` | Course discovery, validation, and static page generation |
+| `assets/` | CSS, browser code, brand assets, Markdown and LaTeX renderers |
+
+The archive publishes course files under `/courses/<course>/`. The migration redirects older `/courses/ics_108/` pages to `/courses/ics108/`. Update bookmarks or links that point directly to legacy PDF and JSON download paths. All original PDFs and diagram assets retain their bytes. The term 252 ICS108 final JSON adds chapter tags while preserving questions and answer keys.
+
+## Courses
+
+Course identifiers are derived from `department` and `number`. The editor enters `"department": "ICS"` and `"number": "108"`, and the builder uses `ics108` for paths and references. Set `credits` to a number, including fractions where applicable. Use course ID arrays for `prerequisites` and `corequisites`. Put requirements with alternatives or cohort-specific wording in `requirements_note`. `has_lab`, `has_recitation`, and `core` are optional booleans that default to false. `core` affects major comparisons.
+
+Set `source_url` to the official course source. Use `description` for an optional short plain-text description. Add a department entry when introducing a new prefix. Plan credit values come from their respective degree plans, and the comparison uses those values. Elective slots contribute to plan credits. Shared and unique course lists use named course IDs.
+
+Syllabi are discovered from `syllabi/261.pdf` and `syllabi/261_lab.pdf`. The latest available course and lab syllabus are selected independently. A course can have an academic lab before its lab syllabus is archived.
+
+## Resources
+
+All local paths in a course record are relative to that course’s folder. Terms are integers such as `261`. File names within a course can be organized by topic or term. Use short, stable names so existing links continue to resolve.
+
+Ordinary resource arrays include `quizzes`, `lab_quizzes`, `homeworks`, `slides`, `presentations`, and `other_resources`. Each entry uses a `file` or HTTPS `url`, a `term`, and optionally a `title`, `instructor`, and stable `id` for a shareable link.
+
+```json
+"quizzes": [
+  {"term": 261, "title": "Quiz 2 — Recursion", "file": "quizzes/261/quiz-2.pdf"}
+]
+```
+
+For projects and lab reports, `requirements` is an array of relative filepaths. `samples` is an array of records with `author` and either `file` or `url`. A `file` or `url` can also be attached directly to the project or lab report record.
+
+```json
+"projects": [
+  {
+    "id": "project-261-library-system",
+    "term": 261,
+    "title": "Library system",
+    "requirements": ["projects/261/library-system/requirements.pdf"],
+    "samples": [{"author": "Muaath_5", "url": "https://example.com/library-system"}]
+  }
+]
+```
+
+`books` records take `title`, optional `authors`, `edition`, `isbn`, `terms`, `source_file`, and a book `url` or `file`. Record terms only when supported by the syllabus or other source. An exam links to the syllabus and book entries for its exact term. Set `telegram_groups` to records with `url`, optional `title`, and optional `term` for a term-specific group.
+
+## Exams and chapters
+
+Store exams in a course’s `old_exams/` folder. Use `<term>_<midterm|final|major1|major2>_<mcq|written|programming>.json`. Original PDFs use the same term and assessment, optionally ending in `_paper`, `_solution` or `_source` before `.pdf`. The exam listing groups files by term and assessment.
+
+Question schemas are unchanged. MCQs use `question_text`, `options`, and zero-based `correct_index`, with optional `section`, `hints`, and `explanation`. Written and programming arrays use `question_text` and `solution`. Text supports Markdown and LaTeX. Keep referenced diagrams in `old_exams/assets/` and use Markdown paths relative to the JSON file.
+
+The course `exams` array records optional duration and chapter information. Use the printed duration as `duration_minutes` and cite the paper with `duration_source`. A source exam with no documented duration opens untimed. The custom and chapter exam builders accept an optional duration set by the student. Written and programming questions offer solution review and printing.
+
+```json
+"exams": [
+  {
+    "term": 252,
+    "assessment": "final",
+    "duration_minutes": 60,
+    "duration_source": {"file": "old_exams/252_final.pdf", "page": 1},
+    "chapter_set": "java-252"
+  }
+],
+"chapter_sets": {
+  "java-252": {
+    "title": "Term 252 syllabus",
+    "chapters": {"9": "Chapter 9 · Exceptions and files"},
+    "source_file": "syllabi/252.pdf",
+    "source_page": 2
+  }
+}
+```
+
+The leading numeric component of a `section` such as `7.8` identifies chapter `7`. Exams can share a chapter set when their chapter numbering comes from the same curriculum. Otherwise chapter practice separates them by exam. Full and custom exams also include untagged questions. ICS108 ships with chapter practice sourced to the term 252 syllabus.
+
+The timed viewer saves an absolute deadline, answer choices, and option order in the same browser. It grades on submission or expiry. Model-solution printing puts the correct answer first. Position-dependent options retain their source labels in print and their source order during the exam. This keeps answers such as “Both A and C” tied to the original labels.
+
+## Student-collected grade cutoffs
+
+Store one record per course and term. Use `out_of` for the denominator and `grades` for documented minimums or the lowest reported scores. If the values are estimates, add a short `note`. Keep the results, source message, or survey linked when available. A screenshot or spreadsheet can be linked while transcribed bounds are pending.
+
+```json
+"cutoffs": [
+  {
+    "term": 261,
+    "out_of": 120,
+    "grades": {"A+": 112, "A": 105.5},
+    "note": "Lowest scores reported in the student survey.",
+    "file": "cutoffs/261-results.pdf",
+    "survey_url": "https://example.com/student-survey"
+  }
+]
+```
+
+These are example values for the format. The UI prints the denominator once above the table. The table itself contains a grade and its minimum, and only the supplied grades appear.

@@ -1,0 +1,992 @@
+[
+  {
+    "credits": 3,
+    "department": "BUS",
+    "number": "200",
+    "title": "Business and Entrepreneurship",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=BUS"
+  },
+  {
+    "credits": 1,
+    "has_lab": true,
+    "prerequisites": [
+      "engl214"
+    ],
+    "department": "CGS",
+    "number": "392",
+    "title": "Career Essentials",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CGS"
+  },
+  {
+    "credits": 4,
+    "has_lab": true,
+    "core": true,
+    "department": "CHEM",
+    "number": "101",
+    "title": "Principles of Chemical Science I",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CHEM"
+  },
+  {
+    "credits": 3,
+    "has_lab": true,
+    "prerequisites": [
+      "phys102"
+    ],
+    "department": "COE",
+    "number": "202",
+    "title": "Digital Logic Design",
+    "description": "Represent digital information and simplify Boolean logic to design combinational and sequential circuits. Study gates, timing, flip-flops, registers, counters, and introductory Verilog.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
+    "books": [
+      {
+        "title": "Introduction to Logic Design",
+        "authors": [
+          "Alan B. Marcovitz"
+        ],
+        "edition": "3rd edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
+  },
+  {
+    "credits": 1,
+    "has_lab": true,
+    "corequisites": [
+      "coe202"
+    ],
+    "department": "COE",
+    "number": "203",
+    "title": "Digital Logic Laboratory",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "ics104"
+    ],
+    "department": "COE",
+    "number": "233",
+    "title": "Digital Logic and Computer Organization",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "math102"
+    ],
+    "department": "COE",
+    "number": "241",
+    "title": "Data and Computer Communications",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+  },
+  {
+    "credits": 3,
+    "core": true,
+    "department": "COE",
+    "number": "292",
+    "title": "Introduction to Artificial Intelligence",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
+    "requirements_note": "Pre-Requisites: ISE 291 Or DATA 211"
+  },
+  {
+    "credits": 4,
+    "has_lab": true,
+    "department": "COE",
+    "number": "301",
+    "title": "Computer Organization",
+    "description": "Explore machine instructions and assembly programming, then examine processor datapaths, control, pipelines, performance, and memory hierarchies. Learn how caches and pipeline hazards affect execution.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
+    "requirements_note": "Pre-Requisites: COE 202 And (ICS 104 Or ICS 102)",
+    "books": [
+      {
+        "title": "Computer Organization and Design: The Hardware/Software Interface",
+        "authors": [
+          "David A. Patterson",
+          "John L. Hennessy"
+        ],
+        "edition": "5th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "COE",
+    "number": "302",
+    "title": "Design and Modeling of Digital Systems",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
+    "requirements_note": "Pre-Requisites: COE 202 Or CISE 204 Or CIE 204"
+  },
+  {
+    "credits": 4,
+    "has_lab": true,
+    "department": "COE",
+    "number": "306",
+    "title": "Introduction to Embedded Systems",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
+    "requirements_note": "Pre-Requisites: (EE 236 Or EE 203) And (COE 301 Or COE 233)"
+  },
+  {
+    "credits": 4,
+    "has_lab": true,
+    "department": "COE",
+    "number": "344",
+    "title": "Computer Networks",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
+    "requirements_note": "Pre-Requisites: (COE 241 Or COE 341 Or EE 207 Or CISE 315 Or CIE 315) And (STAT 319 Or EE 315 Or STAT 201 Or ISE 205)"
+  },
+  {
+    "credits": 3,
+    "department": "COE",
+    "number": "346",
+    "title": "Computer and Network Security",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
+    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+  },
+  {
+    "credits": 4,
+    "has_lab": true,
+    "prerequisites": [
+      "coe292"
+    ],
+    "department": "COE",
+    "number": "384",
+    "title": "Fundamentals of Computer Engineering Design",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+  },
+  {
+    "credits": 0,
+    "prerequisites": [
+      "engl214"
+    ],
+    "department": "COE",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+  },
+  {
+    "credits": 3,
+    "has_lab": true,
+    "department": "COE",
+    "number": "485",
+    "title": "Senior Project",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "math102",
+      "phys102"
+    ],
+    "department": "EE",
+    "number": "236",
+    "title": "Electronic Circuits",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=EE"
+  },
+  {
+    "credits": 1,
+    "has_lab": true,
+    "department": "EE",
+    "number": "237",
+    "title": "Electronic Circuits Laboratory",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=EE",
+    "requirements_note": "Pre-Requisites: EE 236* Or EE 203*"
+  },
+  {
+    "credits": 3,
+    "core": true,
+    "department": "ENGL",
+    "number": "101",
+    "title": "Introduction to Academic Discourse",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "engl101"
+    ],
+    "core": true,
+    "department": "ENGL",
+    "number": "102",
+    "title": "Introduction to Report Writing",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "engl102"
+    ],
+    "core": true,
+    "department": "ENGL",
+    "number": "214",
+    "title": "Academic and Professional Communication",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL"
+  },
+  {
+    "credits": 2,
+    "core": true,
+    "department": "IAS",
+    "number": "111",
+    "title": "Belief and Its Consequences",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS"
+  },
+  {
+    "credits": 2,
+    "core": true,
+    "department": "IAS",
+    "number": "121",
+    "title": "Language Foundation",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS"
+  },
+  {
+    "credits": 2,
+    "prerequisites": [
+      "ias111"
+    ],
+    "core": true,
+    "department": "IAS",
+    "number": "212",
+    "title": "Ethics and Governance",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS"
+  },
+  {
+    "credits": 3,
+    "has_lab": true,
+    "core": true,
+    "department": "ICS",
+    "number": "104",
+    "title": "Introduction to Programming in Python and C",
+    "description": "Build programs in Python and C while learning control flow, functions, collections, files, error handling, and basic object-oriented ideas. Apply these tools to introductory problems from science, engineering, and business.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "books": [
+      {
+        "title": "Programming in Python 3",
+        "authors": [
+          "Bailey Miller"
+        ],
+        "edition": "March 2024",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      },
+      {
+        "title": "Python for Everyone",
+        "authors": [
+          "Cay S. Horstmann",
+          "Rance D. Necaise"
+        ],
+        "edition": "January 2024",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
+  },
+  {
+    "credits": 4,
+    "has_lab": true,
+    "prerequisites": [
+      "ics104"
+    ],
+    "department": "ICS",
+    "number": "108",
+    "title": "Object-Oriented Programming",
+    "description": "Develop object-oriented applications using inheritance, polymorphism, interfaces, generics, and collections. Work with files and exceptions, build event-driven graphical interfaces, and practice recursion, searching, and sorting.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "archive_notes": [
+      {
+        "title": "Archive Notes",
+        "file": "old_exams/ARCHIVE_NOTES.md"
+      },
+      {
+        "title": "Ics108 241 Supplement Notes",
+        "file": "old_exams/ICS108_241_SUPPLEMENT_NOTES.md"
+      },
+      {
+        "title": "Term 252 chapter tags",
+        "file": "old_exams/ICS108_252_CHAPTER_NOTES.md"
+      }
+    ],
+    "exams": [
+      {
+        "term": 222,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/222_midterm.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 231,
+        "assessment": "final",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/231_final.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 231,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/231_midterm.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 232,
+        "assessment": "final",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/232_final.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 232,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/232_midterm.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 241,
+        "assessment": "final",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/241_final.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 241,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/241_midterm.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "final",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/242_final.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/242_midterm.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 252,
+        "assessment": "final",
+        "duration_minutes": 60,
+        "duration_source": {
+          "file": "old_exams/252_final.pdf",
+          "page": 1
+        },
+        "chapter_set": "java-252"
+      }
+    ],
+    "books": [
+      {
+        "title": "Object-Oriented Programming in Java with zyLabs",
+        "authors": [
+          "Roman Lysecky",
+          "Adrian Lizarraga"
+        ],
+        "edition": "May 2025",
+        "terms": [
+          252,
+          261
+        ],
+        "source_file": "syllabi/252.pdf",
+        "url": "https://www.zybooks.com/"
+      },
+      {
+        "title": "Absolute Java",
+        "authors": [
+          "Walter Savitch"
+        ],
+        "edition": "6th edition, Global Edition",
+        "terms": [
+          252
+        ],
+        "source_file": "syllabi/252.pdf"
+      }
+    ],
+    "chapter_sets": {
+      "java-252": {
+        "title": "Term 252 syllabus",
+        "chapters": {
+          "9": "Chapter 9 · Exceptions and files",
+          "11": "Chapter 11 · Generics",
+          "12": "Chapter 12 · Collections",
+          "13": "Chapter 13 · Recursion",
+          "14": "Chapter 14 · Searching and sorting"
+        },
+        "source_file": "syllabi/252.pdf",
+        "source_page": 2
+      }
+    }
+  },
+  {
+    "credits": 4,
+    "has_lab": true,
+    "prerequisites": [
+      "ics108"
+    ],
+    "department": "ICS",
+    "number": "202",
+    "title": "Data Structures and Algorithms",
+    "description": "Explore how common data structures are implemented and used, from linked collections and stacks to trees, graphs, and hash tables. Compare algorithm efficiency and apply recursive and greedy methods to practical problems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "archive_notes": [
+      {
+        "title": "Ics202 Archive Notes",
+        "file": "old_exams/ICS202_ARCHIVE_NOTES.md"
+      }
+    ],
+    "exams": [
+      {
+        "term": 241,
+        "assessment": "final",
+        "duration_minutes": 150,
+        "duration_source": {
+          "file": "old_exams/241_final.pdf",
+          "page": 1
+        }
+      }
+    ],
+    "books": [
+      {
+        "title": "Data Structures and Algorithms in Java",
+        "authors": [
+          "Adam Drozdek"
+        ],
+        "edition": "4th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf",
+        "isbn": "978-981-4239-23-3"
+      }
+    ]
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "ics104"
+    ],
+    "department": "ICS",
+    "number": "253",
+    "title": "Discrete Structures",
+    "description": "Develop mathematical tools for computing through logic, proofs, sets, functions, and sequences. Learn induction and recursion, counting and discrete probability, and techniques for working with recurrence relations.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "books": [
+      {
+        "title": "Discrete Mathematics and Its Applications",
+        "authors": [
+          "Kenneth H. Rosen"
+        ],
+        "edition": "7th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "ics202"
+    ],
+    "department": "ICS",
+    "number": "321",
+    "title": "Database Systems",
+    "description": "Learn how to model, design, and query relational databases. Explore data models, relational theory, SQL, query execution, transaction concurrency, and recovery.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "books": [
+      {
+        "title": "Database Systems with SQL",
+        "authors": [
+          "Paul Winsberg"
+        ],
+        "edition": "February 2025",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf",
+        "url": "https://www.zybooks.com/"
+      },
+      {
+        "title": "Fundamentals of Database Systems",
+        "authors": [
+          "Ramez Elmasri",
+          "Shamkant Navathe"
+        ],
+        "edition": "7th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
+  },
+  {
+    "credits": 4,
+    "has_lab": true,
+    "prerequisites": [
+      "ics108"
+    ],
+    "department": "ICS",
+    "number": "343",
+    "title": "Fundamentals of Computer Networks",
+    "description": "Study network layers from application protocols down to physical communication. Explore routing, addressing, reliable transport, congestion control, local networks, and the security mechanisms used to protect communication.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "books": [
+      {
+        "title": "Computer Networking: A Top-Down Approach",
+        "authors": [
+          "James F. Kurose",
+          "Keith W. Ross"
+        ],
+        "edition": "8th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf",
+        "url": "https://gaia.cs.umass.edu/kurose_ross/"
+      }
+    ]
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "ics343"
+    ],
+    "department": "ICS",
+    "number": "344",
+    "title": "Information Security",
+    "description": "Examine threats to information systems and the controls used to protect them. Explore cryptography, authentication, secure coding, network defenses, risk assessment, and the ethical and legal context of security.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "books": [
+      {
+        "title": "Security in Computing",
+        "authors": [
+          "Charles P. Pfleeger",
+          "Shari Lawrence Pfleeger",
+          "Jonathan Margulies"
+        ],
+        "edition": "5th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "ICS",
+    "number": "353",
+    "title": "Design and Analysis of Algorithms",
+    "description": "Analyze iterative and recursive algorithms using strategies such as divide-and-conquer, dynamic programming, and backtracking. Explore computational limits, the P and NP classes, and parallel approaches.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "requirements_note": "Pre-Requisites: ICS 202 And (ICS 253 Or MATH 210)",
+    "books": [
+      {
+        "title": "Introduction to Algorithms: Design Techniques and Analysis",
+        "authors": [
+          "M. H. Alsuwaiyel"
+        ],
+        "edition": "2016",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "ics253"
+    ],
+    "corequisites": [
+      "stat201"
+    ],
+    "department": "ICS",
+    "number": "381",
+    "title": "Principles of Artificial Intelligence",
+    "description": "Learn how intelligent agents solve problems using search, planning, knowledge representation, and reasoning under uncertainty. Explore machine learning fundamentals and applications in language, vision, robotics, and expert systems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "requirements_note": "Pre-Requisites: ICS 253 And (STAT 319* Or STAT 201*) Term 261 syllabus lists STAT201 as co-requisite."
+  },
+  {
+    "credits": 1,
+    "prerequisites": [
+      "engl214",
+      "ics321",
+      "swe206",
+      "swe363"
+    ],
+    "department": "ICS",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "ics202"
+    ],
+    "department": "ICS",
+    "number": "410",
+    "title": "Programming Languages",
+    "description": "Compare imperative, object-oriented, functional, and logic programming through application development. Examine how language syntax and meaning are defined, and how interpreters, compilers, and virtual machines implement languages.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "books": [
+      {
+        "title": "Concepts of Programming Languages",
+        "authors": [
+          "Robert W. Sebesta"
+        ],
+        "edition": "12th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
+  },
+  {
+    "credits": 0,
+    "prerequisites": [
+      "engl214",
+      "ics321",
+      "swe206",
+      "swe363"
+    ],
+    "department": "ICS",
+    "number": "413",
+    "title": "Senior Project I",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS"
+  },
+  {
+    "credits": 3,
+    "has_lab": true,
+    "prerequisites": [
+      "ics413"
+    ],
+    "department": "ICS",
+    "number": "414",
+    "title": "Senior Project II",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS"
+  },
+  {
+    "credits": 3,
+    "has_lab": true,
+    "department": "ICS",
+    "number": "433",
+    "title": "Operating Systems",
+    "description": "Explore how operating systems coordinate processes, schedule work, manage memory, and organize files. Study synchronization, input/output, security, distributed systems, and design choices illustrated by real systems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "requirements_note": "Pre-Requisites: COE 233 Or COE 301",
+    "books": [
+      {
+        "title": "Operating System Concepts",
+        "authors": [
+          "Abraham Silberschatz",
+          "Peter B. Galvin",
+          "Greg Gagne"
+        ],
+        "edition": "10th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
+  },
+  {
+    "credits": 3,
+    "core": true,
+    "department": "ISE",
+    "number": "291",
+    "title": "Introduction to Data Science",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ISE",
+    "requirements_note": "Pre-Requisites: (MATH 102 Or MATH 106) And ICS 104"
+  },
+  {
+    "credits": 4,
+    "core": true,
+    "department": "MATH",
+    "number": "101",
+    "title": "Calculus I",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH"
+  },
+  {
+    "credits": 4,
+    "prerequisites": [
+      "math101"
+    ],
+    "core": true,
+    "department": "MATH",
+    "number": "102",
+    "title": "Calculus II",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "math102"
+    ],
+    "department": "MATH",
+    "number": "201",
+    "title": "Calculus III",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "math102"
+    ],
+    "department": "MATH",
+    "number": "208",
+    "title": "Introduction to Differential Equations and Linear Algebra",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH"
+  },
+  {
+    "credits": 1,
+    "department": "PE",
+    "number": "101",
+    "title": "Health and Physical Education I",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PE"
+  },
+  {
+    "credits": 4,
+    "has_lab": true,
+    "core": true,
+    "department": "PHYS",
+    "number": "101",
+    "title": "General Physics I",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS",
+    "requirements_note": "Pre-Requisites: MATH 101*"
+  },
+  {
+    "credits": 4,
+    "has_lab": true,
+    "core": true,
+    "department": "PHYS",
+    "number": "102",
+    "title": "General Physics II",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS",
+    "telegram_groups": [
+      {
+        "title": "PHYS102 Telegram group",
+        "url": "https://t.me/PHYS102_KFUPM"
+      }
+    ],
+    "requirements_note": "Pre-Requisites: PHYS 101 And MATH 102*"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "math102"
+    ],
+    "department": "STAT",
+    "number": "201",
+    "title": "Probability and Statistics for Engineers and Scientists",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "math102"
+    ],
+    "department": "STAT",
+    "number": "319",
+    "title": "Probability and Statistics for Engineers and Scientists",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT"
+  },
+  {
+    "credits": 3,
+    "has_lab": true,
+    "prerequisites": [
+      "ics108"
+    ],
+    "department": "SWE",
+    "number": "206",
+    "title": "Introduction to Software Engineering",
+    "description": "Learn how software projects move from requirements to design through a defined development process. Explore the responsibilities, professional standards, and ethical decisions involved in software engineering.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE",
+    "books": [
+      {
+        "title": "Software Engineering",
+        "authors": [
+          "Ian Sommerville"
+        ],
+        "edition": "10th edition",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ]
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "swe206"
+    ],
+    "department": "SWE",
+    "number": "216",
+    "title": "Software Requirements Engineering",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+  },
+  {
+    "credits": 3,
+    "prerequisites": [
+      "swe206"
+    ],
+    "department": "SWE",
+    "number": "316",
+    "title": "Software Design and Construction",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+  },
+  {
+    "credits": 3,
+    "department": "SWE",
+    "number": "326",
+    "title": "Software Testing",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE",
+    "requirements_note": "Pre-Requisites: SWE 206 And (ICS 253 Or MATH 210)"
+  },
+  {
+    "credits": 3,
+    "department": "SWE",
+    "number": "363",
+    "title": "Web Engineering & Development",
+    "description": "Build responsive web and mobile applications, connect interfaces to dynamic back ends and data sources, and explore development frameworks, application security, and solutions to practical problems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE",
+    "telegram_groups": [
+      {
+        "title": "SWE363 Telegram group",
+        "url": "https://t.me/SWE363_KFUPM"
+      }
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "SWE",
+    "number": "387",
+    "title": "Software Project Management",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+  },
+  {
+    "credits": 1,
+    "prerequisites": [
+      "swe363",
+      "engl214"
+    ],
+    "department": "SWE",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+  },
+  {
+    "credits": 0,
+    "prerequisites": [
+      "swe316",
+      "swe387"
+    ],
+    "department": "SWE",
+    "number": "413",
+    "title": "Senior Design Project I",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+  },
+  {
+    "credits": 3,
+    "has_lab": true,
+    "prerequisites": [
+      "swe413"
+    ],
+    "department": "SWE",
+    "number": "414",
+    "title": "Senior Design Project II",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+  },
+  {
+    "credits": 3,
+    "department": "SWE",
+    "number": "439",
+    "title": "Software Quality Engineering",
+    "description": "",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE",
+    "requirements_note": "Pre-Requisites: SWE 316 And (STAT 319 Or STAT 201)"
+  }
+]

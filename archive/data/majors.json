@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cs",
+    "title": "Computer Science",
+    "department": "ICS",
+    "plan_ids": [
+      "cs_summer_2026"
+    ],
+    "source_url": "https://ics.kfupm.edu.sa/docs/default-source/default-document-library/cs-student-guide2020-2026-nov-9.pdf"
+  },
+  {
+    "id": "swe",
+    "title": "Software Engineering",
+    "department": "SWE",
+    "plan_ids": [
+      "swe_summer_2026"
+    ],
+    "source_url": "https://ics.kfupm.edu.sa/docs/default-source/default-document-library/swe-student-guide-november-9-2026.pdf"
+  },
+  {
+    "id": "coe",
+    "title": "Computer Engineering",
+    "department": "COE",
+    "plan_ids": [
+      "coe_summer_2026"
+    ],
+    "source_url": "https://coe.kfupm.edu.sa/docs/default-source/default-document-library/degree-plan-summer-training-option-latest.pdf"
+  }
+]

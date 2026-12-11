@@ -1,0 +1,288 @@
+{
+  "id": "coe_summer_2026",
+  "major_id": "coe",
+  "title": "Computer Engineering",
+  "option": "Summer training",
+  "revision_label": "Department published plan",
+  "source_url": "https://coe.kfupm.edu.sa/docs/default-source/default-document-library/degree-plan-summer-training-option-latest.pdf",
+  "source_pages": [
+    1
+  ],
+  "checked_on": "2026-12-10",
+  "credits": 128,
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics108",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe202",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe203",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics202",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "stat319",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe241",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe301",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics253",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe344",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "coe302",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee236",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee237",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe384",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "coe346",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe306",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "cgs392",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe399",
+          "credits": 0
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "elective",
+          "label": "Major elective I",
+          "credits": 3,
+          "group": "coe"
+        },
+        {
+          "kind": "elective",
+          "label": "Major elective II",
+          "credits": 3,
+          "group": "coe"
+        },
+        {
+          "kind": "elective",
+          "label": "Free elective",
+          "credits": 3,
+          "group": "free"
+        },
+        {
+          "kind": "course",
+          "course_id": "ics433",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe485",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Major elective III",
+          "credits": 3,
+          "group": "coe"
+        },
+        {
+          "kind": "elective",
+          "label": "Major elective IV",
+          "credits": 3,
+          "group": "coe"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic elective",
+          "credits": 2,
+          "group": "ias"
+        },
+        {
+          "kind": "elective",
+          "label": "Global & Social Studies elective",
+          "credits": 3,
+          "group": "gs"
+        }
+      ]
+    }
+  ]
+}

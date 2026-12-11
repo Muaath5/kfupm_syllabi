@@ -1,0 +1,112 @@
+import importlib.util
+import json
+import shutil
+import tempfile
+import unittest
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+SPEC = importlib.util.spec_from_file_location('build', ROOT/'builder/build.py')
+build = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(build)
+
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.ids = set()
+
+    def handle_starttag(self, tag, attrs):
+        self.links.extend(value for key,value in attrs if key in {'href','src'} and value)
+        self.ids.update(value for key,value in attrs if key == 'id')
+
+
+class BuildTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        result = build.load(ROOT)
+        cls.site, cls.departments, cls.courses, cls.majors, cls.plans = result
+
+    def test_course_metadata_and_plans(self):
+        self.assertTrue({'ics108','ics202','swe363','phys102'} <= set(self.courses))
+        expected = 'math101 math102 phys101 phys102 chem101 engl101 engl102 engl214 ics104 ise291 coe292 ias111 ias121 ias212'.split()
+        self.assertTrue(all(self.courses[code]['core'] for code in expected))
+        self.assertEqual(self.courses['ics108']['prerequisites'], ['ics104'])
+        self.assertEqual(self.courses['ics381']['corequisites'], ['stat201'])
+        self.assertEqual({p['id']:p['credits'] for p in self.plans if p['id'] in {'cs_summer_2026','swe_summer_2026','coe_summer_2026'}}, {'cs_summer_2026':129,'swe_summer_2026':129,'coe_summer_2026':128})
+
+    def test_documented_durations_only(self):
+        def exam(course,term,assessment):
+            return next(e for e in self.courses[course]['exams'] if (e['term'],e['assessment'])==(term,assessment))
+        self.assertEqual(exam('ics108',241,'midterm')['duration_minutes'],120)
+        self.assertEqual(exam('ics108',252,'final')['duration_minutes'],60)
+        self.assertEqual(exam('ics202',241,'final')['duration_minutes'],150)
+        self.assertNotIn('duration_minutes',exam('ics202',242,'midterm'))
+
+    def test_exam_archive_preserved(self):
+        files = [file for course in self.courses.values() for exam in course['exams'] for file in exam['files'].values()]
+        self.assertGreaterEqual(sum(item.get('count',0) for item in files),432)
+        self.assertGreaterEqual(sum(item['file'].endswith('.pdf') for item in files),18)
+        self.assertTrue((ROOT/'courses/ics108/old_exams/241_midterm_programming.json').is_file())
+
+    def test_invalid_key_and_missing_diagram(self):
+        questions = [{'question_text':'Choose one','options':['A','B'],'correct_index':True}]
+        with self.assertRaisesRegex(build.CatalogError,'zero-based'):
+            build.validate_questions(questions,'mcq','example',ROOT)
+        questions[0].update(correct_index=0, question_text='![diagram](missing.png)')
+        with self.assertRaisesRegex(build.CatalogError,'missing file'):
+            build.validate_questions(questions,'mcq','example',ROOT)
+        with self.assertRaisesRegex(build.CatalogError,'unsafe file path'):
+            build.file_path(ROOT,'../courses.json')
+
+    def test_cutoff_display_and_validation(self):
+        course = {'id':'ics108','cutoffs':[{'term':261,'out_of':120,'grades':{'A+':110,'A':100.5}},{'term':252,'out_of':85,'grades':{'A':78}}]}
+        build.course_resources(ROOT,'ics108',course)
+        html = build.cutoffs_panel(course,'../../')
+        self.assertIn('Out of 120',html)
+        self.assertIn('Out of 85',html)
+        self.assertIn('<td>110</td>',html)
+        self.assertIn('<td>100.5</td>',html)
+        self.assertNotIn('/ 120',html)
+        course['cutoffs'][0]['grades']['A+']=121
+        with self.assertRaisesRegex(build.CatalogError,'bound'):
+            build.course_resources(ROOT,'ics108',course)
+
+    def test_rejects_invalid_syllabus_term(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder)
+            (path/'courses/ics108/syllabi').mkdir(parents=True)
+            (path/'courses/ics108/syllabi/264.pdf').write_bytes(b'%PDF-1')
+            with self.assertRaisesRegex(build.CatalogError,'invalid syllabus filename'):
+                build.discover_course(path,'ics108',{})
+
+    def test_link_targets_and_clean_output(self):
+        output = ROOT/'dist'
+        self.assertTrue((output/'index.html').is_file(), 'Run the builder first')
+        self.assertFalse((output/'archive.json').exists())
+        self.assertFalse((output/'data').exists())
+        for page in output.rglob('*.html'):
+            parser = Links()
+            parser.feed(page.read_text())
+            for link in parser.links:
+                parts = urlsplit(link)
+                if parts.scheme or parts.netloc:
+                    continue
+                if not parts.path:
+                    if parts.fragment:
+                        self.assertIn(parts.fragment,parser.ids,f'{page}: {link}')
+                    continue
+                path = page.parent/unquote(parts.path)
+                if path.is_dir():
+                    path /= 'index.html'
+                self.assertTrue(path.is_file(),f'{page}: broken link {link}')
+
+    def test_escaping(self):
+        self.assertNotIn('</script>',build.json_script({'x':'</script><script>'}))
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -1,0 +1,16 @@
+{
+  "BUS": "Business and Entrepreneurship",
+  "CGS": "College of General Studies",
+  "CHEM": "Chemistry",
+  "COE": "Computer Engineering",
+  "EE": "Electrical Engineering",
+  "ENGL": "English Language Department",
+  "IAS": "Islamic and Arabic Studies",
+  "ICS": "Information and Computer Science",
+  "ISE": "Industrial and Systems Engineering",
+  "MATH": "Mathematics",
+  "PE": "Physical Education",
+  "PHYS": "Physics",
+  "STAT": "Statistics",
+  "SWE": "Software Engineering"
+}

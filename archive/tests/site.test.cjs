@@ -1,0 +1,161 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const {JSDOM} = require('jsdom');
+const ROOT = path.resolve(__dirname,'../dist');
+const wait = (ms=35)=>new Promise(resolve=>setTimeout(resolve,ms));
+const scripts = ['app.js','vendor/marked.umd.js','math-config.js','vendor/mathjax-tex-svg.js','exam.js'];
+
+async function open(page,{query='',storage={},modify,questionData}={}) {
+  const dom=new JSDOM(fs.readFileSync(path.join(ROOT,page),'utf8'),{url:`https://archive.test/kfupm_syllabi/${page}${query}`,runScripts:'outside-only',pretendToBeVisual:true});
+  const w=dom.window, d=w.document;
+  w.scrollTo=()=>{};
+  w.print=()=>{w.didPrint=true};
+  w.HTMLElement.prototype.scrollIntoView=()=>{};
+  w.fetch=async address=>{
+    const u=new URL(address);
+    assert.equal(u.origin,'https://archive.test');
+    const local=decodeURIComponent(u.pathname.replace('/kfupm_syllabi/',''));
+    const json=questionData?.(local)??JSON.parse(fs.readFileSync(path.join(ROOT,local),'utf8'));
+    return {ok:true,json:async()=>json};
+  };
+  Object.entries(storage).forEach(([key,value])=>w.localStorage.setItem(key,value));
+  if (modify) {
+    const script=d.getElementById('catalog-data');
+    script.textContent=JSON.stringify(modify(JSON.parse(script.textContent)));
+  }
+  const files=page.includes('/exam/')?scripts:scripts.slice(0,1);
+  files.forEach(file=>w.eval(fs.readFileSync(path.join(ROOT,'assets',file),'utf8')));
+  if (w.MathJax?.startup?.promise) await w.MathJax.startup.promise;
+  await wait();
+  return {w,d,close:()=>w.close()};
+}
+function change(w,element,value,event='change') {
+  element.value=value;
+  element.dispatchEvent(new w.Event(event,{bubbles:true}));
+}
+const key='kfupm-exams:ics108';
+const old={query:'?exam=241-midterm'};
+const practicePage='courses/ics108/exam/index.html';
+
+(async()=>{
+  let site=await open('index.html');
+  assert.equal(site.d.querySelectorAll('.main-nav a').length,2);
+  assert.ok(site.d.querySelectorAll('.course-card').length>=58);
+  change(site.w,site.d.getElementById('search'),'ICS 108 midterm','input');
+  assert.equal(site.d.querySelectorAll('.course-card:not([hidden])').length,1);
+  assert.match(site.d.querySelector('#resource-results a').href,/courses\/ics108\/#exam-/);
+  site.close();
+
+  site=await open('courses/ics108/index.html');
+  assert.match(site.d.querySelector('#exam-241-midterm').textContent,/120 min/);
+  assert.ok(site.d.querySelector('#exam-241-midterm a[href^="exam/?exam=241-midterm"]'));
+  assert.match(site.d.querySelector('.exam-entry a[href$=chapter]').textContent,/Exam by Chapter/);
+  assert.match(site.d.querySelector('#materials').textContent,/Absolute Java/);
+  site.d.querySelector('#exam-241-midterm .resource-save').click();
+  assert.match(site.w.localStorage.getItem('kfupm-archive-preferences'),/courses\/ics108\/#exam-241-midterm/);
+  site.close();
+
+  site=await open('courses/coe202/index.html');
+  assert.match(site.d.querySelector('.course-intro .card-actions a').textContent,/Lab \(261\)/);
+  site.close();
+
+  site=await open('compare/index.html');
+  const common=site.d.querySelector('.common-core');
+  assert.match(common.textContent,/Common Core Courses/);
+  assert.doesNotMatch(common.textContent,/Other Courses/);
+  assert.match(site.d.querySelector('.unique-grid').textContent,/Only Computer Science \(\d+ credit hours\)/);
+  change(site.w,site.d.getElementById('plan-right'),'coe_summer_2026');
+  assert.match(site.d.querySelector('.unique-grid').textContent,/Only Computer Engineering \(\d+ credit hours\)/);
+  change(site.w,site.d.getElementById('plan-left'),'swe_summer_2026');
+  assert.match(site.d.querySelector('.unique-grid .comparison-column:last-child .compare-group:first-of-type').textContent,/CHEM101/);
+  site.close();
+
+  site=await open(practicePage,old);
+  assert.equal(site.d.querySelectorAll('.exam-question').length,20);
+  assert.ok(site.d.querySelector('.exam-prompt pre code.language-java'));
+  assert.ok(site.d.querySelector('.option-content code'));
+  assert.match(site.d.getElementById('exam-clock').textContent,/^(01:59:5\d|02:00:00)$/);
+  const answer=site.d.querySelector('.exam-option input');
+  const row=answer.parentElement;
+  assert.equal(row.children.length,3);
+  assert.equal(row.querySelector('label').htmlFor,answer.id);
+  assert.match(fs.readFileSync(path.join(ROOT,'assets/style.css'),'utf8'),/\.exam-option > input\[type='radio'\][^{]*\{[^}]*inline-size: 17px; block-size: 17px/);
+  row.querySelector('.option-content').click();
+  assert.ok(answer.checked);
+  assert.match(site.d.getElementById('exam-progress').textContent,/1 \/ 20/);
+  const started=site.w.localStorage.getItem(key);
+  site.close();
+
+  site=await open(practicePage,{...old,storage:{[key]:started}});
+  assert.equal(site.d.querySelector('.exam-option input:checked').value,answer.value);
+  site.d.getElementById('submit-exam').click();
+  assert.match(site.d.getElementById('score').textContent,/19 unanswered/);
+  site.d.getElementById('print-solution').click();
+  await wait(100);
+  assert.ok(site.w.didPrint);
+  assert.match(site.d.querySelector('#print-area .print-correct').textContent,/10/);
+  site.close();
+
+  const expired=JSON.parse(started);
+  expired['old:241-midterm:exam'].deadline=Date.now()-1000;
+  site=await open(practicePage,{...old,storage:{[key]:JSON.stringify(expired)}});
+  assert.ok(site.d.getElementById('score'));
+  assert.ok(site.d.querySelector('.exam-option input:disabled'));
+  site.close();
+
+  site=await open('courses/ics202/exam/index.html',{query:'?exam=231-final'});
+  assert.equal(site.d.getElementById('exam-clock').textContent,'Untimed');
+  const image=site.d.querySelector('.exam-option img');
+  assert.match(image.src,/kfupm_syllabi\/courses\/ics202\/old_exams\/assets\//);
+  site.close();
+
+  site=await open(practicePage,{query:'?exam=241-midterm&format=programming'});
+  assert.equal(site.d.querySelectorAll('.exam-question').length,3);
+  assert.match(site.d.querySelector('details.solution').textContent,/Integer.compare/);
+  site.close();
+
+  site=await open(practicePage,{query:'?mode=chapter'});
+  assert.match(site.d.getElementById('chapter-select').textContent,/Chapter 13 · Recursion · Term 252 syllabus/);
+  change(site.w,site.d.getElementById('chapter-select'),'java-252:13');
+  site.d.getElementById('exam-builder').dispatchEvent(new site.w.Event('submit',{cancelable:true,bubbles:true}));
+  await wait();
+  assert.equal(site.d.querySelectorAll('.exam-question').length,3);
+  assert.equal(site.d.getElementById('exam-clock').textContent,'Untimed');
+  site.close();
+
+  // This fixture checks LaTeX and optional timing without changing archived questions.
+  const tagged=[{question_text:'What is **$2^3$**? <script>throw 1</script>',options:['`8`','`6`'],correct_index:0,section:'7.8'}];
+  const modify=data=>{
+    data.chapter_sets={java:{title:'Java edition',chapters:{'7':'Arrays'}}};
+    data.exams=[{...data.exams[0],chapter_set:'java',files:{mcq:{...data.exams[0].files.mcq,count:1,chapters:['7']}}}];
+    return data;
+  };
+  site=await open(practicePage,{query:'?mode=chapter',modify,questionData:()=>tagged});
+  assert.match(site.d.getElementById('chapter-select').textContent,/Arrays · Java edition/);
+  change(site.w,site.d.getElementById('time-limit'),'5');
+  site.d.getElementById('exam-builder').dispatchEvent(new site.w.Event('submit',{cancelable:true,bubbles:true}));
+  await wait(120);
+  assert.equal(site.d.querySelectorAll('.exam-question').length,1);
+  assert.ok(site.d.querySelector('.exam-prompt strong mjx-container svg'));
+  assert.ok(!site.d.querySelector('.exam-prompt script'));
+  assert.match(site.d.getElementById('exam-clock').textContent,/^05:00|04:59$/);
+  const chapterSaved=site.w.localStorage.getItem(key);
+  assert.equal(JSON.parse(chapterSaved)['builder:chapter'].config.minutes,5);
+  site.close();
+
+  site=await open(practicePage,{query:'?mode=chapter',modify,questionData:()=>tagged,storage:{[key]:chapterSaved}});
+  site.d.getElementById('resume-exam').click();
+  await wait();
+  assert.ok(site.d.querySelector('.exam-question'));
+  site.close();
+
+  site=await open(practicePage,{query:'?mode=custom'});
+  change(site.w,site.d.getElementById('question-count'),'3');
+  site.d.getElementById('exam-builder').dispatchEvent(new site.w.Event('submit',{cancelable:true,bubbles:true}));
+  await wait();
+  assert.equal(site.d.querySelectorAll('.exam-question').length,3);
+  assert.equal(site.d.getElementById('exam-clock').textContent,'Untimed');
+  site.close();
+  console.log('PASS: catalog, course downloads, bookmarks, compare totals/core lists, full exams, radio layout markup, Markdown/LaTeX, images, source timers, resume, grade/expire, print, written/programming and custom/chapter exams.');
+})().catch(error=>{console.error(error);process.exitCode=1});
