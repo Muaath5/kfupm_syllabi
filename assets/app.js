@@ -171,6 +171,29 @@
         save();
       }));
     }
+    const navigation = document.getElementById('course-resource-nav');
+    if (navigation) {
+      const panels = [...document.querySelectorAll('[data-course-panel]')];
+      const links = [...navigation.querySelectorAll('a')];
+      function selectPanel(scroll = false) {
+        const target = document.getElementById(location.hash.slice(1));
+        const selected = target?.closest('[data-course-panel]') || panels[0];
+        for (const panel of panels) panel.hidden = panel!==selected;
+        for (const link of links) {
+          if (link.hash==='#'+selected.id) link.setAttribute('aria-current','location');
+          else link.removeAttribute('aria-current');
+        }
+        if (scroll && target && selected.contains(target)) target.scrollIntoView({block:'start'});
+      }
+      for (const link of links) link.addEventListener('click',event=>{
+        if (event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return;
+        event.preventDefault();
+        if (location.hash!==link.hash) history.pushState(null,'',link.hash);
+        selectPanel();
+      });
+      window.addEventListener('hashchange',()=>selectPanel(true));
+      selectPanel(Boolean(location.hash));
+    }
   }
 
   function compare() {
@@ -213,6 +236,43 @@
       return `<section class="comparison-column special-courses"><h2>Special Courses</h2><div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Requirement</th><th scope="col">${escape(planLabel(first,second))}</th><th scope="col">${escape(planLabel(second,first))}</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
     }
     function planLabel(plan,other) { return plan.title===other.title ? `${plan.title} · ${plan.option}` : plan.title; }
+    function compareElectiveSlots(first,second) {
+      const groupLabels = {gs:'General Studies elective',ias:'Islamic/Arabic elective',ics_swe:'ICS/SWE major elective'};
+      function slotsByCode(plan) {
+        const entries = new Map();
+        for (const slot of plan.elective_slots) {
+          const key = `${slot.group}:${slot.code}`;
+          if (!entries.has(key)) {
+            const label = groupLabels[slot.group] || slot.label.replace(/\s+[IVX]+$/i,'');
+            entries.set(key,{code:slot.code,label,count:0,credits:0});
+          }
+          const match = entries.get(key);
+          match.count++;
+          match.credits += slot.credits;
+        }
+        return entries;
+      }
+      const left = slotsByCode(first), right = slotsByCode(second);
+      const keys = [...new Set([...left.keys(),...right.keys()])].sort((a,b)=>{
+        const record = key=>left.get(key)||right.get(key);
+        return record(a).code.localeCompare(record(b).code)||record(a).label.localeCompare(record(b).label);
+      });
+      function cell(record) {
+        return record ? `${record.count} ${record.count===1?'slot':'slots'} · ${record.credits} cr.` : '<span aria-label="No slot listed">—</span>';
+      }
+      function rows(label,entries) {
+        if (!entries.length) return '';
+        const content = entries.map(key=>{
+          const slot=left.get(key)||right.get(key);
+          return `<tr><th scope="row"><span class="mini-code">${escape(slot.code)}</span><small>${escape(slot.label)}</small></th><td>${cell(left.get(key))}</td><td>${cell(right.get(key))}</td></tr>`;
+        }).join('');
+        return `<tbody><tr class="slot-heading"><th scope="rowgroup" colspan="3">${label}</th></tr>${content}</tbody>`;
+      }
+      if (!keys.length) return '';
+      const common = keys.filter(key=>left.has(key)&&right.has(key));
+      const distinct = keys.filter(key=>!left.has(key)||!right.has(key));
+      return `<section class="comparison-column elective-slots"><h2>Elective slots</h2><div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Plan code</th><th scope="col">${escape(planLabel(first,second))}</th><th scope="col">${escape(planLabel(second,first))}</th></tr></thead>${rows('Common elective slots',common)}${rows('Distinct elective slots',distinct)}</table></div></section>`;
+    }
     function compareElectives(first,second) {
       function namedOptions(plan) {
         return new Map(plan.elective_pools.flatMap(pool=>pool.courses.map(course=>[course.id,course])));
@@ -223,7 +283,7 @@
         return `<section class="comparison-column elective-list"><h3>${escape(title)} <span class="meta">(${courses.length})</span></h3>${links?`<ul class="compare-list">${links}</ul>`:'<p class="meta">No matching course codes in the published lists.</p>'}</section>`;
       }
       function requirements(plan,otherPlan) {
-        const slots=plan.elective_slots.map(slot=>`<li>${escape(slot.label)} <small>· ${slot.credits} cr.</small></li>`).join('');
+        const slots=plan.elective_slots.map(slot=>`<li><span class="mini-code">${escape(slot.code)}</span> ${escape(slot.label)} <small>· ${slot.credits} cr.</small></li>`).join('');
         const links=[...plan.elective_pools.map(pool=>({url:pool.source_url,label:pool.label})),...plan.elective_policy_sources];
         if (!links.length) links.push({url:plan.source_url,label:'Published elective requirements'});
         const sources=links.map(link=>`<li><a href="${escape(link.url)}">${escape(link.label)}</a></li>`).join('');
@@ -232,7 +292,8 @@
       const a=namedOptions(first), b=namedOptions(second);
       const listed=[...a.values()], other=[...b.values()];
       return `<section class="electives"><h2>Electives</h2>
-        <p class="meta">Published options are matched by course code. Open slots and eligibility rules are shown below.</p>
+        <p class="meta">Published options are matched by course code.</p>
+        ${compareElectiveSlots(first,second)}
         ${electiveList('Common Electives',listed.filter(course=>b.has(course.id)))}
         <div class="unique-grid distinct-electives">${electiveList('Distinct Electives · '+planLabel(first,second),listed.filter(course=>!b.has(course.id)))}
         ${electiveList('Distinct Electives · '+planLabel(second,first),other.filter(course=>!a.has(course.id)))}</div>
@@ -257,8 +318,9 @@
       const other=common.filter(course=>!course.core);
       const sharedHours=leftHours===rightHours ? `${unit(leftHours)} in common` : `${unit(leftHours)} in ${a.title} · ${unit(rightHours)} in ${b.title} for shared courses`;
       output.innerHTML=`<div class="compare-summary"><p><strong>${escape(sharedHours)}</strong></p></div>
+        ${specialCourses(a,b)}${compareElectiveSlots(a,b)}
         <div class="unique-grid common-grid"><div class="comparison-column common-core">${group(`Common Core Courses <span class="meta">(${creditRange(core)})</span>`,core)}</div><div class="comparison-column other-common">${group(`Other Common Courses <span class="meta">(${creditRange(other)})</span>`,other)}</div></div>
-        ${specialCourses(a,b)}<div class="unique-grid">${unique('Only '+planLabel(a,b),uniqueLeft)}${unique('Only '+planLabel(b,a),uniqueRight)}</div>
+        <div class="unique-grid">${unique('Only '+planLabel(a,b),uniqueLeft)}${unique('Only '+planLabel(b,a),uniqueRight)}</div>
         <div class="source-links"><a href="${escape(a.source_url)}">${escape(a.title)} official plan</a><a href="${escape(b.source_url)}">${escape(b.title)} official plan</a></div>`;
     }
     for (const button of viewButtons) button.onclick=()=>{view=button.dataset.view;render();};

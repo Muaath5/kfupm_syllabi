@@ -153,6 +153,17 @@ class BuildTests(unittest.TestCase):
                     path /= 'index.html'
                 self.assertTrue(path.is_file(),f'{page}: broken link {link}')
 
+    def test_published_asset_versions_match_content(self):
+        import hashlib
+        import re
+        output = ROOT/'dist'
+        page = (output/'courses/ics108/index.html').read_text()
+        for name, ext in [('app','js'),('style','css')]:
+            match = re.search(rf'assets/{name}\.([a-f0-9]{{16}})\.{ext}',page)
+            self.assertIsNotNone(match, f'Missing fingerprinted {name} asset')
+            contents = (output/match.group()).read_bytes()
+            self.assertEqual(match.group(1),hashlib.sha256(contents).hexdigest()[:16])
+
     def test_escaping(self):
         self.assertNotIn('</script>',build.json_script({'x':'</script><script>'}))
 

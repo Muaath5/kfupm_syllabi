@@ -130,7 +130,8 @@
           "kind": "elective",
           "label": "GS Elective",
           "credits": 3,
-          "group": "gs"
+          "group": "gs",
+          "code": "GS xxx"
         },
         {
           "kind": "course",
@@ -146,7 +147,8 @@
           "kind": "elective",
           "label": "Islamic/Arabic Elective",
           "credits": 2,
-          "group": "ias"
+          "group": "ias",
+          "code": "IAS xxx"
         },
         {
           "kind": "course",
@@ -172,7 +174,8 @@
           "kind": "elective",
           "label": "Data Science Elective I",
           "credits": 3,
-          "group": "data"
+          "group": "data",
+          "code": "DATA xxx"
         }
       ]
     },
@@ -208,7 +211,8 @@
           "kind": "elective",
           "label": "Data Science Elective II",
           "credits": 3,
-          "group": "data"
+          "group": "data",
+          "code": "DATA xxx"
         }
       ]
     },
@@ -239,13 +243,15 @@
           "kind": "elective",
           "label": "Technical Elective I",
           "credits": 3,
-          "group": "technical_elective"
+          "group": "technical",
+          "code": "XE xxx"
         },
         {
           "kind": "elective",
           "label": "Technical Elective II",
           "credits": 3,
-          "group": "technical_elective"
+          "group": "technical",
+          "code": "XE xxx"
         },
         {
           "kind": "course",
@@ -256,7 +262,8 @@
           "kind": "elective",
           "label": "Data Science Elective III",
           "credits": 3,
-          "group": "data"
+          "group": "data",
+          "code": "DATA xxx"
         }
       ]
     },
@@ -282,13 +289,15 @@
           "kind": "elective",
           "label": "Technical Elective III",
           "credits": 3,
-          "group": "technical_elective"
+          "group": "technical",
+          "code": "XE xxx"
         },
         {
           "kind": "elective",
           "label": "Technical Elective IV",
           "credits": 3,
-          "group": "technical_elective"
+          "group": "technical",
+          "code": "XE xxx"
         }
       ]
     }

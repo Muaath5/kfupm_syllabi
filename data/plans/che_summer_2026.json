@@ -250,13 +250,15 @@
           "kind": "elective",
           "label": "Chem. Engg. Elective I",
           "credits": 3,
-          "group": "che"
+          "group": "che",
+          "code": "CHE 4xx"
         },
         {
           "kind": "elective",
           "label": "Engineering Elective",
           "credits": 3,
-          "group": "engineering_elective"
+          "group": "engineering",
+          "code": "XE xxx"
         }
       ]
     },
@@ -277,25 +279,29 @@
           "kind": "elective",
           "label": "Chem. Engg. Elective II",
           "credits": 3,
-          "group": "che"
+          "group": "che",
+          "code": "CHE 4xx"
         },
         {
           "kind": "elective",
           "label": "Islamic/Arabic Elective",
           "credits": 2,
-          "group": "ias"
+          "group": "ias",
+          "code": "IAS xxx"
         },
         {
           "kind": "elective",
           "label": "Free Elective",
           "credits": 3,
-          "group": "free_elective"
+          "group": "free",
+          "code": "XXX xxx"
         },
         {
           "kind": "elective",
           "label": "GS Elective",
           "credits": 3,
-          "group": "gs"
+          "group": "gs",
+          "code": "GS xxx"
         }
       ]
     }

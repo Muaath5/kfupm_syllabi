@@ -265,13 +265,15 @@
           "kind": "elective",
           "label": "ME Elective I",
           "credits": 3,
-          "group": "me"
+          "group": "me",
+          "code": "ME 4xx"
         },
         {
           "kind": "elective",
           "label": "ME Elective II",
           "credits": 3,
-          "group": "me"
+          "group": "me",
+          "code": "ME 4xx"
         }
       ]
     },
@@ -287,25 +289,29 @@
           "kind": "elective",
           "label": "GS Elective",
           "credits": 3,
-          "group": "gs"
+          "group": "gs",
+          "code": "GS xxx"
         },
         {
           "kind": "elective",
           "label": "Islamic/Arabic Elective",
           "credits": 2,
-          "group": "ias"
+          "group": "ias",
+          "code": "IAS xxx"
         },
         {
           "kind": "elective",
           "label": "ME Elective III",
           "credits": 3,
-          "group": "me"
+          "group": "me",
+          "code": "ME 4xx"
         },
         {
           "kind": "elective",
           "label": "Technical Elective",
           "credits": 3,
-          "group": "technical_elective"
+          "group": "technical",
+          "code": "XE xxx"
         }
       ]
     }

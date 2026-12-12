@@ -175,7 +175,8 @@
           "kind": "elective",
           "label": "Lab Elective I",
           "credits": 1,
-          "group": "ee"
+          "group": "lab",
+          "code": "EE 3xx"
         },
         {
           "kind": "course",
@@ -216,13 +217,15 @@
           "kind": "elective",
           "label": "Lab Elective II",
           "credits": 1,
-          "group": "ee"
+          "group": "lab",
+          "code": "EE 3xx"
         },
         {
           "kind": "elective",
           "label": "Lab Elective III",
           "credits": 1,
-          "group": "ee"
+          "group": "lab",
+          "code": "EE 3xx"
         }
       ]
     },
@@ -248,19 +251,22 @@
           "kind": "elective",
           "label": "EE Elective II",
           "credits": 3,
-          "group": "ee"
+          "group": "ee",
+          "code": "EE 4xx"
         },
         {
           "kind": "elective",
           "label": "EE Elective I",
           "credits": 3,
-          "group": "ee"
+          "group": "ee",
+          "code": "EE 4xx"
         },
         {
           "kind": "elective",
           "label": "GS Elective",
           "credits": 3,
-          "group": "gs"
+          "group": "gs",
+          "code": "GS xxx"
         },
         {
           "kind": "course",
@@ -271,7 +277,8 @@
           "kind": "elective",
           "label": "Science Elective",
           "credits": 3,
-          "group": "science_elective"
+          "group": "science",
+          "code": "XXX xxx"
         }
       ]
     },
@@ -287,31 +294,36 @@
           "kind": "elective",
           "label": "EE Elective III",
           "credits": 3,
-          "group": "ee"
+          "group": "ee",
+          "code": "EE 4xx"
         },
         {
           "kind": "elective",
           "label": "EE Elective IV",
           "credits": 3,
-          "group": "ee"
+          "group": "ee",
+          "code": "EE 4xx"
         },
         {
           "kind": "elective",
           "label": "Islamic/Arabic Elective",
           "credits": 2,
-          "group": "ias"
+          "group": "ias",
+          "code": "IAS xxx"
         },
         {
           "kind": "elective",
           "label": "Technical Elective",
           "credits": 3,
-          "group": "technical_elective"
+          "group": "technical",
+          "code": "XE xxx"
         },
         {
           "kind": "elective",
           "label": "Lab Elective IV",
           "credits": 1,
-          "group": "ee"
+          "group": "lab",
+          "code": "EE 4xx"
         }
       ]
     }

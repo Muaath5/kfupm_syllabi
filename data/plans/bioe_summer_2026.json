@@ -255,25 +255,29 @@
           "kind": "elective",
           "label": "BIOE Elective I",
           "credits": 3,
-          "group": "bioe"
+          "group": "bioe",
+          "code": "BIOE 4xx"
         },
         {
           "kind": "elective",
           "label": "Engineering Elective",
           "credits": 3,
-          "group": "engineering_elective"
+          "group": "engineering",
+          "code": "XE xxx"
         },
         {
           "kind": "elective",
           "label": "GS Elective",
           "credits": 3,
-          "group": "gs"
+          "group": "gs",
+          "code": "GS xxx"
         },
         {
           "kind": "elective",
           "label": "Islamic/Arabic Elective",
           "credits": 2,
-          "group": "ias"
+          "group": "ias",
+          "code": "IAS xxx"
         }
       ]
     },
@@ -299,13 +303,15 @@
           "kind": "elective",
           "label": "BIOE Elective II",
           "credits": 3,
-          "group": "bioe"
+          "group": "bioe",
+          "code": "BIOE 4xx"
         },
         {
           "kind": "elective",
           "label": "Technical Elective",
           "credits": 3,
-          "group": "technical_elective"
+          "group": "technical",
+          "code": "XXX xxx"
         }
       ]
     }

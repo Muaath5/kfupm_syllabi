@@ -2,7 +2,7 @@
 
 ## Apply the redesign
 
-The release patch targets `Muaath5/kfupm_syllabi` at commit `633b0e227434e0580a9fc5859f3366bf9c84b2ad`. On `main` with a clean working tree, run `git apply --check` with the downloaded patch, then `git apply --index` with the same patch. Review the staged changes, run the checks below, and commit. The patch handles deleted and moved files as well as additions. It fails safely if a change overlaps the current checkout.
+The release patch targets `Muaath5/kfupm_syllabi` at commit `5d39f0e2e9b6a6a5ea64c9302b89e69d4f78e87d`. On `main` with a clean working tree, run `git apply --check` with the downloaded patch, then `git apply --index` with the same patch. Review the staged changes, run the checks below, and commit. The patch handles deleted and moved files as well as additions. It fails safely if a change overlaps the current checkout.
 
 The source ZIP contains the complete resulting repository. The patch extends the catalog and comparison, adds official plan metadata, and prepares tracked upload folders. Existing course files stay in place.
 
@@ -15,7 +15,7 @@ npm ci --ignore-scripts --no-audit --no-fund
 npm test
 ```
 
-To preview locally, run `python3 -m http.server 8000 --directory dist` and open `http://localhost:8000/`. HTTP is required for the browser to fetch question files. The generated output stays untracked.
+To preview locally, run `python3 -m http.server 8000 --directory dist` and open `http://localhost:8000/`. HTTP is required for the browser to fetch question files. The generated output stays untracked. Generated HTML uses content-based filenames for the app JavaScript and CSS so a new build loads assets from the same release.
 
 ## What lives where
 
@@ -44,9 +44,9 @@ Syllabi are discovered from `syllabi/261.pdf` and `syllabi/261_lab.pdf`. The lat
 
 ## Elective comparisons
 
-Elective requirements are stored as `kind: "elective"` entries in a plan’s `semesters`. Their credits count toward that degree’s total. Use a plan’s optional `elective_pools` array for explicitly named choices, with `label`, `source_url`, and `course_ids`. Include each option’s catalog entry with its upload folder. Exclude courses required by that same plan from its elective pools.
+Elective requirements are stored as `kind: "elective"` entries in a plan’s `semesters`. Each slot has its published `code` such as `IAS xxx` or `ICS/SWE xxx`, plus `group`, `label`, and `credits`. The comparison groups slots by code and category. Two different uses of `XXX xxx` stay separate. Use a plan’s optional `elective_pools` array for explicitly named choices, with `label`, `source_url`, and `course_ids`. Include each option’s catalog entry with its upload folder. Exclude courses required by that same plan from its elective pools.
 
-The **Electives** view in Compare Majors shows Common Electives and the two Distinct Electives lists by exact course ID. Open slots and published eligibility rules appear under **Elective requirements and sources**. Link range-based policies through `elective_policy_sources` entries with `label` and `url`.
+The **Electives** view in Compare Majors shows Common Electives and the two Distinct Electives lists by exact course ID. Both comparison views show the code, slot count, and credits for common and distinct elective requirements. Published eligibility rules appear under **Elective requirements and sources**. Link range-based policies through `elective_policy_sources` entries with `label` and `url`.
 
 ## Course statistics
 
@@ -64,7 +64,7 @@ The archived sections table appears after section records are added.
 
 ## Course pages and bookmarks
 
-The desktop layout places Overview beside Syllabus History. Mobile presents them vertically. Course pages give quizzes and lab quizzes a **Quizzes** section, and correction or provenance notes appear in **Archive notes**. Books can link to their own files or external pages. A book’s `source_file` still records its source in the course data.
+The desktop layout places Overview beside Syllabus History. Mobile presents them vertically. Course pages provide adjacent **Old exams** and **Old quizzes** tabs. Correction or provenance notes appear in their own **Archive notes** tab. Books can link to their own files or external pages. A book’s `source_file` still records its source in the course data.
 
 Visitors can bookmark resources using the outline icon beside each item. The **Saved** item in the main menu opens the bookmarks on that device. Existing bookmarks continue to point to their course resource anchors.
 

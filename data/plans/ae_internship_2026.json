@@ -145,7 +145,8 @@
           "kind": "elective",
           "label": "GS Elective",
           "credits": 3,
-          "group": "gs"
+          "group": "gs",
+          "code": "GS xxx"
         }
       ]
     },
@@ -176,19 +177,22 @@
           "kind": "elective",
           "label": "Engineering Elective",
           "credits": 3,
-          "group": "engineering"
+          "group": "engineering",
+          "code": "XXX xxx"
         },
         {
           "kind": "elective",
           "label": "Islamic/Arabic Elective",
           "credits": 2,
-          "group": "ias"
+          "group": "ias",
+          "code": "IAS xxx"
         },
         {
           "kind": "elective",
           "label": "Science Elective",
           "credits": 3,
-          "group": "science"
+          "group": "science",
+          "code": "XXX xxx"
         }
       ]
     },
@@ -234,7 +238,8 @@
           "kind": "elective",
           "label": "AE Elective I",
           "credits": 3,
-          "group": "ae"
+          "group": "ae",
+          "code": "AE xxx"
         }
       ]
     },
@@ -275,7 +280,8 @@
           "kind": "elective",
           "label": "AE Elective II",
           "credits": 3,
-          "group": "ae"
+          "group": "ae",
+          "code": "AE xxx"
         },
         {
           "kind": "course",

@@ -224,19 +224,22 @@
           "kind": "elective",
           "label": "Major elective I",
           "credits": 3,
-          "group": "coe"
+          "group": "coe",
+          "code": "COE 4xx"
         },
         {
           "kind": "elective",
           "label": "Major elective II",
           "credits": 3,
-          "group": "coe"
+          "group": "coe",
+          "code": "COE 4xx"
         },
         {
           "kind": "elective",
           "label": "Free elective",
           "credits": 3,
-          "group": "free"
+          "group": "free",
+          "code": "XXX xxx"
         },
         {
           "kind": "course",
@@ -262,25 +265,29 @@
           "kind": "elective",
           "label": "Major elective III",
           "credits": 3,
-          "group": "coe"
+          "group": "coe",
+          "code": "COE 4xx"
         },
         {
           "kind": "elective",
           "label": "Major elective IV",
           "credits": 3,
-          "group": "coe"
+          "group": "coe",
+          "code": "COE 4xx"
         },
         {
           "kind": "elective",
           "label": "Islamic/Arabic elective",
           "credits": 2,
-          "group": "ias"
+          "group": "ias",
+          "code": "IAS xxx"
         },
         {
           "kind": "elective",
           "label": "Global & Social Studies elective",
           "credits": 3,
-          "group": "gs"
+          "group": "gs",
+          "code": "GS xxx"
         }
       ]
     }

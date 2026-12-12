@@ -55,7 +55,7 @@ h3 { font-size: 1.08rem; }
 .icon-button svg, .contact svg { width: 19px; height: 19px; }
 .main-nav, .course-nav { display: flex; gap: 22px; border-bottom: 1px solid var(--line); overflow-x: auto; white-space: nowrap; }
 .main-nav a, .course-nav a { text-decoration: none; color: var(--muted); display: inline-flex; align-items: center; min-height: 46px; border-bottom: 2px solid transparent; }
-.main-nav a[aria-current], .course-nav a:hover { border-bottom-color: var(--green); color: var(--green); }
+.main-nav a[aria-current], .course-nav a[aria-current], .course-nav a:hover { border-bottom-color: var(--green); color: var(--green); }
 main { padding-top: 29px; min-height: 60vh; }
 .page-intro { margin-bottom: 20px; }
 .page-intro p { margin-top: 6px; }
@@ -108,7 +108,8 @@ label > span:first-child { display: block; font-size: .9rem; margin-bottom: 4px;
 .compare-summary, .score-summary { padding: 14px 18px; margin-bottom: 13px; border: 1px solid var(--line); border-radius: 9px; background: var(--tint); }
 .comparison-column { padding: 18px; align-self: start; }
 .comparison-column h2 { margin-bottom: 10px; }
-.common-grid, .special-courses { margin-bottom: 15px; }
+.common-grid, .special-courses, .elective-slots { margin-bottom: 15px; }
+.slot-heading th { background: var(--tint); color: var(--green); }
 .electives { margin-top: 15px; }
 .elective-list h3, .elective-source-list h3 { margin-bottom: 7px; }
 .distinct-electives, .elective-source-list { margin-top: 14px; }

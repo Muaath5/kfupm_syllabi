@@ -33,7 +33,8 @@ GROUPS = {
     'materials': ['books', 'slides', 'presentations', 'other_resources'],
     'archive-notes': ['archive_notes'],
 }
-SECTION_TITLES = {'exams':'Past exams','quizzes':'Quizzes','coursework':'Coursework','materials':'Materials','archive-notes':'Archive notes'}
+SECTION_TITLES = {'exams':'Old exams','quizzes':'Old quizzes','coursework':'Coursework','materials':'Materials','archive-notes':'Archive notes'}
+ELECTIVE_CODE = re.compile(r'[A-Z]+(?:/[A-Z]+)? (?:[1-9]xx|xxx)\Z')
 
 
 class CatalogError(ValueError):
@@ -365,6 +366,8 @@ def load(root=ROOT):
                     named[cid].update(credits=hours, core=course.get('core', False), semester=semester['label'], special=special_course(course['title']))
                 else:
                     require(item['kind'] == 'elective' and item.get('label') and not item.get('course_id'), f'{path}: invalid elective slot')
+                    require(isinstance(item.get('group'),str) and IDENTIFIER.fullmatch(item['group']), f'{path}: invalid elective group')
+                    require(isinstance(item.get('code'),str) and ELECTIVE_CODE.fullmatch(item['code']), f'{path}: invalid elective placeholder code')
                     slots.append(item)
         require(numeric(plan['credits']) and math.isclose(count, plan['credits']), f'{path}: credits add up to {count}, expected {plan["credits"]}')
         plans[plan_id] = {key: plan[key] for key in ('id','major_id','title','option','revision_label','credits','source_url')}
@@ -508,18 +511,11 @@ def course_page(course, courses):
         name = 'Telegram group' + (f' ({group["term"]})' if 'term' in group else '')
         parts.append(action(group['url'], name))
     parts.append('<a class="text-link" href="statistics/">Course statistics</a></div></section>')
-    groups = {'Overview':'overview'}
+    groups = {}
+    has_archive = course['syllabi'] or course['exams'] or course['resources']
     for key,fields in GROUPS.items():
-        if (key == 'exams' and course['exams']) or any(field in course['resources'] for field in fields):
+        if (key in {'exams','quizzes'} and has_archive) or any(field in course['resources'] for field in fields):
             groups[SECTION_TITLES[key]] = key
-    navigation = {'Overview':'overview'}
-    if course['syllabi']:
-        navigation['Syllabus history'] = 'syllabus-history'
-    navigation.update(groups)
-    if course.get('cutoffs'):
-        navigation['Grade cutoffs'] = 'grade-cutoffs'
-    if len(navigation)>1:
-        parts.append('<nav class="course-nav" aria-label="Course sections">'+''.join(f'<a href="#{key}">{escape(title)}</a>' for title,key in navigation.items())+'</nav>')
     if course['syllabi']:
         parts.append('<div class="course-overview-grid">')
     parts.append('<section class="course-section" id="overview"><h2>Overview</h2>')
@@ -540,7 +536,9 @@ def course_page(course, courses):
             parts.append(f'<div class="file-row" id="syllabus-{term}" data-bookmark-title="Syllabus ({term})"><h3>{term}</h3><div class="file-actions">{syllabus_buttons(cid,selection,base)}</div></div>')
         parts.append('</section></div>')
     parts.append(cutoffs_panel(course, base))
-    for title,key in list(groups.items())[1:]:
+    if groups:
+        parts.append('<nav class="course-nav" id="course-resource-nav" aria-label="Course resources">'+''.join(f'<a href="#{key}">{escape(title)}</a>' for title,key in groups.items())+'</nav>')
+    for title,key in groups.items():
         fields = GROUPS[key]
         terms = {exam['term'] for exam in course['exams']} if key=='exams' else set()
         for field in fields:
@@ -548,12 +546,12 @@ def course_page(course, courses):
                 terms.update(row.get('terms', []))
                 if 'term' in row:
                     terms.add(row['term'])
-        parts.append(f'<section class="course-section resource-section" id="{key}"><div class="section-title"><h2>{escape(title)}</h2>')
+        parts.append(f'<section class="course-section resource-section" data-course-panel id="{key}"><div class="section-title"><h2>{escape(title)}</h2>')
         parts.append('<div class="section-filters" hidden>')
         if terms:
             options = ''.join(f'<option>{term}</option>' for term in sorted(terms, reverse=True))
             parts.append(f'<label class="term-filter" hidden><span>Term</span><select aria-label="{escape(title)} term"><option value="all">All terms</option>{options}</select></label>')
-        if key=='exams':
+        if key=='exams' and course['exams']:
             assessments = sorted({exam['assessment'] for exam in course['exams']}, key=lambda value:(value=='final',value))
             options = ''.join(f'<option value="{value}">{assessment_title(value)}</option>' for value in assessments)
             parts.append(f'<label class="assessment-filter" hidden><span>Exam type</span><select aria-label="Exam type"><option value="all">All exam types</option>{options}</select></label>')
@@ -569,8 +567,10 @@ def course_page(course, courses):
         for field in fields:
             if course['resources'].get(field):
                 rows = ''.join(resource_row(cid,base,field,row) for row in course['resources'][field])
-                heading = f'<h3>{RESOURCE_FIELDS[field]}</h3>' if RESOURCE_FIELDS[field] != title else ''
+                heading = f'<h3>{RESOURCE_FIELDS[field]}</h3>' if RESOURCE_FIELDS[field] != title and field != 'quizzes' else ''
                 parts.append(f'<section class="resource-group">{heading}{rows}</section>')
+        if (key == 'exams' and not course['exams']) or (key == 'quizzes' and not any(field in course['resources'] for field in fields)):
+            parts.append(f'<p class="meta">No {title.lower()} archived yet.</p>')
         parts.append('<p class="meta term-empty" hidden>No resources match these filters.</p></section>')
     return ''.join(parts)
 
@@ -641,7 +641,7 @@ def catalog_page(courses, departments, majors, plans):
         index[cid] = {**{key:course[key] for key in ('code','title','department')},'description':course.get('description',''),'groups':sorted(set(groups)),'majors':sorted(memberships[cid]),'resources':titles}
         summary = []
         if course['exams']:
-            summary.append(f'{len(course["exams"])} past exams')
+            summary.append(f'{len(course["exams"])} old exams')
         other = sum(len(items) for field,items in course['resources'].items() if field!='archive_notes')
         if other:
             summary.append(f'{other} other resources')
@@ -652,13 +652,13 @@ def catalog_page(courses, departments, majors, plans):
         cards.append(f'<article class="course-card" data-course="{cid}"><div class="card-heading"><a class="course-code" href="courses/{cid}/">{course["code"]}</a><span class="meta">{facts}</span></div><h2><a href="courses/{cid}/">{escape(course["title"])}</a></h2>{desc}{counts}<div class="card-actions">{links}<a class="text-link" href="courses/{cid}/">Open course</a></div></article>')
     major_options = ''.join(f'<option value="{m["id"]}">{escape(m["title"])} ({m["id"].upper()})</option>' for m in majors)
     department_options = ''.join(f'<option value="{code}">{escape(title)} ({code})</option>' for code,title in departments.items())
-    content = f'''<section class="page-intro"><h1>Courses</h1><p>Syllabi, past exams, and course materials.</p></section>
-<form class="filters" id="catalog-filters" role="search" hidden><label class="search-field"><span>Find a course or resource</span><input id="search" type="search" placeholder="ICS108, programming, midterm…"></label><label><span>Major</span><select id="major-filter"><option value="all">All majors</option>{major_options}</select></label><label><span>Department</span><select id="department-filter"><option value="all">All departments</option>{department_options}</select></label><label><span>Resources</span><select id="availability-filter"><option value="all">All courses</option><option value="syllabi">Syllabi</option><option value="exams">Past exams</option><option value="quizzes">Quizzes</option><option value="practice">Interactive exams</option><option value="coursework">Coursework</option><option value="materials">Materials</option></select></label></form>
+    content = f'''<section class="page-intro"><h1>Courses</h1><p>Syllabi, old exams, and course materials.</p></section>
+<form class="filters" id="catalog-filters" role="search" hidden><label class="search-field"><span>Find a course or resource</span><input id="search" type="search" placeholder="ICS108, programming, midterm…"></label><label><span>Major</span><select id="major-filter"><option value="all">All majors</option>{major_options}</select></label><label><span>Department</span><select id="department-filter"><option value="all">All departments</option>{department_options}</select></label><label><span>Resources</span><select id="availability-filter"><option value="all">All courses</option><option value="syllabi">Syllabi</option><option value="exams">Old exams</option><option value="quizzes">Old quizzes</option><option value="practice">Interactive exams</option><option value="coursework">Coursework</option><option value="materials">Materials</option></select></label></form>
 <div class="results-bar"><p id="result-count" role="status">{len(cards)} courses</p><button id="reset-filters" class="text-button" type="button" hidden>Reset filters</button></div><section id="resource-results" class="course-section" hidden></section><div id="course-grid" class="course-grid">{"".join(cards)}</div><p id="empty-state" class="empty-state" hidden>No courses match these filters.</p>'''
     return content, index
 
 
-def shell(root, page, title, content, site, base='', data=None, canonical='', desc=None, noindex=False):
+def shell(root, assets, page, title, content, site, base='', data=None, canonical='', desc=None, noindex=False):
     canonical = site['url'].rstrip('/') + '/' + canonical
     desc = desc or site['description']
     metadata = {'@context':'https://schema.org','@type':'Course' if page=='course' else 'CollectionPage','name':title,'description':desc,'url':canonical}
@@ -670,9 +670,10 @@ def shell(root, page, title, content, site, base='', data=None, canonical='', de
     verification = f'<meta name="google-site-verification" content="{escape(site["google_site_verification"])}">' if site.get('google_site_verification') else ''
     scripts = ''
     if page=='exam':
-        scripts = f'<script defer src="{base}assets/vendor/marked.umd.js"></script><script src="{base}assets/math-config.js"></script><script id="mathjax-script" defer src="{base}assets/vendor/mathjax-tex-svg.js"></script><script defer src="{base}assets/exam.js"></script>'
+        scripts = f'<script defer src="{base}assets/vendor/marked.umd.js"></script><script src="{base}{assets["MATH_CONFIG"]}"></script><script id="mathjax-script" defer src="{base}assets/vendor/mathjax-tex-svg.js"></script><script defer src="{base}{assets["EXAM"]}"></script>'
     nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics") and name=="catalog" else ""} href="{href}">{label}</a>' for name,href,label in [('catalog',base or './','Courses'),('compare',base+'compare/','Compare Majors'),('saved',base+'saved/','Saved')])
     tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
+    tokens.update(assets)
     template = (root/'layouts/base.html').read_text(encoding='utf-8')
     return re.sub(r'\{\{([A-Z_]+)\}\}', lambda match:tokens[match[1]], template)
 
@@ -683,6 +684,20 @@ def redirect(output, old, new):
     path.write_text(f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url={escape(new)}"><title>Course archive</title><a href="{escape(new)}">Continue to the course archive</a></html>',encoding='utf-8')
 
 
+def fingerprint_assets(output):
+    """Publish names tied to the CSS and JS bytes used by this release."""
+    names = {'STYLE':'style.css','APP':'app.js','EXAM':'exam.js','MATH_CONFIG':'math-config.js'}
+    paths = {}
+    for token, name in names.items():
+        source = output/'assets'/name
+        contents = source.read_bytes()
+        digest = hashlib.sha256(contents).hexdigest()[:16]
+        filename = f'{source.stem}.{digest}{source.suffix}'
+        (source.parent/filename).write_bytes(contents)
+        paths[token] = 'assets/'+filename
+    return paths
+
+
 def build(root=ROOT):
     site, departments, courses, majors, plans = load(root)
     destination = root/'dist'
@@ -691,40 +706,41 @@ def build(root=ROOT):
         shutil.rmtree(output)
     output.mkdir()
     shutil.copytree(root/'assets', output/'assets')
+    assets = fingerprint_assets(output)
     for item in (root/'archive'/'courses').rglob('*'):
         require(not item.is_symlink(), f'{item}: symlinks are forbidden')
     shutil.copytree(root/'archive'/'courses', output/'courses', ignore=shutil.ignore_patterns('.*','__pycache__'))
     shutil.copyfile(root/'CNAME', output/'CNAME')
     catalog, index = catalog_page(courses,departments,majors,plans)
-    (output/'index.html').write_text(shell(root,'catalog','Courses',catalog,site,data=index),encoding='utf-8')
+    (output/'index.html').write_text(shell(root,assets,'catalog','Courses',catalog,site,data=index),encoding='utf-8')
     (output/'compare').mkdir()
     compare = '<section class="page-intro"><h1>Compare Majors</h1><p>Compare named courses and credit hours in the published degree plans.</p></section><div id="comparison"></div>'
-    (output/'compare/index.html').write_text(shell(root,'compare','Compare Majors',compare,site,'../',{'plans':plans},'compare/'),encoding='utf-8')
+    (output/'compare/index.html').write_text(shell(root,assets,'compare','Compare Majors',compare,site,'../',{'plans':plans},'compare/'),encoding='utf-8')
     (output/'saved').mkdir()
     saved = '<section class="page-intro"><h1>Saved</h1></section><div id="saved-resources"></div>'
-    (output/'saved/index.html').write_text(shell(root,'saved','Saved',saved,site,'../',canonical='saved/',noindex=True),encoding='utf-8')
+    (output/'saved/index.html').write_text(shell(root,assets,'saved','Saved',saved,site,'../',canonical='saved/',noindex=True),encoding='utf-8')
     for cid, course in courses.items():
         path = output/'courses'/cid
         path.mkdir(exist_ok=True)
         content = course_page(course,courses)
         title = course['code']+' · '+course['title']
-        (path/'index.html').write_text(shell(root,'course',title,content,site,'../../',canonical=f'courses/{cid}/',desc=course.get('description') or f'{course["code"]} syllabi, past exams and course materials.'),encoding='utf-8')
+        (path/'index.html').write_text(shell(root,assets,'course',title,content,site,'../../',canonical=f'courses/{cid}/',desc=course.get('description') or f'{course["code"]} syllabi, old exams and course materials.'),encoding='utf-8')
         (path/'statistics').mkdir()
         stats = statistics_page(course, plans)
-        (path/'statistics/index.html').write_text(shell(root,'statistics',course['code']+' · Course statistics',stats,site,'../../../',canonical=f'courses/{cid}/statistics/',desc=f'Published degree plans and archived sections for {course["code"]}.'),encoding='utf-8')
+        (path/'statistics/index.html').write_text(shell(root,assets,'statistics',course['code']+' · Course statistics',stats,site,'../../../',canonical=f'courses/{cid}/statistics/',desc=f'Published degree plans and archived sections for {course["code"]}.'),encoding='utf-8')
         if any(any(fmt in exam['files'] for fmt in ('mcq','written','programming')) for exam in course['exams']):
             (path/'exam').mkdir()
             exercise = '<div id="exam-view"><p class="notice">Loading exam…</p></div><div id="print-area"></div>'
             exam_data = {key:course[key] for key in ('id','code','title','exams','syllabi')}
             exam_data['books'] = course['resources'].get('books', [])
             exam_data['chapter_sets'] = course.get('chapter_sets', {})
-            (path/'exam/index.html').write_text(shell(root,'exam',course['code']+' Exam',exercise,site,'../../../',exam_data,f'courses/{cid}/exam/',noindex=True),encoding='utf-8')
+            (path/'exam/index.html').write_text(shell(root,assets,'exam',course['code']+' Exam',exercise,site,'../../../',exam_data,f'courses/{cid}/exam/',noindex=True),encoding='utf-8')
         code = course['department'].lower()+'_'+course['number']
         redirect(output,f'courses/{code}/index.html',f'../{cid}/')
     redirect(output,'compare.html','compare/')
     redirect(output,'archive.html','./')
     redirect(output,'plans.html','compare/')
-    (output/'404.html').write_text(shell(root,'404','Page not found','<section class="page-intro"><h1>Page not found</h1>'+action(site['url'],'Browse courses')+'</section>',site,site['url'].rstrip('/')+'/',noindex=True),encoding='utf-8')
+    (output/'404.html').write_text(shell(root,assets,'404','Page not found','<section class="page-intro"><h1>Page not found</h1>'+action(site['url'],'Browse courses')+'</section>',site,site['url'].rstrip('/')+'/',noindex=True),encoding='utf-8')
     urls = [site['url'].rstrip('/')+'/'+item for item in ('','compare/',*(f'courses/{cid}/' for cid in courses))]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{escape(url)}</loc></url>' for url in urls)+'</urlset>'
     (output/'sitemap.xml').write_text(sitemap,encoding='utf-8')

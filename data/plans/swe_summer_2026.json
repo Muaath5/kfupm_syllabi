@@ -99,7 +99,8 @@
           "kind": "elective",
           "label": "Science elective",
           "credits": 3,
-          "group": "science"
+          "group": "science",
+          "code": "SC xxx"
         },
         {
           "kind": "course",
@@ -225,7 +226,8 @@
           "kind": "elective",
           "label": "Islamic/Arabic elective",
           "credits": 2,
-          "group": "ias"
+          "group": "ias",
+          "code": "IAS xxx"
         },
         {
           "kind": "course",
@@ -236,13 +238,15 @@
           "kind": "elective",
           "label": "Major elective I",
           "credits": 3,
-          "group": "ics_swe"
+          "group": "ics_swe",
+          "code": "ICS/SWE xxx"
         },
         {
           "kind": "elective",
           "label": "Major elective II",
           "credits": 3,
-          "group": "ics_swe"
+          "group": "ics_swe",
+          "code": "ICS/SWE xxx"
         },
         {
           "kind": "course",
@@ -263,7 +267,8 @@
           "kind": "elective",
           "label": "Global & Social Studies elective",
           "credits": 3,
-          "group": "gs"
+          "group": "gs",
+          "code": "GS xxx"
         },
         {
           "kind": "course",
@@ -274,13 +279,15 @@
           "kind": "elective",
           "label": "Major elective III",
           "credits": 3,
-          "group": "ics_swe"
+          "group": "ics_swe",
+          "code": "ICS/SWE xxx"
         },
         {
           "kind": "elective",
           "label": "Major elective IV",
           "credits": 3,
-          "group": "ics_swe"
+          "group": "ics_swe",
+          "code": "ICS/SWE xxx"
         },
         {
           "kind": "course",
