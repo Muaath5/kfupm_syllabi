@@ -102,6 +102,10 @@ label > span:first-child { display: block; font-size: .9rem; margin-bottom: 4px;
 .comparison-column { padding: 18px; align-self: start; }
 .comparison-column h2 { margin-bottom: 10px; }
 .common-grid, .special-courses { margin-bottom: 15px; }
+.electives { margin-top: 15px; }
+.elective-list { border-top: 1px solid var(--line); padding: 9px 0; }
+.elective-list > summary { cursor: pointer; color: var(--green); font-weight: 700; }
+.elective-list > .meta, .elective-requirements { margin-top: 9px; }
 .table-scroll { overflow-x: auto; }
 .stats-table { width: 100%; border-collapse: collapse; text-align: left; }
 .stats-table th, .stats-table td { padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }

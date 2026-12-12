@@ -21,3 +21,21 @@ The rebuilt course reference links point to the department entries in the KFUPM 
 Exam durations cite original exam PDFs in the course metadata. The ICS108 252 final chapter tags are documented in `courses/ics108/old_exams/ICS108_252_CHAPTER_NOTES.md`. Student grade cutoff records are ready to add when survey data is supplied.
 
 The catalog descriptions were completed using the department entries in the KFUPM undergraduate bulletin. The nine additional term-261 syllabi from `main` at `17cc237c` were retained as uploaded. Syllabus references supplied the new book entries and the recitation flags for CHEM101, MATH101, PHYS101, and PHYS102. The physics syllabi also document their math corequisites.
+
+## Programs added in December 2026
+
+The imported plans use KFUPM Bulletin semester tables checked 12 December 2026. The preparatory year is excluded. Individual semester subtotals were checked against the published degree total.
+
+| Program | Degree credits | Published plan |
+| --- | ---: | --- |
+| Artificial Intelligence and Cybersecurity | 127 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=1160) |
+| Bioengineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=95) |
+| Chemical Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=96) |
+| Data Science and Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=1157) |
+| Electrical Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=105) |
+| Mechanical Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=116) |
+| Semiconductor Design and Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=1159) |
+
+Named choices are sourced in each plan’s `elective_pools`. The EE department’s new summer-training plan provides major, lab, science, and additional general options. CS and SWE use their November 2026 student guides. COE, DSE, and Bioengineering use their department elective lists. CHE has a published range-based policy. The AICS, SDE, and ME bulletin schedules specify elective slots without naming a complete set of options.
+
+Course codes are preserved as published, including AISC codes for Artificial Intelligence and Cybersecurity. DATA211 and ISE291, and BUS300 and CGS392, retain their separate bulletin codes.

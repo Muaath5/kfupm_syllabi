@@ -1,0 +1,326 @@
+{
+  "id": "dse_summer_2026",
+  "major_id": "dse",
+  "title": "Data Science and Engineering",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=1157",
+  "checked_on": "2026-12-12",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics108",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "math210",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "stat201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "data211",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics202",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "swe206",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs"
+        },
+        {
+          "kind": "course",
+          "course_id": "data201",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias"
+        },
+        {
+          "kind": "course",
+          "course_id": "data301",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "data311",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "data321",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "data361",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Data Science Elective I",
+          "credits": 3,
+          "group": "data"
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "swe363",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "data322",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "data341",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "data391",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Data Science Elective II",
+          "credits": 3,
+          "group": "data"
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "data399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "data411",
+          "credits": 0
+        },
+        {
+          "kind": "course",
+          "course_id": "ics485",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective I",
+          "credits": 3,
+          "group": "technical_elective"
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective II",
+          "credits": 3,
+          "group": "technical_elective"
+        },
+        {
+          "kind": "course",
+          "course_id": "data421",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Data Science Elective III",
+          "credits": 3,
+          "group": "data"
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "data412",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "stat460",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "data471",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective III",
+          "credits": 3,
+          "group": "technical_elective"
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective IV",
+          "credits": 3,
+          "group": "technical_elective"
+        }
+      ]
+    }
+  ],
+  "credits": 129,
+  "elective_pools": [
+    {
+      "label": "Data Science electives",
+      "source_url": "https://math.kfupm.edu.sa/undergraduateprogram/bs-in-data-science-and-engineering/degree-requirements-for-the-b.s.-degree-in-data-science-and-engineering-(data)",
+      "course_ids": [
+        "coe421",
+        "coe423",
+        "coe427",
+        "coe466",
+        "data441",
+        "data442",
+        "ics343",
+        "ics344",
+        "ics353",
+        "ics355",
+        "ics381",
+        "ics410",
+        "ics424",
+        "ics437",
+        "ics440",
+        "ics441",
+        "ics471",
+        "ics472",
+        "ics473",
+        "ics483",
+        "ics488"
+      ]
+    }
+  ]
+}

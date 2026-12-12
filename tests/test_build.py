@@ -32,11 +32,20 @@ class BuildTests(unittest.TestCase):
 
     def test_course_metadata_and_plans(self):
         self.assertTrue({'ics108','ics202','swe363','phys102'} <= set(self.courses))
-        expected = 'math101 math102 phys101 phys102 chem101 engl101 engl102 engl214 ics104 ise291 coe292 ias111 ias121 ias212'.split()
+        expected = 'math101 math102 phys101 phys102 chem101 engl101 engl102 engl214 ics104 ise291 coe292 ias111 ias121 ias212 pe101 bus200 cgs392'.split()
         self.assertTrue(all(self.courses[code]['core'] for code in expected))
         self.assertEqual(self.courses['ics108']['prerequisites'], ['ics104'])
         self.assertEqual(self.courses['ics381']['corequisites'], ['stat201'])
         self.assertEqual({p['id']:p['credits'] for p in self.plans if p['id'] in {'cs_summer_2026','swe_summer_2026','coe_summer_2026'}}, {'cs_summer_2026':129,'swe_summer_2026':129,'coe_summer_2026':128})
+
+    def test_new_programs_and_upload_paths(self):
+        credits={p['major_id']:p['credits'] for p in self.plans}
+        self.assertEqual(credits,{'cs':129,'swe':129,'coe':128,'aics':127,'sde':129,'dse':129,'ee':129,'me':129,'bioe':129,'che':129})
+        for item in self.courses:
+            folder=ROOT/'archive'/'courses'/item/'syllabi'
+            self.assertTrue(folder.is_dir() and any(folder.iterdir()),str(folder))
+        self.assertEqual(build.special_course(self.courses['aisc412']['title']),'Senior Project II')
+        self.assertIsNone(build.special_course(self.courses['coe413']['title']))
 
     def test_documented_durations_only(self):
         def exam(course,term,assessment):
@@ -54,7 +63,8 @@ class BuildTests(unittest.TestCase):
 
     def test_recent_syllabi_and_completed_descriptions(self):
         recent = 'chem101 coe292 ise291 math101 math102 math201 math208 phys101 phys102'.split()
-        self.assertTrue(all(c['description'].strip() for c in self.courses.values()))
+        named_ids = {c['id'] for plan in self.plans for c in plan['courses']}
+        self.assertTrue(all(self.courses[cid]['description'].strip() for cid in named_ids))
         for cid in recent:
             with self.subTest(course=cid):
                 self.assertTrue((ROOT/f'dist/courses/{cid}/syllabi/261.pdf').is_file())
@@ -65,7 +75,8 @@ class BuildTests(unittest.TestCase):
         course = {**self.courses['ics108'],'sections':[{'term':261,'section':'01','instructor':'Example lecturer','type':'Lecture'}]}
         build.course_resources(ROOT,'ics108',course)
         html = build.statistics_page(course,self.plans)
-        self.assertIn('3 majors',html)
+        expected = {plan['major_id'] for plan in self.plans if any(c['id']=='ics108' for c in plan['courses'])}
+        self.assertIn(f'{len(expected)} majors',html)
         self.assertIn('Example lecturer',html)
         course['sections'] *= 2
         with self.assertRaisesRegex(build.CatalogError,'duplicate section'):

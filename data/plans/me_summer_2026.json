@@ -1,0 +1,314 @@
+{
+  "id": "me_summer_2026",
+  "major_id": "me",
+  "title": "Mechanical Engineering",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=116",
+  "checked_on": "2026-12-12",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ce202",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me203",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me210",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mse201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mse202",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me204",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me218",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee236",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee237",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "me301",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me311",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me322",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me323",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "stat201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me302",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me303",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "me315",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me316",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "me399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math371",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me401",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me402",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "me411",
+          "credits": 0
+        },
+        {
+          "kind": "elective",
+          "label": "ME Elective I",
+          "credits": 3,
+          "group": "me"
+        },
+        {
+          "kind": "elective",
+          "label": "ME Elective II",
+          "credits": 3,
+          "group": "me"
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "me412",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias"
+        },
+        {
+          "kind": "elective",
+          "label": "ME Elective III",
+          "credits": 3,
+          "group": "me"
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective",
+          "credits": 3,
+          "group": "technical_elective"
+        }
+      ]
+    }
+  ],
+  "credits": 129
+}

@@ -289,5 +289,82 @@
         }
       ]
     }
+  ],
+  "elective_pools": [
+    {
+      "label": "SWE/ICS major electives",
+      "source_url": "https://ics.kfupm.edu.sa/docs/default-source/default-document-library/swe-student-guide-november-9-2026.pdf#page=9",
+      "course_ids": [
+        "ics355",
+        "ics381",
+        "ics410",
+        "ics412",
+        "ics415",
+        "ics424",
+        "ics437",
+        "ics440",
+        "ics441",
+        "ics442",
+        "ics443",
+        "ics445",
+        "ics446",
+        "ics447",
+        "ics448",
+        "ics471",
+        "ics472",
+        "ics473",
+        "ics474",
+        "ics483",
+        "ics484",
+        "ics485",
+        "ics486",
+        "ics487",
+        "ics488",
+        "ics489",
+        "ics490",
+        "ics491",
+        "swe302",
+        "swe321",
+        "swe416",
+        "swe422",
+        "swe436",
+        "swe440",
+        "swe445",
+        "swe455",
+        "swe463",
+        "swe487",
+        "swe490",
+        "swe491",
+        "swe497"
+      ]
+    },
+    {
+      "label": "Science electives",
+      "source_url": "https://ics.kfupm.edu.sa/docs/default-source/default-document-library/swe-student-guide-november-9-2026.pdf#page=11",
+      "course_ids": [
+        "as201",
+        "biol233",
+        "cie301",
+        "geol201",
+        "geol202",
+        "geol303",
+        "geop202",
+        "geop472",
+        "math372",
+        "math432",
+        "math434",
+        "math435",
+        "math445",
+        "math451",
+        "math463",
+        "math467",
+        "math474",
+        "math475",
+        "phys203",
+        "phys204",
+        "phys213",
+        "phys215"
+      ]
+    }
   ]
 }

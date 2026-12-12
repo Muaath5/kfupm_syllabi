@@ -2,9 +2,9 @@
 
 ## Apply the redesign
 
-The release patch targets `Muaath5/kfupm_syllabi` at commit `17cc237cbc14868408a84d31ffcc4a135e764cf7`. On `main` with a clean working tree, run `git apply --check` with the downloaded patch, then `git apply --index` with the same patch. Review the staged changes, run the checks below, and commit. The patch handles deleted and moved files as well as additions. It fails safely if a change overlaps the current checkout.
+The release patch targets `Muaath5/kfupm_syllabi` at commit `2061bdb5c168b2b4e398ad0e70e2d9b180a24a6a`. On `main` with a clean working tree, run `git apply --check` with the downloaded patch, then `git apply --index` with the same patch. Review the staged changes, run the checks below, and commit. The patch handles deleted and moved files as well as additions. It fails safely if a change overlaps the current checkout.
 
-The source ZIP contains the complete resulting repository. The patch moves the old `archive/` application directories and settings to the root. It keeps the contents of `archive/courses/` in place.
+The source ZIP contains the complete resulting repository. The patch extends the catalog and comparison, adds official plan metadata, and prepares tracked upload folders. Existing course files stay in place.
 
 Choose **GitHub Actions** as the Pages source. Keep the existing custom domain and DNS. The included workflow builds and runs checks on PRs. A push to `main` publishes `dist/`. GitHub reads workflows from the repository-root `.github/workflows/`.
 
@@ -38,9 +38,15 @@ The archive publishes course files under `/courses/<course>/`. The migration red
 
 Course identifiers are derived from `department` and `number`. The editor enters `"department": "ICS"` and `"number": "108"`, and the builder uses `ics108` for paths and references. Set `credits` to a number, including fractions where applicable. Use course ID arrays for `prerequisites` and `corequisites`. Put requirements with alternatives or cohort-specific wording in `requirements_note`. `has_lab`, `has_recitation`, and `core` are optional booleans that default to false. `core` affects major comparisons.
 
-Set `source_url` to the official course source. Use `description` for a short plain-text description. Add a department entry when introducing a new prefix. Plan credit values come from their respective degree plans, and the comparison uses those values. Elective slots contribute to plan credits. Shared and unique course lists use exact course IDs and separate core and other courses. Course numbers 399, 413, and 414 have their own Special Courses table, with codes and plan credits side by side.
+Set `source_url` to the official course source. Use `description` for a short plain-text description when one is available. Add a department entry when introducing a new prefix. Plan credit values come from their respective degree plans, and the comparison uses those values. Elective slots contribute to plan credits. Shared and unique course lists use exact course IDs and separate core and other courses. Summer training and senior project courses are recognized by title. Their pages remain available from Special Courses, with each plan’s codes and credits side by side. The main catalog hides these entries.
 
-Syllabi are discovered from `syllabi/261.pdf` and `syllabi/261_lab.pdf`. The latest available course and lab syllabus are selected independently. A course can have an academic lab before its lab syllabus is archived.
+Syllabi are discovered from `syllabi/261.pdf` and `syllabi/261_lab.pdf`. The latest available course and lab syllabus are selected independently. A course can have an academic lab before its lab syllabus is archived. Upload to `archive/courses/<course-id>/syllabi/`. Empty upload directories contain a `.gitkeep` so they appear on GitHub.
+
+## Elective comparisons
+
+Elective requirements are stored as `kind: "elective"` entries in a plan’s `semesters`. Their credits count toward that degree’s total. Use a plan’s optional `elective_pools` array for explicitly named choices, with `label`, `source_url`, and `course_ids`. Include each option’s catalog entry with its upload folder. Exclude courses required by that same plan from its elective pools.
+
+Compare Majors calculates Common Electives and the two lists recorded for just one plan by exact course ID. Open slots and published eligibility rules appear under **Elective requirements and sources**. Link range-based policies through `elective_policy_sources` entries with `label` and `url`.
 
 ## Course statistics
 

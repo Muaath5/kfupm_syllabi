@@ -25,5 +25,68 @@
       "coe_summer_2026"
     ],
     "source_url": "https://coe.kfupm.edu.sa/docs/default-source/default-document-library/degree-plan-summer-training-option-latest.pdf"
+  },
+  {
+    "id": "aics",
+    "title": "Artificial Intelligence and Cybersecurity",
+    "department": "AISC",
+    "plan_ids": [
+      "aics_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=1160"
+  },
+  {
+    "id": "sde",
+    "title": "Semiconductor Design and Engineering",
+    "department": "SDE",
+    "plan_ids": [
+      "sde_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=1159"
+  },
+  {
+    "id": "dse",
+    "title": "Data Science and Engineering",
+    "department": "MATH",
+    "plan_ids": [
+      "dse_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=1157"
+  },
+  {
+    "id": "ee",
+    "title": "Electrical Engineering",
+    "department": "EE",
+    "plan_ids": [
+      "ee_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=105"
+  },
+  {
+    "id": "me",
+    "title": "Mechanical Engineering",
+    "department": "ME",
+    "plan_ids": [
+      "me_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=116"
+  },
+  {
+    "id": "bioe",
+    "title": "Bioengineering",
+    "department": "BIOE",
+    "plan_ids": [
+      "bioe_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=95"
+  },
+  {
+    "id": "che",
+    "title": "Chemical Engineering",
+    "department": "CHE",
+    "plan_ids": [
+      "che_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=96"
   }
 ]

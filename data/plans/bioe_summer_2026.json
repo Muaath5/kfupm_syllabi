@@ -1,0 +1,356 @@
+{
+  "id": "bioe_summer_2026",
+  "major_id": "bioe",
+  "title": "Bioengineering",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=95",
+  "checked_on": "2026-12-12",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bioe201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe202",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ee236",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee237",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bioe211",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "chem201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "chem202",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bioe303",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe311",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe312",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe316",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe337",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "stat201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bioe320",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe321",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe355",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe370",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe460",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bioe399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bioe411",
+          "credits": 0
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe455",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "BIOE Elective I",
+          "credits": 3,
+          "group": "bioe"
+        },
+        {
+          "kind": "elective",
+          "label": "Engineering Elective",
+          "credits": 3,
+          "group": "engineering_elective"
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias"
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bioe412",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe440",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bioe480",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "BIOE Elective II",
+          "credits": 3,
+          "group": "bioe"
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective",
+          "credits": 3,
+          "group": "technical_elective"
+        }
+      ]
+    }
+  ],
+  "credits": 129,
+  "elective_pools": [
+    {
+      "label": "Bioengineering electives",
+      "source_url": "https://bioe.kfupm.edu.sa/academic-programs/undergraduate-programs/electives-list",
+      "course_ids": [
+        "bioe434",
+        "bioe445",
+        "bioe483",
+        "bioe484",
+        "bioe485",
+        "bioe486",
+        "bioe487",
+        "bioe488",
+        "bioe490"
+      ]
+    },
+    {
+      "label": "Named technical electives",
+      "source_url": "https://bioe.kfupm.edu.sa/academic-programs/undergraduate-programs/electives-list",
+      "course_ids": [
+        "chem363",
+        "cie301",
+        "cie312",
+        "coe202",
+        "coe302",
+        "coe305",
+        "coe360",
+        "coe384",
+        "geol303",
+        "ics253",
+        "math302",
+        "math336",
+        "math371",
+        "me216",
+        "phys203",
+        "phys213",
+        "phys353",
+        "phys365",
+        "stat361"
+      ]
+    }
+  ]
+}

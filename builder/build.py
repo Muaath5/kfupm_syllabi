@@ -112,6 +112,20 @@ def exam_title(term, assessment):
     return f'{name} ({term})'
 
 
+def special_course(title):
+    if re.search(r'\bsummer training\b', title, re.IGNORECASE):
+        return 'Summer Training'
+    match = re.search(r'\bsenior (?:design )?project(?:\s+(ii|i|2|1))?\b', title, re.IGNORECASE)
+    if not match:
+        return None
+    phase = (match[1] or '').lower()
+    if phase in ('ii', '2'):
+        return 'Senior Project II'
+    if phase in ('i', '1'):
+        return 'Senior Project I'
+    return 'Senior Project'
+
+
 def validate_questions(questions, fmt, label, folder):
     require(isinstance(questions, list) and questions, f'{label}: expected a nonempty question array')
     allowed = {'question_text', 'options', 'correct_index', 'section', 'hints', 'explanation'} if fmt == 'mcq' else {'question_text', 'solution'}
@@ -301,9 +315,9 @@ def load(root=ROOT):
         code = department + number
         cid = code.lower()
         require(department in departments and COURSE.fullmatch(cid) and cid not in courses, f'{code}: invalid or duplicate course')
-        require(numeric(original.get('credits')) and original['credits'] >= 0, f'{code}: invalid credits')
+        require(original.get('credits') is None or numeric(original['credits']) and original['credits'] >= 0, f'{code}: invalid credits')
         require(isinstance(original.get('title'), str) and original['title'].strip() and web_url(original.get('source_url')), f'{code}: missing title or official source URL')
-        require(isinstance(original.get('description'), str) and original['description'].strip(), f'{code}: missing description')
+        require(isinstance(original.get('description', ''), str), f'{code}: invalid description')
         for field in ('has_lab','has_recitation','core'):
             require(field not in original or type(original[field]) is bool, f'{code}: {field} must be a boolean')
         for field in ('prerequisites','corequisites'):
@@ -328,6 +342,7 @@ def load(root=ROOT):
         require(web_url(plan['source_url']), f'{path}: invalid source URL')
         count = 0
         named = {}
+        slots = []
         for semester in plan['semesters']:
             for item in semester['items']:
                 hours = item['credits']
@@ -338,12 +353,26 @@ def load(root=ROOT):
                     require(cid in courses and cid not in named, f'{path}: unknown or duplicate course {cid}')
                     course = courses[cid]
                     named[cid] = {key: course[key] for key in ('id','code','title')}
-                    named[cid].update(credits=hours, core=course.get('core', False), number=int(course['number']), semester=semester['label'])
+                    named[cid].update(credits=hours, core=course.get('core', False), semester=semester['label'], special=special_course(course['title']))
                 else:
                     require(item['kind'] == 'elective' and item.get('label') and not item.get('course_id'), f'{path}: invalid elective slot')
+                    slots.append(item)
         require(numeric(plan['credits']) and math.isclose(count, plan['credits']), f'{path}: credits add up to {count}, expected {plan["credits"]}')
         plans[plan_id] = {key: plan[key] for key in ('id','major_id','title','option','revision_label','credits','source_url')}
         plans[plan_id]['courses'] = sorted(named.values(), key=lambda course:course['code'])
+        plans[plan_id]['elective_slots'] = slots
+        pools = []
+        seen_labels = set()
+        for pool in plan.get('elective_pools', []):
+            label, ids = pool.get('label'), pool.get('course_ids')
+            require(isinstance(label, str) and label.strip() and label not in seen_labels and web_url(pool.get('source_url')), f'{path}: invalid or duplicate elective pool')
+            require(isinstance(ids, list) and ids and all(isinstance(cid,str) and cid in courses and cid not in named and not special_course(courses[cid]['title']) for cid in ids) and len(set(ids)) == len(ids), f'{path}: invalid elective course list in {label}')
+            seen_labels.add(label)
+            pools.append({'label':label,'source_url':pool['source_url'],'courses':[{key:courses[cid][key] for key in ('id','code','title')} for cid in ids]})
+        plans[plan_id]['elective_pools'] = pools
+        policies = plan.get('elective_policy_sources', [])
+        require(isinstance(policies, list) and all(isinstance(item,dict) and isinstance(item.get('label'),str) and item['label'].strip() and web_url(item.get('url')) for item in policies), f'{path}: invalid elective policy sources')
+        plans[plan_id]['elective_policy_sources'] = policies
     ordered_plans = []
     for major in majors:
         require(IDENTIFIER.fullmatch(major['id']) and major['department'] in departments and major['plan_ids'], f'Invalid major {major["id"]}')
@@ -460,7 +489,9 @@ def cutoffs_panel(course, base):
 def course_page(course, courses):
     cid = course['id']
     base = '../../'
-    facts = [f'{course["credits"]} credit hours']
+    facts = []
+    if course.get('credits') is not None:
+        facts.append(f'{course["credits"]} credit hours')
     if course.get('has_lab'):
         facts.append('Lab')
     if course.get('has_recitation'):
@@ -544,6 +575,10 @@ def statistics_page(course, plans):
     else:
         parts.append('<p class="meta">This course does not appear as a named requirement in the plans covered by this archive.</p>')
     parts.append('</section>')
+    elective_sources = [(plan, pool) for plan in plans for pool in plan['elective_pools'] if any(item['id'] == cid for item in pool['courses'])]
+    if elective_sources:
+        links = ''.join(f'<li><a href="{escape(pool["source_url"])}">{escape(plan["title"])} · {escape(pool["label"])}</a></li>' for plan,pool in elective_sources)
+        parts.append(f'<section class="course-section"><h2>Listed as an elective</h2><ul>{links}</ul></section>')
     if course.get('sections'):
         rows = []
         for record in sorted(course['sections'], key=lambda row: (-row['term'], row.get('type','Lecture'), row['section'])):
@@ -558,9 +593,14 @@ def catalog_page(courses, departments, majors, plans):
     for plan in plans:
         for course in plan['courses']:
             memberships[course['id']].add(plan['major_id'])
+        for pool in plan['elective_pools']:
+            for course in pool['courses']:
+                memberships[course['id']].add(plan['major_id'])
     cards = []
     index = {}
     for course in sorted(courses.values(), key=lambda c:(int(c['number']), c['department'])):
+        if special_course(course['title']):
+            continue
         cid = course['id']
         groups = []
         titles = []
@@ -585,16 +625,16 @@ def catalog_page(courses, departments, majors, plans):
         other = sum(len(items) for field,items in course['resources'].items() if field!='archive_notes')
         if other:
             summary.append(f'{other} other resources')
-        facts = f'{course["credits"]} credits' + (' · Lab' if course.get('has_lab') else '') + (' · Recitation' if course.get('has_recitation') else '')
+        facts = ' · '.join(filter(None, [f'{course["credits"]} credits' if course.get('credits') is not None else '', 'Lab' if course.get('has_lab') else '', 'Recitation' if course.get('has_recitation') else '']))
         desc = f'<p class="course-description">{escape(course["description"])}</p>' if course.get('description') else ''
         counts = f'<p class="resource-count">{" · ".join(summary)}</p>' if summary else ''
         links = syllabus_buttons(cid,course['syllabi'],'',latest=True,placeholder=True)
         cards.append(f'<article class="course-card" data-course="{cid}"><div class="card-heading"><a class="course-code" href="courses/{cid}/">{course["code"]}</a><span class="meta">{facts}</span></div><h2><a href="courses/{cid}/">{escape(course["title"])}</a></h2>{desc}{counts}<div class="card-actions">{links}<a class="text-link" href="courses/{cid}/">Open course</a></div></article>')
-    major_options = ''.join(f'<option value="{m["id"]}">{escape(m["title"])}</option>' for m in majors)
+    major_options = ''.join(f'<option value="{m["id"]}">{escape(m["title"])} ({m["id"].upper()})</option>' for m in majors)
     department_options = ''.join(f'<option value="{code}">{escape(title)} ({code})</option>' for code,title in departments.items())
     content = f'''<section class="page-intro"><h1>Courses</h1><p>Syllabi, past exams, and course materials.</p></section>
 <form class="filters" id="catalog-filters" role="search" hidden><label class="search-field"><span>Find a course or resource</span><input id="search" type="search" placeholder="ICS108, programming, midterm…"></label><label><span>Major</span><select id="major-filter"><option value="all">All majors</option>{major_options}</select></label><label><span>Department</span><select id="department-filter"><option value="all">All departments</option>{department_options}</select></label><label><span>Resources</span><select id="availability-filter"><option value="all">All courses</option><option value="syllabi">Syllabi</option><option value="exams">Exams &amp; quizzes</option><option value="practice">Interactive exams</option><option value="coursework">Coursework</option><option value="materials">Materials</option></select></label></form>
-<div class="results-bar"><p id="result-count" role="status">{len(courses)} courses</p><button id="reset-filters" class="text-button" type="button" hidden>Reset filters</button></div><section id="resource-results" class="course-section" hidden></section><div id="course-grid" class="course-grid">{"".join(cards)}</div><p id="empty-state" class="empty-state" hidden>No courses match these filters.</p>'''
+<div class="results-bar"><p id="result-count" role="status">{len(cards)} courses</p><button id="reset-filters" class="text-button" type="button" hidden>Reset filters</button></div><section id="resource-results" class="course-section" hidden></section><div id="course-grid" class="course-grid">{"".join(cards)}</div><p id="empty-state" class="empty-state" hidden>No courses match these filters.</p>'''
     return content, index
 
 

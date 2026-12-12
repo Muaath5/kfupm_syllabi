@@ -132,7 +132,7 @@
     const block = document.getElementById('comparison');
     const params = new URLSearchParams(location.search);
     const find = id => plans.find(plan=>plan.id===id);
-    const selectOptions = selected => plans.map(plan=>`<option value="${escape(plan.id)}" ${plan.id===selected?'selected':''}>${escape(`${plan.title} · ${plan.option} · ${plan.revision_label}`)}</option>`).join('');
+    const selectOptions = selected => plans.map(plan=>`<option value="${escape(plan.id)}" ${plan.id===selected?'selected':''}>${escape(`${plan.title} (${plan.major_id.toUpperCase()}) · ${plan.option} · ${plan.revision_label}`)}</option>`).join('');
     const leftId = (find(params.get('left'))||find(prefs.leftPlan)||plans[0]).id;
     const rightId = (find(params.get('right'))||find(prefs.rightPlan)||plans[1]||plans[0]).id;
     block.innerHTML = `<div class="comparison-selects"><label><span>First major</span><select id="plan-left">${selectOptions(leftId)}</select></label><label><span>Second major</span><select id="plan-right">${selectOptions(rightId)}</select></label></div><div id="comparison-result" aria-live="polite"></div>`;
@@ -141,8 +141,8 @@
     const output = document.getElementById('comparison-result');
     const total = (courses, field='credits') => courses.reduce((sum,course)=>sum+course[field],0);
     const unit = hours => `${Number(hours.toFixed(6))} credit hours`;
-    const special = new Map([[399,'Summer Training'],[413,'Senior Project I'],[414,'Senior Project II']]);
-    const ordinary = course => !special.has(course.number);
+    const special = ['Summer Training','Senior Project','Senior Project I','Senior Project II'];
+    const ordinary = course => !course.special;
     function creditRange(courses) {
       const first = total(courses), second = total(courses,'rightCredits');
       return first===second ? unit(first) : `${first} / ${second} credit hours`;
@@ -155,12 +155,38 @@
       return `<div class="comparison-column"><h2>${escape(title)} <span class="meta">(${unit(total(courses))})</span></h2>${group('Core Courses',core)}${group('Other Courses',other)}</div>`;
     }
     function specialCourses(first,second) {
-      function cell(plan,number) {
-        const matching = plan.courses.filter(course=>course.number===number);
+      function cell(plan,label) {
+        const matching = plan.courses.filter(course=>course.special===label);
         return matching.map(course=>`<div><a class="mini-code" href="${escape(url(`courses/${course.id}/`))}">${course.code}</a> <small>${course.credits} cr.</small></div>`).join('') || '<span aria-label="No course listed">—</span>';
       }
-      const rows = [...special].map(([number,label])=>`<tr><th scope="row">${label}</th><td>${cell(first,number)}</td><td>${cell(second,number)}</td></tr>`).join('');
+      const labels = new Set([...first.courses,...second.courses].map(course=>course.special));
+      const rows = special.filter(label=>labels.has(label)).map(label=>`<tr><th scope="row">${label}</th><td>${cell(first,label)}</td><td>${cell(second,label)}</td></tr>`).join('');
+      if (!rows) return '';
       return `<section class="comparison-column special-courses"><h2>Special Courses</h2><div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Requirement</th><th scope="col">${escape(first.title)}</th><th scope="col">${escape(second.title)}</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
+    }
+    function compareElectives(first,second) {
+      function namedOptions(plan) {
+        return new Map(plan.elective_pools.flatMap(pool=>pool.courses.map(course=>[course.id,course])));
+      }
+      function electiveList(title,courses) {
+        const sorted=courses.slice().sort((a,b)=>a.code.localeCompare(b.code));
+        const links=sorted.map(course=>`<li><a href="${escape(url(`courses/${course.id}/`))}"><span class="mini-code">${course.code}</span><span>${escape(course.title)}</span></a></li>`).join('');
+        return `<details class="elective-list"><summary>${escape(title)} (${courses.length})</summary>${links?`<ul class="compare-list">${links}</ul>`:'<p class="meta">No named options in the available lists.</p>'}</details>`;
+      }
+      function requirements(plan) {
+        const slots=plan.elective_slots.map(slot=>`<li>${escape(slot.label)} <small>· ${slot.credits} cr.</small></li>`).join('');
+        const links=[...plan.elective_pools.map(pool=>({url:pool.source_url,label:pool.label})),...plan.elective_policy_sources];
+        const sources=links.map(link=>`<li><a href="${escape(link.url)}">${escape(link.label)}</a></li>`).join('');
+        return `<div><h3>${escape(plan.title)} (${unit(total(plan.elective_slots))})</h3><ul>${slots}</ul>${sources?`<ul>${sources}</ul>`:''}</div>`;
+      }
+      const a=namedOptions(first), b=namedOptions(second);
+      const listed=[...a.values()], other=[...b.values()];
+      return `<section class="comparison-column electives"><h2>Electives</h2>
+        <p class="meta">These lists compare published course codes. Some plans specify open slots or rules without naming every eligible course.</p>
+        ${electiveList('Common Electives',listed.filter(course=>b.has(course.id)))}
+        ${electiveList('Electives listed only for '+first.title,listed.filter(course=>!b.has(course.id)))}
+        ${electiveList('Electives listed only for '+second.title,other.filter(course=>!a.has(course.id)))}
+        <details class="elective-list"><summary>Elective requirements and sources</summary><div class="unique-grid elective-requirements">${requirements(first)}${requirements(second)}</div></details></section>`;
     }
     function render() {
       prefs.leftPlan=left.value; prefs.rightPlan=right.value; save();
@@ -180,6 +206,7 @@
       output.innerHTML=`<div class="compare-summary"><p><strong>${escape(sharedHours)}</strong></p></div>
         <div class="unique-grid common-grid"><div class="comparison-column common-core">${group(`Common Core Courses <span class="meta">(${creditRange(core)})</span>`,core)}</div><div class="comparison-column other-common">${group(`Other Common Courses <span class="meta">(${creditRange(other)})</span>`,other)}</div></div>
         ${specialCourses(a,b)}<div class="unique-grid">${unique('Only '+a.title,uniqueLeft)}${unique('Only '+b.title,uniqueRight)}</div>
+        ${compareElectives(a,b)}
         <div class="source-links"><a href="${escape(a.source_url)}">${escape(a.title)} official plan</a><a href="${escape(b.source_url)}">${escape(b.title)} official plan</a></div>`;
     }
     left.onchange=render; right.onchange=render; render();

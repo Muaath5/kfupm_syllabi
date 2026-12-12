@@ -1,0 +1,286 @@
+{
+  "id": "aics_summer_2026",
+  "major_id": "aics",
+  "title": "Artificial Intelligence and Cybersecurity",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=1160",
+  "checked_on": "2026-12-12",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics108",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "ics253",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics202",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "swe206",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "stat201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "data211",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe233",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics343",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ics344",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics381",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics440",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics471",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics485",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ics321",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics353",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics442",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias"
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "data391",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "aisc399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "aisc411",
+          "credits": 0
+        },
+        {
+          "kind": "course",
+          "course_id": "ics433",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs"
+        },
+        {
+          "kind": "course",
+          "course_id": "coe426",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics483",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics467",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "aisc412",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "swe445",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics472",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective",
+          "credits": 3,
+          "group": "technical_elective"
+        },
+        {
+          "kind": "course",
+          "course_id": "ics476",
+          "credits": 3
+        }
+      ]
+    }
+  ],
+  "credits": 127
+}

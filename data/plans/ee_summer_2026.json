@@ -1,0 +1,438 @@
+{
+  "id": "ee_summer_2026",
+  "major_id": "ee",
+  "title": "Electrical Engineering",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=105",
+  "checked_on": "2026-12-12",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe202",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee271",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee203",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee207",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee272",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ee303",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee315",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee360",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee307",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys305",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Lab Elective I",
+          "credits": 1,
+          "group": "ee"
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee310",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ee340",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee370",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee380",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Lab Elective II",
+          "credits": 1,
+          "group": "ee"
+        },
+        {
+          "kind": "elective",
+          "label": "Lab Elective III",
+          "credits": 1,
+          "group": "ee"
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ee399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ee411",
+          "credits": 0
+        },
+        {
+          "kind": "elective",
+          "label": "EE Elective II",
+          "credits": 3,
+          "group": "ee"
+        },
+        {
+          "kind": "elective",
+          "label": "EE Elective I",
+          "credits": 3,
+          "group": "ee"
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs"
+        },
+        {
+          "kind": "course",
+          "course_id": "ee390",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Science Elective",
+          "credits": 3,
+          "group": "science_elective"
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ee412",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "EE Elective III",
+          "credits": 3,
+          "group": "ee"
+        },
+        {
+          "kind": "elective",
+          "label": "EE Elective IV",
+          "credits": 3,
+          "group": "ee"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias"
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective",
+          "credits": 3,
+          "group": "technical_elective"
+        },
+        {
+          "kind": "elective",
+          "label": "Lab Elective IV",
+          "credits": 1,
+          "group": "ee"
+        }
+      ]
+    }
+  ],
+  "credits": 129,
+  "elective_pools": [
+    {
+      "label": "EE major electives",
+      "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-(summer-training-option)(new)",
+      "course_ids": [
+        "ee400",
+        "ee402",
+        "ee405",
+        "ee406",
+        "ee407",
+        "ee408",
+        "ee409",
+        "ee410",
+        "ee413",
+        "ee416",
+        "ee417",
+        "ee418",
+        "ee419",
+        "ee420",
+        "ee421",
+        "ee422",
+        "ee425",
+        "ee426",
+        "ee427",
+        "ee430",
+        "ee432",
+        "ee433",
+        "ee434",
+        "ee436",
+        "ee437",
+        "ee439",
+        "ee441",
+        "ee445",
+        "ee456",
+        "ee458",
+        "ee459",
+        "ee460",
+        "ee461",
+        "ee462",
+        "ee463",
+        "ee464",
+        "ee465",
+        "ee466",
+        "ee467",
+        "ee468",
+        "ee469",
+        "ee470",
+        "ee490",
+        "ee491",
+        "ee492",
+        "ee497"
+      ]
+    },
+    {
+      "label": "EE 300-level lab electives",
+      "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-(summer-training-option)(new)",
+      "course_ids": [
+        "ee304",
+        "ee341",
+        "ee361",
+        "ee371",
+        "ee381",
+        "ee391"
+      ]
+    },
+    {
+      "label": "EE 400-level lab electives",
+      "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-(summer-training-option)(new)",
+      "course_ids": [
+        "ee471",
+        "ee472",
+        "ee473",
+        "ee474",
+        "ee475",
+        "ee476",
+        "ee477",
+        "ee478",
+        "ee479",
+        "ee480",
+        "ee481",
+        "ee482",
+        "ee483",
+        "ee484",
+        "ee485"
+      ]
+    },
+    {
+      "label": "Named math and science electives",
+      "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-(summer-training-option)(new)",
+      "course_ids": [
+        "as201",
+        "bioe201",
+        "geol201",
+        "geol202",
+        "geop202",
+        "math210",
+        "phys203",
+        "phys204",
+        "phys213",
+        "phys215"
+      ]
+    },
+    {
+      "label": "Named general elective options",
+      "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-(summer-training-option)(new)",
+      "course_ids": [
+        "ae222",
+        "ce201",
+        "fin200",
+        "ics253",
+        "me201",
+        "me203",
+        "mkt250",
+        "mse201",
+        "pete204"
+      ]
+    }
+  ]
+}
