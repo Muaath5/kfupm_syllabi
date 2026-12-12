@@ -39,3 +39,7 @@ The imported plans use KFUPM Bulletin semester tables checked 12 December 2026. 
 Named choices are sourced in each plan’s `elective_pools`. The EE department’s new summer-training plan provides major, lab, science, and additional general options. CS and SWE use their November 2026 student guides. COE, DSE, and Bioengineering use their department elective lists. CHE has a published range-based policy. The AICS, SDE, and ME bulletin schedules specify elective slots without naming a complete set of options.
 
 Course codes are preserved as published, including AISC codes for Artificial Intelligence and Cybersecurity. DATA211 and ISE291, and BUS300 and CGS392, retain their separate bulletin codes.
+
+Aerospace Engineering uses the KFUPM Bulletin’s [Summer Training plan](https://bulletin.kfupm.edu.sa/program?program_id=86) and [Internship plan](https://bulletin.kfupm.edu.sa/program?program_id=87). The semester tables total 129 and 128 credit hours respectively. The schedules identify elective requirements by category. Individual electives are compared only where a published source names the course codes.
+
+ICS480 uses the title, credits, and prerequisites in the [ICS undergraduate course listing](https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS). The 24 courses with current archived files were audited for descriptions.

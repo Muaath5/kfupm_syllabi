@@ -88,5 +88,15 @@
       "che_summer_2026"
     ],
     "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=96"
+  },
+  {
+    "id": "ae",
+    "title": "Aerospace Engineering",
+    "department": "AE",
+    "plan_ids": [
+      "ae_summer_2026",
+      "ae_internship_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=86"
   }
 ]

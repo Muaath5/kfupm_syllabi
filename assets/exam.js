@@ -22,7 +22,7 @@
   const examByKey = new Map(course.exams.map(exam=>[examKey(exam), exam]));
   function courseFile(path) { return new URL(path.split('/').map(encodeURIComponent).join('/'), courseRoot).href; }
   function title(label, detail='') {
-    return `<section class="page-intro exam-intro"><a class="back-link" href="${courseRoot.href}#exams">${course.code} · Exams &amp; Quizzes</a><h1>${escape(label)}</h1>${detail?`<p class="meta">${escape(detail)}</p>`:''}</section>`;
+    return `<section class="page-intro exam-intro"><a class="back-link" href="${courseRoot.href}#exams">${course.code} · Past exams</a><h1>${escape(label)}</h1>${detail?`<p class="meta">${escape(detail)}</p>`:''}</section>`;
   }
   function shuffle(source) {
     const items = source.slice();

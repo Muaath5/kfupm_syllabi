@@ -11,6 +11,22 @@
     return String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
   }
   function url(path) { return new URL(path,base).href; }
+  const bookmarkIcon = '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-6-4-6 4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
+  function bookmarkButton(title, pressed, activate) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'icon-button resource-save';
+    button.innerHTML = bookmarkIcon;
+    function label() {
+      const name = `${pressed() ? 'Remove from Saved' : 'Save'} · ${title}`;
+      button.setAttribute('aria-label',name);
+      button.setAttribute('aria-pressed',String(pressed()));
+      button.title = name;
+    }
+    button.onclick = () => { activate(); label(); };
+    label();
+    return button;
+  }
   function setTheme(theme) {
     document.documentElement.dataset.theme = theme;
     const button = document.getElementById('theme-toggle');
@@ -61,13 +77,10 @@
       }
       document.getElementById('result-count').textContent = `${shown} ${shown===1?'course':'courses'}`;
       document.getElementById('empty-state').hidden = shown > 0;
-      const saved = Object.entries(prefs.bookmarks || {}).filter(([path])=>path.startsWith('courses/'));
       if (matched.length) {
         resources.innerHTML = `<h2>Matching resources</h2><ul>${matched.slice(0,20).map(item=>`<li><a href="${escape(url(`courses/${item.id}/#${item.anchor}`))}">${escape(item.title)}</a> · ${item.course}</li>`).join('')}</ul>`;
-      } else if (!words.length && saved.length) {
-        resources.innerHTML = `<details><summary>Saved resources (${saved.length})</summary><ul>${saved.map(([path,title])=>`<li><a href="${escape(url(path))}">${escape(title)}</a></li>`).join('')}</ul></details>`;
       }
-      resources.hidden = !matched.length && (words.length > 0 || !saved.length);
+      resources.hidden = !matched.length;
     }
     form.onsubmit = event=>event.preventDefault();
     for (const field of fields) field.addEventListener(field.tagName==='INPUT'?'input':'change',filter);
@@ -75,6 +88,32 @@
     form.hidden = false;
     reset.hidden = false;
     filter();
+  }
+
+  function saved() {
+    const host = document.getElementById('saved-resources');
+    const bookmarks = prefs.bookmarks ||= {};
+    function render() {
+      host.replaceChildren();
+      const entries = Object.entries(bookmarks).filter(([path,title])=>/^courses\/[a-z]+\d{3}\/#[-\w]+$/.test(path)&&typeof title==='string');
+      if (!entries.length) {
+        host.innerHTML = `<p class="notice">Use the bookmark icon on any course resource to save it here.</p><a class="button quiet" href="${escape(url('./'))}">Browse courses</a>`;
+        return;
+      }
+      const section = document.createElement('section');
+      section.className = 'course-section';
+      section.setAttribute('aria-label','Saved course resources');
+      for (const [path,title] of entries.reverse()) {
+        const code = path.split('/')[1].toUpperCase();
+        const row = document.createElement('article');
+        row.className = 'file-row';
+        row.innerHTML = `<div><span class="mini-code">${code}</span><h3><a href="${escape(url(path))}">${escape(title)}</a></h3></div>`;
+        row.append(bookmarkButton(`${code} ${title}`,()=>Boolean(bookmarks[path]),()=>{delete bookmarks[path];save();render();}));
+        section.append(row);
+      }
+      host.append(section);
+    }
+    render();
   }
 
   function course() {
@@ -86,44 +125,51 @@
       update();
     }
     for (const section of document.querySelectorAll('.resource-section')) {
-      const label = section.querySelector('.term-filter');
-      if (!label) continue;
-      label.hidden=false;
-      const picker = label.querySelector('select');
-      const filters = prefs.termFilters ||= {};
+      const labels = [...section.querySelectorAll('.section-filters label')];
+      if (!labels.length) continue;
+      section.querySelector('.section-filters').hidden=false;
+      for (const label of labels) label.hidden=false;
+      const termPicker = section.querySelector('.term-filter select');
+      const assessmentPicker = section.querySelector('.assessment-filter select');
       const id = `${location.pathname}#${section.id}`;
-      if ([...picker.options].some(option=>option.value===filters[id])) picker.value=filters[id];
+      function remember(picker,key) {
+        if (!picker) return;
+        const filters = prefs[key] ||= {};
+        if ([...picker.options].some(option=>option.value===filters[id])) picker.value=filters[id];
+        picker.onchange = () => { filters[id]=picker.value; save(); update(); };
+      }
       function update() {
         const rows = [...section.querySelectorAll('.filter-row')];
         for (const row of rows) {
           const terms = row.dataset.terms;
-          row.hidden = picker.value!=='all' && terms && !terms.split(' ').includes(picker.value);
+          const termMismatch = termPicker && termPicker.value!=='all' && terms && !terms.split(' ').includes(termPicker.value);
+          const typeMismatch = assessmentPicker && assessmentPicker.value!=='all' && row.dataset.assessment!==assessmentPicker.value;
+          row.hidden = Boolean(termMismatch||typeMismatch);
         }
         for (const group of section.querySelectorAll('.resource-group')) group.hidden=!group.querySelector('.filter-row:not([hidden])');
         section.querySelector('.term-empty').hidden=rows.some(row=>!row.hidden);
       }
-      picker.onchange = () => { filters[id]=picker.value; save(); update(); };
       function revealLinkedRow() {
         const row = document.getElementById(location.hash.slice(1));
-        if (row?.hidden && section.contains(row)) { picker.value='all'; update(); row.scrollIntoView({block:'start'}); }
+        if (row?.hidden && section.contains(row)) {
+          if (termPicker) termPicker.value='all';
+          if (assessmentPicker) assessmentPicker.value='all';
+          update(); row.scrollIntoView({block:'start'});
+        }
       }
+      remember(termPicker,'termFilters');
+      remember(assessmentPicker,'assessmentFilters');
       update(); revealLinkedRow(); window.addEventListener('hashchange',revealLinkedRow);
     }
-    for (const row of document.querySelectorAll('.filter-row[id]')) {
+    for (const row of document.querySelectorAll('.file-row[id]')) {
       const tools = row.querySelector('.file-actions');
-      const title = row.querySelector('h3').textContent;
+      const title = row.dataset.bookmarkTitle || row.querySelector('h3').textContent;
       const path = location.pathname.slice(base.pathname.length).replace(/index\.html$/,'')+'#'+row.id;
       const bookmarks = prefs.bookmarks ||= {};
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'text-button resource-save';
-      function label() {
-        button.textContent = bookmarks[path] ? 'Saved' : 'Save';
-        button.setAttribute('aria-pressed',String(Boolean(bookmarks[path])));
-        button.setAttribute('aria-label',`${bookmarks[path]?'Unsave':'Save'} ${title}`);
-      }
-      button.onclick = () => { if (bookmarks[path]) delete bookmarks[path]; else bookmarks[path]=title; save(); label(); };
-      label(); tools.append(button);
+      tools.append(bookmarkButton(title,()=>Boolean(bookmarks[path]),()=>{
+        if (bookmarks[path]) delete bookmarks[path]; else bookmarks[path]=title;
+        save();
+      }));
     }
   }
 
@@ -135,13 +181,15 @@
     const selectOptions = selected => plans.map(plan=>`<option value="${escape(plan.id)}" ${plan.id===selected?'selected':''}>${escape(`${plan.title} (${plan.major_id.toUpperCase()}) · ${plan.option} · ${plan.revision_label}`)}</option>`).join('');
     const leftId = (find(params.get('left'))||find(prefs.leftPlan)||plans[0]).id;
     const rightId = (find(params.get('right'))||find(prefs.rightPlan)||plans[1]||plans[0]).id;
-    block.innerHTML = `<div class="comparison-selects"><label><span>First major</span><select id="plan-left">${selectOptions(leftId)}</select></label><label><span>Second major</span><select id="plan-right">${selectOptions(rightId)}</select></label></div><div id="comparison-result" aria-live="polite"></div>`;
+    block.innerHTML = `<div class="comparison-selects"><label><span>First major</span><select id="plan-left">${selectOptions(leftId)}</select></label><label><span>Second major</span><select id="plan-right">${selectOptions(rightId)}</select></label></div><div class="compare-views" role="group" aria-label="Comparison view"><button class="button" type="button" data-view="courses">Required courses</button><button class="button" type="button" data-view="electives">Electives</button></div><div id="comparison-result" aria-live="polite"></div>`;
     const left = document.getElementById('plan-left');
     const right = document.getElementById('plan-right');
     const output = document.getElementById('comparison-result');
     const total = (courses, field='credits') => courses.reduce((sum,course)=>sum+course[field],0);
     const unit = hours => `${Number(hours.toFixed(6))} credit hours`;
-    const special = ['Summer Training','Senior Project','Senior Project I','Senior Project II'];
+    const viewButtons = [...block.querySelectorAll('[data-view]')];
+    let view = params.get('view')==='electives'?'electives':'courses';
+    const special = ['Summer Training','Internship','Senior Project','Senior Project I','Senior Project II'];
     const ordinary = course => !course.special;
     function creditRange(courses) {
       const first = total(courses), second = total(courses,'rightCredits');
@@ -162,8 +210,9 @@
       const labels = new Set([...first.courses,...second.courses].map(course=>course.special));
       const rows = special.filter(label=>labels.has(label)).map(label=>`<tr><th scope="row">${label}</th><td>${cell(first,label)}</td><td>${cell(second,label)}</td></tr>`).join('');
       if (!rows) return '';
-      return `<section class="comparison-column special-courses"><h2>Special Courses</h2><div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Requirement</th><th scope="col">${escape(first.title)}</th><th scope="col">${escape(second.title)}</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
+      return `<section class="comparison-column special-courses"><h2>Special Courses</h2><div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Requirement</th><th scope="col">${escape(planLabel(first,second))}</th><th scope="col">${escape(planLabel(second,first))}</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
     }
+    function planLabel(plan,other) { return plan.title===other.title ? `${plan.title} · ${plan.option}` : plan.title; }
     function compareElectives(first,second) {
       function namedOptions(plan) {
         return new Map(plan.elective_pools.flatMap(pool=>pool.courses.map(course=>[course.id,course])));
@@ -171,28 +220,32 @@
       function electiveList(title,courses) {
         const sorted=courses.slice().sort((a,b)=>a.code.localeCompare(b.code));
         const links=sorted.map(course=>`<li><a href="${escape(url(`courses/${course.id}/`))}"><span class="mini-code">${course.code}</span><span>${escape(course.title)}</span></a></li>`).join('');
-        return `<details class="elective-list"><summary>${escape(title)} (${courses.length})</summary>${links?`<ul class="compare-list">${links}</ul>`:'<p class="meta">No named options in the available lists.</p>'}</details>`;
+        return `<section class="comparison-column elective-list"><h3>${escape(title)} <span class="meta">(${courses.length})</span></h3>${links?`<ul class="compare-list">${links}</ul>`:'<p class="meta">No matching course codes in the published lists.</p>'}</section>`;
       }
-      function requirements(plan) {
+      function requirements(plan,otherPlan) {
         const slots=plan.elective_slots.map(slot=>`<li>${escape(slot.label)} <small>· ${slot.credits} cr.</small></li>`).join('');
         const links=[...plan.elective_pools.map(pool=>({url:pool.source_url,label:pool.label})),...plan.elective_policy_sources];
+        if (!links.length) links.push({url:plan.source_url,label:'Published elective requirements'});
         const sources=links.map(link=>`<li><a href="${escape(link.url)}">${escape(link.label)}</a></li>`).join('');
-        return `<div><h3>${escape(plan.title)} (${unit(total(plan.elective_slots))})</h3><ul>${slots}</ul>${sources?`<ul>${sources}</ul>`:''}</div>`;
+        return `<div><h3>${escape(planLabel(plan,otherPlan))} (${unit(total(plan.elective_slots))})</h3><ul>${slots}</ul>${sources?`<ul>${sources}</ul>`:''}</div>`;
       }
       const a=namedOptions(first), b=namedOptions(second);
       const listed=[...a.values()], other=[...b.values()];
-      return `<section class="comparison-column electives"><h2>Electives</h2>
-        <p class="meta">These lists compare published course codes. Some plans specify open slots or rules without naming every eligible course.</p>
+      return `<section class="electives"><h2>Electives</h2>
+        <p class="meta">Published options are matched by course code. Open slots and eligibility rules are shown below.</p>
         ${electiveList('Common Electives',listed.filter(course=>b.has(course.id)))}
-        ${electiveList('Electives listed only for '+first.title,listed.filter(course=>!b.has(course.id)))}
-        ${electiveList('Electives listed only for '+second.title,other.filter(course=>!a.has(course.id)))}
-        <details class="elective-list"><summary>Elective requirements and sources</summary><div class="unique-grid elective-requirements">${requirements(first)}${requirements(second)}</div></details></section>`;
+        <div class="unique-grid distinct-electives">${electiveList('Distinct Electives · '+planLabel(first,second),listed.filter(course=>!b.has(course.id)))}
+        ${electiveList('Distinct Electives · '+planLabel(second,first),other.filter(course=>!a.has(course.id)))}</div>
+        <section class="comparison-column elective-source-list"><h3>Elective requirements and sources</h3><div class="unique-grid elective-requirements">${requirements(first,second)}${requirements(second,first)}</div></section></section>`;
     }
     function render() {
       prefs.leftPlan=left.value; prefs.rightPlan=right.value; save();
-      history.replaceState(null,'',`?${new URLSearchParams({left:left.value,right:right.value})}`);
+      const selection = new URLSearchParams({left:left.value,right:right.value,view});
+      history.replaceState(null,'',`?${selection}`);
+      for (const button of viewButtons) button.setAttribute('aria-pressed',String(button.dataset.view===view));
       if (left.value===right.value) { output.innerHTML='<p class="notice">Select two different plans to compare.</p>'; return; }
       const a=find(left.value), b=find(right.value);
+      if (view==='electives') { output.innerHTML=compareElectives(a,b); return; }
       const aCourses=a.courses.filter(ordinary), bCourses=b.courses.filter(ordinary);
       const leftCodes=new Set(aCourses.map(course=>course.id));
       const rightCourses=new Map(bCourses.map(course=>[course.id,course]));
@@ -205,11 +258,11 @@
       const sharedHours=leftHours===rightHours ? `${unit(leftHours)} in common` : `${unit(leftHours)} in ${a.title} · ${unit(rightHours)} in ${b.title} for shared courses`;
       output.innerHTML=`<div class="compare-summary"><p><strong>${escape(sharedHours)}</strong></p></div>
         <div class="unique-grid common-grid"><div class="comparison-column common-core">${group(`Common Core Courses <span class="meta">(${creditRange(core)})</span>`,core)}</div><div class="comparison-column other-common">${group(`Other Common Courses <span class="meta">(${creditRange(other)})</span>`,other)}</div></div>
-        ${specialCourses(a,b)}<div class="unique-grid">${unique('Only '+a.title,uniqueLeft)}${unique('Only '+b.title,uniqueRight)}</div>
-        ${compareElectives(a,b)}
+        ${specialCourses(a,b)}<div class="unique-grid">${unique('Only '+planLabel(a,b),uniqueLeft)}${unique('Only '+planLabel(b,a),uniqueRight)}</div>
         <div class="source-links"><a href="${escape(a.source_url)}">${escape(a.title)} official plan</a><a href="${escape(b.source_url)}">${escape(b.title)} official plan</a></div>`;
     }
+    for (const button of viewButtons) button.onclick=()=>{view=button.dataset.view;render();};
     left.onchange=render; right.onchange=render; render();
   }
-  ({catalog,course,compare}[page]||(()=>{}))();
+  ({catalog,course,compare,saved}[page]||(()=>{}))();
 })();

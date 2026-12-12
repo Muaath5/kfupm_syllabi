@@ -39,13 +39,32 @@ class BuildTests(unittest.TestCase):
         self.assertEqual({p['id']:p['credits'] for p in self.plans if p['id'] in {'cs_summer_2026','swe_summer_2026','coe_summer_2026'}}, {'cs_summer_2026':129,'swe_summer_2026':129,'coe_summer_2026':128})
 
     def test_new_programs_and_upload_paths(self):
-        credits={p['major_id']:p['credits'] for p in self.plans}
+        credits={p['major_id']:p['credits'] for p in self.plans if p['major_id']!='ae'}
+        aerospace={p['option']:p['credits'] for p in self.plans if p['major_id']=='ae'}
+        self.assertEqual(aerospace,{'Summer training':129,'Internship':128})
         self.assertEqual(credits,{'cs':129,'swe':129,'coe':128,'aics':127,'sde':129,'dse':129,'ee':129,'me':129,'bioe':129,'che':129})
         for item in self.courses:
             folder=ROOT/'archive'/'courses'/item/'syllabi'
             self.assertTrue(folder.is_dir() and any(folder.iterdir()),str(folder))
         self.assertEqual(build.special_course(self.courses['aisc412']['title']),'Senior Project II')
         self.assertIsNone(build.special_course(self.courses['coe413']['title']))
+
+    def test_quizzes_notes_and_major_types_are_separate(self):
+        course = self.courses['ics108'].copy()
+        course['exams'] = course['exams'] + [
+            {'term':261, 'assessment':kind, 'title':build.exam_title(261,kind), 'files':{}}
+            for kind in ('major1','major2')
+        ]
+        course['resources'] = {**course['resources'],'quizzes':[{'term':261,'title':'Sample quiz','file':'quizzes/sample.pdf','anchor':'sample-quiz'}]}
+        result = build.course_page(course,self.courses)
+        self.assertIn('<option value="major1">Major 1</option>',result)
+        self.assertIn('<option value="major2">Major 2</option>',result)
+        self.assertLess(result.index('id="quizzes"'),result.index('id="sample-quiz"'))
+        self.assertLess(result.index('id="sample-quiz"'),result.index('id="archive-notes"'))
+        self.assertNotIn('MCQ JSON',result)
+        self.assertNotIn('Syllabus reference',result)
+        self.assertEqual(build.special_course(self.courses['ae398']['title']),'Internship')
+        self.assertEqual(self.courses['ics480']['prerequisites'],['coe233','ics344'])
 
     def test_documented_durations_only(self):
         def exam(course,term,assessment):

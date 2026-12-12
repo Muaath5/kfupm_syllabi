@@ -27,10 +27,13 @@ RESOURCE_FIELDS = {
     'books': 'Recommended books', 'archive_notes': 'Archive notes',
 }
 GROUPS = {
-    'exams': ['quizzes', 'lab_quizzes', 'archive_notes'],
+    'exams': [],
+    'quizzes': ['quizzes', 'lab_quizzes'],
     'coursework': ['projects', 'homeworks', 'lab_reports'],
     'materials': ['books', 'slides', 'presentations', 'other_resources'],
+    'archive-notes': ['archive_notes'],
 }
+SECTION_TITLES = {'exams':'Past exams','quizzes':'Quizzes','coursework':'Coursework','materials':'Materials','archive-notes':'Archive notes'}
 
 
 class CatalogError(ValueError):
@@ -107,15 +110,21 @@ def action(url, label, download=False, primary=False):
     return f'<a class="{classes}" href="{escape(url)}"{target}>{escape(label)}</a>'
 
 
+def assessment_title(assessment):
+    return 'Major ' + assessment[5:] if assessment.startswith('major') else assessment.title()
+
+
 def exam_title(term, assessment):
-    name = 'Major ' + assessment[5:] if assessment.startswith('major') else assessment.title()
-    return f'{name} ({term})'
+    return f'{assessment_title(assessment)} ({term})'
 
 
 def special_course(title):
-    if re.search(r'\bsummer training\b', title, re.IGNORECASE):
+    title = re.sub(r'\s+', ' ', title.strip()).casefold()
+    if re.search(r'\binternship\b', title):
+        return 'Internship'
+    if re.search(r'\bsummer[- ]training\b', title):
         return 'Summer Training'
-    match = re.search(r'\bsenior (?:design )?project(?:\s+(ii|i|2|1))?\b', title, re.IGNORECASE)
+    match = re.search(r'\b(?:senior (?:design )?project|capstone (?:design )?project)(?:\s+(ii|i|2|1))?\b', title)
     if not match:
         return None
     phase = (match[1] or '').lower()
@@ -414,8 +423,6 @@ def resource_row(cid, base, key, entry):
     links = []
     if key == 'books':
         metadata += [', '.join(entry.get('authors', [])), entry.get('edition', ''), entry.get('isbn', '')]
-        if 'source_file' in entry:
-            links.append(action(base + course_file_url(cid, entry['source_file']), 'Syllabus reference'))
     if entry.get('instructor'):
         metadata.append(entry['instructor'])
     metadata += [', '.join(map(str, terms))] if terms else []
@@ -446,7 +453,7 @@ def exam_row(course, base, exam):
     for fmt, label in [('paper', 'Original PDF'), ('source', 'Original PDF'), ('solution', 'Solutions PDF')]:
         if fmt in files:
             links.append(action(base + course_file_url(cid, files[fmt]['file']), label, download=True))
-    json_links = [f'<a href="{base + course_file_url(cid, files[fmt]["file"])}" download>{fmt.upper() if fmt=="mcq" else fmt.title()} JSON</a>' for fmt in ('mcq','written','programming') if fmt in files]
+    json_links = [f'<a href="{base + course_file_url(cid, files[fmt]["file"])}" download>{fmt.title()} JSON</a>' for fmt in ('written','programming') if fmt in files]
     details = []
     if 'mcq' in files:
         details.append(str(files['mcq']['count'])+' MCQs')
@@ -454,7 +461,7 @@ def exam_row(course, base, exam):
             json_links.append(f'<a href="{exam_url(key)}&amp;practice=1">Untimed practice</a>')
     if 'duration_minutes' in exam:
         details.append(str(exam['duration_minutes'])+' min on the original paper')
-    return f'<article class="file-row filter-row" id="exam-{key}" data-terms="{exam["term"]}"><div><h3>{escape(exam["title"])}</h3><p class="meta">{" · ".join(details)}</p><div class="json-links">{"".join(json_links)}</div></div><div class="file-actions">{"".join(links)}</div></article>'
+    return f'<article class="file-row filter-row" id="exam-{key}" data-terms="{exam["term"]}" data-assessment="{exam["assessment"]}"><div><h3>{escape(exam["title"])}</h3><p class="meta">{" · ".join(details)}</p><div class="json-links">{"".join(json_links)}</div></div><div class="file-actions">{"".join(links)}</div></article>'
 
 
 def cutoffs_panel(course, base):
@@ -502,12 +509,19 @@ def course_page(course, courses):
         parts.append(action(group['url'], name))
     parts.append('<a class="text-link" href="statistics/">Course statistics</a></div></section>')
     groups = {'Overview':'overview'}
-    titles = {'exams':'Exams & Quizzes','coursework':'Coursework','materials':'Materials'}
     for key,fields in GROUPS.items():
         if (key == 'exams' and course['exams']) or any(field in course['resources'] for field in fields):
-            groups[titles[key]] = key
-    if len(groups)>1:
-        parts.append('<nav class="course-nav" aria-label="Course sections">'+''.join(f'<a href="#{key}">{escape(title)}</a>' for title,key in groups.items())+'</nav>')
+            groups[SECTION_TITLES[key]] = key
+    navigation = {'Overview':'overview'}
+    if course['syllabi']:
+        navigation['Syllabus history'] = 'syllabus-history'
+    navigation.update(groups)
+    if course.get('cutoffs'):
+        navigation['Grade cutoffs'] = 'grade-cutoffs'
+    if len(navigation)>1:
+        parts.append('<nav class="course-nav" aria-label="Course sections">'+''.join(f'<a href="#{key}">{escape(title)}</a>' for title,key in navigation.items())+'</nav>')
+    if course['syllabi']:
+        parts.append('<div class="course-overview-grid">')
     parts.append('<section class="course-section" id="overview"><h2>Overview</h2>')
     if course.get('description'):
         parts.append(f'<p>{escape(course["description"])}</p>')
@@ -523,8 +537,8 @@ def course_page(course, courses):
         parts.append('<section class="course-section" id="syllabus-history"><h2>Syllabus history</h2>')
         for term in terms:
             selection = [row for row in course['syllabi'] if row['term']==term]
-            parts.append(f'<div class="file-row"><h3>{term}</h3><div class="file-actions">{syllabus_buttons(cid,selection,base)}</div></div>')
-        parts.append('</section>')
+            parts.append(f'<div class="file-row" id="syllabus-{term}" data-bookmark-title="Syllabus ({term})"><h3>{term}</h3><div class="file-actions">{syllabus_buttons(cid,selection,base)}</div></div>')
+        parts.append('</section></div>')
     parts.append(cutoffs_panel(course, base))
     for title,key in list(groups.items())[1:]:
         fields = GROUPS[key]
@@ -535,10 +549,15 @@ def course_page(course, courses):
                 if 'term' in row:
                     terms.add(row['term'])
         parts.append(f'<section class="course-section resource-section" id="{key}"><div class="section-title"><h2>{escape(title)}</h2>')
+        parts.append('<div class="section-filters" hidden>')
         if terms:
             options = ''.join(f'<option>{term}</option>' for term in sorted(terms, reverse=True))
             parts.append(f'<label class="term-filter" hidden><span>Term</span><select aria-label="{escape(title)} term"><option value="all">All terms</option>{options}</select></label>')
-        parts.append('</div>')
+        if key=='exams':
+            assessments = sorted({exam['assessment'] for exam in course['exams']}, key=lambda value:(value=='final',value))
+            options = ''.join(f'<option value="{value}">{assessment_title(value)}</option>' for value in assessments)
+            parts.append(f'<label class="assessment-filter" hidden><span>Exam type</span><select aria-label="Exam type"><option value="all">All exam types</option>{options}</select></label>')
+        parts.append('</div></div>')
         if key=='exams' and course['exams']:
             mcq = [exam['files']['mcq'] for exam in course['exams'] if 'mcq' in exam['files']]
             if mcq:
@@ -550,8 +569,9 @@ def course_page(course, courses):
         for field in fields:
             if course['resources'].get(field):
                 rows = ''.join(resource_row(cid,base,field,row) for row in course['resources'][field])
-                parts.append(f'<section class="resource-group"><h3>{RESOURCE_FIELDS[field]}</h3>{rows}</section>')
-        parts.append('<p class="meta term-empty" hidden>No resources for this term.</p></section>')
+                heading = f'<h3>{RESOURCE_FIELDS[field]}</h3>' if RESOURCE_FIELDS[field] != title else ''
+                parts.append(f'<section class="resource-group">{heading}{rows}</section>')
+        parts.append('<p class="meta term-empty" hidden>No resources match these filters.</p></section>')
     return ''.join(parts)
 
 
@@ -610,13 +630,13 @@ def catalog_page(courses, departments, majors, plans):
             groups.append('exams')
         if any('mcq' in exam['files'] for exam in course['exams']):
             groups.append('practice')
-        for key in ('coursework','materials','exams'):
+        for key in GROUPS:
             for field in GROUPS[key]:
                 for resource in course['resources'].get(field, []):
                     titles.append({'title':resource['title'],'anchor':resource['anchor'],'category':field})
                     groups.append(key)
         titles += [{'title':exam['title']+' · exam','anchor':f'exam-{exam["term"]}-{exam["assessment"]}','category':'exams'} for exam in course['exams']]
-        titles += [{'title':('Lab' if item['lab'] else 'Syllabus')+f' ({item["term"]})','anchor':'syllabus-history','category':'syllabi'} for item in course['syllabi']]
+        titles += [{'title':('Lab' if item['lab'] else 'Syllabus')+f' ({item["term"]})','anchor':f'syllabus-{item["term"]}','category':'syllabi'} for item in course['syllabi']]
         titles += [{'title':f'Grade cutoffs ({cutoff["term"]})','anchor':'grade-cutoffs','category':'cutoffs'} for cutoff in course.get('cutoffs', [])]
         index[cid] = {**{key:course[key] for key in ('code','title','department')},'description':course.get('description',''),'groups':sorted(set(groups)),'majors':sorted(memberships[cid]),'resources':titles}
         summary = []
@@ -633,7 +653,7 @@ def catalog_page(courses, departments, majors, plans):
     major_options = ''.join(f'<option value="{m["id"]}">{escape(m["title"])} ({m["id"].upper()})</option>' for m in majors)
     department_options = ''.join(f'<option value="{code}">{escape(title)} ({code})</option>' for code,title in departments.items())
     content = f'''<section class="page-intro"><h1>Courses</h1><p>Syllabi, past exams, and course materials.</p></section>
-<form class="filters" id="catalog-filters" role="search" hidden><label class="search-field"><span>Find a course or resource</span><input id="search" type="search" placeholder="ICS108, programming, midterm…"></label><label><span>Major</span><select id="major-filter"><option value="all">All majors</option>{major_options}</select></label><label><span>Department</span><select id="department-filter"><option value="all">All departments</option>{department_options}</select></label><label><span>Resources</span><select id="availability-filter"><option value="all">All courses</option><option value="syllabi">Syllabi</option><option value="exams">Exams &amp; quizzes</option><option value="practice">Interactive exams</option><option value="coursework">Coursework</option><option value="materials">Materials</option></select></label></form>
+<form class="filters" id="catalog-filters" role="search" hidden><label class="search-field"><span>Find a course or resource</span><input id="search" type="search" placeholder="ICS108, programming, midterm…"></label><label><span>Major</span><select id="major-filter"><option value="all">All majors</option>{major_options}</select></label><label><span>Department</span><select id="department-filter"><option value="all">All departments</option>{department_options}</select></label><label><span>Resources</span><select id="availability-filter"><option value="all">All courses</option><option value="syllabi">Syllabi</option><option value="exams">Past exams</option><option value="quizzes">Quizzes</option><option value="practice">Interactive exams</option><option value="coursework">Coursework</option><option value="materials">Materials</option></select></label></form>
 <div class="results-bar"><p id="result-count" role="status">{len(cards)} courses</p><button id="reset-filters" class="text-button" type="button" hidden>Reset filters</button></div><section id="resource-results" class="course-section" hidden></section><div id="course-grid" class="course-grid">{"".join(cards)}</div><p id="empty-state" class="empty-state" hidden>No courses match these filters.</p>'''
     return content, index
 
@@ -651,7 +671,7 @@ def shell(root, page, title, content, site, base='', data=None, canonical='', de
     scripts = ''
     if page=='exam':
         scripts = f'<script defer src="{base}assets/vendor/marked.umd.js"></script><script src="{base}assets/math-config.js"></script><script id="mathjax-script" defer src="{base}assets/vendor/mathjax-tex-svg.js"></script><script defer src="{base}assets/exam.js"></script>'
-    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics") and name=="catalog" else ""} href="{href}">{label}</a>' for name,href,label in [('catalog',base or './','Courses'),('compare',base+'compare/','Compare Majors')])
+    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics") and name=="catalog" else ""} href="{href}">{label}</a>' for name,href,label in [('catalog',base or './','Courses'),('compare',base+'compare/','Compare Majors'),('saved',base+'saved/','Saved')])
     tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
     template = (root/'layouts/base.html').read_text(encoding='utf-8')
     return re.sub(r'\{\{([A-Z_]+)\}\}', lambda match:tokens[match[1]], template)
@@ -680,6 +700,9 @@ def build(root=ROOT):
     (output/'compare').mkdir()
     compare = '<section class="page-intro"><h1>Compare Majors</h1><p>Compare named courses and credit hours in the published degree plans.</p></section><div id="comparison"></div>'
     (output/'compare/index.html').write_text(shell(root,'compare','Compare Majors',compare,site,'../',{'plans':plans},'compare/'),encoding='utf-8')
+    (output/'saved').mkdir()
+    saved = '<section class="page-intro"><h1>Saved</h1></section><div id="saved-resources"></div>'
+    (output/'saved/index.html').write_text(shell(root,'saved','Saved',saved,site,'../',canonical='saved/',noindex=True),encoding='utf-8')
     for cid, course in courses.items():
         path = output/'courses'/cid
         path.mkdir(exist_ok=True)

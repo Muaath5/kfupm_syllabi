@@ -54,7 +54,7 @@
     "department": "COE",
     "number": "202",
     "title": "Digital Logic Design",
-    "description": "Represent digital information and simplify Boolean logic to design combinational and sequential circuits. Study gates, timing, flip-flops, registers, counters, and introductory Verilog.",
+    "description": "Represents information in binary and uses Boolean algebra to analyze and design digital logic. Covers combinational circuits, timing, flip-flops, registers, and counters.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
     "books": [
       {
@@ -145,7 +145,7 @@
     "department": "COE",
     "number": "301",
     "title": "Computer Organization",
-    "description": "Explore machine instructions and assembly programming, then examine processor datapaths, control, pipelines, performance, and memory hierarchies. Learn how caches and pipeline hazards affect execution.",
+    "description": "Studies how software instructions run on a processor. Covers the MIPS instruction set, assembly programming, datapaths, pipelining, caches, and memory performance.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
     "requirements_note": "Pre-Requisites: COE 202 And (ICS 104 Or ICS 102)",
     "books": [
@@ -362,7 +362,7 @@
     "department": "ICS",
     "number": "108",
     "title": "Object-Oriented Programming",
-    "description": "Develop object-oriented applications using inheritance, polymorphism, interfaces, generics, and collections. Work with files and exceptions, build event-driven graphical interfaces, and practice recursion, searching, and sorting.",
+    "description": "Uses Java to build object-oriented programs with inheritance, interfaces, polymorphism, generics, and collections. Also covers exceptions, file I/O, graphical interfaces, recursion, searching, and sorting.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
     "archive_notes": [
       {
@@ -522,7 +522,7 @@
     "department": "ICS",
     "number": "202",
     "title": "Data Structures and Algorithms",
-    "description": "Explore how common data structures are implemented and used, from linked collections and stacks to trees, graphs, and hash tables. Compare algorithm efficiency and apply recursive and greedy methods to practical problems.",
+    "description": "Analyzes the efficiency of algorithms and implements lists, stacks, queues, trees, graphs, and hash tables. Lab work applies data structures and recursive or greedy techniques to concrete problems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
     "archive_notes": [
       {
@@ -626,7 +626,7 @@
     "department": "ICS",
     "number": "343",
     "title": "Fundamentals of Computer Networks",
-    "description": "Study network layers from application protocols down to physical communication. Explore routing, addressing, reliable transport, congestion control, local networks, and the security mechanisms used to protect communication.",
+    "description": "Explains how Internet applications communicate across network layers. Covers DNS, TCP and UDP, congestion control, IP routing, local networks, and basic network security.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
     "books": [
       {
@@ -675,7 +675,7 @@
     "department": "ICS",
     "number": "353",
     "title": "Design and Analysis of Algorithms",
-    "description": "Analyze iterative and recursive algorithms using strategies such as divide-and-conquer, dynamic programming, and backtracking. Explore computational limits, the P and NP classes, and parallel approaches.",
+    "description": "Analyzes algorithm efficiency and studies design approaches such as divide and conquer, dynamic programming, and backtracking. Introduces complexity classes and parallel algorithms.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
     "requirements_note": "Pre-Requisites: ICS 202 And (ICS 253 Or MATH 210)",
     "books": [
@@ -703,7 +703,7 @@
     "department": "ICS",
     "number": "381",
     "title": "Principles of Artificial Intelligence",
-    "description": "Learn how intelligent agents solve problems using search, planning, knowledge representation, and reasoning under uncertainty. Explore machine learning fundamentals and applications in language, vision, robotics, and expert systems.",
+    "description": "Surveys AI methods for search, constraint satisfaction, logical reasoning, and planning. Introduces learning and inference under uncertainty.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
     "requirements_note": "Pre-Requisites: ICS 253 And (STAT 319* Or STAT 201*) Term 261 syllabus lists STAT201 as co-requisite."
   },
@@ -777,7 +777,7 @@
     "department": "ICS",
     "number": "433",
     "title": "Operating Systems",
-    "description": "Explore how operating systems coordinate processes, schedule work, manage memory, and organize files. Study synchronization, input/output, security, distributed systems, and design choices illustrated by real systems.",
+    "description": "Explores how operating systems manage processes, threads, memory, devices, and files. Covers scheduling, synchronization, and deadlocks, with hands-on Linux work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
     "requirements_note": "Pre-Requisites: COE 233 Or COE 301",
     "books": [
@@ -3074,7 +3074,7 @@
     "department": "CE",
     "number": "201",
     "title": "Statics",
-    "description": "",
+    "description": "Applies equilibrium to forces and moments on particles and rigid bodies. Analyzes supports, reactions, trusses, and other stationary structures.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE201",
     "prerequisites": [
       "phys101"
@@ -5303,7 +5303,7 @@
     "department": "AE",
     "number": "222",
     "title": "Introduction to Aerospace Engineering",
-    "description": "",
+    "description": "Surveys aerospace engineering, including aircraft and spacecraft, flight principles, structures, propulsion, and the design process.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE222",
     "prerequisites": [
       "phys102"
@@ -5325,5 +5325,167 @@
     "title": "Intro to Finance",
     "description": "",
     "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-(summer-training-option)(new)"
+  },
+  {
+    "credits": 3,
+    "department": "AE",
+    "number": "211",
+    "title": "Fundamentals of Thermo-Fluids",
+    "description": "Introduces thermodynamics and fluid mechanics for aerospace systems, with an emphasis on pressure, energy, and fluid flow.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE211"
+  },
+  {
+    "credits": 3,
+    "department": "AE",
+    "number": "228",
+    "title": "Introduction to AE Structures and Materials",
+    "description": "Introduces aerospace materials and how structures carry mechanical loads.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE228"
+  },
+  {
+    "credits": 1,
+    "department": "AE",
+    "number": "223",
+    "title": "Fluid Mechanics Lab",
+    "description": "Uses lab experiments to measure fluid flow and relate the results to introductory fluid mechanics.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE223",
+    "has_lab": true
+  },
+  {
+    "credits": 3,
+    "department": "AE",
+    "number": "314",
+    "title": "Systems and Control",
+    "description": "Models aerospace systems and analyzes dynamic response, stability, and feedback control.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE314"
+  },
+  {
+    "credits": 1,
+    "department": "AE",
+    "number": "315",
+    "title": "Systems and Control Lab",
+    "description": "Applies system modeling and control concepts in laboratory measurements and experiments.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE315",
+    "has_lab": true
+  },
+  {
+    "credits": 3,
+    "department": "AE",
+    "number": "325",
+    "title": "Gas Dynamics I",
+    "description": "Studies compressible flow and gas-dynamic behavior relevant to aerospace systems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE325"
+  },
+  {
+    "credits": 3,
+    "department": "AE",
+    "number": "328",
+    "title": "Flight Structures I",
+    "description": "Analyzes aerospace structural members under representative flight loads.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE328"
+  },
+  {
+    "credits": 3,
+    "department": "AE",
+    "number": "333",
+    "title": "Aerodynamics I",
+    "description": "Introduces the aerodynamic forces on airfoils and wings and methods for analyzing their flow.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE333"
+  },
+  {
+    "credits": 1,
+    "department": "AE",
+    "number": "321",
+    "title": "Structures and Materials Lab",
+    "description": "Uses laboratory tests to examine the behavior of aerospace structures and materials under load.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE321",
+    "has_lab": true
+  },
+  {
+    "credits": 1,
+    "department": "AE",
+    "number": "358",
+    "title": "Computer Aided Engineering Lab",
+    "description": "Applies computer-aided engineering tools to model and analyze aerospace systems and components.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE358",
+    "has_lab": true
+  },
+  {
+    "credits": 1,
+    "department": "AE",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "Connects aerospace coursework to an industry placement during the summer, followed by a report.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE399"
+  },
+  {
+    "credits": 0,
+    "department": "AE",
+    "number": "411",
+    "title": "Senior Design Project I",
+    "description": "Starts the aerospace capstone with team formation, project planning, requirements, and preliminary design.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE411"
+  },
+  {
+    "credits": 3,
+    "department": "AE",
+    "number": "422",
+    "title": "Flight Propulsion I",
+    "description": "Studies how aircraft propulsion systems produce thrust and how their performance is evaluated.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE422"
+  },
+  {
+    "credits": 3,
+    "department": "AE",
+    "number": "426",
+    "title": "Flight Dynamics I",
+    "description": "Studies aircraft motion, equations of flight, stability, and response.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE426"
+  },
+  {
+    "credits": 3,
+    "department": "AE",
+    "number": "427",
+    "title": "Aerospace Vehicle Design",
+    "description": "Combines aerodynamic, structural, and propulsion considerations in the design and evaluation of aerospace vehicles.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE427"
+  },
+  {
+    "credits": 3,
+    "department": "AE",
+    "number": "412",
+    "title": "Senior Design Project II",
+    "description": "Completes the aerospace capstone through detailed design, evaluation, documentation, and presentation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE412",
+    "has_lab": true
+  },
+  {
+    "credits": 1,
+    "department": "AE",
+    "number": "423",
+    "title": "Aerodynamic and Propulsion Lab",
+    "description": "Measures aerodynamic and propulsion behavior through laboratory experiments and data analysis.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE423",
+    "has_lab": true
+  },
+  {
+    "credits": 6,
+    "department": "AE",
+    "number": "398",
+    "title": "Aerospace Engineering Internship",
+    "description": "Places students in a professional aerospace engineering setting for supervised experience and a formal report.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE398"
+  },
+  {
+    "credits": 3,
+    "department": "ICS",
+    "number": "480",
+    "title": "Reverse Engineering and Exploitation",
+    "description": "Introduces binary analysis, software vulnerability assessment, and defensive mitigations for low-level software.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS480",
+    "prerequisites": [
+      "coe233",
+      "ics344"
+    ]
   }
 ]

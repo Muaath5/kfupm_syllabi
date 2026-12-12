@@ -1,0 +1,294 @@
+{
+  "id": "ae_internship_2026",
+  "major_id": "ae",
+  "title": "Aerospace Engineering",
+  "option": "Internship",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=87",
+  "checked_on": "2026-12-12",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ae211",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ae222",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ae228",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ae223",
+          "credits": 1
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs"
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "me210",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ae314",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ae315",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "math371",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Engineering Elective",
+          "credits": 3,
+          "group": "engineering"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias"
+        },
+        {
+          "kind": "elective",
+          "label": "Science Elective",
+          "credits": 3,
+          "group": "science"
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ae333",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ae325",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "ae328",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ae321",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "ae358",
+          "credits": 1
+        },
+        {
+          "kind": "elective",
+          "label": "AE Elective I",
+          "credits": 3,
+          "group": "ae"
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ae398",
+          "credits": 6
+        },
+        {
+          "kind": "course",
+          "course_id": "ae411",
+          "credits": 0
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ae412",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ae426",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ae427",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "AE Elective II",
+          "credits": 3,
+          "group": "ae"
+        },
+        {
+          "kind": "course",
+          "course_id": "ae422",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ae423",
+          "credits": 1
+        }
+      ]
+    }
+  ],
+  "credits": 128
+}

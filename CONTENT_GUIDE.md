@@ -2,7 +2,7 @@
 
 ## Apply the redesign
 
-The release patch targets `Muaath5/kfupm_syllabi` at commit `2061bdb5c168b2b4e398ad0e70e2d9b180a24a6a`. On `main` with a clean working tree, run `git apply --check` with the downloaded patch, then `git apply --index` with the same patch. Review the staged changes, run the checks below, and commit. The patch handles deleted and moved files as well as additions. It fails safely if a change overlaps the current checkout.
+The release patch targets `Muaath5/kfupm_syllabi` at commit `633b0e227434e0580a9fc5859f3366bf9c84b2ad`. On `main` with a clean working tree, run `git apply --check` with the downloaded patch, then `git apply --index` with the same patch. Review the staged changes, run the checks below, and commit. The patch handles deleted and moved files as well as additions. It fails safely if a change overlaps the current checkout.
 
 The source ZIP contains the complete resulting repository. The patch extends the catalog and comparison, adds official plan metadata, and prepares tracked upload folders. Existing course files stay in place.
 
@@ -38,7 +38,7 @@ The archive publishes course files under `/courses/<course>/`. The migration red
 
 Course identifiers are derived from `department` and `number`. The editor enters `"department": "ICS"` and `"number": "108"`, and the builder uses `ics108` for paths and references. Set `credits` to a number, including fractions where applicable. Use course ID arrays for `prerequisites` and `corequisites`. Put requirements with alternatives or cohort-specific wording in `requirements_note`. `has_lab`, `has_recitation`, and `core` are optional booleans that default to false. `core` affects major comparisons.
 
-Set `source_url` to the official course source. Use `description` for a short plain-text description when one is available. Add a department entry when introducing a new prefix. Plan credit values come from their respective degree plans, and the comparison uses those values. Elective slots contribute to plan credits. Shared and unique course lists use exact course IDs and separate core and other courses. Summer training and senior project courses are recognized by title. Their pages remain available from Special Courses, with each plan’s codes and credits side by side. The main catalog hides these entries.
+Set `source_url` to the official course source. Use `description` for a short plain-text description when one is available. Add a department entry when introducing a new prefix. Plan credit values come from their respective degree plans, and the comparison uses those values. Elective slots contribute to plan credits. Shared and unique course lists use exact course IDs and separate core and other courses. Summer training, internships, and senior project courses are recognized by title. Their pages remain available from Special Courses, with each plan’s codes and credits side by side. The main catalog hides these entries.
 
 Syllabi are discovered from `syllabi/261.pdf` and `syllabi/261_lab.pdf`. The latest available course and lab syllabus are selected independently. A course can have an academic lab before its lab syllabus is archived. Upload to `archive/courses/<course-id>/syllabi/`. Empty upload directories contain a `.gitkeep` so they appear on GitHub.
 
@@ -46,7 +46,7 @@ Syllabi are discovered from `syllabi/261.pdf` and `syllabi/261_lab.pdf`. The lat
 
 Elective requirements are stored as `kind: "elective"` entries in a plan’s `semesters`. Their credits count toward that degree’s total. Use a plan’s optional `elective_pools` array for explicitly named choices, with `label`, `source_url`, and `course_ids`. Include each option’s catalog entry with its upload folder. Exclude courses required by that same plan from its elective pools.
 
-Compare Majors calculates Common Electives and the two lists recorded for just one plan by exact course ID. Open slots and published eligibility rules appear under **Elective requirements and sources**. Link range-based policies through `elective_policy_sources` entries with `label` and `url`.
+The **Electives** view in Compare Majors shows Common Electives and the two Distinct Electives lists by exact course ID. Open slots and published eligibility rules appear under **Elective requirements and sources**. Link range-based policies through `elective_policy_sources` entries with `label` and `url`.
 
 ## Course statistics
 
@@ -61,6 +61,12 @@ To archive section history later, add an optional `sections` array to the course
 ```
 
 The archived sections table appears after section records are added.
+
+## Course pages and bookmarks
+
+The desktop layout places Overview beside Syllabus History. Mobile presents them vertically. Course pages give quizzes and lab quizzes a **Quizzes** section, and correction or provenance notes appear in **Archive notes**. Books can link to their own files or external pages. A book’s `source_file` still records its source in the course data.
+
+Visitors can bookmark resources using the outline icon beside each item. The **Saved** item in the main menu opens the bookmarks on that device. Existing bookmarks continue to point to their course resource anchors.
 
 ## Resources
 
@@ -92,7 +98,7 @@ For projects and lab reports, `requirements` is an array of relative filepaths. 
 
 ## Exams and chapters
 
-Store exams in a course’s `old_exams/` folder. Use `<term>_<midterm|final|major1|major2>_<mcq|written|programming>.json`. Original PDFs use the same term and assessment, optionally ending in `_paper`, `_solution` or `_source` before `.pdf`. The exam listing groups files by term and assessment.
+Store exams in a course’s `old_exams/` folder. Use `<term>_<midterm|final|major1|major2>_<mcq|written|programming>.json`. Original PDFs use the same term and assessment, optionally ending in `_paper`, `_solution` or `_source` before `.pdf`. The exam listing groups files by term and assessment. Its Term and Exam type filters can be used together. The viewer still loads the MCQ JSON internally.
 
 Question schemas are unchanged. MCQs use `question_text`, `options`, and zero-based `correct_index`, with optional `section`, `hints`, and `explanation`. Written and programming arrays use `question_text` and `solution`. Text supports Markdown and LaTeX. Keep referenced diagrams in `old_exams/assets/` and use Markdown paths relative to the JSON file.
 
