@@ -61,6 +61,18 @@ const practicePage='courses/ics108/exam/index.html';
   change(site.w,site.d.getElementById('search'),'ICS 108 midterm','input');
   assert.equal(site.d.querySelectorAll('.course-card:not([hidden])').length,1);
   assert.match(site.d.querySelector('#resource-results a').href,/courses\/ics108\/#exam-/);
+  change(site.w,site.d.getElementById('search'),'','input');
+  change(site.w,site.d.getElementById('major-filter'),'cs');
+  assert.equal(site.d.querySelector('[data-course=ics104]').hidden,false);
+  assert.equal(site.d.querySelector('[data-course=ics355]').hidden,true);
+  change(site.w,site.d.getElementById('major-filter'),'all');
+  assert.equal(site.d.querySelector('[data-course=ics355]').hidden,false);
+  site.close();
+
+  site=await open('courses/ics104/exam/index.html',{query:'?exam=243-final'});
+  assert.equal(site.d.querySelectorAll('.exam-question').length,40);
+  assert.equal(site.d.getElementById('exam-clock').textContent,'Untimed');
+  assert.ok(site.d.querySelector('.exam-prompt pre code.language-python'));
   site.close();
 
   site=await open('courses/ics108/index.html');

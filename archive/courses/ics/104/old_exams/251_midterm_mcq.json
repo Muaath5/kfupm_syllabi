@@ -1,0 +1,372 @@
+[
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ndoorOpen = True\nalarmActive = False\nkeyInserted = True\nif doorOpen:\n    if alarmActive or not keyInserted:\n        if alarmActive:\n            print(\"Alarm Triggered\")\n        else:\n            print(\"Access Denied\")\n    else:\n        print(\"Access Granted\")\nelse:\n    print(\"Door Closed\")\n```",
+    "options": [
+      "`Alarm Triggered`",
+      "`Access Denied`",
+      "`Access Granted`",
+      "`Door Closed`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nscores = []\nscores.append(70)\nscores.append(85)\nif scores:\n    if scores[0] >= 0 and scores[0] <= 50:\n        print(\"Poor\")\n    elif scores[1] <= 90:\n        print(\"Good\")\n    else:\n        print(\"Excellent\")\nelse:\n    print(\"Error\")\n```",
+    "options": [
+      "`Good`",
+      "`Poor`",
+      "`Excellent`",
+      "`Error`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following python code?\n\n```python\nm = 3\nn = 2.87\nprint(f\"{n=:4.1f}{m:02d}\")\n```",
+    "options": [
+      "`n= 2.8 3`",
+      "`n= 2.9 03`",
+      "`n= 2.903`",
+      "`n= 2.9  3`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nnum = 5\na = 0\nb = 1\ncount = 0\nwhile count < num:\n    print(a, end =\" \")\n    a = b\n    b = a + b\n    count += 1\n```",
+    "options": [
+      "`0 1 2 3 4`",
+      "`0 2 4 8 16`",
+      "`0 1 2 4 8`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\na = 15\nb = 7\nc = 25\nif not (a > b and a < c):\n    print(a)\nelse:\n    if a == b:\n        if b > c and a > c:\n            print(b)\n    elif b > a or b < c:\n        if a == b:\n            print(c)\n        else:\n            print(c - a)\n```",
+    "options": [
+      "`7`",
+      "`10`",
+      "`15`",
+      "`25`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output of the following Python program?\n\n```python\ntext = \"Dhahran Jubail Dammam\"\nout = \"\"\nif \"Jub\" in text:\n    out += \"J\"\nif \"dam\" in text:\n    out += \"d\"\nif \" Dhahran\" not in text:\n    out += \"X\"\nprint(out)\n```",
+    "options": [
+      "`JX`",
+      "`J`",
+      "`Jd`",
+      "`dX`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndic={'A':10, 1:'B', 'C':20}\ndic['B'] = 7\ndic[1] = 10\nfor n in reversed(dic):\n     print(n,end=' ')\n```",
+    "options": [
+      "`C 1 A`",
+      "`B C 1 A`",
+      "`1 B C 1 A`",
+      "`7 20 10 10`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the value of result after executing the following Python code?\n\n```python\na = 2\nb = 5\nresult = (b // a) ** (a + b % a)\n```",
+    "options": [
+      "`2`",
+      "`4`",
+      "`8`",
+      "`16`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following is a valid variable name in Python?",
+    "options": [
+      "`123name`",
+      "`else`",
+      "`name-variable`",
+      "`_variable2`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\na = [10, 20, 30]\nb = [10, 20, 30]\nprint(a == b, a is b)\n```",
+    "options": [
+      "`True True`",
+      "`True False`",
+      "`False True`",
+      "`False False`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nlst=[5,1,4,8,2]\nm = 0\nfor elt in lst:\n    if elt == m or m % elt == 0:\n        print(elt,end=\" \")\n    m = m + 1\n```",
+    "options": [
+      "`1`",
+      "`1 2`",
+      "`5 1 2`",
+      "`5 1 4 2`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nnums = [3, 5, 4]\nreals = [3.1, 5.4, 4.5]\nout = nums + reals\nout.append(3)\nout[4] = 1\nout.pop(len(out)-2)\nout.remove(3)\nprint(out)\n```",
+    "options": [
+      "`[5, 4, 3.1, 1, 3]`",
+      "`[3, 5, 4, 3.1, 1]`",
+      "`[5, 4, 1, 5.4, 3]`",
+      "`[5, 4, 3.1, 1, 4.5, 3]`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Consider the following Python program:\n\n```python\n__Blank1__\nnum = 1\nwhile __Blank2__:\n    if __Blank3__:\n        count += 1\n    num += 1\nprint(\"Total multiples of 3 between 1 and 1000:\", count)\n```\n\nWhich of the following correctly fills the blanks?",
+    "options": [
+      "`Blank1: count = 0 , Blank2: num <= 1000 , Blank3: num // 3 == int`",
+      "`Blank1: count = 1 , Blank2: count <= 1000 , Blank3: count %3 != 0`",
+      "`Blank1: count = 0 , Blank2: num <= 1000 , Blank3: num %3 == 0`",
+      "`Blank1: count = 0 , Blank2: num != 1000 , Blank3: num %3 != 0`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which of the following best describes a logical error?",
+    "options": [
+      "The program fails to run due to missing symbols.",
+      "The program crashes while running.",
+      "The program runs but produces incorrect results",
+      "The program produces no output."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output of the following Python program?\n\n```python\nscore = 60\nif score > 60:\n    print(\"High\", end=\"\")\nelse:\n    if score == 60:\n        print(\"Edge\", end=\"\")\n    else scores < 60:\n        print(\"Low\", end=\"\")\n```",
+    "options": [
+      "`High`",
+      "`Edge`",
+      "`Low`",
+      "It will generate an error"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ncount = 0\nwhile count < 3:\n     print(\"loop\")\ncount = count + 1\nprint(f\"Final value of count: {count}\")\n```",
+    "options": [
+      "`Prints \"loop\" once, then \"Final value of count: 1\"`",
+      "`Prints \"loop\" three times, then \"Final value of count: 3\"`",
+      "`Prints \"loop\" three times, then \"Final value of count: 4\"`",
+      "`Prints \"loop\" forever (infinite loop)`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nmarks = 82\nif marks >= 90:\n    print(\"Grade A\")\nelif marks >= 75:\n    if marks % 2 == 0:\n        print(\"Grade BA\")\n    else:\n        print(\"Grade BC\")\nelif marks >= 60:\n    print(\"Grade C\")\nelse:\n    print(\"Fail\")\n```",
+    "options": [
+      "`Grade A`",
+      "`Grade BA`",
+      "`Grade BC`",
+      "`Grade C`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "If a and b represent the base and height of a right triangle, the hypotenuse is given by:\n\n$\\sqrt{a^2+b^2}$\n\nWhich Python expression correctly computes this using the math module?",
+    "options": [
+      "`math.sqrt(math.pow(a * a), math.pow(b * b))`",
+      "`math.sqrt(math.pow(a, 2) + math.pow(b, 2))`",
+      "`math.square_root(a * a + b * b)`",
+      "`math.pow(math.sqrt(a), 2) + math.pow(math.sqrt(b), 2)`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = [2, 5]\ntot = 0\nwhile len(a) < 4:\n    a.append(3)\n    for elt in a:\n        tot = tot + elt\nprint(tot)\n```",
+    "options": [
+      "`7`",
+      "`23`",
+      "`10`",
+      "`17`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the final value of z after executing the following Python code?\n\n```python\nimport math\nx = 0.3\nz = math.pow(math.ceil(x), 2)\n```",
+    "options": [
+      "`1.0`",
+      "`0.09`",
+      "`0.0`",
+      "`1.09`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nprint(\"Python\", end=\"-\")\nprint(\"is Fun\", end=\"-\")\nprint(\"!\")\n```",
+    "options": [
+      "`Python-is Fun-!`",
+      "`Python-is-Fun-!`",
+      "`Python is Fun !`",
+      "`Python-isFun-!`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nm = 7\nn = 14\np = 5\nprint( m + p > n or n % m == 0 and p * 2 <= n)\n```",
+    "options": [
+      "`True`",
+      "`False`",
+      "`Error: invalid operator precedence`",
+      "None of the above"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the result after executing the following Python statement?\n\n```python\nprint(0 or not \"\" , 5 < 2 and \"ABC\" > \"Abc\")\n```",
+    "options": [
+      "`False False`",
+      "`False True`",
+      "`True True`",
+      "`True False`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be printed when this Python code is executed?\n\n```python\nn = 5\nfor i in range(1, n+1):\n    for j in range(1, i+1):\n        print(i, end=\"\")\n    print(end=\" \")\n```",
+    "options": [
+      "`1 12 123 1234 12345`",
+      "`2 33 444 5555`",
+      "`1 22 333 4444`",
+      "`1 22 333 4444 55555`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Based on precedence rule, in what order are the operators evaluated in the following Python expression?\n\n```python\nb * 2 > c ** 2 // 5 and not (b - a)\n```",
+    "options": [
+      "`*, **, //, -, >, and, not`",
+      "`-, **, //, *, not, and, >`",
+      "`-, **, *, //, >, not, and`",
+      "`**, *, //, -, >, and, not`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Consider the following Python code:\n\n```python\n------------------- #missing statement\nprint( num + 5.6 )\n```\n\nWhat should be the missing statement so that the code executes without error.",
+    "options": [
+      "`num = input(float(\"Enter a number: \"))`",
+      "`num = int(input(\"Enter a number: \"))`",
+      "`num = input(\"Enter a number: \").int()`",
+      "`num = input(\"Enter a number: \")`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What might be the output after executing the following Python code?\n\n```python\nset1 = set([3, 5, 3, 5, 9])\nset2 = {3, 10, 4, 5, 5 ,9}\nset1.remove(3)\nset2.remove(5)\nprint( set1.intersection(set2) )\n```",
+    "options": [
+      "`{9}`",
+      "`{5, 9}`",
+      "`{3, 5, 9}`",
+      "`{3, 9}`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nsum = 0\nfor m in range(10, 2, -2):\n    sum = sum + m\n    print(m,end=\" \")\n```",
+    "options": [
+      "`10 18 24 28`",
+      "`10 8 6 4`",
+      "`10 8 6 4 2`",
+      "`10 18 24 28 30`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nmapping = {'a': 1, 2: 'b'}\nmapping[3] = mapping['a']\nmapping['a'] = 'z'\nprint(mapping)\n```",
+    "options": [
+      "`{3: 'a', 2: 'b', 'a': 'z'}`",
+      "`{'a': 1, 2: 'b', 3: 'a'}`",
+      "`{'a': 'z', 3: 'z', 2: 'b'}`",
+      "`{'a': 'z', 2: 'b', 3: 1}`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndict1={1:'A', 'C':3, 4:5}\ndict2={1:'Z', 3:'A'}\nfor k in dict2:\n    if k in dict1:\n        del dict1[k]\nprint(dict1)\n```",
+    "options": [
+      "`{1: 'Z', 4: 5, 3: 'A'}`",
+      "`{1: 'A', 'C': 3, 4: 5}`",
+      "`{'C': 3, 4: 5}`",
+      "`{4: 5}`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ns1 = \"py\"\ns2 = \"thon\"\ns = s1 + s2\nprint(s , len(s + \"!\"))\n```",
+    "options": [
+      "`py thon 7`",
+      "`python python!`",
+      "`s 7`",
+      "`python 7`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nnum = 12\nif num < 5:\n    print(\"X\")\nelse:\n    if num == 0:\n        print(\"Y\", end=\"\")\n    else:\n        print(\"Z\", end=\"\")\n    if num >= 10:\n        print(\"W\", end=\"\")\n    elif num < 8:\n        print(\"Q\", end=\"\")\n    print(\"R\")\n```",
+    "options": [
+      "`ZWR`",
+      "`ZQR`",
+      "`YWR`",
+      "It will generate a syntax error."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nfor i in range(1,7,3):\n    i = i-1\nprint(i,end= \" \")\n```",
+    "options": [
+      "`1 4`",
+      "`0 3`",
+      "`3`",
+      "`0 3 6`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the range of m values so that the following Python code prints \"East\". m is already defined with some value.\n\n```python\nif m < 20 :\n    print(\"West\")\nelif m > 10 :\n    print(\"North\")\nelse:\n    print(\"East\")\n```",
+    "options": [
+      "`m > 20 or m < 10`",
+      "`m >= 20 or m <= 10`",
+      "`10 <= m <= 20`",
+      "The above code cannot print East"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output of the following Python program?\n\n```python\ns = \"5\"\nn = 5\nif s == n:\n    print(\"Equal\")\nelif s < n:\n    print(\"Less\")\nelse:\n    print(\"Greater\")\n```",
+    "options": [
+      "`Equal`",
+      "`Less`",
+      "`Greater`",
+      "It will generate an error"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ntext = \"framework\"\nprint(text[-len(\"work\")] + text[len(\"frame\")])\n```",
+    "options": [
+      "`ww`",
+      "`we`",
+      "`ew`",
+      "`workframe`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which of the following statements about Python variables is TRUE?",
+    "options": [
+      "A variable must be declared with its data type before use.",
+      "A variable can change type depending on the value assigned.",
+      "A variable name can begin with a digit.",
+      "A variable once assigned cannot be reassigned."
+    ],
+    "correct_index": 1
+  }
+]

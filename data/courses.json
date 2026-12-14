@@ -411,6 +411,35 @@
         ],
         "source_file": "syllabi/261.pdf"
       }
+    ],
+    "exams": [
+      {
+        "term": 241,
+        "assessment": "final",
+        "duration_minutes": 130,
+        "duration_source": {
+          "file": "old_exams/241_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 251,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/251_midterm_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 251,
+        "assessment": "final",
+        "duration_minutes": 100,
+        "duration_source": {
+          "file": "old_exams/251_final_solution.pdf",
+          "page": 1
+        }
+      }
     ]
   },
   {

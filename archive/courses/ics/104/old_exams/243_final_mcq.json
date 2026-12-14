@@ -1,0 +1,405 @@
+[
+  {
+    "question_text": "Which statement adds `ICS104` to Zaid’s list of courses?\n\n```python\nstudents = {'Zaid': {'age': 20, 'courses': ['MATH101', 'PHYS101']}}\n```",
+    "options": [
+      "`students['courses']['Zaid'].append('ICS104')`",
+      "`students['Zaid']['courses'].append('ICS104')`",
+      "`students['Zaid']['courses'] = 'ICS104'`",
+      "`students['Zaid'] += ['ICS104']`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndata = {\n    'dept1': {'emp1': 5000, 'emp2': 6000},\n    'dept2': {'emp1': 7000}\n}\ntotal = 0\nfor dept in data.values():\n    for salary in dept.values():\n        total += salary\nprint(total)\n```",
+    "options": [
+      "`11000`",
+      "`7000`",
+      "`18000`",
+      "`13000`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nd = {'a': 1, 'b': 2, 'a': 3}\nprint(d)\n```",
+    "options": [
+      "`{'a': 3, 'b': 2}`",
+      "`{'a': 1, 'b': 2}`",
+      "`{'a': 1, 'b': 2, 'a': 3}`",
+      "It will generate an error due to duplicate keys."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which method reads an entire file into a single string in Python?",
+    "options": [
+      "`f.readlines()`",
+      "`f.readline()`",
+      "`f.read()`",
+      "None of the answers given."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nx = 2\ny = 3\nprint(func(y, x))\n\ndef func(x, y):\n    return x ** y\n```",
+    "options": [
+      "`None`",
+      "`9`",
+      "`NameError: name 'func' is not defined`",
+      "`8`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ntry:\n    x = int('abc')\n    y = 10 / 0\nexcept ZeroDivisionError:\n    print('Zero Division Error', end=' ')\nexcept ValueError:\n    print('Value Error', end=' ')\n```",
+    "options": [
+      "`Value Error Zero Division Error`",
+      "`Value Error`",
+      "`Zero Division Error`",
+      "`Zero Division Error Value Error`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef main():\n    x = 3\n    print(computeR(x + 1))\n\ndef computeR(value):\n    result = value ** 2\n    print(value, end=' ')\n    result = result + 3\n    return result\n\nmain()\n```",
+    "options": [
+      "`3 19`",
+      "`19`",
+      "`4 19`",
+      "It generates an error."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following C code?\n\n```c\n#include <stdio.h>\nint main() {\n    int *i, *j, m = 1, n = 3;\n    i = &m;\n    j = &n;\n    *i = m + 4;\n    *j = m + 3;\n    printf(\"%d %d\", m, n);\n}\n```",
+    "options": [
+      "`5 8`",
+      "`1 3`",
+      "`5 10`",
+      "`5 4`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "Which expression splits the sentence into words and joins them with a comma?",
+    "options": [
+      "`''.join('hello world'.split(','))`",
+      "`'hello world'.split(',').join(',')`",
+      "`','.join('hello world'.split())`",
+      "`','.join('hello world')`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nletters = [(1, 'A'), (2, 'B'), (3, 'O'), (4, 'D')]\ns = ''\nt = 0\nfor value in letters:\n    if value[1] in 'AEOUI':\n        t = t + value[0]\n    else:\n        s = s + value[1]\nprint(t, s)\n```",
+    "options": [
+      "`4 AO`",
+      "`6 AO`",
+      "`4 BD`",
+      "`6 BD`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ns = 'KFUPM Dhahran'\nu = len(s[:3])\nv = s.find('$')\nw = s.find('a')\nx = s[1:9:2]\ny = max(s[7:])\nprint(u, v, w, x, y)\n```",
+    "options": [
+      "`3 -1 8 FP h r`",
+      "`4 -1 11 FP h r`",
+      "`4 0 8 FP h r`",
+      "`3 0 11 KUM n`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef swap(x, y):\n    x = y\n    y = x\n\nx = 4\ny = 10\nswap(y, x)\nprint(x, y)\n```",
+    "options": [
+      "`10 10`",
+      "`4 10`",
+      "`4 4`",
+      "`10 4`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\nContents of `scores.txt`:\n\n```text\n5\n8\n10\n6c\n7\n```\n\n```python\nf = open('scores.txt', 'r')\nn = int(f.readline())\ns = 0\nfor line in f:\n    try:\n        score = int(line.strip())\n        s = s + score\n    except ValueError:\n        n = n - 1\nprint(s)\nf.close()\n```",
+    "options": [
+      "`18`",
+      "`25`",
+      "`23`",
+      "`30`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef func1(x):\n    return x - 1 * x - 1\n\ndef func2(x):\n    for i in range(x):\n        print(func1(i), end=' ')\n\nfunc2(4)\n```",
+    "options": [
+      "`-1 -1 -1 -1`",
+      "`1 1 1 1`",
+      "`-1 -1 1 5`",
+      "`1 0 1 4`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\nContents of `input.txt`:\n\n```text\nICS104\nISE 291\nPython programming\nTerm 243\n```\n\n```python\nc = 0\ninfile = open('input.txt', 'r')\nfor line in infile:\n    wordList = line.split()\n    for word in wordList:\n        if word.isalnum():\n            c = c + 1\ninfile.close()\nprint(c)\n```",
+    "options": [
+      "`4`",
+      "`1`",
+      "`7`",
+      "`3`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef update_matrix(mat):\n    for row in mat[1:]:\n        for i in range(len(row)):\n            row[i] += 1\n    return [r[::-1] for r in mat]\n\nnested = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\nresult = update_matrix(nested)\nprint(result)\n```",
+    "options": [
+      "`[[1, 2, 3], [5, 6, 7], [8, 9, 10]]`",
+      "`[[3, 2, 1], [7, 6, 5], [10, 9, 8]]`",
+      "`[[1, 2, 3], [4, 5, 6], [7, 8, 9]]`",
+      "`[[3, 2, 1], [6, 5, 4], [9, 8, 7]]`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which statements are true?\n\nI. A dynamically typed language checks operations at runtime and raises errors if the operations are invalid.\n\nII. Functions make programs run faster.\n\nIII. If the body of a function changes, all calls to it must also change.",
+    "options": [
+      "II, III",
+      "I",
+      "I, III",
+      "I, II"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What does this code print after the prompt if the user enters `forty-two`?\n\n```python\nvalue = input('Enter a number: ')\ntry:\n    number = int(value)\n    print('Conversion succeeded', end=' ')\nexcept (ValueError, ZeroDivisionError):\n    print('Exception handled', end=' ')\n```",
+    "options": [
+      "Exception handled",
+      "Exception handled Conversion succeeded",
+      "Conversion succeeded",
+      "Conversion succeeded Exception handled"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What does this C code print when `x = 4`, `y = 5`, and `z = 6`?\n\n```c\nif (x < y)\n    if (z < y)\n        if (x < z)\n            printf(\"%d %d %d\", x, y, z);\n        else\n            printf(\"%d %d %d\", x, z, y);\n    else\n        printf(\"%d %d %d\", z, x, y);\n```",
+    "options": [
+      "`4 6 5`",
+      "`6 4 5`",
+      "`4 5 6`",
+      "The program runs but prints nothing."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What does this program print if the two-line file ends immediately after `Morning`?\n\nContents of `input.txt`:\n\n```text\nGood!\nMorning\n```\n\n```python\ninfile = open('input.txt', 'r')\nline = infile.readline()\nprint(len(line), end=' ')\nline = infile.readline()\nprint(len(line), end=' ')\nline = infile.readline()\nprint(len(line))\ninfile.close()\n```",
+    "options": [
+      "`5 7 0`",
+      "`6 7 1`",
+      "`6 7 0`",
+      "`5 7 1`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The newline counts in the first line’s length. The scan’s marked answer assumes no newline after the second line."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef risky():\n    raise ValueError('Oops')\n\ntry:\n    risky()\n    print('Try')\nexcept ValueError as e:\n    print(e)\n```",
+    "options": [
+      "ValueError",
+      "Try",
+      "risky",
+      "Oops"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following C code?\n\n```c\n#include <stdio.h>\nint main() {\n    int x = 2; int y; double z;\n    y = 5 + x / 3;\n    z = 5 + (double) x / 3;\n    printf(\"y=%d and z=%.2f\", y, z);\n}\n```",
+    "options": [
+      "`y=6 and z=5.67`",
+      "`y=5.67 and z=5.00`",
+      "`y=5 and z=5.67`",
+      "`y=6.67 and z=5.00`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ngrades = {'Mona': 95, 'Tariq': 67, 'Ziad': 88, 'Rana': 45}\nmajors = {'Rana': 'ISE', 'Ziad': 'CS', 'Mona': 'MATH', 'Tariq': 'COE'}\nfor student in grades:\n    if grades[student] < 70:\n        print(majors[student], end=' ')\n```",
+    "options": [
+      "`CS COE`",
+      "`COE ISE`",
+      "`ISE COE`",
+      "`MATH CS`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What does the dictionary `grades` contain after this code runs?\n\n```python\ngrades = {'Ali': 80, 'Sara': 90}\ngrades['Ali'] = 85\ngrades['Khalid'] = 88\n```",
+    "options": [
+      "`{'Ali': 80, 'Sara': 90, 'Khalid': 88}`",
+      "`{'Ali': 80, 'Sara': 90, 'Khalid': 88, 'Ali': 85}`",
+      "`{'Ali': 85, 'Sara': 90}`",
+      "`{'Ali': 85, 'Sara': 90, 'Khalid': 88}`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "When does a file opened in a Python `with` block close?",
+    "options": [
+      "The file remains open indefinitely.",
+      "Only after explicitly calling `f.close()`.",
+      "Immediately after `open()`.",
+      "After execution leaves the `with` block."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What does this code print when the input is `c,b,a`?\n\n```python\nquestions = ['Q1', 'Q2', 'Q3']\nanswer = input().split(',')\nfor q in range(len(questions)):\n    questions[q] += answer[q]\nprint(questions)\n```",
+    "options": [
+      "`['cQ1', 'bQ2', 'aQ3']`",
+      "`['Q1c', 'Q2b', 'Q3a']`",
+      "`['Q1', 'Q2', 'Q3']`",
+      "`['c', 'b', 'a']`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nlst = [[1, 2], [3, 4]]\nlst[0][1] = 9\nprint(lst)\n```",
+    "options": [
+      "`[[1, 2], [3, 4, 9]]`",
+      "`[[9, 2], [3, 4]]`",
+      "`[[1, 9], [3, 4]]`",
+      "`[[1, 2, 9], [3, 4]]`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What does this C code print when `n = 4`?\n\n```c\nsum = 0;\nfor (i = 1; i < n; i++)\n    for (j = 1; j < i; j++)\n        sum++;\nprintf(\"sum = %d\\n\", sum);\n```",
+    "options": [
+      "`sum = 5`",
+      "`sum = 6`",
+      "`sum = 4`",
+      "`sum = 3`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nword = 'kfupm_dhahran'\np = [-1]\nfor x in range(word.count('h')):\n    p += [word.find('h', p[x] + 1)]\nprint(p)\n```",
+    "options": [
+      "`[-1, 7, 9]`",
+      "`[-1, 8, 11]`",
+      "`[-1, 7, 2]`",
+      "`[-1, -1, -1]`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef append_to_list(lst, val):\n    lst.append(val)\n\nmy_list = []\nappend_to_list(my_list, 3)\nappend_to_list(my_list, 2)\nprint(my_list)\n```",
+    "options": [
+      "`[2]`",
+      "`[]`",
+      "`[3, 2]`",
+      "`[3]`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef func(x):\n    y = x\n    x[0] = 10\n    y[1] = 20\n\nx = [1, 2, 3]\nfunc(x)\nprint(x)\n```",
+    "options": [
+      "`[10, 2, 3]`",
+      "`[10, 20]`",
+      "`[10, 20, 3]`",
+      "`[1, 2, 3]`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ns = 'Pythonista'\nprint(s[::-2])\n```",
+    "options": [
+      "`atsinoht`",
+      "`Pythonis`",
+      "`tiot`",
+      "`asnhy`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndata = ['1', '2', 'A']\ntry:\n    c = int(data[4])\nexcept ValueError:\n    print('ValueError')\nexcept KeyError:\n    print('KeyError')\nexcept:\n    print('OtherError')\n```",
+    "options": [
+      "ValueError",
+      "KeyError",
+      "OtherError",
+      "Nothing will be printed."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which statement is true about the `finally` block in Python?",
+    "options": [
+      "It runs only after the `try` block executes without exceptions.",
+      "It does not run if an exception is unhandled.",
+      "It always runs.",
+      "It runs only after an exception handler runs."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the difference between these two code segments?\n\n```python\n# Code 1\na = [1, 2, 3]\nfor x in a:\n    x += 1\n\n# Code 2\nfor i in range(len(a)):\n    a[i] += 1\n```",
+    "options": [
+      "Both segments modify the list.",
+      "Code 2 leaves the list unchanged, and Code 1 modifies it in place.",
+      "Both segments leave the list unchanged.",
+      "Code 1 leaves the list unchanged, and Code 2 modifies it in place."
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef check(lst1, lst2):\n    if lst1 in lst2:\n        return False\n    elif lst2 in lst1:\n        return True\n    else:\n        return None\n\nlist1 = list('My salary is 7000')\nlist2 = ['7000']\nprint(check(list2, list1))\n```",
+    "options": [
+      "`None`",
+      "`False`",
+      "`True`",
+      "It generates an error."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nprint([x**2 for x in range(5) if x % 2 == 0])\n```",
+    "options": [
+      "`[0, 4, 16]`",
+      "`[1, 4, 9, 16]`",
+      "`[4, 16]`",
+      "`[0, 1, 4, 9, 16]`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nprint('banana'.replace('a', 'o', 2))\n```",
+    "options": [
+      "`banono`",
+      "`bonono`",
+      "`banana`",
+      "`bonona`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef p_count(nums):\n    p_list = []\n    for k in nums:\n        f = True\n        for i in range(2, k // 2 + 1):\n            if k % i == 0:\n                f = False\n        p_list.append(f)\n    return p_list\n\nprint(p_count([4, 5, 11]))\n```",
+    "options": [
+      "`[False, True, True]`",
+      "`[True, False, False]`",
+      "`[False, False, True]`",
+      "`[False, True, False]`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What is the output of the following C code?\n\n```c\n#include <stdio.h>\nvoid final(int i, int *j);\nint main() {\n    int m = 5, n = 10;\n    final(m, &n);\n    printf(\"m = %d and n = %d\", m, n);\n}\nvoid final(int i, int *j) {\n    int temp;\n    temp = i;\n    i = *j;\n    *j = temp;\n}\n```",
+    "options": [
+      "`m = 10 and n = 5`",
+      "`m = 5 and n = 10`",
+      "`m = 10 and n = 10`",
+      "`m = 5 and n = 5`"
+    ],
+    "correct_index": 3
+  }
+]

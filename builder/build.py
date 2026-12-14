@@ -676,9 +676,6 @@ def catalog_page(courses, departments, majors, plans):
     for plan in plans:
         for course in plan['courses']:
             memberships[course['id']].add(plan['major_id'])
-        for pool in plan['elective_pools']:
-            for course in pool['courses']:
-                memberships[course['id']].add(plan['major_id'])
     cards = []
     index = {}
     for course in sorted(courses.values(), key=lambda c:(int(c['number']), c['department'])):

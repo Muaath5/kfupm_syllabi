@@ -1,0 +1,402 @@
+[
+  {
+    "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint i=5,sum=10;\ndo{\n    sum += i;\n    i+=5;\n}while(sum <= 15);\nprintf(\"i=%d,sum=%d\",i,sum);\n```",
+    "options": [
+      "`i=10,sum=15`",
+      "`i=15,sum=15`",
+      "`i=10,sum=25`",
+      "`i=15,sum=25`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be printed after executing the following C code fragment?\n\n```c\nint x=6;\nif(x >= 5 )\n  if(x > 12)\n     if(x < 14)\n        printf(\"All\");\n     else\n        printf(\"is\");\n  else if ( x > 5)\n     printf(\"Good\");\n  else\n     printf(\"Yes\");\n```",
+    "options": [
+      "`All`",
+      "`is`",
+      "`Good`",
+      "`Yes`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndef data(in1, in2):\n    return in1+in2\nr1 = data(4, 20)\nr2 = data(\"ICS\", \"104\")\nr3 = data([2], [4])\nprint(r1, r2, r3)\n```",
+    "options": [
+      "`24 ICS 104 [6]`",
+      "`24 ICS104 [2, 4]`",
+      "`24 ICS104 6`",
+      "`It generates an error`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be printed after executing the following Python code?\n\n```python\ntry:\n    x=[5,'10']\n    for n in x:\n        print(n+10,end=\" \")\nexcept :\n    print(\"Error\",end=\" \")\nfinally:\n    print('done')\n```",
+    "options": [
+      "`15 Error done`",
+      "`15 Error`",
+      "`15 1010 done`",
+      "`15 done Error done`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be printed after executing the following C code fragment?\n\n```c\nint m = 8;\nif(m)\n  printf(\"CCM\");\nelse if (m-8)\n  printf(\"ICS\");\n  printf(\"COE\");\nelse\n  printf(\"KFUPM\");\n```",
+    "options": [
+      "`CCM`",
+      "`ICS`",
+      "`CCMCOE`",
+      "`The code will generate an error.`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be printed after executing the following Python code?\n\n```python\ntime = 0\nspeed = 0.0\ntry:\n    if time <= 0:\n        raise ValueError('Invalid Time!')\n    if speed <= 0:\n        raise ValueError('Invalid Speed!')\n    distance = speed * time\n    print(distance)\nexcept ValueError as expt:\n    print(expt,end=\" \")\n```",
+    "options": [
+      "`Invalid Time! Invalid Speed!`",
+      "`Invalid Time! Invalid Speed! 0.0`",
+      "`0.0`",
+      "`Invalid Time!`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndef fun(c):\n     if c == v:\n        c+=2\n        print(c)\n     else:\n        print(\"Error\")\nv = 1\nfun(1)\n```",
+    "options": [
+      "`1`",
+      "`2`",
+      "`3`",
+      "`Error`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndata = {'apple': 4, 'banana': 2, 'orange': 3, 'grape': 1, 'pear': 5}\nlist_fruits = []\nfor e in sorted(data.values()):\n    for key in data:\n        if data[key]==e:\n            list_fruits.append(key)\nprint(list_fruits)\n```",
+    "options": [
+      "`['grape', 'banana', 'orange', 'apple', 'pear']`",
+      "`[1, 2, 3, 4, 5]`",
+      "`['apple', 'banana', 'grape', 'orange', 'pear']`",
+      "`['pear', 'apple', 'orange', 'banana', 'grape']`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be printed after executing the following Python code?\n\n```python\nphrase = \"ICcibB\"\nresult = \"\"\nfor ch in phrase:\n    if ch in result:\n        result += '#'\n    else:\n        result += ch.lower()\nprint(result)\n```",
+    "options": [
+      "`ic##b#`",
+      "`##cibB`",
+      "`IC##bb`",
+      "`ic##bb`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "In Python, what will happen if you execute x = open (\"data.txt\", \"w\") but file does not exist?",
+    "options": [
+      "The program will not be executed.",
+      "The file will be created when you run the code.",
+      "An exception will be raised.",
+      "None of the above"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndata = [5, 3, 8]\np = []\nfor d in data:\n    if d % 3 == 0:\n        p.append(d * 2)\n    elif d % 2 == 0:\n        continue\n    else:\n        p.append(d - 1)\nprint(p)\n```",
+    "options": [
+      "`[6, 7]`",
+      "`[4, 6]`",
+      "`[4, 6, 7]`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nm=[2, 4, 6]\nf = open(\"file_example.txt\", \"w\")\nfor i in range(len(m)):\n    f.write(str(i)+ \" \" + str(m[i])+\"\\n\" )\nf.close()\nf = open(\"file_example.txt\", \"r\")\nvalues= f.read().split()\ny=len(values)\nprint(y,values[1],values[2])\n```",
+    "options": [
+      "`3 0 1`",
+      "`6 1 2`",
+      "`6 2 1`",
+      "`3 2 1`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = {1: 'A', 2: 'B', 3: 'C'}\nb = {3: 'E', 4: 'F', 5: 'G'}\na.update(b)\nprint(a.get(3, 'K') + a.get(6, 'K'))\n```",
+    "options": [
+      "`CE`",
+      "`EK`",
+      "`CK`",
+      "`KK`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint i=6, m=4, x, y;\ny = i++ - --m;\nx = ++i * m++;\nprintf(\"%d %d\",x,y);\n```",
+    "options": [
+      "`32 4`",
+      "`32 3`",
+      "`24 3`",
+      "`28 3`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nclass Vehicle:\n    def __init__(self, year=2020, horse_power=2000):\n        self.horse_power = horse_power\n        self.year = year\n    def display_info(self):\n        return f\"{self.year} {self.horse_power}\"\ncar1 = Vehicle(2022)\nprint(car1.display_info())\n```",
+    "options": [
+      "`2000 2022`",
+      "`2022 2000`",
+      "`2000 2000`",
+      "`2022 2022`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nmyList = [1, 10, 7, 11, 9]\nm = None\nfor x in myList:\n    if m == None:\n        m = x\n        print(m,end=\" \")\n    elif x > m:\n        m = x\n        print(m,end=\" \")\n```",
+    "options": [
+      "`10 11`",
+      "`1 10 11 9`",
+      "`1 10 11`",
+      "`1 10 7 11 9`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nvalues = [10, 20, 30, 40, 60]\nfor k in values[:]:\n    if k * 2 in values:\n        values.remove(k)\nprint(values)\n```",
+    "options": [
+      "`[10, 30]`",
+      "`[10, 30, 40]`",
+      "`[30, 40, 60]`",
+      "`[40, 60]`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nlst=[3, 7, 4]\nlst.insert(2, 8)\nlst.extend([lst.index(4), lst.pop(0)])\nprint(lst)\n```",
+    "options": [
+      "`[7, 8, 4, 3, 3]`",
+      "`[3, 8, 7, 4, 3, 3]`",
+      "`[3, 7, 8, 4, 3, 3]`",
+      "`[8, 7, 4, 3, 3]`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nclass Student:\n    def __init__(self, name, grade):\n        self.name = name\n        self.grade = grade\n    def update_grade(self, new_grade):\n        self.grade = new_grade\nstudent1 = Student(\"Emma\", 85)\nstudent1.update_grade(95)\nprint(student1.name, student1.grade)\n```",
+    "options": [
+      "`Emma 85`",
+      "`None`",
+      "`Emma 15`",
+      "`Emma 95`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nclass A:\n    count=0\n    def __init__(self,a):\n        self.a=a\na1=A(10)\nA.count=5\na2=A(20)\nprint(a1.a , a1.count, a2.a, a2.count)\n```",
+    "options": [
+      "`10 0 20 5`",
+      "`20 5 20 5`",
+      "`10 5 20 5`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Knowing that the file “data.txt” contains 3 lines of text only.  What will be the output of the following Python code?\n\n```python\nfile = open(\"data.txt\", \"r\")\nfile.readline()\nprint(file.readline().strip())\n```\n\nContents of `data.txt`:\n\n```text\nTerm 241\nICS 104\nFinal Exam\n```",
+    "options": [
+      "`Term 241ICS 104`",
+      "`Term 241`",
+      "`ICS 104Final Exam`",
+      "`ICS 104`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be printed after executing the following Python code?\n\n```python\nphrase = \"KFUPM2024\"\nparts = []\nfor k in [0,3,6]:\n    parts.append(phrase[k:k+2])\nresult = \"-\".join(parts)\nprint(result)\n```",
+    "options": [
+      "`KF-UP-M2`",
+      "`KF-PM-02`",
+      "`KF-UP-M2-02`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be printed after executing the following Python code?\n\n```python\ndef division(a, b):\n        print(a/b,end=\" \")\ntry:\n      division(2, 0)\n      division(10, 2)\n      division(30.0, 5.0)\nexcept ZeroDivisionError:\n      print('Zero Division!',end=\" \")\nexcept (ValueError,TypeError):\n      print('Invalid Value!',end=\" \")\n```",
+    "options": [
+      "`Zero Division! 5.0 6.0`",
+      "`Zero Division!`",
+      "`Zero Division! Invalid Value! 6.0`",
+      "`Zero Division! 5 6.0`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nclass Team:\n    team_name = \"Unknown\"\n    def __init__(self, name):\n        self.name = name\nplayer1 = Team(\"Alice\")\nprint(player1.team_name,end=\" \")\nplayer1.team_name = \"Winners\"\nprint(Team.team_name)\n```",
+    "options": [
+      "`Unknown Unknown`",
+      "`Unknown Winners`",
+      "`Alice Winners`",
+      "`Alice Unknown`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = [1,  2,  3,  4,  5]\nb = ['A', 'D', 'G', 'M', 'K']\nc = ['1', '2', '3', '4', '5']\ndata = [{a[idx]:b[idx]+c[idx]} for idx in range(3)]\nprint(data)\n```",
+    "options": [
+      "`[{0: 'A1'}, {1: 'D2'}, {2: 'G3'}]`",
+      "`[{1: 'A1'}, {2: 'D2'}, {3: 'G3'}]`",
+      "`[[0: 'A2'], [1: 'D3'], [2: 'G4']]`",
+      "`[(1: 'A2'), (2: 'D3'), (3: 'G4')]`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be printed after executing the following Python code?\n\n```python\nlst=[[1, 2, 3], [4, 5, 6], [7, 8, 9]]\nfor i in range(1,3):\n    for j in range(1,3):\n        print(lst[i][j-1], end=\" \")\n```",
+    "options": [
+      "`4 5 7 8`",
+      "`2 3 5 6`",
+      "`1 2 4 5`",
+      "`5 6 8 9`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be printed after executing the following Python code?\n\n```python\nstring = \"KFUPM-241-ICS\"\ni = len(string) - 1\ndone = False\nwhile i >= 0 and not done:\n    if not (string[i].isalnum()):\n        done = True\n    else:\n        i = i - 1\nprint(i)\n```",
+    "options": [
+      "`0`",
+      "`5`",
+      "`12`",
+      "`9`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = 1\ndef fun(z):\n    global a\n    a = 3\n    for i in range(len(z)):\n        z[i]=z[i]+a\nv = [11, 12, 13]\nfun(v)\nprint(v)\n```",
+    "options": [
+      "`[11, 12, 13]`",
+      "`[12, 13, 14]`",
+      "`[14, 15, 16]`",
+      "`It generates an error`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndef overtime(w, h):\n    if w > h:\n        return w - h\n    return 0\ndef overtimePay(o, r):\n    return 2 * o * r\ndef displayDetails(OH, OP):\n    print(f\"{OH}, {OP}\")\ndisplayDetails(overtime(50, 40), overtimePay(10, 20))\n```",
+    "options": [
+      "`0, 0`",
+      "`0, 40`",
+      "`10, 50`",
+      "`10, 400`"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nprintf(\"%d %d\",1+5/3*3%5 , 5 > 2 > 1  );\n```",
+    "options": [
+      "`4 0`",
+      "`2 0`",
+      "`1 1`",
+      "`4 1`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be printed after executing the following Python code?\n\n```python\ntext = \"KFUPM-KFUPM2024-KFUPM\"\nindex = text.rfind(\"KFUPM\")\nresult = text[:index].rfind(\"KFUPM\")\nprint(result)\n```",
+    "options": [
+      "`-5`",
+      "`0`",
+      "`6`",
+      "`16`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be printed after executing the following Python code?\n\n```python\ndef print_number(a):\n    try:\n        print(a / (a - 5), end=\" \")\n    except:\n        print('Error',end=\" \")\nprint_number(5)\nprint_number(15)\n```",
+    "options": [
+      "`Error 1.5`",
+      "`0 Error 1.5`",
+      "`Error`",
+      "`1.5`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndata = {1: [2, 1], 2: [3, 4], 3: [5, 7, 3]}\ns = 0\nfor k, v in data.items():\n    if k in v:\n        s = s+ k\nprint(s)\n```",
+    "options": [
+      "`3`",
+      "`4`",
+      "`5`",
+      "`6`"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nclass Calculator:\n    def __init__(self):\n        self.value = 10\n    def add(self, number):\n        self.value += number\n        return self.value\ncalc = Calculator()\nprint(calc.add(5))\n```",
+    "options": [
+      "`15`",
+      "`10`",
+      "`5`",
+      "`None`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = dict([(e-3, e) for e in range(3, 6)])\nprint(a)\n```",
+    "options": [
+      "`{0: 3, 2: 4, 4: 5}`",
+      "`{3: 0, 4: 1, 5: 2}`",
+      "`{0: 3, 1: 4, 2: 5}`",
+      "`{3: 0, 6: 1, 9: 2}`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be printed after executing the following C code fragment?\n\n```c\nint i,j;\nj=0;\nfor (i=1;i<9;i=i+3)\n    j=j+2;\nprintf(\"%d %d\",i,j);\n```",
+    "options": [
+      "`7 3`",
+      "`7 6`",
+      "`10 6`",
+      "`10 3`"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nf = open(\"a.txt\", \"w\")\nf.write(\"A\\nB\\nC\")\nf.write(\"\\nD\")\nf.close()\nf = open(\"a.txt\", \"r\")\nprint(len(f.readlines()))\n```",
+    "options": [
+      "`4`",
+      "`5`",
+      "`3`",
+      "`6`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndef RecArea(w, len=5):\n    return w*len\ndef CubeVol(h, w=5, len=10):\n    return h*RecArea(w,len)\nprint(CubeVol(10))\n```",
+    "options": [
+      "`500`",
+      "`250`",
+      "`50`",
+      "`It generates an error.`"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nclass Animal:\n    def __init__(name, category):\n        self.name = name\n        self.category = category\ndog = Animal(\"Dog\", \"Mammal\")\nprint(dog.category)\n```",
+    "options": [
+      "`Mammal`",
+      "`Dog`",
+      "`Dog, Mammal`",
+      "It will cause an error"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndata = {'c1': {'i1': 4, 'i2': 6, 'i3': 4},\n        'c2': {'i1': 8, 'i2': 2, 'i3': 10}}\nsum_1 = 0; sum_2 = 0\nfor key in data['c1']:\n    sum_1 = sum_1 + data['c1'][key]\n    sum_2 = sum_2 + data['c2'][key]\nprint(sum_1, sum_2)\n```",
+    "options": [
+      "`10 12`",
+      "`14 20`",
+      "`10 10`",
+      "`20 14`"
+    ],
+    "correct_index": 1
+  }
+]

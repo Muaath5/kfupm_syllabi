@@ -1,0 +1,46 @@
+[
+  {
+    "question_text": "**2 points.** What does this code print?\n\n```python\nOperations={'+':[5,10], '*':[15,10], '-':[10,5],\n'e':[11,15]}\nResults=[]\ndef Calc(operDic):\n    for key,value in operDic.items():\n        if key == '+':\n            Results.append(value[0]+value[1])\n        elif key == '-':\n            Results.append(value[0]-value[1])\n        else:\n            Results.append(0)\nCalc(Operations)\nprint(Results)\n```",
+    "solution": "```text\n[15, 0, 5, 0]\n```"
+  },
+  {
+    "question_text": "**1.5 points.** What does this code print?\n\n```python\nmyList = [1, 5, 5, 7, 5, 6, 11]\nm = 4\nfor x in myList:\n    if x > m:\n        m=x\n        print(m, end='  ')\n```",
+    "solution": "```text\n5  7  11\n```"
+  },
+  {
+    "question_text": "**2 points.** What does this code print?\n\n```python\nlist1 = [4, 2, 2, 4, 5, 20]\nprint(list1[-2 : 5])\nprint(list1[2 : -2])\nprint(list1[2 : 5 : 2])\nprint(list1[ : 2 : -2])\n```",
+    "solution": "```text\n[5]\n[2, 4]\n[2, 5]\n[20, 4]\n```"
+  },
+  {
+    "question_text": "**2 points.** What does this code print?\n\n```c\nint n = 5;\nint m = 8;\nwhile (n <= 10) {\n   while (m <= 9) {\n      printf(\"%d %d \", n, m);\n      n++;\n      ++m;\n   }\n   ++n;\n}\n```",
+    "solution": "```text\n5 8 6 9\n```"
+  },
+  {
+    "question_text": "**2 points.** What does this code print?\n\n```python\nprint([x**2 for x in [1, 3, 35] if x % 3 == 0])\nprint([len(item) for item in [\"I\", \"Like\", \"Python\"]])\n```",
+    "solution": "```text\n[9]\n[1, 4, 6]\n```"
+  },
+  {
+    "question_text": "**2 points.** What does this code print?\n\n```c\nint x = 5,y = 10;\nint *p1,*p2;\np1 = &x;\np2 = &y;\n*p1 = *p1 + *p2;\ny = x + y;\nprintf(\"%d  %d\",x,y);\n```",
+    "solution": "```text\n15  25\n```"
+  },
+  {
+    "question_text": "**2 points.** What does this code print?\n\n```python\nst=\"CHECKMT\"\nprint(st[3::2])\nprint(st[::-3])\nprint(len(st[3:-2]))\nprint(len(st[-5:5]))\n```",
+    "solution": "```text\nCM\nTCC\n2\n3\n```"
+  },
+  {
+    "question_text": "**1 point.** What does this code print?\n\n```python\ndef fun(x=0, y=10, z=20):\n    return x+y+z\nprint(fun(fun(), fun(10)))\n```",
+    "solution": "```text\n90\n```"
+  },
+  {
+    "question_text": "**2 points.** What does this code print?\n\n```python\ntry:\n    numbers={1:'odd', 2:'even',3:'odd',\n             5:'odd', 4:'even'}\n    print(numbers['even'])\n    print(numbers[5])\nexcept:\n    print(numbers[2])\nfinally:\n    print('EXIT!')\n```",
+    "solution": "```text\neven\nEXIT!\n```"
+  },
+  {
+    "question_text": "**1.5 points.** What does this code print?\n\n```python\nst=\"N#bM3W@\"\nfor ch in st:\n    if ch.isdigit():\n        print(st[int(ch)])\n    elif not ch.isalpha():\n        print(ch)\n```",
+    "solution": "```text\n#\nM\n@\n```"
+  },
+  {
+    "question_text": "**2 points.** What does this code print?\n\n```c\nint i,j, cout = 0, cin=0;\nfor(i=5; i>1; i--){\n   cout++;\n   for(j=1; j<=5; j++)\n     cin++;\n}\nprintf(\"%d %d\", cout, cin);\n```",
+    "solution": "```text\n4 20\n```"
+  }
+]
