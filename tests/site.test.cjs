@@ -43,9 +43,11 @@ const practicePage='courses/ics108/exam/index.html';
 (async()=>{
   let site=await open('index.html');
   assert.ok(site.d.querySelector('.main-nav a[href="saved/"]'));
-  assert.equal(site.d.querySelector('.main-nav a[href="cses/"]').textContent,'CSES');
+  assert.ok(!site.d.querySelector('.main-nav a[href="cses/"]'));
+  assert.equal(site.d.querySelector('.main-nav a[href="completion/"]').textContent,'Completion');
+  assert.ok(site.d.querySelector('.brand img[src="assets/kfupm-seal.png"]'));
   const redirect=new JSDOM(fs.readFileSync(path.join(ROOT,'cses/index.html'),'utf8'));
-  assert.equal(redirect.window.document.querySelector('meta[http-equiv="refresh"]').content,'0;url=https://cses.fi/problemset/');
+  assert.equal(redirect.window.document.querySelector('meta[http-equiv="refresh"]').content,'0;url=https://cses.fi/');
   redirect.window.close();
   const catalogSyllabus=site.d.querySelector('[data-course=ics108] a[download]');
   assert.equal(catalogSyllabus.download,'ICS108_261.pdf');
@@ -106,9 +108,23 @@ const practicePage='courses/ics108/exam/index.html';
   site.close();
 
   site=await open('courses/coe202/index.html');
-  const labSyllabus=site.d.querySelector('.course-intro .card-actions a[download]');
-  assert.equal(labSyllabus.download,'COE202_261_lab.pdf');
-  assert.equal(labSyllabus.textContent,'Lab (261)');
+  const labSyllabus=site.d.querySelector('.course-intro .card-actions a[download="COE203_261.pdf"]');
+  assert.equal(labSyllabus.textContent,'Linked Course Syllabus (261)');
+  assert.match(labSyllabus.href,/courses\/coe203\/syllabi\/261\.pdf$/);
+  assert.ok(site.d.querySelector('#overview a[href="../../courses/coe203/"]'));
+  site.close();
+
+  site=await open('courses/coe203/index.html');
+  assert.equal(site.d.querySelector('.course-intro a[download="COE203_261.pdf"]').textContent,'Syllabus (261)');
+  assert.ok(site.d.querySelector('#overview a[href="../../courses/coe202/"]'));
+  site.close();
+
+  site=await open('completion/index.html');
+  const totals=[...site.d.querySelectorAll('.completion-summary dd')].map(cell=>Number(cell.textContent.replaceAll(',','')));
+  const departmentTotals=[...site.d.querySelectorAll('.completion-breakdown tbody tr')].reduce((sums,row)=>
+    sums.map((sum,index)=>sum+Number(row.cells[index+1].textContent)),[0,0,0]);
+  assert.deepEqual(totals,departmentTotals);
+  assert.ok(totals[0]>totals[1] && totals[1]>0 && totals[2]>0);
   site.close();
 
   site=await open('courses/ics108/statistics/index.html');

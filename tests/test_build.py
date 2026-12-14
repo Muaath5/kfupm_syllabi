@@ -47,7 +47,7 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(aerospace,{'Summer training':129,'Internship':128})
         self.assertEqual(credits,{'cs':129,'swe':129,'coe':128,'aics':127,'sde':129,'dse':129,'ee':129,'me':129,'bioe':129,'che':129})
         for item in self.courses:
-            folder=ROOT/'archive'/'courses'/item/'syllabi'
+            folder=ROOT/'archive'/'courses'/item[:-3]/item[-3:]/'syllabi'
             self.assertTrue(folder.is_dir() and any(folder.iterdir()),str(folder))
         self.assertEqual(build.special_course(self.courses['aisc412']['title']),'Senior Project II')
         self.assertIsNone(build.special_course(self.courses['coe413']['title']))
@@ -81,7 +81,17 @@ class BuildTests(unittest.TestCase):
         files = [file for course in self.courses.values() for exam in course['exams'] for file in exam['files'].values()]
         self.assertGreaterEqual(sum(item.get('count',0) for item in files),432)
         self.assertGreaterEqual(sum(item['file'].endswith('.pdf') for item in files),18)
-        self.assertTrue((ROOT/'archive/courses/ics108/old_exams/241_midterm_programming.json').is_file())
+        self.assertTrue((ROOT/'archive/courses/ics/108/old_exams/241_midterm_programming.json').is_file())
+
+    def test_linked_lab_syllabus_preserves_both_file_urls(self):
+        output = ROOT/'dist/courses'
+        original = output/'coe202/syllabi/261_lab.pdf'
+        copy = output/'coe203/syllabi/261.pdf'
+        self.assertEqual(original.read_bytes(), copy.read_bytes())
+        self.assertEqual(self.courses['coe203']['linked_lectures'], ['coe202'])
+        self.assertIn('bioe202', self.courses['bioe201']['linked_courses'])
+        self.assertFalse(self.courses['bioe202']['syllabi'])
+        self.assertTrue(self.courses['bioe202']['syllabus_links'])
 
     def test_recent_syllabi_and_completed_descriptions(self):
         recent = 'chem101 coe292 ise291 math101 math102 math201 math208 phys101 phys102'.split()
@@ -144,8 +154,8 @@ class BuildTests(unittest.TestCase):
     def test_rejects_invalid_syllabus_term(self):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder)
-            (path/'archive/courses/ics108/syllabi').mkdir(parents=True)
-            (path/'archive/courses/ics108/syllabi/264.pdf').write_bytes(b'%PDF-1')
+            (path/'archive/courses/ics/108/syllabi').mkdir(parents=True)
+            (path/'archive/courses/ics/108/syllabi/264.pdf').write_bytes(b'%PDF-1')
             with self.assertRaisesRegex(build.CatalogError,'invalid syllabus filename'):
                 build.discover_course(path,'ics108',{})
 

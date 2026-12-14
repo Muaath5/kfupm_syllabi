@@ -80,7 +80,10 @@
     "number": "203",
     "title": "Digital Logic Laboratory",
     "description": "Builds and tests digital circuits with logic components and FPGA boards. Introduces Verilog, schematic and HDL design entry, simulation, and hardware debugging.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE203"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE203",
+    "linked_lectures": [
+      "coe202"
+    ]
   },
   {
     "credits": 3,
@@ -256,7 +259,11 @@
     "title": "Electronic Circuits Laboratory",
     "description": "Uses laboratory instruments to build and measure electronic circuits. Experiments apply diodes, transistors, and operational amplifiers in rectifiers, amplifiers, and digital logic.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=EE#accord-1-heading-EE237",
-    "requirements_note": "Corequisite options: EE236 or EE203."
+    "requirements_note": "Corequisite options: EE236 or EE203.",
+    "linked_lectures": [
+      "ee203",
+      "ee236"
+    ]
   },
   {
     "credits": 3,
@@ -1461,6 +1468,9 @@
     ],
     "corequisites": [
       "ee203"
+    ],
+    "linked_lectures": [
+      "ee203"
     ]
   },
   {
@@ -1752,6 +1762,9 @@
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE271",
     "corequisites": [
       "ee201"
+    ],
+    "linked_lectures": [
+      "ee201"
     ]
   },
   {
@@ -1930,7 +1943,11 @@
     "has_lab": true,
     "description": "Measures and interprets material properties through laboratory experiments.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MSE202",
-    "requirements_note": "Corequisite options: MSE201 or ME216."
+    "requirements_note": "Corequisite options: MSE201 or ME216.",
+    "linked_lectures": [
+      "me216",
+      "mse201"
+    ]
   },
   {
     "credits": 3,
@@ -2009,6 +2026,9 @@
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME323",
     "corequisites": [
       "me322"
+    ],
+    "linked_lectures": [
+      "me322"
     ]
   },
   {
@@ -2034,6 +2054,9 @@
     "description": "Connects mechanical system design with practical measurements and tests.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME303",
     "corequisites": [
+      "me302"
+    ],
+    "linked_lectures": [
       "me302"
     ]
   },
@@ -2061,6 +2084,9 @@
       "me311"
     ],
     "corequisites": [
+      "me315"
+    ],
+    "linked_lectures": [
       "me315"
     ]
   },
@@ -2113,6 +2139,9 @@
     "description": "Uses sensors and instrumentation to measure system behavior and evaluate control performance.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME402",
     "corequisites": [
+      "me401"
+    ],
+    "linked_lectures": [
       "me401"
     ]
   },
@@ -2170,6 +2199,9 @@
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE202",
     "corequisites": [
       "bioe201"
+    ],
+    "linked_lectures": [
+      "bioe201"
     ]
   },
   {
@@ -2207,6 +2239,9 @@
     "description": "Reinforces introductory organic chemistry through laboratory observation, measurement, and reporting.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM202",
     "corequisites": [
+      "chem201"
+    ],
+    "linked_lectures": [
       "chem201"
     ]
   },
@@ -2247,6 +2282,9 @@
     ],
     "prerequisites": [
       "ee237"
+    ],
+    "linked_lectures": [
+      "bioe311"
     ]
   },
   {
@@ -2291,6 +2329,9 @@
     "description": "Complements cell and molecular biology coursework with laboratory observation and data interpretation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE321",
     "corequisites": [
+      "bioe320"
+    ],
+    "linked_lectures": [
       "bioe320"
     ]
   },
@@ -2497,6 +2538,9 @@
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM312",
     "corequisites": [
       "chem311"
+    ],
+    "linked_lectures": [
+      "chem311"
     ]
   },
   {
@@ -2606,6 +2650,10 @@
       "che309"
     ],
     "corequisites": [
+      "che401",
+      "che402"
+    ],
+    "linked_lectures": [
       "che401",
       "che402"
     ]
@@ -5207,6 +5255,9 @@
     ],
     "corequisites": [
       "ee303"
+    ],
+    "linked_lectures": [
+      "ee303"
     ]
   },
   {
@@ -5218,6 +5269,9 @@
     "description": "Measures and simulates electric fields and the characteristics of electromagnetic structures.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE341",
     "corequisites": [
+      "ee340"
+    ],
+    "linked_lectures": [
       "ee340"
     ]
   },
@@ -5234,6 +5288,9 @@
     ],
     "corequisites": [
       "ee360"
+    ],
+    "linked_lectures": [
+      "ee360"
     ]
   },
   {
@@ -5248,6 +5305,9 @@
       "ee272"
     ],
     "corequisites": [
+      "ee370"
+    ],
+    "linked_lectures": [
       "ee370"
     ]
   },
@@ -5264,6 +5324,9 @@
     ],
     "prerequisites": [
       "ee207"
+    ],
+    "linked_lectures": [
+      "ee380"
     ]
   },
   {
@@ -5275,6 +5338,9 @@
     "description": "Connects digital systems coursework with microprocessor and microcontroller laboratory work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE391",
     "corequisites": [
+      "ee390"
+    ],
+    "linked_lectures": [
       "ee390"
     ]
   },
@@ -5288,6 +5354,9 @@
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE471",
     "corequisites": [
       "ee400"
+    ],
+    "linked_lectures": [
+      "ee400"
     ]
   },
   {
@@ -5299,6 +5368,9 @@
     "description": "Simulates and measures high-frequency behavior in transmission structures.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE472",
     "corequisites": [
+      "ee405"
+    ],
+    "linked_lectures": [
       "ee405"
     ]
   },
@@ -5312,6 +5384,9 @@
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE473",
     "corequisites": [
       "ee407"
+    ],
+    "linked_lectures": [
+      "ee407"
     ]
   },
   {
@@ -5324,6 +5399,9 @@
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE474",
     "corequisites": [
       "ee420"
+    ],
+    "linked_lectures": [
+      "ee420"
     ]
   },
   {
@@ -5335,6 +5413,9 @@
     "description": "Uses antenna measurements and simulation to examine radiation and radio links.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE475",
     "corequisites": [
+      "ee422"
+    ],
+    "linked_lectures": [
       "ee422"
     ]
   },
@@ -5351,6 +5432,9 @@
     ],
     "prerequisites": [
       "ee381"
+    ],
+    "linked_lectures": [
+      "ee432"
     ]
   },
   {
@@ -5362,6 +5446,9 @@
     "description": "Uses process simulations and laboratory studies to evaluate feedback control behavior.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE477",
     "corequisites": [
+      "ee433"
+    ],
+    "linked_lectures": [
       "ee433"
     ]
   },
@@ -5378,6 +5465,9 @@
     ],
     "corequisites": [
       "ee434"
+    ],
+    "linked_lectures": [
+      "ee434"
     ]
   },
   {
@@ -5392,6 +5482,9 @@
       "ee304"
     ],
     "corequisites": [
+      "ee445"
+    ],
+    "linked_lectures": [
       "ee445"
     ]
   },
@@ -5408,6 +5501,9 @@
     ],
     "corequisites": [
       "ee456"
+    ],
+    "linked_lectures": [
+      "ee456"
     ]
   },
   {
@@ -5422,6 +5518,9 @@
       "ee361"
     ],
     "corequisites": [
+      "ee460"
+    ],
+    "linked_lectures": [
       "ee460"
     ]
   },
@@ -5450,6 +5549,9 @@
     ],
     "corequisites": [
       "ee466"
+    ],
+    "linked_lectures": [
+      "ee466"
     ]
   },
   {
@@ -5465,6 +5567,9 @@
     ],
     "corequisites": [
       "ee468"
+    ],
+    "linked_lectures": [
+      "ee468"
     ]
   },
   {
@@ -5476,6 +5581,9 @@
     "description": "Use Python to explore signal processing and apply machine learning to measured data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE485",
     "corequisites": [
+      "ee413"
+    ],
+    "linked_lectures": [
       "ee413"
     ]
   },
@@ -5564,6 +5672,9 @@
     "has_lab": true,
     "corequisites": [
       "ae314"
+    ],
+    "linked_lectures": [
+      "ae314"
     ]
   },
   {
@@ -5617,6 +5728,9 @@
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE358",
     "has_lab": true,
     "corequisites": [
+      "math371"
+    ],
+    "linked_lectures": [
       "math371"
     ]
   },

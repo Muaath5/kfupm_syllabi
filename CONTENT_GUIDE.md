@@ -26,8 +26,8 @@ To preview locally, run `python3 -m http.server 8000 --directory dist` and open 
 | `data/courses.json` | Course records and optional resource metadata |
 | `data/majors.json` | Major IDs and available plan IDs |
 | `data/plans/*.json` | Versioned degree plans with source links and semester credit totals |
-| `archive/courses/ics108/syllabi/252.pdf` | A syllabus published at `/courses/ics108/syllabi/252.pdf` |
-| `archive/courses/ics108/old_exams/252_final_mcq.json` | A question set published at `/courses/ics108/old_exams/252_final_mcq.json` |
+| `archive/courses/ics/108/syllabi/252.pdf` | A syllabus published at `/courses/ics108/syllabi/252.pdf` |
+| `archive/courses/ics/108/old_exams/252_final_mcq.json` | A question set published at `/courses/ics108/old_exams/252_final_mcq.json` |
 | `layouts/base.html` | The common page layout |
 | `builder/build.py` | Course discovery, validation, and static page generation |
 | `assets/` | CSS, browser code, brand assets, Markdown and LaTeX renderers |
@@ -36,11 +36,13 @@ The archive publishes course files under `/courses/<course>/`. The migration red
 
 ## Courses
 
-Course identifiers are derived from `department` and `number`. The editor enters `"department": "ICS"` and `"number": "108"`, and the builder uses `ics108` for paths and references. Set `credits` to a number, including fractions where applicable. Use course ID arrays for `prerequisites` and `corequisites`. Put requirements with alternatives or cohort-specific wording in `requirements_note`. `has_lab`, `has_recitation`, and `core` are optional booleans that default to false. `core` affects major comparisons.
+Course identifiers are derived from `department` and `number`. The editor enters `"department": "ICS"` and `"number": "108"`. The archive folder is `ics/108`, and the builder uses `ics108` for public URLs and catalog references. Set `credits` to a number, including fractions where applicable. Use course ID arrays for `prerequisites` and `corequisites`. Put requirements with alternatives or cohort-specific wording in `requirements_note`. `has_lab`, `has_recitation`, and `core` are optional booleans that default to false. `core` affects major comparisons.
 
 Set `source_url` to the official course source. Use `description` for a short plain-text description when one is available. Add a department entry when introducing a new prefix. Plan credit values come from their respective degree plans, and the comparison uses those values. Elective slots contribute to plan credits. Shared and unique course lists use exact course IDs and separate core and other courses. Summer training, internships, and senior project courses are recognized by title. Their pages remain available from Special Courses, with each plan’s codes and credits side by side. The main catalog hides these entries.
 
-Syllabi are discovered from `syllabi/261.pdf` and `syllabi/261_lab.pdf`. The latest available course and lab syllabus are selected independently. A course can have an academic lab before its lab syllabus is archived. Upload to `archive/courses/<course-id>/syllabi/`. Empty upload directories contain a `.gitkeep` so they appear on GitHub.
+Syllabi are discovered from `syllabi/261.pdf` and `syllabi/261_lab.pdf`. The latest available course and lab syllabus are selected independently. A course can have an academic lab before its lab syllabus is archived. Upload to `archive/courses/<department>/<number>/syllabi/`. Empty upload directories contain a `.gitkeep` so they appear on GitHub.
+
+For a lab with its own course code, set `linked_lectures` on the lab record using the verified lecture IDs, such as `["coe202"]` on COE203. Both course pages show the relationship. Store the lab's own PDF in its folder as `syllabi/<term>.pdf`. The linked download uses the course code of the PDF's owner.
 
 ## Elective comparisons
 

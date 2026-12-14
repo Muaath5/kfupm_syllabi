@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>{{TITLE}} · {{SITE_NAME}}</title>
   <meta name="description" content="{{DESCRIPTION}}">
-  <meta name="theme-color" content="#006b54">
+  <meta name="theme-color" content="#00573f">
   <link rel="canonical" href="{{CANONICAL}}">
   <meta property="og:title" content="{{TITLE}} · {{SITE_NAME}}">
   <meta property="og:description" content="{{DESCRIPTION}}">
@@ -18,7 +18,7 @@
   <meta property="og:image:alt" content="KFUPM Course Archive — syllabi, old exams, and practice">
   {{VERIFICATION}}
   {{ROBOTS}}
-  <link rel="icon" href="{{ROOT}}assets/favicon.svg">
+  <link rel="icon" type="image/png" href="{{ROOT}}assets/kfupm-seal.png">
   <link rel="stylesheet" href="{{ROOT}}{{STYLE}}">
   <script>try{document.documentElement.dataset.theme=localStorage.getItem("kfupm-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}catch(e){}</script>
   <script type="application/ld+json">{{JSONLD}}</script>
@@ -28,9 +28,8 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="{{ROOT}}index.html">
-      <img class="logo-light" src="{{ROOT}}assets/kfupm-logo-green.png" width="48" height="48" alt="KFUPM">
-      <img class="logo-dark" src="{{ROOT}}assets/kfupm-logo-white.png" width="48" height="48" alt="KFUPM">
-      <span><span class="university">{{UNIVERSITY}}</span><strong>Course Archive</strong><small>Unofficial · Student-maintained</small></span>
+      <img src="{{ROOT}}assets/kfupm-seal.png" width="76" height="76" alt="">
+      <span><span class="university">{{UNIVERSITY}}</span><strong>Course Archive</strong><small>Unofficial student archive</small></span>
     </a>
     <button id="theme-toggle" class="icon-button" aria-label="Switch color theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.2A8 8 0 0 1 8.8 4a8.2 8.2 0 1 0 11.2 11.2Z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
   </header>

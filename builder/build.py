@@ -105,12 +105,17 @@ def course_file_url(cid, path):
     return 'courses/' + cid + '/' + quote(path, safe='/')
 
 
-def action(url, label, download: bool | str = False, primary=False):
+def archive_course_dir(root, cid):
+    return root/'archive'/'courses'/cid[:-3]/cid[-3:]
+
+
+def action(url, label, download: bool | str = False, primary=False, *, course_code=None):
     classes = 'button primary' if primary else 'button quiet'
     target = ' download' if download else ''
     if isinstance(download, str):
         target = f' download="{escape(download)}"'
-    return f'<a class="{classes}" href="{escape(url)}"{target}>{escape(label)}</a>'
+    context = f' title="{escape(course_code)}" aria-label="{escape(f"{label} · {course_code}")}"' if course_code else ''
+    return f'<a class="{classes}" href="{escape(url)}"{target}{context}>{escape(label)}</a>'
 
 
 def assessment_title(assessment):
@@ -165,7 +170,7 @@ def validate_questions(questions, fmt, label, folder):
 
 
 def discover_course(root, cid, course):
-    folder = root / 'archive' / 'courses' / cid
+    folder = archive_course_dir(root, cid)
     syllabi = []
     for path in sorted((folder / 'syllabi').glob('*.pdf')):
         match = re.fullmatch(r'(\d{3})(_lab)?\.pdf', path.name)
@@ -235,7 +240,7 @@ def check_link(folder, record, label, optional=False):
 
 
 def course_resources(root, cid, course):
-    folder = root / 'archive' / 'courses' / cid
+    folder = archive_course_dir(root, cid)
     output = {}
     seen = set()
     for key, label in RESOURCE_FIELDS.items():
@@ -315,6 +320,32 @@ def course_resources(root, cid, course):
     return output
 
 
+def link_lab_courses(root, courses):
+    labs = defaultdict(list)
+    for cid, course in courses.items():
+        for lecture in course.get('linked_lectures', []):
+            labs[lecture].append(cid)
+    for cid, course in courses.items():
+        related = sorted([*course.get('linked_lectures', []), *labs[cid]])
+        course['linked_courses'] = related
+        linked = [
+            {**item, 'linked_course': other}
+            for other in related
+            for item in courses[other]['syllabi']
+            if not item['lab']
+        ]
+        own = []
+        for item in course['syllabi']:
+            # An identically copied standalone lab already has its own code and download link.
+            matches = [r for r in linked if r['term'] == item['term'] and r['linked_course'] in labs[cid]]
+            if item['lab'] and matches:
+                contents = (archive_course_dir(root, cid)/item['file']).read_bytes()
+                if any((archive_course_dir(root, r['linked_course'])/r['file']).read_bytes() == contents for r in matches):
+                    continue
+            own.append(item)
+        course['syllabus_links'] = own + linked
+
+
 def load(root=ROOT):
     directory = root / 'data'
     site = read_json(directory / 'site.json')
@@ -332,17 +363,24 @@ def load(root=ROOT):
         require(isinstance(original.get('description', ''), str), f'{code}: invalid description')
         for field in ('has_lab','has_recitation','core'):
             require(field not in original or type(original[field]) is bool, f'{code}: {field} must be a boolean')
-        for field in ('prerequisites','corequisites'):
+        for field in ('prerequisites','corequisites','linked_lectures'):
             refs = original.get(field, [])
             require(isinstance(refs,list) and all(isinstance(ref,str) and ref != cid for ref in refs) and len(set(refs))==len(refs), f'{code}: invalid {field}')
         syllabi, exams = discover_course(root, cid, original)
         resources = course_resources(root, cid, original)
         courses[cid] = {**original, 'id': cid, 'code': code, 'syllabi': syllabi, 'exams': exams, 'resources': resources}
     for cid, course in courses.items():
-        for ref in course.get('prerequisites', []) + course.get('corequisites', []):
+        for ref in course.get('prerequisites', []) + course.get('corequisites', []) + course.get('linked_lectures', []):
             require(ref in courses, f'{cid}: unknown course requirement {ref}')
-    for folder in (root/'archive'/'courses').iterdir():
-        require(folder.is_dir() and not folder.is_symlink() and folder.name in courses, f'{folder}: no matching course record')
+        for ref in course.get('linked_lectures', []):
+            require(not courses[ref].get('linked_lectures'), f'{cid}: {ref} must be a lecture course')
+    for department in (root/'archive'/'courses').iterdir():
+        require(department.is_dir() and not department.is_symlink() and department.name.upper() in departments
+                and department.name.islower(), f'{department}: invalid archive department folder')
+        for folder in department.iterdir():
+            require(folder.is_dir() and not folder.is_symlink() and department.name+folder.name in courses,
+                    f'{folder}: no matching course record')
+    link_lab_courses(root, courses)
     majors = read_json(directory / 'majors.json')
     major_ids = {m['id'] for m in majors}
     require(len(major_ids) == len(majors), 'Duplicate major ID')
@@ -405,15 +443,28 @@ def syllabus_download_name(cid, item):
     return f'{cid.upper()}_{PurePosixPath(item["file"]).name}'
 
 
+def syllabus_label(item):
+    label = 'Linked Course Syllabus' if 'linked_course' in item else 'Lab' if item['lab'] else 'Syllabus'
+    return f'{label} ({item["term"]})'
+
+
 def syllabus_buttons(cid, items, base, latest=False, placeholder=False):
     buttons = []
-    for lab, label in ((True, 'Lab'), (False, 'Syllabus')):
-        available = [item for item in items if item['lab'] == lab]
+    for lab in (True, False):
+        available = [item for item in items if 'linked_course' not in item and item['lab'] == lab]
         for item in available[:1] if latest else available:
             filename = syllabus_download_name(cid, item)
-            buttons.append(action(base + course_file_url(cid, item['file']), f'{label} ({item["term"]})', download=filename))
+            buttons.append(action(base + course_file_url(cid, item['file']), syllabus_label(item), download=filename))
         if not lab and not available and placeholder:
             buttons.append('<button class="button quiet" disabled>Syllabus (Coming Soon)</button>')
+    shown = set()
+    for item in items:
+        linked = item.get('linked_course')
+        if linked and (not latest or linked not in shown):
+            filename = syllabus_download_name(linked, item)
+            buttons.append(action(base + course_file_url(linked, item['file']), syllabus_label(item),
+                                  download=filename, course_code=linked.upper()))
+            shown.add(linked)
     return ''.join(buttons)
 
 
@@ -513,7 +564,8 @@ def course_page(course, courses):
         facts.append('Lab')
     if course.get('has_recitation'):
         facts.append('Recitation')
-    parts = [f'<section class="page-intro course-intro"><a class="back-link" href="{base}">All courses</a><p class="course-code">{course["code"]}</p><h1>{escape(course["title"])}</h1><p class="meta">{" · ".join(facts)}</p><div class="card-actions">{syllabus_buttons(cid,course["syllabi"],base,latest=True,placeholder=True)}']
+    syllabi = course['syllabus_links']
+    parts = [f'<section class="page-intro course-intro"><a class="back-link" href="{base}">All courses</a><p class="course-code">{course["code"]}</p><h1>{escape(course["title"])}</h1><p class="meta">{" · ".join(facts)}</p><div class="card-actions">{syllabus_buttons(cid,syllabi,base,latest=True,placeholder=True)}']
     for group in sorted(course.get('telegram_groups', []), key=lambda item: -item.get('term',0)):
         name = 'Telegram group' + (f' ({group["term"]})' if 'term' in group else '')
         parts.append(action(group['url'], name))
@@ -523,7 +575,7 @@ def course_page(course, courses):
     for key,fields in GROUPS.items():
         if (key in {'exams','quizzes'} and has_archive) or any(field in course['resources'] for field in fields):
             groups[SECTION_TITLES[key]] = key
-    if course['syllabi']:
+    if syllabi:
         parts.append('<div class="course-overview-grid">')
     parts.append('<section class="course-section" id="overview"><h2>Overview</h2>')
     if course.get('description'):
@@ -534,12 +586,16 @@ def course_page(course, courses):
             parts.append(f'<p class="requirements"><strong>{label}</strong> {refs}</p>')
     if course.get('requirements_note'):
         parts.append(f'<p class="meta">{escape(course["requirements_note"])}</p>')
+    if course['linked_courses']:
+        label = 'Linked lectures' if course.get('linked_lectures') else 'Linked labs'
+        links = ', '.join(f'<a href="{base}courses/{ref}/">{courses[ref]["code"]}</a>' for ref in course['linked_courses'])
+        parts.append(f'<p class="requirements"><strong>{label}</strong> {links}</p>')
     parts.append(source_link(course)+'</section>')
-    if course['syllabi']:
-        terms = sorted({row['term'] for row in course['syllabi']}, reverse=True)
+    if syllabi:
+        terms = sorted({row['term'] for row in syllabi}, reverse=True)
         parts.append('<section class="course-section" id="syllabus-history"><h2>Syllabus history</h2>')
         for term in terms:
-            selection = [row for row in course['syllabi'] if row['term']==term]
+            selection = [row for row in syllabi if row['term']==term]
             parts.append(f'<div class="file-row" id="syllabus-{term}" data-bookmark-title="Syllabus ({term})"><h3>{term}</h3><div class="file-actions">{syllabus_buttons(cid,selection,base)}</div></div>')
         parts.append('</section></div>')
     parts.append(cutoffs_panel(course, base))
@@ -631,7 +687,7 @@ def catalog_page(courses, departments, majors, plans):
         cid = course['id']
         groups = []
         titles = []
-        if course['syllabi']:
+        if course['syllabus_links']:
             groups.append('syllabi')
         if course['exams']:
             groups.append('exams')
@@ -643,7 +699,12 @@ def catalog_page(courses, departments, majors, plans):
                     titles.append({'title':resource['title'],'anchor':resource['anchor'],'category':field})
                     groups.append(key)
         titles += [{'title':exam['title']+' · exam','anchor':f'exam-{exam["term"]}-{exam["assessment"]}','category':'exams'} for exam in course['exams']]
-        titles += [{'title':('Lab' if item['lab'] else 'Syllabus')+f' ({item["term"]})','anchor':f'syllabus-{item["term"]}','category':'syllabi'} for item in course['syllabi']]
+        titles += [
+            {'title': syllabus_label(item) +
+                      (f' · {item["linked_course"].upper()}' if 'linked_course' in item else ''),
+             'anchor': f'syllabus-{item["term"]}', 'category': 'syllabi'}
+            for item in course['syllabus_links']
+        ]
         titles += [{'title':f'Grade cutoffs ({cutoff["term"]})','anchor':'grade-cutoffs','category':'cutoffs'} for cutoff in course.get('cutoffs', [])]
         index[cid] = {**{key:course[key] for key in ('code','title','department')},'description':course.get('description',''),'groups':sorted(set(groups)),'majors':sorted(memberships[cid]),'resources':titles}
         summary = []
@@ -655,7 +716,7 @@ def catalog_page(courses, departments, majors, plans):
         facts = ' · '.join(filter(None, [f'{course["credits"]} credits' if course.get('credits') is not None else '', 'Lab' if course.get('has_lab') else '', 'Recitation' if course.get('has_recitation') else '']))
         desc = f'<p class="course-description">{escape(course["description"])}</p>' if course.get('description') else ''
         counts = f'<p class="resource-count">{" · ".join(summary)}</p>' if summary else ''
-        links = syllabus_buttons(cid,course['syllabi'],'',latest=True,placeholder=True)
+        links = syllabus_buttons(cid,course['syllabus_links'],'',latest=True,placeholder=True)
         cards.append(f'<article class="course-card" data-course="{cid}"><div class="card-heading"><a class="course-code" href="courses/{cid}/">{course["code"]}</a><span class="meta">{facts}</span></div><h2><a href="courses/{cid}/">{escape(course["title"])}</a></h2>{desc}{counts}<div class="card-actions">{links}<a class="text-link" href="courses/{cid}/">Open course</a></div></article>')
     major_options = ''.join(f'<option value="{m["id"]}">{escape(m["title"])} ({m["id"].upper()})</option>' for m in majors)
     department_options = ''.join(f'<option value="{code}">{escape(title)} ({code})</option>' for code,title in departments.items())
@@ -663,6 +724,42 @@ def catalog_page(courses, departments, majors, plans):
 <form class="filters" id="catalog-filters" role="search" hidden><label class="search-field"><span>Find a course or resource</span><input id="search" type="search" placeholder="ICS108, programming, midterm…"></label><label><span>Major</span><select id="major-filter"><option value="all">All majors</option>{major_options}</select></label><label><span>Department</span><select id="department-filter"><option value="all">All departments</option>{department_options}</select></label><label><span>Resources</span><select id="availability-filter"><option value="all">All courses</option><option value="syllabi">Syllabi</option><option value="exams">Old exams</option><option value="quizzes">Old quizzes</option><option value="practice">Interactive exams</option><option value="coursework">Coursework</option><option value="materials">Materials</option></select></label></form>
 <div class="results-bar"><p id="result-count" role="status">{len(cards)} courses</p><button id="reset-filters" class="text-button" type="button" hidden>Reset filters</button></div><section id="resource-results" class="course-section" hidden></section><div id="course-grid" class="course-grid">{"".join(cards)}</div><p id="empty-state" class="empty-state" hidden>No courses match these filters.</p>'''
     return content, index
+
+
+def completion_page(courses, departments):
+    by_department = defaultdict(list)
+    for course in courses.values():
+        by_department[course['department']].append(course)
+
+    def counts(records):
+        with_syllabi = sum(bool(course['syllabi']) for course in records)
+        with_resources = sum(
+            bool(course['exams'] or course.get('cutoffs') or any(
+                items for field, items in course['resources'].items() if field != 'archive_notes'
+            ))
+            for course in records
+        )
+        return len(records), with_syllabi, with_resources
+
+    labels = ('Total courses', 'With syllabi', 'With other resources')
+    total, syllabi, resources = counts(courses.values())
+    cards = ''.join(
+        f'<div><dt>{label}</dt><dd>{value:,}</dd></div>'
+        for label, value in zip(labels, (total, syllabi, resources))
+    )
+    rows = ''.join(
+        f'<tr><th scope="row"><span class="mini-code">{escape(code)}</span><small>{escape(departments[code])}</small></th>'
+        + ''.join(f'<td>{value}</td>' for value in counts(by_department[code])) + '</tr>'
+        for code in sorted(by_department)
+    )
+    headings = ''.join(f'<th scope="col">{label}</th>' for label in labels)
+    return f'''<section class="page-intro"><h1>Archive completion</h1></section>
+<dl class="completion-summary">{cards}</dl>
+<p class="meta">Other resources include exams, quizzes, coursework, reading lists, and grade cutoffs. Syllabus totals count courses with their own PDF.</p>
+<section class="course-section completion-breakdown" aria-labelledby="by-department">
+<h2 id="by-department">By department</h2>
+<div class="table-scroll" tabindex="0"><table class="stats-table"><thead><tr><th scope="col">Department</th>{headings}</tr></thead><tbody>{rows}</tbody></table></div>
+</section>'''
 
 
 def shell(root, assets, page, title, content, site, base='', data=None, canonical='', desc=None, noindex=False):
@@ -682,7 +779,7 @@ def shell(root, assets, page, title, content, site, base='', data=None, canonica
         ('catalog', base or './', 'Courses'),
         ('compare', base+'compare/', 'Compare Majors'),
         ('saved', base+'saved/', 'Saved'),
-        ('cses', base+'cses/', 'CSES'),
+        ('completion', base+'completion/', 'Completion'),
     )
     nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics") and name=="catalog" else ""} href="{href}">{label}</a>' for name,href,label in nav_links)
     tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
@@ -722,7 +819,6 @@ def build(root=ROOT):
     assets = fingerprint_assets(output)
     for item in (root/'archive'/'courses').rglob('*'):
         require(not item.is_symlink(), f'{item}: symlinks are forbidden')
-    shutil.copytree(root/'archive'/'courses', output/'courses', ignore=shutil.ignore_patterns('.*','__pycache__'))
     shutil.copyfile(root/'CNAME', output/'CNAME')
     catalog, index = catalog_page(courses,departments,majors,plans)
     (output/'index.html').write_text(shell(root,assets,'catalog','Courses',catalog,site,data=index),encoding='utf-8')
@@ -732,9 +828,20 @@ def build(root=ROOT):
     (output/'saved').mkdir()
     saved = '<section class="page-intro"><h1>Saved</h1></section><div id="saved-resources"></div>'
     (output/'saved/index.html').write_text(shell(root,assets,'saved','Saved',saved,site,'../',canonical='saved/',noindex=True),encoding='utf-8')
+    (output/'completion').mkdir()
+    completion = completion_page(courses, departments)
+    (output/'completion/index.html').write_text(
+        shell(root,assets,'completion','Archive completion',completion,site,'../',canonical='completion/',
+              desc='Course, syllabus, and study resource coverage by KFUPM department.'),
+        encoding='utf-8',
+    )
     for cid, course in courses.items():
         path = output/'courses'/cid
-        path.mkdir(exist_ok=True)
+        source = archive_course_dir(root, cid)
+        if source.is_dir():
+            shutil.copytree(source, path, ignore=shutil.ignore_patterns('.*','__pycache__'))
+        else:
+            path.mkdir(parents=True)
         content = course_page(course,courses)
         title = course['code']+' · '+course['title']
         (path/'index.html').write_text(shell(root,assets,'course',title,content,site,'../../',canonical=f'courses/{cid}/',desc=course.get('description') or f'{course["code"]} syllabi, old exams and course materials.'),encoding='utf-8')
@@ -757,9 +864,9 @@ def build(root=ROOT):
     redirect(output,'compare.html','compare/')
     redirect(output,'archive.html','./')
     redirect(output,'plans.html','compare/')
-    redirect(output,'cses/index.html','https://cses.fi/problemset/',label='CSES')
+    redirect(output,'cses/index.html','https://cses.fi/',label='CSES')
     (output/'404.html').write_text(shell(root,assets,'404','Page not found','<section class="page-intro"><h1>Page not found</h1>'+action(site['url'],'Browse courses')+'</section>',site,site['url'].rstrip('/')+'/',noindex=True),encoding='utf-8')
-    urls = [site['url'].rstrip('/')+'/'+item for item in ('','compare/',*(f'courses/{cid}/' for cid in courses))]
+    urls = [site['url'].rstrip('/')+'/'+item for item in ('','compare/','completion/',*(f'courses/{cid}/' for cid in courses))]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{escape(url)}</loc></url>' for url in urls)+'</urlset>'
     (output/'sitemap.xml').write_text(sitemap,encoding='utf-8')
     (output/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {site["url"].rstrip("/")}/sitemap.xml\n',encoding='utf-8')
