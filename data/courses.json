@@ -296,7 +296,23 @@
     "number": "214",
     "title": "Academic and Professional Communication",
     "description": "Combines a discipline-specific research report and proposal with professional communication practice. Activities include source documentation, interviews, résumés, and group presentations.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL#accord-1-heading-ENGL214"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL#accord-1-heading-ENGL214",
+    "books": [
+      {
+        "id": "successful-writing-at-work-11e",
+        "title": "Successful Writing at Work",
+        "authors": [
+          "Philip C. Kolin"
+        ],
+        "edition": "11th edition, Cengage Learning, 2017",
+        "isbn": "9781305667617",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf",
+        "url": "https://www.cengageasia.com/TitleDetails/isbn/9781305667617"
+      }
+    ]
   },
   {
     "credits": 2,
@@ -305,7 +321,30 @@
     "number": "111",
     "title": "Belief and Its Consequences",
     "description": "Examines the foundations of Islamic belief and the six pillars of faith. Discusses how beliefs shape conduct and considers common questions about faith and moderation.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS#accord-1-heading-IAS111"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS#accord-1-heading-IAS111",
+    "books": [
+      {
+        "id": "mithaq-2e",
+        "title": "ميثاق: مدخل إلى فقه أركان الإيمان",
+        "authors": [
+          "عبد الله بن حمد الركف"
+        ],
+        "edition": "الطبعة الثانية، سياق المعرفة للنشر والتوزيع، ١٤٤٥هـ / ٢٠٢٣م",
+        "isbn": "9786030482665",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf",
+        "url": "https://ibnaljawzi.com/QdmgQgv"
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "ias111-official-specification",
+        "title": "Official course specification and learning outcomes (Arabic)",
+        "url": "https://ias.kfupm.edu.sa/docs/default-source/default-document-library/ias-111_stamped.pdf"
+      }
+    ]
   },
   {
     "credits": 2,
@@ -314,7 +353,18 @@
     "number": "121",
     "title": "Language Foundation",
     "description": "Builds foundations in Arabic grammar and expression. Develops clear writing, speaking, and dialogue while examining contemporary issues in Arabic usage.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS#accord-1-heading-IAS121"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS#accord-1-heading-IAS121",
+    "books": [
+      {
+        "id": "maharat-lughawiyah-1-4e",
+        "title": "المهارات اللغوية: المستوى الأول",
+        "authors": [
+          "فريق من المتخصصين بكلية الآداب والعلوم الإنسانية، جامعة الملك عبد العزيز"
+        ],
+        "edition": "الطبعة الرابعة، خوارزم العلمية",
+        "url": "https://aljameah.com/products/%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%BA%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%A7%D9%88%D9%84"
+      }
+    ]
   },
   {
     "credits": 2,
