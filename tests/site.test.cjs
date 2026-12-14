@@ -42,8 +42,14 @@ const practicePage='courses/ics108/exam/index.html';
 
 (async()=>{
   let site=await open('index.html');
-  assert.equal(site.d.querySelectorAll('.main-nav a').length,3);
   assert.ok(site.d.querySelector('.main-nav a[href="saved/"]'));
+  assert.equal(site.d.querySelector('.main-nav a[href="cses/"]').textContent,'CSES');
+  const redirect=new JSDOM(fs.readFileSync(path.join(ROOT,'cses/index.html'),'utf8'));
+  assert.equal(redirect.window.document.querySelector('meta[http-equiv="refresh"]').content,'0;url=https://cses.fi/problemset/');
+  redirect.window.close();
+  const catalogSyllabus=site.d.querySelector('[data-course=ics108] a[download]');
+  assert.equal(catalogSyllabus.download,'ICS108_261.pdf');
+  assert.equal(catalogSyllabus.textContent,catalogSyllabus.download);
   assert.ok(site.d.querySelector('[data-course=ics480]'));
   assert.ok(site.d.querySelectorAll('.course-card').length>=58);
   assert.ok(!site.d.querySelector('[data-course=ics399], [data-course=aisc412], [data-course=coe485], [data-course=ae398]'));
@@ -63,6 +69,7 @@ const practicePage='courses/ics108/exam/index.html';
   assert.ok(site.d.querySelector('a[href="statistics/"]'));
   assert.ok(site.d.querySelector('.course-overview-grid > #overview'));
   assert.ok(site.d.querySelector('.course-overview-grid > #syllabus-history'));
+  assert.equal(site.d.querySelector('#syllabus-252 a[download]').download,'ICS108_252.pdf');
   assert.ok(site.d.querySelector('#archive-notes .file-row'));
   const courseTabs = [...site.d.querySelectorAll('#course-resource-nav a')];
   assert.deepEqual(courseTabs.slice(0,2).map(link=>link.textContent),['Old exams','Old quizzes']);
@@ -99,7 +106,9 @@ const practicePage='courses/ics108/exam/index.html';
   site.close();
 
   site=await open('courses/coe202/index.html');
-  assert.match(site.d.querySelector('.course-intro .card-actions a').textContent,/Lab \(261\)/);
+  const labSyllabus=site.d.querySelector('.course-intro .card-actions a[download]');
+  assert.equal(labSyllabus.download,'COE202_261_lab.pdf');
+  assert.equal(labSyllabus.textContent,labSyllabus.download);
   site.close();
 
   site=await open('courses/ics108/statistics/index.html');
@@ -155,6 +164,10 @@ const practicePage='courses/ics108/exam/index.html';
   assert.match(placements.find(row=>row.querySelector('th').textContent==='Senior Project II').textContent,/AE412/);
   site.d.querySelector('[data-view=electives]').click();
   assert.match(site.d.querySelector('.elective-requirements').textContent,/AE Elective/);
+  site.close();
+
+  site=await open(practicePage,{query:'?exam=252-final'});
+  assert.equal(site.d.querySelector('.exam-references a[download]').download,'ICS108_252.pdf');
   site.close();
 
   site=await open(practicePage,old);

@@ -15,8 +15,9 @@
   function escape(text) {
     return String(text).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   }
-  function buttonLink(href, text, primary = false) {
-    return `<a class="button ${primary ? 'primary' : 'quiet'}" href="${escape(href)}">${escape(text)}</a>`;
+  function buttonLink(href, text, primary = false, downloadName = '') {
+    const download = downloadName ? ` download="${escape(downloadName)}"` : '';
+    return `<a class="button ${primary ? 'primary' : 'quiet'}" href="${escape(href)}"${download}>${escape(text)}</a>`;
   }
   const examKey = exam => `${exam.term}-${exam.assessment}`;
   const examByKey = new Map(course.exams.map(exam=>[examKey(exam), exam]));
@@ -129,7 +130,7 @@
     const syllabus=course.syllabi.find(row=>row.term===exam.term&&!row.lab);
     const books=course.books.filter(row=>row.terms?.includes(exam.term));
     const links=[];
-    if (syllabus) links.push(buttonLink(courseFile(syllabus.file),`Syllabus (${exam.term})`));
+    if (syllabus) links.push(buttonLink(courseFile(syllabus.file),syllabus.download_name,false,syllabus.download_name));
     for (const book of books) {
       if (book.url||book.file||book.source_file) links.push(buttonLink(book.url||courseFile(book.file||book.source_file),book.title));
     }

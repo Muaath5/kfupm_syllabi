@@ -105,9 +105,11 @@ def course_file_url(cid, path):
     return 'courses/' + cid + '/' + quote(path, safe='/')
 
 
-def action(url, label, download=False, primary=False):
+def action(url, label, download: bool | str = False, primary=False):
     classes = 'button primary' if primary else 'button quiet'
     target = ' download' if download else ''
+    if isinstance(download, str):
+        target = f' download="{escape(download)}"'
     return f'<a class="{classes}" href="{escape(url)}"{target}>{escape(label)}</a>'
 
 
@@ -399,12 +401,17 @@ def source_link(course):
     return f'<a class="text-link" href="{escape(course["source_url"])}">Official bulletin</a>'
 
 
+def syllabus_download_name(cid, item):
+    return f'{cid.upper()}_{PurePosixPath(item["file"]).name}'
+
+
 def syllabus_buttons(cid, items, base, latest=False, placeholder=False):
     buttons = []
-    for lab, label in ((True, 'Lab'), (False, 'Syllabus')):
+    for lab in (True, False):
         available = [item for item in items if item['lab'] == lab]
         for item in available[:1] if latest else available:
-            buttons.append(action(base + course_file_url(cid, item['file']), f'{label} ({item["term"]})', download=True))
+            filename = syllabus_download_name(cid, item)
+            buttons.append(action(base + course_file_url(cid, item['file']), filename, download=filename))
         if not lab and not available and placeholder:
             buttons.append('<button class="button quiet" disabled>Syllabus (Coming Soon)</button>')
     return ''.join(buttons)
@@ -671,17 +678,23 @@ def shell(root, assets, page, title, content, site, base='', data=None, canonica
     scripts = ''
     if page=='exam':
         scripts = f'<script defer src="{base}assets/vendor/marked.umd.js"></script><script src="{base}{assets["MATH_CONFIG"]}"></script><script id="mathjax-script" defer src="{base}assets/vendor/mathjax-tex-svg.js"></script><script defer src="{base}{assets["EXAM"]}"></script>'
-    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics") and name=="catalog" else ""} href="{href}">{label}</a>' for name,href,label in [('catalog',base or './','Courses'),('compare',base+'compare/','Compare Majors'),('saved',base+'saved/','Saved')])
+    nav_links = (
+        ('catalog', base or './', 'Courses'),
+        ('compare', base+'compare/', 'Compare Majors'),
+        ('saved', base+'saved/', 'Saved'),
+        ('cses', base+'cses/', 'CSES'),
+    )
+    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics") and name=="catalog" else ""} href="{href}">{label}</a>' for name,href,label in nav_links)
     tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
     tokens.update(assets)
     template = (root/'layouts/base.html').read_text(encoding='utf-8')
     return re.sub(r'\{\{([A-Z_]+)\}\}', lambda match:tokens[match[1]], template)
 
 
-def redirect(output, old, new):
+def redirect(output, old, new, label='the course archive'):
     path = output / old
     path.parent.mkdir(parents=True,exist_ok=True)
-    path.write_text(f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url={escape(new)}"><title>Course archive</title><a href="{escape(new)}">Continue to the course archive</a></html>',encoding='utf-8')
+    path.write_text(f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,follow"><meta http-equiv="refresh" content="0;url={escape(new)}"><title>Redirecting</title><a href="{escape(new)}">Continue to {escape(label)}</a></html>',encoding='utf-8')
 
 
 def fingerprint_assets(output):
@@ -731,7 +744,11 @@ def build(root=ROOT):
         if any(any(fmt in exam['files'] for fmt in ('mcq','written','programming')) for exam in course['exams']):
             (path/'exam').mkdir()
             exercise = '<div id="exam-view"><p class="notice">Loading exam…</p></div><div id="print-area"></div>'
-            exam_data = {key:course[key] for key in ('id','code','title','exams','syllabi')}
+            exam_data = {key:course[key] for key in ('id','code','title','exams')}
+            exam_data['syllabi'] = [
+                {**item, 'download_name':syllabus_download_name(cid, item)}
+                for item in course['syllabi']
+            ]
             exam_data['books'] = course['resources'].get('books', [])
             exam_data['chapter_sets'] = course.get('chapter_sets', {})
             (path/'exam/index.html').write_text(shell(root,assets,'exam',course['code']+' Exam',exercise,site,'../../../',exam_data,f'courses/{cid}/exam/',noindex=True),encoding='utf-8')
@@ -740,6 +757,7 @@ def build(root=ROOT):
     redirect(output,'compare.html','compare/')
     redirect(output,'archive.html','./')
     redirect(output,'plans.html','compare/')
+    redirect(output,'cses/index.html','https://cses.fi/problemset/',label='CSES')
     (output/'404.html').write_text(shell(root,assets,'404','Page not found','<section class="page-intro"><h1>Page not found</h1>'+action(site['url'],'Browse courses')+'</section>',site,site['url'].rstrip('/')+'/',noindex=True),encoding='utf-8')
     urls = [site['url'].rstrip('/')+'/'+item for item in ('','compare/',*(f'courses/{cid}/' for cid in courses))]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{escape(url)}</loc></url>' for url in urls)+'</urlset>'
