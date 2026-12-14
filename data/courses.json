@@ -5,7 +5,7 @@
     "number": "200",
     "title": "Business and Entrepreneurship",
     "description": "Introduces how businesses operate, from economics and global markets to management, operations, marketing, accounting, and entrepreneurship. Examines the role of business ethics and social responsibility.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=BUS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=BUS#accord-1-heading-BUS200",
     "core": true
   },
   {
@@ -18,7 +18,7 @@
     "number": "392",
     "title": "Career Essentials",
     "description": "Develops problem-solving and critical-thinking skills for work. Covers job searches, applications, interviews, workplace culture, performance expectations, and continuing professional development.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CGS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CGS#accord-1-heading-CGS392",
     "core": true
   },
   {
@@ -29,7 +29,7 @@
     "number": "101",
     "title": "Principles of Chemical Science I",
     "description": "Covers atomic structure, periodic trends, chemical bonding, and quantitative relationships in reactions. Studies gases, liquids, solids, solutions, and heat changes, with laboratory work in general chemistry.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CHEM",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CHEM#accord-1-heading-CHEM101",
     "books": [
       {
         "title": "Chemistry",
@@ -55,7 +55,7 @@
     "number": "202",
     "title": "Digital Logic Design",
     "description": "Represents information in binary and uses Boolean algebra to analyze and design digital logic. Covers combinational circuits, timing, flip-flops, registers, and counters.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE202",
     "books": [
       {
         "title": "Introduction to Logic Design",
@@ -80,7 +80,7 @@
     "number": "203",
     "title": "Digital Logic Laboratory",
     "description": "Builds and tests digital circuits with logic components and FPGA boards. Introduces Verilog, schematic and HDL design entry, simulation, and hardware debugging.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE203"
   },
   {
     "credits": 3,
@@ -91,7 +91,7 @@
     "number": "233",
     "title": "Digital Logic and Computer Organization",
     "description": "Connects digital logic to computer organization. Covers combinational and sequential circuits, MIPS assembly, processor datapaths and pipelines, memory, caches, and performance.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE233"
   },
   {
     "credits": 3,
@@ -102,7 +102,7 @@
     "number": "241",
     "title": "Data and Computer Communications",
     "description": "Explains how data travels over communication channels. Studies bandwidth, noise, Fourier analysis, sampling, modulation, signal encoding, and physical and data-link protocols.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE241"
   },
   {
     "credits": 3,
@@ -111,8 +111,8 @@
     "number": "292",
     "title": "Introduction to Artificial Intelligence",
     "description": "Introduces AI through search, constraint problems, and logical reasoning. Studies classification, clustering, neural networks, computer vision, reinforcement learning, and ethical issues in AI.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
-    "requirements_note": "Pre-Requisites: ISE 291 Or DATA 211",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE292",
+    "requirements_note": "Prerequisite options: ISE291 or DATA211.",
     "books": [
       {
         "title": "Fundamentals of Artificial Intelligence",
@@ -146,8 +146,8 @@
     "number": "301",
     "title": "Computer Organization",
     "description": "Studies how software instructions run on a processor. Covers the MIPS instruction set, assembly programming, datapaths, pipelining, caches, and memory performance.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
-    "requirements_note": "Pre-Requisites: COE 202 And (ICS 104 Or ICS 102)",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE301",
+    "requirements_note": "Prerequisite options: ICS104 or ICS102.",
     "books": [
       {
         "title": "Computer Organization and Design: The Hardware/Software Interface",
@@ -161,6 +161,9 @@
         ],
         "source_file": "syllabi/261.pdf"
       }
+    ],
+    "prerequisites": [
+      "coe202"
     ]
   },
   {
@@ -169,8 +172,8 @@
     "number": "302",
     "title": "Design and Modeling of Digital Systems",
     "description": "Designs digital systems around datapaths and control units. Uses hardware description languages to model, synthesize, optimize, and implement designs on FPGAs.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
-    "requirements_note": "Pre-Requisites: COE 202 Or CISE 204 Or CIE 204"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE302",
+    "requirements_note": "Prerequisite options: COE202 or CISE204 or CIE204."
   },
   {
     "credits": 4,
@@ -179,8 +182,8 @@
     "number": "306",
     "title": "Introduction to Embedded Systems",
     "description": "Develops embedded systems with ARM microcontrollers. Covers memory and I/O, serial and parallel interfaces, pulse-width modulation, analog and digital conversion, and real-time operating system concepts.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
-    "requirements_note": "Pre-Requisites: (EE 236 Or EE 203) And (COE 301 Or COE 233)"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE306",
+    "requirements_note": "Prerequisite options: EE236 or EE203. Prerequisite options: COE301 or COE233."
   },
   {
     "credits": 4,
@@ -189,8 +192,8 @@
     "number": "344",
     "title": "Computer Networks",
     "description": "Studies Internet applications, socket programming, transport protocols, congestion control, routing, and link-layer communication. Includes local and wireless networks.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
-    "requirements_note": "Pre-Requisites: (COE 241 Or COE 341 Or EE 207 Or CISE 315 Or CIE 315) And (STAT 319 Or EE 315 Or STAT 201 Or ISE 205)"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE344",
+    "requirements_note": "Prerequisite options: COE241 or COE341 or EE207 or CISE315 or CIE315. Prerequisite options: STAT319 or EE315 or STAT201 or ISE205."
   },
   {
     "credits": 3,
@@ -198,8 +201,8 @@
     "number": "346",
     "title": "Computer and Network Security",
     "description": "Introduces security for computer systems and networks. Covers cryptographic protocols, access control, integrity checks, network monitoring, firewalls, malware, and hardware safeguards.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE346",
+    "requirements_note": "Prerequisite options: COE344 or ICS343 or EE400."
   },
   {
     "credits": 4,
@@ -211,7 +214,7 @@
     "number": "384",
     "title": "Fundamentals of Computer Engineering Design",
     "description": "Introduces computer engineering design through projects. Teams define problems, analyze user needs, generate and assess concepts, evaluate feasibility, and document their decisions.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE384"
   },
   {
     "credits": 0,
@@ -222,7 +225,7 @@
     "number": "399",
     "title": "Summer Training",
     "description": "Provides supervised experience in a professional computer engineering setting. Students document what they learned and present their training experience.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE399"
   },
   {
     "credits": 3,
@@ -231,7 +234,7 @@
     "number": "485",
     "title": "Senior Project",
     "description": "Carries a computer engineering project from feasibility and specifications through implementation. Emphasizes testing, debugging, and documenting the finished design.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE485"
   },
   {
     "credits": 3,
@@ -243,7 +246,7 @@
     "number": "236",
     "title": "Electronic Circuits",
     "description": "Analyzes electrical and electronic circuits using circuit laws, equivalent networks, and superposition. Introduces operational amplifiers, semiconductor devices, and their applications.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=EE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=EE#accord-1-heading-EE236"
   },
   {
     "credits": 1,
@@ -252,8 +255,8 @@
     "number": "237",
     "title": "Electronic Circuits Laboratory",
     "description": "Uses laboratory instruments to build and measure electronic circuits. Experiments apply diodes, transistors, and operational amplifiers in rectifiers, amplifiers, and digital logic.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=EE",
-    "requirements_note": "Pre-Requisites: EE 236* Or EE 203*"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=EE#accord-1-heading-EE237",
+    "requirements_note": "Corequisite options: EE236 or EE203."
   },
   {
     "credits": 3,
@@ -262,7 +265,7 @@
     "number": "101",
     "title": "Introduction to Academic Discourse",
     "description": "Develops academic reading and writing through drafting, peer feedback, and revision. Students practice several forms of academic prose and build reading strategies and vocabulary.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL#accord-1-heading-ENGL101"
   },
   {
     "credits": 3,
@@ -273,8 +276,8 @@
     "department": "ENGL",
     "number": "102",
     "title": "Introduction to Report Writing",
-    "description": "Prepares students to write research-based reports. Covers finding and evaluating sources, note-taking, APA documentation, drafting, revision, and academic integrity.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL"
+    "description": "Develop arguments in short research-based writing assignments. Evaluate sources, document them in APA style, revise drafts, and present findings.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL#accord-1-heading-ENGL102"
   },
   {
     "credits": 3,
@@ -286,7 +289,7 @@
     "number": "214",
     "title": "Academic and Professional Communication",
     "description": "Combines a discipline-specific research report and proposal with professional communication practice. Activities include source documentation, interviews, résumés, and group presentations.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ENGL#accord-1-heading-ENGL214"
   },
   {
     "credits": 2,
@@ -295,7 +298,7 @@
     "number": "111",
     "title": "Belief and Its Consequences",
     "description": "Examines the foundations of Islamic belief and the six pillars of faith. Discusses how beliefs shape conduct and considers common questions about faith and moderation.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS#accord-1-heading-IAS111"
   },
   {
     "credits": 2,
@@ -304,7 +307,7 @@
     "number": "121",
     "title": "Language Foundation",
     "description": "Builds foundations in Arabic grammar and expression. Develops clear writing, speaking, and dialogue while examining contemporary issues in Arabic usage.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS#accord-1-heading-IAS121"
   },
   {
     "credits": 2,
@@ -316,7 +319,7 @@
     "number": "212",
     "title": "Ethics and Governance",
     "description": "Studies professional ethics from an Islamic perspective through workplace cases. Covers employee responsibilities, misconduct, and the application of ethics in Saudi regulations and codes of conduct.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=IAS#accord-1-heading-IAS212"
   },
   {
     "credits": 3,
@@ -326,7 +329,7 @@
     "number": "104",
     "title": "Introduction to Programming in Python and C",
     "description": "Build programs in Python and C while learning control flow, functions, collections, files, error handling, and basic object-oriented ideas. Apply these tools to introductory problems from science, engineering, and business.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS104",
     "books": [
       {
         "title": "Programming in Python 3",
@@ -363,7 +366,7 @@
     "number": "108",
     "title": "Object-Oriented Programming",
     "description": "Uses Java to build object-oriented programs with inheritance, interfaces, polymorphism, generics, and collections. Also covers exceptions, file I/O, graphical interfaces, recursion, searching, and sorting.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS108",
     "archive_notes": [
       {
         "title": "Archive Notes",
@@ -523,7 +526,7 @@
     "number": "202",
     "title": "Data Structures and Algorithms",
     "description": "Analyzes the efficiency of algorithms and implements lists, stacks, queues, trees, graphs, and hash tables. Lab work applies data structures and recursive or greedy techniques to concrete problems.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS202",
     "archive_notes": [
       {
         "title": "Ics202 Archive Notes",
@@ -565,7 +568,7 @@
     "number": "253",
     "title": "Discrete Structures",
     "description": "Develop mathematical tools for computing through logic, proofs, sets, functions, and sequences. Learn induction and recursion, counting and discrete probability, and techniques for working with recurrence relations.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS253",
     "books": [
       {
         "title": "Discrete Mathematics and Its Applications",
@@ -589,7 +592,7 @@
     "number": "321",
     "title": "Database Systems",
     "description": "Learn how to model, design, and query relational databases. Explore data models, relational theory, SQL, query execution, transaction concurrency, and recovery.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS321",
     "books": [
       {
         "title": "Database Systems with SQL",
@@ -627,7 +630,7 @@
     "number": "343",
     "title": "Fundamentals of Computer Networks",
     "description": "Explains how Internet applications communicate across network layers. Covers DNS, TCP and UDP, congestion control, IP routing, local networks, and basic network security.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS343",
     "books": [
       {
         "title": "Computer Networking: A Top-Down Approach",
@@ -653,7 +656,7 @@
     "number": "344",
     "title": "Information Security",
     "description": "Examine threats to information systems and the controls used to protect them. Explore cryptography, authentication, secure coding, network defenses, risk assessment, and the ethical and legal context of security.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS344",
     "books": [
       {
         "title": "Security in Computing",
@@ -675,9 +678,9 @@
     "department": "ICS",
     "number": "353",
     "title": "Design and Analysis of Algorithms",
-    "description": "Analyzes algorithm efficiency and studies design approaches such as divide and conquer, dynamic programming, and backtracking. Introduces complexity classes and parallel algorithms.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
-    "requirements_note": "Pre-Requisites: ICS 202 And (ICS 253 Or MATH 210)",
+    "description": "Analyze the efficiency of iterative and recursive algorithms. Design algorithms with divide and conquer, dynamic programming, and backtracking. Study P and NP, computability, and parallel algorithms.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS353",
+    "requirements_note": "Prerequisite options: ICS253 or MATH210.",
     "books": [
       {
         "title": "Introduction to Algorithms: Design Techniques and Analysis",
@@ -690,6 +693,103 @@
         ],
         "source_file": "syllabi/261.pdf"
       }
+    ],
+    "quizzes": [
+      {
+        "term": 201,
+        "title": "Quiz 1 solution",
+        "file": "quizzes/201_Quiz 1 Solution .pdf"
+      },
+      {
+        "term": 201,
+        "title": "Quiz 1",
+        "file": "quizzes/201_Quiz 1.PNG"
+      },
+      {
+        "term": 201,
+        "title": "Quiz 2 solution",
+        "file": "quizzes/201_Quiz 2 Solution.pdf"
+      },
+      {
+        "term": 201,
+        "title": "Quiz 2",
+        "file": "quizzes/201_Quiz 2.PNG"
+      },
+      {
+        "term": 201,
+        "title": "Quiz 3 solution",
+        "file": "quizzes/201_Quiz 3 solution.pdf"
+      },
+      {
+        "term": 201,
+        "title": "Quiz 3",
+        "file": "quizzes/201_Quiz 3.PNG"
+      },
+      {
+        "term": 201,
+        "title": "Quiz 4 solution",
+        "file": "quizzes/201_Quiz 4 Solution.pdf"
+      },
+      {
+        "term": 201,
+        "title": "Quiz 4",
+        "file": "quizzes/201_Quiz 4.PNG"
+      },
+      {
+        "term": 201,
+        "title": "Quiz 5 solution",
+        "file": "quizzes/201_Quiz 5 Solution.pdf"
+      },
+      {
+        "term": 201,
+        "title": "Quiz 5",
+        "file": "quizzes/201_Quiz 5.PNG"
+      },
+      {
+        "term": 221,
+        "title": "Quiz 1 (solved)",
+        "file": "quizzes/221_Quiz1_Solved.pdf"
+      },
+      {
+        "term": 221,
+        "title": "Quiz 2 (solved)",
+        "file": "quizzes/221_Quiz2_Solved.pdf"
+      },
+      {
+        "term": 221,
+        "title": "Quiz 3 (solved)",
+        "file": "quizzes/221_Quiz3_Solved.pdf"
+      },
+      {
+        "term": 221,
+        "title": "Quiz 4 (solved)",
+        "file": "quizzes/221_Quiz4_Solved.pdf"
+      },
+      {
+        "term": 221,
+        "title": "Quiz 5 (solved)",
+        "file": "quizzes/221_Quiz5_Solved.pdf"
+      },
+      {
+        "term": 221,
+        "title": "Quiz 6 (solved)",
+        "file": "quizzes/221_Quiz6_Solved.pdf"
+      }
+    ],
+    "homeworks": [
+      {
+        "term": 261,
+        "title": "Homework 1",
+        "file": "assignments/261_Assignment1.pdf"
+      },
+      {
+        "term": 261,
+        "title": "Homework 2",
+        "file": "assignments/261_Assignment2.pdf"
+      }
+    ],
+    "prerequisites": [
+      "ics202"
     ]
   },
   {
@@ -697,15 +797,12 @@
     "prerequisites": [
       "ics253"
     ],
-    "corequisites": [
-      "stat201"
-    ],
     "department": "ICS",
     "number": "381",
     "title": "Principles of Artificial Intelligence",
     "description": "Surveys AI methods for search, constraint satisfaction, logical reasoning, and planning. Introduces learning and inference under uncertainty.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
-    "requirements_note": "Pre-Requisites: ICS 253 And (STAT 319* Or STAT 201*) Term 261 syllabus lists STAT201 as co-requisite."
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS381",
+    "requirements_note": "Corequisite options: STAT319 or STAT201. The term 261 syllabus specifies STAT201."
   },
   {
     "credits": 1,
@@ -719,7 +816,8 @@
     "number": "399",
     "title": "Summer Training",
     "description": "Applies computer science coursework during an eight-week placement in industry, business, or government. Students report on their progress and present what they learned.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS399",
+    "requirements_note": "Complete at least 85 credit hours and have a major GPA and cumulative GPA of at least 2.0."
   },
   {
     "credits": 3,
@@ -730,7 +828,7 @@
     "number": "410",
     "title": "Programming Languages",
     "description": "Compare imperative, object-oriented, functional, and logic programming through application development. Examine how language syntax and meaning are defined, and how interpreters, compilers, and virtual machines implement languages.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS410",
     "books": [
       {
         "title": "Concepts of Programming Languages",
@@ -757,7 +855,7 @@
     "number": "413",
     "title": "Senior Project I",
     "description": "Begins the two-part computer science capstone. Students form multidisciplinary teams, define the project, and plan how to manage the work.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS413"
   },
   {
     "credits": 3,
@@ -769,7 +867,7 @@
     "number": "414",
     "title": "Senior Project II",
     "description": "Continues the computer science capstone from planning to implementation. Teams use a software development lifecycle to build and communicate a prototype solution.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS414"
   },
   {
     "credits": 3,
@@ -778,8 +876,8 @@
     "number": "433",
     "title": "Operating Systems",
     "description": "Explores how operating systems manage processes, threads, memory, devices, and files. Covers scheduling, synchronization, and deadlocks, with hands-on Linux work.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS",
-    "requirements_note": "Pre-Requisites: COE 233 Or COE 301",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS433",
+    "requirements_note": "Prerequisite options: COE233 or COE301.",
     "books": [
       {
         "title": "Operating System Concepts",
@@ -803,8 +901,8 @@
     "number": "291",
     "title": "Introduction to Data Science",
     "description": "Introduces hands-on data science with statistics, programming, and SQL. Students prepare and visualize data, then fit and evaluate introductory regression, classification, and clustering models.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ISE",
-    "requirements_note": "Also requires MATH102 or MATH106.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ISE#accord-1-heading-ISE291",
+    "requirements_note": "Prerequisite options: MATH102 or MATH106.",
     "books": [
       {
         "title": "A Hands-On Introduction to Data Science",
@@ -829,7 +927,7 @@
     "number": "101",
     "title": "Calculus I",
     "description": "Introduces limits, continuity, and derivatives of functions of one variable. Uses derivative tests and the mean value theorem to analyze curves and solve optimization problems.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH#accord-1-heading-MATH101",
     "books": [
       {
         "title": "Calculus: Early Transcendental Functions",
@@ -856,7 +954,7 @@
     "number": "102",
     "title": "Calculus II",
     "description": "Develops integration techniques and applies integrals to geometry. Covers improper integrals, convergence tests, and approximating functions with Taylor and Maclaurin series.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH#accord-1-heading-MATH102",
     "books": [
       {
         "title": "Calculus: Early Transcendental Functions",
@@ -881,7 +979,7 @@
     "number": "201",
     "title": "Calculus III",
     "description": "Extends calculus to several variables. Uses vectors, polar and spatial coordinates, partial derivatives, and multiple integrals to study curves, surfaces, extrema, and volume.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH#accord-1-heading-MATH201",
     "books": [
       {
         "title": "Calculus: Early Transcendental Functions",
@@ -906,7 +1004,7 @@
     "number": "208",
     "title": "Introduction to Differential Equations and Linear Algebra",
     "description": "Combines linear algebra and differential equations. Covers linear systems, vector spaces, eigenvalues, and methods for solving first-order, higher-order, and systems of differential equations.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=MATH#accord-1-heading-MATH208",
     "books": [
       {
         "title": "Differential Equations and Linear Algebra",
@@ -928,8 +1026,8 @@
     "department": "PE",
     "number": "101",
     "title": "Health and Physical Education I",
-    "description": "Develops health-related fitness through assessment and physical activity. Students practice techniques and rules for selected sports and learn how to sustain fitness.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PE",
+    "description": "Assess health-related fitness and practice skills and rules for selected sports. Take part in fitness and movement activities.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PE#accord-1-heading-PE101",
     "core": true
   },
   {
@@ -940,7 +1038,7 @@
     "number": "101",
     "title": "General Physics I",
     "description": "Studies mechanics through motion, forces, energy, momentum, and rotation. Also covers gravitation, simple harmonic motion, and fluid mechanics, with recitation and laboratory work.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS#accord-1-heading-PHYS101",
     "books": [
       {
         "title": "Principles of Physics",
@@ -969,7 +1067,7 @@
     "number": "102",
     "title": "General Physics II",
     "description": "Continues general physics with waves, sound, and thermodynamics, followed by electric fields, capacitance, DC circuits, magnetism, and induction. Includes recitations and lab work.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS#accord-1-heading-PHYS102",
     "telegram_groups": [
       {
         "title": "PHYS102 Telegram group",
@@ -1008,7 +1106,7 @@
     "number": "201",
     "title": "Probability and Statistics for Engineers and Scientists",
     "description": "Uses probability distributions, estimation, hypothesis tests, and regression to analyze data. Software-based exercises apply these methods to practical problems.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT#accord-1-heading-STAT201"
   },
   {
     "credits": 3,
@@ -1019,7 +1117,7 @@
     "number": "319",
     "title": "Probability and Statistics for Engineers and Scientists",
     "description": "Applies probability models, statistical inference, and linear regression to engineering problems. Covers one-sample testing and software-based data analysis.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT#accord-1-heading-STAT319"
   },
   {
     "credits": 3,
@@ -1031,7 +1129,7 @@
     "number": "206",
     "title": "Introduction to Software Engineering",
     "description": "Learn how software projects move from requirements to design through a defined development process. Explore the responsibilities, professional standards, and ethical decisions involved in software engineering.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE206",
     "books": [
       {
         "title": "Software Engineering",
@@ -1055,7 +1153,7 @@
     "number": "216",
     "title": "Software Requirements Engineering",
     "description": "Covers how to elicit, analyze, validate, and document software requirements. A group project applies use cases, traceability, change management, and usability prototyping.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE216"
   },
   {
     "credits": 3,
@@ -1066,7 +1164,7 @@
     "number": "316",
     "title": "Software Design and Construction",
     "description": "Studies software architecture, design notations, and construction patterns. Explores how design decisions affect quality and how designs evolve as software changes.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE316"
   },
   {
     "credits": 3,
@@ -1074,8 +1172,11 @@
     "number": "326",
     "title": "Software Testing",
     "description": "Develops software test plans and cases throughout the development lifecycle. Covers coverage criteria, automation, static analysis, reviews, walkthroughs, and inspections.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE",
-    "requirements_note": "Pre-Requisites: SWE 206 And (ICS 253 Or MATH 210)"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE326",
+    "requirements_note": "Prerequisite options: ICS253 or MATH210.",
+    "prerequisites": [
+      "swe206"
+    ]
   },
   {
     "credits": 3,
@@ -1083,7 +1184,7 @@
     "number": "363",
     "title": "Web Engineering & Development",
     "description": "Build responsive web and mobile applications, connect interfaces to dynamic back ends and data sources, and explore development frameworks, application security, and solutions to practical problems.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE363",
     "telegram_groups": [
       {
         "title": "SWE363 Telegram group",
@@ -1097,7 +1198,7 @@
     "number": "387",
     "title": "Software Project Management",
     "description": "Applies project management to software development. Covers scheduling, cost, changes, risk, quality, communication, staffing, and development standards.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE387"
   },
   {
     "credits": 1,
@@ -1109,7 +1210,8 @@
     "number": "399",
     "title": "Summer Training",
     "description": "Applies software engineering during an eight-week professional placement. Students contribute to software-related work and report on the tools, practices, and experience gained.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE399",
+    "requirements_note": "Department approval is required."
   },
   {
     "credits": 0,
@@ -1121,7 +1223,7 @@
     "number": "413",
     "title": "Senior Design Project I",
     "description": "Starts the two-part software engineering capstone. Multidisciplinary teams define their projects, assign responsibilities, and establish a management plan.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE413"
   },
   {
     "credits": 3,
@@ -1133,7 +1235,7 @@
     "number": "414",
     "title": "Senior Design Project II",
     "description": "Completes the software engineering capstone. Teams carry out their project plans and deliver a prototype through the software development lifecycle.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE414"
   },
   {
     "credits": 3,
@@ -1141,8 +1243,11 @@
     "number": "439",
     "title": "Software Quality Engineering",
     "description": "Studies how to measure software quality. Covers measurement theory, empirical experiments, software metrics, and interpreting the results of quality evaluations.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE",
-    "requirements_note": "Pre-Requisites: SWE 316 And (STAT 319 Or STAT 201)"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE439",
+    "requirements_note": "Prerequisite options: STAT319 or STAT201.",
+    "prerequisites": [
+      "swe316"
+    ]
   },
   {
     "credits": 3,
@@ -1151,7 +1256,10 @@
     "title": "Introduction to Data Science",
     "description": "Introduces data preparation, exploratory analysis, and basic statistical learning.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA211",
-    "requirements_note": "Pre-Requisites: (MATH 102 Or MATH 106) And ICS 104"
+    "requirements_note": "Prerequisite options: MATH102 or MATH106.",
+    "prerequisites": [
+      "ics104"
+    ]
   },
   {
     "credits": 3,
@@ -1160,7 +1268,7 @@
     "title": "Cryptography and Blockchain Applications",
     "description": "Surveys cryptographic principles and how they relate to blockchain-based systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS440",
-    "requirements_note": "Pre-Requisites: (MATH 208 Or MATH 202 Or MATH 260 Or ICS 254) And (STAT 319 Or STAT 201)"
+    "requirements_note": "Prerequisite options: MATH208 or MATH202 or MATH260 or ICS254. Prerequisite options: STAT319 or STAT201."
   },
   {
     "credits": 3,
@@ -1169,7 +1277,7 @@
     "title": "Deep Learning",
     "description": "Studies neural network architectures, training principles, and evaluation for deep learning.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS471",
-    "requirements_note": "Pre-Requisites: (COE 292 Or ICS 381*) And (MATH 208 Or MATH 260 Or MATH 202 Or ICS 254) And (STAT 319 Or STAT 201)"
+    "requirements_note": "Requirement options: COE292 or ICS381*. An asterisk marks a corequisite. Prerequisite options: MATH208 or MATH260 or MATH202 or ICS254. Prerequisite options: STAT319 or STAT201."
   },
   {
     "credits": 3,
@@ -1178,7 +1286,7 @@
     "title": "Machine Learning",
     "description": "Introduces computational methods for learning from data and evaluating predictive models.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS485",
-    "requirements_note": "Pre-Requisites: (COE 292 Or ICS 381*) And (STAT 319 Or STAT 201) And (MATH 208 Or ICS 254 Or MATH 202 Or MATH 260)"
+    "requirements_note": "Requirement options: COE292 or ICS381*. An asterisk marks a corequisite. Prerequisite options: STAT319 or STAT201. Prerequisite options: MATH208 or ICS254 or MATH202 or MATH260."
   },
   {
     "credits": 3,
@@ -1187,7 +1295,7 @@
     "title": "Penetration Testing and Ethical Hacking",
     "description": "Studies ethical responsibilities, authorized security assessment, and vulnerability reporting.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS442",
-    "requirements_note": "Pre-Requisites: ICS 343 Or COE 344 Or COE 353"
+    "requirements_note": "Prerequisite options: ICS343 or COE344 or COE353."
   },
   {
     "credits": 1,
@@ -1249,7 +1357,7 @@
     "title": "Data Privacy",
     "description": "Surveys principles, risks, and safeguards for protecting the privacy of data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE426",
-    "requirements_note": "Pre-Requisites: COE 346* Or ICS 344*"
+    "requirements_note": "Corequisite options: COE346 or ICS344."
   },
   {
     "credits": 3,
@@ -1406,7 +1514,7 @@
     "title": "Integrated Circuits Analysis and Design",
     "description": "Analyzes and designs circuits for integrated semiconductor implementations.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE425",
-    "requirements_note": "Pre-Requisites: EE 203 Or EE 236"
+    "requirements_note": "Prerequisite options: EE203 or EE236."
   },
   {
     "credits": 3,
@@ -1445,7 +1553,7 @@
     "title": "Computer Architecture",
     "description": "Studies how processor organization, memory systems, and instruction execution affect computer performance.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE403",
-    "requirements_note": "Pre-Requisites: COE 301 Or COE 233 Or EE 390 Or CISE 414 Or CIE 414"
+    "requirements_note": "Prerequisite options: COE301 or COE233 or EE390 or CISE414 or CIE414."
   },
   {
     "credits": 3,
@@ -1501,7 +1609,7 @@
     "title": "Probability for Data Science",
     "description": "Introduces probability models and random variables as foundations for reasoning about data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA201",
-    "requirements_note": "Pre-Requisites: (STAT 201 Or STAT 319) And (MATH 208 Or MATH 225)"
+    "requirements_note": "Prerequisite options: STAT201 or STAT319. Prerequisite options: MATH208 or MATH225."
   },
   {
     "credits": 3,
@@ -1521,7 +1629,11 @@
     "title": "Data Engineering",
     "description": "Studies how data is collected, transformed, stored, and delivered for analysis.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA311",
-    "requirements_note": "Pre-Requisites: DATA 211 And ICS 202 And (MATH 208 Or MATH 225)"
+    "requirements_note": "Prerequisite options: MATH208 or MATH225.",
+    "prerequisites": [
+      "data211",
+      "ics202"
+    ]
   },
   {
     "credits": 3,
@@ -1530,7 +1642,7 @@
     "title": "Matrix Theory for Data Science",
     "description": "Develops matrix methods used in data modeling and computation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA321",
-    "requirements_note": "Pre-Requisites: MATH 208 Or MATH 225"
+    "requirements_note": "Prerequisite options: MATH208 or MATH225."
   },
   {
     "credits": 3,
@@ -1562,7 +1674,7 @@
     "title": "Statistical Methods for Data Science",
     "description": "Develops statistical methods for modeling data, drawing inferences, and evaluating results.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA341",
-    "requirements_note": "Pre-Requisites: STAT 201 Or STAT 214"
+    "requirements_note": "Prerequisite options: STAT201 or STAT214."
   },
   {
     "credits": 1,
@@ -1574,7 +1686,8 @@
     "prerequisites": [
       "engl214",
       "data311"
-    ]
+    ],
+    "requirements_note": "Complete at least 85 credit hours and have a major GPA and cumulative GPA of at least 2.0."
   },
   {
     "credits": 0,
@@ -1582,7 +1695,8 @@
     "number": "411",
     "title": "Senior Design Project I",
     "description": "Begins the capstone with project scoping, requirements, design planning, and teamwork.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA411"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA411",
+    "requirements_note": "Prerequisite: Department Approval."
   },
   {
     "credits": 3,
@@ -1626,7 +1740,7 @@
     "title": "Big Data Analytics",
     "description": "Studies techniques and systems for analyzing large datasets.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA471",
-    "requirements_note": "Pre-Requisites: (MATH 101 Or MATH 106) And (STAT 319 Or STAT 201)"
+    "requirements_note": "Prerequisite options: MATH101 or MATH106. Prerequisite options: STAT319 or STAT201."
   },
   {
     "credits": 1,
@@ -1647,7 +1761,7 @@
     "title": "Electric Energy Engineering",
     "description": "Introduces electrical energy conversion, equipment, and power system concepts.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE360",
-    "requirements_note": "Pre-Requisites: EE 203 Or EE 236 Or EE 201"
+    "requirements_note": "Prerequisite options: EE203 or EE236 or EE201."
   },
   {
     "credits": 3,
@@ -1667,7 +1781,10 @@
     "title": "Electricity and Magnetism I",
     "description": "Develops the theory of electric and magnetic fields and their interactions with matter.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS305",
-    "requirements_note": "Pre-Requisites: PHYS 102 And (MATH 208 Or PHYS 210)"
+    "requirements_note": "Prerequisite options: MATH208 or PHYS210.",
+    "prerequisites": [
+      "phys102"
+    ]
   },
   {
     "credits": 2,
@@ -1722,7 +1839,10 @@
     "title": "Summer Training",
     "description": "Provides supervised professional experience connected to the degree program during the summer term.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE399",
-    "requirements_note": "Pre-Requisites: ENGL 214 And EE 311"
+    "requirements_note": "Prerequisite: EE311.",
+    "prerequisites": [
+      "engl214"
+    ]
   },
   {
     "credits": 0,
@@ -1731,16 +1851,19 @@
     "title": "Senior Design Project I",
     "description": "Begins the capstone with project scoping, requirements, design planning, and teamwork.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE411",
-    "requirements_note": "Pre-Requisites: EE 310 Or EE 311*"
+    "requirements_note": "Requirement options: EE310 or EE311*. An asterisk marks a corequisite."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "390",
     "title": "Digital Systems Engineering",
-    "description": "Studies the organization, modeling, and design of digital systems.",
+    "description": "Study microcontroller and microprocessor architectures. Program in assembly and C and work with memory, peripherals, and interrupts.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE390",
-    "requirements_note": "Pre-Requisites: ICS 104 And (COE 202 Or EE 200)"
+    "requirements_note": "Prerequisite options: COE202 or EE200.",
+    "prerequisites": [
+      "ics104"
+    ]
   },
   {
     "credits": 3,
@@ -1793,7 +1916,11 @@
     "title": "Introduction to Materials",
     "description": "Relates the structure, processing, and properties of engineering materials.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MSE201",
-    "requirements_note": "Pre-Requisites: CHEM 101 And MATH 101 And (MSE 202* Or ME 217*)"
+    "requirements_note": "Corequisite options: MSE202 or ME217.",
+    "prerequisites": [
+      "chem101",
+      "math101"
+    ]
   },
   {
     "credits": 1,
@@ -1803,7 +1930,7 @@
     "has_lab": true,
     "description": "Measures and interprets material properties through laboratory experiments.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MSE202",
-    "requirements_note": "Pre-Requisites: MSE 201* Or ME 216*"
+    "requirements_note": "Corequisite options: MSE201 or ME216."
   },
   {
     "credits": 3,
@@ -1812,7 +1939,7 @@
     "title": "Dynamics",
     "description": "Applies kinematics and dynamics to the motion of particles and rigid bodies.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME201",
-    "requirements_note": "Pre-Requisites: CE 201 Or CE 202"
+    "requirements_note": "Prerequisite options: CE201 or CE202."
   },
   {
     "credits": 3,
@@ -1870,7 +1997,7 @@
     "title": "Manufacturing Processes",
     "description": "Surveys manufacturing methods and how process choices affect component properties and production.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME322",
-    "requirements_note": "Pre-Requisites: CE 101 Or ME 210 And (ME 216 Or MSE 201) And (ME 217 Or MSE 202)"
+    "requirements_note": "Prerequisite options: CE101 or ME210 and (ME216 or MSE201) and (ME217 or MSE202)."
   },
   {
     "credits": 1,
@@ -1969,7 +2096,13 @@
     "title": "System Dynamics & Control",
     "description": "Models dynamic mechanical systems and studies their feedback and control.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME401",
-    "requirements_note": "Pre-Requisites: ( (EE 234 Or EE 236) And (EE 235 Or EE 237) ) And (MATH 202 Or MATH 208) And ME 315 And ME 402*"
+    "requirements_note": "Prerequisite options: EE234 or EE236. Prerequisite options: EE235 or EE237. Prerequisite options: MATH202 or MATH208.",
+    "prerequisites": [
+      "me315"
+    ],
+    "corequisites": [
+      "me402"
+    ]
   },
   {
     "credits": 1,
@@ -1990,7 +2123,7 @@
     "title": "Senior Design Project I",
     "description": "Begins the capstone with project scoping, requirements, design planning, and teamwork.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME411",
-    "requirements_note": "Pre-Requisites: ME 307 Or ME 301"
+    "requirements_note": "Prerequisite options: ME307 or ME301."
   },
   {
     "credits": 3,
@@ -2280,7 +2413,7 @@
     "title": "Fluid Mechanics",
     "description": "Studies fluid properties, flow behavior, and pressure losses in chemical process equipment.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHE204",
-    "requirements_note": "Pre-Requisites: (MATH 202* Or MATH 208*) And (CHE 200 Or CHE 201 Or PETE 101 Or PETE 201)"
+    "requirements_note": "Corequisite options: MATH202 or MATH208. Prerequisite options: CHE200 or CHE201 or PETE101 or PETE201."
   },
   {
     "credits": 2,
@@ -2314,7 +2447,10 @@
     "title": "Heat Transfer",
     "description": "Analyzes conduction, convection, and radiation in heat transfer equipment.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHE300",
-    "requirements_note": "Pre-Requisites: (CHE 212 Or CHE 202) And CHE 204"
+    "requirements_note": "Prerequisite options: CHE212 or CHE202.",
+    "prerequisites": [
+      "che204"
+    ]
   },
   {
     "credits": 3,
@@ -2323,7 +2459,7 @@
     "title": "Chemical Engineering Thermodynamics",
     "description": "Applies thermodynamics to chemical processes and phase and chemical equilibria.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHE303",
-    "requirements_note": "Pre-Requisites: (CHE 212 Or CHE 202) And (MATH 202 Or MATH 208)"
+    "requirements_note": "Prerequisite options: CHE212 or CHE202. Prerequisite options: MATH202 or MATH208."
   },
   {
     "credits": 3,
@@ -2346,7 +2482,10 @@
     "title": "Physical Chemistry II: Kinetics and Spectroscopy",
     "description": "Studies chemical reaction rates and the use of spectroscopy to understand chemical systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM311",
-    "requirements_note": "Pre-Requisites: (CHEM 212 Or ME 203 Or CHE 200) And CHEM 312*"
+    "requirements_note": "Prerequisite options: CHEM212 or ME203 or CHE200.",
+    "corequisites": [
+      "chem312"
+    ]
   },
   {
     "credits": 1,
@@ -2491,7 +2630,7 @@
     "department": "ICS",
     "number": "355",
     "title": "Theory of Computing",
-    "description": "",
+    "description": "Analyze regular and context-free languages, finite automata, and the limits of computation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS355",
     "prerequisites": [
       "ics253"
@@ -2502,7 +2641,7 @@
     "department": "ICS",
     "number": "412",
     "title": "Compiler Construction Techniques",
-    "description": "",
+    "description": "Study how compilers analyze and translate source programs, including lexical analysis, parsing, and code generation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS412",
     "prerequisites": [
       "ics202",
@@ -2514,7 +2653,7 @@
     "department": "ICS",
     "number": "415",
     "title": "Computer Graphics",
-    "description": "",
+    "description": "Explore graphics hardware, drawing primitives, geometric transformations, and viewing techniques.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS415",
     "prerequisites": [
       "ics202"
@@ -2525,7 +2664,7 @@
     "department": "ICS",
     "number": "424",
     "title": "Advanced Database Systems",
-    "description": "",
+    "description": "Study advanced database topics such as data warehousing, transaction management, concurrency, and recovery.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS424",
     "prerequisites": [
       "ics321"
@@ -2536,16 +2675,16 @@
     "department": "ICS",
     "number": "437",
     "title": "Distributed Systems",
-    "description": "",
+    "description": "Study how networked components coordinate and share work in distributed systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS437",
-    "requirements_note": "Pre-Requisites: ICS 343 Or COE 344"
+    "requirements_note": "Prerequisite options: ICS343 or COE344."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "439",
     "title": "Cryptography in Quantum Era",
-    "description": "",
+    "description": "Compare conventional and quantum-era cryptography and study the mathematics behind them.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS439",
     "prerequisites": [
       "coe466"
@@ -2556,36 +2695,34 @@
     "department": "ICS",
     "number": "441",
     "title": "Digital Forensics Techniques",
-    "description": "",
+    "description": "Study digital evidence handling, storage media, file systems, and the phases of a forensic investigation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS441",
-    "prerequisites": [
-      "ics253"
-    ]
+    "requirements_note": "Prerequisite options: ICS253 or instructor consent."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "443",
     "title": "Network Design & Management",
-    "description": "",
+    "description": "Study design and operational management of computer networks, including configuration and monitoring.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS443",
-    "requirements_note": "Pre-Requisites: ICS 343 Or COE 344"
+    "requirements_note": "Prerequisite options: ICS343 or COE344."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "445",
     "title": "Network Management and Security",
-    "description": "",
+    "description": "Explore network management standards, monitoring systems, and defensive administration.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS445",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+    "requirements_note": "Prerequisite options: COE344 or ICS343 or EE400."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "446",
     "title": "Cluster Computing",
-    "description": "",
+    "description": "Study high-performance cluster architectures, performance measurement, and parallel programs that communicate by message passing.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS446",
     "prerequisites": [
       "ics202"
@@ -2596,9 +2733,9 @@
     "department": "ICS",
     "number": "447",
     "title": "Computer Network Technologies",
-    "description": "",
+    "description": "Analyze network performance, advanced architectures, and differentiated service in IP networks.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS447",
-    "requirements_note": "Pre-Requisites: ICS 343 Or COE 344"
+    "requirements_note": "Prerequisite options: ICS343 or COE344."
   },
   {
     "credits": 3,
@@ -2606,50 +2743,43 @@
     "number": "448",
     "title": "Network and Security Administration",
     "has_lab": true,
-    "description": "",
+    "description": "Study the configuration, maintenance, and defensive administration of network services.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS448",
-    "prerequisites": [
-      "ics344"
-    ]
+    "requirements_note": "Prerequisite options: ICS344 or instructor consent."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "473",
     "title": "Bioinformatics Mining and Algorithms",
-    "description": "",
+    "description": "Apply computational methods to biological data, including sequence comparison and protein structure analysis.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS473",
-    "prerequisites": [
-      "ics202",
-      "ics381"
-    ]
+    "requirements_note": "Prerequisite options: (ICS202 and ICS381) or instructor consent."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "474",
     "title": "Big Data Analytics",
-    "description": "",
+    "description": "Study predictive modeling, clustering, classification, and machine learning for large datasets.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS474",
-    "requirements_note": "Pre-Requisites: ISE 205 Or STAT 201 Or STAT 212 Or STAT 319 Or EE 315 Or STAT 213"
+    "requirements_note": "Prerequisite options: ISE205 or STAT201 or STAT212 or STAT319 or EE315 or STAT213."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "484",
     "title": "Arabic Computing",
-    "description": "",
+    "description": "Study Arabic text representation, Unicode, and software for processing and localizing Arabic content.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS484",
-    "prerequisites": [
-      "ics108"
-    ]
+    "requirements_note": "Prerequisite options: ICS108 or instructor consent."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "486",
     "title": "Agent-Based Systems and Swarm Intelligence",
-    "description": "",
+    "description": "Explore agent architectures, coordination in multi-agent systems, and swarm intelligence.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS486",
     "prerequisites": [
       "ics381"
@@ -2660,16 +2790,16 @@
     "department": "ICS",
     "number": "487",
     "title": "Intelligent Decision Support Systems",
-    "description": "",
+    "description": "Study how decision support systems use models and data to assist with complex decisions.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS487",
-    "requirements_note": "Pre-Requisites: ISE 205 Or STAT 319 Or EE 315 Or STAT 201"
+    "requirements_note": "Prerequisite options: ISE205 or STAT319 or EE315 or STAT201."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "488",
     "title": "Knowledge Based System and Soft Computing",
-    "description": "",
+    "description": "Explore how knowledge-based systems use soft computing to reason under uncertainty.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS488",
     "prerequisites": [
       "ics381"
@@ -2680,7 +2810,7 @@
     "department": "ICS",
     "number": "489",
     "title": "Applications of Machine Learning",
-    "description": "",
+    "description": "Study uses of machine learning in different fields and evaluate how models perform on applied problems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS489",
     "prerequisites": [
       "ics485"
@@ -2691,31 +2821,34 @@
     "department": "ICS",
     "number": "490",
     "title": "Special Topics I",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS490"
+    "description": "Explore a current topic in computer science or information systems selected for the offering.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS490",
+    "requirements_note": "Prerequisite: Senior Standing."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "491",
     "title": "Special Topics II",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS491"
+    "description": "Study an advanced topic in computer science or information systems. The focus varies by offering.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS491",
+    "requirements_note": "Prerequisite: Senior Standing."
   },
   {
     "credits": 3,
     "department": "ICS",
     "number": "497",
     "title": "Directed Undergraduate Research",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS497"
+    "description": "Conduct supervised computing research and learn how research findings are communicated.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS497",
+    "requirements_note": "Prerequisite: Instructor consent."
   },
   {
     "credits": 3,
     "department": "SWE",
     "number": "302",
     "title": "Game Programming",
-    "description": "",
+    "description": "Build games using programming, engine tools, simulation, graphics, and game logic.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE302",
     "prerequisites": [
       "swe206"
@@ -2726,7 +2859,7 @@
     "department": "SWE",
     "number": "321",
     "title": "Formal Methods and Models in Software Engineering",
-    "description": "",
+    "description": "Use mathematically rigorous languages and models to specify and design software.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE321",
     "prerequisites": [
       "ics202",
@@ -2738,7 +2871,7 @@
     "department": "SWE",
     "number": "416",
     "title": "Software Architecture",
-    "description": "",
+    "description": "Study architectural styles, patterns, and product lines used to structure software systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE416",
     "prerequisites": [
       "swe316"
@@ -2749,7 +2882,7 @@
     "department": "SWE",
     "number": "422",
     "title": "Usability Engineering",
-    "description": "",
+    "description": "Design and evaluate software interactions through a usability-focused development lifecycle.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE422",
     "prerequisites": [
       "swe206"
@@ -2760,7 +2893,7 @@
     "department": "SWE",
     "number": "436",
     "title": "Object-Oriented Design Patterns",
-    "description": "",
+    "description": "Select and apply object-oriented design patterns to recurring software design problems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE436",
     "prerequisites": [
       "swe316"
@@ -2771,24 +2904,25 @@
     "department": "SWE",
     "number": "440",
     "title": "Information Security Management",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE440"
+    "description": "Study organizational information security, including governance and risk management.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE440",
+    "requirements_note": "Prerequisite: Senior Standing."
   },
   {
     "credits": 3,
     "department": "SWE",
     "number": "455",
     "title": "Cloud Applications Engineering",
-    "description": "",
+    "description": "Design and develop software for cloud platforms using service-based and other architectural styles.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE455",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343"
+    "requirements_note": "Prerequisite options: COE344 or ICS343."
   },
   {
     "credits": 3,
     "department": "SWE",
     "number": "463",
     "title": "Mobile Application Development",
-    "description": "",
+    "description": "Build mobile applications for Android and iOS with platform tools and interface components.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE463",
     "prerequisites": [
       "ics108"
@@ -2799,7 +2933,7 @@
     "department": "SWE",
     "number": "487",
     "title": "Software Processes and Process Improvements",
-    "description": "",
+    "description": "Study software lifecycle standards and methods for analyzing and improving development processes.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE487",
     "prerequisites": [
       "swe387"
@@ -2810,16 +2944,18 @@
     "department": "SWE",
     "number": "490",
     "title": "Special Topics I",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE490"
+    "description": "Investigate a selected advanced topic in software engineering. Content varies by offering.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE490",
+    "requirements_note": "Prerequisite: Instructor consent."
   },
   {
     "credits": 3,
     "department": "SWE",
     "number": "491",
     "title": "Special Topics II",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE491"
+    "description": "Study a specialist software engineering topic selected for the offering.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE491",
+    "requirements_note": "Prerequisite: Instructor consent."
   },
   {
     "credits": 3,
@@ -2827,16 +2963,16 @@
     "number": "201",
     "title": "Principles of Accounting I",
     "has_lab": true,
-    "description": "",
+    "description": "Introduces how businesses record transactions and prepare and interpret income statements and balance sheets.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ACCT201",
-    "requirements_note": "Pre-Requisites: MIS 105"
+    "requirements_note": "Prerequisite: MIS105."
   },
   {
     "credits": 3,
     "department": "GS",
     "number": "355",
     "title": "Cultural Anthropology",
-    "description": "",
+    "description": "Examine cultural practices and beliefs, and their connections to language and identity.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS355",
     "prerequisites": [
       "engl102"
@@ -2847,7 +2983,7 @@
     "department": "AE",
     "number": "220",
     "title": "Introduction to Aerospace Engineering",
-    "description": "",
+    "description": "Introduces aerospace flight through the atmosphere, including airflow around wings and the forces acting on aircraft.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE220",
     "prerequisites": [
       "phys102"
@@ -2858,7 +2994,7 @@
     "department": "GS",
     "number": "420",
     "title": "Personality Psychology",
-    "description": "",
+    "description": "Compare theories of personality and methods for assessing individual differences in life and work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS420",
     "prerequisites": [
       "engl214"
@@ -2869,7 +3005,7 @@
     "department": "AE",
     "number": "403",
     "title": "Aerospace Materials",
-    "description": "",
+    "description": "Relates the structure, processing, and mechanical properties of metals to aerospace material selection.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE403"
   },
   {
@@ -2877,7 +3013,7 @@
     "department": "GS",
     "number": "424",
     "title": "Business Psychology",
-    "description": "",
+    "description": "Apply psychological research to organizational behavior, individual differences, and workplace decisions.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS424",
     "prerequisites": [
       "engl214"
@@ -2888,16 +3024,19 @@
     "department": "AE",
     "number": "410",
     "title": "Astronautics",
-    "description": "",
+    "description": "Studies spacecraft trajectories, propulsion, staging, orbital motion, and reentry.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE410",
-    "requirements_note": "Pre-Requisites: PHYS 102 And (MATH 208 Or MATH 202)"
+    "requirements_note": "Prerequisite options: MATH208 or MATH202.",
+    "prerequisites": [
+      "phys102"
+    ]
   },
   {
     "credits": 3,
     "department": "GS",
     "number": "426",
     "title": "Social psychology",
-    "description": "",
+    "description": "Study how social settings and group interactions influence attitudes and behavior.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS426",
     "prerequisites": [
       "engl214"
@@ -2908,7 +3047,7 @@
     "department": "AE",
     "number": "414",
     "title": "Flight and Air Traffic Control",
-    "description": "",
+    "description": "Explains how air traffic services use navigation, communications, and surveillance to manage aircraft safely.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE414"
   },
   {
@@ -2916,7 +3055,7 @@
     "department": "GS",
     "number": "434",
     "title": "Mass Media & Society",
-    "description": "",
+    "description": "Explore media institutions, their business models, and their influence on society.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS434",
     "prerequisites": [
       "engl214"
@@ -2927,7 +3066,7 @@
     "department": "AE",
     "number": "415",
     "title": "Flight and Aviation Safety",
-    "description": "",
+    "description": "Examines aviation safety regulation, human factors, operational risks, and accident investigation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE415"
   },
   {
@@ -2935,7 +3074,7 @@
     "department": "GS",
     "number": "447",
     "title": "Globalization",
-    "description": "",
+    "description": "Examine the origins and economic, political, and cultural dimensions of globalization.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS447",
     "prerequisites": [
       "engl214"
@@ -2946,7 +3085,7 @@
     "department": "AE",
     "number": "416",
     "title": "Flight and Aviation Management",
-    "description": "",
+    "description": "Studies how airlines organize their operations, schedule flights, plan fleets, and set prices.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE416"
   },
   {
@@ -2954,7 +3093,7 @@
     "department": "GS",
     "number": "454",
     "title": "Anthropology of Travel",
-    "description": "",
+    "description": "Study travel as a cultural practice, including its historical development and contemporary forms.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS454",
     "prerequisites": [
       "engl214"
@@ -2965,7 +3104,7 @@
     "department": "AE",
     "number": "417",
     "title": "Flight and Aviation Law",
-    "description": "",
+    "description": "Introduces the law governing aviation, including regulation, liability, aircraft transactions, and airspace.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE417"
   },
   {
@@ -2973,7 +3112,7 @@
     "department": "GS",
     "number": "457",
     "title": "Social Networks",
-    "description": "",
+    "description": "Analyze the structure and evolution of social networks using concepts and methods from network science.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS457",
     "prerequisites": [
       "engl214"
@@ -2984,7 +3123,7 @@
     "department": "AE",
     "number": "418",
     "title": "Flight and Aviation Economics",
-    "description": "",
+    "description": "Applies economics to airlines and airports, including costs, demand, revenue, and air cargo.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE418"
   },
   {
@@ -2992,7 +3131,7 @@
     "department": "HRM",
     "number": "301",
     "title": "Human Resources Management",
-    "description": "",
+    "description": "Study how organizations recruit, develop, appraise, and retain their employees.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=HRM301",
     "prerequisites": [
       "bus200",
@@ -3005,7 +3144,7 @@
     "number": "124",
     "title": "Computer Aided Architectural Design",
     "has_lab": true,
-    "description": "",
+    "description": "Uses digital design tools to create, manage, and communicate architectural drawings and models.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARC124"
   },
   {
@@ -3013,9 +3152,9 @@
     "department": "ISE",
     "number": "303",
     "title": "Operation Research I",
-    "description": "",
+    "description": "Formulate and solve operations research problems using linear programming, sensitivity analysis, and network models.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE303",
-    "requirements_note": "Pre-Requisites: MATH 208 Or MATH 260 Or MATH 202"
+    "requirements_note": "Prerequisite options: MATH208 or MATH260 or MATH202."
   },
   {
     "credits": 3,
@@ -3023,7 +3162,7 @@
     "number": "211",
     "title": "Building Materials",
     "has_lab": true,
-    "description": "",
+    "description": "Relates the behavior and properties of common building materials to their selection and use.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE211"
   },
   {
@@ -3031,7 +3170,7 @@
     "department": "ISE",
     "number": "307",
     "title": "Engineering Economic Analysis",
-    "description": "",
+    "description": "Compare engineering investments using cash flow, economic equivalence, and present worth.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE307"
   },
   {
@@ -3039,7 +3178,7 @@
     "department": "ARE",
     "number": "413",
     "title": "Construction Management",
-    "description": "",
+    "description": "Surveys construction bidding, contracts, project scheduling, cost control, and cash flow.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE413"
   },
   {
@@ -3047,7 +3186,7 @@
     "department": "ISE",
     "number": "429",
     "title": "Maintenance Planning and Control",
-    "description": "",
+    "description": "Plan maintenance operations, including forecasting workloads, allocating capacity, and scheduling replacements.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE429"
   },
   {
@@ -3055,15 +3194,16 @@
     "department": "ARE",
     "number": "431",
     "title": "Building Economy",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE431"
+    "description": "Evaluates buildings through cost estimation, depreciation, life-cycle costs, and cost-benefit analysis.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE431",
+    "requirements_note": "Prerequisite: Junior Standing."
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "225",
     "title": "Introduction to Linear Algebra",
-    "description": "",
+    "description": "Study linear systems, vector spaces, bases, and inner products.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH225",
     "prerequisites": [
       "math102"
@@ -3085,7 +3225,7 @@
     "department": "MATH",
     "number": "302",
     "title": "Engineering Mathematics",
-    "description": "",
+    "description": "Apply vector calculus and other mathematical tools to engineering problems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH302",
     "prerequisites": [
       "math201"
@@ -3097,25 +3237,25 @@
     "number": "318",
     "title": "Numerical & Statistical Methodes in Civil Engineering",
     "has_lab": true,
-    "description": "",
+    "description": "Uses numerical and statistical methods to solve civil engineering equations, fit data, and analyze error.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE318",
-    "requirements_note": "Pre-Requisites: (MATH 208 Or MATH 202) And (ICS 104 Or ICS 103)"
+    "requirements_note": "Prerequisite options: MATH208 or MATH202. Prerequisite options: ICS104 or ICS103."
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "315",
     "title": "Development of Mathematics",
-    "description": "",
+    "description": "Trace the development of number systems and algebra across civilizations.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH315",
-    "requirements_note": "Pre-Requisites: MATH 102 Or MATH 106"
+    "requirements_note": "Prerequisite options: MATH102 or MATH106."
   },
   {
     "credits": 3,
     "department": "CE",
     "number": "422",
     "title": "Construction Management and Economy",
-    "description": "",
+    "description": "Examines construction delivery, professional obligations, contracts, project scheduling, and cost estimation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE422"
   },
   {
@@ -3123,79 +3263,85 @@
     "department": "MATH",
     "number": "333",
     "title": "Methods of Applied Mathematics",
-    "description": "",
+    "description": "Study special functions and vector calculus methods used in mathematical modeling.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH333",
-    "requirements_note": "Pre-Requisites: MATH 201 And (MATH 202 Or MATH 208 Or MATH 260)"
+    "requirements_note": "Prerequisite options: MATH202 or MATH208 or MATH260.",
+    "prerequisites": [
+      "math201"
+    ]
   },
   {
     "credits": 3,
     "department": "CIE",
     "number": "301",
     "title": "Numerical Methods",
-    "description": "",
+    "description": "Uses numerical algorithms for equations, interpolation, regression, differentiation, integration, and differential equations.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE301",
-    "requirements_note": "Pre-Requisites: (ICS 104 Or ICS 102 Or ICS 103 Or ICS 101) And MATH 201"
+    "requirements_note": "Prerequisite options: ICS104 or ICS102 or ICS103 or ICS101.",
+    "prerequisites": [
+      "math201"
+    ]
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "341",
     "title": "Real Analysis I",
-    "description": "",
+    "description": "Develop rigorous arguments about real numbers, limits, continuity, differentiability, and integration.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH341",
-    "requirements_note": "Pre-Requisites: MATH 210 Or MATH 232 Or ICS 253"
+    "requirements_note": "Prerequisite options: MATH210 or MATH232 or ICS253."
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "405",
     "title": "Learning from Data",
-    "description": "",
+    "description": "Use matrix methods, probability models, and statistical tools to learn from data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH405",
-    "requirements_note": "Pre-Requisites: (MATH 102 Or MATH 106) And (STAT 201 Or STAT 212 Or STAT 319 Or ISE 205) And (ICS 103 Or ICS 104)"
+    "requirements_note": "Prerequisite options: MATH102 or MATH106. Prerequisite options: STAT201 or STAT212 or STAT319 or ISE205. Prerequisite options: ICS103 or ICS104."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "402",
     "title": "Computer System Performance Evaluation",
-    "description": "",
+    "description": "Evaluates computer systems using performance metrics, workload models, and probability.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE402",
-    "requirements_note": "Pre-Requisites: STAT 319 Or EE 315 Or ISE 205 Or STAT 201"
+    "requirements_note": "Prerequisite options: STAT319 or EE315 or ISE205 or STAT201."
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "451",
     "title": "Differentia Geometry",
-    "description": "",
+    "description": "Study the geometry of curves and surfaces in three dimensions, including curvature and torsion.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH451",
-    "requirements_note": "Pre-Requisites: MATH 208 Or MATH 260 Or MATH 225 Or MATH 280 Or MATH 302"
+    "requirements_note": "Prerequisite options: MATH208 or MATH260 or MATH225 or MATH280 or MATH302."
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "467",
     "title": "Graph Theory",
-    "description": "",
+    "description": "Study properties of graphs, directed graphs, and trees, including connectivity and Eulerian circuits.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH467",
-    "requirements_note": "Pre-Requisites: MATH 208 Or MATH 260 Or MATH 225 Or MATH 280 Or MATH 302"
+    "requirements_note": "Prerequisite options: MATH208 or MATH260 or MATH225 or MATH280 or MATH302."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "405",
     "title": "Design and Modeling of Digital Systems",
-    "description": "",
+    "description": "Uses hardware models to represent digital behavior, concurrent operations, and timing.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE405",
-    "requirements_note": "Pre-Requisites: COE 202 Or EE 200"
+    "requirements_note": "Prerequisite options: COE202 or EE200."
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "474",
     "title": "Linear & Nonlinear Programming",
-    "description": "",
+    "description": "Study the formulation and solution of linear and nonlinear optimization problems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH474",
     "prerequisites": [
       "math201"
@@ -3206,16 +3352,16 @@
     "department": "COE",
     "number": "420",
     "title": "Parallel Computing",
-    "description": "",
+    "description": "Studies parallel architectures, task mapping, communication, and performance measurement.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE420",
-    "requirements_note": "Pre-Requisites: COE 301 Or COE 233 Or EE 390 Or CISE 414 Or CIE 414"
+    "requirements_note": "Prerequisite options: COE301 or COE233 or EE390 or CISE414 or CIE414."
   },
   {
     "credits": 3,
     "department": "ME",
     "number": "424",
     "title": "Maintenance Engineering",
-    "description": "",
+    "description": "Study how condition monitoring and maintenance methods support reliable machines, plants, and structures.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME424"
   },
   {
@@ -3223,16 +3369,16 @@
     "department": "COE",
     "number": "422",
     "title": "Real Time Systems",
-    "description": "",
+    "description": "Analyzes task deadlines and scheduling in systems with hard or soft timing requirements.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE422",
-    "requirements_note": "Pre-Requisites: COE 306 Or EE 390 Or CISE 414 Or CIE 414"
+    "requirements_note": "Prerequisite options: COE306 or EE390 or CISE414 or CIE414."
   },
   {
     "credits": 3,
     "department": "MGT",
     "number": "210",
     "title": "Business Communication",
-    "description": "",
+    "description": "Practice communication formats and styles used in professional and organizational settings.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MGT210",
     "prerequisites": [
       "engl214"
@@ -3243,7 +3389,7 @@
     "department": "COE",
     "number": "443",
     "title": "High Speed Networks",
-    "description": "",
+    "description": "Studies high-speed networks and how protocols support different traffic and service requirements.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE443",
     "prerequisites": [
       "coe344"
@@ -3254,7 +3400,7 @@
     "department": "MGT",
     "number": "301",
     "title": "Principles of Management",
-    "description": "",
+    "description": "Study management theories and the functions of planning, organizing, staffing, leading, and controlling.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MGT301"
   },
   {
@@ -3262,7 +3408,7 @@
     "department": "COE",
     "number": "445",
     "title": "Internet Information Services",
-    "description": "",
+    "description": "Examines Internet services, modern network protocols, and future Internet architectures.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE445",
     "prerequisites": [
       "coe344"
@@ -3273,7 +3419,7 @@
     "department": "MGT",
     "number": "310",
     "title": "Organization Behavior",
-    "description": "",
+    "description": "Explore how individuals and groups behave at work and how managers influence that behavior.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MGT310",
     "prerequisites": [
       "bus200",
@@ -3285,9 +3431,9 @@
     "department": "COE",
     "number": "446",
     "title": "Mobile Computing",
-    "description": "",
+    "description": "Studies communication and computing across mobile devices and changing wireless connections.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE446",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+    "requirements_note": "Prerequisite options: COE344 or ICS343 or EE400."
   },
   {
     "credits": 3,
@@ -3295,16 +3441,16 @@
     "number": "300",
     "title": "Fundamentals of Electronic Commerce",
     "has_lab": true,
-    "description": "",
+    "description": "Study online business models, commerce infrastructure, payment systems, and transaction security.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MIS300",
-    "requirements_note": "Pre-Requisites: MIS 215 Or ICS 102 Or MIS 250"
+    "requirements_note": "Prerequisite options: MIS215 or ICS102 or MIS250."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "484",
     "title": "Introduction to Robotics",
-    "description": "",
+    "description": "Introduces robot types, motion models, sensors, and robotic system applications.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE484"
   },
   {
@@ -3312,7 +3458,7 @@
     "department": "MKT",
     "number": "250",
     "title": "Principles of Marketing",
-    "description": "",
+    "description": "Study basic marketing concepts and how they inform decisions about customers, offerings, and markets.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MKT250",
     "prerequisites": [
       "engl102",
@@ -3324,16 +3470,16 @@
     "department": "COE",
     "number": "488",
     "title": "Data Acquisition Interfacing",
-    "description": "",
+    "description": "Examines how instruments sample signals and transfer measurements to computing systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE488",
-    "requirements_note": "Pre-Requisites: COE 301 Or COE 205"
+    "requirements_note": "Prerequisite options: COE301 or COE205."
   },
   {
     "credits": 3,
     "department": "ECON",
     "number": "101",
     "title": "Principles Of Microeconomics",
-    "description": "",
+    "description": "Introduces how prices, incentives, and market structures influence decisions by households and firms.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ECON101"
   },
   {
@@ -3341,7 +3487,7 @@
     "department": "PHYS",
     "number": "203",
     "title": "Electrical and Magnetic Properties of Materials",
-    "description": "",
+    "description": "Link atomic structure and bonding to the electrical and magnetic properties of solids.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS203"
   },
   {
@@ -3349,7 +3495,7 @@
     "department": "ECON",
     "number": "403",
     "title": "Engineering Economics",
-    "description": "",
+    "description": "Uses economic analysis to compare engineering alternatives and assess project value.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ECON403"
   },
   {
@@ -3357,7 +3503,7 @@
     "department": "PHYS",
     "number": "204",
     "title": "General Physics III",
-    "description": "",
+    "description": "Study electromagnetic waves, optics, relativity, and introductory quantum physics.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS204",
     "prerequisites": [
       "phys102"
@@ -3368,7 +3514,7 @@
     "department": "EE",
     "number": "202",
     "title": "Electrical Circuits I",
-    "description": "",
+    "description": "Analyzes resistive electrical networks using circuit laws, equivalent circuits, and network theorems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE202",
     "prerequisites": [
       "math102",
@@ -3381,7 +3527,7 @@
     "number": "211",
     "title": "Optics",
     "has_lab": true,
-    "description": "",
+    "description": "Study light propagation, image formation, and the wave behavior of light.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS211"
   },
   {
@@ -3390,7 +3536,7 @@
     "number": "204",
     "title": "Fundamentals of Electrical Circuits (Non EE students)",
     "has_lab": true,
-    "description": "",
+    "description": "Introduces circuit analysis for non-EE students, including resistive networks and basic electrical laws.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE204",
     "prerequisites": [
       "math102",
@@ -3403,7 +3549,7 @@
     "number": "212",
     "title": "Modern Physics",
     "has_lab": true,
-    "description": "",
+    "description": "Explore special relativity, wave-particle duality, and introductory quantum mechanics.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS212"
   },
   {
@@ -3411,7 +3557,7 @@
     "department": "EE",
     "number": "206",
     "title": "Introduction to Electrical Systems and Computations",
-    "description": "",
+    "description": "Surveys circuits, energy, signals, communication, and control as foundations of electrical engineering.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE206",
     "prerequisites": [
       "phys102"
@@ -3422,7 +3568,7 @@
     "department": "PHYS",
     "number": "215",
     "title": "Introduction to Astronomy",
-    "description": "",
+    "description": "Explore astronomical observations, the solar system, and the structure and evolution of the universe.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS215",
     "prerequisites": [
       "phys102"
@@ -3433,7 +3579,7 @@
     "department": "PHYS",
     "number": "261",
     "title": "Energy",
-    "description": "",
+    "description": "Compare energy resources and technologies for producing, transporting, and consuming energy.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS261"
   },
   {
@@ -3442,7 +3588,7 @@
     "number": "202",
     "title": "Applied Geosciences for Scientists and Engineers",
     "has_lab": true,
-    "description": "",
+    "description": "Apply geoscience to engineering problems involving geological hazards, natural resources, and Earth materials.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOL202"
   },
   {
@@ -3450,7 +3596,7 @@
     "department": "PHYS",
     "number": "271",
     "title": "Introduction to Special Relativity",
-    "description": "",
+    "description": "Apply Lorentz transformations and four-vectors to problems in special relativity.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS271"
   },
   {
@@ -3458,7 +3604,7 @@
     "department": "GEOL",
     "number": "303",
     "title": "Sustaining The Earth",
-    "description": "",
+    "description": "Examine sustainability challenges involving biodiversity, food, soils, and humanity's use of natural resources.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOL303"
   },
   {
@@ -3466,16 +3612,16 @@
     "department": "PHYS",
     "number": "301",
     "title": "Classical Mechanics I",
-    "description": "",
+    "description": "Study conservation laws, oscillations, gravitation, and variational approaches to classical motion.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS301",
-    "requirements_note": "Pre-Requisites: MATH 208 Or PHYS 210"
+    "requirements_note": "Prerequisite options: MATH208 or PHYS210."
   },
   {
     "credits": 3,
     "department": "GEOP",
     "number": "202",
     "title": "Introduction to Geophysics",
-    "description": "",
+    "description": "Explore how gravity, seismic waves, magnetism, heat, and other measurements reveal Earth's structure.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOP202",
     "prerequisites": [
       "math102",
@@ -3487,7 +3633,7 @@
     "department": "GS",
     "number": "318",
     "title": "World Civilizations",
-    "description": "",
+    "description": "Trace developments and encounters across major world civilizations, including Europe, East Asia, and the Middle East.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS318",
     "prerequisites": [
       "engl102"
@@ -3498,16 +3644,19 @@
     "department": "STAT",
     "number": "301",
     "title": "Probability Theory and Mathematical Statistics",
-    "description": "",
+    "description": "Develop probability from its axioms and apply it to statistical inference.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=STAT301",
-    "requirements_note": "Pre-Requisites: MATH 201 And (STAT 201 Or STAT 212 Or STAT 214 Or STAT 319 Or ISE 315)"
+    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or STAT319 or ISE315.",
+    "prerequisites": [
+      "math201"
+    ]
   },
   {
     "credits": 3,
     "department": "GS",
     "number": "321",
     "title": "Principles of Human Behavior",
-    "description": "",
+    "description": "Use psychological theories and research to explain behavior, thought, learning, and motivation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS321",
     "prerequisites": [
       "engl102"
@@ -3518,16 +3667,16 @@
     "department": "STAT",
     "number": "310",
     "title": "Regression Analysis",
-    "description": "",
+    "description": "Fit and evaluate linear regression models using estimation, inference, and diagnostic tools.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=STAT310",
-    "requirements_note": "Pre-Requisites: STAT 201 Or STAT 212 Or STAT 214 Or STAT 319 Or ISE 315"
+    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or STAT319 or ISE315."
   },
   {
     "credits": 3,
     "department": "GS",
     "number": "332",
     "title": "Principles of Sociology",
-    "description": "",
+    "description": "Use sociological theory and research to examine institutions, culture, and social relationships.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS332",
     "prerequisites": [
       "engl102"
@@ -3538,16 +3687,16 @@
     "department": "STAT",
     "number": "320",
     "title": "Statistical Quality Control",
-    "description": "",
+    "description": "Use control charts and process capability measures to assess manufacturing and service quality.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=STAT320",
-    "requirements_note": "Pre-Requisites: STAT 201 Or STAT 212 Or STAT 214 Or STAT 319 Or ISE 315"
+    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or STAT319 or ISE315."
   },
   {
     "credits": 3,
     "department": "GS",
     "number": "336",
     "title": "Work & Society",
-    "description": "",
+    "description": "Examine how industrialization, employment, and management shape workers and social life.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS336",
     "prerequisites": [
       "engl102"
@@ -3558,7 +3707,7 @@
     "department": "GS",
     "number": "342",
     "title": "International Relations",
-    "description": "",
+    "description": "Study interactions among states and international institutions through major theories of international relations.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GS342",
     "prerequisites": [
       "engl102"
@@ -3569,15 +3718,16 @@
     "department": "SWE",
     "number": "497",
     "title": "Undergraduate Research",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE497"
+    "description": "Conduct supervised software engineering research and learn how findings are published.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE497",
+    "requirements_note": "Prerequisite: Instructor consent."
   },
   {
     "credits": 3,
     "department": "AS",
     "number": "201",
     "title": "Financial Mathematics",
-    "description": "",
+    "description": "Applies compound interest, annuities, amortization, and yield calculations to borrowing and investment.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AS201",
     "prerequisites": [
       "math102"
@@ -3589,7 +3739,7 @@
     "number": "233",
     "title": "Biology for Engineers",
     "has_lab": true,
-    "description": "",
+    "description": "Introduces cell structure, metabolism, reproduction, and other principles of biology for engineering students.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOL233"
   },
   {
@@ -3598,7 +3748,7 @@
     "number": "201",
     "title": "Physical Geology",
     "has_lab": true,
-    "description": "",
+    "description": "Study Earth's materials, structure, and evolution through rocks, minerals, tectonics, and surface processes.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOL201"
   },
   {
@@ -3606,7 +3756,7 @@
     "department": "GEOP",
     "number": "472",
     "title": "Meteorology & Climatology",
-    "description": "",
+    "description": "Study atmospheric processes, weather systems, and the factors that shape climate.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOP472"
   },
   {
@@ -3614,43 +3764,46 @@
     "department": "MATH",
     "number": "372",
     "title": "Quantitative Methods for Actuaries",
-    "description": "",
+    "description": "Apply optimization and numerical methods to quantitative problems in actuarial science.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH372",
-    "requirements_note": "Pre-Requisites: MATH 201 And (ICS 101 Or ICS 102 Or ICS 103)"
+    "requirements_note": "Prerequisite options: ICS101 or ICS102 or ICS103.",
+    "prerequisites": [
+      "math201"
+    ]
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "432",
     "title": "Applied Matrix Theory",
-    "description": "",
+    "description": "Apply matrix theory, eigenvalue methods, and canonical forms to linear systems and quadratic forms.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH432",
-    "requirements_note": "Pre-Requisites: MATH 208 Or MATH 225 Or MATH 302 Or MATH 260 Or MATH 280"
+    "requirements_note": "Prerequisite options: MATH208 or MATH225 or MATH302 or MATH260 or MATH280."
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "434",
     "title": "Calculus of Variations and Optimal Control",
-    "description": "",
+    "description": "Study variational methods and the necessary conditions for optimal control.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH434",
-    "requirements_note": "Pre-Requisites: MATH 202 Or MATH 208 Or MATH 260"
+    "requirements_note": "Prerequisite options: MATH202 or MATH208 or MATH260."
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "435",
     "title": "Ordinary Differential Equations",
-    "description": "",
+    "description": "Analyze differential equations and initial value problems, including existence, uniqueness, and sensitivity to initial conditions.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH435",
-    "requirements_note": "Pre-Requisites: MATH 208 Or MATH 260 Or (MATH 202 And (MATH 225 Or MATH 280) )"
+    "requirements_note": "Prerequisite options: MATH208 or MATH260 or (MATH202 and (MATH225 or MATH280) )."
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "445",
     "title": "Introduction to Complex Variables",
-    "description": "",
+    "description": "Study analytic functions, contour integration, Laurent series, and residues.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH445",
     "prerequisites": [
       "math201"
@@ -3661,7 +3814,7 @@
     "department": "MATH",
     "number": "463",
     "title": "Applied Combinatorics",
-    "description": "",
+    "description": "Use counting techniques, binomial and multinomial coefficients, and induction to solve combinatorial problems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH463",
     "prerequisites": [
       "math201"
@@ -3672,16 +3825,19 @@
     "department": "MATH",
     "number": "475",
     "title": "Engineering Design Optimization",
-    "description": "",
+    "description": "Formulate and solve engineering design problems using simulation, sensitivity analysis, and large-scale optimization.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH475",
-    "requirements_note": "Pre-Requisites: (MATH 104 Or MATH 201) And ICS 104 And MATH 373"
+    "requirements_note": "Prerequisite options: MATH104 or MATH201. Prerequisite: MATH373.",
+    "prerequisites": [
+      "ics104"
+    ]
   },
   {
     "credits": 3,
     "department": "PHYS",
     "number": "213",
     "title": "Modern Physics",
-    "description": "",
+    "description": "Study relativity, quantum descriptions of light and matter, and phenomena such as tunneling.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS213",
     "prerequisites": [
       "phys102"
@@ -3692,7 +3848,7 @@
     "department": "COE",
     "number": "401",
     "title": "Modeling and Simulation of Computer and Network Systems",
-    "description": "",
+    "description": "Uses probability, random variables, and simulation to study computer and network systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE401"
   },
   {
@@ -3700,7 +3856,7 @@
     "department": "COE",
     "number": "408",
     "title": "Reconfigurable Computing",
-    "description": "",
+    "description": "Studies FPGA architectures and design workflows for implementing reconfigurable computing systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE408",
     "prerequisites": [
       "coe302"
@@ -3711,7 +3867,7 @@
     "department": "COE",
     "number": "409",
     "title": "Special Topics in Computer Architecture and Digital Systems Design",
-    "description": "",
+    "description": "Explores a selected topic in computer architecture or digital systems design.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE409"
   },
   {
@@ -3719,7 +3875,7 @@
     "department": "COE",
     "number": "421",
     "title": "Fault Tolerant Computing",
-    "description": "",
+    "description": "Examines faults, redundancy, and measures of dependability in computer systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE421"
   },
   {
@@ -3727,7 +3883,7 @@
     "department": "COE",
     "number": "423",
     "title": "Distributed Systems",
-    "description": "",
+    "description": "Studies the design of distributed systems, including communication between components and coordination.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE423"
   },
   {
@@ -3735,7 +3891,7 @@
     "department": "COE",
     "number": "424",
     "title": "Introduction to Smart Cards & RFID Technology",
-    "description": "",
+    "description": "Compares contact and contactless smart cards and introduces RFID systems and applications.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE424"
   },
   {
@@ -3743,7 +3899,7 @@
     "department": "COE",
     "number": "425",
     "title": "Data Management Systems",
-    "description": "",
+    "description": "Examines how systems acquire, distribute, store, and organize data for analysis.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE425"
   },
   {
@@ -3751,7 +3907,7 @@
     "department": "COE",
     "number": "427",
     "title": "Distributed Computing",
-    "description": "",
+    "description": "Studies distributed application models, concurrent tasks, and communication between processes.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE427"
   },
   {
@@ -3759,7 +3915,7 @@
     "department": "COE",
     "number": "429",
     "title": "Special Topics in Parallel and Distributed Systems",
-    "description": "",
+    "description": "Explores a selected topic in parallel or distributed systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE429"
   },
   {
@@ -3767,25 +3923,25 @@
     "department": "COE",
     "number": "441",
     "title": "Local Area Networks",
-    "description": "",
+    "description": "Analyzes local network topologies, transmission methods, and performance tradeoffs.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE441",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+    "requirements_note": "Prerequisite options: COE344 or ICS343 or EE400."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "444",
     "title": "Network Design",
-    "description": "",
+    "description": "Designs networks around local and wide-area connections, segmentation, redundancy, and access policies.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE444",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+    "requirements_note": "Prerequisite options: COE344 or ICS343 or EE400."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "449",
     "title": "Special Topics in Computer Communications & Networking",
-    "description": "",
+    "description": "Explores a selected topic in computer communications or networking.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE449"
   },
   {
@@ -3793,88 +3949,88 @@
     "department": "COE",
     "number": "450",
     "title": "Introduction to Smart Systems",
-    "description": "",
+    "description": "Introduces smart systems through sensing, actuation, and performance of integrated components.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE450",
-    "requirements_note": "Pre-Requisites: EE 203* Or EE 236* Or EE 234*"
+    "requirements_note": "Corequisite options: EE203 or EE236 or EE234."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "452",
     "title": "Principles of Cloud-based Systems",
-    "description": "",
+    "description": "Studies cloud service models, deployment architectures, and the infrastructure that supports them.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE452",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343"
+    "requirements_note": "Prerequisite options: COE344 or ICS343."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "453",
     "title": "Cloud and Edge Computing",
-    "description": "",
+    "description": "Examines how web applications distribute computation and services across cloud and edge infrastructure.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE453",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+    "requirements_note": "Prerequisite options: COE344 or ICS343 or EE400."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "454",
     "title": "Internet of Things",
-    "description": "",
+    "description": "Studies connected device architectures, connectivity, constraints, and Internet of Things applications.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE454",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+    "requirements_note": "Prerequisite options: COE344 or ICS343 or EE400."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "456",
     "title": "Wireless Sensor Networks",
-    "description": "",
+    "description": "Examines how wireless sensor networks organize nodes, communicate, synchronize, and determine location.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE456",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+    "requirements_note": "Prerequisite options: COE344 or ICS343 or EE400."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "458",
     "title": "Internet of Drones",
-    "description": "",
+    "description": "Introduces connected unmanned aircraft systems and their communication and computing requirements.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE458",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+    "requirements_note": "Prerequisite options: COE344 or ICS343 or EE400."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "460",
     "title": "Advanced Digital Electronics",
-    "description": "",
+    "description": "Studies advanced digital devices and circuits, including CMOS and BiCMOS technology.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE460",
-    "requirements_note": "Pre-Requisites: COE 360 Or COE 461"
+    "requirements_note": "Prerequisite options: COE360 or COE461."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "461",
     "title": "Principles of VLSI Design",
-    "description": "",
+    "description": "Connects semiconductor device behavior and CMOS logic with integrated circuit design.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE461",
-    "requirements_note": "Pre-Requisites: (EE 203 Or EE 236) And (COE 202 Or CIE 204)"
+    "requirements_note": "Prerequisite options: EE203 or EE236. Prerequisite options: COE202 or CIE204."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "462",
     "title": "Design Automation of VLSI Circuits",
-    "description": "",
+    "description": "Studies electronic design automation tools and the levels of abstraction used to design integrated circuits.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE462",
-    "requirements_note": "Pre-Requisites: EE 203 Or EE 236"
+    "requirements_note": "Prerequisite options: EE203 or EE236."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "464",
     "title": "Testing of Digital Circuits",
-    "description": "",
+    "description": "Examines digital circuit testing, fault models, and methods for evaluating test coverage.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE464"
   },
   {
@@ -3882,16 +4038,16 @@
     "department": "COE",
     "number": "466",
     "title": "Quantum Architecture and Algorithms",
-    "description": "",
+    "description": "Introduces quantum computation models, quantum hardware, circuits, and algorithms.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE466",
-    "requirements_note": "Pre-Requisites: (COE 292 Or ICS 102 Or ICS 103) And (MATH 208 Or PHYS 210 Or MATH 202 Or MATH 225)"
+    "requirements_note": "Prerequisite options: COE292 or ICS102 or ICS103. Prerequisite options: MATH208 or PHYS210 or MATH202 or MATH225."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "469",
     "title": "Special Topics in VLSI and Design Automation",
-    "description": "",
+    "description": "Explores a selected topic in VLSI design or electronic design automation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE469"
   },
   {
@@ -3899,16 +4055,16 @@
     "department": "COE",
     "number": "482",
     "title": "Pervasive and Ubiquitous Computing",
-    "description": "",
+    "description": "Studies how to design and evaluate computing systems embedded in everyday environments.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE482",
-    "requirements_note": "Pre-Requisites: COE 344 Or ICS 343 Or EE 400"
+    "requirements_note": "Prerequisite options: COE344 or ICS343 or EE400."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "487",
     "title": "Computer Vision Processing",
-    "description": "",
+    "description": "Studies image acquisition, visual representations, and planar and stereo vision.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE487"
   },
   {
@@ -3916,15 +4072,16 @@
     "department": "COE",
     "number": "497",
     "title": "Undergraduate Research",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE497"
+    "description": "Introduces scientific research through a supervised computer engineering investigation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE497",
+    "requirements_note": "Prerequisite: Junior Standing and a minimum GPA of 3 out of 4."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "499",
     "title": "Special Topics in Computer Engineering",
-    "description": "",
+    "description": "Explores a selected contemporary topic in computer engineering.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE499"
   },
   {
@@ -3932,16 +4089,19 @@
     "department": "ACCT",
     "number": "210",
     "title": "Introduction to Managerial Accounting",
-    "description": "",
+    "description": "Uses accounting information to support managerial decisions about costs, planning, and performance.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ACCT210",
-    "requirements_note": "Pre-Requisites: ACCT 110 And BUS 200"
+    "requirements_note": "Prerequisite: ACCT110.",
+    "prerequisites": [
+      "bus200"
+    ]
   },
   {
     "credits": 3,
     "department": "ARC",
     "number": "356",
     "title": "Principles of Sustainable Design",
-    "description": "",
+    "description": "Examines sustainable design strategies for buildings, particularly energy use and occupant comfort.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARC356"
   },
   {
@@ -3949,18 +4109,21 @@
     "department": "CE",
     "number": "341",
     "title": "Transportation Engineering",
-    "description": "",
+    "description": "Studies transportation planning, highway and intersection geometry, road users, and pavement design fundamentals.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE341",
-    "requirements_note": "Pre-Requisites: PHYS 101 And CE 343*"
+    "requirements_note": "Corequisite: CE343.",
+    "prerequisites": [
+      "phys101"
+    ]
   },
   {
     "credits": 3,
     "department": "CIE",
     "number": "305",
     "title": "Linear Control Systems",
-    "description": "",
+    "description": "Models physical systems and studies linear feedback using transfer functions and response analysis.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE305",
-    "requirements_note": "Pre-Requisites: (MATH 208 Or MATH 202 Or MATH 260) And (EE 204 Or EE 201 Or EE 236)"
+    "requirements_note": "Prerequisite options: MATH208 or MATH202 or MATH260. Prerequisite options: EE204 or EE201 or EE236."
   },
   {
     "credits": 3,
@@ -3968,7 +4131,7 @@
     "number": "312",
     "title": "Instrumentation Engineering",
     "has_lab": true,
-    "description": "",
+    "description": "Analyzes measuring systems, sensor behavior, loading, noise, and measurement uncertainty.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE312",
     "prerequisites": [
       "phys102"
@@ -3979,7 +4142,7 @@
     "department": "CIE",
     "number": "315",
     "title": "Signals and Systems",
-    "description": "",
+    "description": "Represents continuous and discrete signals and analyzes linear time-invariant systems in time and frequency.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE315"
   },
   {
@@ -3987,7 +4150,7 @@
     "department": "CIE",
     "number": "445",
     "title": "Control of Mechatronic Systems",
-    "description": "",
+    "description": "Models and controls systems that combine mechanical components, sensors, actuators, and electronics.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE445"
   },
   {
@@ -3995,7 +4158,7 @@
     "department": "CIE",
     "number": "451",
     "title": "Introduction to Biomedical Engineering",
-    "description": "",
+    "description": "Relates anatomy and biological science to engineering applications in medicine.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE451"
   },
   {
@@ -4003,7 +4166,7 @@
     "department": "CIE",
     "number": "453",
     "title": "Methodology for Large Scale Systems",
-    "description": "",
+    "description": "Applies systems engineering tools to characterize and evaluate complex, large-scale problems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE453"
   },
   {
@@ -4011,43 +4174,43 @@
     "department": "CIE",
     "number": "464",
     "title": "Industrial Internet of Things (IoT) Technology",
-    "description": "",
+    "description": "Studies industrial connected devices, plant data flow, distributed computing, and operational monitoring.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE464",
-    "requirements_note": "Pre-Requisites: CIE 318 Or CISE 318 Or COE 344 Or ICS 343 Or EE 400"
+    "requirements_note": "Prerequisite options: CIE318 or CISE318 or COE344 or ICS343 or EE400."
   },
   {
     "credits": 3,
     "department": "CIE",
     "number": "480",
     "title": "Introduction to Robotics & Autonomous System",
-    "description": "",
+    "description": "Introduces mobile robot components, sensing, motion, and the organization of autonomous systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE480",
-    "requirements_note": "Pre-Requisites: CIE 305 Or AE 314 Or EE 380 Or ME 410 Or CHE 401"
+    "requirements_note": "Prerequisite options: CIE305 or AE314 or EE380 or ME410 or CHE401."
   },
   {
     "credits": 3,
     "department": "CIE",
     "number": "481",
     "title": "Applied Control for Robotic Systems",
-    "description": "",
+    "description": "Uses kinematic and dynamic models to analyze and control robotic systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE481",
-    "requirements_note": "Pre-Requisites: CIE 480 Or CISE 480"
+    "requirements_note": "Prerequisite options: CIE480 or CISE480."
   },
   {
     "credits": 3,
     "department": "CIE",
     "number": "482",
     "title": "Path Planning and Navigation for Mobile Robot",
-    "description": "",
+    "description": "Studies how mobile robots plan motion, account for obstacles, and navigate through their surroundings.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE482",
-    "requirements_note": "Pre-Requisites: CIE 480 Or CISE 480 Or AE 449"
+    "requirements_note": "Prerequisite options: CIE480 or CISE480 or AE449."
   },
   {
     "credits": 3,
     "department": "CIE",
     "number": "483",
     "title": "Artificial Intelligence and Machine Learning for Robots",
-    "description": "",
+    "description": "Examines how learning and reasoning methods support perception and decisions in robotics.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE483"
   },
   {
@@ -4055,16 +4218,16 @@
     "department": "CIE",
     "number": "486",
     "title": "Autonomy and Decision Making",
-    "description": "",
+    "description": "Uses computational models to reason about autonomous decisions under uncertainty.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE486",
-    "requirements_note": "Pre-Requisites: ISE 205 Or STAT 211 Or STAT 319 Or STAT 201"
+    "requirements_note": "Prerequisite options: ISE205 or STAT211 or STAT319 or STAT201. Senior standing or department approval is also required."
   },
   {
     "credits": 3,
     "department": "CP",
     "number": "201",
     "title": "Planning Theory",
-    "description": "",
+    "description": "Examines theories that guide planning decisions about physical and social change.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CP201"
   },
   {
@@ -4073,18 +4236,18 @@
     "number": "206",
     "title": "GIS I",
     "has_lab": true,
-    "description": "",
+    "description": "Uses geographic information systems to enter, manage, analyze, and present spatial data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CP206",
-    "requirements_note": "Pre-Requisites: ICS 102* Or ICS 101* Or ICS 103*"
+    "requirements_note": "Corequisite options: ICS102 or ICS101 or ICS103."
   },
   {
     "credits": 2,
     "department": "EE",
     "number": "213",
     "title": "Electrical Circuits II",
-    "description": "",
+    "description": "Studies AC power, three-phase circuits, frequency response, and two-port networks.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE213",
-    "requirements_note": "Pre-Requisites: EE 202 Or EE 201"
+    "requirements_note": "Prerequisite options: EE202 or EE201."
   },
   {
     "credits": 3,
@@ -4092,7 +4255,7 @@
     "number": "306",
     "title": "Electromechanical Devices (Non-EE Students)",
     "has_lab": true,
-    "description": "",
+    "description": "Surveys magnetic circuits, transformers, generators, and motors for non-EE students.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE306",
     "prerequisites": [
       "ee204"
@@ -4103,9 +4266,9 @@
     "department": "EE",
     "number": "439",
     "title": "Micro/Nanotechnology and Biosensors",
-    "description": "",
+    "description": "Connects microfabrication and device characterization with sensing and bioelectronics applications.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE439",
-    "requirements_note": "Pre-Requisites: EE 203 Or EE 234 Or EE 236"
+    "requirements_note": "Prerequisite options: EE203 or EE234 or EE236."
   },
   {
     "credits": 3,
@@ -4113,7 +4276,7 @@
     "number": "211",
     "title": "Digital Visualization I",
     "has_lab": true,
-    "description": "",
+    "description": "Use computer-aided design to develop visual thinking and communicate design ideas.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ITD211"
   },
   {
@@ -4121,25 +4284,25 @@
     "department": "ISE",
     "number": "487",
     "title": "Predictive Analytics Techniques",
-    "description": "",
+    "description": "Analyze time series, identify trends and seasonal effects, and evaluate forecasting models.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE487",
-    "requirements_note": "Pre-Requisites: (MATH 405 Or ISE 315 Or ISE 325) And (ICS 102 Or ICS 103 Or ICS 104)"
+    "requirements_note": "Prerequisite options: MATH405 or ISE315 or ISE325. Prerequisite options: ICS102 or ICS103 or ICS104."
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "427",
     "title": "Number Theory",
-    "description": "",
+    "description": "Study primes, congruences, quadratic reciprocity, and equations over integers.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH427",
-    "requirements_note": "Pre-Requisites: MATH 210 Or ICS 253"
+    "requirements_note": "Prerequisite options: MATH210 or ICS253."
   },
   {
     "credits": 3,
     "department": "MGT",
     "number": "313",
     "title": "International Legal Environment",
-    "description": "",
+    "description": "Study international business law and analyze legal issues arising in cross-border transactions.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MGT313"
   },
   {
@@ -4148,7 +4311,7 @@
     "number": "250",
     "title": "Management Information Systems",
     "has_lab": true,
-    "description": "",
+    "description": "Examine how information systems support operations and managerial decision-making.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MIS250",
     "prerequisites": [
       "ics104"
@@ -4159,16 +4322,16 @@
     "department": "MIS",
     "number": "302",
     "title": "Business Applications Development",
-    "description": "",
+    "description": "Develop business software using programming fundamentals, data processing, and control structures.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MIS302",
-    "requirements_note": "Pre-Requisites: MIS 250 Or (MIS 101 And MIS 215)"
+    "requirements_note": "Prerequisite options: MIS250 or (MIS101 and MIS215)."
   },
   {
     "credits": 3,
     "department": "PETE",
     "number": "313",
     "title": "Well Logging",
-    "description": "",
+    "description": "Study open-hole and cased-hole well logs and the design of logging programs.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE313",
     "prerequisites": [
       "phys102"
@@ -4179,7 +4342,7 @@
     "department": "PHYS",
     "number": "311",
     "title": "Optics",
-    "description": "",
+    "description": "Analyze light propagation, optical instruments, and wave phenomena using superposition and Fourier methods.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS311",
     "prerequisites": [
       "phys204"
@@ -4190,9 +4353,9 @@
     "department": "PHYS",
     "number": "472",
     "title": "Qubits and Circuit Quantum Electrodynamics",
-    "description": "",
+    "description": "Study quantized light, quantum-state measurements, and superconducting circuits for qubits.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS472",
-    "requirements_note": "Pre-Requisites: PHYS 471"
+    "requirements_note": "Prerequisite: PHYS471."
   },
   {
     "credits": 3,
@@ -4200,7 +4363,7 @@
     "number": "200",
     "title": "Visual Communication for Urban Planners",
     "has_lab": true,
-    "description": "",
+    "description": "Use graphics and computer-aided design to communicate urban planning ideas.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC200"
   },
   {
@@ -4208,7 +4371,7 @@
     "department": "SSC",
     "number": "201",
     "title": "Introduction to Smart & Sustainable Cities",
-    "description": "",
+    "description": "Study how planning and urban design contribute to smart and sustainable cities.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC201"
   },
   {
@@ -4216,7 +4379,7 @@
     "department": "SSC",
     "number": "202",
     "title": "Sustainable Urbanization",
-    "description": "",
+    "description": "Examine how cities grow and how urban sustainability can be measured and improved.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC202"
   },
   {
@@ -4224,7 +4387,7 @@
     "department": "SSC",
     "number": "203",
     "title": "Humanizing the Smart City",
-    "description": "",
+    "description": "Study how people interact with interconnected digital and physical systems in cities.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC203"
   },
   {
@@ -4232,7 +4395,7 @@
     "department": "SSC",
     "number": "211",
     "title": "Land Use & Environment",
-    "description": "",
+    "description": "Analyze land use, infrastructure, and their environmental effects at municipal and regional scales.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC211"
   },
   {
@@ -4241,7 +4404,7 @@
     "number": "212",
     "title": "Urban Information Systems",
     "has_lab": true,
-    "description": "",
+    "description": "Use geographic and urban information systems to manage and analyze spatial data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC212"
   },
   {
@@ -4250,7 +4413,7 @@
     "number": "313",
     "title": "Urban System Modeling and Simulation",
     "has_lab": true,
-    "description": "",
+    "description": "Use models and simulations to study urban land use and related planning problems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC313"
   },
   {
@@ -4258,7 +4421,7 @@
     "department": "SSC",
     "number": "314",
     "title": "Urban Indicators Assessment",
-    "description": "",
+    "description": "Interpret urban development indicators and use empirical evidence to inform planning decisions.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC314"
   },
   {
@@ -4266,7 +4429,7 @@
     "department": "SSC",
     "number": "321",
     "title": "Circular Economy",
-    "description": "",
+    "description": "Study circular business models and the economic implications of resource reuse in cities.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC321"
   },
   {
@@ -4274,7 +4437,7 @@
     "department": "SSC",
     "number": "331",
     "title": "Sustainable Infrastructure Systems",
-    "description": "",
+    "description": "Study sustainable approaches to urban infrastructure, including energy and transportation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC331"
   },
   {
@@ -4282,7 +4445,7 @@
     "department": "SSC",
     "number": "419",
     "title": "Urban Code Development",
-    "description": "",
+    "description": "Examine urban planning codes and how permits, documents, and enforcement support their application.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC419"
   },
   {
@@ -4290,7 +4453,7 @@
     "department": "SSC",
     "number": "422",
     "title": "Management of Smart Cities & Governance",
-    "description": "",
+    "description": "Study governance and management of smart cities and their infrastructure.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC422"
   },
   {
@@ -4298,7 +4461,7 @@
     "department": "SSC",
     "number": "423",
     "title": "Urban Policy Development & Enactment",
-    "description": "",
+    "description": "Develop urban service policies and study the legislation and regulations used to implement them.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC423"
   },
   {
@@ -4306,7 +4469,7 @@
     "department": "SSC",
     "number": "425",
     "title": "City Resilience & Climate Change",
-    "description": "",
+    "description": "Study urban climate risks and planning responses that improve resilience.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC425"
   },
   {
@@ -4314,7 +4477,7 @@
     "department": "SSC",
     "number": "426",
     "title": "City Business Development",
-    "description": "",
+    "description": "Examine business strategies that help cities respond to economic trends and opportunities.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC426"
   },
   {
@@ -4322,7 +4485,7 @@
     "department": "SSC",
     "number": "434",
     "title": "Digital Transformation of Cities",
-    "description": "",
+    "description": "Study how digital systems and adoption patterns shape cities and urban society.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC434"
   },
   {
@@ -4330,7 +4493,7 @@
     "department": "SSC",
     "number": "435",
     "title": "Sustainable Waste Recycling Systems",
-    "description": "",
+    "description": "Apply product lifecycle thinking to municipal waste prevention, recycling, and recovery.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC435"
   },
   {
@@ -4338,7 +4501,7 @@
     "department": "SSC",
     "number": "441",
     "title": "Plan Evaluation and Appraisal",
-    "description": "",
+    "description": "Evaluate plans and public policies using cost, effectiveness, and progress toward stated goals.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC441"
   },
   {
@@ -4346,7 +4509,7 @@
     "department": "SSC",
     "number": "471",
     "title": "Urban Livability",
-    "description": "",
+    "description": "Assess urban livability and study design and policy measures that support well-being.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC471"
   },
   {
@@ -4354,7 +4517,7 @@
     "department": "SSC",
     "number": "481",
     "title": "Urban Ecology",
-    "description": "",
+    "description": "Examine how growth and land development alter urban ecosystems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC481"
   },
   {
@@ -4362,7 +4525,7 @@
     "department": "SSC",
     "number": "491",
     "title": "Artificial Intelligence in Smart Cities",
-    "description": "",
+    "description": "Study applications of artificial intelligence in urban mobility and city services.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SSC491"
   },
   {
@@ -4370,7 +4533,7 @@
     "department": "STAT",
     "number": "413",
     "title": "Statistical Modeling",
-    "description": "",
+    "description": "Build statistical models with regression, splines, additive models, hierarchical models, and Bayesian methods.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=STAT413",
     "prerequisites": [
       "math405"
@@ -4381,25 +4544,25 @@
     "department": "SWE",
     "number": "312",
     "title": "User-Interface Design",
-    "description": "",
+    "description": "Design, implement, and evaluate interfaces using principles of human-computer interaction.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=SWE312",
-    "requirements_note": "Pre-Requisites: SWE 205"
+    "requirements_note": "Prerequisite: SWE205."
   },
   {
     "credits": 3,
     "department": "DATA",
     "number": "441",
     "title": "Large Language Models",
-    "description": "",
+    "description": "Studies the architecture, development, application, and evaluation of large language models.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA441",
-    "requirements_note": "Pre-Requisites: DATA 322 Or ICS 485"
+    "requirements_note": "Prerequisite options: DATA322 or ICS485."
   },
   {
     "credits": 3,
     "department": "DATA",
     "number": "442",
     "title": "Generative AI and Applications",
-    "description": "",
+    "description": "Examines generative AI architectures and how their outputs are produced, applied, and evaluated.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA442",
     "prerequisites": [
       "coe292"
@@ -4410,16 +4573,19 @@
     "department": "BIOE",
     "number": "434",
     "title": "Introduction to Biosensors",
-    "description": "",
+    "description": "Surveys biosensor designs, recognition mechanisms, sensing materials, and signal transduction.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE434",
-    "requirements_note": "Pre-Requisites: (EE 203 Or EE 234 Or EE 236) And CHEM 101"
+    "requirements_note": "Prerequisite options: EE203 or EE234 or EE236.",
+    "prerequisites": [
+      "chem101"
+    ]
   },
   {
     "credits": 3,
     "department": "BIOE",
     "number": "445",
     "title": "Enzyme Engineering",
-    "description": "",
+    "description": "Studies how enzyme behavior, kinetics, and stability affect engineering applications.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE445"
   },
   {
@@ -4427,7 +4593,7 @@
     "department": "BIOE",
     "number": "483",
     "title": "Genomics",
-    "description": "",
+    "description": "Examines genome organization, annotation, and the interpretation of genomic data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE483"
   },
   {
@@ -4435,7 +4601,7 @@
     "department": "BIOE",
     "number": "484",
     "title": "Introduction to Genetic Engineering",
-    "description": "",
+    "description": "Introduces the concepts, applications, and responsibilities associated with genetic engineering.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE484"
   },
   {
@@ -4443,7 +4609,7 @@
     "department": "BIOE",
     "number": "485",
     "title": "Electrophysiology",
-    "description": "",
+    "description": "Studies how cells generate electrical signals and how those signals relate to organ function.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE485"
   },
   {
@@ -4451,7 +4617,7 @@
     "department": "BIOE",
     "number": "486",
     "title": "Nanobiotechnology",
-    "description": "",
+    "description": "Surveys nanoscale biological materials and their roles in sensing and bioengineering.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE486"
   },
   {
@@ -4459,7 +4625,7 @@
     "department": "BIOE",
     "number": "487",
     "title": "Bioinformatics",
-    "description": "",
+    "description": "Uses biological databases, sequence comparisons, and evolutionary relationships to interpret biological information.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE487"
   },
   {
@@ -4467,7 +4633,7 @@
     "department": "BIOE",
     "number": "488",
     "title": "Introduction to Modeling of Biological Systems",
-    "description": "",
+    "description": "Builds and evaluates quantitative models of biological behavior, including population dynamics.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE488"
   },
   {
@@ -4475,15 +4641,16 @@
     "department": "BIOE",
     "number": "490",
     "title": "Special Topics in Bioengineering I",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE490"
+    "description": "Explores a selected contemporary topic in bioengineering. Coverage depends on the offering.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BIOE490",
+    "requirements_note": "Prerequisite: Senior Standing or Instructor Consent."
   },
   {
     "credits": 3,
     "department": "CHEM",
     "number": "363",
     "title": "Biochemistry",
-    "description": "",
+    "description": "Studies biological molecules, enzyme behavior, metabolism, and energy transfer in cells.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM363",
     "prerequisites": [
       "chem201"
@@ -4495,7 +4662,7 @@
     "number": "353",
     "title": "Radiation and Health Physics",
     "has_lab": true,
-    "description": "",
+    "description": "Study ionizing radiation, its interactions with matter, and the principles of radiation protection.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS353",
     "prerequisites": [
       "phys102"
@@ -4506,36 +4673,43 @@
     "department": "PHYS",
     "number": "365",
     "title": "Introduction to Medical Physics",
-    "description": "",
+    "description": "Apply physics to human physiology, including motion, hearing, fluid flow, heat, and optics.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS365",
-    "requirements_note": "Pre-Requisites: PHYS 102 And (MATH 202 Or MATH 208)"
+    "requirements_note": "Prerequisite options: MATH202 or MATH208.",
+    "prerequisites": [
+      "phys102"
+    ]
   },
   {
     "credits": 3,
     "department": "MATH",
     "number": "336",
     "title": "Mathematical Models in Biology",
-    "description": "",
+    "description": "Build and interpret mathematical models of populations, disease dynamics, and enzyme kinetics.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH336",
-    "requirements_note": "Pre-Requisites: MATH 202 Or MATH 208 Or MATH 260"
+    "requirements_note": "Prerequisite options: MATH202 or MATH208 or MATH260."
   },
   {
     "credits": 3,
     "department": "STAT",
     "number": "361",
     "title": "Operations Research I",
-    "description": "",
+    "description": "Formulate decision problems as optimization models and solve them with linear programming.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=STAT361",
-    "requirements_note": "Pre-Requisites: STAT 201 Or STAT 212 Or STAT 214 Or STAT 319 Or ISE 315"
+    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or STAT319 or ISE315."
   },
   {
     "credits": 3,
     "department": "ME",
     "number": "216",
     "title": "Materials Science and Engineering",
-    "description": "",
+    "description": "Connect atomic bonding and crystal structures with the properties and behavior of engineering materials.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME216",
-    "requirements_note": "Pre-Requisites: CHEM 101 And MATH 102 And ME 217*"
+    "requirements_note": "Corequisite: ME217.",
+    "prerequisites": [
+      "chem101",
+      "math102"
+    ]
   },
   {
     "credits": 4,
@@ -4543,16 +4717,16 @@
     "number": "305",
     "title": "Microcomputer System Design",
     "has_lab": true,
-    "description": "",
+    "description": "Studies microprocessor systems, including buses, memory, buffering, and input/output interfaces.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE305",
-    "requirements_note": "Pre-Requisites: (COE 203 Or COE 200 Or EE 200) And (COE 205 Or COE 301)"
+    "requirements_note": "Prerequisite options: COE203 or COE200 or EE200. Prerequisite options: COE205 or COE301."
   },
   {
     "credits": 3,
     "department": "COE",
     "number": "360",
     "title": "Principles of VLSI Design",
-    "description": "",
+    "description": "Analyzes how MOS device properties influence static, dynamic, and sequential digital circuits.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE360",
     "prerequisites": [
       "ee203"
@@ -4563,7 +4737,7 @@
     "department": "EE",
     "number": "400",
     "title": "Telecommunication Networks",
-    "description": "",
+    "description": "Studies communication network architectures, layers, and protocols across the Internet stack.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE400",
     "prerequisites": [
       "ee315",
@@ -4575,7 +4749,7 @@
     "department": "EE",
     "number": "402",
     "title": "Control Engineering II",
-    "description": "",
+    "description": "Designs and evaluates feedback compensation using stability and response criteria.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE402",
     "prerequisites": [
       "ee380"
@@ -4586,7 +4760,7 @@
     "department": "EE",
     "number": "405",
     "title": "Microwave Transmission",
-    "description": "",
+    "description": "Analyzes high-frequency transmission lines, impedance matching, and signal propagation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE405",
     "prerequisites": [
       "ee340"
@@ -4597,7 +4771,7 @@
     "department": "EE",
     "number": "406",
     "title": "Digital Signal Processing",
-    "description": "",
+    "description": "Examines discrete-time systems, convolution, transforms, and digital signal filtering.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE406",
     "prerequisites": [
       "ee207"
@@ -4608,16 +4782,16 @@
     "department": "EE",
     "number": "407",
     "title": "Microwave Engineering",
-    "description": "",
+    "description": "Studies microwave components, planar transmission structures, and network analysis.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE407",
-    "requirements_note": "Pre-Requisites: PHYS 305 Or EE 340"
+    "requirements_note": "Prerequisite options: PHYS305 or EE340."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "408",
     "title": "Exploration Seismic Signal Processing",
-    "description": "",
+    "description": "Relates wave propagation and seismic survey data to exploration signal processing.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE408",
     "prerequisites": [
       "ee207"
@@ -4628,7 +4802,7 @@
     "department": "EE",
     "number": "409",
     "title": "Image Processing for Seismic Interpretation",
-    "description": "",
+    "description": "Uses image enhancement and processing to support interpretation of seismic data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE409",
     "prerequisites": [
       "ee207"
@@ -4639,16 +4813,16 @@
     "department": "EE",
     "number": "410",
     "title": "Digital Image Processing",
-    "description": "",
+    "description": "Studies image acquisition, enhancement, and spatial and frequency-domain transformations.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE410",
-    "requirements_note": "Pre-Requisites: EE 207 Or CISE 315 Or CIE 315"
+    "requirements_note": "Prerequisite options: EE207 or CISE315 or CIE315."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "413",
     "title": "Applied Digital Signal Processing",
-    "description": "",
+    "description": "Uses computational tools to represent, analyze, and interpret structured signals.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE413",
     "prerequisites": [
       "ee207"
@@ -4659,16 +4833,16 @@
     "department": "EE",
     "number": "416",
     "title": "Introduction to Radar",
-    "description": "",
+    "description": "Introduces radar system concepts, sensing components, and the relationship between range and signal performance.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE416",
-    "requirements_note": "Pre-Requisites: EE 207 Or CISE 315 Or CIE 315"
+    "requirements_note": "Prerequisite options: EE207 or CISE315 or CIE315."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "417",
     "title": "Modern Digital Communication Systems",
-    "description": "",
+    "description": "Studies digital representation, random noise, modulation, and performance in communication systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE417",
     "prerequisites": [
       "ee315",
@@ -4680,7 +4854,7 @@
     "department": "EE",
     "number": "418",
     "title": "Introduction to Satellite Communications",
-    "description": "",
+    "description": "Studies satellite orbits, communication links, and the subsystems that support them.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE418",
     "prerequisites": [
       "ee370"
@@ -4691,7 +4865,7 @@
     "department": "EE",
     "number": "419",
     "title": "Wireless Communication",
-    "description": "",
+    "description": "Examines propagation, cellular coverage, frequency planning, and mobility in wireless networks.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE419",
     "prerequisites": [
       "ee315",
@@ -4703,25 +4877,25 @@
     "department": "EE",
     "number": "420",
     "title": "Optical Fiber Communications",
-    "description": "",
+    "description": "Studies optical waveguides, fiber types, and their transmission and communication properties.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE420",
-    "requirements_note": "Pre-Requisites: EE 340 Or PHYS 305"
+    "requirements_note": "Prerequisite options: EE340 or PHYS305."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "421",
     "title": "Optics and Photonics",
-    "description": "",
+    "description": "Relates ray and wave optics to interference, diffraction, and photonic systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE421",
-    "requirements_note": "Pre-Requisites: PHYS 305 Or EE 340"
+    "requirements_note": "Prerequisite options: PHYS305 or EE340."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "422",
     "title": "Antenna Theory",
-    "description": "",
+    "description": "Analyzes antenna parameters, radiation, and the performance of radio links.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE422",
     "prerequisites": [
       "ee340"
@@ -4732,7 +4906,7 @@
     "department": "EE",
     "number": "426",
     "title": "Mixed Mode Signal Processing Circuits",
-    "description": "",
+    "description": "Studies mixed analog and digital signal circuits, including filters, sampling, and clocking.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE426",
     "prerequisites": [
       "ee207",
@@ -4744,16 +4918,16 @@
     "department": "EE",
     "number": "427",
     "title": "Bioelectronics",
-    "description": "",
+    "description": "Examines sensors and instrumentation for biological measurements and the limits of their accuracy.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE427",
-    "requirements_note": "Pre-Requisites: EE 203 Or EE 234 Or EE 236"
+    "requirements_note": "Prerequisite options: EE203 or EE234 or EE236."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "430",
     "title": "Information Theory and Coding",
-    "description": "",
+    "description": "Relates entropy and information measures to compression and coding for communication channels.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE430",
     "prerequisites": [
       "ee315",
@@ -4765,7 +4939,7 @@
     "department": "EE",
     "number": "432",
     "title": "Digital Control Systems",
-    "description": "",
+    "description": "Models and designs digital feedback systems using discrete-time analysis.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE432",
     "prerequisites": [
       "ee380"
@@ -4776,7 +4950,7 @@
     "department": "EE",
     "number": "433",
     "title": "Applied Control Engineering",
-    "description": "",
+    "description": "Applies process modeling and feedback control to engineering systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE433",
     "prerequisites": [
       "ee380"
@@ -4787,7 +4961,7 @@
     "department": "EE",
     "number": "434",
     "title": "Industrial Instrumentation",
-    "description": "",
+    "description": "Studies industrial sensors, actuators, and interfaces for measurement and control.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE434",
     "prerequisites": [
       "ee303"
@@ -4798,16 +4972,16 @@
     "department": "EE",
     "number": "436",
     "title": "Introduction to Micro and Nano-Electronics",
-    "description": "",
+    "description": "Surveys fabrication and characterization of electronic devices at micro and nanoscales.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE436",
-    "requirements_note": "Pre-Requisites: EE 203 Or EE 234 Or EE 236"
+    "requirements_note": "Prerequisite options: EE203 or EE234 or EE236."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "437",
     "title": "Energy Harvesting Circuits and Systems",
-    "description": "",
+    "description": "Examines how circuits collect and manage energy from ambient sources.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE437",
     "prerequisites": [
       "ee303"
@@ -4818,7 +4992,7 @@
     "department": "EE",
     "number": "441",
     "title": "RF and Microwave Transceivers Design and Analysis",
-    "description": "",
+    "description": "Studies RF transmitter and receiver designs through link budgets, noise, and linearity.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE441",
     "prerequisites": [
       "ee340"
@@ -4829,7 +5003,7 @@
     "department": "EE",
     "number": "445",
     "title": "Industrial Electronics",
-    "description": "",
+    "description": "Surveys industrial switching devices, amplifier circuits, and electronic control applications.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE445",
     "prerequisites": [
       "ee303"
@@ -4840,7 +5014,7 @@
     "department": "EE",
     "number": "456",
     "title": "Digital Communication Electronics",
-    "description": "",
+    "description": "Analyzes circuit blocks for sampling, conversion, and transmission in digital communication systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE456",
     "prerequisites": [
       "ee303",
@@ -4852,25 +5026,25 @@
     "department": "EE",
     "number": "458",
     "title": "Hydrogen and Electricity Infrastructures",
-    "description": "",
+    "description": "Studies hydrogen and electricity infrastructure and the tradeoffs among transport energy pathways.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE458",
-    "requirements_note": "Pre-Requisites: CHE 303 Or ME 204"
+    "requirements_note": "Prerequisite options: CHE303 or ME204."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "459",
     "title": "Electrical Energy Efficiency",
-    "description": "",
+    "description": "Examines how electrical energy use is measured and improved across applications.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE459",
-    "requirements_note": "Pre-Requisites: EE 202 Or EE 204 Or EE 234 Or EE 201 Or EE 236"
+    "requirements_note": "Prerequisite options: EE202 or EE204 or EE234 or EE201 or EE236."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "460",
     "title": "Power Electronics",
-    "description": "",
+    "description": "Studies electrical power converters, switching devices, power quality, and harmonics.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE460",
     "prerequisites": [
       "ee360"
@@ -4881,16 +5055,16 @@
     "department": "EE",
     "number": "461",
     "title": "Smart Grids",
-    "description": "",
+    "description": "Introduces smart grid components, control, monitoring, power electronics, and storage.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE461",
-    "requirements_note": "Pre-Requisites: EE 201 Or EE 204 Or EE 234 Or EE 236"
+    "requirements_note": "Prerequisite options: EE201 or EE204 or EE234 or EE236."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "462",
     "title": "Electrical Machines and Drives",
-    "description": "",
+    "description": "Studies electromechanical conversion and the operation and control of electrical machines and drives.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE462",
     "prerequisites": [
       "ee360",
@@ -4902,7 +5076,7 @@
     "department": "EE",
     "number": "463",
     "title": "Power System Analysis",
-    "description": "",
+    "description": "Models electrical power systems for power-flow and fault analysis.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE463",
     "prerequisites": [
       "ee360"
@@ -4913,7 +5087,7 @@
     "department": "EE",
     "number": "464",
     "title": "High Voltage Engineering",
-    "description": "",
+    "description": "Studies high-voltage behavior, insulation, and testing principles.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE464",
     "prerequisites": [
       "ee360"
@@ -4924,7 +5098,7 @@
     "department": "EE",
     "number": "465",
     "title": "Power Transmission and Distribution",
-    "description": "",
+    "description": "Analyzes transmission and distribution networks under steady-state and transient conditions.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE465",
     "prerequisites": [
       "ee360"
@@ -4935,7 +5109,7 @@
     "department": "EE",
     "number": "466",
     "title": "Power System Protection",
-    "description": "",
+    "description": "Examines protection schemes and relay principles for detecting power system faults.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE466",
     "prerequisites": [
       "ee360"
@@ -4946,7 +5120,7 @@
     "department": "EE",
     "number": "467",
     "title": "Power System Planning & Operation",
-    "description": "",
+    "description": "Uses demand forecasts and operating constraints to plan generation and transmission capacity.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE467",
     "prerequisites": [
       "ee360"
@@ -4957,16 +5131,16 @@
     "department": "EE",
     "number": "468",
     "title": "Renewable Energy",
-    "description": "",
+    "description": "Compares technologies for electricity conversion from renewable energy resources.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE468",
-    "requirements_note": "Pre-Requisites: EE 202 Or EE 204 Or EE 234 Or EE 201 Or EE 236"
+    "requirements_note": "Prerequisite options: EE202 or EE204 or EE234 or EE201 or EE236."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "469",
     "title": "Introduction to Nuclear Engineering",
-    "description": "",
+    "description": "Introduces radioactivity, nuclear reactions, reactor physics, and engineering applications at a conceptual level.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE469",
     "prerequisites": [
       "ee360"
@@ -4977,41 +5151,48 @@
     "department": "EE",
     "number": "470",
     "title": "Optoelectronic Devices",
-    "description": "",
+    "description": "Examines light emission, absorption, and amplification in semiconductor devices.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE470",
-    "requirements_note": "Pre-Requisites: (PHYS 305 Or EE 340) And EE 203"
+    "requirements_note": "Prerequisite options: PHYS305 or EE340.",
+    "prerequisites": [
+      "ee203"
+    ]
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "490",
     "title": "Special Topics in Electrical Engineering I",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE490"
+    "description": "Study a selected advanced topic in electrical engineering. The focus varies by offering.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE490",
+    "requirements_note": "Prerequisite: Senior standing or instructor consent."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "491",
     "title": "Special Topics in Electrical Engineering II",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE491"
+    "description": "Investigate a specialist electrical engineering topic selected for the offering.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE491",
+    "requirements_note": "Prerequisite: Senior standing or instructor consent."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "492",
     "title": "Special Topics in Electrical Engineering III",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE492"
+    "description": "Explore current developments in a selected area of electrical engineering. Content varies by offering.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE492",
+    "requirements_note": "Prerequisite: Senior standing or instructor consent."
   },
   {
     "credits": 3,
     "department": "EE",
     "number": "497",
     "title": "Undergraduate research",
-    "description": "",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE497"
+    "description": "Learn research methods and carry out a supervised undergraduate electrical engineering investigation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE497",
+    "requirements_note": "Prerequisite: Instructor consent."
   },
   {
     "credits": 1,
@@ -5019,7 +5200,7 @@
     "number": "304",
     "title": "Electronics II Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Uses simulation and measurements to study differential amplifiers and electronic frequency response.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE304",
     "prerequisites": [
       "ee272"
@@ -5034,7 +5215,7 @@
     "number": "341",
     "title": "Electromagnetics Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Measures and simulates electric fields and the characteristics of electromagnetic structures.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE341",
     "corequisites": [
       "ee340"
@@ -5046,7 +5227,7 @@
     "number": "361",
     "title": "Electric Energy Engineering Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Uses laboratory exercises to study three-phase power and electric energy system measurements.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE361",
     "prerequisites": [
       "ee271"
@@ -5061,7 +5242,7 @@
     "number": "371",
     "title": "Communications Engineering Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Uses communication hardware to represent and examine signals and transmission behavior.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE371",
     "prerequisites": [
       "ee272"
@@ -5076,7 +5257,7 @@
     "number": "381",
     "title": "Control Engineering I Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Models and measures feedback systems through simulation and laboratory experiments.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE381",
     "corequisites": [
       "ee380"
@@ -5091,7 +5272,7 @@
     "number": "391",
     "title": "Digital Systems Engineering Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Connects digital systems coursework with microprocessor and microcontroller laboratory work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE391",
     "corequisites": [
       "ee390"
@@ -5103,7 +5284,7 @@
     "number": "471",
     "title": "Telecommunication Networks Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Uses networking equipment and software to configure and observe communication networks.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE471",
     "corequisites": [
       "ee400"
@@ -5115,7 +5296,7 @@
     "number": "472",
     "title": "Microwave Transmission Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Simulates and measures high-frequency behavior in transmission structures.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE472",
     "corequisites": [
       "ee405"
@@ -5127,7 +5308,7 @@
     "number": "473",
     "title": "Microwave Engineering Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Uses laboratory simulation and measurement to study microwave transmission lines and circuits.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE473",
     "corequisites": [
       "ee407"
@@ -5139,7 +5320,7 @@
     "number": "474",
     "title": "Optical Fiber Communications Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Uses light sources and optical measurements to characterize fiber communication components.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE474",
     "corequisites": [
       "ee420"
@@ -5151,7 +5332,7 @@
     "number": "475",
     "title": "Antenna Theory Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Uses antenna measurements and simulation to examine radiation and radio links.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE475",
     "corequisites": [
       "ee422"
@@ -5163,7 +5344,7 @@
     "number": "476",
     "title": "Digital Control Systems Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Uses simulations and experiments to examine sampling and digital feedback systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE476",
     "corequisites": [
       "ee432"
@@ -5178,7 +5359,7 @@
     "number": "477",
     "title": "Applied Control Engineering Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Uses process simulations and laboratory studies to evaluate feedback control behavior.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE477",
     "corequisites": [
       "ee433"
@@ -5190,7 +5371,7 @@
     "number": "478",
     "title": "Industrial Instrumentation Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Connects industrial sensors and data acquisition through instrumentation laboratory exercises.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE478",
     "prerequisites": [
       "ee304"
@@ -5205,7 +5386,7 @@
     "number": "479",
     "title": "Industrial Electronics Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Uses laboratory measurements to study industrial amplifiers, timing circuits, and switching electronics.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE479",
     "prerequisites": [
       "ee304"
@@ -5220,7 +5401,7 @@
     "number": "480",
     "title": "Digital Communication Electronics Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Measures and simulates digital communication circuit blocks and timing behavior.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE480",
     "prerequisites": [
       "ee304"
@@ -5235,7 +5416,7 @@
     "number": "481",
     "title": "Power Electronics Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Simulate and test rectifiers and other power electronic circuits with MATLAB and laboratory instruments.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE481",
     "prerequisites": [
       "ee361"
@@ -5250,7 +5431,7 @@
     "number": "482",
     "title": "Electrical Machines Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Measure the characteristics of transformers and rotating machines, including synchronous generator operation and induction motor tests.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE482",
     "prerequisites": [
       "ee361"
@@ -5262,7 +5443,7 @@
     "number": "483",
     "title": "Power System Protection lab",
     "has_lab": true,
-    "description": "",
+    "description": "Study power-system faults and evaluate how instrument transformers and protective relays respond.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE483",
     "prerequisites": [
       "ee361"
@@ -5277,7 +5458,7 @@
     "number": "484",
     "title": "Renewable Energy lab",
     "has_lab": true,
-    "description": "",
+    "description": "Characterize photovoltaic sources and test the power converters used in renewable energy systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE484",
     "prerequisites": [
       "ee361"
@@ -5292,7 +5473,7 @@
     "number": "485",
     "title": "Applied Digital Signal Processing Lab",
     "has_lab": true,
-    "description": "",
+    "description": "Use Python to explore signal processing and apply machine learning to measured data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=EE485",
     "corequisites": [
       "ee413"
@@ -5315,7 +5496,7 @@
     "number": "204",
     "title": "Reservoir Rock Properties",
     "has_lab": true,
-    "description": "",
+    "description": "Measure and interpret properties of reservoir rocks, including porosity, permeability, and fluid saturation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE204"
   },
   {
@@ -5323,8 +5504,8 @@
     "department": "FIN",
     "number": "200",
     "title": "Intro to Finance",
-    "description": "",
-    "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-(summer-training-option)(new)"
+    "description": "Read financial statements and use basic accounting and corporate finance tools to evaluate business decisions.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=FIN#accord-1-heading-FIN200"
   },
   {
     "credits": 3,
@@ -5332,7 +5513,11 @@
     "number": "211",
     "title": "Fundamentals of Thermo-Fluids",
     "description": "Introduces thermodynamics and fluid mechanics for aerospace systems, with an emphasis on pressure, energy, and fluid flow.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE211"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE211",
+    "prerequisites": [
+      "math102",
+      "phys102"
+    ]
   },
   {
     "credits": 3,
@@ -5340,7 +5525,10 @@
     "number": "228",
     "title": "Introduction to AE Structures and Materials",
     "description": "Introduces aerospace materials and how structures carry mechanical loads.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE228"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE228",
+    "prerequisites": [
+      "phys101"
+    ]
   },
   {
     "credits": 1,
@@ -5349,7 +5537,10 @@
     "title": "Fluid Mechanics Lab",
     "description": "Uses lab experiments to measure fluid flow and relate the results to introductory fluid mechanics.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE223",
-    "has_lab": true
+    "has_lab": true,
+    "prerequisites": [
+      "ae211"
+    ]
   },
   {
     "credits": 3,
@@ -5357,7 +5548,11 @@
     "number": "314",
     "title": "Systems and Control",
     "description": "Models aerospace systems and analyzes dynamic response, stability, and feedback control.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE314"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE314",
+    "prerequisites": [
+      "me201"
+    ],
+    "requirements_note": "Prerequisite options: MATH208 or MATH202."
   },
   {
     "credits": 1,
@@ -5366,7 +5561,10 @@
     "title": "Systems and Control Lab",
     "description": "Applies system modeling and control concepts in laboratory measurements and experiments.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE315",
-    "has_lab": true
+    "has_lab": true,
+    "corequisites": [
+      "ae314"
+    ]
   },
   {
     "credits": 3,
@@ -5374,7 +5572,8 @@
     "number": "325",
     "title": "Gas Dynamics I",
     "description": "Studies compressible flow and gas-dynamic behavior relevant to aerospace systems.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE325"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE325",
+    "requirements_note": "Prerequisite options: AE221 or AE220 or AE222."
   },
   {
     "credits": 3,
@@ -5382,7 +5581,11 @@
     "number": "328",
     "title": "Flight Structures I",
     "description": "Analyzes aerospace structural members under representative flight loads.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE328"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE328",
+    "prerequisites": [
+      "math201"
+    ],
+    "requirements_note": "Prerequisite options: AE228 or CE203."
   },
   {
     "credits": 3,
@@ -5390,7 +5593,8 @@
     "number": "333",
     "title": "Aerodynamics I",
     "description": "Introduces the aerodynamic forces on airfoils and wings and methods for analyzing their flow.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE333"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE333",
+    "requirements_note": "Prerequisite options: AE221 or AE220 or AE222."
   },
   {
     "credits": 1,
@@ -5399,7 +5603,10 @@
     "title": "Structures and Materials Lab",
     "description": "Uses laboratory tests to examine the behavior of aerospace structures and materials under load.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE321",
-    "has_lab": true
+    "has_lab": true,
+    "prerequisites": [
+      "ae228"
+    ]
   },
   {
     "credits": 1,
@@ -5408,7 +5615,10 @@
     "title": "Computer Aided Engineering Lab",
     "description": "Applies computer-aided engineering tools to model and analyze aerospace systems and components.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE358",
-    "has_lab": true
+    "has_lab": true,
+    "corequisites": [
+      "math371"
+    ]
   },
   {
     "credits": 1,
@@ -5416,7 +5626,11 @@
     "number": "399",
     "title": "Summer Training",
     "description": "Connects aerospace coursework to an industry placement during the summer, followed by a report.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE399"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE399",
+    "prerequisites": [
+      "engl214"
+    ],
+    "requirements_note": "Department approval is required."
   },
   {
     "credits": 0,
@@ -5432,7 +5646,10 @@
     "number": "422",
     "title": "Flight Propulsion I",
     "description": "Studies how aircraft propulsion systems produce thrust and how their performance is evaluated.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE422"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE422",
+    "prerequisites": [
+      "ae325"
+    ]
   },
   {
     "credits": 3,
@@ -5440,7 +5657,8 @@
     "number": "426",
     "title": "Flight Dynamics I",
     "description": "Studies aircraft motion, equations of flight, stability, and response.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE426"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE426",
+    "requirements_note": "Prerequisite options: AE221 or AE220 or AE222. Prerequisite options: AE313 or AE314."
   },
   {
     "credits": 3,
@@ -5448,7 +5666,11 @@
     "number": "427",
     "title": "Aerospace Vehicle Design",
     "description": "Combines aerodynamic, structural, and propulsion considerations in the design and evaluation of aerospace vehicles.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE427"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE427",
+    "prerequisites": [
+      "ae228",
+      "ae333"
+    ]
   },
   {
     "credits": 3,
@@ -5457,7 +5679,10 @@
     "title": "Senior Design Project II",
     "description": "Completes the aerospace capstone through detailed design, evaluation, documentation, and presentation.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE412",
-    "has_lab": true
+    "has_lab": true,
+    "prerequisites": [
+      "ae411"
+    ]
   },
   {
     "credits": 1,
@@ -5466,7 +5691,10 @@
     "title": "Aerodynamic and Propulsion Lab",
     "description": "Measures aerodynamic and propulsion behavior through laboratory experiments and data analysis.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE423",
-    "has_lab": true
+    "has_lab": true,
+    "prerequisites": [
+      "ae325"
+    ]
   },
   {
     "credits": 6,
@@ -5474,7 +5702,11 @@
     "number": "398",
     "title": "Aerospace Engineering Internship",
     "description": "Places students in a professional aerospace engineering setting for supervised experience and a formal report.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE398"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=AE398",
+    "prerequisites": [
+      "engl214"
+    ],
+    "requirements_note": "Prerequisite options: AE221 or AE220 or AE222. Department approval is required."
   },
   {
     "credits": 3,
