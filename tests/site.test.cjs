@@ -49,7 +49,7 @@ const practicePage='courses/ics108/exam/index.html';
   redirect.window.close();
   const catalogSyllabus=site.d.querySelector('[data-course=ics108] a[download]');
   assert.equal(catalogSyllabus.download,'ICS108_261.pdf');
-  assert.equal(catalogSyllabus.textContent,catalogSyllabus.download);
+  assert.equal(catalogSyllabus.textContent,'Syllabus (261)');
   assert.ok(site.d.querySelector('[data-course=ics480]'));
   assert.ok(site.d.querySelectorAll('.course-card').length>=58);
   assert.ok(!site.d.querySelector('[data-course=ics399], [data-course=aisc412], [data-course=coe485], [data-course=ae398]'));
@@ -108,7 +108,7 @@ const practicePage='courses/ics108/exam/index.html';
   site=await open('courses/coe202/index.html');
   const labSyllabus=site.d.querySelector('.course-intro .card-actions a[download]');
   assert.equal(labSyllabus.download,'COE202_261_lab.pdf');
-  assert.equal(labSyllabus.textContent,labSyllabus.download);
+  assert.equal(labSyllabus.textContent,'Lab (261)');
   site.close();
 
   site=await open('courses/ics108/statistics/index.html');
@@ -167,7 +167,9 @@ const practicePage='courses/ics108/exam/index.html';
   site.close();
 
   site=await open(practicePage,{query:'?exam=252-final'});
-  assert.equal(site.d.querySelector('.exam-references a[download]').download,'ICS108_252.pdf');
+  const examSyllabus=site.d.querySelector('.exam-references a[download]');
+  assert.equal(examSyllabus.download,'ICS108_252.pdf');
+  assert.equal(examSyllabus.textContent,'Syllabus (252)');
   site.close();
 
   site=await open(practicePage,old);

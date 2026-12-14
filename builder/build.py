@@ -407,11 +407,11 @@ def syllabus_download_name(cid, item):
 
 def syllabus_buttons(cid, items, base, latest=False, placeholder=False):
     buttons = []
-    for lab in (True, False):
+    for lab, label in ((True, 'Lab'), (False, 'Syllabus')):
         available = [item for item in items if item['lab'] == lab]
         for item in available[:1] if latest else available:
             filename = syllabus_download_name(cid, item)
-            buttons.append(action(base + course_file_url(cid, item['file']), filename, download=filename))
+            buttons.append(action(base + course_file_url(cid, item['file']), f'{label} ({item["term"]})', download=filename))
         if not lab and not available and placeholder:
             buttons.append('<button class="button quiet" disabled>Syllabus (Coming Soon)</button>')
     return ''.join(buttons)

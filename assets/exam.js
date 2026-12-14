@@ -130,7 +130,7 @@
     const syllabus=course.syllabi.find(row=>row.term===exam.term&&!row.lab);
     const books=course.books.filter(row=>row.terms?.includes(exam.term));
     const links=[];
-    if (syllabus) links.push(buttonLink(courseFile(syllabus.file),syllabus.download_name,false,syllabus.download_name));
+    if (syllabus) links.push(buttonLink(courseFile(syllabus.file),`Syllabus (${exam.term})`,false,syllabus.download_name));
     for (const book of books) {
       if (book.url||book.file||book.source_file) links.push(buttonLink(book.url||courseFile(book.file||book.source_file),book.title));
     }
