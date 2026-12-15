@@ -141,9 +141,9 @@
     const {question,base}=item;
     const rearranged=solutions&&item.format==='mcq'?[question.correct_index,...order.filter(i=>i!==question.correct_index)]:order;
     const keepLetters=solutions&&item.format==='mcq'&&dependentOptions(question);
-    const body=item.format==='mcq'?`<ol type="A" ${keepLetters?'class="original-letters"':''}>${rearranged.map((option,position)=>`<li ${solutions&&position===0?'class="print-correct"':''}>${keepLetters?`<span class="option-letter">${letter(option)}.</span>`:''}<div class="markdown">${markdown(question.options[option],base)}</div></li>`).join('')}</ol>`:'';
+    const body=item.format==='mcq'?`<ol type="A" ${keepLetters?'class="original-letters"':''}>${rearranged.map((option,position)=>`<li ${solutions&&position===0?'class="print-correct"':''}>${keepLetters?`<span class="option-letter">${letter(option)}.</span>`:''}<div class="markdown" dir="auto">${markdown(question.options[option],base)}</div></li>`).join('')}</ol>`:'';
     const explanation=solutions ? (item.format==='mcq'?(question.explanation||[]).map(text=>markdown(text,base)).join(''):markdown(question.solution,base)) : '';
-    return `<section class="print-question"><h2>Question ${index+1}</h2><div class="markdown">${markdown(question.question_text,base)}</div>${body}${explanation?`<div class="markdown solution">${explanation}</div>`:''}</section>`;
+    return `<section class="print-question"><h2>Question ${index+1}</h2><div class="markdown" dir="auto">${markdown(question.question_text,base)}</div>${body}${explanation?`<div class="markdown solution" dir="auto">${explanation}</div>`:''}</section>`;
   }
   async function print(config,items,orders,solutions) {
     window.MathJax?.typesetClear?.([paper]);
@@ -187,14 +187,14 @@
             const id=`q${index}-a${k}`;
             const selected=chosen===value;
             const result=attempt.submitted&&value===question.correct_index?' correct':attempt.submitted&&selected?' incorrect':'';
-            return `<div class="exam-option${result}" data-answer-id="${id}"><input id="${id}" type="radio" name="q${index}" value="${value}" aria-labelledby="${id}-label ${id}-text" ${selected?'checked':''} ${attempt.submitted?'disabled':''}><label class="option-letter" id="${id}-label" for="${id}">${letter(k)}.</label><div class="option-content markdown" id="${id}-text">${markdown(question.options[value],base)}</div></div>`;
+            return `<div class="exam-option${result}" data-answer-id="${id}"><input id="${id}" type="radio" name="q${index}" value="${value}" aria-labelledby="${id}-label ${id}-text" ${selected?'checked':''} ${attempt.submitted?'disabled':''}><label class="option-letter" id="${id}-label" for="${id}">${letter(k)}.</label><div class="option-content markdown" dir="auto" id="${id}-text">${markdown(question.options[value],base)}</div></div>`;
           }).join('');
           const status=chosen===null?'Unanswered':chosen===question.correct_index?'Correct':'Incorrect';
           const label=letter(order.indexOf(question.correct_index));
           const explanation=(question.explanation||[]).map(text=>markdown(text,base)).join('');
           const hints=(question.hints||[]).map(text=>markdown(text,base)).join('');
-          return `<section class="exam-question" id="question-${index+1}"><h2>Question ${index+1}${question.section?` <small>· Section ${escape(question.section)}</small>`:''}</h2><div class="markdown exam-prompt" id="prompt-${index}">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="prompt-${index}">${options}</fieldset>
-            ${attempt.submitted?`<p class="answer-feedback">${status} · Correct answer ${label}</p>${explanation?`<div class="markdown explanation">${explanation}</div>`:''}`:attempt.deadline?'':`<details class="solution"><summary>Reveal answer</summary><p>Correct answer ${label}</p><div class="markdown">${explanation}</div></details>${hints?`<details class="solution"><summary>Hints</summary><div class="markdown">${hints}</div></details>`:''}`}</section>`;
+          return `<section class="exam-question" id="question-${index+1}"><h2>Question ${index+1}${question.section?` <small>· Section ${escape(question.section)}</small>`:''}</h2><div class="markdown exam-prompt" dir="auto" id="prompt-${index}">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="prompt-${index}">${options}</fieldset>
+            ${attempt.submitted?`<p class="answer-feedback">${status} · Correct answer ${label}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}`:attempt.deadline?'':`<details class="solution"><summary>Reveal answer</summary><p>Correct answer ${label}</p><div class="markdown" dir="auto">${explanation}</div></details>${hints?`<details class="solution"><summary>Hints</summary><div class="markdown" dir="auto">${hints}</div></details>`:''}`}</section>`;
         }).join('')}</form><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button>${attempt.submitted||!attempt.deadline?'<button id="print-solution" class="button quiet">Print model solution</button>':''}</div>`;
       function submit() {
         if (attempt.submitted) return;
@@ -244,7 +244,7 @@
   }
   function showWritten(config, items) {
     host.innerHTML=title(config.title,`${items.length} ${items.length===1?'question':'questions'} · ${config.format==='programming'?'Programming':'Written'}`)+references(config.exam)+
-      `<div class="question-paper">${items.map(({question,base},i)=>`<section class="exam-question"><h2>Question ${i+1}</h2><div class="markdown">${markdown(question.question_text,base)}</div><details class="solution"><summary>Show solution</summary><div class="markdown">${markdown(question.solution,base)}</div></details></section>`).join('')}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button><button id="print-solution" class="button quiet">Print model solution</button></div>`;
+      `<div class="question-paper">${items.map(({question,base},i)=>`<section class="exam-question"><h2>Question ${i+1}</h2><div class="markdown" dir="auto">${markdown(question.question_text,base)}</div><details class="solution"><summary>Show solution</summary><div class="markdown" dir="auto">${markdown(question.solution,base)}</div></details></section>`).join('')}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button><button id="print-solution" class="button quiet">Print model solution</button></div>`;
     document.getElementById('print-exam').onclick=()=>print(config,items,[],false);
     document.getElementById('print-solution').onclick=()=>print(config,items,[],true);
     typeset(host).catch(console.error);

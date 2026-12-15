@@ -362,7 +362,44 @@
           "فريق من المتخصصين بكلية الآداب والعلوم الإنسانية، جامعة الملك عبد العزيز"
         ],
         "edition": "الطبعة الرابعة، خوارزم العلمية",
-        "url": "https://aljameah.com/products/%D8%A7%D9%84%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%BA%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%A7%D9%84%D8%A7%D9%88%D9%84"
+        "url": "https://www.jarir.com/arabic-books-421938.html",
+        "terms": [
+          261
+        ],
+        "source_file": "syllabi/261.pdf"
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "ias121-midterm-collection",
+        "title": "Midterm compilation (191–233), including undated practice",
+        "file": "archive_notes/midterm-collection-191-233.pdf"
+      },
+      {
+        "id": "ias121-final-collection",
+        "title": "Final exam compilation (231–251)",
+        "file": "archive_notes/final-collection-231-251.pdf"
+      },
+      {
+        "id": "ias121-undated-midterm-answer-keys",
+        "title": "Answer keys for undated midterm models",
+        "file": "archive_notes/undated-midterm-answer-keys.pdf"
+      },
+      {
+        "id": "ias121-exam-review",
+        "title": "IAS121 practice coverage and answer review",
+        "file": "archive_notes/exam-review.md"
+      }
+    ],
+    "exams": [
+      {
+        "term": 232,
+        "assessment": "midterm",
+        "duration_minutes": 45,
+        "duration_source": {
+          "file": "old_exams/232_midterm_source.pdf",
+          "page": 1
+        }
       }
     ]
   },

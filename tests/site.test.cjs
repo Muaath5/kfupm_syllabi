@@ -75,6 +75,46 @@ const practicePage='courses/ics108/exam/index.html';
   assert.ok(site.d.querySelector('.exam-prompt pre code.language-python'));
   site.close();
 
+  site=await open('courses/ias111/index.html');
+  assert.equal(site.d.querySelector('a[download="IAS111_261.pdf"]').textContent,'Syllabus (261)');
+  assert.equal(site.d.querySelectorAll('#exams article.filter-row').length,14);
+  assert.ok(site.d.querySelector('#exam-232-midterm a[href$="232_midterm_solution.pdf"]'));
+  assert.ok(site.d.querySelector('#exam-252-final a[href$="252_final_solution.pdf"]'));
+  assert.ok(site.d.querySelector('#materials a[href="https://ibnaljawzi.com/QdmgQgv"]'));
+  site.close();
+
+  site=await open('courses/ias121/index.html');
+  assert.equal(site.d.querySelector('a[download="IAS121_261.pdf"]').textContent,'Syllabus (261)');
+  assert.equal(site.d.querySelectorAll('#exams article.filter-row').length,27);
+  assert.equal(site.d.querySelectorAll('#exams a[download][href$="_source.pdf"]').length,27);
+  assert.ok(site.d.querySelector('#exam-261-midterm a[href^="exam/?exam=261-midterm"]'));
+  assert.ok(site.d.querySelector('#materials a[href="https://www.jarir.com/arabic-books-421938.html"]'));
+  assert.ok(site.d.querySelector('#archive-notes a[href$="midterm-collection-191-233.pdf"]'));
+  assert.ok(site.d.querySelector('#archive-notes a[href$="final-collection-231-251.pdf"]'));
+  assert.ok(site.d.querySelector('#exam-242-final a[href^="exam/?exam=242-final"]'));
+  assert.ok(site.d.querySelector('#exam-191-midterm a[href$="191_midterm_solution.pdf"]'));
+  assert.ok(site.d.querySelector('#archive-notes a[href$="undated-midterm-answer-keys.pdf"]'));
+  site.close();
+  site=await open('courses/ias121/exam/index.html',{query:'?exam=242-final'});
+  assert.equal(site.d.querySelectorAll('.exam-question').length,35);
+  const maryQuestion=site.d.getElementById('question-17');
+  assert.equal(maryQuestion.querySelector('.exam-prompt').dir,'auto');
+  const maryOption=[...maryQuestion.querySelectorAll('.exam-option')]
+    .find(row=>row.querySelector('.option-content').textContent.trim()==='العلمية والتأنيث');
+  assert.equal(maryOption.querySelector('.option-content').dir,'auto');
+  maryOption.querySelector('input').click();
+  site.d.getElementById('submit-exam').click();
+  assert.match(site.d.getElementById('score').textContent,/1 \/ 35/);
+  site.d.getElementById('print-solution').click();
+  await wait();
+  assert.ok(site.w.didPrint);
+  assert.equal(site.d.querySelectorAll('#print-area .print-question')[16].querySelector('li:first-child .markdown').textContent.trim(),'العلمية والتأنيث');
+  site.close();
+  site=await open('courses/ias121/exam/index.html',{query:'?exam=252-midterm&format=written'});
+  assert.equal(site.d.querySelectorAll('.exam-question').length,3);
+  assert.match(site.d.querySelector('.solution .markdown[dir=auto]').textContent,/أباكَ/);
+  site.close();
+
   site=await open('courses/ics108/index.html');
   assert.match(site.d.querySelector('#exam-241-midterm').textContent,/120 min/);
   assert.ok(site.d.querySelector('#exam-241-midterm a[href^="exam/?exam=241-midterm"]'));
