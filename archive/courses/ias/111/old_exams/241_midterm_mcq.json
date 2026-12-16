@@ -1,0 +1,262 @@
+[
+  {
+    "question_text": "![إذا بلغ العقل درجة عالية من القوة والذكاء فإنه يدرك كل شيء.](paper-crops/241_midterm/01-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من المعارف تبنى المصادر .](paper-crops/241_midterm/02-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![مرتبة الإيمان الواجب تتضمن أداء النوافل والفرائض.](paper-crops/241_midterm/03-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![توحيد الربوبية هو مفتاح دعوة الرسل وحق الله على خلقه](paper-crops/241_midterm/04-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الإبمان بالبعث هو الأصل الأول من أصول الإيان.](paper-crops/241_midterm/05-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![التعارض بين قطعيات الدين وقطعيات العلم التجريبي يمكن أن يقع.](paper-crops/241_midterm/06-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![يعبّر المسلمون عن حقائق الإبان بالألفاظ الشرعية, ولا يستبدلون بما ألفاظ مُجملة أو مُوهمة.](paper-crops/241_midterm/07-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![نص السؤال 8 من الورقة الأصلية](paper-crops/241_midterm/08-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الإيمان مركب من قول القلب واللسان, ومن عمل القلب واللسان والجوارح.](paper-crops/241_midterm/09-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![لا يوجد نسخ في الأخبار ولا في أصول الإيمان.](paper-crops/241_midterm/10-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![قال تعالى: (لا يَأَتِيهِ الْبَاطِلٌ من يَيْنِ يَدَيْهِ وا مِنْ خَلْفِهِ تَنزِيلٌ مَنْ حَكيم حَمِيدِ) تدل الآية على أن:](paper-crops/241_midterm/11-q.png)",
+    "options": [
+      "![رسالة الإسلام رسالة عالمية.](paper-crops/241_midterm/11-1.png)",
+      "![أحكام الإسلام سمحة وميسرة.](paper-crops/241_midterm/11-2.png)",
+      "![نصوص الإسلام كلها محفوظة بأدق تفاصيلها](paper-crops/241_midterm/11-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![أقوى الأدلة على وجود الله تعالى:](paper-crops/241_midterm/12-q.png)",
+    "options": [
+      "![دليل العقل.](paper-crops/241_midterm/12-1.png)",
+      "![دليل الحس.](paper-crops/241_midterm/12-2.png)",
+      "![دليل الفطرة](paper-crops/241_midterm/12-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![وقعت أحاديث الكتب متصلة الإسناد بمن فوقهم حتى تصل إلى](paper-crops/241_midterm/13-q.png)",
+    "options": [
+      "![المتأخر جهد المتقدم ويبني عليه.](paper-crops/241_midterm/13-1.png)",
+      "![المتقدم جهد المتأخر ويبني عليه](paper-crops/241_midterm/13-2.png)",
+      "![المتأخر جبد من بعده ويبني عليه](paper-crops/241_midterm/13-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![ما يحارالعقل فيه لا يعني هذا أنه من قبيل:](paper-crops/241_midterm/14-q.png)",
+    "options": [
+      "![المتعسّر](paper-crops/241_midterm/14-1.png)",
+      "![الممكن](paper-crops/241_midterm/14-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/241_midterm/14-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![نص السؤال 15 من الورقة الأصلية](paper-crops/241_midterm/15-q.png)",
+    "options": [
+      "![تتأذى في بعض الأحوال](paper-crops/241_midterm/15-1.png)",
+      "![لا تتأذى مطلقًا.](paper-crops/241_midterm/15-2.png)",
+      "![التوقف في ذلك لعدم ورود دليل.](paper-crops/241_midterm/15-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![الاستقلال بفهم الشريعة وتفاصيلها وأحكامها من القرآن وحده:](paper-crops/241_midterm/16-q.png)",
+    "options": [
+      "![سيؤدي إلى السعادة و ادة البشرئبة لبشرية.](paper-crops/241_midterm/16-1.png)",
+      "![سيفضي إلى العجز عن فهم المراد.](paper-crops/241_midterm/16-2.png)",
+      "![يجعل الإنسان عبدا ربانيا.](paper-crops/241_midterm/16-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![يدل قوله : (... وأصحابي أمنة لأمتي. فإذا ذهب أصحابي أتى أمتي ما يوعدون) على:](paper-crops/241_midterm/17-q.png)",
+    "options": [
+      "![موت الصحابة](paper-crops/241_midterm/17-1.png)",
+      "![تزكية القرون المفضلة.](paper-crops/241_midterm/17-2.png)",
+      "![تحقيق الصحابة للإيمان دون غيرهم.](paper-crops/241_midterm/17-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![ظيرت العناية الكبيرة بشأن الإسناد. ومعرفة أحوال الرواة. في زمن :](paper-crops/241_midterm/18-q.png)",
+    "options": [
+      "![اتساع دائرة التصنيف.](paper-crops/241_midterm/18-1.png)",
+      "![الصحابة](paper-crops/241_midterm/18-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/241_midterm/18-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![العلاقة بين مصادر المعرفة؛ علاقة:](paper-crops/241_midterm/19-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/241_midterm/19-1.png)",
+      "![تكامل.](paper-crops/241_midterm/19-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/241_midterm/19-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من قواعد الاستدلال: الإيمان بجميع نصوص الكتاب والسنة](paper-crops/241_midterm/20-q.png)",
+    "options": [
+      "![الأحكام الشرعية.](paper-crops/241_midterm/20-1.png)",
+      "![الأخبار](paper-crops/241_midterm/20-2.png)",
+      "![العقائد](paper-crops/241_midterm/20-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![غاية المعرفة في الإسلام هي:](paper-crops/241_midterm/21-q.png)",
+    "options": [
+      "![التعرف إلى الله سبحانه وتعالى واقتضاء العلم العمل.](paper-crops/241_midterm/21-1.png)",
+      "![إثبات الإعجاز العلمي في القرآن الكريم والسنة النبوية المطهرة](paper-crops/241_midterm/21-2.png)",
+      "![إثارة الإشكالات المستعصية على الحل.](paper-crops/241_midterm/21-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![من الأدلة الحسية على وجود اللّه تعالى:](paper-crops/241_midterm/22-q.png)",
+    "options": [
+      "![ما جاء به التشريع من الأحكام المتضمنة للمصالح.](paper-crops/241_midterm/22-1.png)",
+      "![معجزات الأنبياء عليهم السلام.](paper-crops/241_midterm/22-2.png)",
+      "![قانون السببية.](paper-crops/241_midterm/22-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من مراتب الإيمان بزوالها يزول الإيمان:](paper-crops/241_midterm/23-q.png)",
+    "options": [
+      "![الإيمان الواجب](paper-crops/241_midterm/23-1.png)",
+      "![مطلق الإيمان](paper-crops/241_midterm/23-2.png)",
+      "![الإيمان المستحب.](paper-crops/241_midterm/23-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من شروط لا إله إلا الله:](paper-crops/241_midterm/24-q.png)",
+    "options": [
+      "![ظ أنها العروة الوثقى.](paper-crops/241_midterm/24-1.png)",
+      "![|الانقياد المنافي للترك.](paper-crops/241_midterm/24-2.png)",
+      "![النبي عن الحلف بغير الله تعالى](paper-crops/241_midterm/24-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![أسماء الملائكة الواردة في القرآن والسنة:](paper-crops/241_midterm/25-q.png)",
+    "options": [
+      "![جبريل وميكال واسرافيل ومالك عليهم السلام.](paper-crops/241_midterm/25-1.png)",
+      "![جبريل وجالوت واسرافيل ومالك عليهم السلام.](paper-crops/241_midterm/25-2.png)",
+      "![جبريل وعزرائيل وميكال علههم السلام.](paper-crops/241_midterm/25-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![شعب الإيمان:](paper-crops/241_midterm/26-q.png)",
+    "options": [
+      "![بضع وسبعون.](paper-crops/241_midterm/26-1.png)",
+      "![ستة.](paper-crops/241_midterm/26-2.png)",
+      "![شعبة واحدة لأن الا ان لا يتجزاً.](paper-crops/241_midterm/26-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![قال تعالى: أله معقبات من بين يديه ومن خلفه» معن المعقبات:](paper-crops/241_midterm/27-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/241_midterm/27-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/241_midterm/27-2.png)",
+      "![العاقبة الحسنة.](paper-crops/241_midterm/27-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![دل على وجود الملائكة:](paper-crops/241_midterm/28-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/241_midterm/28-1.png)",
+      "![الوحي والفطرة.](paper-crops/241_midterm/28-2.png)",
+      "![الوحي والعقل والحس.](paper-crops/241_midterm/28-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![من سد الذرائع والوسائل التي تمس جناب التوحيد:](paper-crops/241_midterm/29-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/241_midterm/29-1.png)",
+      "![النبي الصلاة عند طلوع الشمس.](paper-crops/241_midterm/29-2.png)",
+      "![النبي عن الغرر](paper-crops/241_midterm/29-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![كتب يُحكم فها بتكذيب الراوي أو تصديقه:](paper-crops/241_midterm/30-q.png)",
+    "options": [
+      "![كتب الجرح والتعديل.](paper-crops/241_midterm/30-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/241_midterm/30-2.png)",
+      "![كتب المستخرجات والمستدركات.](paper-crops/241_midterm/30-3.png)"
+    ],
+    "correct_index": 0
+  }
+]

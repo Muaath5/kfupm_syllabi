@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "![نص السؤال 1 من الورقة الأصلية](paper-crops/undated_model4/01-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/undated_model4/01-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/undated_model4/01-2.png)",
+      "![حمامتانٌ.](paper-crops/undated_model4/01-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![قَبلَ (أخوك) في كلية الهندسة .](paper-crops/undated_model4/02-q.png)",
+    "options": [
+      "![فاعل.](paper-crops/undated_model4/02-1.png)",
+      "![نائب فاعل.](paper-crops/undated_model4/02-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/undated_model4/02-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الأسماء الخمسة :](paper-crops/undated_model4/03-q.png)",
+    "options": [
+      "![ترفع بالألف وتنصب بالواو وتجر بالياء.](paper-crops/undated_model4/03-1.png)",
+      "![ترفع بالواو إذا أضيف إلى ياء المتكلم.](paper-crops/undated_model4/03-2.png)",
+      "![ترفع بالواو وتنصب بالألف وتجر بالياء.](paper-crops/undated_model4/03-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![قال الشاعر: (كلتا) يديه غياث عم نفعْهُما ...](paper-crops/undated_model4/04-q.png)",
+    "options": [
+      "![مرفوع بالضمة 3 ا المقدرة.](paper-crops/undated_model4/04-1.png)",
+      "![مرفوع بالألف.](paper-crops/undated_model4/04-2.png)",
+      "![منصوب بالألف .](paper-crops/undated_model4/04-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![هاتان (الجامعتان) رائدتان.](paper-crops/undated_model4/05-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/undated_model4/05-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/undated_model4/05-2.png)",
+      "![بدل.](paper-crops/undated_model4/05-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![........ ضخم يسمى وادي الرمة .](paper-crops/undated_model4/06-q.png)",
+    "options": [
+      "![وادي .](paper-crops/undated_model4/06-1.png)",
+      "![وادي .](paper-crops/undated_model4/06-2.png)",
+      "![وادٍ.](paper-crops/undated_model4/06-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![نجح في المسابقة (خمسون) مشروعاً.](paper-crops/undated_model4/07-q.png)",
+    "options": [
+      "![فاعل مرفوع بالواو.](paper-crops/undated_model4/07-1.png)",
+      "![مبتدأ مرفوع بالواو.](paper-crops/undated_model4/07-2.png)",
+      "![نائب فاعل مرفوع بالواو.](paper-crops/undated_model4/07-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![نص السؤال 8 من الورقة الأصلية](paper-crops/undated_model4/08-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/undated_model4/08-1.png)",
+      "![كلتاهما.](paper-crops/undated_model4/08-2.png)",
+      "![كليهما.](paper-crops/undated_model4/08-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![قال تعالى: (وسع كرسيَّهُ السماوات والأرض). لفظ (السماوات):](paper-crops/undated_model4/09-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/undated_model4/09-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/undated_model4/09-2.png)",
+      "![مجرور بالكسرة.](paper-crops/undated_model4/09-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![قال تعالى: (وكان (أبوهما) صالحاً).](paper-crops/undated_model4/10-q.png)",
+    "options": [
+      "![اسم الناسخ مرفوع بالضمة المقدرة.](paper-crops/undated_model4/10-1.png)",
+      "![اسم الناسخ مرفوع بالواو.](paper-crops/undated_model4/10-2.png)",
+      "![مبتدأ مرفوع بالواو.](paper-crops/undated_model4/10-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 11 من الورقة الأصلية](paper-crops/undated_model4/11-q.png)",
+    "options": [
+      "![غرفتان.](paper-crops/undated_model4/11-1.png)",
+      "![غرفتا.](paper-crops/undated_model4/11-2.png)",
+      "![غرفتانُ .](paper-crops/undated_model4/11-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 12 من الورقة الأصلية](paper-crops/undated_model4/12-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/undated_model4/12-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/undated_model4/12-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/undated_model4/12-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 13 من الورقة الأصلية](paper-crops/undated_model4/13-q.png)",
+    "options": [
+      "![مهندسو.](paper-crops/undated_model4/13-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/undated_model4/13-2.png)",
+      "![مهندسوا.](paper-crops/undated_model4/13-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![إن الله (لغنيٌ) عن العالمين.](paper-crops/undated_model4/14-q.png)",
+    "options": [
+      "![اسم إِنَّ.](paper-crops/undated_model4/14-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/undated_model4/14-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/undated_model4/14-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![جمع المؤنث السالم يعرب ب:](paper-crops/undated_model4/15-q.png)",
+    "options": [
+      "![الحركات .](paper-crops/undated_model4/15-1.png)",
+      "![الحروف.](paper-crops/undated_model4/15-2.png)",
+      "![كليهما.](paper-crops/undated_model4/15-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "كان في المسجد …",
+    "options": [
+      "مصلّونَ",
+      "مصلّينَ",
+      "مصلّونُ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![عندي (ضيف) عزيز.](paper-crops/undated_model4/17-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/undated_model4/17-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/undated_model4/17-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/undated_model4/17-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![في المثل العربي : (يَدَاكَ أَوْكتا و...... نَفَحَ)](paper-crops/undated_model4/18-q.png)",
+    "options": [
+      "![فاك.](paper-crops/undated_model4/18-1.png)",
+      "![فوك.](paper-crops/undated_model4/18-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/undated_model4/18-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 19 من الورقة الأصلية](paper-crops/undated_model4/19-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/undated_model4/19-1.png)",
+      "![مفعول به.](paper-crops/undated_model4/19-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/undated_model4/19-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "في «زارنا عمّي فأكرمناه»، ما علامة رفع «عمّي»؟",
+    "options": [
+      "الضمة الظاهرة",
+      "الضمة المقدرة على آخره",
+      "الضمة المقدرة على ما قبل آخره"
+    ],
+    "correct_index": 2
+  }
+]

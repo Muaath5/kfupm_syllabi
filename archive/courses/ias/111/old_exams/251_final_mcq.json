@@ -1,0 +1,300 @@
+[
+  {
+    "question_text": "![الإرادة الشرعية هي الإرادة التي يُقال فيها: ما شاء الله كان. ومالم يشأ لم يكن.](paper-crops/251_final/01-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من دلائل صدق النبي يده حكايته عن أهل مدين والمؤتفكات, وهو أَمَي لم يقرأ ولم يكتب.](paper-crops/251_final/02-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![كل الكتب السماوية أنزلها اللّه عن طريق الملك مشافهة.](paper-crops/251_final/03-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الشهرة والانتشار معيار للحق في بعض الأزمان دون بعض.](paper-crops/251_final/04-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![النفاق العملي: هو إظبار الإسلام وابطان الكفر.](paper-crops/251_final/05-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الإخبار بالأمور الغيبية الماضية والمعاصرة والمستقبلية من الأدلة التي تثبت أن القرآن كلام الله تعالى.](paper-crops/251_final/06-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![من أدلة الحساب قوله تعالى: #ووجدوا ما عملوا حاضرًا ولا يظلم ريك أحدا©.](paper-crops/251_final/07-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![من وسائل زيادة الإيمان: المحاسبة للنفسء والاجتهاد في تحقيق التقوى.](paper-crops/251_final/08-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![بعثة النبي صلى اللّه عليه وسلم من علامات الساعة الصغرى.](paper-crops/251_final/09-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![الإنسان إما أن يكون مسيّرا بإطلاقء: أو مخيّرا بإطلاق.](paper-crops/251_final/10-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![بشارة الأنبياء السابقين بالأنبياء اللاحقين من دلائل النبوة.](paper-crops/251_final/11-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![تقوى الشبهة بسبب قوتها العلمية.](paper-crops/251_final/12-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![ينقص الإيمان ولا يبطل بخيانة الأمانة. والكذب والغدر والفجور في الخصومة وإخلاف الوعد.](paper-crops/251_final/13-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![قوله تعالى: :#لخلق السماوات والأرض أكبر من خلق الناس#» من أدلة البعث.](paper-crops/251_final/14-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![الإرادة الشرعية تستلزم وقوع المراد.](paper-crops/251_final/15-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الإيمان بالكتب يقتصر على التصديق بالكتب التي سمّاها الله تعالى لنا في القرآن والسنة.](paper-crops/251_final/16-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الله تعالى خالق كل شيءء خلق الخلق وجميع أعمالهم.](paper-crops/251_final/17-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![مانوع الكفر المذكورفي قول رسول الله ي: اثنتان في الناس هما بهم كفر: الطعن في النسب والنياحة على الميت:](paper-crops/251_final/18-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/251_final/18-1.png)",
+      "![| أكبر](paper-crops/251_final/18-2.png)",
+      "![ا اعتقادي](paper-crops/251_final/18-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![المقصود من قول الرسول يَ: الأنبياء إخوة لعلّات. أمباتهم شتى ودينهم واحد اتفاق الأنبياء في:](paper-crops/251_final/19-q.png)",
+    "options": [
+      "![| الشرائع والعقائد.](paper-crops/251_final/19-1.png)",
+      "![| العقائد دون الشرائع.](paper-crops/251_final/19-2.png)",
+      "![ا الشرائع دون العقائد.](paper-crops/251_final/19-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![فى قوله تعالى: #وهديناه النجدين» في سياق حرد معى الاختيارهو:](paper-crops/251_final/20-q.png)",
+    "options": [
+      "!['جبار والقسر. | هداية الاجبار](paper-crops/251_final/20-1.png)",
+      "![أ هداية التوفيق الخاصة بالمؤمنين.](paper-crops/251_final/20-2.png)",
+      "![| هداية الدلالة والإرشاد لطريقي الخير والشر.](paper-crops/251_final/20-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![دل قوله تعالى: إلا تجعلوا دعاء الرسول بينكم كدعاء](paper-crops/251_final/21-q.png)",
+    "options": [
+      "![ا أهمية الدعاء وفضله.](paper-crops/251_final/21-1.png)",
+      "![| التحاكم إلى سنة الرسول صلى اللّه عليه وسلم.](paper-crops/251_final/21-2.png)",
+      "![ا تعظيم أمره وتوقيره.](paper-crops/251_final/21-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![من وسائل زيادة الإيمان.ء عدم الاستماع لحديث](paper-crops/251_final/22-q.png)",
+    "options": [
+      "![ا الحقيقي الواقعي والافتراضي.](paper-crops/251_final/22-1.png)",
+      "![أ الافتراضي.](paper-crops/251_final/22-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/251_final/22-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![\"اللوح المحفوظ\" هو السجل الذي فيه مقادير الخلائق» وذلك ضمن مرتبة:](paper-crops/251_final/23-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/251_final/23-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/251_final/23-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/251_final/23-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![ا من علامات الساعة الكبرى:](paper-crops/251_final/24-q.png)",
+    "options": [
+      "![| الدخان وكثرة القتل: وطلوع الشمس من مغربها.](paper-crops/251_final/24-1.png)",
+      "![| الدجال والدابة, وكثرة الزلازل. ويأجوج ومأجوج.](paper-crops/251_final/24-2.png)",
+      "![ا الدخان والدجالء وثلائة خسوف ونار تخرج من اليمن.](paper-crops/251_final/24-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![أ ...... يحقق الأمان المعرفي الذي تنشده النفس الإنسانية:](paper-crops/251_final/25-q.png)",
+    "options": [
+      "![| الإيمان بالرسل.](paper-crops/251_final/25-1.png)",
+      "![| الإيمان بالقدر خيره وشرد.](paper-crops/251_final/25-2.png)",
+      "![| الإيمان بالكتب.](paper-crops/251_final/25-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![| الو اقع يخبرنا أن الشرفي هذا العالم:](paper-crops/251_final/26-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/251_final/26-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/251_final/26-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/251_final/26-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![قال الله تعالى: إأفعيينا بالخلق الأول بل هم في لبس من خلق جديد» دلت الآية على التذكيربآن:](paper-crops/251_final/27-q.png)",
+    "options": [
+      "![مَن خلق السماوات والأرض قادر على البعث.](paper-crops/251_final/27-1.png)",
+      "![إحياء الأرض دلالة على البعث.](paper-crops/251_final/27-2.png)",
+      "![الذي ابتدأ الخلق قادر على البعث.](paper-crops/251_final/27-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![يصنّف \"ادّعاء النبوة\" حسب ما ذُكرفي الكتاب, بأنه ناقض:](paper-crops/251_final/28-q.png)",
+    "options": [
+      "![عملي.](paper-crops/251_final/28-1.png)",
+      "![اعتقادي.](paper-crops/251_final/28-2.png)",
+      "![قولي. يستدل بقوله تعالى: «يوْمَئِذٍ يَصِدُرالنَامِنْ أَشْتَانًا لَيرَوَا](paper-crops/251_final/28-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![أَعْمَالَُم. فمن يعْمّل مِثْقَالَ ذَرٍَ خَيرَا ير على أن أثر الإيمان على المسلم يكون عن طريق:](paper-crops/251_final/29-q.png)",
+    "options": [
+      "![إيثار الدنيا على الآخرة](paper-crops/251_final/29-1.png)",
+      "![تقوية الوازع الداخلي.](paper-crops/251_final/29-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/251_final/29-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![قوله تعالى: «وَأَنرَلنَا إلَيّكَ آلكتب بِآلْحَقَ مُصَّدَّقًا لا بيَنَ يَدَيْهِ مِنَ آلكتّب وَمُهَيْمِنًا عَلَيَّة#4 يدل على أن القرآن:](paper-crops/251_final/30-q.png)",
+    "options": [
+      "![يجب العمل به. والحرص على تعلمه وتعليمه.](paper-crops/251_final/30-1.png)",
+      "![آخر الكتب. وهو ناسخ لجميع الكتب السابقة.](paper-crops/251_final/30-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/251_final/30-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 31 من الورقة الأصلية](paper-crops/251_final/31-q.png)",
+    "options": [
+      "![الصلاة.](paper-crops/251_final/31-1.png)",
+      "![العبادات.](paper-crops/251_final/31-2.png)",
+      "![الدماء.](paper-crops/251_final/31-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![يدل قوله تعالل: «وَلَيَحْكُمْ أَهْل الإنجيل بِمَا أنرل آللَّهُ فِية»](paper-crops/251_final/32-q.png)",
+    "options": [
+      "![إقامة الحجة متوقّف على قبول المخاطبين بها.](paper-crops/251_final/32-1.png)",
+      "![الحجة قامت على المخاطبين بها في عصرها.](paper-crops/251_final/32-2.png)",
+      "![خطاب الله موجّه لخصوص العلماء.](paper-crops/251_final/32-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من شروط التكفي رأن يكون الإنسان:](paper-crops/251_final/33-q.png)",
+    "options": [
+      "![متأولاء عالمّاء قاصدًاء مختارًا.](paper-crops/251_final/33-1.png)",
+      "![عالمّاء قاصدًاء مختارّاء مكلفا.](paper-crops/251_final/33-2.png)",
+      "![جاهلًا. قاصدًاء مكلقاء عالما.](paper-crops/251_final/33-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من الأدوات النقدية لكشف الشبهات:](paper-crops/251_final/34-q.png)",
+    "options": [
+      "![إدراك اللوازم والمآلات.](paper-crops/251_final/34-1.png)",
+      "![تعلم مبارات الجدل والحوار.](paper-crops/251_final/34-2.png)",
+      "![معرفة الأدلة العقلية والنقلية.](paper-crops/251_final/34-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![آيات نبينا صلى الله عليه وسلم كثيرة, وهي ثابتة:](paper-crops/251_final/35-q.png)",
+    "options": [
+      "![بالتواتر المعنوي.](paper-crops/251_final/35-1.png)",
+      "![بالتواتر اللفظي.](paper-crops/251_final/35-2.png)",
+      "![بأخبار الآحاد.](paper-crops/251_final/35-3.png)"
+    ],
+    "correct_index": 0
+  }
+]

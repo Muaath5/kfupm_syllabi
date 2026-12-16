@@ -1,0 +1,230 @@
+[
+  {
+    "question_text": "![يشمل الإيمان بالقدر ثلاثة أمور دون سواها: العلم والكتابة والخلق](paper-crops/252_final/01-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![اتفقت  ذأ أذ في الأحكام واتفقت كذ ا حكا في أصل التوحيد](paper-crops/252_final/02-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من قواعد التعامل مع الشبهات رد \"المتشابه\" إلى \"المحكم\"](paper-crops/252_final/03-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![لا يجوز التفضيل بين الأنبياء لأن فيه إنقاص من قدرهم عليهم السلام](paper-crops/252_final/04-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من موانع التكفير المعيّن: أن يكون الإنسان مُكلَمًا (بالعًا)](paper-crops/252_final/05-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 6 من الورقة الأصلية](paper-crops/252_final/06-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![أنزل اللّه التوراة](paper-crops/252_final/07-q.png)",
+    "options": [
+      "![مشافبة عن طرق جبريل](paper-crops/252_final/07-1.png)",
+      "![مكتوبة في الألواح](paper-crops/252_final/07-2.png)",
+      "![مفرقة على سنوات](paper-crops/252_final/07-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 8 من الورقة الأصلية](paper-crops/252_final/08-q.png)",
+    "options": [
+      "![الت بيد لا](paper-crops/252_final/08-1.png)",
+      "![التوقيت لا على التأبيد](paper-crops/252_final/08-2.png)",
+      "![التوقيت والتأبيد](paper-crops/252_final/08-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![مما قيل في الفرق بين الرسول والنبي أنهما أوحي إلهما إلا أن الرسول معه كتاب والنبي](paper-crops/252_final/09-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/252_final/09-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/252_final/09-2.png)",
+      "![يكون تبعاً لرسول آخر](paper-crops/252_final/09-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![دلان اكممية 5 اك من دلائل صدق نبوة النبي 38 ‎١‏ 0 0 : 1 إخباره بأمورغيبية مستقبلية وقعت كما أخبر. ومن أمثلة ذلك 1](paper-crops/252_final/10-q.png)",
+    "options": [
+      "![إخباره بفتح مكة في السنة السادسة للهجرة](paper-crops/252_final/10-1.png)",
+      "![إخباره بأن عمار بن ياسر تقتله الفئة الباغية](paper-crops/252_final/10-2.png)",
+      "![إخباره بانتصار الفرس على الروم في معركة نهاوند](paper-crops/252_final/10-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![ثابتة](paper-crops/252_final/11-q.png)",
+    "options": [
+      "![بالتواتر المعنوي](paper-crops/252_final/11-1.png)",
+      "![بالتواتر اللفظي](paper-crops/252_final/11-2.png)",
+      "![بأخبار الآحاد فقط](paper-crops/252_final/11-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![وهذا يعد دليلا لأنه](paper-crops/252_final/12-q.png)",
+    "options": [
+      "![قرأ كتب أهل الكتاب](paper-crops/252_final/12-1.png)",
+      "![كان أمياً لا يقرأ فجاءه الوحي بذلك](paper-crops/252_final/12-2.png)",
+      "![سمع هذه الأخبار من حكماء الجاهلية](paper-crops/252_final/12-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الموقف الصحيح عند مواجهة شهة تدعي التعارض بين العقل والنقل هو](paper-crops/252_final/13-q.png)",
+    "options": [
+      "![مطلقا الفهم قا لأنه أساس لعقل تقديم |](paper-crops/252_final/13-1.png)",
+      "![تقديم النقل مطلقاً لآنه أساس الدين](paper-crops/252_final/13-2.png)",
+      "![تقديم القطعي منهما لأنه يستحيل تعارضهما](paper-crops/252_final/13-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![جنس الشبهة أضرعلى المؤمن من جذس الشهوة؛ لأن](paper-crops/252_final/14-q.png)",
+    "options": [
+      "![الشهوة لا تؤدي إلى كبيرة](paper-crops/252_final/14-1.png)",
+      "![صاحب الشبهة توبته أصعب لعدم شعوره بوقوعه في البوى](paper-crops/252_final/14-2.png)",
+      "![الشببة تتعلق بالأعمال الظاهرة](paper-crops/252_final/14-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من القائل: إني لأصِدّقه فيما هو أبعد من ذلك, أُصدّقه في خبر السماء](paper-crops/252_final/15-q.png)",
+    "options": [
+      "![أبو بكر رضي اللّه عنه](paper-crops/252_final/15-1.png)",
+      "![أبو هريرة رضي الله عنه](paper-crops/252_final/15-2.png)",
+      "![حسان بن ثابت رضي الله عنه](paper-crops/252_final/15-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![نص السؤال 16 من الورقة الأصلية](paper-crops/252_final/16-q.png)",
+    "options": [
+      "![إيثار الآخرة على الدنيا](paper-crops/252_final/16-1.png)",
+      "![إحياء روح الحزم والعزم](paper-crops/252_final/16-2.png)",
+      "![تقوية الوازع الداخلي](paper-crops/252_final/16-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![...... هوما يخرج الإنسان من تبعات فعله فلا يؤاخذ به إن كان شرا ولا يجازى عليه إن كان خيراً](paper-crops/252_final/17-q.png)",
+    "options": [
+      "![النسيان](paper-crops/252_final/17-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/252_final/17-2.png)",
+      "![الترك](paper-crops/252_final/17-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![قال الني 85: (سباب المسلم فسوق وقتاله كُفر) يُعلم من هذا الحديث أن حكم قتال المسلم](paper-crops/252_final/18-q.png)",
+    "options": [
+      "![كفر أكبر](paper-crops/252_final/18-1.png)",
+      "![كفر أصغر](paper-crops/252_final/18-2.png)",
+      "![كفر مخرج من الملة](paper-crops/252_final/18-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من نو اقض الإيمان الاعتقادية](paper-crops/252_final/19-q.png)",
+    "options": [
+      "![اذعاء ود م2 ‎١‏ /](paper-crops/252_final/19-1.png)",
+      "![الشرك في عبادة الله](paper-crops/252_final/19-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/252_final/19-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![وجود عالم بلا ابتلاء واختبار؛ ممتنع](paper-crops/252_final/20-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/252_final/20-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/252_final/20-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/252_final/20-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![نص السؤال 21 من الورقة الأصلية](paper-crops/252_final/21-q.png)",
+    "options": [
+      "![بالوي](paper-crops/252_final/21-1.png)",
+      "![بالعقل](paper-crops/252_final/21-2.png)",
+      "![بهما](paper-crops/252_final/21-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![اليوم الآخر يشمل](paper-crops/252_final/22-q.png)",
+    "options": [
+      "![القيامة يوم](paper-crops/252_final/22-1.png)",
+      "![كل ما بعد الموت](paper-crops/252_final/22-2.png)",
+      "![استقرار أهل الجنة في الجنة وأهل النار في النار](paper-crops/252_final/22-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![يسمى شرعا](paper-crops/252_final/23-q.png)",
+    "options": [
+      "![الوزن](paper-crops/252_final/23-1.png)",
+      "![الحساب](paper-crops/252_final/23-2.png)",
+      "![الحشر](paper-crops/252_final/23-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![الشفاعة العظمى يوم القيامة](paper-crops/252_final/24-q.png)",
+    "options": [
+      "![خاصة بالنبي محمد صلى الله عليه وسلم](paper-crops/252_final/24-1.png)",
+      "![خاصة بالرسل والأنبياء](paper-crops/252_final/24-2.png)",
+      "![خاصة بأولي العزم من الرسل](paper-crops/252_final/24-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![الخسوفات الثلاثة من أشراط الساعة](paper-crops/252_final/25-q.png)",
+    "options": [
+      "![الكبرى](paper-crops/252_final/25-1.png)",
+      "![الصغرى](paper-crops/252_final/25-2.png)",
+      "![ليست من أشراط الساعة](paper-crops/252_final/25-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![عذاب القبرونعيمه](paper-crops/252_final/26-q.png)",
+    "options": [
+      "![ثابت عند جمهور العلماء](paper-crops/252_final/26-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/252_final/26-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/252_final/26-3.png)"
+    ],
+    "correct_index": 2
+  }
+]

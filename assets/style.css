@@ -72,7 +72,7 @@ label > span:first-child { display: block; font-size: .9rem; margin-bottom: 4px;
 .course-code, .mini-code, .exam-clock { font-family: var(--mono); font-weight: 700; letter-spacing: -.025em; color: var(--green); }
 .course-code { font-size: 1.48rem; text-decoration: none; }
 .course-intro .course-code { font-size: 1.68rem; margin: 8px 0 4px; }
-.card-actions, .file-actions, .source-links, .json-links { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 11px; }
+.card-actions, .file-actions, .source-links { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 11px; }
 .card-actions { margin-top: 8px; }
 .course-card .card-actions { margin-top: auto; padding-top: 6px; }
 .course-card .card-actions .text-link { margin-left: auto; white-space: nowrap; }
@@ -91,7 +91,12 @@ label > span:first-child { display: block; font-size: .9rem; margin-bottom: 4px;
 .file-row > div:first-child { min-width: 0; }
 .file-row h3 { overflow-wrap: anywhere; }
 .file-row .meta { margin: 3px 0 0; }
-.json-links { margin-top: 4px; font-size: .9rem; }
+.exam-row { align-items: flex-start; }
+.exam-actions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, max-content) auto; align-items: start; margin-inline-start: auto; max-width: 100%; }
+.exam-secondary { display: flex; flex-wrap: wrap; justify-content: end; gap: 6px; }
+.exam-primary { display: grid; justify-items: center; gap: 5px; }
+.exam-downloads { display: grid; justify-items: center; gap: 2px; font-size: .8rem; }
+.exam-primary .button { text-align: center; }
 .resource-group + .resource-group { margin-top: 15px; }
 .resource-group > h3 { color: var(--green); margin-block: 14px 7px; }
 .exam-entry { margin-block: 10px 12px; }
@@ -175,6 +180,9 @@ footer { display: flex; justify-content: center; padding: 35px 0; }
   .filters .search-field { grid-column: 1/-1; }
 }
 @media (max-width: 600px) {
+  .exam-actions { width: 100%; grid-template-columns: minmax(0, 1fr) minmax(0, min(10rem, 50%)) auto; column-gap: 6px; }
+  .exam-actions .button { max-width: 100%; padding-inline: 8px; text-align: center; }
+  .exam-secondary .button { font-size: .9rem; overflow-wrap: anywhere; }
   .site-header, .main-nav, main, footer { width: calc(100% - 28px); }
   .brand img { width: 58px; height: 58px; }
   .brand strong { font-size: 1.18rem; }

@@ -1,0 +1,262 @@
+[
+  {
+    "question_text": "![العقل أداة من أدوات فهم الدين. ( (](paper-crops/243_midterm/01-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![تُعدَ الأدلة العقلية أقوى الأدلة التي تدل على وجود الله سبحانه وتعالى. ( (](paper-crops/243_midterm/02-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![لا إله إلا الله كلمة جمعت الإيمان وأساسه ( ‎١‏ )](paper-crops/243_midterm/03-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![يمكن الاستقلال بفيم الشريعة وتفاصيلها وأحكامها من القران وحده. ( (](paper-crops/243_midterm/04-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![جميع مسائل الدين قطعية في الدلالة.( ‎١‏ )](paper-crops/243_midterm/05-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الإيمان باستحالة التعارض بين العقل الصريح والنقل الصحيح يعتبرقاعدة من قواعد الاستدلال. ( (](paper-crops/243_midterm/06-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![المستحيل العادي هي الأمور الممتنعة بذاتهاء وبحكم العقل بعدم إمكان وقوعبا مطلقًا. ( (](paper-crops/243_midterm/07-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![تتميزالمعرفة في الإسلام عن بقية المذاهب والمدارس الفلسفية بأنها اختزلت مصادرالمعرفة وحصرتها في طريق واحد( ‎١‏ )](paper-crops/243_midterm/08-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![كل الملائكة خَلقوا للتسبيح وذكر الله تعالى دون غيره. ( (](paper-crops/243_midterm/09-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![الإيمان بالربوبية هوتوحيد الله عزوجل بأفعاله.( ‎١‏ )](paper-crops/243_midterm/10-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![كيفية صفات الله تعالى:](paper-crops/243_midterm/11-q.png)",
+    "options": [
+      "![يمكن إدراكها.](paper-crops/243_midterm/11-1.png)",
+      "![لايمكن إدراكها.( ‎١‏ )](paper-crops/243_midterm/11-2.png)",
+      "![يمكن إدراك بعضها دون بعض .](paper-crops/243_midterm/11-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![خلق الله الملائكة من:](paper-crops/243_midterm/12-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/243_midterm/12-1.png)",
+      "![الماء](paper-crops/243_midterm/12-2.png)",
+      "![) ١١ ‏النور.(‎](paper-crops/243_midterm/12-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![قال تعالى: \"فَمَن كَانَ يَرْجُوا لِقَاءَ رََهِ فَلْيَمْمَل عَمَلآَ احَاوَلَا يُشْرِكْ بِعِبَادَةِ رَتَهِ أَحَدَا\" تدل على شرط من شروط قبول العبادة:](paper-crops/243_midterm/13-q.png)",
+    "options": [
+      "![الإخلاص لله تعال.( )](paper-crops/243_midterm/13-1.png)",
+      "![التزود من العلم.](paper-crops/243_midterm/13-2.png)",
+      "![الاجتهاد في العبادة.](paper-crops/243_midterm/13-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![أي من الخيارات التالية لايُعد من مصادرالمعرفة التي د الإنسان:](paper-crops/243_midterm/14-q.png)",
+    "options": [
+      "![الإجماع الإنساني.](paper-crops/243_midterm/14-1.png)",
+      "![الحواس.](paper-crops/243_midterm/14-2.png)",
+      "![) ١ ‏الوهم.(‎](paper-crops/243_midterm/14-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![أي المراتب الإيمانية التالية يُعدَ زوالها موجبًا لزوال الإيمان وتُعدَ حدًا فاصلًا بين الكفروالإيمان:](paper-crops/243_midterm/15-q.png)",
+    "options": [
+      "![الإيمان الواجب.](paper-crops/243_midterm/15-1.png)",
+      "![الإيمان المستحب.](paper-crops/243_midterm/15-2.png)",
+      "![مطلق الإيمان.( ‎١‏ )](paper-crops/243_midterm/15-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![المقصود بالكلمة الطيبة في قوله تعالى \"ضَّرَبَ اللَهُ مَتَدَا كلِمَةَ طَيَبَةَ كَشَجَرَةِ طَيَبَة أَصِلَْا نَابتٌ وَفَرْعْبَا في السَّمَاءِ\":](paper-crops/243_midterm/16-q.png)",
+    "options": [
+      "![الحمد للّه.](paper-crops/243_midterm/16-1.png)",
+      "![سبحان الله وبحمده.](paper-crops/243_midterm/16-2.png)",
+      "![لا إله إلا الله. ( (](paper-crops/243_midterm/16-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![التي ثبتت للصحابة ثم خيرية التي ثب الخ قي](paper-crops/243_midterm/17-q.png)",
+    "options": [
+      "![خيرية العلم والعمل.](paper-crops/243_midterm/17-1.png)",
+      "![خيرية الإيمان والفهم.](paper-crops/243_midterm/17-2.png)",
+      "![جميع ماسبق.( | )](paper-crops/243_midterm/17-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![العلوم التي تسعى لاكتشاف القوانين الطبيعية من خلال الملاحظة:](paper-crops/243_midterm/18-q.png)",
+    "options": [
+      "![العلوم التجريبية.( ‏ )](paper-crops/243_midterm/18-1.png)",
+      "![العلوم الإنسانية.](paper-crops/243_midterm/18-2.png)",
+      "![العلوم العقلية.](paper-crops/243_midterm/18-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![قال النبي صلى الله عليه وسلم\"الإيمان بضع وسبعون - أو بضع وستون - شعبة. فأفضلبا قول: لا إله إلا الله. وأدناها إماطة الأذى عن الطريق. والحياء شعبة من الإيمان.\" يدل الحديث على:](paper-crops/243_midterm/19-q.png)",
+    "options": [
+      "![أن الإيمان يزيد بالطاعة وينقص بالمعصية.](paper-crops/243_midterm/19-1.png)",
+      "![أن الإيمان مركب من الأقوال والأعمال الظاهرة والباطنة. ‎ (‏ )](paper-crops/243_midterm/19-2.png)",
+      "![جميع ما سبق.](paper-crops/243_midterm/19-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الذي يدل على وجود الملائكة:](paper-crops/243_midterm/20-q.png)",
+    "options": [
+      "![الوح ( (](paper-crops/243_midterm/20-1.png)",
+      "![الوحي والعقل.](paper-crops/243_midterm/20-2.png)",
+      "![الوحي والعقل والحس.](paper-crops/243_midterm/20-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![أي حقبة زمنية تميزت بكتابة المصنفات في جمع](paper-crops/243_midterm/21-q.png)",
+    "options": [
+      "![زمن الصحابة.](paper-crops/243_midterm/21-1.png)",
+      "![زمن التابعين.](paper-crops/243_midterm/21-2.png)",
+      "![زمن اتباع التابعين. ( (](paper-crops/243_midterm/21-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![قال تعالى: \" يا آَمَّا الَّذِينَ آَمَنُوا اسْتَجِيبُوا بِنّهِ وَلِلِيَسُولٍ إِذَا دَعَاكُمْ ا يُحْيِيكُمْ\" تدل الآية على:](paper-crops/243_midterm/22-q.png)",
+    "options": [
+      "![التحذيرمن عصيان النبي صلى الله عليه وسلم.](paper-crops/243_midterm/22-1.png)",
+      "![وجوب طاعة النجي صلى الله عليه وسلم. ( )](paper-crops/243_midterm/22-2.png)",
+      "![لنبي صلى الله عليه وسلم. وجوب التأدب مع النبي](paper-crops/243_midterm/22-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![إذا كان العقل البشري يدرك القضايا الكلية إدراكًا مجملًاء فيدل ذلك على أن طبيعة إدراكه:](paper-crops/243_midterm/23-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/243_midterm/23-1.png)",
+      "![أن إدراكه للقضايا الكلية غيردقيق.](paper-crops/243_midterm/23-2.png)",
+      "![أن إدراكه بحاجة إلى مصدرمعرفي آخريسنده. ( (](paper-crops/243_midterm/23-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![أيّ العبارات التالية نُعدَ الصحيحة في بيان العلاقة بين العلم والدين:](paper-crops/243_midterm/24-q.png)",
+    "options": [
+      "![التناقض الكامل بين العلم والدين.](paper-crops/243_midterm/24-1.png)",
+      "![التكامل بين العلم والدين. ( (](paper-crops/243_midterm/24-2.png)",
+      "![استقلال كل منهما عن الآخر.](paper-crops/243_midterm/24-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من المجالات التي لا يصح أن يعمل فبها العقل وحده:](paper-crops/243_midterm/25-q.png)",
+    "options": [
+      "![الأعمال الإدارية.](paper-crops/243_midterm/25-1.png)",
+      "![الأحكام التعبدية.( ‏ )](paper-crops/243_midterm/25-2.png)",
+      "![دراسة الظواهر الطبيعية.](paper-crops/243_midterm/25-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![قال تعالى: \"إِيّاكَ نَعْبْدُ وَإِيَاكَ نَسْتَعِينُ\" تدل على حصر العبادة والاستعانة بالله. فما نوع التوحيد الذي تؤكده هذه الأية:](paper-crops/243_midterm/26-q.png)",
+    "options": [
+      "![توحيد الربوبية.](paper-crops/243_midterm/26-1.png)",
+      "![توحيد الألوهية.( ‎١‏ )](paper-crops/243_midterm/26-2.png)",
+      "![توحيد الأسماء والصفات.](paper-crops/243_midterm/26-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الحكمة من تأييد الله سبحانه وتعالى لأنبيائه بالمعجزات:](paper-crops/243_midterm/27-q.png)",
+    "options": [
+      "![إثبات صدقهم وتمكيهم من إقامة الحُجّة على العباد. ( )](paper-crops/243_midterm/27-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/243_midterm/27-2.png)",
+      "![إظبارقدرتهم على تغيير السنن الكونية.](paper-crops/243_midterm/27-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![من فضل الله تعالى على ملائكته أن جعل لبهم البيت المعمور, الذي يصلي فيه كل يوم عدد عظيم مهم. فعدد الملائكة الذين](paper-crops/243_midterm/28-q.png)",
+    "options": [
+      "![ستون ألف ملك.](paper-crops/243_midterm/28-1.png)",
+      "![سبعون ألف ملك. ( (](paper-crops/243_midterm/28-2.png)",
+      "![ثمانون ألف ملك.](paper-crops/243_midterm/28-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من المعاييرالتي نمتتزمن خلالها الدين الذي يصح أن يكون خاتمًا للأديان:](paper-crops/243_midterm/29-q.png)",
+    "options": [
+      "![ألا يكون مختصًا بفترة زمنية محددة. ( (](paper-crops/243_midterm/29-1.png)",
+      "![أن يكون مختصًا بأمة محددة.](paper-crops/243_midterm/29-2.png)",
+      "![أن يكون من و](paper-crops/243_midterm/29-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![أي من الخيارات الآتية يُعد شرطًا لاعتبار\"الإجماع\" مصدرللتلقي في الإسلام:](paper-crops/243_midterm/30-q.png)",
+    "options": [
+      "![اله عليه وسلم. نبي صلى الله علي أن يكون الاتفاق و اقعًا في حياة البي ن د](paper-crops/243_midterm/30-1.png)",
+      "![أن يكون الاتفاق صادرًا من المجتهدين المعتبرين بعد وفاة النبي صلى الله عليه وسلم.( ‏ )](paper-crops/243_midterm/30-2.png)",
+      "![أن يكون و اقعًا في حياة النبي صلى الله عليه وسلم: وبعد وفاته.](paper-crops/243_midterm/30-3.png)"
+    ],
+    "correct_index": 1
+  }
+]

@@ -1,0 +1,224 @@
+[
+  {
+    "question_text": "![الأمم الي لا تحافظ على لغتها عرضة للانحلال والتفكك.](paper-crops/222_midterm/01-q.png)",
+    "options": [
+      "![صح](paper-crops/222_midterm/01-1.png)",
+      "![خطأ](paper-crops/222_midterm/01-2.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![اللغة هي الوعاء الأول للفكر.](paper-crops/222_midterm/02-q.png)",
+    "options": [
+      "![اصح](paper-crops/222_midterm/02-1.png)",
+      "![خطأ](paper-crops/222_midterm/02-2.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![البيع والشراء لا يكونان إلا باستخدام اللغة](paper-crops/222_midterm/03-q.png)",
+    "options": [
+      "![صح](paper-crops/222_midterm/03-1.png)",
+      "![خطأ](paper-crops/222_midterm/03-2.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![(كأنَّ) حرف ناسخ يفيد:](paper-crops/222_midterm/04-q.png)",
+    "options": [
+      "![التوكيد](paper-crops/222_midterm/04-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/222_midterm/04-2.png)",
+      "![الترعي](paper-crops/222_midterm/04-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![من أدوار اللغة:](paper-crops/222_midterm/05-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/222_midterm/05-1.png)",
+      "![تيسبر شؤون الحياة](paper-crops/222_midterm/05-2.png)",
+      "![كلاهما](paper-crops/222_midterm/05-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![لا يحل لمسلم أن يهجر (أخاه) فوق ثلاث.](paper-crops/222_midterm/06-q.png)",
+    "options": [
+      "![فاعل مرفوع بالألف](paper-crops/222_midterm/06-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/222_midterm/06-2.png)",
+      "![مضاف إليه مجرور](paper-crops/222_midterm/06-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![يقع جبل اللوز في مدينة (تبوك).](paper-crops/222_midterm/07-q.png)",
+    "options": [
+      "![' ممنوع من الصرف](paper-crops/222_midterm/07-1.png)",
+      "![مصروف](paper-crops/222_midterm/07-2.png)",
+      "![يجوز الوجهان](paper-crops/222_midterm/07-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![(المدعي) مجرور ب:](paper-crops/222_midterm/08-q.png)",
+    "options": [
+      "![بالكسرة الظاهرة](paper-crops/222_midterm/08-1.png)",
+      "![بالكسرة المقدرة](paper-crops/222_midterm/08-2.png)",
+      "![د- بالياء](paper-crops/222_midterm/08-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 9 من الورقة الأصلية](paper-crops/222_midterm/09-q.png)",
+    "options": [
+      "![منصوب](paper-crops/222_midterm/09-1.png)",
+      "![مرفوع](paper-crops/222_midterm/09-2.png)",
+      "![مجرور](paper-crops/222_midterm/09-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![الخبر في جملة (المدينةٌ أسواقٌها كبيرةٌ)](paper-crops/222_midterm/10-q.png)",
+    "options": [
+      "![مفرد](paper-crops/222_midterm/10-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/222_midterm/10-2.png)",
+      "![جملة](paper-crops/222_midterm/10-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![استعد ....... الشركة للمهمة الجديدة.](paper-crops/222_midterm/11-q.png)",
+    "options": [
+      "![مسؤولوا](paper-crops/222_midterm/11-1.png)",
+      "![مسؤولو](paper-crops/222_midterm/11-2.png)",
+      "![مسؤولي](paper-crops/222_midterm/11-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 12 من الورقة الأصلية](paper-crops/222_midterm/12-q.png)",
+    "options": [
+      "![سعاة](paper-crops/222_midterm/12-1.png)",
+      "![8 هنك](paper-crops/222_midterm/12-2.png)",
+      "![خنساة](paper-crops/222_midterm/12-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![لم أك كسولاً في طلب العلم. (أك):](paper-crops/222_midterm/13-q.png)",
+    "options": [
+      "![مجزوم بالسكون](paper-crops/222_midterm/13-1.png)",
+      "![مجزوم بحذف الد ف النون](paper-crops/222_midterm/13-2.png)",
+      "![مرفوع بالضمة](paper-crops/222_midterm/13-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![قال تعالى في سورة مريم: (قال إنما أنا رسول ريك لأهب لك غلاماً زكياً) (رسول):](paper-crops/222_midterm/14-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/222_midterm/14-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/222_midterm/14-2.png)",
+      "![خبرإن](paper-crops/222_midterm/14-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![قال تعالى: (يوم ترى المؤمنين والمؤمنات يسى نورهم). (المؤمنات):](paper-crops/222_midterm/15-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/222_midterm/15-1.png)",
+      "![منصوب بالياء](paper-crops/222_midterm/15-2.png)",
+      "![منصوب بالكسرة](paper-crops/222_midterm/15-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![نص السؤال 16 من الورقة الأصلية](paper-crops/222_midterm/16-q.png)",
+    "options": [
+      "![المهندد 500](paper-crops/222_midterm/16-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/222_midterm/16-2.png)",
+      "![المهندسان كلاهما](paper-crops/222_midterm/16-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![أخرج الغريق من البحر أخواه. (أخواه):](paper-crops/222_midterm/17-q.png)",
+    "options": [
+      "![فاعل مرفوع بالواو](paper-crops/222_midterm/17-1.png)",
+      "![فاعل مرفوع بالضمة](paper-crops/222_midterm/17-2.png)",
+      "![فاعل مرفوع بالألف](paper-crops/222_midterm/17-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![قال تعالى: (وفي السماء رزقكم وما توعدون). (رزقكم):](paper-crops/222_midterm/18-q.png)",
+    "options": [
+      "![فاعل](paper-crops/222_midterm/18-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/222_midterm/18-2.png)",
+      "![خبر](paper-crops/222_midterm/18-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![تدل (صار) على:](paper-crops/222_midterm/19-q.png)",
+    "options": [
+      "![1 الماضي](paper-crops/222_midterm/19-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/222_midterm/19-2.png)",
+      "![التحول](paper-crops/222_midterm/19-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![اخترع الآلة الحاسية ............](paper-crops/222_midterm/20-q.png)",
+    "options": [
+      "![طالبا الهندسة](paper-crops/222_midterm/20-1.png)",
+      "![طالبان الهندسة](paper-crops/222_midterm/20-2.png)",
+      "![طالي الهندسة](paper-crops/222_midterm/20-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![لقدكنتٌ أولى منكِ بالدمع مقلة ولكنّ دمي في الحوادث غال](paper-crops/222_midterm/21-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/222_midterm/21-1.png)",
+      "![خبرها (في الحوادث)](paper-crops/222_midterm/21-2.png)",
+      "![خبرها (غال)](paper-crops/222_midterm/21-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![خبر (ليت) في جملة (ليتني أكون حيّاً):](paper-crops/222_midterm/22-q.png)",
+    "options": [
+      "![أكون حياً](paper-crops/222_midterm/22-1.png)",
+      "![حياآً](paper-crops/222_midterm/22-2.png)",
+      "![ياء المتكلم](paper-crops/222_midterm/22-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![و(عيناك) إِنْ أبدث إليكَ معايبًا فَدَعهاء وقل يا عينٌ للئّاس أعينٌ](paper-crops/222_midterm/23-q.png)",
+    "options": [
+      "![3 مرف فوع با لضمة ال لمقدرة](paper-crops/222_midterm/23-1.png)",
+      "![مرفوع بالألف](paper-crops/222_midterm/23-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/222_midterm/23-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![قال تعالى: (إِنَّ الذين جاؤوا بالإفك عصبةٌ](paper-crops/222_midterm/24-q.png)",
+    "options": [
+      "![جاؤوا](paper-crops/222_midterm/24-1.png)",
+      "![بالإفك](paper-crops/222_midterm/24-2.png)",
+      "![عصبة](paper-crops/222_midterm/24-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![قال تعالى: (وكان أبوهما صالحاً). (أبوهما):](paper-crops/222_midterm/25-q.png)",
+    "options": [
+      "![مرفوع بالواو](paper-crops/222_midterm/25-1.png)",
+      "![مرف فوع بالخ لضمة الذ لظاهرة](paper-crops/222_midterm/25-2.png)",
+      "![مرف فوع بالخ لضمة ‎١‏ ‏لمقدرة](paper-crops/222_midterm/25-3.png)"
+    ],
+    "correct_index": 0
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "![كثرة القتل والزلازل من علامات الساعة الكبرى.](paper-crops/243_final/01-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![القرآن يقتصرفي الإخبار على الأمور الغيبية الماضية والمعاصرة دون المستقبلية.](paper-crops/243_final/02-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الإيمان في مجمله مبني على أمرين: الذكر والعبادة.](paper-crops/243_final/03-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![العلماء في الشريعة الاسلامية يفرّقون بين تكفير الفعل وتكفير الفاعل.](paper-crops/243_final/04-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![من حكم إرسال الرسل: تعليم الناس الأمور الغيبية التي لا يدركونها بعقولهم.](paper-crops/243_final/05-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![الإرادة والمشيئة البشرية تخرج عن إرادة الله ومشيئته وتقديره.](paper-crops/243_final/06-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![جميع الكتب السماوبة منسوخة بالقران. +.م1](paper-crops/243_final/07-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![كل نبي رسول وليس كل رسول ني.](paper-crops/243_final/08-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![لايلزم من صحة الدليل صحة الاستدلال.](paper-crops/243_final/09-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![معرفة الإنسان بالعلم الشرعي واتقانه للغة العربية يُعد من أهم المبارات اللازمة في الرد على الشهات.](paper-crops/243_final/10-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![تكون الشفاعة العظمى يوم القيامة لأهل النارليخرجوا منها.](paper-crops/243_final/11-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![لا با با يجوز يحتج ار للش ن لقد ار على ف فعل ف فعله با< اختياره.](paper-crops/243_final/12-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![ش20 يعتقد أن شرب الخمرحلال. مع علمه بتحريمه في الإسلام. يُعد اعتقاده هذا من نو اقض الإيمان العملية.](paper-crops/243_final/13-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![تراب الجنة من الزعفران.](paper-crops/243_final/14-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![الإيمان بالله يختص بالأعمال الباطنة دون أعمال الجوارح. جوم](paper-crops/243_final/15-q.png)",
+    "options": [
+      "صح",
+      "خطأ"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![أي العبارات الآتية صحيحة بخصوص \"دار الخلد\":](paper-crops/243_final/16-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/243_final/16-1.png)",
+      "![من أسماء النار.](paper-crops/243_final/16-2.png)",
+      "![من أسماء يوم القيامة.](paper-crops/243_final/16-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![عدد الزمامات التي تُقاد بها جهنم يوم القيامة:](paper-crops/243_final/17-q.png)",
+    "options": [
+      "![ألف زمام.](paper-crops/243_final/17-1.png)",
+      "![سبعة آلاف زمام.](paper-crops/243_final/17-2.png)",
+      "![سبعون ألف زمام.](paper-crops/243_final/17-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![نص السؤال 18 من الورقة الأصلية](paper-crops/243_final/18-q.png)",
+    "options": [
+      "![النفاق الاعتقادي.](paper-crops/243_final/18-1.png)",
+      "![النفاق الأكبر.](paper-crops/243_final/18-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/243_final/18-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![الآية العظى والأعم والأبقى:](paper-crops/243_final/19-q.png)",
+    "options": [
+      "![الرسول صلى الله عليه وسلم](paper-crops/243_final/19-1.png)",
+      "![الإسراء والمعراج.](paper-crops/243_final/19-2.png)",
+      "![القران](paper-crops/243_final/19-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![أي من الخطوات الآتية تُعد من الأسس العملية في تفكيك الشهات:](paper-crops/243_final/20-q.png)",
+    "options": [
+      "![رد المتشابه إلى المحكم.](paper-crops/243_final/20-1.png)",
+      "![رد المحكم إلى المتشابه.](paper-crops/243_final/20-2.png)",
+      "![تقديم المتشابه على المحكم.](paper-crops/243_final/20-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![ماذا فعلت نساء المماجرات الأول عندما نزل قول الله تعالى:](paper-crops/243_final/21-q.png)",
+    "options": [
+      "![ترددنَ في الاستجابة حتى استفسرن من النبي 85.](paper-crops/243_final/21-1.png)",
+      "![شققن مروطهن فاختمرن بها.](paper-crops/243_final/21-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/243_final/21-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 22 من الورقة الأصلية](paper-crops/243_final/22-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/243_final/22-1.png)",
+      "![خُصّ بالعبادة في المسجد الأقصى.](paper-crops/243_final/22-2.png)",
+      "![جميع ما سبق.](paper-crops/243_final/22-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![العمل الذي تتعلق به الإرادة الشرعية والقدرية معاد](paper-crops/243_final/23-q.png)",
+    "options": [
+      "![ما وقع في الوجود من الأعمال الصالحة.](paper-crops/243_final/23-1.png)",
+      "![ما أمرالته به من الأعمال الصالحة ولم يقع.](paper-crops/243_final/23-2.png)",
+      "![ما قَدَرهِ الله من الحوادث التي لم يأمريها ولم يُحبها.](paper-crops/243_final/23-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![تُنشرصحائف الأعمال:](paper-crops/243_final/24-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/243_final/24-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/243_final/24-2.png)",
+      "![بعد الحساب.](paper-crops/243_final/24-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![من علامات الساعة الكبرى خروج نارعظيمة: وقد ورد في الحديث الشريف أنها تخرج من:](paper-crops/243_final/25-q.png)",
+    "options": [
+      "![جزيرة العرب](paper-crops/243_final/25-1.png)",
+      "![بلاد الشام](paper-crops/243_final/25-2.png)",
+      "![اليمن](paper-crops/243_final/25-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![ما يُقدّره الله تعالى في ليلة القدرمن كل سنة يُسمى:](paper-crops/243_final/26-q.png)",
+    "options": [
+      "![التقدير العام.](paper-crops/243_final/26-1.png)",
+      "![التقدير الأزلي.](paper-crops/243_final/26-2.png)",
+      "![التقدير السنوي.](paper-crops/243_final/26-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![شُ يروج لفكرة جديدة مستوردة من ثقافة أجنبية تتضمن طقوسًا دينية: فالأصل تقييمها وفحصها والتأكد منها من خلال:](paper-crops/243_final/27-q.png)",
+    "options": [
+      "![العلم الشرعي فقط.](paper-crops/243_final/27-1.png)",
+      "![العلم الشرعي والعلم الصحيح فقط.](paper-crops/243_final/27-2.png)",
+      "![العلم الشرعي والعلم الصحيح والعقل الصريح.](paper-crops/243_final/27-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![الدليل من القرآن على أن الرسل هم أشرف الخلق نسبًا وأكملهم علمًا وعملاً وأخلاقًا قوله تعالى:](paper-crops/243_final/28-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/243_final/28-1.png)",
+      "![<أُوْلِكَ الَّدِينَ هَدَى النّهُ فَيْدَاهُمْ اقْنَدِة).](paper-crops/243_final/28-2.png)",
+      "![اوَرَفَْعْنَا بَعَْضَّيُمْ فَوْقَ بَدْ بَعْضَّيُمْ فؤق بَعْضٍ دَرَجَاتِ4.](paper-crops/243_final/28-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![شخص يقول: \"الإسلام دين التعايش\". لكنه لم يُفصّل مراده. فالموقف الشرعي الصحيح من مثل هذا القول:](paper-crops/243_final/29-q.png)",
+    "options": [
+      "![تفصيل القول وفك الإجمال لفهم المعنى المقصود.](paper-crops/243_final/29-1.png)",
+      "![قبوله مطلقًا دون استفسار.](paper-crops/243_final/29-2.png)",
+      "![رده مطلقًا لأنه مخالف.](paper-crops/243_final/29-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![المقاصد الثلاثة التي تدور حولها أركان الإيمان الستة:](paper-crops/243_final/30-q.png)",
+    "options": [
+      "![إثبات القضاء والقدرء الإحسان: التوكل.](paper-crops/243_final/30-1.png)",
+      "![إثبات التوحيد. إثبات النبواتء إثبات المعاد](paper-crops/243_final/30-2.png)",
+      "![إثبات التوحيد. إثبات النبواتء إثبات الملائكة.](paper-crops/243_final/30-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الكتب السماوية السابقة قبل نزول القرآن الكريم:](paper-crops/243_final/31-q.png)",
+    "options": [
+      "![صالحة لكل زمان ومكان حتى قيام الساعة.](paper-crops/243_final/31-1.png)",
+      "![صالحة لأقوام وأزمان محددة لا تتجاوزهم.](paper-crops/243_final/31-2.png)",
+      "![ناسخة للشرائع التي بعدها.](paper-crops/243_final/31-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 32 من الورقة الأصلية](paper-crops/243_final/32-q.png)",
+    "options": [
+      "![بترفي الجنة.](paper-crops/243_final/32-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/243_final/32-2.png)",
+      "![قصرفي الجنة.](paper-crops/243_final/32-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![رجل يدعي أنه نبيء ويأمر الناس باتباعه وتصديقه. فيُعتبر ادعاؤه من:](paper-crops/243_final/33-q.png)",
+    "options": [
+      "![نو اقض الإيمان الاعتقادية.](paper-crops/243_final/33-1.png)",
+      "![نواقض الإيمان القولية.](paper-crops/243_final/33-2.png)",
+      "![نواقض الإيمان العملية.](paper-crops/243_final/33-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الذي حذّرمن فتنة المسيح الدجال:](paper-crops/243_final/34-q.png)",
+    "options": [
+      "![جميع الأنبياء عليهم السلام.](paper-crops/243_final/34-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/243_final/34-2.png)",
+      "![أولوالعزم من الرسل فقط.](paper-crops/243_final/34-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![في قول النبي 5: \"سباب المسلم فسوق, وقتاله كفر» المقصود](paper-crops/243_final/35-q.png)",
+    "options": [
+      "![الكفر الأكبر](paper-crops/243_final/35-1.png)",
+      "![الكفرالاعتقادي](paper-crops/243_final/35-2.png)",
+      "![الكفر الأصغر.](paper-crops/243_final/35-3.png)"
+    ],
+    "correct_index": 2
+  }
+]

@@ -34,7 +34,8 @@
     return items;
   }
   function dependentOptions(question) {
-    return [question.question_text,...question.options].some(text=>/\b(?:all|none)\s+(?:of\s+)?the above\b|\b(?:both|either)\s+[A-Z]\s+(?:and|or)\s+[A-Z]\b|\b[A-D]\s+and\s+[A-D]\s+(?:only|are)\b/i.test(text));
+    return question.options.some(option=>option.includes('(paper-crops/')) ||
+      [question.question_text,...question.options].some(text=>/\b(?:all|none)\s+(?:of\s+)?the above\b|\b(?:both|either)\s+[A-Z]\s+(?:and|or)\s+[A-Z]\b|\b[A-D]\s+and\s+[A-D]\s+(?:only|are)\b/i.test(text));
   }
   function optionOrder(question) {
     const order=question.options.map((_,i)=>i);
@@ -115,9 +116,10 @@
     return item?.file.revision===reference.revision ? item : null;
   }
   function createAttempt(items, minutes) {
+    const startedAt=Date.now();
     return {
       refs:items.map(ref), orders:items.map(item=>optionOrder(item.question)), answers:items.map(()=>null),
-      startedAt:Date.now(), deadline:minutes ? Date.now()+minutes*60000 : null, submitted:false,
+      startedAt, deadline:minutes ? startedAt+minutes*60000 : null, submitted:false,
     };
   }
   function attemptMatches(attempt, items) {
@@ -174,7 +176,7 @@
       const correct=attempt.answers.filter((value,i)=>value===items[i].question.correct_index).length;
       const answered=()=>attempt.answers.filter(value=>value!==null).length;
       const total=items.length;
-      const timing=config.minutes ? `${config.minutes} min${config.exam?' on the original paper':''}` : 'Untimed';
+      const timing=config.minutes ? `${config.minutes} min` : 'Untimed';
       host.innerHTML=title(config.title,`${total} MCQs · ${timing}`)+
         (config.exam?references(config.exam):'')+
         `<div class="exam-bar"><div><span class="exam-clock" id="exam-clock" role="timer">${attempt.submitted?'Submitted':attempt.deadline?'':'Untimed'}</span><span id="exam-progress" class="meta">${answered()} / ${total} answered</span></div>${attempt.submitted?'<button id="retake" class="button quiet">Retake</button>':'<button id="submit-exam" class="button primary">Submit exam</button>'}</div>
@@ -325,7 +327,9 @@
     const config={title:exam.title,format,exam,minutes:practice?null:exam.duration_minutes};
     if (format!=='mcq') { showWritten(config,items); return; }
     const id=`old:${key}:${practice?'practice':'exam'}`;
-    const attempt=attemptMatches(saved[id],items)?saved[id]:createAttempt(items,config.minutes);
+    const previous=saved[id];
+    const previousMinutes=previous?.deadline?Math.round((previous.deadline-previous.startedAt)/60000):0;
+    const attempt=attemptMatches(previous,items)&&previousMinutes===(config.minutes||0)?previous:createAttempt(items,config.minutes);
     saved[id]=attempt; persist(); showMCQ(config,items,attempt,id);
   }
   init().catch(error=>{host.innerHTML=title('Exam practice')+`<p class="notice">${escape(error.message)}</p>`});

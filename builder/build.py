@@ -18,7 +18,7 @@ COURSE = re.compile(r'[a-z]+\d{3}\Z')
 TERM = re.compile(r'\d{2}[123]\Z')
 IDENTIFIER = re.compile(r'[a-z0-9][a-z0-9_-]*\Z')
 ASSESSMENT = r'(?:midterm|final|major\d+)'
-QUESTION_FILE = re.compile(rf'(\d{{3}})_({ASSESSMENT})_(mcq|written|programming)\.json\Z')
+QUESTION_FILE = re.compile(rf'(\d{{3}}|undated)_({ASSESSMENT}|model[1-9]\d*)_(mcq|written|programming)\.json\Z')
 PAPER_FILE = re.compile(rf'(\d{{3}})_({ASSESSMENT})(?:_(paper|solution|source))?\.pdf\Z')
 RESOURCE_FIELDS = {
     'quizzes': 'Quizzes', 'lab_quizzes': 'Lab quizzes', 'projects': 'Projects',
@@ -123,6 +123,8 @@ def assessment_title(assessment):
 
 
 def exam_title(term, assessment):
+    if term == 'undated':
+        return f'Undated midterm · Model {assessment[5:]}'
     return f'{assessment_title(assessment)} ({term})'
 
 
@@ -188,6 +190,11 @@ def discover_course(root, cid, course):
             file_path(folder, value['source_file'])
         if 'source_page' in value:
             require(type(value['source_page']) is int and value['source_page'] > 0, f'{cid}: invalid source page in {key}')
+    durations = course.get('exam_duration_minutes', {})
+    require(isinstance(durations, dict) and all(
+        re.fullmatch(ASSESSMENT, key) and type(value) is int and value > 0
+        for key, value in durations.items()
+    ), f'{cid}: invalid default exam durations')
     exam_records = {}
     for entry in course.get('exams', []):
         term, assessment = entry.get('term'), entry.get('assessment', '')
@@ -209,8 +216,12 @@ def discover_course(root, cid, course):
         if not path.is_file() or path.suffix.lower() not in {'.pdf', '.json'}:
             continue
         match = QUESTION_FILE.fullmatch(path.name) or PAPER_FILE.fullmatch(path.name)
-        require(match and valid_term(int(match[1])), f'{path}: expected a term, assessment and recognized format')
-        term, assessment, fmt = int(match[1]), match[2], match[3]
+        require(match, f'{path}: expected a term, assessment and recognized format')
+        code, assessment, fmt = match.groups()
+        term = code if code == 'undated' else int(code)
+        require((term == 'undated' and re.fullmatch(r'model[1-9]\d*', assessment)) or
+                (valid_term(term) and re.fullmatch(ASSESSMENT, assessment)),
+                f'{path}: invalid exam term or assessment')
         key = (term, assessment)
         exam = exam_records.setdefault(key, {'term': term, 'assessment': assessment, 'title': exam_title(*key), 'files': {}})
         rel = f'old_exams/{path.name}'
@@ -227,7 +238,10 @@ def discover_course(root, cid, course):
             exam['files'][role] = {'file': rel}
     for key, exam in exam_records.items():
         require(exam['files'], f'{cid} {key}: exam metadata has no matching files')
-    return sorted(syllabi, key=lambda item: (-item['term'], not item['lab'])), sorted(exam_records.values(), key=lambda item: (-item['term'], item['assessment']))
+        kind = 'midterm' if exam['term'] == 'undated' else exam['assessment']
+        if kind in durations:
+            exam.setdefault('duration_minutes', durations[kind])
+    return sorted(syllabi, key=lambda item: (-item['term'], not item['lab'])), sorted(exam_records.values(), key=lambda item: (-item['term'] if type(item['term']) is int else 0, item['assessment']))
 
 
 def check_link(folder, record, label, optional=False):
@@ -507,22 +521,26 @@ def exam_row(course, base, exam):
     key = f'{exam["term"]}-{exam["assessment"]}'
     files = exam['files']
     first = next((fmt for fmt in ('mcq', 'written', 'programming') if fmt in files), '')
-    links = [action(exam_url(key, first), 'Try this Old Exam', primary=True)] if first else []
-    for fmt in ('written', 'programming'):
-        if fmt in files and fmt != first:
-            links.append(action(exam_url(key, fmt), fmt.title()))
-    for fmt, label in [('paper', 'Original PDF'), ('source', 'Original PDF'), ('solution', 'Solutions PDF')]:
+    secondary = [action(exam_url(key, fmt), fmt.title())
+                 for fmt in ('written', 'programming') if fmt in files and fmt != first]
+    links = []
+    paper_label = 'Exam PDF' if 'source' in files else 'Original PDF'
+    for fmt, label in [('paper', paper_label), ('source', 'Original PDF'), ('solution', 'Solution PDF')]:
         if fmt in files:
-            links.append(action(base + course_file_url(cid, files[fmt]['file']), label, download=True))
-    json_links = [f'<a href="{base + course_file_url(cid, files[fmt]["file"])}" download>{fmt.title()} JSON</a>' for fmt in ('written','programming') if fmt in files]
+            href = escape(base + course_file_url(cid, files[fmt]['file']))
+            links.append(f'<a href="{href}" download>{label}</a>')
     details = []
     if 'mcq' in files:
         details.append(str(files['mcq']['count'])+' MCQs')
         if 'duration_minutes' in exam:
-            json_links.append(f'<a href="{exam_url(key)}&amp;practice=1">Untimed practice</a>')
+            links.append(f'<a href="{exam_url(key)}&amp;practice=1">Untimed practice</a>')
     if 'duration_minutes' in exam:
-        details.append(str(exam['duration_minutes'])+' min on the original paper')
-    return f'<article class="file-row filter-row" id="exam-{key}" data-terms="{exam["term"]}" data-assessment="{exam["assessment"]}"><div><h3>{escape(exam["title"])}</h3><p class="meta">{" · ".join(details)}</p><div class="json-links">{"".join(json_links)}</div></div><div class="file-actions">{"".join(links)}</div></article>'
+        details.append(f'{exam["duration_minutes"]} min')
+    practice = action(exam_url(key, first), 'Try this Old Exam', primary=True) if first else ''
+    downloads = f'<div class="exam-downloads">{"".join(links)}</div>' if links else ''
+    actions = f'<div class="file-actions exam-actions"><div class="exam-secondary">{"".join(secondary)}</div><div class="exam-primary">{practice}{downloads}</div></div>'
+    assessment = 'midterm' if exam['term']=='undated' else exam['assessment']
+    return f'<article class="file-row filter-row exam-row" id="exam-{key}" data-terms="{exam["term"]}" data-assessment="{assessment}"><div><h3>{escape(exam["title"])}</h3><p class="meta">{" · ".join(details)}</p></div>{actions}</article>'
 
 
 def cutoffs_panel(course, base):
@@ -573,7 +591,7 @@ def course_page(course, courses):
     groups = {}
     has_archive = course['syllabi'] or course['exams'] or course['resources']
     for key,fields in GROUPS.items():
-        if (key in {'exams','quizzes'} and has_archive) or any(field in course['resources'] for field in fields):
+        if (key == 'exams' and has_archive) or any(course['resources'].get(field) for field in fields):
             groups[SECTION_TITLES[key]] = key
     if syllabi:
         parts.append('<div class="course-overview-grid">')
@@ -612,10 +630,13 @@ def course_page(course, courses):
         parts.append(f'<section class="course-section resource-section" data-course-panel id="{key}"><div class="section-title"><h2>{escape(title)}</h2>')
         parts.append('<div class="section-filters" hidden>')
         if terms:
-            options = ''.join(f'<option>{term}</option>' for term in sorted(terms, reverse=True))
+            options = ''.join(f'<option>{term}</option>' for term in sorted((t for t in terms if type(t) is int), reverse=True))
+            if 'undated' in terms:
+                options += '<option value="undated">Undated</option>'
             parts.append(f'<label class="term-filter" hidden><span>Term</span><select aria-label="{escape(title)} term"><option value="all">All terms</option>{options}</select></label>')
         if key=='exams' and course['exams']:
-            assessments = sorted({exam['assessment'] for exam in course['exams']}, key=lambda value:(value=='final',value))
+            assessments = sorted({'midterm' if exam['term']=='undated' else exam['assessment']
+                                  for exam in course['exams']}, key=lambda value:(value=='final',value))
             options = ''.join(f'<option value="{value}">{assessment_title(value)}</option>' for value in assessments)
             parts.append(f'<label class="assessment-filter" hidden><span>Exam type</span><select aria-label="Exam type"><option value="all">All exam types</option>{options}</select></label>')
         parts.append('</div></div>')
@@ -632,7 +653,7 @@ def course_page(course, courses):
                 rows = ''.join(resource_row(cid,base,field,row) for row in course['resources'][field])
                 heading = f'<h3>{RESOURCE_FIELDS[field]}</h3>' if RESOURCE_FIELDS[field] != title and field != 'quizzes' else ''
                 parts.append(f'<section class="resource-group">{heading}{rows}</section>')
-        if (key == 'exams' and not course['exams']) or (key == 'quizzes' and not any(field in course['resources'] for field in fields)):
+        if key == 'exams' and not course['exams']:
             parts.append(f'<p class="meta">No {title.lower()} archived yet.</p>')
         parts.append('<p class="meta term-empty" hidden>No resources match these filters.</p></section>')
     return ''.join(parts)

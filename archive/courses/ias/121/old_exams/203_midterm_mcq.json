@@ -1,0 +1,227 @@
+[
+  {
+    "question_text": "![تزود من (التقوى) أيها الإنسان.](paper-crops/203_midterm/01-q.png)",
+    "options": [
+      "![مرفوع](paper-crops/203_midterm/01-1.png)",
+      "![منصوب](paper-crops/203_midterm/01-2.png)",
+      "![مجرور](paper-crops/203_midterm/01-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![نَّ في الجامعة إن في](paper-crops/203_midterm/02-q.png)",
+    "options": [
+      "![أبوك](paper-crops/203_midterm/02-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/203_midterm/02-2.png)",
+      "![أباك](paper-crops/203_midterm/02-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![اسم (هند) :](paper-crops/203_midterm/03-q.png)",
+    "options": [
+      "![ممنوع من الصرف](paper-crops/203_midterm/03-1.png)",
+      "![مصروف](paper-crops/203_midterm/03-2.png)",
+      "![يجوز فيه الصرف والمنع](paper-crops/203_midterm/03-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![نص السؤال 4 من الورقة الأصلية](paper-crops/203_midterm/04-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/203_midterm/04-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/203_midterm/04-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/203_midterm/04-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![قال تعالى: (يُعَرَفُ المجرمون بسيماهم)](paper-crops/203_midterm/05-q.png)",
+    "options": [
+      "![مرفوع بالواو](paper-crops/203_midterm/05-1.png)",
+      "![مرفوع بالخ لضمة ال الظاهرة](paper-crops/203_midterm/05-2.png)",
+      "![مرفوع بالضمة المقدرة](paper-crops/203_midterm/05-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![قال تعالى: (في جيدها حبلٌ من مسد)](paper-crops/203_midterm/06-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/203_midterm/06-1.png)",
+      "![خير](paper-crops/203_midterm/06-2.png)",
+      "![فاعل](paper-crops/203_midterm/06-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![نص السؤال 7 من الورقة الأصلية](paper-crops/203_midterm/07-q.png)",
+    "options": [
+      "![أ- كليهما](paper-crops/203_midterm/07-1.png)",
+      "![كلاهما](paper-crops/203_midterm/07-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/203_midterm/07-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![قال تعالى: (فاصب ر كما صَبِرَ أولو العزم من الرسل)](paper-crops/203_midterm/08-q.png)",
+    "options": [
+      "![فاعل مرفوع بالواو](paper-crops/203_midterm/08-1.png)",
+      "![فاعل مرفوع بالضمة الظاهرة](paper-crops/203_midterm/08-2.png)",
+      "![فاعل مرفوع بالضمة المقدرة](paper-crops/203_midterm/08-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![(يثرب) ممنوع من الصرف ل:](paper-crops/203_midterm/09-q.png)",
+    "options": [
+      "![العلمية والعجمة](paper-crops/203_midterm/09-1.png)",
+      "![العلمية ووزن الفعل](paper-crops/203_midterm/09-2.png)",
+      "![العملية والتركيب](paper-crops/203_midterm/09-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 10 من الورقة الأصلية](paper-crops/203_midterm/10-q.png)",
+    "options": [
+      "![فوك](paper-crops/203_midterm/10-1.png)",
+      "![فاك](paper-crops/203_midterm/10-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/203_midterm/10-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![إِنَّ المسلمين و(المسلمات) والمؤمنين والمؤمنات...](paper-crops/203_midterm/11-q.png)",
+    "options": [
+      "![منصوب](paper-crops/203_midterm/11-1.png)",
+      "![مرفوع](paper-crops/203_midterm/11-2.png)",
+      "![مجرور](paper-crops/203_midterm/11-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![الاسم المنقوص تقدر عليه الضمة والكسرة ل......](paper-crops/203_midterm/12-q.png)",
+    "options": [
+      "![التعذر](paper-crops/203_midterm/12-1.png)",
+      "![ركة اشتغال المحل بحر الياء](paper-crops/203_midterm/12-2.png)",
+      "![الثقل](paper-crops/203_midterm/12-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![حضر ..... المشروع.](paper-crops/203_midterm/13-q.png)",
+    "options": [
+      "![مهندسوا](paper-crops/203_midterm/13-1.png)",
+      "![مهندسو](paper-crops/203_midterm/13-2.png)",
+      "![مهندسون](paper-crops/203_midterm/13-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![لفظ (كلا) في قولك: كلا الطالبين مبدعٌ . يعرب:](paper-crops/203_midterm/14-q.png)",
+    "options": [
+      "![مرفوع بالألف إعراب المثنى](paper-crops/203_midterm/14-1.png)",
+      "![مرفوع بضمة مقدرة إعراب المقصور](paper-crops/203_midterm/14-2.png)",
+      "![مرفوع بضمة ظاهرة إعراب المنقوص](paper-crops/203_midterm/14-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![الترادف هو:](paper-crops/203_midterm/15-q.png)",
+    "options": [
+      "![اتفاق اللفظ واختلاف المعنى](paper-crops/203_midterm/15-1.png)",
+      "![اتغاق المعنى واختلاف اللفظ](paper-crops/203_midterm/15-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/203_midterm/15-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 16 من الورقة الأصلية](paper-crops/203_midterm/16-q.png)",
+    "options": [
+      "![البدز](paper-crops/203_midterm/16-1.png)",
+      "![البدز](paper-crops/203_midterm/16-2.png)",
+      "![البدر](paper-crops/203_midterm/16-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![نص السؤال 17 من الورقة الأصلية](paper-crops/203_midterm/17-q.png)",
+    "options": [
+      "![أبوك](paper-crops/203_midterm/17-1.png)",
+      "![أباك](paper-crops/203_midterm/17-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/203_midterm/17-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![قال تعالى: وإذا بُشَّرَ (أحدهم) بالأنق.](paper-crops/203_midterm/18-q.png)",
+    "options": [
+      "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/203_midterm/18-1.png)",
+      "![فاعل](paper-crops/203_midterm/18-2.png)",
+      "![نائب فاعل.](paper-crops/203_midterm/18-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![فاز بالجائزة .............](paper-crops/203_midterm/19-q.png)",
+    "options": [
+      "![طاليان لبان الهندسة](paper-crops/203_midterm/19-1.png)",
+      "![طالبا الهندسة](paper-crops/203_midterm/19-2.png)",
+      "![طالي الهندسة](paper-crops/203_midterm/19-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![كان الطلاب ...ب](paper-crops/203_midterm/20-q.png)",
+    "options": [
+      "![مبدعون](paper-crops/203_midterm/20-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/203_midterm/20-2.png)",
+      "![ج](paper-crops/203_midterm/20-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![قرأ القصّة (أخي) .](paper-crops/203_midterm/21-q.png)",
+    "options": [
+      "![أ- فاعل](paper-crops/203_midterm/21-1.png)",
+      "![مفعول به](paper-crops/203_midterm/21-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/203_midterm/21-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![إذا أضيف جمع المذكر السالم ......](paper-crops/203_midterm/22-q.png)",
+    "options": [
+      "![حُذفت نوئه](paper-crops/203_midterm/22-1.png)",
+      "![رفع بت نع بثبوت النون بثيوت النون](paper-crops/203_midterm/22-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/203_midterm/22-3.png)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "![سلمت على](paper-crops/203_midterm/23-q.png)",
+    "options": [
+      "![المهندسان](paper-crops/203_midterm/23-1.png)",
+      "![الخيار 2 كما ورد في الورقة الأصلية](paper-crops/203_midterm/23-2.png)",
+      "![ج- المهندسون](paper-crops/203_midterm/23-3.png)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "![اللهم لك الحمد أن هديتنا إلى طريق الرشاد و(الهدى)](paper-crops/203_midterm/24-q.png)",
+    "options": [
+      "![منصوب](paper-crops/203_midterm/24-1.png)",
+      "![مرفوع](paper-crops/203_midterm/24-2.png)",
+      "![مجرور](paper-crops/203_midterm/24-3.png)"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "![لن يرضى (ضميري) إلا بالعمل المخلص .](paper-crops/203_midterm/25-q.png)",
+    "options": [
+      "![مرفوع بالضمة الظاهرة](paper-crops/203_midterm/25-1.png)",
+      "![مرفوع بالضمة المقدرة](paper-crops/203_midterm/25-2.png)",
+      "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/203_midterm/25-3.png)"
+    ],
+    "correct_index": 1
+  }
+]

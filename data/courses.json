@@ -344,7 +344,11 @@
         "title": "Official course specification and learning outcomes (Arabic)",
         "url": "https://ias.kfupm.edu.sa/docs/default-source/default-document-library/ias-111_stamped.pdf"
       }
-    ]
+    ],
+    "exam_duration_minutes": {
+      "midterm": 45,
+      "final": 45
+    }
   },
   {
     "credits": 2,
@@ -401,7 +405,11 @@
           "page": 1
         }
       }
-    ]
+    ],
+    "exam_duration_minutes": {
+      "midterm": 45,
+      "final": 45
+    }
   },
   {
     "credits": 2,
