@@ -431,23 +431,30 @@ const practicePage='courses/ics108/exam/index.html';
   site.close();
 
   const infinite={...bankOptions,query:'?mode=infinite'};
+  const stats=()=>['total','correct','wrong','completion','streak','best'].map(
+    name=>site.d.getElementById('infinite-stat-'+name).textContent,
+  );
   site=await open(practicePage,{...infinite,storage:{[missedKey]:recordedMiss}});
   assert.deepEqual([...site.d.querySelectorAll('#infinite-types input:checked')].map(input=>input.value),['final','midterm']);
+  assert.deepEqual(stats(),['3','0','0','0%','0','0']);
   assert.equal(site.d.querySelector('#infinite-prompt').textContent.trim(),'Saved miss');
   assert.equal(site.d.querySelectorAll('.exam-question').length,1);
   assert.equal(site.d.getElementById('submit-exam'),null);
   site.d.querySelector('#infinite-question input[value="1"]').click();
   assert.equal(site.d.getElementById('infinite-feedback').textContent,'incorrect');
+  assert.deepEqual(stats(),['3','0','1','0%','0','0']);
   assert.ok(site.d.querySelector('#infinite-question .correct input[value="0"]:disabled'));
   const resumed=site.w.localStorage.getItem(infiniteKey);
   site.close();
 
   site=await open(practicePage,{...infinite,storage:{[missedKey]:recordedMiss,[infiniteKey]:resumed}});
   assert.equal(site.d.getElementById('infinite-feedback').textContent,'incorrect');
+  assert.deepEqual(stats(),['3','0','1','0%','0','0']);
   site.d.getElementById('infinite-next').click();
   assert.equal(site.d.querySelector('#infinite-prompt').textContent.trim(),'Shared question');
   site.d.querySelector('#infinite-question input[value="0"]').click();
   assert.equal(site.d.getElementById('infinite-feedback').textContent,'correct');
+  assert.deepEqual(stats(),['3','1','1','33%','1','1']);
   site.d.getElementById('infinite-next').click();
   assert.equal(site.d.querySelector('#infinite-prompt').textContent.trim(),'Final only');
   site.d.querySelector('#infinite-question input[value="0"]').click();
@@ -455,13 +462,44 @@ const practicePage='courses/ics108/exam/index.html';
   assert.equal(site.d.querySelector('#infinite-prompt').textContent.trim(),'Saved miss');
   site.d.querySelector('#infinite-question input[value="0"]').click();
   assert.deepEqual(JSON.parse(site.w.localStorage.getItem(missedKey)),[]);
+  assert.deepEqual(stats(),['3','3','0','100%','3','3']);
   site.d.getElementById('infinite-next').click();
   assert.match(site.d.querySelector('#infinite-round').textContent,/All questions cleared/);
   site.d.querySelector('#infinite-types input[value=midterm]').click();
   await wait();
-  site.d.getElementById('infinite-restart').click();
+  assert.deepEqual(stats(),['2','2','0','100%','3','3']);
+  site.d.getElementById('infinite-reset').click();
   assert.match(site.d.querySelector('#infinite-question h2').textContent,/final/);
   assert.deepEqual(JSON.parse(site.w.localStorage.getItem(infiniteKey)).types,['final']);
+  assert.deepEqual(stats(),['2','0','0','0%','0','0']);
+
+  site.d.getElementById('infinite-auto-advance').click();
+  const firstFinal=site.d.querySelector('#infinite-prompt').textContent.trim();
+  const right=firstFinal==='Shared question'?1:0;
+  site.d.querySelector('#infinite-question input[value="'+right+'"]').click();
+  assert.equal(site.d.getElementById('infinite-feedback').textContent,'correct');
+  await wait(800);
+  const secondFinal=site.d.querySelector('#infinite-prompt').textContent.trim();
+  assert.notEqual(secondFinal,firstFinal);
+  assert.equal(site.d.getElementById('infinite-feedback'),null);
+  assert.deepEqual(stats(),['2','1','0','50%','1','1']);
+  const wrong=secondFinal==='Shared question'?0:1;
+  site.d.querySelector('#infinite-question input[value="'+wrong+'"]').click();
+  await wait(800);
+  assert.equal(site.d.querySelector('#infinite-prompt').textContent.trim(),secondFinal);
+  assert.equal(site.d.getElementById('infinite-feedback').textContent,'incorrect');
+  assert.deepEqual(stats(),['2','1','1','50%','0','1']);
+  const savedStats=site.w.localStorage.getItem(infiniteKey);
+  const savedMisses=site.w.localStorage.getItem(missedKey);
+  site.close();
+
+  site=await open(practicePage,{...infinite,storage:{[infiniteKey]:savedStats,[missedKey]:savedMisses}});
+  assert.ok(site.d.getElementById('infinite-auto-advance').checked);
+  assert.deepEqual(stats(),['2','1','1','50%','0','1']);
+  site.d.getElementById('infinite-reset').click();
+  assert.deepEqual(stats(),['2','0','0','0%','0','0']);
+  assert.equal(site.w.localStorage.getItem(missedKey),savedMisses);
+  assert.ok(site.d.getElementById('infinite-auto-advance').checked);
   site.close();
 
   site=await open(practicePage,{...bankOptions,query:'?mode=custom'});

@@ -400,20 +400,55 @@
     const prior=readCache(infiniteKey,{});
     let selected=Array.isArray(prior.types)?types.filter(type=>prior.types.includes(type)):types;
     const seen=new Set(Array.isArray(prior.seen)?prior.seen:[]);
+    const missed=readMissed();
+    const cleared=new Set(Array.isArray(prior.cleared)?prior.cleared:[...seen].filter(key=>!missed.has(key)));
+    let streak=Number.isSafeInteger(prior.streak)?prior.streak:0;
+    let bestStreak=Number.isSafeInteger(prior.bestStreak)?prior.bestStreak:0;
+    let autoAdvance=prior.autoAdvance===true;
+    let advanceTimer;
     let current=prior.current;
     let pool=new Map();
     let request=0;
-    host.innerHTML=title(heading)+`<section class="course-section"><fieldset class="infinite-types" id="infinite-types"><legend>Exam types</legend><div>${types.map(type=>`<label><input type="checkbox" value="${escape(type)}" ${selected.includes(type)?'checked':''}> ${typeLabel(type)}</label>`).join('')}</div></fieldset></section><div id="infinite-round"></div>`;
+    const stats=[['total','Distinct'],['correct','Correct'],['wrong','Wrong'],['completion','Completion'],['streak','Streak'],['best','Best streak']];
+    host.innerHTML=title(heading)+`<section class="course-section infinite-overview">
+      <dl class="infinite-stats" aria-label="Practice statistics">${stats.map(([key,label])=>`<div class="infinite-stat-${key}"><dt>${label}</dt><dd id="infinite-stat-${key}">–</dd></div>`).join('')}</dl>
+      <div class="infinite-settings">
+        <fieldset class="infinite-types" id="infinite-types"><legend>Exam types</legend><div>${types.map(type=>`<label><input type="checkbox" value="${escape(type)}" ${selected.includes(type)?'checked':''}> ${typeLabel(type)}</label>`).join('')}</div></fieldset>
+        <div class="infinite-tools"><label><input type="checkbox" id="infinite-auto-advance" ${autoAdvance?'checked':''}> Auto-skip correct answers</label><button type="button" class="button quiet" id="infinite-reset" disabled>Reset round</button></div>
+      </div>
+    </section><div id="infinite-round"></div>`;
     const filters=document.getElementById('infinite-types');
     const round=document.getElementById('infinite-round');
-    const save=()=>writeCache(infiniteKey,{types:selected,seen:[...seen],current});
+    const reset=document.getElementById('infinite-reset');
+    const autoToggle=document.getElementById('infinite-auto-advance');
+    const save=()=>writeCache(infiniteKey,{
+      types:selected,seen:[...seen],cleared:[...cleared],streak,bestStreak,autoAdvance,current,
+    });
+
+    function updateStats(loading=false) {
+      let correct=0;
+      let wrong=0;
+      for (const key of pool.keys()) {
+        if (cleared.has(key)) correct++;
+        else if (seen.has(key)) wrong++;
+      }
+      const total=pool.size;
+      const completion=total?Math.floor(100*correct/total):0;
+      const values={total,correct,wrong,completion:`${completion}%`,streak,best:bestStreak};
+      for (const [key,value] of Object.entries(values)) {
+        document.getElementById(`infinite-stat-${key}`).textContent=loading?'–':value;
+      }
+      reset.disabled=loading;
+    }
 
     function render() {
+      clearTimeout(advanceTimer);
+      updateStats();
       window.MathJax?.typesetClear?.([round]);
       const item=pool.get(current?.key);
       if (!item) {
         round.innerHTML=pool.size
-          ? '<section class="course-section"><h2 tabindex="-1">All questions cleared</h2><button type="button" class="button quiet" id="infinite-restart">Start a new round</button></section>'
+          ? '<section class="course-section"><h2 tabindex="-1">All questions cleared</h2></section>'
           : '<p class="notice" role="status">Select an exam type to practice.</p>';
         return;
       }
@@ -423,25 +458,33 @@
       const explanation=graded?(question.explanation||[]).map(text=>markdown(text,base)).join(''):'';
       round.innerHTML=`<section class="exam-question${status?` result-${status}`:''}" id="infinite-question"><h2 tabindex="-1">Question <small>· ${escape(item.exam.title)}</small></h2><div class="markdown exam-prompt" dir="auto" id="infinite-prompt">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="infinite-prompt">${answerChoices(item,0,current.order,current.answer,graded)}</fieldset>${graded?`<p class="answer-feedback" id="infinite-feedback" tabindex="-1">${status}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}<div class="card-actions"><button type="button" class="button primary" id="infinite-next">Next question</button></div>`:''}</section>`;
       typeset(round).catch(console.error);
+      if (status==='correct'&&autoAdvance) advanceTimer=setTimeout(advance,750);
     }
     function nextQuestion() {
       const missed=readMissed();
       const candidates=shuffle([...pool.values()]);
       const fresh=candidates.filter(item=>!seen.has(item.key));
-      const retries=candidates.filter(item=>missed.has(item.key));
+      const retries=candidates.filter(item=>seen.has(item.key)&&!cleared.has(item.key));
       const next=fresh.find(item=>missed.has(item.key))||fresh[0]||
         retries.find(item=>item.key!==current?.key)||retries[0];
       current=next?{key:next.key,source:JSON.stringify(ref(next)),order:optionOrder(next.question),answer:null}:null;
       save();
       render();
     }
+    function advance() {
+      const moveFocus=round.contains(document.activeElement);
+      nextQuestion();
+      if (moveFocus) round.querySelector('h2')?.focus();
+    }
     async function loadSelection() {
       const id=++request;
+      clearTimeout(advanceTimer);
+      pool.clear();
       if (!selected.length) {
-        pool.clear();
         render();
         return;
       }
+      updateStats(true);
       window.MathJax?.typesetClear?.([round]);
       round.innerHTML='<p class="notice" role="status">Loading questions…</p>';
       try {
@@ -453,7 +496,10 @@
         if (item&&current.source===JSON.stringify(ref(item))) render();
         else nextQuestion();
       } catch (error) {
-        if (id===request) round.innerHTML=`<p class="notice" role="status">${escape(error.message)}</p>`;
+        if (id===request) {
+          updateStats();
+          round.innerHTML=`<p class="notice" role="status">${escape(error.message)}</p>`;
+        }
       }
     }
     filters.onchange=()=>{
@@ -461,23 +507,39 @@
       save();
       loadSelection();
     };
+    autoToggle.onchange=()=>{
+      autoAdvance=autoToggle.checked;
+      save();
+      if (pool.size) render();
+    };
+    reset.onclick=()=>{
+      current=null;
+      seen.clear();
+      cleared.clear();
+      streak=0;
+      bestStreak=0;
+      nextQuestion();
+    };
     round.onchange=event=>{
       if (event.target.type!=='radio'||current?.answer!==null) return;
       const item=pool.get(current.key);
       current.answer=Number(event.target.value);
       seen.add(current.key);
+      if (current.answer===item.question.correct_index) {
+        cleared.add(current.key);
+        streak++;
+        bestStreak=Math.max(bestStreak,streak);
+      } else {
+        streak=0;
+      }
       recordMisses([item],[current.answer]);
       save();
       render();
       document.getElementById('infinite-feedback').focus({preventScroll:true});
     };
     round.onclick=event=>{
-      const control=event.target.closest('#infinite-next, #infinite-restart');
-      if (control) {
-        if (control.id==='infinite-restart') seen.clear();
-        nextQuestion();
-        round.querySelector('h2')?.focus();
-      } else clickChoice(event);
+      if (event.target.closest('#infinite-next')) advance();
+      else clickChoice(event);
     };
     await loadSelection();
   }
