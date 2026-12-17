@@ -7,11 +7,40 @@
   const courseRoot = new URL(`courses/${course.id}/`, root);
   const query = new URLSearchParams(location.search);
   const storageKey = `kfupm-exams:${course.id}`;
-  let saved = {};
+  const missedKey = `${storageKey}:missed`;
+  const infiniteKey = `${storageKey}:infinite`;
+  const saved = readCache(storageKey,{});
+  let missedFallback=[];
   let timer;
   const loaded = new Map();
-  try { saved = JSON.parse(localStorage.getItem(storageKey)) || {}; } catch {}
-  function persist() { try { localStorage.setItem(storageKey, JSON.stringify(saved)); } catch {} }
+  function readCache(key, fallback) {
+    try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; }
+  }
+  function writeCache(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch {}
+  }
+  function persist() { writeCache(storageKey,saved); }
+  function readMissed() {
+    const value=readCache(missedKey,missedFallback);
+    return new Set(Array.isArray(value)?value:[]);
+  }
+  function recordMisses(items, answers) {
+    const missed=readMissed();
+    items.forEach(({key,question},i)=>{
+      if (answers[i]===null) return;
+      if (answers[i]===question.correct_index) missed.delete(key);
+      else missed.add(key);
+    });
+    missedFallback=[...missed];
+    writeCache(missedKey,missedFallback);
+  }
+  function uniqueQuestions(items) {
+    const byKey=new Map();
+    for (const item of items) {
+      if (!byKey.has(item.key)) byKey.set(item.key,item);
+    }
+    return byKey;
+  }
   function escape(text) {
     return String(text).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   }
@@ -105,12 +134,16 @@
     if (!loaded.has(id)) {
       const exam=examByKey.get(key), file=exam?.files[format];
       if (!file) throw new Error('Question set unavailable.');
-      const address=courseFile(file.file);
-      const response=await fetch(address);
+      const address=new URL(courseFile(file.file));
+      address.searchParams.set('v',file.revision);
+      const response=await fetch(address.href);
       if (!response.ok) throw new Error('Question file could not be loaded.');
       const questions=await response.json();
       if (!Array.isArray(questions)||questions.length!==file.count) throw new Error('The question file does not match the catalog.');
-      loaded.set(id,questions.map((q,index)=>({question:q,index,exam,file,base:new URL('.',address),format})));
+      loaded.set(id,questions.map((q,index)=>({
+        question:q,index,exam,file,base:new URL('.',address),format,
+        key:file.question_keys?.[index]??`${key}:${file.revision}:${index}`,
+      })));
     }
     return loaded.get(id);
   }
@@ -174,15 +207,50 @@
     saved[id] = id.startsWith('builder:') ? {config,attempt} : attempt;
     persist();
   }
+  function answerStatus(question, answer) {
+    return answer===null?'unanswered':answer===question.correct_index?'correct':'incorrect';
+  }
+  function answerChoices(item, index, order, chosen, graded) {
+    const {question,base}=item;
+    return order.map((value,k)=>{
+      const id=`q${index}-a${k}`;
+      const correct=graded&&value===question.correct_index;
+      const marker=correct?'<span class="visually-hidden"> Correct answer</span>':'';
+      return `<div class="exam-option${correct?' correct':''}" data-answer-id="${id}"><input id="${id}" type="radio" name="q${index}" value="${value}" aria-labelledby="${id}-label ${id}-text" ${chosen===value?'checked':''} ${graded?'disabled':''}><label class="option-letter" id="${id}-label" for="${id}">${letter(k)}.${marker}</label><div class="option-content markdown" dir="auto" id="${id}-text">${markdown(question.options[value],base)}</div></div>`;
+    }).join('');
+  }
+  function clickChoice(event) {
+    const row=event.target.closest('.exam-option');
+    if (!row||event.target.closest('input,label,a')) return;
+    const radio=document.getElementById(row.dataset.answerId);
+    if (radio.disabled) return;
+    radio.focus({preventScroll:true}); radio.click();
+  }
+  function scoreReview(items, answers) {
+    const counts={correct:0,incorrect:0,unanswered:0};
+    const links=[];
+    items.forEach(({question},index)=>{
+      const status=answerStatus(question,answers[index]);
+      counts[status]+=1;
+      if (status==='incorrect') links.push(`<a href="#question-${index+1}" aria-label="Review question ${index+1}">${index+1}</a>`);
+    });
+    const review=links.length?`<nav class="wrong-review" aria-label="Review incorrect questions"><h3>Review incorrect questions</h3><div>${links.join('')}</div></nav>`:'';
+    return `<section class="score-summary" id="score" tabindex="-1"><h2>Score · ${counts.correct} / ${items.length}</h2><p>${Math.round(counts.correct/items.length*100)}% · <span class="result-correct">${counts.correct} correct</span> · <span class="result-incorrect">${counts.incorrect} incorrect</span> · ${counts.unanswered} unanswered</p>${review}</section>`;
+  }
   function showMCQ(config,items,attempt,storeId) {
     clearInterval(timer);
     let showSheet=false;
     const sheetLink=formulaSheet ? `<a href="${formulaSheet}" target="_blank" rel="noopener">Open PDF in a new tab</a>` : '';
+    function finish() {
+      if (attempt.submitted) return;
+      attempt.submitted=true;
+      recordMisses(items,attempt.answers);
+      persist();
+    }
     function render() {
       clearInterval(timer);
       window.MathJax?.typesetClear?.([host]);
-      if (attempt.deadline&&Date.now()>=attempt.deadline) attempt.submitted=true;
-      const correct=attempt.answers.filter((value,i)=>value===items[i].question.correct_index).length;
+      if (attempt.deadline&&Date.now()>=attempt.deadline) finish();
       const answered=()=>attempt.answers.filter(value=>value!==null).length;
       const total=items.length;
       const timing=config.minutes ? `${config.minutes} min` : 'Untimed';
@@ -190,23 +258,17 @@
       host.innerHTML=title(config.title,`${total} MCQs · ${timing}`)+
         (config.exam?references(config.exam):'')+
         `<div class="exam-bar"><div><span class="exam-clock" id="exam-clock" role="timer">${attempt.submitted?'Submitted':attempt.deadline?'':'Untimed'}</span><span id="exam-progress" class="meta">${answered()} / ${total} answered</span></div><div class="exam-bar-actions">${sheetControls}${attempt.submitted?'<button id="retake" class="button quiet">Retake</button>':'<button id="submit-exam" class="button primary">Submit exam</button>'}</div></div>
-        ${attempt.submitted?`<section class="score-summary" id="score" role="status" tabindex="-1"><div><h2>Score · ${correct} / ${total}</h2><p>${Math.round(correct/total*100)}% · ${total-answered()} unanswered</p></div></section>`:''}
+        ${attempt.submitted?scoreReview(items,attempt.answers):''}
         <div class="exam-workspace"><form class="question-paper" id="question-paper">${items.map((item,index)=>{
           const {question,base}=item;
           const order=attempt.orders[index];
           const chosen=attempt.answers[index];
-          const options=order.map((value,k)=>{
-            const id=`q${index}-a${k}`;
-            const selected=chosen===value;
-            const result=attempt.submitted&&value===question.correct_index?' correct':attempt.submitted&&selected?' incorrect':'';
-            return `<div class="exam-option${result}" data-answer-id="${id}"><input id="${id}" type="radio" name="q${index}" value="${value}" aria-labelledby="${id}-label ${id}-text" ${selected?'checked':''} ${attempt.submitted?'disabled':''}><label class="option-letter" id="${id}-label" for="${id}">${letter(k)}.</label><div class="option-content markdown" dir="auto" id="${id}-text">${markdown(question.options[value],base)}</div></div>`;
-          }).join('');
-          const status=chosen===null?'Unanswered':chosen===question.correct_index?'Correct':'Incorrect';
-          const label=letter(order.indexOf(question.correct_index));
+          const options=answerChoices(item,index,order,chosen,attempt.submitted);
+          const status=attempt.submitted?answerStatus(question,chosen):'';
           const explanation=(question.explanation||[]).map(text=>markdown(text,base)).join('');
           const hints=(question.hints||[]).map(text=>markdown(text,base)).join('');
-          return `<section class="exam-question" id="question-${index+1}"><h2>Question ${index+1}${question.section?` <small>· Section ${escape(question.section)}</small>`:''}</h2><div class="markdown exam-prompt" dir="auto" id="prompt-${index}">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="prompt-${index}">${options}</fieldset>
-            ${attempt.submitted?`<p class="answer-feedback">${status} · Correct answer ${label}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}`:attempt.deadline?'':`<details class="solution"><summary>Reveal answer</summary><p>Correct answer ${label}</p><div class="markdown" dir="auto">${explanation}</div></details>${hints?`<details class="solution"><summary>Hints</summary><div class="markdown" dir="auto">${hints}</div></details>`:''}`}</section>`;
+          return `<section class="exam-question${status?` result-${status}`:''}" id="question-${index+1}" tabindex="-1"><h2>Question ${index+1}${question.section?` <small>· Section ${escape(question.section)}</small>`:''}</h2><div class="markdown exam-prompt" dir="auto" id="prompt-${index}">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="prompt-${index}">${options}</fieldset>
+            ${attempt.submitted?`<p class="answer-feedback">${status}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}`:attempt.deadline?'':`<details class="solution"><summary>Reveal answer</summary><div class="markdown revealed-answer" dir="auto">${markdown(question.options[question.correct_index],base)}</div>${explanation?`<div class="markdown" dir="auto">${explanation}</div>`:''}</details>${hints?`<details class="solution"><summary>Hints</summary><div class="markdown" dir="auto">${hints}</div></details>`:''}`}</section>`;
         }).join('')}</form>${formulaSheet?`<aside class="formula-panel course-section" id="formula-panel" aria-label="Formula sheet" ${showSheet?'':'hidden'}><h2>Formula sheet</h2>${sheetLink}<a href="${formulaSheet}" target="_blank" rel="noopener"><img loading="lazy" src="${formulaPreview}" alt="${course.code} formula sheet"></a></aside>`:''}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button>${attempt.submitted||!attempt.deadline?'<button id="print-solution" class="button quiet">Print model solution</button>':''}</div>`;
       const sheetToggle=host.querySelector('.formula-toggle');
       if (sheetToggle) {
@@ -219,8 +281,7 @@
       }
       function submit() {
         if (attempt.submitted) return;
-        attempt.submitted=true;
-        persist(); render();
+        finish(); render();
         document.getElementById('score').focus();
       }
       const form=document.getElementById('question-paper');
@@ -232,12 +293,7 @@
         persist();
         document.getElementById('exam-progress').textContent=`${answered()} / ${total} answered`;
       };
-      form.onclick=event=>{
-        const row=event.target.closest('.exam-option');
-        if (!row||event.target.closest('input,label,a')||attempt.submitted) return;
-        const radio=document.getElementById(row.dataset.answerId);
-        radio.focus({preventScroll:true}); radio.click();
-      };
+      form.onclick=clickChoice;
       const submitButton=document.getElementById('submit-exam');
       if (submitButton) submitButton.onclick=submit;
       const retake=document.getElementById('retake');
@@ -258,7 +314,6 @@
         };
         timer=setInterval(tick,250); tick();
       }
-      if (attempt.submitted) persist();
       typeset(host).catch(console.error);
     }
     render();
@@ -319,7 +374,8 @@
       const minutes=Number(document.getElementById('time-limit').value);
       try {
         const all=(await Promise.all(keys.map(key=>questionsFor(key,'mcq')))).flat();
-        const pool=selected?all.filter(item=>item.question.section?.trim().match(/^\d+(?=\.|$)/)?.[0]===selected.number):all;
+        const filtered=selected?all.filter(item=>item.question.section?.trim().match(/^\d+(?=\.|$)/)?.[0]===selected.number):all;
+        const pool=[...uniqueQuestions(filtered).values()];
         if (!pool.length) throw new Error('Choose a source with available questions.');
         if (count>pool.length) throw new Error(`This selection has ${pool.length} questions.`);
         const items=shuffle(pool).slice(0,count||pool.length);
@@ -331,8 +387,103 @@
     };
 
   }
+  async function setupInfinite() {
+    const heading='Infinite Questions';
+    const exams=course.exams.filter(exam=>exam.files.mcq);
+    const typeOf=exam=>exam.term==='undated'?'midterm':exam.assessment;
+    const types=[...new Set(exams.map(typeOf))].sort();
+    if (!types.length) {
+      host.innerHTML=title(heading)+'<p class="notice">No multiple-choice questions are available for this course.</p>';
+      return;
+    }
+    const typeLabel=type=>type.startsWith('major')?`Major ${type.slice(5)}`:type==='final'?'Final':'Midterm';
+    const prior=readCache(infiniteKey,{});
+    let selected=Array.isArray(prior.types)?types.filter(type=>prior.types.includes(type)):types;
+    const seen=new Set(Array.isArray(prior.seen)?prior.seen:[]);
+    let current=prior.current;
+    let pool=new Map();
+    let request=0;
+    host.innerHTML=title(heading)+`<section class="course-section"><fieldset class="infinite-types" id="infinite-types"><legend>Exam types</legend><div>${types.map(type=>`<label><input type="checkbox" value="${escape(type)}" ${selected.includes(type)?'checked':''}> ${typeLabel(type)}</label>`).join('')}</div></fieldset></section><div id="infinite-round"></div>`;
+    const filters=document.getElementById('infinite-types');
+    const round=document.getElementById('infinite-round');
+    const save=()=>writeCache(infiniteKey,{types:selected,seen:[...seen],current});
+
+    function render() {
+      window.MathJax?.typesetClear?.([round]);
+      const item=pool.get(current?.key);
+      if (!item) {
+        round.innerHTML=pool.size
+          ? '<section class="course-section"><h2 tabindex="-1">All questions cleared</h2><button type="button" class="button quiet" id="infinite-restart">Start a new round</button></section>'
+          : '<p class="notice" role="status">Select an exam type to practice.</p>';
+        return;
+      }
+      const {question,base}=item;
+      const graded=current.answer!==null;
+      const status=graded?answerStatus(question,current.answer):'';
+      const explanation=graded?(question.explanation||[]).map(text=>markdown(text,base)).join(''):'';
+      round.innerHTML=`<section class="exam-question${status?` result-${status}`:''}" id="infinite-question"><h2 tabindex="-1">Question <small>· ${escape(item.exam.title)}</small></h2><div class="markdown exam-prompt" dir="auto" id="infinite-prompt">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="infinite-prompt">${answerChoices(item,0,current.order,current.answer,graded)}</fieldset>${graded?`<p class="answer-feedback" id="infinite-feedback" tabindex="-1">${status}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}<div class="card-actions"><button type="button" class="button primary" id="infinite-next">Next question</button></div>`:''}</section>`;
+      typeset(round).catch(console.error);
+    }
+    function nextQuestion() {
+      const missed=readMissed();
+      const candidates=shuffle([...pool.values()]);
+      const fresh=candidates.filter(item=>!seen.has(item.key));
+      const retries=candidates.filter(item=>missed.has(item.key));
+      const next=fresh.find(item=>missed.has(item.key))||fresh[0]||
+        retries.find(item=>item.key!==current?.key)||retries[0];
+      current=next?{key:next.key,source:JSON.stringify(ref(next)),order:optionOrder(next.question),answer:null}:null;
+      save();
+      render();
+    }
+    async function loadSelection() {
+      const id=++request;
+      if (!selected.length) {
+        pool.clear();
+        render();
+        return;
+      }
+      window.MathJax?.typesetClear?.([round]);
+      round.innerHTML='<p class="notice" role="status">Loading questions…</p>';
+      try {
+        const matching=exams.filter(exam=>selected.includes(typeOf(exam)));
+        const banks=await Promise.all(matching.map(exam=>questionsFor(examKey(exam),'mcq')));
+        if (id!==request) return;
+        pool=uniqueQuestions(banks.flat());
+        const item=pool.get(current?.key);
+        if (item&&current.source===JSON.stringify(ref(item))) render();
+        else nextQuestion();
+      } catch (error) {
+        if (id===request) round.innerHTML=`<p class="notice" role="status">${escape(error.message)}</p>`;
+      }
+    }
+    filters.onchange=()=>{
+      selected=[...filters.querySelectorAll('input:checked')].map(input=>input.value);
+      save();
+      loadSelection();
+    };
+    round.onchange=event=>{
+      if (event.target.type!=='radio'||current?.answer!==null) return;
+      const item=pool.get(current.key);
+      current.answer=Number(event.target.value);
+      seen.add(current.key);
+      recordMisses([item],[current.answer]);
+      save();
+      render();
+      document.getElementById('infinite-feedback').focus({preventScroll:true});
+    };
+    round.onclick=event=>{
+      const control=event.target.closest('#infinite-next, #infinite-restart');
+      if (control) {
+        if (control.id==='infinite-restart') seen.clear();
+        nextQuestion();
+        round.querySelector('h2')?.focus();
+      } else clickChoice(event);
+    };
+    await loadSelection();
+  }
   async function init() {
     const mode=query.get('mode');
+    if (mode==='infinite') { await setupInfinite(); return; }
     if (mode==='chapter'||mode==='custom') { await setup(mode); return; }
     const key=query.get('exam');
     const format=query.get('format')||'mcq';

@@ -153,6 +153,7 @@ const practicePage='courses/ics108/exam/index.html';
   assert.match(site.d.querySelector('#exam-241-midterm').textContent,/120 min/);
   assert.ok(site.d.querySelector('#exam-241-midterm a[href^="exam/?exam=241-midterm"]'));
   assert.match(site.d.querySelector('.exam-entry a[href$=chapter]').textContent,/Exam by Chapter/);
+  assert.match(site.d.querySelector('.exam-entry a[href$=infinite]').textContent,/Infinite Questions/);
   assert.match(site.d.querySelector('#materials').textContent,/Absolute Java/);
   assert.ok(site.d.querySelector('a[href="statistics/"]'));
   assert.ok(site.d.querySelector('.course-overview-grid > #overview'));
@@ -396,5 +397,78 @@ const practicePage='courses/ics108/exam/index.html';
   assert.equal(site.d.querySelectorAll('.exam-question').length,3);
   assert.equal(site.d.getElementById('exam-clock').textContent,'Untimed');
   site.close();
-  console.log('PASS: catalog, course downloads, bookmarks, compare totals/core lists, full exams, radio layout markup, Markdown/LaTeX, images, source timers, resume, grade/expire, print, written/programming and custom/chapter exams.');
+
+  const wrongQuestion={question_text:'Saved miss',options:['Right','Wrong'],correct_index:0};
+  const sharedQuestion={question_text:'Shared question',options:['Right','Wrong'],correct_index:0};
+  const uniqueFinal={question_text:'Final only',options:['Right','Wrong'],correct_index:0};
+  const bankOptions={
+    modify:data=>{
+      data.exams=[[241,'midterm',['miss','shared']],[252,'final',['shared','final-only']]].map(([term,assessment,question_keys])=>({
+        term,assessment,title:assessment,files:{mcq:{file:'old_exams/'+assessment+'.json',count:2,chapters:[],revision:assessment,question_keys}},
+      }));
+      return data;
+    },
+    questionData:file=>file.endsWith('/midterm.json')?[wrongQuestion,sharedQuestion]:[
+      {...sharedQuestion,options:['Wrong','Right'],correct_index:1},uniqueFinal,
+    ],
+    random:()=>0,
+  };
+  const missedKey=key+':missed';
+  const infiniteKey=key+':infinite';
+  site=await open(practicePage,{...bankOptions,query:'?exam=241-midterm'});
+  site.d.querySelector('#question-1 input[value="1"]').click();
+  site.d.querySelector('#question-2 input[value="0"]').click();
+  site.d.getElementById('submit-exam').click();
+  assert.deepEqual([...site.d.querySelectorAll('.wrong-review a')].map(link=>link.hash),['#question-1']);
+  assert.match(site.d.getElementById('score').textContent,/1 correct · 1 incorrect/);
+  assert.ok(site.d.querySelector('#question-1.result-incorrect'));
+  assert.ok(site.d.querySelector('#question-2.result-correct'));
+  assert.ok(site.d.querySelector('#question-1 .exam-option.correct input[value="0"]'));
+  assert.ok(site.d.querySelector('#question-1 .exam-option:not(.correct) input[value="1"]:checked'));
+  assert.doesNotMatch(site.d.querySelector('#question-1 .answer-feedback').textContent,/Correct answer/);
+  const recordedMiss=site.w.localStorage.getItem(missedKey);
+  assert.deepEqual(JSON.parse(recordedMiss),['miss']);
+  site.close();
+
+  const infinite={...bankOptions,query:'?mode=infinite'};
+  site=await open(practicePage,{...infinite,storage:{[missedKey]:recordedMiss}});
+  assert.deepEqual([...site.d.querySelectorAll('#infinite-types input:checked')].map(input=>input.value),['final','midterm']);
+  assert.equal(site.d.querySelector('#infinite-prompt').textContent.trim(),'Saved miss');
+  assert.equal(site.d.querySelectorAll('.exam-question').length,1);
+  assert.equal(site.d.getElementById('submit-exam'),null);
+  site.d.querySelector('#infinite-question input[value="1"]').click();
+  assert.equal(site.d.getElementById('infinite-feedback').textContent,'incorrect');
+  assert.ok(site.d.querySelector('#infinite-question .correct input[value="0"]:disabled'));
+  const resumed=site.w.localStorage.getItem(infiniteKey);
+  site.close();
+
+  site=await open(practicePage,{...infinite,storage:{[missedKey]:recordedMiss,[infiniteKey]:resumed}});
+  assert.equal(site.d.getElementById('infinite-feedback').textContent,'incorrect');
+  site.d.getElementById('infinite-next').click();
+  assert.equal(site.d.querySelector('#infinite-prompt').textContent.trim(),'Shared question');
+  site.d.querySelector('#infinite-question input[value="0"]').click();
+  assert.equal(site.d.getElementById('infinite-feedback').textContent,'correct');
+  site.d.getElementById('infinite-next').click();
+  assert.equal(site.d.querySelector('#infinite-prompt').textContent.trim(),'Final only');
+  site.d.querySelector('#infinite-question input[value="0"]').click();
+  site.d.getElementById('infinite-next').click();
+  assert.equal(site.d.querySelector('#infinite-prompt').textContent.trim(),'Saved miss');
+  site.d.querySelector('#infinite-question input[value="0"]').click();
+  assert.deepEqual(JSON.parse(site.w.localStorage.getItem(missedKey)),[]);
+  site.d.getElementById('infinite-next').click();
+  assert.match(site.d.querySelector('#infinite-round').textContent,/All questions cleared/);
+  site.d.querySelector('#infinite-types input[value=midterm]').click();
+  await wait();
+  site.d.getElementById('infinite-restart').click();
+  assert.match(site.d.querySelector('#infinite-question h2').textContent,/final/);
+  assert.deepEqual(JSON.parse(site.w.localStorage.getItem(infiniteKey)).types,['final']);
+  site.close();
+
+  site=await open(practicePage,{...bankOptions,query:'?mode=custom'});
+  site.d.getElementById('exam-builder').dispatchEvent(new site.w.Event('submit',{cancelable:true,bubbles:true}));
+  await wait();
+  assert.deepEqual([...site.d.querySelectorAll('.exam-prompt')].map(prompt=>prompt.textContent.trim()).sort(),['Final only','Saved miss','Shared question']);
+  site.close();
+
+  console.log('PASS: catalog, course downloads, bookmarks, compare totals/core lists, exams, Markdown/LaTeX, images, timers, review, print, custom/chapter exams and Infinite Questions.');
 })().catch(error=>{console.error(error);process.exitCode=1});

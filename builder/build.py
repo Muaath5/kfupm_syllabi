@@ -9,6 +9,7 @@ import math
 import re
 import shutil
 import sys
+import unicodedata
 from collections import defaultdict
 from pathlib import Path, PurePosixPath
 from urllib.parse import quote, urlencode, urlsplit
@@ -20,6 +21,8 @@ IDENTIFIER = re.compile(r'[a-z0-9][a-z0-9_-]*\Z')
 ASSESSMENT = r'(?:midterm|final|major\d+)'
 QUESTION_FILE = re.compile(rf'(\d{{3}}|undated)_({ASSESSMENT}|model[1-9]\d*)_(mcq|written|programming)\.json\Z')
 PAPER_FILE = re.compile(rf'(\d{{3}})_({ASSESSMENT})(?:_(paper|solution|source))?\.pdf\Z')
+QUESTION_IMAGE = re.compile(r'!\[[^\]]*\]\(([^)]+)\)')
+LINKED_QUESTION_IMAGE = re.compile(r'\[(!\[[^\]]*\]\(([^)]+)\))\]\(\2\)')
 RESOURCE_FIELDS = {
     'quizzes': 'Quizzes', 'lab_quizzes': 'Lab quizzes', 'projects': 'Projects',
     'lab_reports': 'Lab reports', 'homeworks': 'Homework', 'slides': 'Slides',
@@ -170,9 +173,29 @@ def validate_questions(questions, fmt, label, folder):
         for value in question.values():
             for text in value if isinstance(value, list) else [value]:
                 if isinstance(text, str):
-                    for image in re.findall(r'!\[[^\]]*\]\(([^)]+)\)', text):
+                    for image in QUESTION_IMAGE.findall(text):
                         if not web_url(image):
                             file_path(folder, image)
+
+
+def question_key(question, folder, image_hashes):
+    def image_id(match):
+        url = match[1]
+        if web_url(url):
+            return f'![image]({url})'
+        path = file_path(folder, url)
+        if path not in image_hashes:
+            image_hashes[path] = hashlib.sha256(path.read_bytes()).hexdigest()
+        return f'![image]({image_hashes[path]})'
+
+    def normalize(text):
+        text = unicodedata.normalize('NFC', text).replace('\r\n', '\n')
+        text = QUESTION_IMAGE.sub(image_id, LINKED_QUESTION_IMAGE.sub(r'\1', text))
+        # Preserve meaningful indentation in programming questions.
+        return text.strip('\n') if '`' in text or re.search(r'(?:^|\n)(?: {4}|\t)', text) else ' '.join(text.split())
+
+    content = [normalize(question['question_text']), sorted(map(normalize, question['options']))]
+    return hashlib.sha256(json_script(content).encode('utf-8')).hexdigest()[:32]
 
 
 def discover_course(root, cid, course):
@@ -208,6 +231,7 @@ def discover_course(root, cid, course):
         for key, value in durations.items()
     ), f'{cid}: invalid default exam durations')
     exam_records = {}
+    image_hashes = {}
     for entry in course.get('exams', []):
         term, assessment = entry.get('term'), entry.get('assessment', '')
         require(valid_term(term) and re.fullmatch(ASSESSMENT, assessment), f'{cid}: invalid exam metadata {entry}')
@@ -244,6 +268,8 @@ def discover_course(root, cid, course):
             chapters = sorted({m[0] for q in questions if (m := re.match(r'^\d+(?=\.|$)', q.get('section', '').strip()))}, key=int)
             fingerprint = hashlib.sha256(target.read_bytes()).hexdigest()[:16]
             exam['files'][fmt] = {'file': rel, 'count': len(questions), 'chapters': chapters, 'revision': fingerprint}
+            if fmt == 'mcq':
+                exam['files'][fmt]['question_keys'] = [question_key(q, path.parent, image_hashes) for q in questions]
         else:
             role = fmt or 'source'
             require(role not in exam['files'], f'{cid} {key}: duplicate {role} PDF')
@@ -660,7 +686,9 @@ def course_page(course, courses):
             mcq = [exam['files']['mcq'] for exam in course['exams'] if 'mcq' in exam['files']]
             if mcq:
                 chapter = action('exam/?mode=chapter','Exam by Chapter',primary=True) if any(f['chapters'] for f in mcq) else '<button class="button quiet" disabled title="No verified chapter tags yet">Exam by Chapter</button>'
-                parts.append(f'<div class="card-actions exam-entry">{chapter}{action("exam/?mode=custom","Custom Exam")}</div>')
+                custom = action('exam/?mode=custom', 'Custom Exam')
+                infinite = action('exam/?mode=infinite', 'Infinite Questions')
+                parts.append(f'<div class="card-actions exam-entry">{chapter}{custom}{infinite}</div>')
                 if not any(f['chapters'] for f in mcq):
                     parts.append('<p class="meta chapter-note">Chapter practice becomes available when archived questions are tagged.</p>')
             parts.append(''.join(exam_row(course,base,exam) for exam in course['exams']))

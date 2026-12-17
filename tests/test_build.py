@@ -138,6 +138,19 @@ class BuildTests(unittest.TestCase):
         with self.assertRaisesRegex(build.CatalogError,'unsafe file path'):
             build.file_path(ROOT,'../courses.json')
 
+    def test_question_key_matches_reordered_choices_and_copied_figures(self):
+        with tempfile.TemporaryDirectory() as folder:
+            folder = Path(folder)
+            (folder/'graph.png').write_bytes(b'graph')
+            (folder/'copy.png').write_bytes(b'graph')
+            (folder/'other.png').write_bytes(b'other graph')
+            hashes = {}
+            original = {'question_text':'Read the graph. ![Graph](graph.png)', 'options':['4', '3']}
+            copy = {'question_text':'Read the graph.  [![Figure](copy.png)](copy.png)', 'options':['3', '4']}
+            self.assertEqual(build.question_key(original, folder, hashes), build.question_key(copy, folder, hashes))
+            copy['question_text'] = 'Read the graph. ![Graph](other.png)'
+            self.assertNotEqual(build.question_key(original, folder, hashes), build.question_key(copy, folder, hashes))
+
     def test_cutoff_display_and_validation(self):
         course = {'id':'ics108','cutoffs':[{'term':261,'out_of':120,'grades':{'A+':110,'A':100.5}},{'term':252,'out_of':85,'grades':{'A':78}}]}
         build.course_resources(ROOT,'ics108',course)
