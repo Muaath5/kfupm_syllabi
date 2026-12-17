@@ -1,0 +1,282 @@
+[
+  {
+    "question_text": "A sample of gas at 15.0°C and 1.00 atm has a volume of 2.58 L. What volume will this gas occupy when the Celsius temperature is doubled under the same pressure?",
+    "options": [
+      "2.71 L",
+      "2.45 L",
+      "5.16 L",
+      "3.10 L",
+      "3.46 L"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Doubling the Celsius reading gives 30.0 °C. Multiply 2.58 L by the ratio $303.15/288.15$ because gas-law temperatures must be absolute."
+    ]
+  },
+  {
+    "question_text": "Liquid methyl alcohol (CH₃OH) reacts with oxygen gas according to the following balanced  \nequation:  \n2CH₃OH(l) + 3O₂(g) → 2CO₂(g) + 4H₂O(g)  \nHow many moles of H₂O will be formed when 50.0 mL of methyl alcohol (density = 0.850  \ng/mL) reacts with 22.8 L of O₂ gas at 27.0°C and 2.00 atm pressure?",
+    "options": [
+      "2.47 mol",
+      "1.77 mol",
+      "2.66 mol",
+      "5.00 mol",
+      "0.256 mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The gas sample contains about 1.85 mol O₂, which limits the reaction. The 4:3 H₂O-to-O₂ ratio gives about 2.47 mol H₂O."
+    ]
+  },
+  {
+    "question_text": "Consider the following apparatus. What is the mole fraction of helium after opening the valve? The temperature remains constant at 16°C.\n\n[![Two bulbs connected by a valve. He: 1.2 L at 0.63 atm. Ne: 3.4 L at 2.8 atm.](assets/222_major2/q03.png)](assets/222_major2/q03.png)",
+    "options": [
+      "0.074",
+      "0.026",
+      "0.081",
+      "0.019",
+      "0.090"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The bulbs start at the same temperature, so each gas amount is proportional to $PV$. The helium fraction is $0.63(1.2)/(0.63(1.2)+2.8(3.4))\\approx0.074$."
+    ]
+  },
+  {
+    "question_text": "It took 4.50 minutes for 1.00 L He gas to effuse through a hole. How long will it take for 1.00 L of Ne gas to effuse under the same condition?",
+    "options": [
+      "10.1 minutes",
+      "18.9 minutes",
+      "0.499 minutes",
+      "114 minutes",
+      "22.7 minutes"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The time ratio equals the square root of the Ne-to-He molar mass ratio. $4.50\\sqrt{20.18/4.00}\\approx10.1$ min."
+    ]
+  },
+  {
+    "question_text": "The density of a gaseous compound is found to be 0.716 g/L at STP. Identify the gas.",
+    "options": [
+      "CH₄",
+      "O₂",
+      "N₂",
+      "CO",
+      "NO₂"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Multiply the measured density by the molar volume at STP. The result is close to 16.0 g/mol, matching CH₄."
+    ]
+  },
+  {
+    "question_text": "When 13.5 g of fructose, C₆H₁₂O₆(s), is burned in oxygen in a bomb calorimeter, the temperature of the calorimeter increases by 1.58 °C. If the heat capacity of the calorimeter is 9.90 kJ/°C, calculate the enthalpy of this reaction.",
+    "options": [
+      "−209 kJ/mol",
+      "1.17 kJ/mol",
+      "104 kJ/mol",
+      "322 kJ/mol",
+      "58.3 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The calorimeter absorbs 15.6 kJ, so the reaction loses that heat. Divide by $13.5/180.16$ mol fructose. At constant volume the measured change is $\\Delta U$; for combustion to CO₂ and liquid water, $\\Delta n_\\text{gas}=0$, so $\\Delta H\\approx-209$ kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Consider a mixture of air and gasoline vapor in a cylinder with a piston. The original volume is 40 cm³. If the combustion of this mixture releases 950 J of energy, to what volume will the gases expand against a constant pressure of 650 torr if all the energy of combustion is converted into work to push the piston? (1 L.atm = 101.3 J)",
+    "options": [
+      "11 L",
+      "27 L",
+      "8.3 L",
+      "34 L",
+      "1.8 L"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use the work magnitude $P\\Delta V=950$ J. Convert 650 torr to atm and use 101.3 J/(L·atm). The initial 0.040 L barely changes the rounded result."
+    ]
+  },
+  {
+    "question_text": "A 175.0 g piece of brass at an initial temperature of 152 °C is dropped into an insulated container with 138.0 g of water initially at 23.7 °C. What will be the final temperature of the brass-water mixture? (specific heat of water is 4.184 J/oC.g and specific heat of brass is 0.385 J/oC.g)",
+    "options": [
+      "37.1 °C",
+      "24.5 °C",
+      "45.3 °C",
+      "26.7 °C",
+      "33.4 °C"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Equate $m c (T_i-T_f)$ for brass to $m c (T_f-T_i)$ for water and solve for the common final temperature."
+    ]
+  },
+  {
+    "question_text": "From the following data at 25 °C,  \nBr₂(ℓ) + 5F₂(g) → 2BrF₅(ℓ) ΔH° = −918 kJ  \nBrF₃(ℓ) + Br₂(ℓ) → 3BrF(g) ΔH° = 125.2 kJ  \n2NaBr(s) + F₂(g) → 2NaF(s) + Br₂(ℓ) ΔH° = −316 kJ  \nNaBr(s) + F₂(g) → NaF(s) + BrF(g) ΔH° = −216.6 kJ  \ncalculate ΔH° for the reaction:  \nBrF₃(ℓ) + F₂(g) → BrF₅(ℓ)",
+    "options": [
+      "-158 kJ",
+      "-316 kJ",
+      "-130 kJ",
+      "-237 kJ",
+      "-465 kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Add half of the first equation and the second, plus 1.5 times the third and three times the fourth reversed. This cancels Br₂, BrF, NaBr, and NaF and gives about −158 kJ."
+    ]
+  },
+  {
+    "question_text": "Given the thermochemical equation  \n2Cu₂O(s) + O₂(g) → 4CuO(s) ΔHo = -292.0 kJ  \nand that the standard heat of formation of CuO(s) is -157.3 kJ/mol, determine the standard heat  \nof formation of Cu₂O(s).",
+    "options": [
+      "-168.6 kJ/mol",
+      "337.2 kJ/mol",
+      "-134.7 kJ/mol",
+      "134.7 kJ/mol",
+      "449.3 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Solve \n\n$$-292.0=4(-157.3)-2\\Delta H_f^\\circ(\\mathrm{Cu_2O})$$\n\n."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements about quantum theory is incorrect?",
+    "options": [
+      "When filling orbitals of equal energy, two electrons will occupy the same orbital before filling the next available orbital",
+      "Lower energy orbitals are filled with electrons before higher energy orbitals",
+      "Momentum and position of an electron cannot be determined with same precision at the same time",
+      "No two electrons can have the same set of four quantum numbers",
+      "The square of the wave function indicates the probability of finding an electron near a particular point in space"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Hund's rule fills orbitals of equal energy one at a time with parallel spins before pairing occurs."
+    ]
+  },
+  {
+    "question_text": "Calculate the wavelength of the light emitted, when an electron in an H atom goes from n = 4 state to the ground state.",
+    "options": [
+      "97.24 nm",
+      "60.80 nm",
+      "121.6 nm",
+      "1521 nm",
+      "3043 nm"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use $1/\\lambda=R_H(1-1/16)$ for hydrogen falling from $n=4$ to $n=1$."
+    ]
+  },
+  {
+    "question_text": "What is the wavelength associated with a sand particle that weighs 1.0 × 10⁻⁵ g and is moving at a speed of 0.010 m/s?",
+    "options": [
+      "6.6 × 10⁻²⁴ m",
+      "3.3 × 10⁻²² m",
+      "6.6 × 10⁻³² m",
+      "3.3 × 10⁻²⁰ m",
+      "6.6 × 10⁻²⁷ m"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert the mass to $1.0\\times10^{-8}$ kg and apply $\\lambda=h/(mv)$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following pairs of sets of quantum numbers (n, l, mₗ, mₛ respectively) are allowed for two electrons in an atom?",
+    "options": [
+      "(4, 1, −1, ½) and (4, 1, −1, −½)",
+      "(2, 1, −1, ½) and (2, 1, −1, ½)",
+      "(2, 2, −3, ½) and (2, 3, 3, ½)",
+      "(3, 1, −2, ½) and (3, 1, −2, ½)",
+      "(3, 2, −3, ½) and (3, 2, −3, −½)"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The two electrons can share the same 4p orbital with $m_l=-1$ because their spin quantum numbers are opposite."
+    ]
+  },
+  {
+    "question_text": "According to the Heisenberg uncertainty principle, if the uncertainty in the speed of an electron is 3.5 × 10³ m/s, calculate the uncertainty in its position. (mass of an electron = 9.11 × 10⁻²⁸ g)",
+    "options": [
+      "1.7 × 10⁻⁸ m",
+      "6.6 × 10⁻⁸ m",
+      "17 m",
+      "66 m",
+      "3.2 × 10⁻⁶ m"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use $\\Delta x\\ge h/(4\\pi m\\Delta v)$ with the electron mass in kilograms."
+    ]
+  },
+  {
+    "question_text": "Consider the following elements in the given order: Cu, P, Kr, U, Sb Which of the following choices lists the elements position in the periodic table in the correct order?",
+    "options": [
+      "Transition metal; Main Group, Noble Gas; Actinide; Metalloid",
+      "Transition metal; Metalloid; Noble Gas; Main Group; Actinide",
+      "Main Group; Transition metal; Noble Gas; Actinide; Metalloid",
+      "Metalloid; Noble Gas; Main Group; Actinide; Transition metal",
+      "Transition metal; Noble Gas; Main Group; Metalloid; Actinide"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Cu is a transition metal, P a main-group element, Kr a noble gas, U an actinide, and Sb a metalloid."
+    ]
+  },
+  {
+    "question_text": "The First ionization energy of oxygen element is lower than the nitrogen element mainly due to the:",
+    "options": [
+      "electron-electron repulsion",
+      "decreased Zₑffₑcₜᵢᵥₑ",
+      "increased Zₑffₑcₜᵢᵥₑ",
+      "decreased atomic size",
+      "decreased metallic character"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "O has a paired 2p orbital. Repulsion between its paired electrons makes removing one easier than from nitrogen's half-filled 2p³ subshell."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements about Period 2 and 3 elements in the Periodic Table are correct? \n\nI. Atomic radius decreases from Si to Ar. \n\nII. Electron affinity generally increases from Li to F. \n\nIII. Metallic character generally increases from Al to S. \n\nIV. First ionization energy generally increases from Na to Cl.",
+    "options": [
+      "I, II and IV only",
+      "I, II and III only",
+      "II and IV only",
+      "III and IV only",
+      "I, III and IV only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Across the relevant periods, radii shrink, electron affinity generally increases, and ionization energy generally increases. Metallic character decreases from Al to S."
+    ]
+  },
+  {
+    "question_text": "Rank the following species in terms of increasing electron affinity (lowest first): S, Rb, Ge, Kr, F",
+    "options": [
+      "Kr < Rb < Ge < S < F",
+      "Rb < Ge < S < F < Kr",
+      "F < Ge < S < Rb < Kr",
+      "Ge < Rb < S < F < Kr",
+      "Kr < Ge < Rb < S < F"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Kr's closed shell makes electron attachment least favorable. Electron affinity rises through Rb, Ge, S, and F among the listed choices."
+    ]
+  },
+  {
+    "question_text": "Which one of the following isoelectronic species has the smallest radius?",
+    "options": [
+      "Sr²⁺",
+      "Br⁻",
+      "Rb⁺",
+      "Se²⁻",
+      "As³⁻"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The ions are isoelectronic. Sr²⁺ has the largest nuclear charge in the set, which draws in the shared electron configuration most strongly."
+    ]
+  }
+]

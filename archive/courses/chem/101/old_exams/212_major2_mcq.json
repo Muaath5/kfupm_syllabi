@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "A 35.4 mL of hydrogen gas is collected over water at 24.0 °C with a total pressure of 745 mmHg. What is the volume of the gas at STP? (The vapor pressure of water at 24.0 °C is 22.39 mmHg)",
+    "options": [
+      "30.9 mL",
+      "32.3 mL",
+      "36.6 mL",
+      "38.2 mL",
+      "22.4 mL"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Subtract water's vapor pressure to get 722.61 mmHg for dry H₂. Convert the gas to 273.15 K and 760 mmHg with the combined gas law."
+    ],
+    "section": "10.2"
+  },
+  {
+    "question_text": "Calculate the volume of H₂(g) at 30.1°C and 0.85 atm that can be formed when 275 mL of  \n0.725 M HCl solution reacts with excess Mg to give hydrogen gas and aqueous magnesium  \nchloride as per given reaction.  \nMg(s) + 2HCl(aq) → MgCl₂(aq) + H₂(g)",
+    "options": [
+      "2.9 L",
+      "2.2 L",
+      "3.4×10⁻³ L",
+      "5.8 L",
+      "11.7 L"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "0.275 L × 0.725 M gives 0.199 mol HCl and, at a 2:1 ratio, 0.0997 mol H₂. Apply $V=nRT/P$."
+    ],
+    "section": "10.4"
+  },
+  {
+    "question_text": "Calculate the partial pressure of the Neon (Ne) after stopcock is opened and Helium (He) and Ne gases mixed up. Helium (He) has initial volume of 1.2 L and pressure 0.63 atm while Ne has initial volume of 3.4 L and 2.8 atm pressure. The temperature remains constant at 16 °C.\n\n[![Two bulbs connected by a valve. He: 1.2 L at 0.63 atm. Ne: 3.4 L at 2.8 atm.](assets/212_major2/q03.png)](assets/212_major2/q03.png)",
+    "options": [
+      "2.1 atm",
+      "0.16 atm",
+      "1.4 atm",
+      "3.6 atm",
+      "8.0 atm"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "At constant temperature, the Ne partial pressure scales as $2.8(3.4/4.6)$ atm after it occupies both bulbs."
+    ],
+    "section": "10.5"
+  },
+  {
+    "question_text": "It takes 354 seconds for 1.00 mL of Xe to effuse through a small hole. Under the same conditions, an unknown gas takes 163.5 seconds to effuse 1.00 mL. The unknown gas is most likely be:",
+    "options": [
+      "N₂",
+      "CH₄",
+      "O₂",
+      "NH₃",
+      "CO₂"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use Graham's law: \n\n$$M_\\text{unknown}=131.29(163.5/354)^2\\approx28.0$$\n\n g/mol, matching N₂."
+    ],
+    "section": "10.6"
+  },
+  {
+    "question_text": "The van der Waals equation corrects the ideal gas law for the: \n\nI. finite volume \n\nII. number of moles \n\nIII. molecular speed \n\nIV. density \n\nV. attractive forces",
+    "options": [
+      "I and V only",
+      "I, III and V only",
+      "II, III and V only",
+      "II, III and IV only",
+      "I, III and IV only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The van der Waals volume term accounts for finite molecule size, and the pressure term accounts for attractions between molecules."
+    ],
+    "section": "10.7"
+  },
+  {
+    "question_text": "What is the specific heat of a 90.0 g of metal at 17.7 °C added to 210.0 g of Cu (s = 0.385 J/g.°C) at 153.7 °C produces a mixture that reaches to 129.1 °C?",
+    "options": [
+      "0.198 J/g.°C",
+      "0.469 J/g.°C",
+      "1.84 J/g.°C",
+      "0.843 J/g.°C",
+      "1.22 J/g.°C"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Set \n\n$$210.0(0.385)(153.7-129.1)=90.0c(129.1-17.7)$$\n\n and solve for $c$."
+    ],
+    "section": "5.2"
+  },
+  {
+    "question_text": "Consider the following reaction at a certain temperature where 2 moles of gaseous water  \ndecomposes.  \n2H₂O(g) → O₂(g) +2H₂(g) ΔH = +483.6 kJ/mol  \nIf the increase in volume is 32.7 L against an external pressure of 1.00 atm. Calculate ΔU  \nfor this reaction. [1 L.atm = 101.3 J)",
+    "options": [
+      "4.80 × 10² kJ",
+      "1.26 × 10⁶ kJ",
+      "6.86 × 10⁴ kJ",
+      "3.43 × 10⁸ kJ",
+      "6.86 × 10² kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "At constant external pressure, $\\Delta U=\\Delta H-P\\Delta V$. Subtract about 3.31 kJ of expansion work from 483.6 kJ."
+    ],
+    "section": "5.3"
+  },
+  {
+    "question_text": "A quantity of 125.0 mL of 0.800 M HCl is mixed with 250.0 mL of 0.200 M Ba(OH)₂  \nin a constant pressure calorimeter. The initial temperature of the HCl and Ba(OH)₂  \nsolutions is the same at 22.0°C.  \nFor the neutralization process:  \nH⁺(aq) + OH⁻(aq)→ H₂O(l) ΔH = −56.2 kJ/mol.  \nWhat is the final temperature of the mixed solution? (Assume the specific heat of the  \nsolution is the same as that for pure water 4.184 J/g·°C and the solution density is 1.00  \ng/mL)",
+    "options": [
+      "25.6 °C",
+      "22.0 °C",
+      "19.2 °C",
+      "10.7 °C",
+      "28.7 °C"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "0.100 mol of water forms and releases 5.62 kJ. That raises the 375 g solution by about 3.58 °C."
+    ],
+    "section": "5.4"
+  },
+  {
+    "question_text": "Calculate the ΔH° for the reaction using Hess’s law:  \n2Al(s) + 3Cl₂(g) → 2AlCl₃(s)  \nfrom the following data:  \n2Al(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂(g) ΔH° = −1049 kJ/mol  \nHCl(g) → HCl(aq) ΔH° = −74.8 kJ/mol  \nH₂(g) + Cl₂(g) → 2HCl(g) ΔH° = −185 kJ/mol  \nAlCl₃(s) → AlCl₃(aq) ΔH° = −323 kJ/mol",
+    "options": [
+      "-1406.8 kJ/mol",
+      "-851.8 kJ/mol",
+      "-2052.8 kJ/mol",
+      "-1083.8 kJ/mol",
+      "-2455.8 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Add the Al reaction, six times HCl dissolution, three times HCl formation, and twice the reverse of AlCl₃ dissolution."
+    ],
+    "section": "5.5"
+  },
+  {
+    "question_text": "An important step in the synthesis of nitric acid is the conversion of ammonia to nitric  \noxide according to the following balanced chemical equation. What is ΔH°ᵣₓₙ for this  \nreaction?  \n4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)  \nGiven:  \nSubstance ΔH°f (kJ/mol)  \nNH₃(g) –46.3  \nNO(g) 90.3  \nH₂O(g) –241.8",
+    "options": [
+      "–904.4 kJ/mol",
+      "–1274.8 kJ/mol",
+      "–240.2 kJ/mol",
+      "–197.8kJ",
+      "197.8 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Products contribute $4(90.3)+6(-241.8)$ kJ. Subtract the reactant contribution $4(-46.3)$ kJ."
+    ],
+    "section": "5.6"
+  },
+  {
+    "question_text": "When ultraviolet radiation strikes the surface of a material, results no emission of photoelectrons. While a second beam of another radiation strikes that causes the ejection of photoelectrons. The second beam is most likely consist of",
+    "options": [
+      "X – rays",
+      "Microwaves",
+      "Infra-red waves",
+      "Visible light rays",
+      "Radio waves"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "X-rays have higher photon energy than ultraviolet radiation and can exceed a threshold that ultraviolet photons could not reach."
+    ],
+    "section": "6.1"
+  },
+  {
+    "question_text": "An electron in the hydrogen atom makes a transition from an energy state of principal quantum number nᵢ to the n = 1 state. If the emitted photon has a wavelength of 94.9 nm, what is the value of nᵢ?",
+    "options": [
+      "5",
+      "3",
+      "2",
+      "6",
+      "7"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The emitted photon satisfies $1/\\lambda=R_H(1-1/n_i^2)$. Inserting 94.9 nm gives $n_i=5$."
+    ],
+    "section": "6.3"
+  },
+  {
+    "question_text": "Determine the de Broglie wavelength of a 7.50 g bird traveling at the speed of 1.93 × 10² km/hour.",
+    "options": [
+      "1.65 × 10⁻³³ m",
+      "3.96 × 10⁻³⁴ m",
+      "1.17 × 10⁻³² m",
+      "2.63 × 10⁻²⁸ m",
+      "0.20 × 10⁻³⁴ m"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert 7.50 g to kilograms and 193 km/h to m/s. Then apply $\\lambda=h/(mv)$."
+    ],
+    "section": "6.4"
+  },
+  {
+    "question_text": "Which set of quantum numbers (n, l, mₗ, and mₛ) corresponds to the last electron of the bromine atom?",
+    "options": [
+      "4, 1, 0, −½",
+      "4, 2, 0, +½",
+      "5, 1, 0, −½",
+      "5, 2, 1, +½",
+      "4, 2, 1, −½"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Br ends in 4p⁵, so $n=4$ and $l=1$. In the conventional left-to-right filling diagram, the fifth electron pairs in the $m_l=0$ orbital."
+    ],
+    "section": "6.6"
+  },
+  {
+    "question_text": "Among the S⁺, S, and S⁻ species, which one has the greatest number of unpaired electrons?",
+    "options": [
+      "S⁺",
+      "S",
+      "S⁻",
+      "Both S & S⁺",
+      "Both S & S⁻"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "S⁺ is 3p³ with three unpaired electrons. Neutral S is 3p⁴ with two, and S⁻ is 3p⁵ with one."
+    ],
+    "section": "6.8"
+  },
+  {
+    "question_text": "The effective nuclear charge (Zₑff) in an atom is calculated using nuclear charge (Z) and shielding constant (σ) where:",
+    "options": [
+      "the shielding constant (σ) is greater than zero but smaller than the nuclear charge (Z)",
+      "the shielding constant (σ) is smaller than zero and smaller than the nuclear charge (Z)",
+      "the shielding constant (σ) is greater than zero and greater than the nuclear charge (Z)",
+      "the shielding constant (σ) is smaller than zero but greater than the nuclear charge (Z)",
+      "the shielding constant (σ) is equal to the nuclear charge (Z)"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "In $Z_\\mathrm{eff}=Z-\\sigma$, shielding reduces the positive nuclear charge felt by the electron. The stated relation gives a positive reduced charge."
+    ],
+    "section": "7.3"
+  },
+  {
+    "question_text": "The atomic radius in non-metals is defined as:",
+    "options": [
+      "half the distance between adjacent and identical nuclei in a molecule.",
+      "distance between the nucleus of an atom and its core electrons.",
+      "distance between the nucleus of an atom and its valence electrons.",
+      "distance between the valence electrons and its core electrons in an atom.",
+      "double the distance between adjacent and identical nuclei in a molecule."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A covalent radius is half the internuclear distance between two bonded atoms of the same element."
+    ],
+    "section": "7.4"
+  },
+  {
+    "question_text": "Which one of the following elements is predicted to have the greater first electron affinity?",
+    "options": [
+      "Si",
+      "Al",
+      "P",
+      "N",
+      "Mg"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Among the choices, adding an electron to Si releases the most energy. Half-filled or closed subshells can interrupt the general trend."
+    ],
+    "section": "7.4"
+  },
+  {
+    "question_text": "What is the ground state electron configuration of a trivalent Indium cation (In³⁺)?",
+    "options": [
+      "[Kr] 4d¹⁰",
+      "[Kr] 5s² 5d⁸",
+      "[Kr] 5s² 5d⁵ 5p³",
+      "[Kr] 5s¹ 4d⁹",
+      "[Kr] 5s² 4d⁸"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Neutral In is [Kr] 4d¹⁰ 5s² 5p¹. Removing the three outer electrons leaves [Kr] 4d¹⁰."
+    ],
+    "section": "7.5"
+  },
+  {
+    "question_text": "Which of the following is an isoelectronic series?",
+    "options": [
+      "O²⁻, F⁻, Ne, Na⁺",
+      "S²⁻, C1⁻, Ar, K",
+      "B⁵⁻, Si⁴⁻, As³⁻, Te²⁻",
+      "P³⁻, S²⁻, Cl, Ar",
+      "Ne, Na⁺, Mg⁺, Al³⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Each species has ten electrons after accounting for its charge."
+    ],
+    "section": "7.6"
+  }
+]

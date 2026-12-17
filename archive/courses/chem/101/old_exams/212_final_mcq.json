@@ -1,0 +1,602 @@
+[
+  {
+    "question_text": "In the simplified particle-interaction model, why can dissolving a gas in water be exothermic?",
+    "options": [
+      "there are no solute-solute interactions to break up.",
+      "there are no solvent-solvent interactions to break up.",
+      "the resulting solute-solvent interactions are especially powerful.",
+      "the solubility of gases in water is higher at high temperature.",
+      "water is a polar solvent."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "In the source's introductory model, gas particles are initially well separated, so breaking solute–solute attractions costs little energy. Forming gas–water interactions releases energy."
+    ],
+    "section": "13.2"
+  },
+  {
+    "question_text": "Consider 40.71 grams of potassium sulphate dissolved in water to produce 100.00 mL of solution. If the density of the solution is 1.216 g/ml, calculate the molality of this solution.",
+    "options": [
+      "2.89 m",
+      "1.92 m",
+      "2.34 m",
+      "3.35 m",
+      "3.72 m"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The solution weighs 121.6 g, including 40.71 g K₂SO₄. Divide the moles of salt by 0.08089 kg of solvent."
+    ],
+    "section": "13.3"
+  },
+  {
+    "question_text": "At a given temperature, pure benzene has a vapor pressure of 745 torr and pure toluene has a vapor pressure of 290. torr and the mixture obey the Raoult’s law. In a solution, the mole fraction of benzene is 0.590. Calculate the mole fraction of toluene in the vapor above the solution.",
+    "options": [
+      "0.213",
+      "0.778",
+      "0.641",
+      "0.859",
+      "0.590"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Raoult's law gives partial pressures of $0.590(745)$ and $0.410(290)$ torr. Divide the toluene partial pressure by their sum."
+    ],
+    "section": "13.5"
+  },
+  {
+    "question_text": "The freezing point of an aqueous solution of sodium chloride is -1.32°C. How many grams of NaCl are present in 125 g of water? Assume complete dissociation of NaCl. The freezing point depression constant (Kf) for water is 1.86 °C/m.",
+    "options": [
+      "2.59 g NaCl",
+      "12.4 g NaCl",
+      "5.18 g NaCl",
+      "6.20 g NaCl",
+      "10.4 g NaCl"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "With complete dissociation, $i=2$. Use $m=1.32/(2\\times1.86)$ and 0.125 kg of water, then convert moles of salt to grams."
+    ],
+    "section": "13.5"
+  },
+  {
+    "question_text": "The osmotic pressure of an aqueous solution of a certain protein was measured in order to determine its molar mass. The solution contained 3.50 mg of protein dissolved in sufficient water to form 5.00 mL of solution. The osmotic pressure of the solution at 25°C was found to be 1.54 torr. Calculate the molar mass of the protein.",
+    "options": [
+      "8.46×10³ g/mol",
+      "11.1 g/mol",
+      "8.56×10⁵ g/mol",
+      "7.09×10² g/mol",
+      "2.35×10⁴ g/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert 1.54 torr to atm and use $n=\\Pi V/(RT)$. The molar mass is the 0.00350 g sample mass divided by that amount."
+    ],
+    "section": "13.6"
+  },
+  {
+    "question_text": "Choose a substance with the lowest surface tension in the liquid phase.",
+    "options": [
+      "CH₃CH₂CH₃",
+      "CH₃SH",
+      "CH₃CH₂F",
+      "HOCH₂CH₂OH",
+      "(CH₃)₂NH"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Propane is nonpolar and has only relatively weak dispersion interactions among the choices, giving the lowest surface tension."
+    ],
+    "section": "11.2"
+  },
+  {
+    "question_text": "Methanol (CH₃OH) has a normal boiling point of 64.6 °C, and has a vapor pressure of 75.4  \nmmHg at 12.0 °C. Determine the heat of vaporization (ΔHᵥₐₚ) of methanol using Clausius-  \nClayperon equation.",
+    "options": [
+      "35.2 kJ/mol",
+      "23.2 kJ/mol",
+      "28.3 kJ/mol",
+      "27.9 kJ/mol",
+      "17.6 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use Clausius–Clapeyron with 75.4 mmHg at 285.15 K and 760 mmHg at 337.75 K. Solve for the vaporization enthalpy."
+    ],
+    "section": "11.2"
+  },
+  {
+    "question_text": "A small bar of an unknown metal, X, has the density of 10.5 g/cm³ and the edge of the unit cell is 409 pm. Assuming that the metal crystallizes in a face-centered cubic lattice, what is X most likely to be?",
+    "options": [
+      "Ag",
+      "Rh",
+      "Pt",
+      "Pb",
+      "Cr"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The FCC cell holds four atoms. Using $M=\\rho a^3N_A/4$ gives approximately 108 g/mol, matching silver."
+    ],
+    "section": "11.3"
+  },
+  {
+    "question_text": "How much heat (in kJ) is needed to convert 650. g of ice at -15°C to steam at 146°C? [The specific heats of ice and steam are 2.03 and 1.99 J/g.°C respectively]. [For H₂O, ∆Hfᵤₛ = 6.01 kJ/mol; and ∆Hᵥₐₚ = 40.79 kJ/mol]",
+    "options": [
+      "2.04 × 10³ kJ",
+      "1.96 × 10³ kJ",
+      "3.62 × 10³ kJ",
+      "2.89 × 10³ kJ",
+      "4.55 × 10³ kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Sum the heat to warm ice, melt it, warm liquid water, vaporize it, and warm the steam. The total is about $2.04\\times10^3$ kJ."
+    ],
+    "section": "11.6"
+  },
+  {
+    "question_text": "Choose a sequence below when a nonvolatile solute is added to a volatile solvent, the solution vapor pressure _______, the boiling point ________, the freezing point ________, and the osmotic pressure across a semipermeable membrane ________.",
+    "options": [
+      "decreases, increases, decreases, increases",
+      "increases, increases, decreases, increases",
+      "increases, decreases, increases, decreases",
+      "decreases, decreases, increases, decreases",
+      "decreases, increases, decreases, decreases"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A nonvolatile solute lowers solvent vapor pressure and freezing point, raises the boiling point, and produces an osmotic pressure that grows with solute concentration."
+    ],
+    "section": "11.6"
+  },
+  {
+    "question_text": "Based on the phase diagram of a pure substance given below, what change of state occurs as the temperature reduced from point D at the constant pressure?\n\n[![Pressure–temperature phase diagram with labeled points A, B, and D](assets/212_final/q11.png)](assets/212_final/q11.png)",
+    "options": [
+      "phase change from vapor to solid",
+      "phase change from solid to vapor",
+      "phase change from liquid to vapor",
+      "phase change from liquid to solid",
+      "substance becomes a supercritical fluid"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Moving left from D at fixed pressure crosses the gas–solid line below the triple point. That transition is deposition."
+    ],
+    "section": "11.7"
+  },
+  {
+    "question_text": "Find the electron domain and molecular geometry of SeCl₄ respectively.",
+    "options": [
+      "Trigonal bipyramidal and seesaw",
+      "Tetrahedral and trigonal pyramidal",
+      "Trigonal bipyramidal and square planer",
+      "Square pyramidal and trigonal pyramidal",
+      "Seesaw and trigonal pyramidal"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Four bonds and one lone pair give five electron domains around Se. An equatorial lone pair leaves a seesaw molecular shape."
+    ],
+    "section": "9.1"
+  },
+  {
+    "question_text": "Which of the following molecules/ions have no dipole moment? \n\nI. SO₂ \n\nII. ICl₂⁻ \n\nIII. CO₃²⁻",
+    "options": [
+      "II and III only",
+      "I and II only",
+      "I and III only",
+      "II only",
+      "III only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "ICl₂⁻ is symmetric and linear, and CO₃²⁻ is symmetric and trigonal planar. Bent SO₂ has a net dipole."
+    ],
+    "section": "9.2"
+  },
+  {
+    "question_text": "How many σ and π bonds are present in the following organic molecule?\n\n[![Structural formula of a benzene ring attached to CH=CH₂, with ring hydrogens drawn](assets/212_final/q14.png)](assets/212_final/q14.png)",
+    "options": [
+      "16 σ bonds and 4 π bonds",
+      "12 σ bonds and 4 π bonds",
+      "10 σ bonds and 6 π bonds",
+      "12 σ bonds and 5 π bonds",
+      "8 σ bonds and 6 π bonds"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The drawing has eight C–H σ bonds and eight C–C σ bonds. Each of the four double bonds also contributes one π bond."
+    ],
+    "section": "9.3"
+  },
+  {
+    "question_text": "What is the hybridization of the central atom in ClF₂⁺ is:",
+    "options": [
+      "sp³",
+      "sp²",
+      "sp",
+      "sp³d",
+      "sp³d²"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The central Cl has two bonds and two lone pairs in ClF₂⁺. Four domains correspond to sp³ hybridization."
+    ],
+    "section": "9.5"
+  },
+  {
+    "question_text": "Based on the Molecular Orbital theory, which one of the following compounds will not exist?",
+    "options": [
+      "F₂²⁻",
+      "F₂⁺",
+      "F₂⁻",
+      "F₂²⁺",
+      "He₂⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Adding two electrons to F₂ fills the remaining antibonding orbital and reduces its molecular-orbital bond order to zero."
+    ],
+    "section": "9.6"
+  },
+  {
+    "question_text": "Calculate the lattice energy of magnesium sulfide.  \nMgS(s) → Mg(s) + 1/8S₈(s) ∆H° = 343 kJ/mol  \nMg(s) → Mg(g) ΔH° = 148 kJ/mol  \nMg(g) → Mg²⁺(g) + 2e– ∆H° = 2186 kJ/mol  \nS₈(s) →8S(g) ∆H° = 2232 kJ/mol  \nS(g) + 2e– →S²–(g) ∆H° = -450 kJ/mol  \nMg²⁺(g) + S²–(g) → MgS(s) ∆H°ₗₐₜₜᵢcₑ =?",
+    "options": [
+      "−2506 kJ/mol",
+      "4459 kJ/mol",
+      "5359 kJ/mol",
+      "3106 kJ/mol",
+      "3793 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Add \n\n$$343+148+2186+(2232/8)-450=2506$$\n\n kJ/mol to go from MgS(s) to gaseous ions. The printed reaction goes in the reverse direction, so its enthalpy is −2506 kJ/mol."
+    ],
+    "section": "8.2"
+  },
+  {
+    "question_text": "Which of the following species has a central atom that obeys the octet rule?",
+    "options": [
+      "NH₂⁻",
+      "SF₄",
+      "I₃⁻",
+      "NO₂",
+      "ClF₃"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The central N in NH₂⁻ has two bonds and two lone pairs, for eight surrounding electrons."
+    ],
+    "section": "8.6"
+  },
+  {
+    "question_text": "Calculate the formal charge on I (as the central atom) in the ICl₄⁻ ion.",
+    "options": [
+      "-1",
+      "+1",
+      "0",
+      "-2",
+      "+2"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "I has seven valence electrons, four nonbonding electrons, and four single bonds. Its formal charge is $7-4-4=-1$."
+    ],
+    "section": "8.6"
+  },
+  {
+    "question_text": "In resonance structures, which of the following characteristic property(ies) is/are correct? \n\nI. the resonance double bond is shorter than the real double bond \n\nII. the resonance double bond is stronger than the single bond \n\nIII. single and double bonds are broken to form new bonds in resonance structures \n\nIV. the formal charge can never be affected by the resonance structures",
+    "options": [
+      "II only",
+      "I, II and III only",
+      "III only",
+      "II, III and IV only",
+      "I, III and IV only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A delocalized bond has partial double-bond character and is stronger than a comparable single bond. Resonance contributors redistribute electron density without changing connectivity."
+    ],
+    "section": "8.7"
+  },
+  {
+    "question_text": "Calculate the enthalpy change for the following reaction  \nH₂N - NH₂(g) + 2F₂(g) → 4HF(g) + N₂(g)  \ngiven the bond energies in kJ/mol for the bonds:  \nN – H = 391; N - N single bond = 160; F – F =154; NN triple bond = 941 and H – F = 565",
+    "options": [
+      "-1169 kJ/mol",
+      "631 kJ/mol",
+      "-2253 kJ/mol",
+      "1404 kJ/mol",
+      "-1643 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Sum the energies of four N–H, one N–N, and two F–F bonds. Subtract the energies of four H–F bonds and one N≡N bond."
+    ],
+    "section": "8.9"
+  },
+  {
+    "question_text": "What volume of SO₂ gas at 25.0°C and 1.50 atm contains the same number of moles as 2.00 L of chlorine gas measured at STP?",
+    "options": [
+      "1.46 L",
+      "22.4 L",
+      "11.1 L",
+      "14.6 L",
+      "4.18 L"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use the combined gas law for a fixed amount of gas. Raising the temperature from 273.15 to 298.15 K and raising pressure to 1.50 atm gives 1.46 L."
+    ],
+    "section": "10.5"
+  },
+  {
+    "question_text": "Heavy water, D₂O (molar mass of D = 2.014 g/mol), can be separated from ordinary water, H₂O, as a result of the difference in the relative rates of diffusion of the molecules in the gas phase. Calculate the relative rates of diffusion for H₂O when compared to D₂O.",
+    "options": [
+      "H₂O effuses 1.1 times faster than D₂O",
+      "D₂O effuses 1.1 times faster than H₂O",
+      "H₂O effuses 2 times faster than D₂O",
+      "D₂O effuses 2 times faster than H₂O",
+      "D₂O and H₂O both effuses at the same rate"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "By Graham's law, \n\n$$r_{H_2O}/r_{D_2O}=\\sqrt{20.03/18.02}\\approx1.05$$\n\n, or about 1.1 at the choices' precision."
+    ],
+    "section": "10.6"
+  },
+  {
+    "question_text": "Elements X, Y, and Z are consecutive in the periodic table. Use the successive ionization energies (kJ/mol) to identify X, Y, and Z, respectively.\n\n| Element | IE₁ | IE₂ | IE₃ | IE₄ | IE₅ | IE₆ | IE₇ |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n| X | 800 | 2427 | 3660 | 25026 | 32827 | | |\n| Y | 1086 | 2353 | 4621 | 6223 | 37831 | 47277 | |\n| Z | 1402 | 2857 | 4578 | 7475 | 9445 | 53267 | 64360 |",
+    "options": [
+      "B, C, N",
+      "C, N, F",
+      "He, Li, Be",
+      "O, F, Ne",
+      "Li, Be, B"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The large ionization-energy jumps occur after the third, fourth, and fifth electrons respectively. The matching consecutive elements are B, C, and N."
+    ],
+    "section": "7.4"
+  },
+  {
+    "question_text": "Arrange the following ions in order of increasing ionic radius (starting from smallest). N³⁻, Na⁺, F⁻, Mg²⁺, O²⁻",
+    "options": [
+      "Mg²⁺, Na⁺, F⁻, O²⁻, N³⁻",
+      "Na⁺, Mg²⁺, F⁻, O²⁻, N³⁻",
+      "N³⁻, O²⁻, F⁻, Mg²⁺, Na⁺",
+      "F⁻, O²⁻, N³⁻, Na⁺, Mg²⁺",
+      "O²⁻, N³⁻, Mg²⁺, Na⁺, F⁻"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "All ions have ten electrons. More protons give a smaller radius in an isoelectronic series."
+    ],
+    "section": "7.6"
+  },
+  {
+    "question_text": "How many unpaired electrons are there in the d orbital of Ni in NiO₂ compound?",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Treat O as oxide O²⁻. Ni is then formally Ni⁴⁺, or 3d⁶. In the isolated-ion orbital-filling model used here, the sixth electron pairs and four remain unpaired."
+    ],
+    "section": "7.7"
+  },
+  {
+    "question_text": "What is the energy of a photon with a wavelength of 615 nm?",
+    "options": [
+      "3.23 × 10⁻¹⁹ J",
+      "1.18 × 10⁻¹⁸ J",
+      "1.52 × 10⁻²¹ J",
+      "7.51 × 10⁻²³ J",
+      "2.53 × 10⁻¹⁰ J"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Insert 615 nm in $E=hc/\\lambda$ to obtain $3.23\\times10^{-19}$ J."
+    ],
+    "section": "6.3"
+  },
+  {
+    "question_text": "The following set of quantum numbers represents the last electron in the ground state of which element? n = 3; l = 2; mₗ = -2, mₛ = -1/2",
+    "options": [
+      "Fe",
+      "Ga",
+      "P",
+      "Mo",
+      "Sn"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Using the normal orbital-box ordering, this is the first paired electron in 3d, corresponding to 3d⁶ in Fe."
+    ],
+    "section": "6.7"
+  },
+  {
+    "question_text": "In a coffee cup calorimeter, 3.20 g of NaCl salt is aded in 81.0 g of water at an initial temperature of 34.78 °C. After the dissolution of the salt, the temperature dropped to 23.79 °C. Assuming that the solution has a specific heat of 4.184 J/oC.g. Calculate the molar enthalpy change for the dissolution of NaCl salt.",
+    "options": [
+      "70.7 kJ/mol",
+      "3.87 kJ/mol",
+      "3.72 kJ/mol",
+      "56.4 kJ/mol",
+      "-3.87 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The 84.2 g solution cools by 10.99 °C, losing about 3.87 kJ. Dissolution absorbs that heat. Divide by the 0.0548 mol of NaCl."
+    ],
+    "section": "5.4"
+  },
+  {
+    "question_text": "Calculate ΔH for the following reaction:  \nCH₄(g) + NH₃(g) → HCN(g) + 3H₂(g)  \ngiven:  \nN₂(g) + 3H₂(g) → 2NH₃(g) ΔH = −91.8 kJ  \nC(s) + 2H₂(g) → CH₄(g) ΔH = −74.9 kJ  \nH₂(g) + 2C(s) + N₂(g) → 2HCN(g) ΔH = +270.3 kJ",
+    "options": [
+      "256 kJ/mol",
+      "121 kJ/mol",
+      "302 kJ/mol",
+      "391 kJ/mol",
+      "437 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Reverse the methane formation equation and half of the ammonia formation equation, then add half of the HCN formation equation."
+    ],
+    "section": "5.5"
+  },
+  {
+    "question_text": "In the following balanced redox reaction, find the element which is reduced.  \n24H₂S + 16HNO₃ → 3S₈ + 16NO + 32H₂O",
+    "options": [
+      "N",
+      "H",
+      "S",
+      "O",
+      "No redox reaction"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Nitrogen drops from +5 in nitrate to +2 in NO, so it is reduced."
+    ],
+    "section": "4.3"
+  },
+  {
+    "question_text": "A stock solution of iron(II) nitrate [Fe(NO₃)₂] was prepared by dissolving 4.3895 g of metallic iron in nitric acid and diluted with water to 5000. mL. For another experiment, 100.0 mL of this solution was further diluted to 1000. mL. What is the molar concentration of Fe²⁺ in the final solution?",
+    "options": [
+      "1.572 × 10⁻³ M",
+      "1.572 × 10⁻² M",
+      "1.572 × 10⁻¹ M",
+      "1.572 × 10² M",
+      "1.572 × 10¹ M"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert Fe mass to moles and divide by 5.000 L. The 100.0-to-1000 mL dilution decreases the concentration by a factor of ten."
+    ],
+    "section": "4.5"
+  },
+  {
+    "question_text": "What is the oxidation number of Mn in K₃Mn(CN)₆?",
+    "options": [
+      "+3",
+      "+1",
+      "+4",
+      "+2",
+      "+5"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Three K⁺ ions contribute +3 and six CN⁻ ligands contribute −6. Mn must be +3 for the formula unit to be neutral."
+    ],
+    "section": "4.4"
+  },
+  {
+    "question_text": "How many atoms are in a 0.460 g sample of elemental phosphorus (P₄)?",
+    "options": [
+      "8.94 × 10²¹ atoms",
+      "2.24 × 10²¹ atoms",
+      "7.86 × 10²³ atoms",
+      "5.73 × 10¹⁹ atoms",
+      "9.12 × 10²² atoms"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A molecule of P₄ has four P atoms. Use the molar mass of P₄ and multiply its mole count by four and Avogadro's constant."
+    ],
+    "section": "3.4"
+  },
+  {
+    "question_text": "A compound consists of H, S and O atoms and shows the percent composition of 2.1% H and 32.6 % S by mass. The empirical formula of the compound is most likely be:",
+    "options": [
+      "H₂SO₄",
+      "H₂SO₃",
+      "H₂SO₂",
+      "H₂SO₅",
+      "H₂S"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "For 100 g, convert 2.1 g H, 32.6 g S, and 65.3 g O into moles. Divide by the sulfur amount to obtain approximately 2:1:4."
+    ],
+    "section": "3.5"
+  },
+  {
+    "question_text": "The reaction of 110. g of Magnesium peroxide (MgO₂) with 1.50 L of a hydrobromic acid  \n(HBr) solution containing 3.363M HBr, reacts according to the following balanced equation:  \nMgO₂(s) + 2HBr(aq) → H₂O₂(aq) + MgBr₂(aq)  \nCalculate the excess amount of the reactant remained after the completion of the reaction.",
+    "options": [
+      "92.0 g HBr",
+      "55.0 g MgO₂",
+      "66.5 g HBr",
+      "952 g MgBr₂",
+      "360 g MgO₂"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Subtract two moles of HBr per mole of MgO₂ from the initial 5.0445 mol HBr. Convert the leftover HBr to grams."
+    ],
+    "section": "3.7"
+  },
+  {
+    "question_text": "What is the correct name of HIO₂?",
+    "options": [
+      "iodous acid",
+      "iodic acid",
+      "hypoiodous acid",
+      "periodic acid",
+      "hydrogen iodide acid"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "IO₂⁻ is iodite, which gives the oxyacid name iodous acid."
+    ],
+    "section": "2.6"
+  },
+  {
+    "question_text": "What is the correct formula of potassium peroxide?",
+    "options": [
+      "K₂O₂",
+      "K₂O",
+      "KO₂",
+      "KO",
+      "K₂O₃"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The peroxide ion is O₂²⁻, so it needs two K⁺ ions for charge neutrality."
+    ],
+    "section": "2.7"
+  },
+  {
+    "question_text": "Evaluate the expression and report the result to the correct number of significant figures.\n\n$$\\frac{4.56\\times10^{6}+2.98\\times10^5+3.65\\times10^4+7.21\\times10^3}{1.121(3.8430)}$$",
+    "options": [
+      "1.14 × 10⁶",
+      "1.1 × 10⁶",
+      "1.138 × 10⁶",
+      "1.1378 × 10⁶",
+      "1 × 10⁶"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The numerator is about $4.90271\\times10^6$. Its limiting decimal place is the ten-thousands place. Dividing by $1.121(3.8430)$ gives $1.14\\times10^6$."
+    ],
+    "section": "1.5"
+  },
+  {
+    "question_text": "Find the mass, in pounds (lb), of the air which has a volume of 1167 ft³, and the density is 1.19 g/L. (1 lb = 454 g; 1 ft = 12 inch; 1 inch = 2.54 cm)",
+    "options": [
+      "86.6 lb",
+      "52.4 lb",
+      "39.2 lb",
+      "60.0 lb",
+      "24.8 lb"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert 1,167 ft³ to liters using a cubed length conversion, multiply by 1.19 g/L, and divide by 454 g/lb."
+    ],
+    "section": "1.6"
+  }
+]

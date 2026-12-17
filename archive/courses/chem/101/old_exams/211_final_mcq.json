@@ -1,0 +1,602 @@
+[
+  {
+    "question_text": "A sample weighing 0.546 g was dissolved in 15.0 g benzene and the freezing-point depression was determined to be 0.240 °C. Calculate the molar mass of the organic compound. Kf for benzene is 5.12 °C.kg/mol",
+    "options": [
+      "777 g/mol",
+      "704 g/mol",
+      "151 g/mol",
+      "469 g/mol",
+      "498 g/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use $\\Delta T_f=K_fm$ to find the molality. Multiply by 0.0150 kg of solvent, then divide the 0.546 g sample mass by the moles of solute."
+    ],
+    "section": "13.5"
+  },
+  {
+    "question_text": "A 4.55 M sulfuric acid solution has a density of 1.340 g/mL. Calculate the mass percent of the sulfuric acid.",
+    "options": [
+      "33.3 %",
+      "89.4 %",
+      "44.6 %",
+      "13.4 %",
+      "53.3 %"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "One liter of solution has mass 1,340 g and contains 4.55 mol H₂SO₄, about 446 g. The mass percentage is 33.3%."
+    ],
+    "section": "13.3"
+  },
+  {
+    "question_text": "An ideal solution is formed from a mixture of the nonvolatile solute urea, CO(NH₂)₂, and methanol, CH₃OH. The vapor pressure of pure methanol at 20°C is 89 mmHg. If 4.4 g of urea is mixed with 39.9 g of methanol, calculate the vapor pressure of the methanol solution",
+    "options": [
+      "84 mmHg",
+      "4.9 mmHg",
+      "62 mmHg",
+      "74 mmHg",
+      "15 mmHg"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Only methanol contributes to the vapor pressure. Its liquid mole fraction is about 0.944, so $P=0.944(89)\\approx84$ mmHg."
+    ],
+    "section": "13.4"
+  },
+  {
+    "question_text": "A 0.120 m K₂SO₄ aqueous solution has a freezing point of -0.530°C. What is the van't Hoff factor (i) for this solution? Kf = 1.86°C/m",
+    "options": [
+      "2.37",
+      "2.67",
+      "2.43",
+      "2.15",
+      "2.21"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use \n\n$$i=\\Delta T_f/(K_fm)=0.530/(1.86\\times0.120)$$\n\n."
+    ],
+    "section": "13.5"
+  },
+  {
+    "question_text": "Which one of the following is not a colligative property of the solutions?",
+    "options": [
+      "Viscosity",
+      "Osmotic pressure",
+      "Vapor pressure lowering",
+      "Freezing point depression",
+      "Boiling point elevation"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Viscosity depends on molecular identity and interactions. Colligative properties depend on the concentration of dissolved particles."
+    ],
+    "section": "13.6"
+  },
+  {
+    "question_text": "Which of the following would play significant role(s) in forming a solution?  \n\n\nI. the polarities of the solute and solvent  \n\n\nII. the densities of the solute and solvent  \nIII ΔHₛₒₗᵤₜᵢₒₙ  \n\n\nIV. the state of matter of the solute (solid, liquid, gas)",
+    "options": [
+      "I and III only",
+      "I, II and III only",
+      "I, III and IV only",
+      "II and IV only",
+      "II only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Compatible polarities and a favorable balance of intermolecular energies can promote dissolution. Density and the solute's initial state alone do not determine solubility."
+    ],
+    "section": "13.2"
+  },
+  {
+    "question_text": "The melting point of H₂O is 0 °C, however the melting point of H₂S is -82 °C. This difference is due to:",
+    "options": [
+      "Hydrogen bonding occurs in H₂O, but not in H₂S",
+      "The molar mass of H₂O is lower than the molar mass of H₂S",
+      "Both H₂O and H₂S are molecular compounds with dipole-dipole interactions",
+      "H₂S has only dispersion forces",
+      "S atom has more electrons than O atom"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Water forms an extended hydrogen-bond network. H₂S does not form comparable hydrogen bonds."
+    ],
+    "section": "11.1"
+  },
+  {
+    "question_text": "Use the Born-Haber cycle from the following data to calculate the lattice energy of CaCl₂.  \nCa(s) ΔHₛᵤb =179.3 kJ/mol  \nCl₂(g) ΔHBE = 243.4 kJ/mol  \nCa(g) ΔHIE₁ = 590 kJ/mol  \nCa⁺(g) ΔHIE₂ = 1145 kJ/mol  \nCl(g) ΔHEA = −349 kJ/mol  \nCaCl₂(s) ΔHfo = −794.96 kJ/mol",
+    "options": [
+      "2255 kJ/mol",
+      "1906 kJ/mol",
+      "2604 kJ/mol",
+      "1582 kJ/mol",
+      "1703 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Add calcium sublimation and both ionization energies, chlorine bond dissociation, and twice chlorine's electron-gain enthalpy. Subtract that total from the formation enthalpy to get −2255 kJ/mol for lattice formation, or +2255 kJ/mol for lattice separation."
+    ],
+    "section": "8.2"
+  },
+  {
+    "question_text": "Niobium (Nb) crystallizes in body-centered cubic cell. The atomic radius is 143 pm. Calculate the density of the niobium.",
+    "options": [
+      "8.57 g/cm³",
+      "17.1 g/cm³",
+      "4.66 g/cm³",
+      "5.41 g/cm³",
+      "19.3 g/cm³"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A BCC cell contains two atoms and has edge $a=4r/\\sqrt3$. Divide the mass of two Nb atoms by $a^3$."
+    ],
+    "section": "11.3"
+  },
+  {
+    "question_text": "When X-rays are diffracted off by a KI crystal, the angle of first-order diffraction (n = 1) is 7.6°. The distance between the layers in a KI crystal is known to be 0.296 nm. Calculate the X-ray wavelength λ in pm.",
+    "options": [
+      "78 pm",
+      "59 pm",
+      "39 pm",
+      "0.039 pm",
+      "0.078 pm"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Apply Bragg's law $n\\lambda=2d\\sin\\theta$ for first order. Using $d=0.296$ nm yields about 0.078 nm."
+    ],
+    "section": "11.4"
+  },
+  {
+    "question_text": "Calculate the heat released when 25.0 g of steam at 135.0 °C is cooled to liquid water at 60.0 °C. The specific heat of steam is 1.99 J/g⸱°C and the molar heat of vaporization of water is 40.79 kJ/mol.",
+    "options": [
+      "-62.5 kJ",
+      "-54.1 kJ",
+      "-50.7 kJ",
+      "-58.3 kJ",
+      "-5.98 × 10³ kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Cool the vapor to 100 °C, condense it, and cool the resulting liquid to 60 °C. Adding the three heat changes gives approximately −62.5 kJ."
+    ],
+    "section": "11.6"
+  },
+  {
+    "question_text": "Predict what would happen if starting at Point A, we raise the pressure at constant temperature to Point B in the following figure?\n\n[![Pressure–temperature phase diagram showing points A and B at the same temperature](assets/211_final/q12.png)](assets/211_final/q12.png)",
+    "options": [
+      "Deposition",
+      "Evaporation",
+      "Sublimation",
+      "Condensation",
+      "Melting"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Increasing pressure at the temperature shown moves point A in the gas region to point B in the solid region. The direct gas-to-solid transition is deposition."
+    ],
+    "section": "11.7"
+  },
+  {
+    "question_text": "Which of the following properties related to SBr₄? [Electron-Domain Geometry (EDG) and Molecular Geometry (MG)]",
+    "options": [
+      "EDG: Trigonal bipyramidal and MG: Seesaw",
+      "EDG: Trigonal bipyramidal and MG: Trigonal bipyramidal",
+      "EDG: Tetrahedral and MG: Square Planar",
+      "EDG: Tetrahedral and MG: Tetrahedral",
+      "EDG: Octahedral and MG: Tetrahedral"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Four S–Br bonds and one lone pair give five electron domains. The lone pair occupies an equatorial position, yielding a seesaw arrangement of atoms."
+    ],
+    "section": "9.1"
+  },
+  {
+    "question_text": "Which one of the following has polar bonds but is non-polar?",
+    "options": [
+      "SeF₄²⁻",
+      "BrF₅",
+      "SF₄",
+      "ClF₃",
+      "PCl₃"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "SeF₄²⁻ has four bonds and two opposite lone pairs, giving a square-planar geometry. The four identical bond dipoles cancel."
+    ],
+    "section": "9.2"
+  },
+  {
+    "question_text": "Which of the following statements are important features of valence bond theory: \n\nI. A bond forms when singly occupied atomic orbitals on two atoms overlap. \n\nII. The two electrons shared in the region of orbital overlap must be of same spin. \n\nIII. Formation of a bond results in a lower potential energy for the system.",
+    "options": [
+      "I and III only",
+      "I and II only",
+      "II and III only",
+      "II only",
+      "I, II and III"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Singly occupied orbitals can overlap and lower the energy. Electrons paired in a bond have opposite spins."
+    ],
+    "section": "9.3"
+  },
+  {
+    "question_text": "The central atom in dinitrogen monoxide (N₂O) is a nitrogen atom. What is the hybridization of the central nitrogen atom in N₂O?",
+    "options": [
+      "sp",
+      "sp²",
+      "sp³",
+      "dsp³",
+      "d²sp³"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The central N lies in the linear N–N–O skeleton and has two electron domains, which corresponds to sp hybridization."
+    ],
+    "section": "9.4"
+  },
+  {
+    "question_text": "Which of the following statements are correct about the anion PS₂⁻? (P is the central atom which follows octet rule) \n\nI. It has two sigma (σ) bonds and one pi (π) bond. \n\nII. It has two pi (π) bonds and one sigma (σ) bond. \n\nIII. The lone pairs of electrons are only present on the sulfur atoms. \n\nIV. One lone pair of electrons is present on the phosphorus atom.",
+    "options": [
+      "I and IV only",
+      "I, II and III only",
+      "I and II only",
+      "II and III only",
+      "I, III and IV only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The central phosphorus has one single bond, one double bond, and one lone pair in an octet Lewis structure. That gives two σ bonds and one π bond."
+    ],
+    "section": "9.5"
+  },
+  {
+    "question_text": "Determine the bond order and magnetic property of the diatomic cation N₂²⁺.",
+    "options": [
+      "B.O. = 2 and diamagnetic",
+      "B.O. = 2 and paramagnetic",
+      "B.O. = 3 and paramagnetic",
+      "B.O. = 3 and diamagnetic",
+      "B.O. = 2.5 and diamagnetic"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Removing two electrons from N₂ removes the two from its highest occupied bonding MO, lowering bond order from 3 to 2. All remaining electrons are paired."
+    ],
+    "section": "9.6"
+  },
+  {
+    "question_text": "The normal boiling point of H₂S is -60.3°C. The vapor pressure at 20.0°C is 13426 mmHg. Calculate the molar heat of vaporization of H₂S.",
+    "options": [
+      "18.5 kJ/mol",
+      "31.0 kJ/mol",
+      "40.8 kJ/mol",
+      "26.0 kJ/mol",
+      "9.2 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use the two-point Clausius–Clapeyron equation, with 760 mmHg at the normal boiling point and both temperatures in kelvins."
+    ],
+    "section": "11.2"
+  },
+  {
+    "question_text": "Which one of the following compounds has shortest carbon-oxygen bond length? All compounds follow octet rule.",
+    "options": [
+      "CO",
+      "CO₂",
+      "CH₃OH",
+      "H₂CO",
+      "CH₃COOH"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The octet Lewis structure of CO has a C≡O triple bond. Higher bond order corresponds to a shorter bond among these choices."
+    ],
+    "section": "8.3"
+  },
+  {
+    "question_text": "Arrange the following in order of increasing (left to right) covalent bond character: BeCl₂, KI, N₂, Al₂S₃",
+    "options": [
+      "KI, Al₂S₃, BeCl₂, N₂",
+      "N₂, BeCl₂, Al₂S₃, KI",
+      "KI, BeCl₂, Al₂S₃, N₂",
+      "N₂, Al₂S₃, BeCl₂, KI",
+      "BeCl₂, KI, N₂, Al₂S₃"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "KI is strongly ionic and N₂ is purely covalent. For the middle pair, the source uses the usual bonding classification of ionic Al₂S₃ and substantially covalent BeCl₂. A ranking based only on tabulated electronegativity differences would swap the middle two."
+    ],
+    "section": "8.4"
+  },
+  {
+    "question_text": "Which of the following species has resonance structures? The central atoms in NO₂⁻, XeF₄, CH₂O, SF₄, and HCN are N, Xe, C, S, and C, respectively.",
+    "options": [
+      "NO₂⁻",
+      "XeF₄",
+      "CH₂O",
+      "SF₄",
+      "HCN"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Nitrite has two equivalent Lewis contributors that place the N=O double bond on different oxygen atoms."
+    ],
+    "section": "8.7"
+  },
+  {
+    "question_text": "In which of the following species, the central atom is not following the octet rule? [The first atom is the central atom].",
+    "options": [
+      "XeH₂",
+      "BF₄–",
+      "SiCl₄",
+      "NH₄⁺",
+      "CH₂O"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "With two Xe–H bonds and three lone pairs, xenon has ten surrounding electrons in the introductory Lewis model."
+    ],
+    "section": "8.8"
+  },
+  {
+    "question_text": "Consider the following reaction:  \nA₂ + B₂ → 2AB ΔH = −285 kJ/mol  \nThe bond energy of A₂ is one-half the amount of the AB bond energy. The bond  \nenergy of B₂ is 432 kJ/ mol. What is the bond energy of A₂?",
+    "options": [
+      "239 kJ/mol",
+      "187 kJ/mol",
+      "73.5 kJ/mol",
+      "135 kJ/mol",
+      "143 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "If the A–A bond energy is $x$, A–B is $2x$. Thus $-285=x+432-2(2x)$, so $x=239$ kJ/mol."
+    ],
+    "section": "8.9"
+  },
+  {
+    "question_text": "The electronic configuration, [Ar]3d¹⁰, represents which one of the following atom or ion?",
+    "options": [
+      "Cu⁺",
+      "Zn",
+      "Ni⁺",
+      "Ga⁺",
+      "Ge²⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Cu is [Ar] 3d¹⁰ 4s¹. Losing the 4s electron gives Cu⁺ with [Ar] 3d¹⁰."
+    ],
+    "section": "7.5"
+  },
+  {
+    "question_text": "Which one of the following pairs has an isoelectronic configuration?",
+    "options": [
+      "Cl⁺ and S",
+      "C⁴⁻ and O²⁺",
+      "Na⁺ and Ar",
+      "Ca²⁺ and K",
+      "F and N³⁻"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Cl⁺ has $17-1=16$ electrons. Neutral S also has 16 electrons."
+    ],
+    "section": "7.6"
+  },
+  {
+    "question_text": "What is the velocity of an electron when its de Broglie wavelength is 5.7×10⁻⁹ m. The mass of an electron is 9.1×10⁻³¹ kg.",
+    "options": [
+      "1.3 × 10⁵ m/s",
+      "1.2 × 10⁻⁷ m/s",
+      "6.9 × 10⁵ m/s",
+      "8.4 × 10⁶ m/s",
+      "8.4 × 10⁻³ m/s"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Rearrange $\\lambda=h/(mv)$ to get $v=h/(m\\lambda)$."
+    ],
+    "section": "6.4"
+  },
+  {
+    "question_text": "Electrons will not pair in the same energy (degenerate) orbitals if an empty orbital is available according to:",
+    "options": [
+      "Hund's rule",
+      "Pauli Exclusion Principle",
+      "Aufbau Principle",
+      "Dalton's theory",
+      "Bohr's theory"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Hund's rule places electrons singly in equal-energy orbitals before any orbitals are paired."
+    ],
+    "section": "6.8"
+  },
+  {
+    "question_text": "The change in the internal energy of a system that absorbs 3,500 J of heat and that does 8,625 J of work on the surrounding is:",
+    "options": [
+      "-5,125 J",
+      "5,125 J",
+      "12,125 J",
+      "-12,125 J",
+      "1.61 × 10⁷ J"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Heat absorbed is +3,500 J and work done by the system is −8,625 J. Add them using $\\Delta U=q+w$."
+    ],
+    "section": "5.4"
+  },
+  {
+    "question_text": "Given the following data:  \nSrO(s) + CO₂(g) → SrCO₃(s) ΔH = −234 kJ  \n2SrO(s) → 2Sr(s) + O₂(g) ΔH = +1184 kJ  \n2SrCO₃(s) → 2Sr(s) + 2C(s) + 3O₂(g) ΔH = +2440 kJ  \nFind the ΔH of the following reaction:  \nC(s) + O₂(g) → CO₂(g)",
+    "options": [
+      "-394 kJ",
+      "-862 kJ",
+      "-628 kJ",
+      "198 kJ",
+      "1022 kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use the first equation reversed, half of the second as written, and half of the third reversed. The sum is $234+592-1220=-394$ kJ."
+    ],
+    "section": "5.5"
+  },
+  {
+    "question_text": "What is the Molarity of chloride ions (Cl⁻) present in a solution of 55.0 mL of 0.150 M FeCl₃ and 285 mL of 0.235 M MgCl₂?",
+    "options": [
+      "0.467 M",
+      "1.37 M",
+      "264 M",
+      "0.221 M",
+      "2.54 M"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "FeCl₃ contributes three Cl⁻ per formula unit and MgCl₂ contributes two. Divide the combined chloride moles by 0.340 L."
+    ],
+    "section": "4.5"
+  },
+  {
+    "question_text": "Calculate the volume of a 1.420 M NaOH solution required to titrate 25.00 mL of a 4.500 M H₃PO₄ solution.",
+    "options": [
+      "237.7 mL",
+      "79.23 mL",
+      "18.80 mL",
+      "35.21 mL",
+      "57.64 mL"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Full neutralization needs three moles of NaOH per mole of H₃PO₄. Divide $3(0.02500)(4.500)$ mol by 1.420 M."
+    ],
+    "section": "4.6"
+  },
+  {
+    "question_text": "What is the percent by mass of carbon in adipic acid, C₆H₁₀O₄?",
+    "options": [
+      "49.3 %",
+      "62.5 %",
+      "36.9 %",
+      "22.2 %",
+      "45.0 %"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Six carbon atoms contribute 72.06 g per mole. Divide by the molar mass of adipic acid and multiply by 100%."
+    ],
+    "section": "3.2"
+  },
+  {
+    "question_text": "How many grams of carbon dioxide will be produced from the combustion of 4.00  \nmol CH₄ and 6.00 mol O₂?  \nCH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)",
+    "options": [
+      "132 g",
+      "308 g",
+      "154 g",
+      "661 g",
+      "264 g"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "O₂ limits the reaction. At two O₂ per carbon dioxide, 6.00 mol O₂ produces 3.00 mol CO₂, or 132 g."
+    ],
+    "section": "3.7"
+  },
+  {
+    "question_text": "Which of the following sets of substances can be used to demonstrate the Law of Multiple Proportions? \n\nI. NH₃ and N₂H₄ \n\nII. MnCl₃ and MnBr₃ \n\nIII. FeO and Fe₂O₃",
+    "options": [
+      "I and III only",
+      "II only",
+      "I, II, and III",
+      "I and II only",
+      "II and III only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Only I and III compare different compounds made of the same pair of elements."
+    ],
+    "section": "2.1"
+  },
+  {
+    "question_text": "Identify the acid which is correctly named.",
+    "options": [
+      "H₂S(aq) hydrosulfuric acid",
+      "HCN(aq) hydrogen cyanide",
+      "H₃PO₃(aq) phosphoric acid",
+      "H₂CrO₄(aq) perchromic acid",
+      "HBrO(aq) bromous acid"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Aqueous H₂S is named hydrosulfuric acid in the binary-acid naming system."
+    ],
+    "section": "2.7"
+  },
+  {
+    "question_text": "The molecular formula for iron(III) chromate is:",
+    "options": [
+      "Fe₂(CrO₄)₃",
+      "Fe₂(Cr₂O₇)₃",
+      "Fe(CrO₃)₃",
+      "Fe(Cr₂O₇)₃",
+      "Fe₂(CrO₃)₃"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Fe³⁺ and CrO₄²⁻ balance at a 2:3 ratio, giving Fe₂(CrO₄)₃."
+    ],
+    "section": "2.6"
+  },
+  {
+    "question_text": "A mixture of nitrogen and neon gases contains equal moles of each gas and has a total mass of 10.0 g. What is the density of this gas mixture at 500 K and 15.0 atm? Assume ideal gas behavior.",
+    "options": [
+      "8.8 g/L",
+      "4.4 g/L",
+      "3.8 g/L",
+      "5.4 g/L",
+      "6.6 g/L"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The mean molar mass of an equimolar N₂/Ne mixture is about 24.10 g/mol. Apply $d=PM/(RT)$."
+    ],
+    "section": "10.4"
+  },
+  {
+    "question_text": "If 3.15 kg of Na₂O₂ reacts with carbon dioxide gas according to the following reaction,  \ncalculate the volume of O₂ gas formed at 30.5°C and 1.16 atm.  \n2Na₂O₂(s) + 2CO₂(g) → 2Na₂CO₃(s) + O₂(g)",
+    "options": [
+      "434 L",
+      "868 L",
+      "87.2 L",
+      "43.6 L",
+      "257 L"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Divide the Na₂O₂ mass by its molar mass and halve for O₂ moles. Then use $V=nRT/P$ at 303.65 K and 1.16 atm."
+    ],
+    "section": "10.6"
+  },
+  {
+    "question_text": "What is the length of the box, using the proper number of significant figures and units?\n\n[![A box aligned with a ruler with centimeter numbers and millimeter graduations](assets/211_final/q40.png)](assets/211_final/q40.png)",
+    "options": [
+      "5.67 cm",
+      "5.6 cm",
+      "5.7 cm",
+      "5.670 cm",
+      "5.672 cm"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The box ends near 5.67 cm on the ruler. Report one estimated digit beyond the 0.1 cm marks."
+    ],
+    "section": "1.5"
+  }
+]

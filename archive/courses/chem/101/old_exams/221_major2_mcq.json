@@ -1,0 +1,282 @@
+[
+  {
+    "question_text": "A 0.1106 g of a gaseous compound composed of nitrogen and oxygen placed in a 275.0 mL flask at 30.0 °C and 100.0 mmHg pressure. Determine the molecular formula of the gaseous compound.",
+    "options": [
+      "N₂O₃",
+      "NO₂",
+      "N₂O₄",
+      "N₂O",
+      "N₂O₅"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use $M=mRT/(PV)$. The given mass, pressure, temperature, and volume give about 76.3 g/mol, matching N₂O₃."
+    ]
+  },
+  {
+    "question_text": "Aluminium reacts with oxygen gas to form aluminium oxide.  \n4Al(s) + 3O₂(g) → 2Al₂O₃(s)  \nWhat volume of oxygen gas at 25.0 °C and 245 mmHg is required to completely react with 5.70 g of  \naluminium?",
+    "options": [
+      "12.0 L",
+      "36.0 L",
+      "9.00 L",
+      "16.0 L",
+      "21.4 L"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert Al mass to moles and apply the 3:4 O₂-to-Al ratio. Use $V=nRT/P$ with 245 mmHg converted to atm."
+    ]
+  },
+  {
+    "question_text": "A certain volume of CO₂(g) effuses through a tiny hole in 25.0 seconds. How long would it take for the same volume of CH₄(g) to effuse under the same conditions?",
+    "options": [
+      "15.1 seconds",
+      "41.4 seconds",
+      "9.11 seconds",
+      "68.6 seconds",
+      "4.50 seconds"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Time is proportional to the square root of molar mass for a fixed volume. $25.0\\sqrt{16.04/44.01}=15.1$ s."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements are correct? \n\nI. Root-mean-square velocity of gas molecules is directly proportional to molar mass. \n\nII. Real gases do not behave ideally because the molecules occupy significant volume relative to the container volume. \n\nIII. Real gases will behave ideally if their molecules experience intermolecular forces of attraction at low temperatures. \n\nIV. Ideal gases behave like real gases at low temperature and high pressure.",
+    "options": [
+      "II only",
+      "I and III only",
+      "III and IV only",
+      "I and II only",
+      "II and III only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Only II is correct. Molecular speed varies as $1/\\sqrt M$. Attractive forces and high pressure at low temperature make real gases depart from the ideal model."
+    ]
+  },
+  {
+    "question_text": "When 150 g of liquid (CH₃)₂N₂H₂ (ethylenediamine) reacts with an excess of liquid N₂O₄  \n(dinitrogen tetroxide) in a 250 L flask at 27 °C, produces a mixture of CO₂, N₂ and H₂O gases  \nas shown in the reaction below. Calculate the partial pressure of the N₂ gas only.  \n(CH₃)₂N₂H₂(l) + 2N₂O₄(l) → 2CO₂(g) + 3N₂(g) + 4H₂O(g)",
+    "options": [
+      "0.74 atm",
+      "2.3 atm",
+      "0.50 atm",
+      "1.0 atm",
+      "0.25 atm"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use the formula and mole ratios printed in the problem. The 150 g corresponds to about 2.50 mol reactant, giving 7.49 mol N₂. Then \n\n$$P_{N_2}=n_{N_2}RT/V\\approx0.74$$\n\n atm."
+    ]
+  },
+  {
+    "question_text": "A system which does work on the surroundings with no heat change (q = 0) has",
+    "options": [
+      "W < 0, ΔU < 0",
+      "W > 0, ΔU > 0",
+      "W > 0, ΔU < 0",
+      "W < 0, ΔU > 0",
+      "W < 0, ΔU = 0"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Work done by the system is negative under the chemistry sign convention. With $q=0$, $\\Delta U=w$, so both are negative."
+    ]
+  },
+  {
+    "question_text": "When 3.00 g of CO(g) forms in the following thermochemical reaction,  \nSiO₂(s) + 3C(s) → SiC(s) + 2CO(g); ΔHo = -624.7 kJ/mol  \nCalculate the heat involved in this reaction.",
+    "options": [
+      "-33.5 kJ",
+      "-66.9 kJ",
+      "-42.9 kJ",
+      "-21.3 kJ",
+      "1.13 × 10¹ kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "3.00 g CO is 0.107 mol. Apply −624.7 kJ per 2 mol CO to obtain −33.5 kJ."
+    ]
+  },
+  {
+    "question_text": "5.00 g of methanol, CH₃OH, was burned in the presence of excess oxygen in a constant pressure calorimeter containing 4.00 kg of water. The temperature of the water increased from 24.000°C to 29.765°C. The heat capacity of the calorimeter was 2657 J/°C. The specific heat of the water is 4.184 J/g°.C. Calculate the heat involved in the reaction in kJ/mol.",
+    "options": [
+      "-716 kJ/mol",
+      "-121 kJ/mol",
+      "-69.5 kJ/mol",
+      "-789 kJ/mol",
+      "-314 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Water and the calorimeter gain about 111.8 kJ. Divide by the methanol burned, about 0.156 mol, and use a negative sign for the reaction."
+    ]
+  },
+  {
+    "question_text": "Using the Hess’s law:  \n\n\ni. Na(s) + H₂O(l) → NaOH(s) + 1/2 H₂(g) ΔHo = -146 kJ  \n\n\nii. Na₂SO₄(s) + H₂O(l) → 2NaOH(s) + SO₃(g) ΔHo = +418 kJ  \n\n\niii. 2Na₂O(s) + 2H₂(g) → 4Na(s) + 2H₂O(l) ΔHo = +259 kJ  \nCalculate ΔHo for the reaction: Na₂O(s) + SO₃(g) → Na₂SO₄(s)",
+    "options": [
+      "-581 kJ",
+      "-614 kJ",
+      "-435 kJ",
+      "+531 kJ",
+      "-255 kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Add twice the first equation, reverse the second, and add half of the third. Intermediates cancel, giving −580.5 kJ."
+    ]
+  },
+  {
+    "question_text": "Determine the enthalpy of the following reaction using the standard enthalpies (ΔH°f) of  \nthe formations.  \n2H₂O(ℓ) + 2SO₂(g) → 2H₂S(g) + 3O₂(g)  \n(ΔH°f for H₂O(ℓ) = −285.83 kJ/mol; SO₂(g) = −296.84 kJ/mol; H₂S(g) = −20.50 kJ/mol)",
+    "options": [
+      "+1124.34 kJ",
+      "+1206.34 kJ",
+      "-920.51 kJ",
+      "+1226.34 kJ",
+      "-1103.84 kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Subtract the sum for 2 H₂O and 2 SO₂ from the sum for 2 H₂S and 3 O₂. The standard formation enthalpy of elemental O₂ is zero."
+    ]
+  },
+  {
+    "question_text": "A laser produces radiation of wavelength 655 nm in pulses. If the laser produces 0.366 J of energy per pulse, how many photons are produced in each pulse?",
+    "options": [
+      "1.21 × 10¹⁸ photons",
+      "3.04 × 10¹⁷ photons",
+      "1.11 × 10¹⁷ photons",
+      "3.33 × 10¹⁶ photons",
+      "2.25 × 10¹⁶ photons"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Divide 0.366 J by the energy per photon, $hc/(655\\,\\mathrm{nm})$."
+    ]
+  },
+  {
+    "question_text": "In a hydrogen atom, an electron in the n = 6 level emits a photon with a wavelength of 410.2 nm. To what energy level does the electron move?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Apply the hydrogen Rydberg equation with $n_i=6$ and 410.2 nm. The matching final level is $n_f=2$."
+    ]
+  },
+  {
+    "question_text": "Calculate the kinetic energy of an electron ejected by a photon with a wavelength of 158 nm. The binding energy of the ejected electron is 4.0 eV. [1 eV = 1.602 × 10⁻¹⁹ J]",
+    "options": [
+      "6.2 × 10⁻¹⁹ J",
+      "1.6 × 10⁻¹⁸ J",
+      "1.5 × 10⁻⁷ J",
+      "6.4 × 10⁻¹⁷ J",
+      "8.5 × 10⁻¹⁷ J"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Subtract the binding energy, $4.0(1.602\\times10^{-19})$ J, from the photon energy $hc/\\lambda$."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements are true? \n\nI. An excited atom can return to its ground state by absorbing electromagnetic radiation. \n\nII. The energy of an atom is increased when electromagnetic radiation is emitted from it. \n\nIII. The energy of electromagnetic radiation increases as its frequency increases. \n\nIV. An electron in the n = 4 state in the hydrogen atom can go to the n = 2 state by emitting electromagnetic radiation at the appropriate frequency.",
+    "options": [
+      "III and IV only",
+      "I, II, III and IV",
+      "I, II and IV only",
+      "II and IV only",
+      "II, III and IV only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Higher frequency means higher photon energy. Emission lowers atomic energy and can take hydrogen from $n=4$ to $n=2$."
+    ]
+  },
+  {
+    "question_text": "Which of the following combinations of the quantum numbers represents the last electron of the Fe ion in FeBr₃? n l mₗ mₛ",
+    "options": [
+      "3 2 2 +1/2",
+      "4 0 0 +1/2",
+      "3 1 -1 +1/2",
+      "4 2 -2 +1/2",
+      "4 1 1 -1/2"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Fe in FeBr₃ is Fe³⁺, or 3d⁵. In the usual orbital-box convention, the fifth electron occupies $m_l=+2$ with spin +½."
+    ]
+  },
+  {
+    "question_text": "Which of the following atom/ion has the highest number of unpaired electrons in ground- state?",
+    "options": [
+      "Cr",
+      "Cr²⁺",
+      "Mn²⁺",
+      "Mn",
+      "V⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Neutral Cr has [Ar] 3d⁵ 4s¹, giving six unpaired electrons."
+    ]
+  },
+  {
+    "question_text": "Which of the following atoms/ions are arranged correctly in order of increasing size (smallest first)?",
+    "options": [
+      "Rb⁺ < Kr < Br‾",
+      "Se < S < Cl",
+      "P³⁻ < P < As",
+      "Ba < Ba⁺ < Ba²⁺",
+      "Al < Mg < Si"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "All three have 36 electrons. A higher proton count pulls the same electron population closer, so Rb⁺ is smallest and Br⁻ largest."
+    ]
+  },
+  {
+    "question_text": "The first electron affinity of phosphorus atom (P) is smaller than that of silicon atom (Si) because:",
+    "options": [
+      "it is harder to add an electron to the p orbitals in phosphorus than in silicon.",
+      "it is according to the electron affinity trend in the Periodic Table.",
+      "phosphorus has smaller ionization energy than silicon.",
+      "phosphorus is more metallic than silicon.",
+      "silicon releases less energy when receive the electron as compared to phosphorus."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "P has a half-filled 3p³ subshell. The added electron must pair in an occupied orbital, increasing repulsion."
+    ]
+  },
+  {
+    "question_text": "In which of the following atom or ion, outer electrons will experience the greatest effective nuclear charge (Zₑff)?",
+    "options": [
+      "Mg²⁺",
+      "Ne",
+      "F⁻",
+      "O²⁻",
+      "Na⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Among these species, Mg²⁺ has a neon-like electron shell and the greatest nuclear charge acting on that shell."
+    ]
+  },
+  {
+    "question_text": "The first six ionization energies (IE) of an unknown element (X) are given as follows:  \n\n\ni. X (g) → X⁺ (g) + e⁻ IE₁ = 577 kJ mol⁻¹  \n\n\nii. X⁺(g) → X²⁺ (g) + e⁻ IE₂ = 1820 kJ mol⁻¹  \n\n\niii. X²⁺(g) → X³⁺ (g) + e⁻ IE₃ = 2740 kJ mol⁻¹  \n\n\niv. X³⁺(g) → X⁴⁺ (g) + e⁻ IE₄ = 11600 kJ mol⁻¹  \n\n\nv. X⁴⁺(g) → X⁵⁺ (g) + e⁻ IE₅ = 14800 kJ mol⁻¹  \nvi. X⁵⁺(g) → X⁶⁺ (g) + e⁻ IE₆ = 18400 kJ mol⁻¹  \nThe element X is most likely to be:",
+    "options": [
+      "Al",
+      "Cl",
+      "P",
+      "Si",
+      "Mg"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The large jump after IE₃ indicates three valence electrons. The given values match Al."
+    ]
+  }
+]

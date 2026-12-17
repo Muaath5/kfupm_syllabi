@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "Which one of the following statements is correct?",
+    "options": [
+      "Water and oil make a heterogeneous mixture.",
+      "Density of a liquid is an extensive property.",
+      "C(graphite) and CO₂(g) are allotropes.",
+      "Procedure to test hypothesis is called theory.",
+      "How close a measurement is to the true value is called precision."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Water and oil separate into phases. The composition of the mixture is nonuniform."
+    ],
+    "section": "1.2"
+  },
+  {
+    "question_text": "What is the correct measurement of the solution level in the following figure?\n\n[![Graduated cylinder with a curved meniscus and scale marked at 10, 20, and 30 mL](assets/221_major1/q02.png)](assets/221_major1/q02.png)",
+    "options": [
+      "24.0 ml",
+      "24 ml",
+      "23.99 ml",
+      "24.00 ml",
+      "2.4 × 10¹ ml"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Read the bottom of the meniscus. One-milliliter graduations support reporting an estimated tenth of a milliliter."
+    ],
+    "section": "1.4"
+  },
+  {
+    "question_text": "Convert -12°F to Kelvin.",
+    "options": [
+      "249 K",
+      "262 K",
+      "-24 K",
+      "297 K",
+      "336 K"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert −12 °F to −24.4 °C, then add 273.15 to get approximately 249 K."
+    ],
+    "section": "1.3"
+  },
+  {
+    "question_text": "Calculate the following to the correct number of significant figures.\n\n$$\\left(\\frac{3.8\\times10^{-12}+4.0\\times10^{-13}}{4\\times10^{12}+6.3\\times10^{13}}\\right)(2.500\\times10^{13})$$",
+    "options": [
+      "1.6 × 10⁻¹²",
+      "1.57 × 10⁻¹²",
+      "1.567 × 10⁻¹²",
+      "1.5672 × 10⁻¹²",
+      "2 × 10⁻¹²"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The unrounded result is about $1.567\\times10^{-12}$. The rounded sums in the numerator and denominator limit the result to two significant figures."
+    ],
+    "section": "1.5"
+  },
+  {
+    "question_text": "The amount of mercury in a polluted lake is 0.40 µg/mL. If the lake has a volume of 6.0 × 10¹⁰ ft³, what is the total mass in kilograms of mercury in the lake? (1 inch = 2.54 cm; 1ft = 12 inch)",
+    "options": [
+      "6.8 × 10⁵ kg",
+      "1.7 × 10⁶ kg",
+      "4.3 × 10⁶ kg",
+      "7.6 × 10³ kg",
+      "2.2 × 10⁵ kg"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert cubic feet to milliliters using the cubed length factor. Multiply by 0.40 µg/mL and convert micrograms to kilograms."
+    ],
+    "section": "1.6"
+  },
+  {
+    "question_text": "Which of the following has been established by Rutherford experiment?",
+    "options": [
+      "atoms are not considered as a cloud of positive charge.",
+      "electrons have negative charges.",
+      "alpha rays have positive charges.",
+      "atoms are made of protons, neutrons, and electrons.",
+      "protons and neutrons have almost similar mass."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Large scattering angles showed that positive charge is concentrated in a small nucleus, inconsistent with the diffuse positive-charge model."
+    ],
+    "section": "2.2"
+  },
+  {
+    "question_text": "A 57.6 g sample of methane (CH₄) is found to contain 43.2 g of carbon. How much hydrogen (in grams) would a 37.8 g sample of methane contain?",
+    "options": [
+      "9.45 g",
+      "28.4 g",
+      "7.56 g",
+      "18.9 g",
+      "4.00 g"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Hydrogen makes up $(57.6-43.2)/57.6=0.25$ of the original methane's mass. Apply that fraction to 37.8 g."
+    ],
+    "section": "2.1"
+  },
+  {
+    "question_text": "A cation of element X forms an ionic compound with bromine, having the formula XBr₃. If the ion of element X has a mass number of 233 and 90 electrons, how many neutrons does the element X have?",
+    "options": [
+      "140",
+      "146",
+      "194",
+      "198",
+      "174"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "XBr₃ implies X³⁺. Adding three electrons back gives atomic number 93, so the neutron count is $233-93=140$."
+    ],
+    "section": "2.3"
+  },
+  {
+    "question_text": "An element has four naturally occurring isotopes with the following masses and abundances. Identify the element.\n\n| Isotopic mass (amu) | Abundance (%) |\n| ---: | ---: |\n| 53.940 | 5.80 |\n| 55.935 | 91.70 |\n| 56.935 | 2.20 |\n| 57.933 | 0.30 |",
+    "options": [
+      "Fe",
+      "Cr",
+      "Mn",
+      "Co",
+      "Ni"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The abundance-weighted mean is approximately 55.85 amu, the atomic mass of iron."
+    ],
+    "section": "2.5"
+  },
+  {
+    "question_text": "Which of the following is not the correct chemical formula for the compound named?",
+    "options": [
+      "Iron (II) bromate Fe(BrO₂)₂",
+      "Sodium bicarbonate NaHCO₃",
+      "Beryllium oxide BeO",
+      "Phosphorous trichloride PCl₃",
+      "Potassium dichromate K₂Cr₂O₇"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "BrO₂⁻ is bromite. Bromate is BrO₃⁻, so iron(II) bromate would be Fe(BrO₃)₂."
+    ],
+    "section": "2.6"
+  },
+  {
+    "question_text": "How many atoms of carbon are contained in 47.6 g of aluminium carbonate?",
+    "options": [
+      "3.68 × 10²³ C atoms",
+      "2.96 × 10²³ C atoms",
+      "2.87 × 10²³ C atoms",
+      "1.10 × 10²³ C atoms",
+      "1.23 × 10²³ C atoms"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Al₂(CO₃)₃ has three carbon atoms per formula unit. Multiply its amount in moles by three and Avogadro's constant."
+    ],
+    "section": "3.1"
+  },
+  {
+    "question_text": "A piece of gold (Au) foil measuring 0.025 cm x 1.5 cm x 1.5 cm is treated with fluorine gas. The treatment converts all the gold in the foil to 1.400 g of a gold fluoride compound. What is the formula of the gold fluoride compound? The density of gold is 19.3 g/cm³.",
+    "options": [
+      "AuF₃",
+      "Au₂F₅",
+      "AuF₂",
+      "AuF",
+      "AuF₅"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The foil contains about 1.09 g Au. The remaining mass in the product is fluorine, and the F-to-Au mole ratio is approximately 3:1."
+    ],
+    "section": "3.5"
+  },
+  {
+    "question_text": "Balance the following equation with the smallest whole number coefficients. Find the coefficient of  \nthe SiO₂ in the balanced equation?  \nCa3(PO4)2(s) + SiO2(s) + C(s) → CaSiO3(s) + CO(g) + P4(s)",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "1",
+      "10"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The smallest balanced coefficients are 2, 6, 10, 6, 10, and 1. Thus the SiO₂ coefficient is 6."
+    ],
+    "section": "3.3"
+  },
+  {
+    "question_text": "Ammonia is produced from N₂ and H₂ gas as following balanced equation:  \nN₂(g) + 3H₂(g) → 2NH₃(g)  \nWhen 1.00 × 10³ g N₂ reacts with 5.00 × 10² g H₂, what mass of excess material that would  \nremain unreacted at the end of the reaction?",
+    "options": [
+      "284 g H₂",
+      "216 g H₂",
+      "345 g N₂",
+      "388 g N₂",
+      "414 g N₂"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "1.00 kg of N₂ consumes about 216 g H₂ at a 1:3 mole ratio. Subtract that from the initial 500 g H₂."
+    ],
+    "section": "3.6"
+  },
+  {
+    "question_text": "Under certain conditions the reaction of ammonia with excess oxygen will produce a 29.5% yield of  \nNO(g). What mass of NH₃(g) must react with excess oxygen to yield 157 g NO(g)?  \n4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)",
+    "options": [
+      "302 g",
+      "89.1 g",
+      "263 g",
+      "938 g",
+      "26.3 g"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Divide 157 g by 0.295 to get the theoretical NO mass. NH₃ and NO have a 1:1 mole ratio in the balanced reaction."
+    ],
+    "section": "3.7"
+  },
+  {
+    "question_text": "Which of the following would you expect to be a non-electrolyte in aqueous solution?",
+    "options": [
+      "CH₃CH₂OH",
+      "NaNO₃",
+      "CH₃COOH",
+      "NH₄OH",
+      "H₂SO₄"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Ethanol dissolves as neutral molecules, so it does not provide dissolved ions."
+    ],
+    "section": "4.1"
+  },
+  {
+    "question_text": "According to the solubility rules, which one of the following pairs will not make a precipitate?",
+    "options": [
+      "NH₄⁺ and ClO₃⁻",
+      "Pb²⁺ and SO₄²⁻",
+      "Ag⁺ and Cl⁻",
+      "Ca²⁺ and PO₄³⁻",
+      "Hg₂²⁺ and I⁻"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Ammonium salts and chlorates are typically soluble. NH₄⁺ and ClO₃⁻ remain in solution."
+    ],
+    "section": "4.2"
+  },
+  {
+    "question_text": "A 32.00 g of sodium hydroxide were dissolved in 250.0 mL of water to prepare the titrant. A 25.00 mL of sulfuric acid were titrated with above titrant. It took 16.00 mL of sodium hydroxide solution to titrate to the end point. What is the molarity of the sulfuric acid?",
+    "options": [
+      "1.024 M",
+      "2.048 M",
+      "0.512 M",
+      "0.768 M",
+      "1.536 M"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The titrant is 3.200 M. The 16.00 mL used contains 0.05120 mol of OH⁻. Full neutralization uses two OH⁻ ions per H₂SO₄."
+    ],
+    "section": "4.3"
+  },
+  {
+    "question_text": "The following reaction represents which type of the reaction?  \n6KOH(aq) + 3Cl₂(g) → KClO₃(aq) + 5KCl(aq) + 3H₂O(l)",
+    "options": [
+      "disproportionation",
+      "acid-base",
+      "combination",
+      "precipitation",
+      "decomposition"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Chlorine starts at 0 in Cl₂. It is oxidized to +5 in chlorate and reduced to −1 in chloride."
+    ],
+    "section": "4.4"
+  },
+  {
+    "question_text": "A useful application of oxalic acid is the removal of Fe₂O₃ (rust) according to the reaction  \nFe₂O₃(s) + 6H₂C₂O₄(aq) → 2Fe(C₂O₄)₃³⁻(aq) + 3H₂O + 6H⁺(aq)  \nCalculate the number of grams of Fe₂O₃ that can be removed by 5.00 × 10² mL of a 0.100 M  \nsolution of oxalic acid.",
+    "options": [
+      "1.33 g",
+      "7.99 g",
+      "5.33 g",
+      "10.7 g",
+      "4.50 g"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The sample supplies 0.0500 mol oxalic acid. Divide by six to get the amount of Fe₂O₃ and multiply by its molar mass."
+    ],
+    "section": "4.6"
+  }
+]

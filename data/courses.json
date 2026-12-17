@@ -43,7 +43,14 @@
         "source_file": "syllabi/261.pdf"
       }
     ],
-    "has_recitation": true
+    "has_recitation": true,
+    "archive_notes": [
+      {
+        "id": "chem101-exam-review",
+        "title": "CHEM101 exam sources and answer corrections",
+        "file": "archive_notes/exam-review.md"
+      }
+    ]
   },
   {
     "credits": 3,

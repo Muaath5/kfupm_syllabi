@@ -1,0 +1,562 @@
+[
+  {
+    "question_text": "Which of the following molecules/ion do not obey the octet rule? \n\ni. IF₃ \n\nii. NH₄⁺ \n\niii. SBr₄",
+    "options": [
+      "i and iii only",
+      "ii and iii only",
+      "i and ii only",
+      "ii only",
+      "i only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "I in IF₃ and S in SBr₄ can exceed eight electrons in the introductory Lewis structures. N in NH₄⁺ has four single bonds and a complete octet."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is correct with regard to the species ¹⁶O²⁻, ¹⁹F⁻ and ²⁰Ne?",
+    "options": [
+      "All three species contain the same numbers of electrons.",
+      "The sum of the neutrons in all three species is 27.",
+      "The sum of the protons in all three species is 30.",
+      "Both ¹⁹F⁻ and ²⁰Ne contain 20 neutrons each.",
+      "All three species contain the same number of protons."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "O²⁻ has $8+2=10$ electrons, F⁻ has $9+1=10$, and neon has 10."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is correct about the Lewis structure of the nitrogen trichloride molecule?",
+    "options": [
+      "3 N-Cl bonds and 10 lone pairs of electrons.",
+      "3 N=Cl bonds and 6 lone pairs of electrons.",
+      "1 N-Cl bond, 2 N=Cl bonds and 7 lone pairs of electrons.",
+      "2 N-Cl bonds, 1 N=Cl bond and 8 lone pairs of electrons.",
+      "3 N-Cl bonds and 9 lone pairs of electrons."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "There are three N–Cl single bonds. N retains one lone pair and each of the three Cl atoms has three, for a total of ten."
+    ]
+  },
+  {
+    "question_text": "Using the following information, calculate ΔHf of I(g).  \nΔHf of Rb(g) +61.0 kJ/mol  \nFirst ionization energy of Rb(g) +383 kJ/mol  \nΔHf of I(g)??  \nΔHf° of formation of RbI(s) -354 kJ/mol  \nFirst electron affinity of I(g) +246.5 kJ/mol  \nLattice energy of RbI(s) +617 kJ/mol",
+    "options": [
+      "+65.5 kJ/mol",
+      "+361.5 kJ/mol",
+      "+90.5 kJ/mol",
+      "-131.5 kJ/mol",
+      "-262.5 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The Born–Haber sum is \n\n$$-354=61.0+383+\\Delta H_f(\\mathrm I(g))-246.5-617$$\n\n kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Ammonia reacts with oxygen to form nitrogen monoxide and steam as given below:  \n4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g) ΔHᵣₑₐcₜᵢₒₙ = -909 kJ/mol  \ndetermine the bond energy of NO molecule using the following data:  \nBond Bond Energy (kJ/mol)  \nO−H 464  \nN−H 389  \nO=O 498",
+    "options": [
+      "625 kJ/mol",
+      "930 kJ/mol",
+      "567 kJ/mol",
+      "1135 kJ/mol",
+      "378 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Break twelve N–H and five O=O bonds, and form twelve O–H and four N–O bonds. Solve the bond-enthalpy balance for the unknown N–O bond energy."
+    ]
+  },
+  {
+    "question_text": "Using the VSEPR model, find the Electron-domain geometry of BrCl₃ molecule.",
+    "options": [
+      "Trigonal bipyramidal",
+      "Trigonal pyramidal",
+      "Square pyramidal",
+      "T-shape",
+      "See-saw"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "BrCl₃ has three bonds and two lone pairs on Br. Five total domains give trigonal-bipyramidal electron geometry."
+    ]
+  },
+  {
+    "question_text": "Identify which of the following molecules/ion are polar? \n\ni. BrF₅ \n\nii. OCS \n\niii. IF₂⁻",
+    "options": [
+      "i and ii only",
+      "ii and iii only",
+      "i and iii only",
+      "i only",
+      "iii only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "BrF₅ is square pyramidal and OCS is linear with unlike ends. Both are polar. Linear IF₂⁻ is symmetric."
+    ]
+  },
+  {
+    "question_text": "Determine the number of sigma(σ) and pi(π) bonds in the following molecular structure.\n\n[![Molecular structure H–C≡C–CH=CH–CH₃ with carbon atoms numbered 1–5](assets/221_final/q08.png)](assets/221_final/q08.png)",
+    "options": [
+      "10 sigma and 3 pi bonds",
+      "9 sigma and 2 pi bonds",
+      "7 sigma and 3 pi bonds",
+      "11 sigma and 2 pi bonds",
+      "8 sigma and 3 pi bonds"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The molecule has six C–H and four C–C σ bonds. The triple bond adds two π bonds and the double bond adds one."
+    ]
+  },
+  {
+    "question_text": "Identify which one of the following species is a paramagnetic?",
+    "options": [
+      "Ne₂⁴⁺",
+      "F₂²⁻",
+      "F₂",
+      "Ne₂",
+      "Ne₂²⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Ne₂⁴⁺ has two unpaired electrons in its degenerate antibonding π orbitals after the other valence MOs fill."
+    ]
+  },
+  {
+    "question_text": "Calculate the bond order of CN⁺ ion?",
+    "options": [
+      "2",
+      "3",
+      "2.5",
+      "1.5",
+      "1"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "CN⁺ has eight valence electrons. In the expected ordering, the bonding count is six and antibonding count two, so the bond order is 2."
+    ]
+  },
+  {
+    "question_text": "Which of the following is correct about nitrogen molecule (N2)?",
+    "options": [
+      "The lone pairs of electrons are in sp hybrid orbitals",
+      "The Lewis structure does not obey the octet rule",
+      "The lone pairs of electrons are in sp² hybrid orbitals",
+      "The molecule has 2 sigma and 1 pi bonds",
+      "The molecule has 1 double bond"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "In the valence-bond model, each nitrogen uses one sp hybrid for the σ bond and another for its lone pair. The two unhybridized p orbitals make the π bonds."
+    ]
+  },
+  {
+    "question_text": "The most dominant intermolecular attractive force between NaCl and H₂O in aqueous solution is?",
+    "options": [
+      "ion-dipole",
+      "dipole-dipole",
+      "hydrogen bonding",
+      "ion-ion",
+      "London dispersion force"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "NaCl separates into ions. Water's permanent dipoles interact strongly with those charged species."
+    ]
+  },
+  {
+    "question_text": "The shape of a liquid's meniscus (concave/convex) is controlled by?",
+    "options": [
+      "the relative magnitudes of cohesive forces in the liquid and adhesive forces between the liquid and its container",
+      "the type of material the container is made of",
+      "the boiling and freezing points of the liquid",
+      "the amount and strength of hydrogen bonding in the liquid",
+      "the volume and mass of the liquid"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Attraction to the container competes with the liquid's internal cohesion. Their relative strength controls whether the liquid climbs the walls."
+    ]
+  },
+  {
+    "question_text": "Acetone has Pᵥₐₚ = 400 mm Hg at 17.9°C and a normal boiling point of 34.6°C. Calculate  \nthe heat of vaporization, ΔHᵥₐₚ, of acetone.",
+    "options": [
+      "28.6 kJ/mol",
+      "16.9 kJ/mol",
+      "21.8 kJ/mol",
+      "33.9 kJ/mol",
+      "39.2 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Insert 400 mmHg at 291.05 K and 760 mmHg at 307.75 K in the two-point Clausius–Clapeyron equation."
+    ]
+  },
+  {
+    "question_text": "Nickel (Ni) has face-centered cubic unit cell with edge length of 352.4 picometer (pm). Calculate the density of the nickel in g/cm³.",
+    "options": [
+      "8.908 g/cm³",
+      "6.303 g/cm³",
+      "7.420 g/cm³",
+      "5.268 g/cm³",
+      "9.819 g/cm³"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "An FCC cell contains four Ni atoms. Divide their mass by the cube of 352.4 pm expressed in centimeters."
+    ]
+  },
+  {
+    "question_text": "Calculate the enthalpy change (in kJ) associated with the conversion of 25.0 gram of ice at  \n-4.00°C to water vapor at 109.0°C. The specific heats are given as: ice 2.09 J/g.°C, water 4.184  \nJ/g.°C, and steam 1.84 J/g.°C. For water, ΔHfᵤₛ = 6.01 kJ/mol and ΔHᵥₐₚ = 40.67 kJ/mol.",
+    "options": [
+      "75.8 kJ",
+      "64.3 kJ",
+      "55.6 kJ",
+      "83.2 kJ",
+      "91.9 kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Add heat for warming ice to 0 °C, melting it, warming water to 100 °C, vaporizing it, and heating the steam to 109 °C."
+    ]
+  },
+  {
+    "question_text": "The critical temperature and pressure of CS₂ are 279°C and 78 atm, respectively. At temperatures above 279°C and pressures above 78 atm, CS₂ can only exist as a?",
+    "options": [
+      "a supercritical fluid",
+      "liquid only",
+      "solid and vapor",
+      "solid only",
+      "solid and liquid"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Above both critical coordinates, the liquid–vapor distinction vanishes. The substance is a supercritical fluid."
+    ]
+  },
+  {
+    "question_text": "Which of the following must be satisfied in order to make the overall solution formation process exothermic (∆Hₛₒₗₙ< 0)?",
+    "options": [
+      "Solute-solvent interactions release more energy than the energy required to overcome (solute-solute and solvent-solvent) intermolecular attractions.",
+      "Separation of solute-solute molecules require more energy than separation of solvent- solvent molecules.",
+      "Separation of solvent-solvent molecules require more energy than separation of solute- solute molecules.",
+      "Both solvent and solute molecules have same magnitude intermolecular forces.",
+      "Both solvent and solute molecules do not have a dipole moment."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Separating solvent and solute particles costs energy. The overall process is exothermic if new solute–solvent attractions release more than that cost."
+    ]
+  },
+  {
+    "question_text": "Determine the molality (m) of an aqueous solution that is 5.50% of NaCl by mass.",
+    "options": [
+      "0.996m",
+      "9.40m",
+      "0.0581m",
+      "9.92 × 10⁻⁴m",
+      "0.511m"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Take 100 g of solution. It contains 5.50 g NaCl and 94.50 g water. Divide salt moles by 0.09450 kg of solvent."
+    ]
+  },
+  {
+    "question_text": "Calculate the Henry’s law constant, when 3.4 × 10⁻² mols of O₂ gas dissolved in 0.50 L water at 25ºC and 26 atm O₂ pressure.",
+    "options": [
+      "2.6 × 10⁻³ mol/L.atm",
+      "1.3 × 10⁻³ mol/L.atm",
+      "1.3 × 10⁻⁵ mol/L.atm",
+      "8.8 × 10⁻³ mol/L.atm",
+      "8.8 × 10⁵ mol/L.atm"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Henry's law gives $k_H=C/P=(0.034/0.50)/26$ in mol/(L·atm)."
+    ]
+  },
+  {
+    "question_text": "A solution is prepared by dissolving 396 g of sucrose (C₁₂H₂₂O₁₁) in 624 g of water. What is the vapor pressure of this solution at 30.0°C? (The vapor pressure of water at 30.0°C is 31.8 mmHg.)",
+    "options": [
+      "30.8 mmHg",
+      "28.5 mmHg",
+      "96.8 mmHg",
+      "11.6 mmHg",
+      "25.5 mmHg"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Find the mole fraction of water from the given water and sucrose masses. Multiply it by 31.8 mmHg using Raoult's law."
+    ]
+  },
+  {
+    "question_text": "The osmotic pressure of 0.010M CaCl₂ solution at 25.0°C is 0.605 atm. Calculate the van’t Hoff factor of the solution.",
+    "options": [
+      "2.47",
+      "2.85",
+      "3.00",
+      "2.99",
+      "2.68"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use \n\n$$i=\\Pi/(MRT)=0.605/(0.010\\times0.08206\\times298.15)$$\n\n."
+    ]
+  },
+  {
+    "question_text": "A solution is prepared by adding 2.50 g of an unknown solute in 25.0 g of benzene (C₆H₆) which freezes at 4.30°C. Calculate the Molar mass of the unknown solute. (Kf C₆H₆ = 5.12 °C/m, normal freezing point of C₆H₆ = 5.50°C)",
+    "options": [
+      "427 g/mol",
+      "107 g/mol",
+      "147 g/mol",
+      "290 g/mol",
+      "358 g/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The freezing depression is 1.20 °C. It implies molality $1.20/5.12$, and multiplying by 0.0250 kg gives the moles of solute."
+    ]
+  },
+  {
+    "question_text": "The electron affinity of oxygen atom is equal to",
+    "options": [
+      "the ionization energy of O–",
+      "the ionization energy of O²–",
+      "the second ionization energy of O",
+      "twice the electron affinity of O⁺",
+      "half the electron affinity of O⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Adding an electron to O and removing it from O⁻ are reverse processes. The energy released by attachment equals the energy required for removal."
+    ]
+  },
+  {
+    "question_text": "[Kr]4d¹⁰ is the electron configuration of",
+    "options": [
+      "Ag⁺",
+      "Rh²⁺",
+      "Mo",
+      "Cd⁺",
+      "Ru³⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Ag loses its 5s electron to form [Kr] 4d¹⁰."
+    ]
+  },
+  {
+    "question_text": "Using de Broglie equation, calculate the wavelength (in m) of a proton moving at the speed of 1000. m/s. (h = 6.626 × 10⁻³⁴ J.s; mass of a proton = 1.673 × 10⁻²⁴ g)",
+    "options": [
+      "3.96 × 10⁻¹⁰ m",
+      "3.96 × 10⁻⁷ m",
+      "2.52 × 10⁶ m",
+      "2.52 × 10⁹ m",
+      "1.26 × 10¹⁰ m"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert $1.673\\times10^{-24}$ g to $1.673\\times10^{-27}$ kg and use $\\lambda=h/(mv)$."
+    ]
+  },
+  {
+    "question_text": "Arrange the following sets of quantum numbers in order of increasing energy level. \n\ni. 2,1,0,+1/2 \n\nii. 1,0,0,-1/2 \n\niii. 3,2,-2,+1/2 \n\niv. 3,1,-1,-1/2",
+    "options": [
+      "ii<i<iv<iii",
+      "iv<i< iii<ii",
+      "iii<ii<iv<i",
+      "i<ii <iii<iv",
+      "iv<ii<i< iii"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The sets represent 2p, 1s, 3d, and 3p respectively. The order for a multielectron atom is 1s, 2p, 3p, 3d."
+    ]
+  },
+  {
+    "question_text": "A 100.0 g of water at 58.5°C is mixed with another 100.0 g of water at 22.8°C, already present in the calorimeter, the final temperature of the water is 39.7°C. Calculate the heat capacity of the calorimeter in J/°C.",
+    "options": [
+      "47.0 J/°C",
+      "4.18 J/°C",
+      "86.2 J/°C",
+      "13.4 J/°C",
+      "2.68 J/°C"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Heat lost by hot water minus heat gained by cold water is about 795 J. Divide it by the calorimeter's 16.9 °C rise."
+    ]
+  },
+  {
+    "question_text": "Given the following reactions where M represents a metal,  \n(1) H₂(g) + ¹⁄₂O₂(g) → H₂O(g) ΔH = −241.8 kJ  \n(2) M(s) + 2Cl₂(g) → MCl₄(s) ΔH = +207.7 kJ  \n(3) ¹⁄₂H₂(g) + ¹⁄₂Cl₂(g) → HCl(g) ΔH = −92.3 kJ  \n(4) M(s) + O₂(g) → MO₂(s) ΔH = −810.1 kJ  \n(5) H₂O(g) → H₂O(ℓ) ΔH = −44.0 kJ  \nWhat is the enthalpy for this reaction:  \nMCl₄(s) + 2H₂O(ℓ) → MO₂(s) + 4HCl(g)",
+    "options": [
+      "−815.3 kJ",
+      "−771.4 kJ",
+      "−573.6 kJ",
+      "−723.1 kJ",
+      "−907.7 kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Combine −2 times (1), −1 times (2), 4 times (3), (4), and −2 times (5). Cancellation gives −815.3 kJ."
+    ]
+  },
+  {
+    "question_text": "Argon gas effuses from a container at a rate of 0.0260 L/s. How long will it take for 3.00 L of I₂ gas to effuse from the same container under identical conditions?",
+    "options": [
+      "291 s",
+      "352 s",
+      "152 s",
+      "423 s",
+      "528 s"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use Graham's law to obtain \n\n$$r_{I_2}=0.0260\\sqrt{39.95/253.8}$$\n\n L/s. Divide 3.00 L by this rate."
+    ]
+  },
+  {
+    "question_text": "If a 0.300 L flask at 27.0°C and 1.00 atm contains 0.975 g of a gas consisting of sulfur (S) and oxygen (O) only. What is the formula of the gas?",
+    "options": [
+      "SO₃",
+      "S2O₂",
+      "SO",
+      "SO₂",
+      "S₂O₃"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use $M=mRT/(PV)$ to obtain about 80.0 g/mol, matching SO₃."
+    ]
+  },
+  {
+    "question_text": "In an acid-base neutralization reaction, 1.68 g of a solid monoprotic phenol (HC₆H₅O) neutralize 11.61 mL of aqueous NaOH solution. Calculate the molarity (M) of the base solution.",
+    "options": [
+      "1.54 M",
+      "2.07 × 10⁻⁴ M",
+      "6.50 M",
+      "3.65 × 10⁻⁵ M",
+      "4.83 × 10⁻³ M"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "1.68 g phenol is approximately 0.0179 mol. The monoprotic acid consumes that many moles of NaOH in 11.61 mL."
+    ]
+  },
+  {
+    "question_text": "Identify the reducing agent in the following redox reaction.  \n14H⁺ + Cr₂O₇²⁻ + 6I⁻ → 3I₂ + 2Cr³⁺ + 7H₂O",
+    "options": [
+      "I⁻",
+      "I₂",
+      "Cr₂O₇²⁻",
+      "H⁺",
+      "2Cr³⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Iodide loses electrons as it changes from −1 to 0 in I₂. An oxidized reactant is the reducing agent."
+    ]
+  },
+  {
+    "question_text": "Balance the following unbalanced equation with smallest numbers and find the balancing  \ncoefficient of the oxygen gas.  \nC₆H₁₂(l) + O₂(g) → CO₂(g) + H₂O(g)",
+    "options": [
+      "9",
+      "12",
+      "14",
+      "19",
+      "6"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Balance C and H to get 6 CO₂ and 6 H₂O. They contain 18 oxygen atoms, requiring 9 O₂."
+    ]
+  },
+  {
+    "question_text": "How many oxygen atoms are present in 27.2 L of N₂O₅ gas at STP?",
+    "options": [
+      "3.65 × 10²⁴ O atoms",
+      "4.11 × 10²⁴ O atoms",
+      "1.65 × 10²⁴ O atoms",
+      "1.46 × 10²⁴ O atoms",
+      "7.31 × 10²³ O atoms"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Divide 27.2 L by the molar volume at STP. Multiply by five O atoms per molecule and Avogadro's constant."
+    ]
+  },
+  {
+    "question_text": "As given reaction below, 4.72 g of ClO₂ gas react with 0.947 g of H₂O and produced 4.22 g of  \nHClO₃. Calculate the percent yield of the reaction.  \n6ClO₂(g) + 3H₂O(l) → 5HClO₃(l) + HCl(aq)",
+    "options": [
+      "85.7 %",
+      "84.2 %",
+      "95.1 %",
+      "87.3 %",
+      "86.5 %"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "ClO₂ is limiting. Convert its amount to theoretical HClO₃ with the 5:6 ratio, then divide 4.22 g by the theoretical mass."
+    ]
+  },
+  {
+    "question_text": "Which pair consists of isotopes of the same element?",
+    "options": [
+      "${}^{21}_{10}\\mathrm{Ne}$ and ${}^{22}_{10}\\mathrm{Ne}$",
+      "O₂ and O₃",
+      "C(graphite) and C(diamond)",
+      "O²⁻ and F⁻",
+      "K⁺ and Ca⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Both nuclides have ten protons but different mass numbers, so they are isotopes of neon."
+    ]
+  },
+  {
+    "question_text": "What is the correct name of Cu₂Cr₂O₇?",
+    "options": [
+      "Copper(I) dichromate",
+      "Copper(II) dichromate",
+      "Copper dichromate",
+      "Copper(I) chromate",
+      "Copper(II) chromate"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Cr₂O₇²⁻ is dichromate. The two copper atoms each contribute +1."
+    ]
+  },
+  {
+    "question_text": "The correct formula of the lithium periodate is",
+    "options": [
+      "LiIO₄",
+      "LiIO₂",
+      "LiIO₃",
+      "LiIO",
+      "Li₂IO₅"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Lithium is Li⁺ and periodate is IO₄⁻, giving a 1:1 formula."
+    ]
+  },
+  {
+    "question_text": "Solve the following to the correct number of significant figures. 135.281 + [(3.52 + 6.038) ÷ (1.21 × 10² + 43.5)]",
+    "options": [
+      "135.339",
+      "135.3391",
+      "135.3",
+      "135.34",
+      "135"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Carry guard digits in the bracketed quotient and round the final sum to the thousandths place, as set by 135.281 and the quotient's precision."
+    ]
+  }
+]

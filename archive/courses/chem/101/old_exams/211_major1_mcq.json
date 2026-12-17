@@ -1,0 +1,282 @@
+[
+  {
+    "question_text": "Which of the following are chemical changes? \n\nI. souring (bad tasting) of milk \n\nII. a piece of apple turn brown when exposed to air \n\nIII. NaCl solid dissolved in water \n\nIV. burning a piece of coal \n\nV. breaking a piece of glass",
+    "options": [
+      "I, II, and IV",
+      "I, III, and IV",
+      "II, III, and V",
+      "IV and V only",
+      "II, IV, and V"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Souring, browning, and burning produce new substances. Dissolving salt and breaking glass are physical changes in this question."
+    ]
+  },
+  {
+    "question_text": "A mixture of sand, sugar, and water was filtered using filter paper. How can you classify the matter before and after filtration?\n\n| Choice | Before filtration | After filtration |\n| --- | --- | --- |\n| I | Heterogeneous mixture | Elements |\n| II | Heterogeneous mixture | A compound |\n| III | Homogeneous mixture | Pure substance |\n| IV | Homogeneous mixture | Heterogeneous mixture |\n| V | Heterogeneous mixture | Homogeneous mixture |",
+    "options": [
+      "V",
+      "II",
+      "IV",
+      "I",
+      "III"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The sand makes the original mixture heterogeneous. It stays on the filter while the dissolved sugar passes through with the water as a homogeneous solution."
+    ]
+  },
+  {
+    "question_text": "KSA exports 7.0 million barrels of oil per day. If the density of crude oil is 0.80 g/cm³, what would be the mass of exported oil per hour? (1 Barrel = 159 liters).",
+    "options": [
+      "3.7 × 10⁷ kg/hour",
+      "3.7 × 10¹⁰ kg/hour",
+      "8.9 × 10⁸ kg/hour",
+      "1.4 × 10⁹ kg/hour",
+      "8.9 × 10¹⁰ kg/hour"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Multiply 7.0 million barrels per day by 159 L per barrel and 0.80 kg/L, then divide by 24 h/day."
+    ]
+  },
+  {
+    "question_text": "Convert -40°F into the Kelvin scale?",
+    "options": [
+      "233K",
+      "313K",
+      "277K",
+      "269K",
+      "287K"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use \n\n$$T_K=(T_F-32)\\times 5/9+273.15$$\n\n. At −40 °F the Celsius reading is also −40, giving about 233 K."
+    ]
+  },
+  {
+    "question_text": "The result of (15.38 + 3.6 × 10⁻²) ÷ (8.640 – 8.635) in correct number of significant figures is:",
+    "options": [
+      "3 × 10³",
+      "3.1 × 10³",
+      "3.08 × 10³",
+      "3.083 × 10³",
+      "3.0832 × 10³"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The denominator is 0.005, which has one significant figure. The unrounded quotient is about 3,083, so report $3\\times 10^3$."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is/are false? \n\nI. Chadwick discovered protons. \n\nII. Diamond and graphite (both are made of carbon only) can be used as an example of substances to illustrate the Law of Multiple Proportions. \n\nIII. One deficiency or weakness in Dalton’s atomic theory is that it does not agree with the law of conservation of mass.",
+    "options": [
+      "I, II, and III (all) are false.",
+      "only I and II are false.",
+      "only II and III are false.",
+      "only I and III are false.",
+      "only II is false."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Chadwick discovered the neutron. Carbon allotropes contain a single element, and Dalton's theory is consistent with conservation of mass."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is/are correct? \n\nI. Rutherford's experiment showed that atoms are made of protons, neutrons, and electrons. \n\nII. Millikan's oil-drop experiment resulted in determining the charge on an electron. \n\nIII. The radioactive radiation known as β rays is deflected away from the negatively charged plate.",
+    "options": [
+      "II and III only",
+      "I and II only",
+      "II only",
+      "III only",
+      "I and III only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Millikan measured the electron's charge, and negatively charged beta particles are repelled by a negative plate. Rutherford's scattering experiment established a small positive nucleus."
+    ]
+  },
+  {
+    "question_text": "How many protons, neutrons, and electrons does the ion ${}^{78}_{34}\\mathrm{Se}^{2-}$ have?",
+    "options": [
+      "34 protons, 44 neutrons, and 36 electrons",
+      "34 protons, 42 neutrons, and 32 electrons",
+      "34 protons, 78 neutrons, and 36 electrons",
+      "78 protons, 34 neutrons, and 80 electrons",
+      "32 protons, 44 neutrons, and 34 electrons"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Selenium has atomic number 34, so the isotope has $78-34=44$ neutrons. The 2− charge gives it 36 electrons."
+    ]
+  },
+  {
+    "question_text": "Antimony (Sb; av. atomic mass = 121.759788 amu) consists of two isotopes; Sb-121 (mass = 120.903818 amu) with natural abundance of 57.21%. What is the identity of the second isotope, Sb-xxx?",
+    "options": [
+      "Sb-123",
+      "Sb-119",
+      "Sb-122",
+      "Sb-124",
+      "Sb-120"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Solve \n\n$$121.759788=0.5721(120.903818)+0.4279m$$\n\n to get about 122.90 amu, corresponding to Sb-123."
+    ]
+  },
+  {
+    "question_text": "Which one of the following names does not correctly correspond to the given formula?",
+    "options": [
+      "NH₄IO₃(s) ammonium iodite",
+      "Hg₂O(s) mercury(I) oxide",
+      "SrCrO₄(s) strontium chromate",
+      "K₃N(s) potassium nitride",
+      "Al₂(CO₃)₃(s) aluminium carbonate"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "IO₃⁻ is iodate, so NH₄IO₃ is ammonium iodate. Iodite is IO₂⁻."
+    ]
+  },
+  {
+    "question_text": "The chemical formula of cobalt(II) phosphite is:",
+    "options": [
+      "Co₃(PO₃)₂",
+      "Co₂(PO₄)₃",
+      "Co₂(PO₃)₃",
+      "Co₃(PO₄)₂",
+      "CoP"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Three Co²⁺ ions balance two PO₃³⁻ ions, giving Co₃(PO₃)₂."
+    ]
+  },
+  {
+    "question_text": "What is the smallest coefficient of C(s) when the following reaction is balanced?  \nCa3(PO4)2(s) + SiO2(s) + C(s) → CaSiO3(s) + CO(g) + P4(s)",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "12",
+      "8"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The balanced coefficients are 2, 6, 10, 6, 10, and 1 in the given order. Ten carbon atoms leave as ten CO molecules."
+    ]
+  },
+  {
+    "question_text": "What is the percent by mass of sulfur in chromium(III) sulfide?",
+    "options": [
+      "48.06%",
+      "24.53%",
+      "27.95%",
+      "29.13%",
+      "80.02%"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Cr³⁺ and S²⁻ give Cr₂S₃. Sulfur contributes $3(32.06)/(2(52.00)+3(32.06))\\times100\\%$."
+    ]
+  },
+  {
+    "question_text": "How many hydrogen atoms are present in 25.0 g of ammonium phosphate, (NH₄)₃PO₄?",
+    "options": [
+      "1.21 × 10²⁴",
+      "3.03 × 10²³",
+      "5.32 × 10²³",
+      "1.01 × 10²³",
+      "1.35 × 10²⁴"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Divide 25.0 g by the molar mass of (NH₄)₃PO₄, then multiply by 12 hydrogen atoms per formula unit and Avogadro's constant."
+    ]
+  },
+  {
+    "question_text": "Combustion analysis of a compound containing C, H, and N produced 2.312 g of CO₂, 1.104 g H₂O, and 0.8058 g NO₂. The empirical formula of this compound is",
+    "options": [
+      "C₃H₇N",
+      "C₄H₇N₂",
+      "C₉H₁₁N",
+      "C₃H₃N",
+      "C₅H₉N"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert the three product masses to about 0.0525 mol C, 0.1226 mol H, and 0.0175 mol N. Dividing by the smallest gives 3:7:1."
+    ]
+  },
+  {
+    "question_text": "Calcium oxide is industrially produced by the decomposition of calcium carbonate at  \nhigh temperature:  \nCaCO₃(s) → CaO(s) + CO₂(g)  \nIf the reaction yield of solid product is 82.5%, how many grams of CaCO₃ are needed to  \nproduce 35.2 grams CaO?",
+    "options": [
+      "76.2 g",
+      "62.8 g",
+      "42.7 g",
+      "19.7 g",
+      "81.5 g"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The theoretical CaO mass is $35.2/0.825$ g. Convert that mass to moles of CaO, then use the 1:1 ratio to find the CaCO₃ mass."
+    ]
+  },
+  {
+    "question_text": "Which is the oxidizing agent in the following reaction? 2F₂(g) + 6H₂O(l) → 4H₃O⁺(aq) + 4F⁻(g) + O₂(g)",
+    "options": [
+      "F₂(g)",
+      "H₂O(l)",
+      "H₃O⁺(aq)",
+      "F⁻(g)",
+      "O₂(g)"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "F goes from oxidation state 0 in F₂ to −1 in F⁻. The substance that is reduced is the oxidizing agent."
+    ]
+  },
+  {
+    "question_text": "Which of the following are non-electrolytes? \n\nI. HC₂H₃O₂(aq) \n\nII. CH₃NH₂(aq) \n\nIII. HCl(g) \n\nIV. C₂H₅OH(l)",
+    "options": [
+      "III and IV only",
+      "I and II only",
+      "II and IV only",
+      "II and III only",
+      "I and IV only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The two aqueous acid/base solutions form ions. Pure HCl is listed as a gas and ethanol stays molecular. HCl dissolved in water would be a strong electrolyte."
+    ]
+  },
+  {
+    "question_text": "What is the oxidation number of Br in KBrO₄?",
+    "options": [
+      "+7",
+      "-1",
+      "-3",
+      "+1",
+      "+5"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Assign +1 to K and −2 to each O. Bromine must be +7 to make KBrO₄ neutral."
+    ]
+  },
+  {
+    "question_text": "Determine the mass of the precipitate formed when 12.669 g Pb(NO₃)₂(aq) is added to 8.993 g NaI(aq).",
+    "options": [
+      "13.83 g",
+      "27.66 g",
+      "17.63 g",
+      "35.27 g",
+      "21.66 g"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Iodide limits the reaction. Divide its moles by two and multiply by the molar mass of PbI₂ to obtain about 13.83 g."
+    ]
+  }
+]

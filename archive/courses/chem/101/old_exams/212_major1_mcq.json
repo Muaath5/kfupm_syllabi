@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "In the Scientific methods, scientists have designed the experiments to test the:",
+    "options": [
+      "hypothesis",
+      "experiments",
+      "law",
+      "observations",
+      "model"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "An experiment tests a prediction derived from a hypothesis."
+    ],
+    "section": "1.1"
+  },
+  {
+    "question_text": "Convert 233 K absolute temperature into °F.",
+    "options": [
+      "-40°F",
+      "104°F",
+      "-72°F",
+      "-52°F",
+      "47°F"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Subtract 273.15 from the Kelvin value and then use $T_F=1.8T_C+32$. The given precision yields approximately −40 °F."
+    ],
+    "section": "1.3"
+  },
+  {
+    "question_text": "Three students (A, B, and C) measured the volume of the same ethanol sample three times using a graduated cylinder.\n\n| A | B | C |\n| --- | --- | --- |\n| 87.1 mL | 86.9 mL | 87.6 mL |\n| 88.5 mL | 87.1 mL | 87.8 mL |\n| 87.6 mL | 87.2 mL | 87.9 mL |\n\nThe true volume is 87.0 mL. Which statement correctly describes the results?",
+    "options": [
+      "Student C’s results are precise but not accurate.",
+      "Student B’s results are accurate but not precise.",
+      "Student A’s results are accurate and precise.",
+      "Student C’s results are accurate but not precise.",
+      "Student B’s results are precise but not accurate."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Student C's readings are tightly clustered, but every reading is above the accepted value of 87.0 mL."
+    ],
+    "section": "1.5"
+  },
+  {
+    "question_text": "Evaluate the expression and report the result to the correct number of significant figures.\n\n$$\\frac{8.42\\times10^2 + 2.600\\times10^3}{4.6+135}$$",
+    "options": [
+      "24.7",
+      "24.66",
+      "24.656",
+      "25",
+      "24.6562"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Evaluate the numerator and denominator first. Each is limited to the units place. The quotient rounds to 24.7, which has three significant figures."
+    ],
+    "section": "1.5"
+  },
+  {
+    "question_text": "The body mass index (BMI) is calculated by dividing an adult's weight in kilograms by the height in metres squared. BMI = weight (kg) / height (m²). Calculate the BMI of a person who is 5.00 feet and 9.00 inches tall and weighs 160.50 pound. (1 pound = 453.592 gram, 1 ft = 12 inch, 1 inch = 2.54 cm)",
+    "options": [
+      "23.7",
+      "41.6",
+      "52.4",
+      "22.5",
+      "40.5"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "160.50 lb is approximately 72.80 kg, and 5 ft 9 in is 1.7526 m. Dividing mass by height squared gives 23.7 kg/m²."
+    ],
+    "section": "1.6"
+  },
+  {
+    "question_text": "Which of the following sets of substances can be used to demonstrate the Law of Multiple Proportions? \n\nI. NH₃ and N₂H₄ \n\nII. MnCl₃ and MnBr₃ \n\nIII. FeO and Fe₂O₃ \n\nIV. O₂ and O₃",
+    "options": [
+      "I and III only",
+      "II and IV only",
+      "I, III, and IV only",
+      "I and II only",
+      "II, III and IV only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The law compares compounds made of the same two elements. NH₃/N₂H₄ and FeO/Fe₂O₃ meet that condition."
+    ],
+    "section": "2.1"
+  },
+  {
+    "question_text": "Which one of these scientists calculated the mass of an electron in the atom?",
+    "options": [
+      "Robert Millikan",
+      "Joseph Proust",
+      "Ernest Rutherford",
+      "Henry Moseley",
+      "J. J. Thomson"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Millikan's charge measurement, combined with Thomson's charge-to-mass ratio, allowed the electron's mass to be calculated."
+    ],
+    "section": "2.2"
+  },
+  {
+    "question_text": "Rhenium (Re) has two naturally occurring isotopes: Re-185 with a natural abundance of 37.40%, and Re-187 with a natural abundance of 62.60%. The sum of the masses of the two isotopes is 371.9087 amu. What is the atomic mass of Re-185 isotope?",
+    "options": [
+      "184.940 amu",
+      "186.957 amu",
+      "186.210 amu",
+      "185.954 amu",
+      "183.738 amu"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use the periodic-table average for Re (about 186.207 amu) and substitute $371.9087-m_{185}$ for the heavier isotope's mass in the weighted average."
+    ],
+    "section": "2.5"
+  },
+  {
+    "question_text": "Identify an acid, which is wrongly named.",
+    "options": [
+      "HBrO(aq) bromous acid",
+      "H₂SO₃(aq) sulphurous acid",
+      "H₃PO₃(aq) phosphorous acid",
+      "HNO₂(aq) nitrous acid",
+      "HCN(aq) hydrocyanic acid"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "HBrO is hypobromous acid. Bromous acid contains one more oxygen and has formula HBrO₂."
+    ],
+    "section": "2.7"
+  },
+  {
+    "question_text": "What is the correct name of NiCr₂O₇?",
+    "options": [
+      "nickel(II) dichromate",
+      "nickel(III) dichromate",
+      "nickel(II) chromate",
+      "nickel(III) chromate",
+      "nickel dichromate"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Dichromate is Cr₂O₇²⁻, so one Ni atom must be Ni²⁺."
+    ],
+    "section": "2.7"
+  },
+  {
+    "question_text": "Calculate the percentage by mass of hydrogen in PtCl₂(NH₃)₂.",
+    "options": [
+      "2.02%",
+      "1.01%",
+      "0.67%",
+      "0.34%",
+      "9.34%"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The compound contains six hydrogen atoms per formula unit. Their combined mass is about 6.05 g per 300.05 g of compound."
+    ],
+    "section": "3.2"
+  },
+  {
+    "question_text": "When the following equation is balanced, the sum of the balancing coefficients will be:  \nC₃H₅N₃O₉(l) → N₂(g) + CO₂(g) + H₂O(l) + O₂(g)",
+    "options": [
+      "33",
+      "39",
+      "26",
+      "16",
+      "22"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Balancing gives $4:6:12:10:1$ in the given order, for a total of 33."
+    ],
+    "section": "3.3"
+  },
+  {
+    "question_text": "Find the number of oxygen atoms in a 35.6 g sample of ascorbic acid (C₆H₈O₆).",
+    "options": [
+      "7.30 × 10²³ O atoms",
+      "1.22 × 10²³ O atoms",
+      "9.73 × 10²³ O atoms",
+      "6.11 × 10²³ O atoms",
+      "2.03 × 10²³ O atoms"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Divide 35.6 g by the molar mass of ascorbic acid. Multiply by six oxygen atoms per molecule and Avogadro's constant."
+    ],
+    "section": "3.4"
+  },
+  {
+    "question_text": "A compound is composed of only C, H, and O. The combustion of a 10.00 mg sample of the compound yields 28.16 mg of CO₂ and 11.53 mg of H₂O. What is the empirical formula of the compound?",
+    "options": [
+      "C₁₀H₂₀O",
+      "C₅H₁₀O",
+      "C₁₀H₂₀O₂",
+      "C₁₀H₁₀O₂",
+      "C₅H₁₀O₂"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use CO₂ to find carbon and H₂O to find hydrogen. Subtract their masses from 10.00 mg to obtain oxygen. The mole ratio is approximately 10:20:1."
+    ],
+    "section": "3.5"
+  },
+  {
+    "question_text": "Calcium carbide (CaC₂) reacts with water to produce acetylene (C₂H₂):  \nCaC₂(s) + 2H₂O(g) → Ca(OH)₂(s) + C₂H₂(g)  \nWhen 35.8 g of CaC₂ reacts with 28.6 g of H₂O, 6.20 g of C₂H₂ is produced. Identify the  \nreactant in excess and calculate the percent yield of the reaction.",
+    "options": [
+      "H₂O excess, 42.6%",
+      "CaC₂ excess, 57.4%",
+      "CaC₂ excess, 42.6%",
+      "H₂O excess, 57.4%",
+      "both equal amounts, 50.0%"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "35.8 g CaC₂ needs about 20.1 g of water, so water is in excess. Theoretical acetylene is about 14.5 g, making the yield 42.6%."
+    ],
+    "section": "3.6"
+  },
+  {
+    "question_text": "Which of the following are electrolytes in aqueous solution? \n\nI. HC₂H₃O₂ \n\nII. H₂O \n\nIII. CH₃OH \n\nIV. CH₃NH₂",
+    "options": [
+      "I and IV only",
+      "I, II and III only",
+      "I, III and IV only",
+      "II and III only",
+      "III and IV only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Acetic acid and methylamine partially ionize in water. Methanol remains molecular, and pure water is treated as negligibly conducting here."
+    ],
+    "section": "4.1"
+  },
+  {
+    "question_text": "Identify the complete ionic equation for the reaction (if any) that occurs when aqueous solutions of lithium sulfide and copper(II) nitrate are mixed.",
+    "options": [
+      "2Li⁺(aq) + S²⁻(aq) + Cu²⁺(aq) + 2NO₃⁻(aq) → CuS(s) + 2Li⁺(aq) + 2NO₃⁻(aq)",
+      "Li⁺(aq) + SO₄²⁻(aq) + Cu⁺(aq) + NO₃⁻ (aq) → CuS(s) + Li⁺ (aq) + NO₃⁻(aq)",
+      "Li⁺(aq) + S⁻(aq) + Cu⁺(aq) + NO₃⁻(aq) → CuS(s) + LiNO₃(aq)",
+      "2Li⁺(aq) + S²⁻(aq) + Cu²⁺(aq) + 2NO₃⁻(aq) → Cu²⁺(aq) + S²⁻(aq) + 2LiNO₃(s)",
+      "No reaction occurs."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Cu²⁺ and S²⁻ form solid CuS. Li⁺ and NO₃⁻ must appear unchanged on both sides of the complete ionic equation."
+    ],
+    "section": "4.2"
+  },
+  {
+    "question_text": "A 2.20 g sample of an unknown acid (empirical formula = C₃H₄O₃) is dissolved in 1.0 L of water. A titration required 25.0 mL of 0.500 M NaOH to react completely with all the acids present. Assuming the unknown has only one acidic proton per molecule (monoprotic), what is the molecular formula of the unknown acid?",
+    "options": [
+      "C₆H₈O₆",
+      "C₃H₄O₃",
+      "C₉H₁₂O₉",
+      "C₁₂H₁₆O₁₂",
+      "C₁₅H₂₀O₁₅"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The monoprotic acid reacts 1:1 with 0.01250 mol NaOH. Its molar mass is 176 g/mol, twice the empirical-formula mass."
+    ],
+    "section": "4.3"
+  },
+  {
+    "question_text": "Which element is being oxidized in the following (unbalanced) redox reaction in aqueous  \nsolution?  \nMnO₄⁻(aq) + H₂C₂O₄(aq) → Mn²⁺(aq) + CO₂(g) + H⁺(aq)",
+    "options": [
+      "C",
+      "O",
+      "Mn",
+      "H",
+      "None will be oxidized"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Carbon rises from +3 in oxalic acid to +4 in CO₂, so it is oxidized."
+    ],
+    "section": "4.4"
+  },
+  {
+    "question_text": "When 30.0 mL of 0.200 M sodium chloride solution is mixed with 55.0 mL of 0.350 M sodium phosphate solution, what will be the concentration of Na⁺ ions in the resulting solution?",
+    "options": [
+      "0.750 M",
+      "4.00 × 10⁻³ M",
+      "0.500 M",
+      "0.250 M",
+      "0.0700 M"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Add 0.00600 mol Na⁺ from NaCl to 0.05775 mol from Na₃PO₄. Divide by the combined volume of 0.0850 L."
+    ],
+    "section": "4.5"
+  }
+]

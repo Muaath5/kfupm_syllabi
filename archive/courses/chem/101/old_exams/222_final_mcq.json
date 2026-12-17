@@ -1,0 +1,563 @@
+[
+  {
+    "question_text": "Using the following data, calculate the Lattice Energy of KF(s):  \nΔHf° of K(g) +89.88 kJ/mol  \nFirst ionization energy of K(g) +418.8 kJ/mol  \nΔHf° of F(g) +80.0 kJ/mol  \nΔHf° of KF(s) -547 kJ/mol  \nFirst electron affinity of F(g) 328 kJ/mol",
+    "options": [
+      "+808 kJ/mol",
+      "+607 kJ/mol",
+      "+286 kJ/mol",
+      "+1355 kJ/mol",
+      "+261 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Apply a Born–Haber cycle: \n\n$$-547=89.88+418.8+80.0-328+\\Delta H_\\text{lattice, formation}$$\n\n. Its negative is about 808 kJ/mol for lattice separation."
+    ],
+    "section": "8.2"
+  },
+  {
+    "question_text": "Calculate the percent ionic character of LiF, the observed dipole moment was found to be 6.32D, and Li−F bond length is 0.156 nm. (1 D = 3.336 × 10⁻³⁰ C.m; 1 e⁻ = 1.6022 × 10⁻¹⁹ C)",
+    "options": [
+      "84.4%",
+      "75.0%",
+      "64.6%",
+      "91.3%",
+      "56.8%"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A full unit charge at 0.156 nm would give about 7.49 D. The observed 6.32 D divided by that value gives 84.4%."
+    ]
+  },
+  {
+    "question_text": "Which of these species do **not** obey the octet rule?\n\nI. BH₃\n\nII. SF₄\n\nIII. CF₃⁻\n\nIV. NO₂",
+    "options": [
+      "I, II and IV only",
+      "I, III and IV only",
+      "II, III and IV only",
+      "I and II only",
+      "II and IV only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "BH₃ has an incomplete octet, SF₄ has an expanded octet, and NO₂ has an odd electron count. Carbon in CF₃⁻ has three bonds and a lone pair."
+    ]
+  },
+  {
+    "question_text": "Which of the following species have resonance structures?\n\n[![Species I is formate, II is hydrogen peroxide, and III is a bicyclic nitrogen-containing molecule shown as a structural formula](assets/222_final/q04.png)](assets/222_final/q04.png)",
+    "options": [
+      "I and III only",
+      "III only",
+      "I and II only",
+      "II and III only",
+      "II only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The formate ion and the conjugated ring can redistribute π electrons among different valid Lewis contributors. Hydrogen peroxide has no comparable delocalization."
+    ]
+  },
+  {
+    "question_text": "The reaction below is used to produce methanol.\n\nCO(g) + 2H₂(g) → CH₃OH(l), ΔH = −128 kJ\n\nCalculate the C–H bond energy using the following data.\n\n| Bond | Bond energy (kJ/mol) |\n| --- | ---: |\n| H–H | 436 |\n| O–H | 463 |\n| C–O | 358 |\n| C=O | 736 |\n| C≡O | 1072 |",
+    "options": [
+      "417 kJ/mol",
+      "823 kJ/mol",
+      "671 kJ/mol",
+      "1045 kJ/mol",
+      "288 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The reactants break C≡O and two H–H bonds. The products form C–O, O–H, and three C–H bonds. The balance is \n\n$$-128=1072+2(436)-(358+463+3D_{C-H})$$\n\n."
+    ]
+  },
+  {
+    "question_text": "Find the Electron-domain geometry and molecular geometry respectively of BrF₅ molecule using the VSEPR model.",
+    "options": [
+      "octahedral and square pyramidal",
+      "trigonal bipyramidal and seesaw",
+      "octahedral and square planar",
+      "trigonal bipyramidal and square pyramidal",
+      "tetrahedral and T-shape"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Five bonds and one lone pair give six electron domains. That is octahedral electron geometry and square-pyramidal molecular geometry."
+    ]
+  },
+  {
+    "question_text": "Which of the following species are nonpolar?\n\n[![Three structures: I PH₄⁺, II an alkene with both F atoms on one side and both Cl atoms on the other, III CO₃²⁻](assets/222_final/q07.png)](assets/222_final/q07.png)",
+    "options": [
+      "I and III only",
+      "II and III only",
+      "I and II only",
+      "I only",
+      "II only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Identical P–H bonds cancel in tetrahedral PH₄⁺, and the C–O bond dipoles cancel in trigonal-planar CO₃²⁻. The cis alkene's C–F and C–Cl dipoles do not cancel."
+    ]
+  },
+  {
+    "question_text": "How many σ and π bonds and unbonded electron pair(s) are present in the central chlorine atom of the chlorate ion [ClO₃⁻] in its Lewis structure with least formal charge?",
+    "options": [
+      "3σ and 2π bonds and one unbonded electron pair.",
+      "3σ and 0π bonds and one unbonded electron pair.",
+      "4σ and 0π bonds and two unbonded electron pairs.",
+      "4σ and 2π bonds and one unbonded electron pair.",
+      "3σ and 3π bonds and one unbonded electron pair."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The least-formal-charge Lewis contributors have two Cl=O bonds, one Cl–O⁻ bond, and one lone pair on Cl. That gives three σ bonds and two π bonds."
+    ]
+  },
+  {
+    "question_text": "Find the hybridizations of the numbered atoms in the following molecular structure, which follows the octet rule.\n\n[![Lewis skeleton with four numbered locations: an amino nitrogen, imine nitrogen, imine carbon, and hydroxyl oxygen](assets/222_final/q09.png)](assets/222_final/q09.png)",
+    "options": [
+      "1 sp³, 2 sp², 3 sp² and 4 sp³",
+      "1 sp³, 2 sp³, 3 sp² and 4 sp²",
+      "1 sp², 2 sp², 3 sp² and 4 sp³",
+      "1 sp², 2 sp², 3 sp³ and 4 sp³",
+      "1 sp³, 2 sp, 3 sp and 4 sp²"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Sites 1 and 4 each have four local domains. The imine N and C at sites 2 and 3 have three domains each."
+    ]
+  },
+  {
+    "question_text": "Arrange C₂, C₂⁻, C₂⁺, C₂²⁻, and C₂²⁺ in order of increasing bond order (smallest first).",
+    "options": [
+      "C₂²⁺, C₂⁺, C₂, C₂⁻, C₂²⁻",
+      "C₂, C₂⁺, C₂⁻, C₂²⁺, C₂²⁻",
+      "C₂⁺, C₂, C₂⁻, C₂²⁻, C₂²⁺",
+      "C₂⁻, C₂, C₂⁺, C₂²⁺, C₂²⁻",
+      "C₂²⁻, C₂²⁺, C₂, C₂⁻, C₂⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Relative to neutral C₂, removing electrons from bonding orbitals lowers bond order, and adding to those orbitals raises it. The five bond orders are 1, 1.5, 2, 2.5, and 3 in the correct order."
+    ]
+  },
+  {
+    "question_text": "The following molecular orbital energies represent which ion/molecule? (σ₂ₛ)², (σ*₂ₛ)², (σ₂ₚₓ)², (π₂ₚy)², (π₂ₚz)², (π*₂ₚy)², (π*₂ₚz)², (σ*₂ₚₓ)¹",
+    "options": [
+      "F₂⁻",
+      "F₂",
+      "F₂²⁻",
+      "F₂²⁺",
+      "F₂⁺"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The listed molecular orbitals contain 15 valence electrons. Neutral F₂ has 14, so the listed species is F₂⁻."
+    ]
+  },
+  {
+    "question_text": "What are the possible intermolecular attractive forces present in a mixture of ethanol (CH₃CH₂OH) and water? \n\nI. ion-dipole \n\nII. dipole-dipole \n\nIII. hydrogen bonding \n\nIV. ion-ion \n\nV. dispersion forces",
+    "options": [
+      "II, III and V only",
+      "I, III, IV and V only",
+      "I and III only",
+      "II and IV only",
+      "I, III and V only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Both molecules exhibit dispersion and dipole forces. Their O–H groups also give hydrogen bonding."
+    ]
+  },
+  {
+    "question_text": "The characteristic properties of the viscosity of a liquid can be defined as: \n\nI. inversely related to the temperature \n\nII. directly related to the molar mass \n\nIII. directly related to the strength of the intermolecular forces \n\nIV. inversely related to the size of the liquid",
+    "options": [
+      "I and III only",
+      "I, II and IV only",
+      "II and III only",
+      "II, III and IV only",
+      "I, III and IV only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Heating normally lowers viscosity. Stronger attractions between particles increase viscosity. Molar mass alone is not a universal predictor across unlike liquids."
+    ]
+  },
+  {
+    "question_text": "The molar enthalpy of vaporization of hexane (C₆H₁₄) is 28.9 kJ/mol, and its normal boiling point is 68.73°C. Calculate the vapor pressure of hexane at 25°C.",
+    "options": [
+      "171 torr",
+      "225 torr",
+      "117 torr",
+      "337 torr",
+      "759 torr"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use the normal boiling point as the temperature at 760 torr and solve the two-point Clausius–Clapeyron equation for the pressure at 298.15 K."
+    ]
+  },
+  {
+    "question_text": "Metallic iron (Fe) crystallizes in a body center cubic lattice. The density of the iron is 7.87 g/cm³. Calculate the radius of an iron atom.",
+    "options": [
+      "124 pm",
+      "164 pm",
+      "62.7 pm",
+      "186 pm",
+      "94.3 pm"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use $\\rho=2M/(N_Aa^3)$ for BCC iron. Then $r=\\sqrt3a/4$ gives approximately 124 pm."
+    ]
+  },
+  {
+    "question_text": "Ice has a lower density than liquid water, the main reason(s) could be: \n\nI. liquid water has stronger intermolecular forces with tetrahedral molecular geometry. \n\nII. ice has empty space in the structure due to strong hydrogen bonding. \n\nIII. ice has greater number of intermolecular forces than liquid water.",
+    "options": [
+      "II only",
+      "III only",
+      "I only",
+      "I and II only",
+      "II and III only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Hydrogen bonding holds the molecules in an open crystal lattice. The extra space in the lattice lowers the density of ice."
+    ]
+  },
+  {
+    "question_text": "Calculate the amount of heat needed to convert 966 g of ice at -15°C to steam at 146°C? Given: specific heats of liquid water = 4.184 J/g.°C; ice = 2.03 J/g.°C; steam = 1.99 J/g.°C. The heat of fusion and the heat of vaporization of water are 6.01 and 40.79 kJ/mol, respectively.",
+    "options": [
+      "3.03 × 10³ kJ",
+      "2.95 × 10³ kJ",
+      "2.63 × 10³ kJ",
+      "3.22 × 10² kJ",
+      "4.04 × 10² kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Warm the ice to 0 °C, melt it, warm the liquid to 100 °C, vaporize it, and warm the steam to 146 °C. Adding those five heat terms gives about $3.03\\times10^3$ kJ."
+    ]
+  },
+  {
+    "question_text": "The phase diagram of water is given below, what would happen if we start from point C and lower the temperature at constant pressure?",
+    "options": [
+      "water vapor would solidify without becoming a liquid.",
+      "liquid water would become ice.",
+      "liquid water would vaporize.",
+      "water vapor would solidify after becoming a liquid.",
+      "solid ice would convert to vapor."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "At the pressure through point C, cooling crosses the vapor–solid line without entering the liquid region."
+    ]
+  },
+  {
+    "question_text": "When argon is placed in a container of neon, the argon spontaneously disperses throughout the neon because:",
+    "options": [
+      "the dispersion of argon atoms increases the entropy",
+      "argon and neon form covalent bonds",
+      "a decrease in energy occurs due to dipole-dipole interactions",
+      "of the large attractive forces between argon and neon atoms",
+      "of strong solvent-solute interactions"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Mixing gives each gas more accessible arrangements. The increase in entropy favors spreading throughout the container."
+    ]
+  },
+  {
+    "question_text": "As the concentration of a solute in a solution increases, the freezing point of the solution ________ and the vapor pressure of the solution ________.",
+    "options": [
+      "decreases, decreases",
+      "increases, decreases",
+      "decreases, increases",
+      "increases, increases",
+      "decreases, is unaffected"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A higher concentration of nonvolatile solute lowers the freezing point and the vapor pressure of the solvent."
+    ]
+  },
+  {
+    "question_text": "The solubility of CO₂ in water at 25 °C and 1 atm is 0.034 mol/L. What is its solubility (mol/L) when the partial pressure of CO₂ in the air is 0.00095 atm?",
+    "options": [
+      "3.2 × 10⁻⁵",
+      "5.7 × 10⁻⁶",
+      "3.9 × 10⁻⁵",
+      "6.8 × 10⁻⁴",
+      "4.8 × 10⁻⁵"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Henry's law makes solubility proportional to partial pressure. Multiply 0.034 mol/L by $0.00095/1$."
+    ]
+  },
+  {
+    "question_text": "Calculate the osmotic pressure of a NaCl solution which dissociates completely and has 0.1307 M concertation at 25 °C.",
+    "options": [
+      "6.4 atm",
+      "5.7 atm",
+      "3.5 atm",
+      "2.4 atm",
+      "7.1 atm"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Complete dissociation gives $i=2$. Use $\\Pi=iMRT$ at 298.15 K to get about 6.4 atm."
+    ]
+  },
+  {
+    "question_text": "Calculate the vapor pressure of a solution prepared by dissolving 0.600 mol of a non-volatile solute in 375 g of hexane (MM = 86.18 g/mol) at 49.6 °C. Poₕₑₓₐₙₑ = 400.0 torr at 49.6 °C.",
+    "options": [
+      "352 torr",
+      "400. torr",
+      "55.0 torr",
+      "255 torr",
+      "330. torr"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "375 g hexane is 4.35 mol. The solvent mole fraction is $4.35/(4.35+0.600)$. Multiply by 400.0 torr."
+    ]
+  },
+  {
+    "question_text": "What is the molarity of a solution that is 16.0% by mass phosphoric acid and that has a density of 1.155 g/mL?",
+    "options": [
+      "1.89 M",
+      "1.77 M",
+      "2.30 × 10⁻³ M",
+      "1.30 M",
+      "2.88 M"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "One liter weighs 1,155 g and contains 184.8 g H₃PO₄. Divide that mass by the molar mass of H₃PO₄."
+    ]
+  },
+  {
+    "question_text": "The electron affinity of oxygen (O) is equal to",
+    "options": [
+      "the ionization energy of O–.",
+      "the ionization energy of O²–.",
+      "the first and second ionization energies of O.",
+      "the electron affinity of O²⁺.",
+      "twice the electron affinity of O⁺."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The energy released in O capturing an electron equals the energy required for the reverse process, ionizing O⁻."
+    ]
+  },
+  {
+    "question_text": "A metal ion with a net +2 charge (M²⁺) has 9 electrons in the 3d subshell. Identify the metal.",
+    "options": [
+      "Cu",
+      "Zn",
+      "Ni",
+      "Ag",
+      "Cd"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Cu is [Ar] 3d¹⁰ 4s¹. Removing the 4s electron and one 3d electron gives Cu²⁺ with 3d⁹."
+    ]
+  },
+  {
+    "question_text": "How many photons at 586 nm must be absorbed to melt 5.0 × 10² g ice? [334 J required to melt 1 g of ice at 0 °C].",
+    "options": [
+      "4.9 × 10²³ photons",
+      "5.7 × 10³⁴ photons",
+      "2.0 × 10¹⁴ photons",
+      "3.5 × 10⁹ photons",
+      "1.2 × 10²⁷ photons"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The ice requires $(5.0\\times10^2)(334)$ J. Divide by the energy per photon, $hc/\\lambda$."
+    ]
+  },
+  {
+    "question_text": "Which of the following are the set of quantum numbers (n, l, ml and ms respectively) for the last electron of Al³⁺ in the ionic model of AlCl₃?",
+    "options": [
+      "2, 1, 1, -1/2",
+      "3, 1, -1, 1/2",
+      "2, 0, -1, -1/2",
+      "2, 0, 0, 1/2",
+      "3, 0, 0, 1/2"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "In the ionic model, Al in AlCl₃ is Al³⁺ with a 2p⁶ outer subshell. In the standard orbital-box order, the sixth 2p electron has $m_l=+1$ and spin −½."
+    ]
+  },
+  {
+    "question_text": "A quantity of 85.0 mL of 0.600 M HCl is mixed with 50.0 mL of 0.600 M KOH in a constant  \npressure calorimeter. The initial temperature of both HCl and KOH solutions is the same at  \n17.4°C. Calculate the final temperature of the combined solution.  \nFor the neutralization process:  \nH⁺(aq) + OH⁻(aq) → H₂O(l) ΔH = −56.2 kJ/mol.  \nAssume the mixture has a specific heat of 4.184 J/g·°C and that the densities of both the  \nreactant solutions are 1.00 g/mL.",
+    "options": [
+      "20.4 °C",
+      "22.5 °C",
+      "24.8 °C",
+      "23.3 °C",
+      "25.6 °C"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "KOH is limiting at 0.0300 mol. The released $0.0300(56.2)$ kJ heats 135 g solution by about 3.0 °C."
+    ]
+  },
+  {
+    "question_text": "Given the following reactions,\n\nB₂O₃(s) + 3H₂O(g) → 3O₂(g) + B₂H₆(g) ΔH = +2035 kJ/mol\n\nH₂O(ℓ) → H₂O(g) ΔH = +44 kJ/mol\n\nH₂(g) + ¹⁄₂O₂(g) → H₂O(ℓ) ΔH = −286 kJ/mol\n\n2B(s) + 3H₂(g) → B₂H₆(g) ΔH = +36 kJ/mol\n\nFind the ΔHf of:\n\n2B(s) + ³⁄₂O₂(g) → B₂O₃(s)",
+    "options": [
+      "−1273 kJ",
+      "−771.4 kJ",
+      "−573.6 kJ",
+      "−723.1 kJ",
+      "−907.7 kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Reverse the first equation, reverse three times the second and third, then add the fourth. The remaining reaction is formation of B₂O₃, with $-2035-132+858+36=-1273$ kJ/mol."
+    ]
+  },
+  {
+    "question_text": "A 25.7 g sample of graphite was heated with 68.4 g of O₂ in a 8.00 L flask at 182°C as per  \ngiven reaction. Calculate the pressure inside the flask.  \nC(graphite) + O₂(g) → CO₂(g)",
+    "options": [
+      "10.0 atm",
+      "15.8 atm",
+      "1.00 atm",
+      "1.30 × 10² atm",
+      "7.60 atm"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Each O₂ consumed gives one CO₂ gas molecule, so the total gas moles remain the initial O₂ moles. Apply $P=nRT/V$ at 455.15 K."
+    ]
+  },
+  {
+    "question_text": "If a 535 mL flask at 25.0°C and 735 mm of Hg contains 1.5 g of a gas which has a density of 2.80 g/L. What is the formula of the gas?",
+    "options": [
+      "Cl₂",
+      "SO₂",
+      "HCl",
+      "O₃",
+      "NH₃"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use $M=dRT/P$. The supplied density, temperature, and pressure give about 70.8 g/mol, matching Cl₂."
+    ]
+  },
+  {
+    "question_text": "A 15.00 mL solution of potassium nitrate (KNO₃) was diluted to125.0 mL, and 25.00 mL of this solution was diluted further to 1000.0 mL. The concentration of the final solution is 0.00383 M. Calculate the concentration of the original solution.",
+    "options": [
+      "1.28 M",
+      "0.153 M",
+      "2.34 M",
+      "3.89 M",
+      "0.835 M"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Reverse the two dilutions by multiplying 0.00383 M by $1000.0/25.00$ and then $125.0/15.00$."
+    ]
+  },
+  {
+    "question_text": "What volume of a 0.2089 M KI solution will react with 43.88 mL of a 0.3842 M solution of Cu(NO₃)₂ according to the following reaction? 2Cu(NO₃)₂ + 4KI ⟶ 2CuI + I₂ + 4KNO₃",
+    "options": [
+      "161 mL",
+      "39.7 mL",
+      "80.7 mL",
+      "322 mL",
+      "121 mL"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The balanced equation needs two KI per Cu(NO₃)₂. Multiply 0.04388 L by 0.3842 M and two, then divide by 0.2089 M."
+    ]
+  },
+  {
+    "question_text": "Balance the following unbalanced equation with smallest numbers and find the balancing  \ncoefficient of oxygen.  \nNH₃(g) + O₂(g) → NO₂(g) + H₂O(g)",
+    "options": [
+      "7",
+      "4",
+      "8",
+      "12",
+      "6"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Four NH₃ gives four NO₂ and six H₂O. Fourteen oxygen atoms are required, equivalent to seven O₂."
+    ]
+  },
+  {
+    "question_text": "How much O₂ could be produced from a reaction of 2.45 g of KO₂ and 4.44 g of CO₂?  \n4KO₂ + 2CO₂ → 2K₂CO₃ + 3O₂",
+    "options": [
+      "0.827 g",
+      "4.84 g",
+      "0.132 g",
+      "2.94 g",
+      "1.65 g"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "KO₂ is limiting. Convert 2.45 g to moles, multiply by 3/4, and convert the resulting oxygen moles to grams."
+    ]
+  },
+  {
+    "question_text": "What is the correct name of Hg₂CrO₄?",
+    "options": [
+      "Mercury(I) chromate",
+      "Mercury(II) chromate",
+      "Mercury chromate",
+      "Mercury(I) dichromate",
+      "Mercury(II) dichromate"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Chromate has a 2− charge. Its partner is the mercury(I) dimer ion Hg₂²⁺."
+    ]
+  },
+  {
+    "question_text": "The correct formula of the strontium nitride is",
+    "options": [
+      "Sr₃N₂",
+      "Sr(NO₂)₂",
+      "Sr₂N₃",
+      "SrN",
+      "SrN₃"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Sr²⁺ and N³⁻ balance at a 3:2 ratio, giving Sr₃N₂."
+    ]
+  },
+  {
+    "question_text": "Evaluate the expression to the correct precision.\n\n$$116.044+\\frac{12.501\\times3.52}{14.87-13.50}$$",
+    "options": [
+      "148.2",
+      "148",
+      "1.5 × 10²",
+      "148.16",
+      "148.163"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The fraction is approximately 32.12 and is limited to three significant figures. Add it to 116.044 and report the result to one decimal place."
+    ]
+  },
+  {
+    "question_text": "A drop of mercury weighs 5.0 μg. The density of liquid mercury is 13.6 g/mL. If the mercury drop is totally spherical, find the radius of the mercury drop. [Volume of a sphere = (4/3)πr³ where r is the radius of the sphere].",
+    "options": [
+      "4.4 × 10⁻⁵ m",
+      "8.9 × 10⁻⁵ m",
+      "2.7 × 10⁻⁵ m",
+      "9.1 × 10⁻¹⁰ m",
+      "1.8 × 10⁻⁹ m"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Compute the volume from mass divided by density. Then use $r=(3V/(4\\pi))^{1/3}$ and convert centimeters to meters."
+    ]
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "question_text": "Identify a gas which has a mass of 6.107g placed in a 7.88 L container at 934 torr and 56.0 °C.",
+    "options": [
+      "NH₃",
+      "Ar",
+      "N₂",
+      "CO",
+      "O₂"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use $n=PV/RT$ with 934 torr converted to atm and 56.0 °C converted to kelvins. The molar mass is approximately 17.0 g/mol."
+    ]
+  },
+  {
+    "question_text": "The pressure of 8.40 L of nitrogen gas in a flexible container is decreased to one-half its original pressure, and its absolute temperature is increased to double the original temperature. What is the new volume?",
+    "options": [
+      "33.6 L",
+      "16.8 L",
+      "8.4 L",
+      "12.6 L",
+      "24.8 L"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "For a fixed amount of gas, volume is proportional to absolute temperature divided by pressure. The two changes quadruple 8.40 L."
+    ]
+  },
+  {
+    "question_text": "It takes 354 seconds for 1.00 mL of Xe gas to effuse through a small hole. Under the same conditions, an unknown gas takes 163.5 seconds for 1.00 mL to effuse. Identify the most probable gas.",
+    "options": [
+      "N₂",
+      "O₂",
+      "NH₃",
+      "C₂H₆",
+      "HCl"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "For the same volume effused, time is proportional to the square root of molar mass. $131.29(163.5/354)^2\\approx28.0$ g/mol."
+    ]
+  },
+  {
+    "question_text": "A mixture of 14.0 grams of hydrogen gas, 84.0 grams of nitrogen gas, and 2.00 moles of oxygen gas were placed in a flask. What is the total pressure of the gases in the flask when the partial pressure of the oxygen is 78.00 mmHg?",
+    "options": [
+      "466 mmHg",
+      "682 mmHg",
+      "117 mmHg",
+      "542 mmHg",
+      "737 mmHg"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Convert H₂ and N₂ masses to moles. O₂ has a mole fraction of about 0.167, so total pressure is $78.00/x_{O_2}$."
+    ]
+  },
+  {
+    "question_text": "35.4 mL of hydrogen gas is collected over water at 24.0 °C and a total pressure of 745.0 mmHg. What is the volume of the dry gas at STP? [Vapor pressure of water at 24.0 °C is 22.39 mmHg].",
+    "options": [
+      "30.9 mL",
+      "31.9 mL",
+      "36.6 mL",
+      "34.2 mL",
+      "37.8 mL"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Dry hydrogen has a pressure of $745.0-22.39=722.61$ mmHg. Apply the combined gas law to reach STP."
+    ]
+  },
+  {
+    "question_text": "For which one of the following reactions will ΔH be approximately equal to ΔU?",
+    "options": [
+      "H₂(g) + Br₂(g) → 2HBr(g)",
+      "H₂O(l) → H₂O(g)",
+      "CaCO₃(s) → CaO(s) + CO₂(g)",
+      "2H(g) + O(g) → H₂O(l)",
+      "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "For ideal gases, \n\n$$\\Delta H-\\Delta U=\\Delta n_{gas}RT$$\n\n. The HBr reaction has two gas moles on each side, so the correction is zero."
+    ]
+  },
+  {
+    "question_text": "A 25.6 g piece of metal at 100.0 °C was placed directly into a calorimeter holding 100.0 mL of water at 25.0 °C. The calorimeter heat capacity is 65.3 J/°C. Given that the final temperature at thermal equilibrium is 38.2°C, determine the specific heat of the metal. [The density of the water is 1.00 g/ml, the specific heat of the water is 4.184 J/g°.C]",
+    "options": [
+      "4.04 J/g°.C",
+      "2.70 J/g°.C",
+      "2.28 J/g°.C",
+      "4.67 J/g°.C",
+      "3.12 J/g°.C"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Set heat lost by the metal equal to the heat gained by 100.0 g water and the calorimeter. Divide that heat by the metal's mass and temperature drop."
+    ]
+  },
+  {
+    "question_text": "Given the reaction:  \n2B₅H₉(l) + 12O₂(g) → 5B₂O₃(s) + 9H₂O(l)  \nCalculate the amount of heat released per gram of the B₅H₉ compound.  \nThe standard enthalpy of formation (H°f) are given:  \nB₅H₉(l) 73.2 kJ/mol.  \nB₂O₃(s) -1263.6 kJ/mol.  \nH₂O(l) -285.8 kJ/mol.",
+    "options": [
+      "-71.58 kJ/g B₅H₉",
+      "-102.6 kJ/g B₅H₉",
+      "-69.26 kJ/g B₅H₉",
+      "-97.36 kJ/g B₅H₉",
+      "-143.2 kJ/g B₅H₉"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use formation enthalpies to get about −9.04 × 10³ kJ per reaction as written. Divide by the mass of two moles of B₅H₉."
+    ]
+  },
+  {
+    "question_text": "Consider the combustion of hydrogen given below:  \nH₂(g) + ½ O₂(g) → H₂O(g) ΔH = -241.8 kJ/mol  \nWhat is the enthalpy change, in kJ, when the reaction is started with 62.5 g of H₂ and  \n152.5 g of O₂?",
+    "options": [
+      "-2305 kJ",
+      "-1152 kJ",
+      "-1192 kJ",
+      "-3645 kJ",
+      "-1564 kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "O₂ is limiting. The 152.5 g of O₂ produces twice as many moles of H₂O. Apply −241.8 kJ per mole formed."
+    ]
+  },
+  {
+    "question_text": "A gas expands from a volume of 22.3 L to 26.3 L against a pressure of 735 mmHg. Calculate the work, in joules. (1 L•atm = 101.3 J).",
+    "options": [
+      "-3.9 × 10² J",
+      "-5.8 kJ",
+      "-2.5 × 10³ J",
+      "-1.6 × 10² J",
+      "-1.5 × 10⁴ J"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Expansion gives negative work on the system. Multiply $-735/760$ atm by 4.0 L and then by 101.3 J/(L·atm)."
+    ]
+  },
+  {
+    "question_text": "Calculate the molar heat of formation of nitrous acid HNO₂(aq).  \n½H₂(g) + ½N₂(g) + O₂(g) → HNO₂(aq),  \nusing only the equations given below:  \nNH₄NO₂(aq) → N₂(g) + 2H₂O(l) ΔH° = -320.1 kJ  \nNH₃(aq) + HNO₂(aq) → NH₄NO₂(aq) ΔH° = -37.7 kJ  \n2NH₃(aq) → N₂(g) + 3H₂(g) ΔH° = +169.9 kJ  \n2H₂(g) + O₂(g) → 2H₂O(l) ΔH° = -571.6 kJ",
+    "options": [
+      "-128.9 kJ",
+      "-213.8 kJ",
+      "-449.0 kJ",
+      "-166.6 kJ",
+      "-91.2 kJ"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Reverse the first two equations, take half of the third, and add the fourth. All intermediates cancel and the sum is −128.85 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Two unknown metal plates that looks similar, one of them is gold with binding energy of 5.17 eV and the other is copper with binding energy of 4.70 eV. The photoelectric effect with photon energy of 7.93 × 10⁻¹⁹ J was used to identify the metal plates. What will be the expected result from the photoelectric experiment? [1 eV = 1.602 × 10⁻¹⁹ J].",
+    "options": [
+      "Electrons will be ejected from the copper plate",
+      "Electrons will be ejected from the gold plate",
+      "No electrons will be ejected from either copper or gold plates",
+      "Both plates will emit electrons equally",
+      "Gold plate requires lesser photon energy to emit electrons than copper plate"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The photon energy is approximately 4.95 eV. It exceeds copper's 4.70 eV binding energy and falls below gold's 5.17 eV threshold."
+    ]
+  },
+  {
+    "question_text": "What should be the wavelength of photon needed to excite an electron in the hydrogen atom from the ground state to the n=3?",
+    "options": [
+      "103 nm",
+      "52.5 nm",
+      "206 nm",
+      "309 nm",
+      "612 nm"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The energy difference from $n=1$ to $n=3$ is about 12.09 eV. Using $\\lambda=hc/E$ gives about 103 nm."
+    ]
+  },
+  {
+    "question_text": "How many kJ/mol of energy are contained in light with a wavelength of 550. nm?",
+    "options": [
+      "218 kJ/mol",
+      "3.61 × 10⁻¹⁹ kJ/mol",
+      "3.47 kJ/mol",
+      "1.52 × 10⁻²¹ kJ/mol",
+      "452 kJ/mol"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Multiply the energy per photon $hc/\\lambda$ by Avogadro's constant and convert to kJ."
+    ]
+  },
+  {
+    "question_text": "Which one of the following electron configuration represents Mo in ground state?",
+    "options": [
+      "[Kr]5s¹4d⁵",
+      "[Kr]5s²4d⁴",
+      "[Kr]5s¹4d⁴",
+      "[Kr]4d⁶",
+      "[Kr]5s²4d⁵"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Mo's ground state has a half-filled 4d subshell and one 5s electron, [Kr] 4d⁵ 5s¹."
+    ]
+  },
+  {
+    "question_text": "Which set of four quantum numbers (n, l, mₗ, mₛ) represents the last electron in V²⁺?",
+    "options": [
+      "3, 2, 0, +½",
+      "4, 0, 0, +½",
+      "4, 0, 0, -½",
+      "3, 0, 0, +½",
+      "3, 1, 1, +½"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "V loses its two 4s electrons to give 3d³. In the usual orbital-box ordering, the third 3d electron has $m_l=0$ and spin +½."
+    ]
+  },
+  {
+    "question_text": "2A group elements, in Periodic Table, have lower electron affinity than 1A group elements in the same period because:",
+    "options": [
+      "electron will be added to an orbital of higher energy",
+      "electron will be added to an orbital of lower energy",
+      "electron will be added to an orbital that already contains an electron",
+      "electron will be added to an orbital that already contains a pair of electrons",
+      "2A group elements have lower ionization energies than 1A group elements"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A group 2 element already has a filled ns subshell. Its added electron must enter the higher-energy np subshell."
+    ]
+  },
+  {
+    "question_text": "Identify the element in Period 2 which has the following successive ionization energies (IE): IE₁ 1314, IE₂ 3388, IE₃ 5301, IE₄ 7469, IE₅ 10990, IE₆ 13327, IE₇ 71330, and IE₈ 84078 kJ/mol.",
+    "options": [
+      "O",
+      "N",
+      "F",
+      "C",
+      "Ne"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The large jump from IE₆ to IE₇ signals six valence electrons. In period 2, that element is O."
+    ]
+  },
+  {
+    "question_text": "Arrange the following in order of increasing atomic radius: Cs, Ge, S, In, F",
+    "options": [
+      "F, S, Ge, In, Cs",
+      "Cs, In, Ge, S, F",
+      "F, In, S, Ge, Cs",
+      "F, Ge, S, In, Cs",
+      "Cs, S, In, Ge, F"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Atomic radius increases down a group and generally decreases from left to right across a period. These trends put Cs last and F first."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements related to effective nuclear charge in an atom is correct?",
+    "options": [
+      "The inner-most electrons experience greatest effective nuclear charge, and outer-most electrons experience the most shielding.",
+      "The inner-most electrons experience least effective nuclear charge, and outer-most electrons experience the most shielding.",
+      "The inner-most electrons experience greatest effective nuclear charge, and outer-most electrons experience the least shielding.",
+      "The inner-most electrons experience least effective nuclear charge, and outer-most electrons experience the least shielding.",
+      "The inner-most electrons experience no effective nuclear charge and outer-most electrons experience no shielding."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Inner electrons experience little shielding. Outer electrons are screened by the inner electron population."
+    ]
+  }
+]

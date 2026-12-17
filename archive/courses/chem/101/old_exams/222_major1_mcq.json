@@ -1,0 +1,282 @@
+[
+  {
+    "question_text": "The universe as we know is started with a big bang. Classify this statement as a:",
+    "options": [
+      "theory",
+      "law",
+      "observation",
+      "hypothesis",
+      "experiment"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The Big Bang is a scientific theory that accounts for multiple lines of observed evidence."
+    ]
+  },
+  {
+    "question_text": "Which of the following are considered as homogenous mixtures? \n\ni. soil \n\nii. gasoline \n\niii. concrete \n\niv. hand sanitizer",
+    "options": [
+      "ii and iv only",
+      "i, ii and iii only",
+      "i and iii only",
+      "ii, iii and iv only",
+      "i and ii only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Gasoline and hand sanitizer are treated as uniform mixtures. Soil and concrete have visibly different components."
+    ]
+  },
+  {
+    "question_text": "Calculate the following to the correct number of significant figures.\n\n$$\\frac{1.1\\times10^5-2.6\\times10^4}{1.0305\\times10^{-4}-16.9\\times10^{-6}}$$",
+    "options": [
+      "1. x 10⁹",
+      "9.8 × 10⁸",
+      "9.75 × 10⁸",
+      "9.750 × 10⁸",
+      "9.7504 × 10⁸"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The quotient is about $9.75\\times10^8$. The numerator subtraction rounds to the ten-thousands place, leaving one significant figure in the result."
+    ]
+  },
+  {
+    "question_text": "How many liters of the air is present in a room that measures 12.0 ft long x 11.0 ft wide and has a height of 3.85 yd from the ceiling? [1 ft = 12 inch; 3 ft = 1 yd; 1 inch = 2.54 cm]",
+    "options": [
+      "4.32 × 10⁴ L",
+      "139 L",
+      "40.2 L",
+      "4.02 × 10⁷ L",
+      "1.01 × 10⁶ L"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The height is 11.55 ft. Multiply the three dimensions and use $1\\ \\mathrm{ft}^3\\approx28.3168\\ \\mathrm L$."
+    ]
+  },
+  {
+    "question_text": "The results of several dart throws show the difference between precise and accurate. Which one of the following statements is correct about accuracy and precision?\n\n[![Three dartboards labeled (a), (b), and (c) with different dart patterns](assets/222_major1/q05.png)](assets/222_major1/q05.png)",
+    "options": [
+      "Figure (b) poor accuracy and good precision.",
+      "Figure (a) good accuracy and poor precision.",
+      "Figure (c) poor accuracy and good precision.",
+      "Figures (a) and (b) both good accuracy and good precision.",
+      "Figures (a) and (c) both good accuracy and poor precision."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Figure (b) shows the darts grouped together but away from the center. That is high precision and low accuracy."
+    ]
+  },
+  {
+    "question_text": "Determine the numbers of protons, electrons and neutrons in ⁴¹K⁺ ion.",
+    "options": [
+      "19 protons, 18 electrons, 22 neutrons",
+      "18 protons, 19 electrons, 22 neutrons",
+      "19 protons, 19 electrons, 22 neutrons",
+      "19 protons, 19 electrons, 21 neutrons",
+      "19 protons, 18 electrons, 21 neutrons"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Potassium has 19 protons. The isotope has $41-19=22$ neutrons, and the +1 ion has 18 electrons."
+    ]
+  },
+  {
+    "question_text": "The element Ge in the Periodic Table can best be categorized as:",
+    "options": [
+      "Metalloid",
+      "Nonmetal",
+      "Alkaline Earth Metal",
+      "Transition Metal",
+      "Alkali Metal"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Germanium is on the metalloid boundary of the periodic table and exhibits intermediate properties."
+    ]
+  },
+  {
+    "question_text": "The three major isotopes of Pb are Pb-206 (205.98 amu); Pb-207 (206.98 amu); and Pb-208 (207.98 amu). If the isotopes of Pb-207 and Pb-208 are present in equal abundances, calculate the percent abundance of Pb-206.",
+    "options": [
+      "18.7%",
+      "40.7%",
+      "60.6%",
+      "37.4%",
+      "81.3%"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The two heavier isotopes are equally abundant and average 207.48 amu. Let $x$ be the fraction of Pb-206. Use the weighted mean $207.2=205.98x+207.48(1-x)$ to obtain about 0.187."
+    ]
+  },
+  {
+    "question_text": "What is the correct name of Co(MnO₄)₂ compound?",
+    "options": [
+      "Cobalt(II) permanganate",
+      "Cobalt(IV) permanganate",
+      "Cobalt(II) manganate",
+      "Cobalt manganate",
+      "Cobalt(IV) manganate"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Each MnO₄⁻ is permanganate. Two of them require cobalt in the +2 oxidation state."
+    ]
+  },
+  {
+    "question_text": "What is the correct chemical formula of bromous acid?",
+    "options": [
+      "HBrO₂",
+      "HBrO",
+      "HBrO₃",
+      "HBrO₄",
+      "HBr₂O₃"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Bromous acid has the formula HBrO₂. The corresponding anion is bromite, BrO₂⁻."
+    ]
+  },
+  {
+    "question_text": "A 0.4647 g sample of an unknown compound contains carbon, hydrogen and oxygen only. When this compound was burned in presence of oxygen, produced 0.8635 g of CO₂ and 0.1767 g of H₂O. Determine the empirical formula of the unknown compound.",
+    "options": [
+      "C₃H₃O₂",
+      "C₂H₂O",
+      "CH₂O",
+      "C₃H₆O₂",
+      "C₅H₇O₂"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Use CO₂ to find C and H₂O to find H. Determine O by subtracting those masses from the sample mass. The resulting mole ratio is 3:3:2."
+    ]
+  },
+  {
+    "question_text": "The total sum of all coefficients when the following equation is balanced with the  \nsmallest whole number is:  \nC₃H₅N₃O₉ → CO₂ + N₂ + H₂O + O₂",
+    "options": [
+      "33",
+      "21",
+      "25",
+      "18",
+      "39"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "In the printed species order the coefficients are 4, 12, 6, 10, and 1. Their sum is 33."
+    ]
+  },
+  {
+    "question_text": "Calculate the numbers of H atoms present in 0.637 g of urea, NH₂CONH₂.",
+    "options": [
+      "2.55 × 10²² H atoms",
+      "1.02 × 10²³ H atoms",
+      "6.02 × 10²³ H atoms",
+      "2.04 × 10²³ H atoms",
+      "5.10 × 10²² H atoms"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Urea has four H atoms per molecule. Divide the sample mass by the molar mass, then multiply by four and Avogadro's constant."
+    ]
+  },
+  {
+    "question_text": "A compound made up of C, H and Cl and contains 55% Cl by mass. If 9.00 g of the compound contains 0.701 g of H, what is the empirical formula of the compound?",
+    "options": [
+      "C₂H₅Cl",
+      "C₂H₄Cl",
+      "C₃H₄Cl",
+      "C₃H₆Cl",
+      "C₃H₅Cl"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The 9.00 g sample contains 4.95 g Cl and 0.701 g H. The rest is C. Convert each mass to moles to get about 2:5:1."
+    ]
+  },
+  {
+    "question_text": "Aluminum chloride is made by treating aluminum with chlorine according to the  \nfollowing reaction:  \n2Al(s) + 3Cl₂(g) → 2AlCl₃(s)  \nCalculate the actual yield when 98.0 g of Al reacts with 345 g of Cl₂ giving 95.05%  \nyield?",
+    "options": [
+      "411 g",
+      "206 g",
+      "824 g",
+      "356 g",
+      "146 g"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Cl₂ limits the reaction. Its moles times 2/3 give the theoretical moles of AlCl₃. Apply the 95.05% yield to the theoretical mass."
+    ]
+  },
+  {
+    "question_text": "Which of the following compounds are weak electrolytes in aqueous solution? \n\nI. HC₂H₃O₂ (acetic acid) \n\nII. C₆H₆ (benzene) \n\nIII. (C₂H₅)₂NH (diethyl amine) \n\nIV. C₂H₅OH (ethanol)",
+    "options": [
+      "I and III only",
+      "I, III and IV only",
+      "III and IV only",
+      "I and IV only",
+      "I, II and III only"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Acetic acid is a weak acid and diethylamine is a weak base. Both partially form ions in water."
+    ]
+  },
+  {
+    "question_text": "Arrange the following species in order of increasing oxidation number of iodine atom. (lowest first): \n\nI. IF₂⁻ \n\nII. I₂ \n\nIII. HIO₄",
+    "options": [
+      "II, I, III",
+      "I, II, III",
+      "II, III, I",
+      "III, II, I",
+      "I, III, II"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Iodine has oxidation state 0 in I₂, +1 in IF₂⁻, and +7 in HIO₄."
+    ]
+  },
+  {
+    "question_text": "A volume of 46.2 mL of 0.568 M calcium nitrate Ca(NO₃)₂ solution is mixed with another 80.5 mL of 1.396 M calcium nitrate solution. Calculate the nitrate ions concentration in the final solution.",
+    "options": [
+      "2.19 M",
+      "1.09 M",
+      "0.568 M",
+      "1.396 M",
+      "0.139 M"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Add the two nitrate solutions' moles of Ca(NO₃)₂ and double for nitrate ions, then divide by the total of 0.1267 L."
+    ]
+  },
+  {
+    "question_text": "A student neutralizes 25.0 mL of a H₃PO₄ solution by adding 75.0 mL of a 1.25 M barium hydroxide [Ba(OH)₂] solution. Determine the concentration of the acid solution.",
+    "options": [
+      "2.50 M",
+      "1.25 M",
+      "3.75 M",
+      "1.88 M",
+      "0.625 M"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The base provides 0.1875 mol OH⁻. Complete neutralization requires three OH⁻ per H₃PO₄, giving 0.06250 mol acid in 0.0250 L."
+    ]
+  },
+  {
+    "question_text": "How many grams of NaCl is required to precipitate Ag ions from 250. mL of 0.0113 M AgNO₃ solution?",
+    "options": [
+      "0.165 g",
+      "4.83 × 10⁻⁵ g",
+      "2.83 × 10⁻³ g",
+      "58.5 g",
+      "1.66 × 10⁻⁵ g"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Ag⁺ precipitates as AgCl at a 1:1 ratio with Cl⁻. Multiply the moles of Ag⁺ by the molar mass of NaCl."
+    ]
+  }
+]
