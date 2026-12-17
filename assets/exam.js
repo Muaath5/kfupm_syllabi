@@ -140,7 +140,8 @@
     const links=[];
     if (syllabus) links.push(buttonLink(courseFile(syllabus.file),`Syllabus (${exam.term})`,false,syllabus.download_name));
     for (const book of books) {
-      if (book.url||book.file||book.source_file) links.push(buttonLink(book.url||courseFile(book.file||book.source_file),book.title));
+      if (book.file) links.push(buttonLink(courseFile(book.file),book.title,false,book.file.split('/').at(-1)));
+      else if (book.url||book.source_file) links.push(buttonLink(book.url||courseFile(book.source_file),book.title));
     }
     return links.length?`<div class="card-actions exam-references">${links.join('')}</div>`:'';
   }

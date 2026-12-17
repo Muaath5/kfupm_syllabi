@@ -1,0 +1,222 @@
+[
+  {
+    "question_text": "[![A transverse wave travels along a 2.0 m stretched string at a frequency of 15 Hz. The 2.0 m length contains exactly three complete wavelengths. What is the wave speed?](assets/261_major1/q01-prompt1.webp)](assets/261_major1/q01-prompt1.webp)",
+    "options": [
+      "![10. m/s](assets/261_major1/q01-choice1.webp)",
+      "![7.0 m/s](assets/261_major1/q01-choice2.webp)",
+      "![2.5 m/s](assets/261_major1/q01-choice3.webp)",
+      "![20. m/s](assets/261_major1/q01-choice4.webp)",
+      "![25 m/s](assets/261_major1/q01-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A string with a linear mass density of 8.00 g/m carries a transverse wave given as: y(x,t) = (0.0400) sin(0.0600x + 120. t) in SI units. What is the average power transmitted by the wave?](assets/261_major1/q02-prompt1.webp)](assets/261_major1/q02-prompt1.webp)",
+    "options": [
+      "![184 W](assets/261_major1/q02-choice1.webp)",
+      "![226 W](assets/261_major1/q02-choice2.webp)",
+      "![369 W](assets/261_major1/q02-choice3.webp)",
+      "![124 W](assets/261_major1/q02-choice4.webp)",
+      "![425 W](assets/261_major1/q02-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two identical sinusoidal waves travel along the same string in the same direction. They have the same amplitude and frequency and are exactly in phase. When the two waves overlap, the amplitude of the resultant wave is](assets/261_major1/q03-prompt1.webp)](assets/261_major1/q03-prompt1.webp)",
+    "options": [
+      "![Twice the amplitude of either wave](assets/261_major1/q03-choice1.webp)",
+      "![Zero](assets/261_major1/q03-choice2.webp)",
+      "![Equal to the amplitude of either wave](assets/261_major1/q03-choice3.webp)",
+      "![Half the amplitude of either wave](assets/261_major1/q03-choice4.webp)",
+      "![Four times the amplitude of either wave](assets/261_major1/q03-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A tuning fork with a frequency of 200 Hz produces standing waves in a string fixed at both ends. The wave speed in the string is 100 m/s. The standing-wave pattern has four loops and an amplitude of 2 mm. Calculate the length of the string.](assets/261_major1/q04-prompt1.webp)](assets/261_major1/q04-prompt1.webp)",
+    "options": [
+      "![lm](assets/261_major1/q04-choice1.webp)",
+      "![2m](assets/261_major1/q04-choice2.webp)",
+      "![3m](assets/261_major1/q04-choice3.webp)",
+      "![6m](assets/261_major1/q04-choice4.webp)",
+      "![Tm](assets/261_major1/q04-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Car A is traveling behind Car B at a speed of 80.0 km/h. Both cars are moving in the same direction. Car A emits a sound with a frequency of 500. Hz. The driver of Car B hears the sound at a frequency of 400. Hz. Assuming the speed of sound is 343 m/s, what is the speed of Car B?](assets/261_major1/q05-prompt1.webp)](assets/261_major1/q05-prompt1.webp)",
+    "options": [
+      "![311 km/h](assets/261_major1/q05-choice1.webp)",
+      "![288 km/h](assets/261_major1/q05-choice2.webp)",
+      "![256 km/h](assets/261_major1/q05-choice3.webp)",
+      "![224 km/h](assets/261_major1/q05-choice4.webp)",
+      "![192 km/h](assets/261_major1/q05-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An isotropic point source emits sound at constant power. By how many decibels does the sound level decrease when you move from point A to point B, where B is twice as far from the source as A? Assume that the medium is uniform.](assets/261_major1/q06-prompt1.webp)](assets/261_major1/q06-prompt1.webp)",
+    "options": [
+      "![6dB](assets/261_major1/q06-choice1.webp)",
+      "![3dB](assets/261_major1/q06-choice2.webp)",
+      "![9dB](assets/261_major1/q06-choice3.webp)",
+      "![4dB](assets/261_major1/q06-choice4.webp)",
+      "![1dB](assets/261_major1/q06-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two sound sources, S; and S2, emit sinusoidal waves in phase, as shown in FIGURE 1. Point](assets/261_major1/q07-prompt1.webp)](assets/261_major1/q07-prompt1.webp)\n\n[![P is located 4.00 m above a point that is 2.00 m from S; and 1.00 m from S3. If the speed of sound is 3.50 x 10 m/s, at what frequency does the second constructive interference occur at P? Fig# oP 1 1 1 ' 1 4.00 m 1 2.00 m ' 100m Set](assets/261_major1/q07-prompt2.webp)](assets/261_major1/q07-prompt2.webp)",
+    "options": [
+      "![2.01 x 103? Hz](assets/261_major1/q07-choice1.webp)",
+      "![1.00 x 103 Hz](assets/261_major1/q07-choice2.webp)",
+      "![1.50 x 103 Hz](assets/261_major1/q07-choice3.webp)",
+      "![2.50 x 10° Hz](assets/261_major1/q07-choice4.webp)",
+      "![3.01 x 10° Hz](assets/261_major1/q07-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![The third harmonic of a pipe closed at one end has the same frequency as the fourth harmonic of a pipe open at both ends. Determine the ratio of the length of the closed pipe to the length of the open pipe.](assets/261_major1/q08-prompt1.webp)](assets/261_major1/q08-prompt1.webp)",
+    "options": [
+      "![3:8](assets/261_major1/q08-choice1.webp)",
+      "![8:7](assets/261_major1/q08-choice2.webp)",
+      "![7:4](assets/261_major1/q08-choice3.webp)",
+      "![4:7](assets/261_major1/q08-choice4.webp)",
+      "![3:4](assets/261_major1/q08-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A square hole is cut in a large brass sheet. At 20.0°C, each side of the hole is 4.00 cm long. The sheet is heated uniformly to 140.° C. What is the increase in the area of the hole? The linear thermal expansion coefficient is Qprass = 19.0 x 107° K-?](assets/261_major1/q09-prompt1.webp)](assets/261_major1/q09-prompt1.webp)",
+    "options": [
+      "![0.0730 cm2](assets/261_major1/q09-choice1.webp)",
+      "![0.00912 cm](assets/261_major1/q09-choice2.webp)",
+      "![0.0365 cm](assets/261_major1/q09-choice3.webp)",
+      "![0.146 cm](assets/261_major1/q09-choice4.webp)",
+      "![0](assets/261_major1/q09-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![FIGURE 2 shows a steel rod of length 0.250 m connected end-to-end to a copper rod of length 0.600 m. The rod8 have the same cross-sectional area, and their side surfaces are thermally insulated. The free end of the steel rod is maintained at 120.0°C, while the free end of the copper rod is maintained at 20.0°C. What is the steady-state temperature of the junction? The thermal conductivities of the materials are: Ksteer = 50.0 W/(m- K),Kcopper = 400.W/(m : K). Fig# Heat flow T=? Junction 0250m 0.600m](assets/261_major1/q10-prompt1.webp)](assets/261_major1/q10-prompt1.webp)",
+    "options": [
+      "![43.1°C](assets/261_major1/q10-choice1.webp)",
+      "![70.0°C](assets/261_major1/q10-choice2.webp)",
+      "![96.9°C](assets/261_major1/q10-choice3.webp)",
+      "![120°C](assets/261_major1/q10-choice4.webp)",
+      "![20.0°C](assets/261_major1/q10-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![What mass of steam initially at 100.0° C must be mixed with 0.200 kg of ice initially at —10.0° C in a thermally insulated container so that the final state is entirely liquid water at 20.0° C? Neglect the heat capacity of the container. Take Cicg = 2.10 x 103 J/(kg- K).](assets/261_major1/q11-prompt1.webp)](assets/261_major1/q11-prompt1.webp)",
+    "options": [
+      "![33.9 ¢](assets/261_major1/q11-choice1.webp)",
+      "![25.8 ¢](assets/261_major1/q11-choice2.webp)",
+      "![38.9 g](assets/261_major1/q11-choice3.webp)",
+      "![8.10¢](assets/261_major1/q11-choice4.webp)",
+      "![32.3 g](assets/261_major1/q11-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A gas absorbs 850. J of heat. During a thermodynamic process, the surroundings do 300. J of work on the gas. What is the change in the internal energy of the gas?](assets/261_major1/q12-prompt1.webp)](assets/261_major1/q12-prompt1.webp)",
+    "options": [
+      "![+ 1.150 x 10° J](assets/261_major1/q12-choice1.webp)",
+      "![— 550. J](assets/261_major1/q12-choice2.webp)",
+      "![— 1.150x 10° J](assets/261_major1/q12-choice3.webp)",
+      "![+ 850. J](assets/261_major1/q12-choice4.webp)",
+      "![+550.)](assets/261_major1/q12-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 5.00 mol sample of an ideal gas is at 27.0 °C, and its rms speed is 558 m/s. Find the total mass of the gas.](assets/261_major1/q13-prompt1.webp)](assets/261_major1/q13-prompt1.webp)",
+    "options": [
+      "![1.20 x 10? g](assets/261_major1/q13-choice1.webp)",
+      "![1.60 x 10° g](assets/261_major1/q13-choice2.webp)",
+      "![1.40 x 10° g](assets/261_major1/q13-choice3.webp)",
+      "![1.10 x 10° g](assets/261_major1/q13-choice4.webp)",
+      "![1.90 x 10° g](assets/261_major1/q13-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A sealed container holds 0.250 mol of an ideal gas at a temperature of 350. K. The average translational kinetic energy of all the molecules in the container is:](assets/261_major1/q14-prompt1.webp)](assets/261_major1/q14-prompt1.webp)",
+    "options": [
+      "![1.09 x 10° J](assets/261_major1/q14-choice1.webp)",
+      "![1.82 x 10°J](assets/261_major1/q14-choice2.webp)",
+      "![4.36 10'J](assets/261_major1/q14-choice3.webp)",
+      "![3.64 10°)](assets/261_major1/q14-choice4.webp)",
+      "![7.25 x 107°)](assets/261_major1/q14-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An ideal diatomic gas undergoes an adiabatic process in which its pressure increases from 1.00 atm to 15.0 atm. What is the ratio of the final volume to the initial volume of the gas Yiny, ?](assets/261_major1/q15-prompt1.webp)](assets/261_major1/q15-prompt1.webp)",
+    "options": [
+      "![0.145](assets/261_major1/q15-choice1.webp)",
+      "![0.342](assets/261_major1/q15-choice2.webp)",
+      "![0.875](assets/261_major1/q15-choice3.webp)",
+      "![0.226](assets/261_major1/q15-choice4.webp)",
+      "![0.426](assets/261_major1/q15-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An ideal gas is heated at constant pressure. It is found that for every 7.00 J of energy supplied to the gas as heat, the gas does 2.00 J of work. The molar specific heat at constant volume of this gas is:](assets/261_major1/q16-prompt1.webp)](assets/261_major1/q16-prompt1.webp)",
+    "options": [
+      "![20.8 J/mol-K.](assets/261_major1/q16-choice1.webp)",
+      "![29.1 J/mol-K](assets/261_major1/q16-choice2.webp)",
+      "![12.5 J/mol:-K](assets/261_major1/q16-choice3.webp)",
+      "![24.9 J/mol:-K](assets/261_major1/q16-choice4.webp)",
+      "![8.31 J/mol:-K](assets/261_major1/q16-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Laboratory equipment cools a battery module using a cold plate packed with 0.500 kg of ice at 0 °C. The ice absorbs heat from the laboratory air, which is a large reservoir held at 25.0 °C, until all the ice has melted to water at 0 °C. What is the net entropy change of the ice-lab system for this melting process?](assets/261_major1/q17-prompt1.webp)](assets/261_major1/q17-prompt1.webp)",
+    "options": [
+      "![+51.1 J/K](assets/261_major1/q17-choice1.webp)",
+      "![0](assets/261_major1/q17-choice2.webp)",
+      "![— 559 J/K](assets/261_major1/q17-choice3.webp)",
+      "![+610. J/K](assets/261_major1/q17-choice4.webp)",
+      "![+ 1.17 x 10° J/K](assets/261_major1/q17-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![In a laboratory test, 2.00 mol of dry nitrogen is held at a constant temperature of 300. K in a cylinder fitted with a frictionless piston. The gas is expanded slowly and reversibly until its volume is three times the initial volume. What is the change in entropy of the gas? Treat nitrogen as an ideal gas.](assets/261_major1/q18-prompt1.webp)](assets/261_major1/q18-prompt1.webp)",
+    "options": [
+      "![+ 18.3 J/K](assets/261_major1/q18-choice1.webp)",
+      "![0](assets/261_major1/q18-choice2.webp)",
+      "![+115 I/K](assets/261_major1/q18-choice3.webp)",
+      "![— 18.3 J/K](assets/261_major1/q18-choice4.webp)",
+      "![+ 27.4 J/K](assets/261_major1/q18-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An ideal heat engine operates according to the Carnot cycle shown in Figure 3, where Ty = 600.K,T, = 300.K. Calculate the engine efficiency. Fig# T(K) ; im 300 D c 2.0 4.0  (J/K)](assets/261_major1/q19-prompt1.webp)](assets/261_major1/q19-prompt1.webp)",
+    "options": [
+      "![50.0%](assets/261_major1/q19-choice1.webp)",
+      "![25.0%](assets/261_major1/q19-choice2.webp)",
+      "![75.0%](assets/261_major1/q19-choice3.webp)",
+      "![35.0%](assets/261_major1/q19-choice4.webp)",
+      "![45.0%](assets/261_major1/q19-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A refrigerator converts 5.0 kg of water at 0 °C into ice at 0 °C in 1.0h. What is the coefficient of performance of the refrigerator if its power input is 2.0 x 10? W?](assets/261_major1/q20-prompt1.webp)](assets/261_major1/q20-prompt1.webp)",
+    "options": [
+      "![2.3](assets/261_major1/q20-choice1.webp)",
+      "![3.4](assets/261_major1/q20-choice2.webp)",
+      "![4.2](assets/261_major1/q20-choice3.webp)",
+      "![6.1](assets/261_major1/q20-choice4.webp)",
+      "![1.1](assets/261_major1/q20-choice5.webp)"
+    ],
+    "correct_index": 0
+  }
+]

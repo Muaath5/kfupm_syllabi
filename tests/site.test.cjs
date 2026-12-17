@@ -85,6 +85,7 @@ const practicePage='courses/ics108/exam/index.html';
   assert.ok(site.d.querySelector('#exam-232-midterm a[href$="232_midterm_solution.pdf"]'));
   assert.ok(site.d.querySelector('#exam-252-final a[href$="252_final_solution.pdf"]'));
   assert.ok(site.d.querySelector('#materials a[href="https://ibnaljawzi.com/QdmgQgv"]'));
+  assert.ok(site.d.querySelector('#materials a[download][href$="/books/mithaq.pdf"]'));
   site.close();
 
   site=await open('courses/ias121/index.html');
@@ -107,6 +108,8 @@ const practicePage='courses/ics108/exam/index.html';
   assert.equal(site.d.querySelectorAll('#exams a[download][href$="_source.pdf"]').length,27);
   assert.ok(site.d.querySelector('#exam-261-midterm a[href^="exam/?exam=261-midterm"]'));
   assert.ok(site.d.querySelector('#materials a[href="https://www.jarir.com/arabic-books-421938.html"]'));
+  assert.ok(site.d.querySelector('#materials a[download][href$="/books/maharat-lughawiyah-selected-pages.pdf"]'));
+  assert.match(site.d.querySelector('#materials').textContent,/صفحات مختارة/);
   assert.ok(site.d.querySelector('#archive-notes a[href$="midterm-collection-191-233.pdf"]'));
   assert.ok(site.d.querySelector('#archive-notes a[href$="final-collection-231-251.pdf"]'));
   assert.ok(site.d.querySelector('#exam-242-final a[href^="exam/?exam=242-final"]'));
@@ -175,14 +178,16 @@ const practicePage='courses/ics108/exam/index.html';
   assert.deepEqual([...site.d.querySelector('.assessment-filter select').options].map(option=>option.value),['all','midterm']);
   assert.equal(site.d.querySelector('#exams .filter-row:not([hidden])').id,'exam-222-midterm');
   site.close();
-  for (const [code,term,sheet] of [
-    ['phys101',252,'physics-101-unified-formula-sheet.pdf'],
-    ['phys102',253,'phys102-unified-formula-sheet-241.pdf'],
+  for (const [code,term,sheet,examCount] of [
+    ['phys101',252,'physics-101-unified-formula-sheet.pdf',3],
+    ['phys102',261,'phys102-unified-formula-sheet-241.pdf',6],
   ]) {
     site=await open('courses/'+code+'/index.html');
     const types=site.d.querySelector('.assessment-filter select');
     assert.deepEqual([...types.options].map(option=>option.textContent),['All exam types','Major 1','Major 2','Final']);
-    assert.equal(site.d.querySelectorAll('#exams a[href$="'+sheet+'"]').length,3);
+    assert.equal(site.d.querySelectorAll('#exams a[href$="'+sheet+'"]').length,examCount);
+    assert.ok([...site.d.querySelectorAll('#exams .exam-row .meta')].every(meta=>meta.textContent.includes('120 min')));
+    change(site.w,site.d.querySelector('#exams .term-filter select'),String(term));
     change(site.w,types,'major2');
     assert.deepEqual([...site.d.querySelectorAll('#exams .exam-row:not([hidden])')].map(row=>row.id),['exam-'+term+'-major2']);
     site.close();
@@ -203,6 +208,16 @@ const practicePage='courses/ics108/exam/index.html';
   assert.match(site.d.getElementById('score').textContent,/1 \/ 20/);
   assert.ok(!site.d.getElementById('formula-panel').hidden);
   site.close();
+
+  for (const assessment of ['major1','major2','final']) {
+    site=await open('courses/phys102/exam/index.html',{query:'?exam=261-'+assessment,random:()=>0});
+    assert.equal(site.d.querySelectorAll('.exam-question').length,20);
+    assert.match(site.d.getElementById('exam-clock').textContent,/^(01:59:5\d|02:00:00)$/);
+    assert.deepEqual([...site.d.querySelectorAll('#question-1 input')].map(input=>input.value),['1','2','3','4','0']);
+    assert.ok(site.d.querySelector('#question-1 .exam-prompt img'));
+    assert.ok(site.d.querySelector('.formula-mobile[href$="phys102-unified-formula-sheet-241.pdf"]'));
+    site.close();
+  }
 
   site=await open('saved/index.html',{storage:{'kfupm-archive-preferences':bookmarks}});
   assert.match(site.d.querySelector('#saved-resources a').href,/courses\/ics108\/#exam-241-midterm/);

@@ -1,0 +1,222 @@
+[
+  {
+    "question_text": "[![Three particles are fixed in the xy plane (Figure 1). Particle 1 (+4.00 wC) is at the origin, particle 2 (—6.00 uC) is at (0, 5.00 cm), and particle 3 (+1.00 ,1C) is at (12.0 cm, 0). In unit- vector notation, what is the net electrostatic force on particle 3 due to particles 1 and 2?](assets/261_major2/q01-prompt1.webp)](assets/261_major2/q01-prompt1.webp)\n\n[![Figt 2 (-6.00 uC) 5.00 cm 3 (+1.00 pC) 1 (+4.00 pC): 12.0 cm————+](assets/261_major2/q01-prompt2.webp)](assets/261_major2/q01-prompt2.webp)",
+    "options": [
+      "![(—0.449 N)i + (1.23 N)j](assets/261_major2/q01-choice1.webp)",
+      "![(2.50 N) 7+ (3.19 N)j](assets/261_major2/q01-choice2.webp)",
+      "![(1.27 N) 7+ (2.95 N)j](assets/261_major2/q01-choice3.webp)",
+      "![(5.44N)7i — (1.23 N)j](assets/261_major2/q01-choice4.webp)",
+      "![(-17.4N)i + (8.30 N)j](assets/261_major2/q01-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two point charges, q, = q2 = +2.0 uC, are fixed at two comers of an equilateral triangle with sides of 20 cm, as shown in Figure 2. What is the magnitude of the net electric field at the third vertex (A)?](assets/261_major2/q02-prompt1.webp)](assets/261_major2/q02-prompt1.webp)\n\n[![Fig# A § NA gx q,=+2.0 uC 20cm q2=42.0pC](assets/261_major2/q02-prompt2.webp)](assets/261_major2/q02-prompt2.webp)",
+    "options": [
+      "![7.8 x 10°N/C](assets/261_major2/q02-choice1.webp)",
+      "![9.2 x 10°N/C](assets/261_major2/q02-choice2.webp)",
+      "![4.5 x 105N/C](assets/261_major2/q02-choice3.webp)",
+      "![3.9 x 10°N/C](assets/261_major2/q02-choice4.webp)",
+      "![0](assets/261_major2/q02-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An electron enters a region between two charged horizontal parallel plates of length L = 4.0 cm, moving horizontally at a speed of vy = 2.0 x 107 m/s along the midline, as shown in Figure 3. The plate separation is 1.0 cm. The uniform electric field between the plates has a magnitude of E= 5.0 x 10° N/C, and is directed vertically downward. What are the magnitude and direction of the electron’s vertical deflection as it leaves the plates? (Neglect gravity.)](assets/261_major2/q03-prompt1.webp)](assets/261_major2/q03-prompt1.webp)\n\n[![Figt top plate EE aS) =| | | | | electron E Li a bottom plate —_— es” L=4.0cm](assets/261_major2/q03-prompt2.webp)](assets/261_major2/q03-prompt2.webp)",
+    "options": [
+      "![1.8 mm, upward](assets/261_major2/q03-choice1.webp)",
+      "![1.8 mm, downward](assets/261_major2/q03-choice2.webp)",
+      "![3.5 mm, upward](assets/261_major2/q03-choice3.webp)",
+      "![3.5 mm, downward](assets/261_major2/q03-choice4.webp)",
+      "![0.90 mm, upward](assets/261_major2/q03-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An electric dipole is placed in a uniform electric field of magnitude E = 2.0 x 103 N/C. The maximum torque that this field can exert on the dipole is 8.0 x 10-2°N- m. What is the potential energy of the dipole when its dipole moment makes an angle of 60° with the field?](assets/261_major2/q04-prompt1.webp)](assets/261_major2/q04-prompt1.webp)",
+    "options": [
+      "![—4.0 x 107-26)](assets/261_major2/q04-choice1.webp)",
+      "![+4.0 x 107-76)](assets/261_major2/q04-choice2.webp)",
+      "![-6.9 x 10°76)](assets/261_major2/q04-choice3.webp)",
+      "![—8.0 x 10726)](assets/261_major2/q04-choice4.webp)",
+      "![0](assets/261_major2/q04-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A flat surface of area 0.300 m? lies in the yz-plane. Its area vector points in the positive x- direction. A uniform electric field is given by F = (4.001 — 3.00j + 12.0k) x 103 N/C.](assets/261_major2/q05-prompt1.webp)](assets/261_major2/q05-prompt1.webp)\n\n[![What is the electric flux through the surface?](assets/261_major2/q05-prompt2.webp)](assets/261_major2/q05-prompt2.webp)",
+    "options": [
+      "![+1.20 x 103 N-m2/C](assets/261_major2/q05-choice1.webp)",
+      "![+3.60 x 107 N- m?/C](assets/261_major2/q05-choice2.webp)",
+      "![+3.90 x 10° N- m?/C](assets/261_major2/q05-choice3.webp)",
+      "![—1,.20 x 107 N- m?/C](assets/261_major2/q05-choice4.webp)",
+      "![0](assets/261_major2/q05-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two infinite nonconducting sheets are parallel to the yz-plane. Sheet 1 is at x = 0 and carries a uniform surface charge density of 0, = +6,00uC/m?.](assets/261_major2/q06-prompt1.webp)](assets/261_major2/q06-prompt1.webp)\n\n[![Sheet 2 is at x = d and carries a uniform surface charge density of 2 = —2.00uC/m?. What is the net electric field in the region between the sheets, 0 <x <d?](assets/261_major2/q06-prompt2.webp)](assets/261_major2/q06-prompt2.webp)",
+    "options": [
+      "![Answer choice 1](assets/261_major2/q06-choice1.webp)",
+      "![ae N/C in the negative](assets/261_major2/q06-choice2.webp)",
+      "![a N/C in the negative](assets/261_major2/q06-choice3.webp)",
+      "![Answer choice 4](assets/261_major2/q06-choice4.webp)",
+      "![ae N/C in the positive](assets/261_major2/q06-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A solid nonconducting sphere of radius 12.0 cm contains a total charge of +8.00 nC, distributed uniformly throughout its volume. What is the magnitude of the electric field at a distance of 6.00 cm from its center?](assets/261_major2/q07-prompt1.webp)](assets/261_major2/q07-prompt1.webp)",
+    "options": [
+      "![2.50 x 103 N/C](assets/261_major2/q07-choice1.webp)",
+      "![1.25 x 103 N/C](assets/261_major2/q07-choice2.webp)",
+      "![5.00 x 103 N/C](assets/261_major2/q07-choice3.webp)",
+      "![1.00 x 10 N/C](assets/261_major2/q07-choice4.webp)",
+      "![0](assets/261_major2/q07-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A particle with a charge of 1.8 x 10718 C and a mass of 8.0 x 107° g is fired directly toward a very long, straight conducting wire with a linear charge density of +8.0 .C/m, as shown in Figure 4. Find the magnitude of the particle’s acceleration when it reaches point P, located 7.0 cm from the wire. Ignore the effect of gravity.](assets/261_major2/q08-prompt1.webp)](assets/261_major2/q08-prompt1.webp)\n\n[![Fig# =48.0 pC/m| p ov —@ 70cm g=+18x10\"C m=8.0x10%g - tL. ](assets/261_major2/q08-prompt2.webp)](assets/261_major2/q08-prompt2.webp)",
+    "options": [
+      "![4.6 x 107 m/s?](assets/261_major2/q08-choice1.webp)",
+      "![2.3 x 107 m/s?](assets/261_major2/q08-choice2.webp)",
+      "![3.8 x 107 m/s”](assets/261_major2/q08-choice3.webp)",
+      "![6.8 x 107 m/s?](assets/261_major2/q08-choice4.webp)",
+      "![1.2 x 1074 m/s](assets/261_major2/q08-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Point charges q and Q are placed as shown in Figure 5. If q = +3.0 nC, Q = —3.0 nC, a=4.0 m, and b =3.0 m, what is the electric potential difference Vg — Vy?](assets/261_major2/q09-prompt1.webp)](assets/261_major2/q09-prompt1.webp)\n\n[![Figt a q A (oo b Q a B a](assets/261_major2/q09-prompt2.webp)](assets/261_major2/q09-prompt2.webp)",
+    "options": [
+      "![—2.7V](assets/261_major2/q09-choice1.webp)",
+      "![4+2.7V](assets/261_major2/q09-choice2.webp)",
+      "![—-54V](assets/261_major2/q09-choice3.webp)",
+      "![+5.4V](assets/261_major2/q09-choice4.webp)",
+      "![0](assets/261_major2/q09-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![The electric potential in a region is given byV = (2.00)xyz?, where x, y, and z are measured in meters and Vis in volts. What is the magnitude of the electric field at the point (3.00 m, —2.00 m, 4.00 m)?](assets/261_major2/q10-prompt1.webp)](assets/261_major2/q10-prompt1.webp)",
+    "options": [
+      "![1.50 x 10?V/m](assets/261_major2/q10-choice1.webp)",
+      "![9.60 x 10/V/m](assets/261_major2/q10-choice2.webp)",
+      "![1.28 x 10°V/m](assets/261_major2/q10-choice3.webp)",
+      "![1.92 x 10? V/m](assets/261_major2/q10-choice4.webp)",
+      "![2.25 x 10?V/m](assets/261_major2/q10-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 6 shows point P, which is 4.00 m from a fixed particle with charge q, = —2e and 2.00 m from another fixed particle with charge q2 = —2e. How much work must be done to bring a third particle with charge q3 = +2e from infinity to point P?](assets/261_major2/q11-prompt1.webp)](assets/261_major2/q11-prompt1.webp)\n\n[![Figt P % }#-—d, = 4.00 m T dz = 200m %](assets/261_major2/q11-prompt2.webp)](assets/261_major2/q11-prompt2.webp)",
+    "options": [
+      "![—6.92.x 10778)](assets/261_major2/q11-choice1.webp)",
+      "![+6.92 x 10778)](assets/261_major2/q11-choice2.webp)",
+      "![—3.45 x 10778)](assets/261_major2/q11-choice3.webp)",
+      "![+3.45 x 10728)](assets/261_major2/q11-choice4.webp)",
+      "![—1.38 x 10778)](assets/261_major2/q11-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A point charge q, = +1.0 uC is held fixed at the origin. A second point charge q, = —2.0 uC, with a mass of 1.0 x 107 kg, is placed on the x-axis at a distance of 1.0 m from the origin and is released from rest. What is its speed when it is 0.50 m from the origin?](assets/261_major2/q12-prompt1.webp)](assets/261_major2/q12-prompt1.webp)",
+    "options": [
+      "![19 m/s](assets/261_major2/q12-choice1.webp)",
+      "![13 m/s](assets/261_major2/q12-choice2.webp)",
+      "![27 m/s](assets/261_major2/q12-choice3.webp)",
+      "![36 m/s](assets/261_major2/q12-choice4.webp)",
+      "![9.5 m/s](assets/261_major2/q12-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two parallel-plate capacitors, each with a capacitance of 4.0 F, are connected in series toa 12 V battery. While still connected to the battery and to each other, the plate separation of one capacitor is reduced to half. How much charge is now stored in the equivalent (series) capacitor?](assets/261_major2/q13-prompt1.webp)](assets/261_major2/q13-prompt1.webp)",
+    "options": [
+      "![32 pC](assets/261_major2/q13-choice1.webp)",
+      "![68 uC](assets/261_major2/q13-choice2.webp)",
+      "![26 pC](assets/261_major2/q13-choice3.webp)",
+      "![48 uC](assets/261_major2/q13-choice4.webp)",
+      "![38 uC](assets/261_major2/q13-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Consider an isolated charged capacitor. The separation between its plates is then doubled. What happens to the charge Q, the potential difference V, and the stored energy U?](assets/261_major2/q14-prompt1.webp)](assets/261_major2/q14-prompt1.webp)",
+    "options": [
+      "![oeemains constant, V doubles, U](assets/261_major2/q14-choice1.webp)",
+      "![Q doubles, V doubles, U doubles](assets/261_major2/q14-choice2.webp)",
+      "![eyes constant, V is halved, U is](assets/261_major2/q14-choice3.webp)",
+      "![oie’, V doubles, U remains](assets/261_major2/q14-choice4.webp)",
+      "![Shae V doubles, U](assets/261_major2/q14-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![In Figure 7, calculate the charge on the 3.0 uF capacitor.](assets/261_major2/q15-prompt1.webp)](assets/261_major2/q15-prompt1.webp)\n\n[![Fig# 4.0 pF 3.0V](assets/261_major2/q15-prompt2.webp)](assets/261_major2/q15-prompt2.webp)",
+    "options": [
+      "![6.9 uC](assets/261_major2/q15-choice1.webp)",
+      "![47 uC](assets/261_major2/q15-choice2.webp)",
+      "![36 uC](assets/261_major2/q15-choice3.webp)",
+      "![9.2 uC](assets/261_major2/q15-choice4.webp)",
+      "![12 nC](assets/261_major2/q15-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An isolated parallel-plate capacitor has capacitance C. What is the capacitance when the space between the plates is completely filled with a dielectric with a dielectric constant x = 4?](assets/261_major2/q16-prompt1.webp)](assets/261_major2/q16-prompt1.webp)",
+    "options": [
+      "![It becomes 4C](assets/261_major2/q16-choice1.webp)",
+      "![It becomes C2](assets/261_major2/q16-choice2.webp)",
+      "![It remains C](assets/261_major2/q16-choice3.webp)",
+      "![It becomes 2C](assets/261_major2/q16-choice4.webp)",
+      "![It becomes C4](assets/261_major2/q16-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An accelerator ejects protons at arate of 3.5 x 1078 protons per second. What is the current carried by this beam of protons?](assets/261_major2/q17-prompt1.webp)](assets/261_major2/q17-prompt1.webp)",
+    "options": [
+      "![5.6 pA](assets/261_major2/q17-choice1.webp)",
+      "![2.3 pA](assets/261_major2/q17-choice2.webp)",
+      "![1.4 pA](assets/261_major2/q17-choice3.webp)",
+      "![3.1 pA](assets/261_major2/q17-choice4.webp)",
+      "![6.8 pA](assets/261_major2/q17-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![The current density in a wire is uniform and has magnitude 2.25 x 10° A/m?. The wire's length is 0.200 m, and the density of conduction electrons is 8.35 x 1078 m-3. How long does an electron take, on the average, to travel the length of the wire?](assets/261_major2/q18-prompt1.webp)](assets/261_major2/q18-prompt1.webp)",
+    "options": [
+      "![1.19 x 102s](assets/261_major2/q18-choice1.webp)",
+      "![2.32 X 1035](assets/261_major2/q18-choice2.webp)",
+      "![3.29x 1025](assets/261_major2/q18-choice3.webp)",
+      "![2.46 x 102s](assets/261_major2/q18-choice4.webp)",
+      "![4.21x 103s](assets/261_major2/q18-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Copper has a resistivity of pp at room temperature. Find the temperature at which copper’s resistivity is 399. Assume room temperature is 20.0°C, and the temperature coefficient of resistivity for copper is @y = 4.30 x 10-3 K7}.](assets/261_major2/q19-prompt1.webp)](assets/261_major2/q19-prompt1.webp)",
+    "options": [
+      "![485°C](assets/261_major2/q19-choice1.webp)",
+      "![325°C](assets/261_major2/q19-choice2.webp)",
+      "![525°C](assets/261_major2/q19-choice3.webp)",
+      "![315°C](assets/261_major2/q19-choice4.webp)",
+      "![254°C](assets/261_major2/q19-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A copper wire has a cross sectional area of 1.00 x 10~° m? and a length of 3.00 m. A current of 1.00 A is uniformly distributed across its cross section. How much electrical energy is converted to thermal energy in 1.00 hour? (Resistivity of copper: 1.69 x 10-80m)](assets/261_major2/q20-prompt1.webp)](assets/261_major2/q20-prompt1.webp)",
+    "options": [
+      "![183 J](assets/261_major2/q20-choice1.webp)",
+      "![233)](assets/261_major2/q20-choice2.webp)",
+      "![343 J](assets/261_major2/q20-choice3.webp)",
+      "![122)](assets/261_major2/q20-choice4.webp)",
+      "![378)](assets/261_major2/q20-choice5.webp)"
+    ],
+    "correct_index": 0
+  }
+]

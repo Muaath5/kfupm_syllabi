@@ -1,0 +1,222 @@
+[
+  {
+    "question_text": "[![A sinusoidal wave travels along a string under tension. Figure 1 gives the slope ( dy / 0x) along the string at time t = 0. The scale of the x-axis is set by x, = 0.40 m. What is the amplitude of the wave?](assets/261_final/q01-prompt1.webp)](assets/261_final/q01-prompt1.webp)\n\n[![Fig# Slope 0.30](assets/261_final/q01-prompt2.webp)](assets/261_final/q01-prompt2.webp)",
+    "options": [
+      "![0.95 cm](assets/261_final/q01-choice1.webp)",
+      "![19cm](assets/261_final/q01-choice2.webp)",
+      "![6.0 cm](assets/261_final/q01-choice3.webp)",
+      "![12cm](assets/261_final/q01-choice4.webp)",
+      "![24cm](assets/261_final/q01-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An ideal diatomic gas undergoes an adiabatic process in which its pressure increases from 1.00 atm to 12.0 atm. What is the ratio of the final volume to the initial volume of the gas (V./V,) ?](assets/261_final/q02-prompt1.webp)](assets/261_final/q02-prompt1.webp)",
+    "options": [
+      "![0.169](assets/261_final/q02-choice1.webp)",
+      "![0.225](assets/261_final/q02-choice2.webp)",
+      "![0.0833](assets/261_final/q02-choice3.webp)",
+      "![0.0308](assets/261_final/q02-choice4.webp)",
+      "![5.90](assets/261_final/q02-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An electron enters a region of uniform electric field # = (75?) N/C with an initial velocity B, = (651) km/s. How far does the electron travel during the first 3.0 x 10-° s after entering the field?](assets/261_final/q03-prompt1.webp)](assets/261_final/q03-prompt1.webp)",
+    "options": [
+      "![0.14 mm](assets/261_final/q03-choice1.webp)",
+      "![0.18 mm](assets/261_final/q03-choice2.webp)",
+      "![0.25 mm](assets/261_final/q03-choice3.webp)",
+      "![0.33 mm](assets/261_final/q03-choice4.webp)",
+      "![0.62 mm](assets/261_final/q03-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 2 shows a right pyramid with a horizontal square base of side length a = 8.00 m and height h = 6.00 m. The pyramid is placed in a uniform, upward vertical electric field of magnitude E =56.0N/C. If the pyramid encloses no charge, calculate the net electric flux, in N-m?/C, through its four slanted surfaces.](assets/261_final/q04-prompt1.webp)](assets/261_final/q04-prompt1.webp)\n\n[![Question 4 diagram or continuation](assets/261_final/q04-prompt2.webp)](assets/261_final/q04-prompt2.webp)",
+    "options": [
+      "![+3.58 x 10°](assets/261_final/q04-choice1.webp)",
+      "![—3.58 x 10?](assets/261_final/q04-choice2.webp)",
+      "![+6.45 x 10°](assets/261_final/q04-choice3.webp)",
+      "![—6.45 x 103](assets/261_final/q04-choice4.webp)",
+      "![+8.96 x 10?](assets/261_final/q04-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![The electric potential at the surface of an isolated conducting sphere is 225 V (relative to infinity). Ata point that is 10.0 cm from the surface, the electric potential is 145 V. What is the radius of the sphere?](assets/261_final/q05-prompt1.webp)](assets/261_final/q05-prompt1.webp)",
+    "options": [
+      "![18.1 cm](assets/261_final/q05-choice1.webp)",
+      "![6.44 cm](assets/261_final/q05-choice2.webp)",
+      "![28.1 cm](assets/261_final/q05-choice3.webp)",
+      "![12.5 cm](assets/261_final/q05-choice4.webp)",
+      "![23.6 cm](assets/261_final/q05-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![What is the current in the circuit shown in Figure 3?](assets/261_final/q06-prompt1.webp)](assets/261_final/q06-prompt1.webp)\n\n[![Fig# 6.0V 129 CY _ 8.02 24V](assets/261_final/q06-prompt2.webp)](assets/261_final/q06-prompt2.webp)",
+    "options": [
+      "![0.90A](assets/261_final/q06-choice1.webp)",
+      "![1L5A](assets/261_final/q06-choice2.webp)",
+      "![O.50A](assets/261_final/q06-choice3.webp)",
+      "![24A](assets/261_final/q06-choice4.webp)",
+      "![1.8A](assets/261_final/q06-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![In the circuit shown in Figure 4, each resistor has a resistance of 5.0.Q. If the current supplied by the battery is 1.8 A, what is the emf of the battery?](assets/261_final/q07-prompt1.webp)](assets/261_final/q07-prompt1.webp)\n\n[![Figt : ae](assets/261_final/q07-prompt2.webp)](assets/261_final/q07-prompt2.webp)",
+    "options": [
+      "![9.0V](assets/261_final/q07-choice1.webp)",
+      "![5.0V](assets/261_final/q07-choice2.webp)",
+      "![6.0V](assets/261_final/q07-choice3.webp)",
+      "![2.0V](assets/261_final/q07-choice4.webp)",
+      "![3.0V](assets/261_final/q07-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![In Figure 5, if the current through the 6.0 Q resistor is 2.0 A, find the voltage across the 2.0 Q resistor.](assets/261_final/q08-prompt1.webp)](assets/261_final/q08-prompt1.webp)\n\n[![Fig# cae 2.02 8.02 102](assets/261_final/q08-prompt2.webp)](assets/261_final/q08-prompt2.webp)",
+    "options": [
+      "![48V](assets/261_final/q08-choice1.webp)",
+      "![24V](assets/261_final/q08-choice2.webp)",
+      "![12V](assets/261_final/q08-choice3.webp)",
+      "![64V](assets/261_final/q08-choice4.webp)",
+      "![3.9V](assets/261_final/q08-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 2.00 x 10? uF capacitor is initially charged to 10.0 V. It is then discharged through a 50.0 ka resistor. What is the voltage across the capacitor after one time constant (RC)?](assets/261_final/q09-prompt1.webp)](assets/261_final/q09-prompt1.webp)",
+    "options": [
+      "![3.68 V](assets/261_final/q09-choice1.webp)",
+      "![6.32 V](assets/261_final/q09-choice2.webp)",
+      "![5.00 V](assets/261_final/q09-choice3.webp)",
+      "![10.0 V](assets/261_final/q09-choice4.webp)",
+      "![1.00 V](assets/261_final/q09-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![At one instant, a magnetic field of (4.0 x 10-3 k) T exerts a force of (4.07 + 3.0§) x 10°°Nona particle having a charge of 1.0 x 10-° C and moving in the xy-plane. Find the velocity of the particle at that instant.](assets/261_final/q10-prompt1.webp)](assets/261_final/q10-prompt1.webp)",
+    "options": [
+      "![(—751+ 100 j) m/s](assets/261_final/q10-choice1.webp)",
+      "![(4751-1007) m/s](assets/261_final/q10-choice2.webp)",
+      "![(—851+ 65 jf) m/s](assets/261_final/q10-choice3.webp)",
+      "![(+85 7-65 j) m/s](assets/261_final/q10-choice4.webp)",
+      "![(+3574 25 f) m/s](assets/261_final/q10-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A charged particle has a kinetic energy of 6.0 x 10-¢ J and moves in a circular path in a uniform magnetic field, If the magnitude of the magnetic force on the particle is 4.0 x 10° N, what is the radius of the circular motion?](assets/261_final/q11-prompt1.webp)](assets/261_final/q11-prompt1.webp)",
+    "options": [
+      "![3.0 x 107m](assets/261_final/q11-choice1.webp)",
+      "![1.5 x 107m](assets/261_final/q11-choice2.webp)",
+      "![6.0 x 107-3m](assets/261_final/q11-choice3.webp)",
+      "![45 x 107m](assets/261_final/q11-choice4.webp)",
+      "![1.2 x 1073m](assets/261_final/q11-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A semicircular wire loop of radius R = 1.0 m is placed in a uniform magnetic field B = 1.0T directed into the page, as shown in Figure 6. Acurrent (= 2.0 A flows through the loop in the direction shown. What is the magnitude of the net magnetic force on the entire loop?](assets/261_final/q12-prompt1.webp)](assets/261_final/q12-prompt1.webp)\n\n[![Fig# x x x I KoA x x x B A x x x x x x, x x x x x x x x x x x](assets/261_final/q12-prompt2.webp)](assets/261_final/q12-prompt2.webp)",
+    "options": [
+      "![0](assets/261_final/q12-choice1.webp)",
+      "![2.0N](assets/261_final/q12-choice2.webp)",
+      "![4.0N](assets/261_final/q12-choice3.webp)",
+      "![6.0N](assets/261_final/q12-choice4.webp)",
+      "![1.0N](assets/261_final/q12-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A circular coil has 250 turns, an area of 2.5 x 10°- m?, and carries a current of 1.0 x 10~ A. The coil is placed in a uniform magnetic field of magnitude 0.85 T, with its magnetic dipole moment initially aligned with the magnetic field, as shown in Figure 7. How much work must an external agent do to rotate the coil through 90° from its initial orientation?](assets/261_final/q13-prompt1.webp)](assets/261_final/q13-prompt1.webp)\n\n[![Figt : ll B —— sme Bal](assets/261_final/q13-prompt2.webp)](assets/261_final/q13-prompt2.webp)",
+    "options": [
+      "![5.3 x 107°)](assets/261_final/q13-choice1.webp)",
+      "![2.7 x 107°)](assets/261_final/q13-choice2.webp)",
+      "![1.1 x 107°)](assets/261_final/q13-choice3.webp)",
+      "![3.6 x 107°)](assets/261_final/q13-choice4.webp)",
+      "![0](assets/261_final/q13-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two long parallel wires are perpendicular to the page atx = 0 and x = 16cm. They carry currents of 3.0 A and 9.0 A, respectively (see Figure 8), both out of the page. At which x-coordinate on the x-axis is the net magnetic field zero?](assets/261_final/q14-prompt1.webp)](assets/261_final/q14-prompt1.webp)\n\n[![Fig# Wire 1 Wire 2 3.0A 9.0A —o— x=0 x= 16cm ](assets/261_final/q14-prompt2.webp)](assets/261_final/q14-prompt2.webp)",
+    "options": [
+      "![+4.0cm](assets/261_final/q14-choice1.webp)",
+      "![+8.0 cm](assets/261_final/q14-choice2.webp)",
+      "![+12 cm](assets/261_final/q14-choice3.webp)",
+      "![—8.0cm](assets/261_final/q14-choice4.webp)",
+      "![—4.0cm](assets/261_final/q14-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![The dashed loop in Figure 9 is traversed counterclockwise. Currents J, = 7.00 Aand/, = 2.00A pass through the region enclosed by the loop, while current /, = 6.00 A lies outside it. What is the value of ¢ B- ds around the loop?](assets/261_final/q15-prompt1.webp)](assets/261_final/q15-prompt1.webp)\n\n[![Fig#t eer Gen Lo = fo bh Ts i © ® 3 © ' ‘7.00 2.00A } 6.00 A](assets/261_final/q15-prompt2.webp)](assets/261_final/q15-prompt2.webp)",
+    "options": [
+      "![+6.28 x 10°°T-m](assets/261_final/q15-choice1.webp)",
+      "![—6.28 x 10°°T-m](assets/261_final/q15-choice2.webp)",
+      "![+113 x 105T-m](assets/261_final/q15-choice3.webp)",
+      "![+1.38 x 10°°T-m](assets/261_final/q15-choice4.webp)",
+      "![-1.26 x 10°°T-m](assets/261_final/q15-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Three long parallel wires 1, 2, and 3 carrying currents of 10 A, 8 A, and 6 A, respectively, are placed in the plane of the page, as shown in Figure 10. Parts of wire 2 and wire 3 are fixed to a hard insulating rectangular frame of dimensions 8 cm x 4cm. Find the magnitude of the net force on the rectangular loop.](assets/261_final/q16-prompt1.webp)](assets/261_final/q16-prompt1.webp)\n\n[![Figt Wire 1 10A, SS >? 3.0cm Wire2 A, den Rectangular frame Wire 3 fA, |}. 8cm ——](assets/261_final/q16-prompt2.webp)](assets/261_final/q16-prompt2.webp)",
+    "options": [
+      "![3x10°N](assets/261_final/q16-choice1.webp)",
+      "![1x107°N](assets/261_final/q16-choice2.webp)",
+      "![5x 10°N](assets/261_final/q16-choice3.webp)",
+      "![7x10°N](assets/261_final/q16-choice4.webp)",
+      "![9x107°N](assets/261_final/q16-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A long, tightly wound solenoid has length L = 0.600 mand a circumference ofc = 4.00 cm. It carries a current of 2.00 A and produces an interior magnetic field of 2.50 mT. What length of wire is used in its winding?](assets/261_final/q17-prompt1.webp)](assets/261_final/q17-prompt1.webp)",
+    "options": [
+      "![23.9m](assets/261_final/q17-choice1.webp)",
+      "![5.97m](assets/261_final/q17-choice2.webp)",
+      "![11.9m](assets/261_final/q17-choice3.webp)",
+      "![47.7m](assets/261_final/q17-choice4.webp)",
+      "![0.955m](assets/261_final/q17-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A conducting rod of length 0.20 m moves at a constant speed of v = 0.60 m/s on two zero-resistance horizontal rails toward a 2.0 Q resistor in a uniform magnetic field B = 0.40T, as shown in Figure 11. What is the magnitude of the magnetic force acting on the rod?](assets/261_final/q18-prompt1.webp)](assets/261_final/q18-prompt1.webp)\n\n[![Fig# oe e ee © © © eo ° eo 0 © © @© oSe e y > 2.0.2 0.20 m ee ee oce ° . B ° oe © © © ese eeeersteeeee](assets/261_final/q18-prompt2.webp)](assets/261_final/q18-prompt2.webp)",
+    "options": [
+      "![1.9x 103N](assets/261_final/q18-choice1.webp)",
+      "![4.8 x 10°N](assets/261_final/q18-choice2.webp)",
+      "![9.6x10°3N](assets/261_final/q18-choice3.webp)",
+      "![6.5 X10°N](assets/261_final/q18-choice4.webp)",
+      "![0](assets/261_final/q18-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A circular wire loop has a radius of 6.8 cm and an electrical resistance of 0.18 2. As shown in Figure 12, the loop is placed in a region where the magnetic field B is perpendicular to the plane of the loop. The magnetic field has an initial value of 6.0 T and is decreasing at a steady rate of 0.78 T/s. Determine the magnitude and direction of the induced current in the loop.](assets/261_final/q19-prompt1.webp)](assets/261_final/q19-prompt1.webp)\n\n[![Fig# oe © 6 = B e ° ° ° . ° . 2s = e\"e](assets/261_final/q19-prompt2.webp)](assets/261_final/q19-prompt2.webp)",
+    "options": [
+      "![0.063 A, counterclockwise](assets/261_final/q19-choice1.webp)",
+      "![0.032 A, counterclockwise](assets/261_final/q19-choice2.webp)",
+      "![0.012 A, clockwise](assets/261_final/q19-choice3.webp)",
+      "![0.087 A, counterclockwise](assets/261_final/q19-choice4.webp)",
+      "![0.095 A, clockwise](assets/261_final/q19-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![What is the net magnetic flux through the loop shown in Figure 13? Assume the area vector A of the loop points into the page.](assets/261_final/q20-prompt1.webp)](assets/261_final/q20-prompt1.webp)\n\n[![Fig# xxx xX @@0@0 0 x|(x x xe e elle H o10m) x|}x 32T ie #87 e |e X||X_X Xie @ elle xxXxXxXX @eee ——— 0.10 m 0.10m](assets/261_final/q20-prompt2.webp)](assets/261_final/q20-prompt2.webp)",
+    "options": [
+      "![—0.010 Wb](assets/261_final/q20-choice1.webp)",
+      "![+0.010 Wb](assets/261_final/q20-choice2.webp)",
+      "![—0.020 Wb](assets/261_final/q20-choice3.webp)",
+      "![+0.020 Wb](assets/261_final/q20-choice4.webp)",
+      "![+0.030 Wb](assets/261_final/q20-choice5.webp)"
+    ],
+    "correct_index": 0
+  }
+]

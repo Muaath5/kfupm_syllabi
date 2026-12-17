@@ -325,6 +325,7 @@
     "books": [
       {
         "id": "mithaq-2e",
+        "file": "books/mithaq.pdf",
         "title": "ميثاق: مدخل إلى فقه أركان الإيمان",
         "authors": [
           "عبد الله بن حمد الركف"
@@ -361,7 +362,8 @@
     "books": [
       {
         "id": "maharat-lughawiyah-1-4e",
-        "title": "المهارات اللغوية: المستوى الأول",
+        "file": "books/maharat-lughawiyah-selected-pages.pdf",
+        "title": "المهارات اللغوية: المستوى الأول (صفحات مختارة)",
         "authors": [
           "فريق من المتخصصين بكلية الآداب والعلوم الإنسانية، جامعة الملك عبد العزيز"
         ],
@@ -1170,6 +1172,11 @@
     "title": "General Physics I",
     "description": "Studies mechanics through motion, forces, energy, momentum, and rotation. Also covers gravitation, simple harmonic motion, and fluid mechanics, with recitation and laboratory work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS#accord-1-heading-PHYS101",
+    "exam_duration_minutes": {
+      "major1": 120,
+      "major2": 120,
+      "final": 120
+    },
     "formula_sheet": {
       "file": "materials/physics-101-unified-formula-sheet.pdf",
       "preview": "materials/physics-101-unified-formula-sheet.webp",
@@ -1204,6 +1211,11 @@
     "title": "General Physics II",
     "description": "Continues general physics with waves, sound, and thermodynamics, followed by electric fields, capacitance, DC circuits, magnetism, and induction. Includes recitations and lab work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS#accord-1-heading-PHYS102",
+    "exam_duration_minutes": {
+      "major1": 120,
+      "major2": 120,
+      "final": 120
+    },
     "formula_sheet": {
       "file": "materials/phys102-unified-formula-sheet-241.pdf",
       "preview": "materials/phys102-unified-formula-sheet-241.webp",
