@@ -1,5 +1,6 @@
 [
   {
+    "section": "7",
     "question_text": "![إذا أضيف المثنى والجمع ثبتت نوتهما.](paper-crops/223_midterm/01-q.png)",
     "options": [
       "![صح 0](paper-crops/223_midterm/01-1.png)",
@@ -8,6 +9,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![إذا لم تضف الأسماء الخمسة أعربت بحركات مقدرة.](paper-crops/223_midterm/02-q.png)",
     "options": [
       "![صح 0](paper-crops/223_midterm/02-1.png)",
@@ -16,6 +18,7 @@
     "correct_index": 1
   },
   {
+    "section": "1",
     "question_text": "![دراسة الطالب للغة العربية يسهم في أداء غايات مهمة كالتفكير الناقد والإبداع. وبداع](paper-crops/223_midterm/03-q.png)",
     "options": [
       "![صح](paper-crops/223_midterm/03-1.png)",
@@ -24,6 +27,7 @@
     "correct_index": 0
   },
   {
+    "section": "6",
     "question_text": "![كتب المعلم نصائحًا لطلابه. العبارة السابقة:](paper-crops/223_midterm/04-q.png)",
     "options": [
       "![صح 0](paper-crops/223_midterm/04-1.png)",
@@ -32,6 +36,7 @@
     "correct_index": 1
   },
   {
+    "section": "1",
     "question_text": "![من أهم مات العربية قدرتما على إيصال المعاني والأفكار والمضامين إلى الأجيال.](paper-crops/223_midterm/05-q.png)",
     "options": [
       "![صح](paper-crops/223_midterm/05-1.png)",
@@ -47,11 +52,13 @@
       "![الخيار 3 كما ورد في الورقة الأصلية](paper-crops/223_midterm/06-3.png)"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "«أمينٌ» نعت مرفوع لـ«راعٍ». إذا اعتُبرت «بات» ناقصة، صحّ «أمينًا» خبرًا لها."
     ]
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 7 من الورقة الأصلية](paper-crops/223_midterm/07-q.png)",
     "options": [
       "![مهندسو](paper-crops/223_midterm/07-1.png)",
@@ -61,6 +68,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 8 من الورقة الأصلية](paper-crops/223_midterm/08-q.png)",
     "options": [
       "![منصوب](paper-crops/223_midterm/08-1.png)",
@@ -70,6 +78,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (وجاء (إخوة) يوسف فدخلوا عليه). (إخوة):](paper-crops/223_midterm/09-q.png)",
     "options": [
       "![مرفوع بالواو رفوع بالواو](paper-crops/223_midterm/09-1.png)",
@@ -79,6 +88,7 @@
     "correct_index": 2
   },
   {
+    "section": "2",
     "question_text": "![في المركبة ركبة (-ْ اخحمسون ون) مقعداً](paper-crops/223_midterm/10-q.png)",
     "options": [
       "![فاعل](paper-crops/223_midterm/10-1.png)",
@@ -88,6 +98,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![خي فإلي شريب قال تعالى: (وإذا سألك (عبادي) عني ف](paper-crops/223_midterm/11-q.png)",
     "options": [
       "![منصوب](paper-crops/223_midterm/11-1.png)",
@@ -97,6 +108,7 @@
     "correct_index": 2
   },
   {
+    "section": "6",
     "question_text": "![جاءني (رضوان) زائرًا. (رضوان) ممنوع من الصرف ل:](paper-crops/223_midterm/12-q.png)",
     "options": [
       "![الوصف والألف والنون](paper-crops/223_midterm/12-1.png)",
@@ -106,6 +118,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![قوله تعالى: ( وإنه لذو حظ عظيم ). (ذو):](paper-crops/223_midterm/13-q.png)",
     "options": [
       "![اسم إن منصوب بالفتحة](paper-crops/223_midterm/13-1.png)",
@@ -115,6 +128,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 14 من الورقة الأصلية](paper-crops/223_midterm/14-q.png)",
     "options": [
       "![كلا الطالبين](paper-crops/223_midterm/14-1.png)",
@@ -124,6 +138,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 15 من الورقة الأصلية](paper-crops/223_midterm/15-q.png)",
     "options": [
       "![الطالبات](paper-crops/223_midterm/15-1.png)",
@@ -133,6 +148,7 @@
     "correct_index": 0
   },
   {
+    "section": "6",
     "question_text": "![درست على ءءء أجلاء.](paper-crops/223_midterm/16-q.png)",
     "options": [
       "![علماءٍ](paper-crops/223_midterm/16-1.png)",
@@ -142,6 +158,7 @@
     "correct_index": 2
   },
   {
+    "section": "2",
     "question_text": "![نص السؤال 17 من الورقة الأصلية](paper-crops/223_midterm/17-q.png)",
     "options": [
       "![ثانٍ](paper-crops/223_midterm/17-1.png)",
@@ -151,6 +168,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![كُبَمَ (المتسابقون) كلهم.](paper-crops/223_midterm/18-q.png)",
     "options": [
       "![نائب قاعل](paper-crops/223_midterm/18-1.png)",
@@ -160,6 +178,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى على لسان مريم: (ولم أك بغيا)](paper-crops/223_midterm/19-q.png)",
     "options": [
       "![مرفوع بالضمة رفوع](paper-crops/223_midterm/19-1.png)",
@@ -169,6 +188,7 @@
     "correct_index": 2
   },
   {
+    "section": "3",
     "question_text": "![قال تعالى: (ما كان أبوكِ امرأ سَوءِ). (أبوك) مرفوع:](paper-crops/223_midterm/20-q.png)",
     "options": [
       "![بالضمة الظاهرة](paper-crops/223_midterm/20-1.png)",
@@ -178,6 +198,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (إِنَّ في ذلك لذكرى لأولي الألباب).](paper-crops/223_midterm/21-q.png)",
     "options": [
       "![عنصوب](paper-crops/223_midterm/21-1.png)",
@@ -187,6 +208,7 @@
     "correct_index": 0
   },
   {
+    "section": "1",
     "question_text": "![أساس اللغة هو جنس:](paper-crops/223_midterm/22-q.png)",
     "options": [
       "![الأصوات](paper-crops/223_midterm/22-1.png)",
@@ -196,6 +218,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![كان محمد خلقه حسنٌ. نوع خبر الناسخ في العبارة هو:](paper-crops/223_midterm/23-q.png)",
     "options": [
       "![مفرد](paper-crops/223_midterm/23-1.png)",
@@ -205,6 +228,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![إنما الحمد مغنم. (الحمد):](paper-crops/223_midterm/24-q.png)",
     "options": [
       "![اسم إِنَّ](paper-crops/223_midterm/24-1.png)",
@@ -214,6 +238,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (أى يكون لي غلام). خبر يكون هو:](paper-crops/223_midterm/25-q.png)",
     "options": [
       "![غلام](paper-crops/223_midterm/25-1.png)",

@@ -1,5 +1,6 @@
 [
   {
+    "section": "1",
     "question_text": "![اللغة سبيل من سبل الحفاظ على الهوية لانها وعاء الثقافة](paper-crops/221_midterm/01-q.png)",
     "options": [
       "![صحيح](paper-crops/221_midterm/01-1.png)",
@@ -8,6 +9,7 @@
     "correct_index": 0
   },
   {
+    "section": "1",
     "question_text": "![من وظائف اللغة وأدوارها](paper-crops/221_midterm/02-q.png)",
     "options": [
       "![الإنسانية](paper-crops/221_midterm/02-1.png)",
@@ -17,6 +19,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(إنَ الله مَعَ الذين اتقوا)» خبر (إن) هو:](paper-crops/221_midterm/03-q.png)",
     "options": [
       "![مع الدين اتقوا](paper-crops/221_midterm/03-1.png)",
@@ -26,6 +29,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![.زوكان الل إحيما: أن الله غد غفورا ر رحب © (الله):](paper-crops/221_midterm/04-q.png)",
     "options": [
       "![”ل أ|أنة\"”. ه اسم كان منصوب و علامته الفتحة اسم الظاهرة](paper-crops/221_midterm/04-1.png)",
@@ -35,6 +39,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(وكان بالمؤمنين رَحِيما) (رحيما):](paper-crops/221_midterm/05-q.png)",
     "options": [
       "![خبر كان منصوب وعلامته الفتحة الظاهرة](paper-crops/221_midterm/05-1.png)",
@@ -44,6 +49,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![(الحمذ لله رب العالمين» الخبر:](paper-crops/221_midterm/06-q.png)",
     "options": [
       "![رب العالمين](paper-crops/221_midterm/06-1.png)",
@@ -53,6 +59,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![(وخلق اللهُ السماوات والآأرض» (السماوات):](paper-crops/221_midterm/07-q.png)",
     "options": [
       "![مفعول به منصوب وعلامته الفتحة](paper-crops/221_midterm/07-1.png)",
@@ -62,6 +69,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![(قال انا يوسف وهذا آخي) (أخي) خبر مرفوع](paper-crops/221_midterm/08-q.png)",
     "options": [
       "![وعلامة رفعه الضمة المقدرة للتعذر](paper-crops/221_midterm/08-1.png)",
@@ -71,6 +79,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "!['(إنما وليكم الله) (ولي)](paper-crops/221_midterm/09-q.png)",
     "options": [
       "![اسم (إن)](paper-crops/221_midterm/09-1.png)",
@@ -80,6 +89,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![«ليت هندا أنجزتنا ما تعد» (هندا)](paper-crops/221_midterm/10-q.png)",
     "options": [
       "![أسم (ليت) منصوب](paper-crops/221_midterm/10-1.png)",
@@ -89,6 +99,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![(إن إلينا إيابّهم) خبر (إن):](paper-crops/221_midterm/11-q.png)",
     "options": [
       "![إلينا](paper-crops/221_midterm/11-1.png)",
@@ -98,6 +109,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![(ويتوب اللهُ على المؤمنين» (المؤمنين):](paper-crops/221_midterm/12-q.png)",
     "options": [
       "![مجرور وعلامته ثبوت النون](paper-crops/221_midterm/12-1.png)",
@@ -107,6 +119,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(هذان خصمان اختصموا في ربهم6](paper-crops/221_midterm/13-q.png)",
     "options": [
       "![خبر مرفوع وعلامته الضمة](paper-crops/221_midterm/13-1.png)",
@@ -116,6 +129,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(وما انل على الملكين» (الملكين):](paper-crops/221_midterm/14-q.png)",
     "options": [
       "![مجرور وعلامته الياء؛ لانه مندى](paper-crops/221_midterm/14-1.png)",
@@ -125,6 +139,7 @@
     "correct_index": 0
   },
   {
+    "section": "3",
     "question_text": "![(إني انا اخوك) (اخو):](paper-crops/221_midterm/15-q.png)",
     "options": [
       "![خبر مرفوع وعلامته الضمة](paper-crops/221_midterm/15-1.png)",
@@ -134,6 +149,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![«قفا نبكِ من ذِكرَى حبيب ومنزل» (ذكرى):](paper-crops/221_midterm/16-q.png)",
     "options": [
       "![مجرور وعلامته ‎١‏ ‏الكسرة الخ الظاهرة](paper-crops/221_midterm/16-1.png)",
@@ -143,6 +159,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![(اللَهُ لطيفت بعباده) الخبر:](paper-crops/221_midterm/17-q.png)",
     "options": [
       "![لطيف](paper-crops/221_midterm/17-1.png)",
@@ -152,6 +169,7 @@
     "correct_index": 0
   },
   {
+    "section": "1",
     "question_text": "![نص السؤال 18 من الورقة الأصلية](paper-crops/221_midterm/18-q.png)",
     "options": [
       "![أصواث - أغراضهم](paper-crops/221_midterm/18-1.png)",
@@ -161,6 +179,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![نجح الطالبان كلاهما. (كلاهما):](paper-crops/221_midterm/19-q.png)",
     "options": [
       "![توكيد منتصوب وعلامته الآلف](paper-crops/221_midterm/19-1.png)",
@@ -170,6 +189,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![(ولم يك من المشركين» (يك):](paper-crops/221_midterm/20-q.png)",
     "options": [
       "![فعل مضارع ناسخ مجزوم](paper-crops/221_midterm/20-1.png)",
@@ -179,6 +199,7 @@
     "correct_index": 1
   },
   {
+    "section": "1",
     "question_text": "![«الادب ارقى أنواع التعبير عن مشاعر النّفس» هذه العبارة:](paper-crops/221_midterm/21-q.png)",
     "options": [
       "![صحيحة](paper-crops/221_midterm/21-1.png)",
@@ -187,6 +208,7 @@
     "correct_index": 0
   },
   {
+    "section": "6",
     "question_text": "![(يعملون له ما يشاء من محاريب وتماثيل) (محاريبء وتماثيل):](paper-crops/221_midterm/22-q.png)",
     "options": [
       "![مجرور وعلامته الفتحة لانه جمع مؤنث سالم](paper-crops/221_midterm/22-1.png)",
@@ -196,6 +218,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![دخل ... إلى الامير ينبنه بما وقع.](paper-crops/221_midterm/23-q.png)",
     "options": [
       "![قاض](paper-crops/221_midterm/23-1.png)",
@@ -205,6 +228,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![«ليسن الشديد بالصرّعة» (الشديد):](paper-crops/221_midterm/24-q.png)",
     "options": [
       "![أسم (ليس) مرفوع](paper-crops/221_midterm/24-1.png)",
@@ -214,6 +238,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![(ولكن الذين كفروا يفترون على الله الكدذب) جُملة (يفترون على الله الكذدب):](paper-crops/221_midterm/25-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/221_midterm/25-1.png)",

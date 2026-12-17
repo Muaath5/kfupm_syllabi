@@ -1,5 +1,6 @@
 [
   {
+    "section": "7",
     "question_text": "فعل الأمر المتصل مباشرة بنون التوكيد يُبنى على الفتح.",
     "options": [
       "صح",
@@ -14,6 +15,7 @@
       "خطأ"
     ],
     "correct_index": 1,
+    "section": "4",
     "explanation": [
       "الصواب «ضَؤُلَ»."
     ]
@@ -25,6 +27,7 @@
       "خطأ"
     ],
     "correct_index": 1,
+    "section": "7",
     "explanation": [
       "يُبنى على السكون."
     ]
@@ -36,11 +39,13 @@
       "خطأ"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "مثل «قراءة»."
     ]
   },
   {
+    "section": "7",
     "question_text": "اللهم … بلادنا من كيد الكائدين.",
     "options": [
       "احمي",
@@ -50,6 +55,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "في «وكلوا واشربوا ولا تسرفوا»، ما حكم الفعل «كلوا»؟",
     "options": [
       "مرفوع بالضمة الظاهرة",
@@ -59,6 +65,7 @@
     "correct_index": 2
   },
   {
+    "section": "4",
     "question_text": "كان المذيعُ … المشاهدين بتفاصيل الأخبار وتقاريرها.",
     "options": [
       "يُنْبِؤُ",
@@ -68,6 +75,7 @@
     "correct_index": 1
   },
   {
+    "section": "2",
     "question_text": "كان في القاعة … طاولةً.",
     "options": [
       "تسعَ عشرةَ",
@@ -77,6 +85,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "في «ولا تخافي ولا تحزني إنا رادوه إليك»، ما حكم «تخافي»؟",
     "options": [
       "مرفوع بالضمة المقدّرة",
@@ -86,6 +95,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "في «من يعمل سوءًا يُجزَ به»، ما حكم «يُجزَ»؟",
     "options": [
       "مبني على الفتح",
@@ -95,6 +105,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "أمام نافذتي …",
     "options": [
       "حمامتانِ",
@@ -104,6 +115,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "في «رضا الناس غاية لا تُدرَك»، ما حكم «تُدرَك»؟",
     "options": [
       "مرفوع",
@@ -113,6 +125,7 @@
     "correct_index": 0
   },
   {
+    "section": "5",
     "question_text": "ما الوزن القياسي لمصادر مثل «تجوال» و«تعداد»؟",
     "options": [
       "تِفعال بكسر التاء",
@@ -122,6 +135,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "رأيتُ سقفًا …",
     "options": [
       "عالٍ",
@@ -131,6 +145,7 @@
     "correct_index": 1
   },
   {
+    "section": "2",
     "question_text": "جاءني … رجلًا.",
     "options": [
       "أحدُ عشرَ",
@@ -140,6 +155,7 @@
     "correct_index": 2
   },
   {
+    "section": "6",
     "question_text": "قطَّع الجزّار الذبيحة إلى …",
     "options": [
       "أشلاءَ",
@@ -149,6 +165,7 @@
     "correct_index": 1
   },
   {
+    "section": "5",
     "question_text": "ما جمع كلمة «كفيف»؟",
     "options": [
       "أَكِفَّاء",
@@ -158,6 +175,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "في «فسقى لهما ثم تولى إلى الظل»، ما حكم «سقى»؟",
     "options": [
       "مرفوع",
@@ -167,6 +185,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "في «فاذكروني أذكركم»، ما حكم «أذكرْكم»؟",
     "options": [
       "مجزوم بالسكون",
@@ -176,6 +195,7 @@
     "correct_index": 0
   },
   {
+    "section": "2",
     "question_text": "أي الأعداد التالية لا يُذكر له تمييز مستقل؟",
     "options": [
       "من 3 إلى 9",
@@ -185,6 +205,7 @@
     "correct_index": 1
   },
   {
+    "section": "6",
     "question_text": "في «وأوحينا إلى إبراهيم»، ما إعراب «إبراهيم»؟",
     "options": [
       "مجرور بالكسرة الظاهرة",
@@ -194,6 +215,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "في «السيف أصدق أنباءً من الكتب»، ما إعراب «أصدق»؟",
     "options": [
       "خبر مرفوع",
@@ -203,6 +225,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "فاز … مدارس الشرقية بجائزة التميز التعليمي.",
     "options": [
       "معلموا",
@@ -212,6 +235,7 @@
     "correct_index": 1
   },
   {
+    "section": "2",
     "question_text": "أجبتُ عن سبعة …",
     "options": [
       "فقراتٍ",
@@ -221,6 +245,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "في «رجع أبي من عمله متعبًا»، ما إعراب «أبي»؟",
     "options": [
       "مبتدأ مرفوع بضمة مقدّرة للتعذر",
@@ -230,6 +255,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "في «وكان الإنسان عجولًا»، ما إعراب «عجولًا»؟",
     "options": [
       "مفعول لأجله منصوب",
@@ -239,6 +265,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "إنّما الدنيا … فلا تتعلق بها.",
     "options": [
       "هباءَ",
@@ -248,6 +275,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "في «نفسك إن لم تشغلها بالحق شغلتْك بالباطل»، ما علامة بناء «شغلتْك»؟",
     "options": [
       "الفتح",
@@ -257,6 +285,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "سرتُ في صحراءَ …",
     "options": [
       "شاسعةً",
@@ -266,6 +295,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "في «وإن تكُ حسنة يضاعفها»، ما حكم «تكُ»؟",
     "options": [
       "مجزوم بحذف النون",
@@ -275,6 +305,7 @@
     "correct_index": 2
   },
   {
+    "section": "2",
     "question_text": "حفظتُ من القصيدة … أبياتٍ.",
     "options": [
       "عشرةُ",
@@ -284,6 +315,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "في «فيها فاكهة والنخل ذات الأكمام»، ما إعراب «فاكهة»؟",
     "options": [
       "مبتدأ مرفوع",
@@ -293,6 +325,7 @@
     "correct_index": 0
   },
   {
+    "section": "2",
     "question_text": "كرّمت المدرسةُ … طالبًا.",
     "options": [
       "عشرونَ",
@@ -302,6 +335,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "في «يدنين عليهن من جلابيبهن»، ما حكم «يدنين»؟",
     "options": [
       "مضارع مرفوع بثبوت النون",
@@ -311,6 +345,7 @@
     "correct_index": 2
   },
   {
+    "section": "5",
     "question_text": "أي عبارة يعتمدها المقرر للتعبير عن دخول أشخاص في وقت واحد؟",
     "options": [
       "دخلوا معًا.",

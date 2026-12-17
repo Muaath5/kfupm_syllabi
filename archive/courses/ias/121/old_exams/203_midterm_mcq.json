@@ -1,5 +1,6 @@
 [
   {
+    "section": "7",
     "question_text": "![تزود من (التقوى) أيها الإنسان.](paper-crops/203_midterm/01-q.png)",
     "options": [
       "![مرفوع](paper-crops/203_midterm/01-1.png)",
@@ -9,6 +10,7 @@
     "correct_index": 2
   },
   {
+    "section": "3",
     "question_text": "![نَّ في الجامعة إن في](paper-crops/203_midterm/02-q.png)",
     "options": [
       "![أبوك](paper-crops/203_midterm/02-1.png)",
@@ -18,6 +20,7 @@
     "correct_index": 2
   },
   {
+    "section": "6",
     "question_text": "![اسم (هند) :](paper-crops/203_midterm/03-q.png)",
     "options": [
       "![ممنوع من الصرف](paper-crops/203_midterm/03-1.png)",
@@ -27,6 +30,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 4 من الورقة الأصلية](paper-crops/203_midterm/04-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/203_midterm/04-1.png)",
@@ -36,6 +40,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (يُعَرَفُ المجرمون بسيماهم)](paper-crops/203_midterm/05-q.png)",
     "options": [
       "![مرفوع بالواو](paper-crops/203_midterm/05-1.png)",
@@ -45,6 +50,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (في جيدها حبلٌ من مسد)](paper-crops/203_midterm/06-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/203_midterm/06-1.png)",
@@ -54,6 +60,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 7 من الورقة الأصلية](paper-crops/203_midterm/07-q.png)",
     "options": [
       "![أ- كليهما](paper-crops/203_midterm/07-1.png)",
@@ -63,6 +70,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (فاصب ر كما صَبِرَ أولو العزم من الرسل)](paper-crops/203_midterm/08-q.png)",
     "options": [
       "![فاعل مرفوع بالواو](paper-crops/203_midterm/08-1.png)",
@@ -72,6 +80,7 @@
     "correct_index": 0
   },
   {
+    "section": "6",
     "question_text": "![(يثرب) ممنوع من الصرف ل:](paper-crops/203_midterm/09-q.png)",
     "options": [
       "![العلمية والعجمة](paper-crops/203_midterm/09-1.png)",
@@ -81,6 +90,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![نص السؤال 10 من الورقة الأصلية](paper-crops/203_midterm/10-q.png)",
     "options": [
       "![فوك](paper-crops/203_midterm/10-1.png)",
@@ -90,6 +100,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![إِنَّ المسلمين و(المسلمات) والمؤمنين والمؤمنات...](paper-crops/203_midterm/11-q.png)",
     "options": [
       "![منصوب](paper-crops/203_midterm/11-1.png)",
@@ -99,6 +110,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![الاسم المنقوص تقدر عليه الضمة والكسرة ل......](paper-crops/203_midterm/12-q.png)",
     "options": [
       "![التعذر](paper-crops/203_midterm/12-1.png)",
@@ -108,6 +120,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![حضر ..... المشروع.](paper-crops/203_midterm/13-q.png)",
     "options": [
       "![مهندسوا](paper-crops/203_midterm/13-1.png)",
@@ -117,6 +130,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![لفظ (كلا) في قولك: كلا الطالبين مبدعٌ . يعرب:](paper-crops/203_midterm/14-q.png)",
     "options": [
       "![مرفوع بالألف إعراب المثنى](paper-crops/203_midterm/14-1.png)",
@@ -126,6 +140,7 @@
     "correct_index": 1
   },
   {
+    "section": "1",
     "question_text": "![الترادف هو:](paper-crops/203_midterm/15-q.png)",
     "options": [
       "![اتفاق اللفظ واختلاف المعنى](paper-crops/203_midterm/15-1.png)",
@@ -135,6 +150,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 16 من الورقة الأصلية](paper-crops/203_midterm/16-q.png)",
     "options": [
       "![البدز](paper-crops/203_midterm/16-1.png)",
@@ -144,6 +160,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![نص السؤال 17 من الورقة الأصلية](paper-crops/203_midterm/17-q.png)",
     "options": [
       "![أبوك](paper-crops/203_midterm/17-1.png)",
@@ -153,6 +170,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: وإذا بُشَّرَ (أحدهم) بالأنق.](paper-crops/203_midterm/18-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/203_midterm/18-1.png)",
@@ -162,6 +180,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![فاز بالجائزة .............](paper-crops/203_midterm/19-q.png)",
     "options": [
       "![طاليان لبان الهندسة](paper-crops/203_midterm/19-1.png)",
@@ -171,6 +190,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![كان الطلاب ...ب](paper-crops/203_midterm/20-q.png)",
     "options": [
       "![مبدعون](paper-crops/203_midterm/20-1.png)",
@@ -180,6 +200,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![قرأ القصّة (أخي) .](paper-crops/203_midterm/21-q.png)",
     "options": [
       "![أ- فاعل](paper-crops/203_midterm/21-1.png)",
@@ -189,6 +210,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![إذا أضيف جمع المذكر السالم ......](paper-crops/203_midterm/22-q.png)",
     "options": [
       "![حُذفت نوئه](paper-crops/203_midterm/22-1.png)",
@@ -198,6 +220,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![سلمت على](paper-crops/203_midterm/23-q.png)",
     "options": [
       "![المهندسان](paper-crops/203_midterm/23-1.png)",
@@ -207,6 +230,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![اللهم لك الحمد أن هديتنا إلى طريق الرشاد و(الهدى)](paper-crops/203_midterm/24-q.png)",
     "options": [
       "![منصوب](paper-crops/203_midterm/24-1.png)",
@@ -216,6 +240,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![لن يرضى (ضميري) إلا بالعمل المخلص .](paper-crops/203_midterm/25-q.png)",
     "options": [
       "![مرفوع بالضمة الظاهرة](paper-crops/203_midterm/25-1.png)",

@@ -77,6 +77,24 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(exam('ics202',241,'final')['duration_minutes'],150)
         self.assertNotIn('duration_minutes',exam('ics202',242,'midterm'))
 
+    def test_ias121_uses_shared_chapters_for_dated_and_undated_papers(self):
+        ias121 = self.courses['ias121']
+        chapter_set, = ias121['chapter_sets']
+        chapters = ias121['chapter_sets'][chapter_set]['chapters']
+        self.assertEqual(
+            list(chapters.values()),
+            ['الكتاب', 'العدد والمعدود', 'الأسماء الخمسة', 'الإملاء',
+             'الأخطاء الشائعة', 'الممنوع من الصرف', 'الإعراب'],
+        )
+        exams = {(exam['term'], exam['assessment']): exam for exam in ias121['exams']}
+        self.assertEqual(len(exams), 32)
+        self.assertEqual(len([term for term, _ in exams if term == 'undated']), 5)
+        self.assertTrue(all(exam['chapter_set'] == chapter_set for exam in exams.values()))
+        self.assertEqual(exams[232, 'midterm']['duration_source']['page'], 1)
+        self.assertEqual(exams[252, 'midterm']['files']['written']['chapters'], ['3', '7'])
+        used_chapters = {number for exam in exams.values() for number in exam['files']['mcq']['chapters']}
+        self.assertEqual(used_chapters, set(chapters))
+
     def test_exam_archive_preserved(self):
         files = [file for course in self.courses.values() for exam in course['exams'] for file in exam['files'].values()]
         self.assertGreaterEqual(sum(item.get('count',0) for item in files),432)

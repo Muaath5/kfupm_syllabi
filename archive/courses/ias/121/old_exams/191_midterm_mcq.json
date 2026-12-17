@@ -1,5 +1,6 @@
 [
   {
+    "section": "7",
     "question_text": "![لن يرضى (ضميري) إلا بالعمل المخلص .](paper-crops/191_midterm/01-q.png)",
     "options": [
       "![مرفوع بالضمة الظاهرة](paper-crops/191_midterm/01-1.png)",
@@ -9,6 +10,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![إِنَّ في الجامعة ............](paper-crops/191_midterm/02-q.png)",
     "options": [
       "![أبوك](paper-crops/191_midterm/02-1.png)",
@@ -18,6 +20,7 @@
     "correct_index": 2
   },
   {
+    "section": "3",
     "question_text": "![كرّمت الجمعيةٌ (أخيّك) لحفظه سوراً من القرآن الكريم.](paper-crops/191_midterm/03-q.png)",
     "options": [
       "![فاعل مرفوع بالضمة المقدرة](paper-crops/191_midterm/03-1.png)",
@@ -27,6 +30,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 4 من الورقة الأصلية](paper-crops/191_midterm/04-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/191_midterm/04-1.png)",
@@ -36,6 +40,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (يُعَرَفُ المجرمون بسيماهم)](paper-crops/191_midterm/05-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/191_midterm/05-1.png)",
@@ -45,6 +50,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (في جيدها حبلٌ من مسد)](paper-crops/191_midterm/06-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/191_midterm/06-1.png)",
@@ -54,6 +60,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 7 من الورقة الأصلية](paper-crops/191_midterm/07-q.png)",
     "options": [
       "![أ- كليهما](paper-crops/191_midterm/07-1.png)",
@@ -63,6 +70,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (فاصبر كما صِبرَ أولو العزم من الرسل)](paper-crops/191_midterm/08-q.png)",
     "options": [
       "![فاعل مرفوع بالواو](paper-crops/191_midterm/08-1.png)",
@@ -72,6 +80,7 @@
     "correct_index": 0
   },
   {
+    "section": "3",
     "question_text": "![نص السؤال 9 من الورقة الأصلية](paper-crops/191_midterm/09-q.png)",
     "options": [
       "![فوك](paper-crops/191_midterm/09-1.png)",
@@ -81,6 +90,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![إِنَّ المسلمين و(المسلمات) والمؤمنين والمؤمنات...](paper-crops/191_midterm/10-q.png)",
     "options": [
       "![منصوب](paper-crops/191_midterm/10-1.png)",
@@ -90,6 +100,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![الاسم المنقوص تقدر عليه الضمة والكسرة ل.......](paper-crops/191_midterm/11-q.png)",
     "options": [
       "![التعذر](paper-crops/191_midterm/11-1.png)",
@@ -99,6 +110,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![حضر ..... المشروع إلى الحفل .](paper-crops/191_midterm/12-q.png)",
     "options": [
       "![مهندسوا](paper-crops/191_midterm/12-1.png)",
@@ -108,6 +120,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![لفظ (كلا) في قولك: كلا الطالبين مبدعٌ . يعرب:](paper-crops/191_midterm/13-q.png)",
     "options": [
       "![إعراب الاسم المقصور](paper-crops/191_midterm/13-1.png)",
@@ -117,6 +130,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![وفي الليلة الظلماء يُفْتَقَدُ .......](paper-crops/191_midterm/14-q.png)",
     "options": [
       "![البدز](paper-crops/191_midterm/14-1.png)",
@@ -126,6 +140,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![أكرّمَني في الإحتفال ......](paper-crops/191_midterm/15-q.png)",
     "options": [
       "![أبوك](paper-crops/191_midterm/15-1.png)",
@@ -135,6 +150,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![هذه (الجامعة) رائدةٌ.](paper-crops/191_midterm/16-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/191_midterm/16-1.png)",
@@ -144,6 +160,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 17 من الورقة الأصلية](paper-crops/191_midterm/17-q.png)",
     "options": [
       "![طاليان لبان الهندسة](paper-crops/191_midterm/17-1.png)",
@@ -153,6 +170,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 18 من الورقة الأصلية](paper-crops/191_midterm/18-q.png)",
     "options": [
       "![مبدعون](paper-crops/191_midterm/18-1.png)",
@@ -162,6 +180,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 19 من الورقة الأصلية](paper-crops/191_midterm/19-q.png)",
     "options": [
       "![أ- فاعل](paper-crops/191_midterm/19-1.png)",
@@ -171,6 +190,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![إذا أضيف جمع المذكر السالم ......](paper-crops/191_midterm/20-q.png)",
     "options": [
       "![حُذفت نوئه](paper-crops/191_midterm/20-1.png)",

@@ -1,5 +1,6 @@
 [
   {
+    "section": "1",
     "question_text": "![من أهم السمات الحضارية للغة العربية القدرة على الانتشار.](paper-crops/231_midterm/01-q.png)",
     "options": [
       "![صح](paper-crops/231_midterm/01-1.png)",
@@ -8,6 +9,7 @@
     "correct_index": 0
   },
   {
+    "section": "6",
     "question_text": "![ينصب الممنوع من الصرف بالكسرة.](paper-crops/231_midterm/02-q.png)",
     "options": [
       "![صح](paper-crops/231_midterm/02-1.png)",
@@ -16,6 +18,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![ن في طلب العلم. الطلاب يجتهدون في 1 لعلم](paper-crops/231_midterm/03-q.png)",
     "options": [
       "![جمع مذكر سالم](paper-crops/231_midterm/03-1.png)",
@@ -24,6 +27,7 @@
     "correct_index": 1
   },
   {
+    "section": "6",
     "question_text": "![(مررث بلمدارس)» المدارس مجرور بالفتحة؛ لأنّه ممنوع من الصّرف:](paper-crops/231_midterm/04-q.png)",
     "options": [
       "![صح](paper-crops/231_midterm/04-1.png)",
@@ -32,6 +36,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 5 من الورقة الأصلية](paper-crops/231_midterm/05-q.png)",
     "options": [
       "![تمرضون](paper-crops/231_midterm/05-1.png)",
@@ -41,6 +46,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 6 من الورقة الأصلية](paper-crops/231_midterm/06-q.png)",
     "options": [
       "![المتميزاث](paper-crops/231_midterm/06-1.png)",
@@ -50,6 +56,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![أكرمث .](paper-crops/231_midterm/07-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/231_midterm/07-1.png)",
@@ -59,6 +66,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![الجامعة مبانيها واسعة. خبر (الجامعة):](paper-crops/231_midterm/08-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/231_midterm/08-1.png)",
@@ -68,6 +76,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: ؛ لكم فيها دفة #](paper-crops/231_midterm/09-q.png)",
     "options": [
       "![حبر](paper-crops/231_midterm/09-1.png)",
@@ -77,6 +86,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: الأريوم لا ينفع مال ولا بنون© (بنون):](paper-crops/231_midterm/10-q.png)",
     "options": [
       "![مرفوع بالواو](paper-crops/231_midterm/10-1.png)",
@@ -86,6 +96,7 @@
     "correct_index": 0
   },
   {
+    "section": "3",
     "question_text": "![نص السؤال 11 من الورقة الأصلية](paper-crops/231_midterm/11-q.png)",
     "options": [
       "![أخاك](paper-crops/231_midterm/11-1.png)",
@@ -95,6 +106,7 @@
     "correct_index": 1
   },
   {
+    "section": "6",
     "question_text": "![اسم (حمزة) ممنوع من الصرف ل:](paper-crops/231_midterm/12-q.png)",
     "options": [
       "![العلمية والعجمة](paper-crops/231_midterm/12-1.png)",
@@ -104,6 +116,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![تخيّجَ (صديقي) هذا العام.](paper-crops/231_midterm/13-q.png)",
     "options": [
       "![7000 فاعل مرفوع بالضمة الظاهرة](paper-crops/231_midterm/13-1.png)",
@@ -113,6 +126,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 14 من الورقة الأصلية](paper-crops/231_midterm/14-q.png)",
     "options": [
       "![كليهما](paper-crops/231_midterm/14-1.png)",
@@ -122,6 +136,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![ا الكئات لى: © الَْمَدُ لَِّهِ فَاطِرٍ آلسَمْوْبٍ قال تعالى: ظل 20101 الح وَالأَرْضٍ© الخبر](paper-crops/231_midterm/15-q.png)",
     "options": [
       "![له](paper-crops/231_midterm/15-1.png)",
@@ -131,6 +146,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: 2# يُعرف المجرمون بسيماهم (المجرمون):](paper-crops/231_midterm/16-q.png)",
     "options": [
       "![فاعل مرفوع بالواو](paper-crops/231_midterm/16-1.png)",
@@ -140,6 +156,7 @@
     "correct_index": 1
   },
   {
+    "section": "6",
     "question_text": "![قال تعالى: #أوثي موسى إذ أرسلناه إلى فرعونَ» (فرعون):](paper-crops/231_midterm/17-q.png)",
     "options": [
       "![مجرور بالفتيحة](paper-crops/231_midterm/17-1.png)",
@@ -149,6 +166,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![دعوته](paper-crops/231_midterm/18-q.png)",
     "options": [
       "![الداعيّ](paper-crops/231_midterm/18-1.png)",
@@ -158,6 +176,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 19 من الورقة الأصلية](paper-crops/231_midterm/19-q.png)",
     "options": [
       "![غليظةٌ](paper-crops/231_midterm/19-1.png)",
@@ -167,6 +186,7 @@
     "correct_index": 0
   },
   {
+    "section": "6",
     "question_text": "![ا/ لكلمة غير ‎١‏ ‏الممنوعة من الصرف:](paper-crops/231_midterm/20-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/231_midterm/20-1.png)",
@@ -176,6 +196,7 @@
     "correct_index": 2
   },
   {
+    "section": "1",
     "question_text": "![للغة يعبر بما كل قوم عن](paper-crops/231_midterm/21-q.png)",
     "options": [
       "![اكتابة](paper-crops/231_midterm/21-1.png)",
@@ -185,6 +206,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![المسلم من سلم المسلمون من لسانه ويده.](paper-crops/231_midterm/22-q.png)",
     "options": [
       "![أ- مبتدأ مرفوع بالواو](paper-crops/231_midterm/22-1.png)",
@@ -194,6 +216,7 @@
     "correct_index": 2
   },
   {
+    "section": "1",
     "question_text": "![من مجالات تأثير العربية ف لغات العالح](paper-crops/231_midterm/23-q.png)",
     "options": [
       "![المفردات](paper-crops/231_midterm/23-1.png)",
@@ -203,6 +226,7 @@
     "correct_index": 0
   },
   {
+    "section": "1",
     "question_text": "![من وظائف اللغة:](paper-crops/231_midterm/24-q.png)",
     "options": [
       "![نقل الأفكار والمشاعر](paper-crops/231_midterm/24-1.png)",
@@ -212,6 +236,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 25 من الورقة الأصلية](paper-crops/231_midterm/25-q.png)",
     "options": [
       "![منادي](paper-crops/231_midterm/25-1.png)",

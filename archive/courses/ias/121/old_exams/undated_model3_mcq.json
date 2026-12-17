@@ -1,5 +1,6 @@
 [
   {
+    "section": "7",
     "question_text": "![الضمير (نا) في قولك: يكرمُّنا المسؤول إن أدينا ما علينا.](paper-crops/undated_model3/01-q.png)",
     "options": [
       "![' في محل رفع فاعل](paper-crops/undated_model3/01-1.png)",
@@ -9,6 +10,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (إنما المسيح عيسى بن مريم رسول اللّه)](paper-crops/undated_model3/02-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/undated_model3/02-1.png)",
@@ -18,6 +20,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (إِنْ إبراهيم كان أَمَّهَ قانتاً لله حنيفاً ولم يك من المشركين). الفعل يك مجزوم ب:](paper-crops/undated_model3/03-q.png)",
     "options": [
       "![حذف حرف العلة](paper-crops/undated_model3/03-1.png)",
@@ -27,6 +30,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![إذا اتصلت ياء المتكلم بالفعل مثل: (أكرّمَني) فإنها تكون في محل :](paper-crops/undated_model3/04-q.png)",
     "options": [
       "![رفع فاعل](paper-crops/undated_model3/04-1.png)",
@@ -36,6 +40,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![من آداب الدعاء أن يدعو (الداعي) مستقبل القبلة ويرفع يديه.](paper-crops/undated_model3/05-q.png)",
     "options": [
       "![مرفوع بضمة مقدرة](paper-crops/undated_model3/05-1.png)",
@@ -45,6 +50,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![يُبنى الفعل الماضي إن اتصلت به واو الجماعة على ........](paper-crops/undated_model3/06-q.png)",
     "options": [
       "![السكون](paper-crops/undated_model3/06-1.png)",
@@ -54,6 +60,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (يا أيها الذين آمنوا صلوا عليه وسلموا تسليما). الفعل (صلوا) مينى على:](paper-crops/undated_model3/07-q.png)",
     "options": [
       "![الضم](paper-crops/undated_model3/07-1.png)",
@@ -63,6 +70,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (وانك لعلى خلق عظيم). خبر الناسخ هو:](paper-crops/undated_model3/08-q.png)",
     "options": [
       "![على خلقٍ](paper-crops/undated_model3/08-1.png)",
@@ -72,6 +80,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![ل...... عليك حقّ عظيم؛ فارعهما .](paper-crops/undated_model3/09-q.png)",
     "options": [
       "![الوالدين](paper-crops/undated_model3/09-1.png)",
@@ -81,6 +90,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (إن الله يمسكُ السموات والأرض أن تزولا)](paper-crops/undated_model3/10-q.png)",
     "options": [
       "![مرفوع](paper-crops/undated_model3/10-1.png)",
@@ -90,6 +100,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(يحيا) المؤمن مطمئناً في طاعة اللّه . الفعل يحيا مرفوع:](paper-crops/undated_model3/11-q.png)",
     "options": [
       "![بالألف](paper-crops/undated_model3/11-1.png)",
@@ -99,6 +110,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال الشاعر: كأنك ....... والملوك كواكبٌ](paper-crops/undated_model3/12-q.png)",
     "options": [
       "![شمساً](paper-crops/undated_model3/12-1.png)",
@@ -108,6 +120,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 13 من الورقة الأصلية](paper-crops/undated_model3/13-q.png)",
     "options": [
       "![55 2](paper-crops/undated_model3/13-1.png)",
@@ -117,6 +130,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![لا (تقصّروا) في طلب العلم أيها الشباب.](paper-crops/undated_model3/14-q.png)",
     "options": [
       "![مرفوع بضمة ظاهرة](paper-crops/undated_model3/14-1.png)",
@@ -126,6 +140,7 @@
     "correct_index": 2
   },
   {
+    "section": "6",
     "question_text": "![تؤثر في الطقس (عوامل) كثيرة .](paper-crops/undated_model3/15-q.png)",
     "options": [
       "![عواملٌ](paper-crops/undated_model3/15-1.png)",
@@ -135,6 +150,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![ليت الفتيات (يقتدين) بأمهات المؤمنين .](paper-crops/undated_model3/16-q.png)",
     "options": [
       "![أ- مرفوع](paper-crops/undated_model3/16-1.png)",
@@ -144,6 +160,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (ِلَتَركبْنَ طبقاً عن طَبق). الفعل (تركبُنَ):](paper-crops/undated_model3/17-q.png)",
     "options": [
       "![أ- مرفوع](paper-crops/undated_model3/17-1.png)",
@@ -153,6 +170,7 @@
     "correct_index": 0
   },
   {
+    "section": "6",
     "question_text": "![(غضبان) ممنوع من الصرف ل:](paper-crops/undated_model3/18-q.png)",
     "options": [
       "![العلمية والتأنيث](paper-crops/undated_model3/18-1.png)",
@@ -162,6 +180,7 @@
     "correct_index": 1
   },
   {
+    "section": "6",
     "question_text": "![5و صلت ! أخيك (أ (أن انبا باء) سارّة .](paper-crops/undated_model3/19-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/undated_model3/19-1.png)",
@@ -171,6 +190,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![لايزال الجؤٌ (صحواً) .](paper-crops/undated_model3/20-q.png)",
     "options": [
       "![مفعول به](paper-crops/undated_model3/20-1.png)",
@@ -180,6 +200,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![مررتٌ بحدائق .......](paper-crops/undated_model3/21-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/undated_model3/21-1.png)",
@@ -189,6 +210,7 @@
     "correct_index": 2
   },
   {
+    "section": "6",
     "question_text": "![قال تعالى: (عليها ملاتكة غلاظ شِدادٌ) . كلمة ملائكة:](paper-crops/undated_model3/22-q.png)",
     "options": [
       "![مصروفة](paper-crops/undated_model3/22-1.png)",
@@ -198,6 +220,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![في المثّل: رضَا النّاسِ غايةٌ لا (تُذرَك) .](paper-crops/undated_model3/23-q.png)",
     "options": [
       "![مرفوع](paper-crops/undated_model3/23-1.png)",
@@ -207,6 +230,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![اطلْب العلم (تنل) الدرجات العلا .](paper-crops/undated_model3/24-q.png)",
     "options": [
       "![مرفوع](paper-crops/undated_model3/24-1.png)",
@@ -216,6 +240,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![وإنْ (أَدعً) إلى الجُلَى أكن من حماتها . الفعل (أدع) مجزوم ب:](paper-crops/undated_model3/25-q.png)",
     "options": [
       "![السكون](paper-crops/undated_model3/25-1.png)",

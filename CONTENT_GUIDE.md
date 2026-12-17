@@ -102,7 +102,7 @@ For projects and lab reports, `requirements` is an array of relative filepaths. 
 
 Store exams in a course’s `old_exams/` folder. Use `<term>_<midterm|final|major1|major2>_<mcq|written|programming>.json`. Original PDFs use the same term and assessment, optionally ending in `_paper`, `_solution` or `_source` before `.pdf`. The exam listing groups files by term and assessment. Its Term and Exam type filters can be used together. The viewer still loads the MCQ JSON internally.
 
-Question schemas are unchanged. MCQs use `question_text`, `options`, and zero-based `correct_index`, with optional `section`, `hints`, and `explanation`. Written and programming arrays use `question_text` and `solution`. Text supports Markdown and LaTeX. Keep referenced diagrams in `old_exams/assets/` and use Markdown paths relative to the JSON file.
+MCQs use `question_text`, `options`, and zero-based `correct_index`, with optional `section`, `hints`, and `explanation`. Written and programming arrays use `question_text`, `solution`, and optional `section`. Text supports Markdown and LaTeX. Keep referenced diagrams in `old_exams/assets/` and use Markdown paths relative to the JSON file.
 
 The course `exams` array records optional duration and chapter information. Use the printed duration as `duration_minutes` and cite the paper with `duration_source`. A source exam with no documented duration opens untimed. The custom and chapter exam builders accept an optional duration set by the student. Written and programming questions offer solution review and printing.
 

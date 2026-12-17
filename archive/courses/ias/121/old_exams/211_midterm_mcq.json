@@ -1,5 +1,6 @@
 [
   {
+    "section": "3",
     "question_text": "![عاد (أبي) وعمّي مِن سفرهما . (أبي) فاعل مرفوع بالضمة:](paper-crops/211_midterm/01-q.png)",
     "options": [
       "![المقدرة على ما قبل الياء](paper-crops/211_midterm/01-1.png)",
@@ -9,6 +10,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![يا ليتني فيها جَذّع. اسم (ليت) هو:](paper-crops/211_midterm/02-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/211_midterm/02-1.png)",
@@ -18,6 +20,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![(الليل) أقبلَ والوجودُ سكون. (الليل) مبتدأ خبره:](paper-crops/211_midterm/03-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/211_midterm/03-1.png)",
@@ -27,6 +30,7 @@
     "correct_index": 0
   },
   {
+    "section": "1",
     "question_text": "![أساس اللغة هو جنس:](paper-crops/211_midterm/04-q.png)",
     "options": [
       "![الأصوات](paper-crops/211_midterm/04-1.png)",
@@ -36,6 +40,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![(إنما الله إله واحد) لفظ (اللّه):](paper-crops/211_midterm/05-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/211_midterm/05-1.png)",
@@ -45,6 +50,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![حكم (القاضي) بعدلٍ بين المتخاصمين. القاضي مرفوع بالضمة:](paper-crops/211_midterm/06-q.png)",
     "options": [
       "![المقدرة على ما قبل آخره](paper-crops/211_midterm/06-1.png)",
@@ -54,6 +60,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![شيّد المهندسون (المستشفى). (المستشفى) مفعول به علامته:](paper-crops/211_midterm/07-q.png)",
     "options": [
       "![الفتحة المقدرة](paper-crops/211_midterm/07-1.png)",
@@ -63,6 +70,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قصيدة عنترة طويلةٌ. لفظ (عنترة ):](paper-crops/211_midterm/08-q.png)",
     "options": [
       "![مجرور](paper-crops/211_midterm/08-1.png)",
@@ -72,6 +80,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![ماكان محمد (أبا) أحد من رجالكم . لفظ (أبا):](paper-crops/211_midterm/09-q.png)",
     "options": [
       "![‎٠‏ اسم كان](paper-crops/211_midterm/09-1.png)",
@@ -81,6 +90,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![0](paper-crops/211_midterm/10-q.png)",
     "options": [
       "![الفائزون](paper-crops/211_midterm/10-1.png)",
@@ -90,6 +100,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![(كلا) المهندسين فائز . لفظ (كلا) مرفوع وعلامته:](paper-crops/211_midterm/11-q.png)",
     "options": [
       "![الضمة الذ الظاهرة](paper-crops/211_midterm/11-1.png)",
@@ -99,6 +110,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![يُكتّبُ (القول) عند الله والعملُ. لفظ (القول):](paper-crops/211_midterm/12-q.png)",
     "options": [
       "![فاعل](paper-crops/211_midterm/12-1.png)",
@@ -108,6 +120,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![لم (يَقّْو) محمد على القيام لمرض في رجليه. الفعل (يقق):](paper-crops/211_midterm/13-q.png)",
     "options": [
       "![مجزوم علامته السكون](paper-crops/211_midterm/13-1.png)",
@@ -117,6 +130,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![في الحديث بما معناه: أَنْظِرُوا (المتخاصمّين) حتى يصطلحاء](paper-crops/211_midterm/14-q.png)",
     "options": [
       "![منصوب بالياء](paper-crops/211_midterm/14-1.png)",
@@ -126,6 +140,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![فاز في المسابقة الطالبان (كلاهما)](paper-crops/211_midterm/15-q.png)",
     "options": [
       "![لو »](paper-crops/211_midterm/15-1.png)",
@@ -135,6 +150,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![علامة الجزم للفعل (أَكُ) في: (ولم أكُ بغيا) هو:](paper-crops/211_midterm/16-q.png)",
     "options": [
       "![حذف حرف العلة](paper-crops/211_midterm/16-1.png)",
@@ -144,6 +160,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(أنى يكون لي غلام). لفظ (غلام):](paper-crops/211_midterm/17-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/211_midterm/17-1.png)",
@@ -153,6 +170,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![مررت في سفري بصحراء (كبيرة).](paper-crops/211_midterm/18-q.png)",
     "options": [
       "![كييرة](paper-crops/211_midterm/18-1.png)",
@@ -162,6 +180,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(أقول وقد ناحت بقربي حمامة) فاعل (ناحت):](paper-crops/211_midterm/19-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/211_midterm/19-1.png)",
@@ -171,6 +190,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![سُمِعَ (صوت) المؤذن من بعيد. لفظ (صوت):](paper-crops/211_midterm/20-q.png)",
     "options": [
       "![فاعل](paper-crops/211_midterm/20-1.png)",
@@ -180,6 +200,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(وأقيمُوا الوزن بالقسط ولا تُخْسِرُوا الميزان ) الفعلان: أقيموا-تخسروا:](paper-crops/211_midterm/21-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/211_midterm/21-1.png)",
@@ -189,6 +210,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(ووهبنا لداود سليمانَ نعم العبد إنه أواب) لفظ (أوَاب):](paper-crops/211_midterm/22-q.png)",
     "options": [
       "![صفة](paper-crops/211_midterm/22-1.png)",
@@ -198,6 +220,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![كان الفريقان ......... بارعين.](paper-crops/211_midterm/23-q.png)",
     "options": [
       "![المتنافسانٍ](paper-crops/211_midterm/23-1.png)",
@@ -207,6 +230,7 @@
     "correct_index": 0
   },
   {
+    "section": "1",
     "question_text": "![تتكون لغة المرء بالفطرة وليس عن طريق الاكتساب.](paper-crops/211_midterm/24-q.png)",
     "options": [
       "![اصح](paper-crops/211_midterm/24-1.png)",
@@ -215,6 +239,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![بعض الطلاب (حضروا) إلى الحفل متأخرين. الفعل (حضروا):](paper-crops/211_midterm/25-q.png)",
     "options": [
       "![على ‎١‏ ‏الضمة ‎١‏ ‏المقدرة](paper-crops/211_midterm/25-1.png)",

@@ -152,19 +152,25 @@ def special_course(title):
     return 'Senior Project'
 
 
+def valid_exam(term, assessment):
+    if term == 'undated':
+        return re.fullmatch(r'model[1-9]\d*', assessment)
+    return valid_term(term) and re.fullmatch(ASSESSMENT, assessment)
+
+
 def validate_questions(questions, fmt, label, folder):
     require(isinstance(questions, list) and questions, f'{label}: expected a nonempty question array')
-    allowed = {'question_text', 'options', 'correct_index', 'section', 'hints', 'explanation'} if fmt == 'mcq' else {'question_text', 'solution'}
+    allowed = {'question_text', 'options', 'correct_index', 'section', 'hints', 'explanation'} if fmt == 'mcq' else {'question_text', 'solution', 'section'}
     for number, question in enumerate(questions, 1):
         context = f'{label} question {number}'
         require(isinstance(question, dict) and not set(question) - allowed, f'{context}: invalid fields')
         require(isinstance(question.get('question_text'), str) and question['question_text'].strip(), f'{context}: missing text')
+        require('section' not in question or isinstance(question['section'], str) and bool(question['section'].strip()), f'{context}: invalid section')
         if fmt == 'mcq':
             options = question.get('options')
             key = question.get('correct_index')
             require(isinstance(options, list) and len(options) >= 2 and all(isinstance(x, str) and x.strip() for x in options), f'{context}: invalid options')
             require(type(key) is int and 0 <= key < len(options), f'{context}: invalid zero-based answer')
-            require('section' not in question or isinstance(question['section'], str) and bool(question['section'].strip()), f'{context}: invalid section')
             for field in ('hints', 'explanation'):
                 if field in question:
                     require(isinstance(question[field], list) and all(isinstance(x, str) for x in question[field]), f'{context}: invalid {field}')
@@ -234,7 +240,7 @@ def discover_course(root, cid, course):
     image_hashes = {}
     for entry in course.get('exams', []):
         term, assessment = entry.get('term'), entry.get('assessment', '')
-        require(valid_term(term) and re.fullmatch(ASSESSMENT, assessment), f'{cid}: invalid exam metadata {entry}')
+        require(valid_exam(term, assessment), f'{cid}: invalid exam metadata {entry}')
         key = (term, assessment)
         require(key not in exam_records, f'{cid}: duplicate exam metadata {key}')
         record = {**entry, 'title': exam_title(*key), 'files': {}}
@@ -255,9 +261,7 @@ def discover_course(root, cid, course):
         require(match, f'{path}: expected a term, assessment and recognized format')
         code, assessment, fmt = match.groups()
         term = code if code == 'undated' else int(code)
-        require((term == 'undated' and re.fullmatch(r'model[1-9]\d*', assessment)) or
-                (valid_term(term) and re.fullmatch(ASSESSMENT, assessment)),
-                f'{path}: invalid exam term or assessment')
+        require(valid_exam(term, assessment), f'{path}: invalid exam term or assessment')
         key = (term, assessment)
         exam = exam_records.setdefault(key, {'term': term, 'assessment': assessment, 'title': exam_title(*key), 'files': {}})
         rel = f'old_exams/{path.name}'

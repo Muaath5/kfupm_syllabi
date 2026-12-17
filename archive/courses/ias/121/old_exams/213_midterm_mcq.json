@@ -1,5 +1,6 @@
 [
   {
+    "section": "1",
     "question_text": "![اللغة هي الوعاء الأول للفكر](paper-crops/213_midterm/01-q.png)",
     "options": [
       "![صخ](paper-crops/213_midterm/01-1.png)",
@@ -8,6 +9,7 @@
     "correct_index": 0
   },
   {
+    "section": "1",
     "question_text": "![وثقافيّا واجتماعيًا](paper-crops/213_midterm/02-q.png)",
     "options": [
       "![صخ](paper-crops/213_midterm/02-1.png)",
@@ -16,6 +18,7 @@
     "correct_index": 1
   },
   {
+    "section": "6",
     "question_text": "![أعلام الذكور المختومة بالتاء كأسامة مصروفة](paper-crops/213_midterm/03-q.png)",
     "options": [
       "![صصح](paper-crops/213_midterm/03-1.png)",
@@ -24,6 +27,7 @@
     "correct_index": 1
   },
   {
+    "section": "1",
     "question_text": "![من السمات الحضاريّة للغة العربيّة التأثيرٌ في لغات العالم](paper-crops/213_midterm/04-q.png)",
     "options": [
       "![صخ](paper-crops/213_midterm/04-1.png)",
@@ -32,6 +36,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![الخبر لا يكون إلا مفرداً أو جملة فعلية فقط](paper-crops/213_midterm/05-q.png)",
     "options": [
       "![صصح](paper-crops/213_midterm/05-1.png)",
@@ -40,6 +45,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![الاسم المنقوص تقدر عليه كل الحركات للثقل](paper-crops/213_midterm/06-q.png)",
     "options": [
       "![صصح](paper-crops/213_midterm/06-1.png)",
@@ -48,6 +54,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![تنصب الأسماء الخمسة بالياء](paper-crops/213_midterm/07-q.png)",
     "options": [
       "![صصح](paper-crops/213_midterm/07-1.png)",
@@ -56,6 +63,7 @@
     "correct_index": 1
   },
   {
+    "section": "1",
     "question_text": "![كان للغة العربية أثر على المعرفة الإنسانية](paper-crops/213_midterm/08-q.png)",
     "options": [
       "![صخ](paper-crops/213_midterm/08-1.png)",
@@ -64,6 +72,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (النجاجة كأنها كوكب دري) اسم كأنّ:](paper-crops/213_midterm/09-q.png)",
     "options": [
       "![كوكب](paper-crops/213_midterm/09-1.png)",
@@ -73,6 +82,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (تبَّتْ (يدا) أبي لهب). لفظ (يدا):](paper-crops/213_midterm/10-q.png)",
     "options": [
       "![مرف فوع بالخ لضمة | المقدرة](paper-crops/213_midterm/10-1.png)",
@@ -82,6 +92,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (إنما الله إله واحد)](paper-crops/213_midterm/11-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/213_midterm/11-1.png)",
@@ -91,6 +102,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (مثَّلٌ نوره كمشكاة) (مثَّلٌ) مبتدأ خبره:](paper-crops/213_midterm/12-q.png)",
     "options": [
       "![نوره](paper-crops/213_midterm/12-1.png)",
@@ -100,6 +112,7 @@
     "correct_index": 1
   },
   {
+    "section": "6",
     "question_text": "![سافر ناصر وأ : صر وأمجد. الممنوع من الصرف:](paper-crops/213_midterm/13-q.png)",
     "options": [
       "![ناصر](paper-crops/213_midterm/13-1.png)",
@@ -109,6 +122,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (وحال بينهما (الموج) فكان من المغرقين):](paper-crops/213_midterm/14-q.png)",
     "options": [
       "![أ- فاعل](paper-crops/213_midterm/14-1.png)",
@@ -118,6 +132,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![إن الصدق ينجي (أهله)](paper-crops/213_midterm/15-q.png)",
     "options": [
       "![مفعول به](paper-crops/213_midterm/15-1.png)",
@@ -127,6 +142,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![أول ما بُيِئ به (رسول) اللّه الرؤيا الصادقة:](paper-crops/213_midterm/16-q.png)",
     "options": [
       "![فاعل](paper-crops/213_midterm/16-1.png)",
@@ -136,6 +152,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى على لسان مريم: (ولم يمسسني بشر ولم أك بغيا). الفعل (أك) مجزوم علامته:](paper-crops/213_midterm/17-q.png)",
     "options": [
       "![السكون](paper-crops/213_midterm/17-1.png)",
@@ -145,6 +162,7 @@
     "correct_index": 0
   },
   {
+    "section": "3",
     "question_text": "![في حديث خديجة رضي اللّه عنها: يا ابن عم اسمع من ابن (أخيك)](paper-crops/213_midterm/18-q.png)",
     "options": [
       "![مرفوع](paper-crops/213_midterm/18-1.png)",
@@ -154,6 +172,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 19 من الورقة الأصلية](paper-crops/213_midterm/19-q.png)",
     "options": [
       "![رفيعا](paper-crops/213_midterm/19-1.png)",
@@ -163,6 +182,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![لعل الضِيف باردء معنى (لعلّ):](paper-crops/213_midterm/20-q.png)",
     "options": [
       "![التريتي](paper-crops/213_midterm/20-1.png)",
@@ -172,6 +192,7 @@
     "correct_index": 0
   },
   {
+    "section": "6",
     "question_text": "![الاسم العلم (نوح):](paper-crops/213_midterm/21-q.png)",
     "options": [
       "![مصروف](paper-crops/213_midterm/21-1.png)",
@@ -181,6 +202,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 22 من الورقة الأصلية](paper-crops/213_midterm/22-q.png)",
     "options": [
       "![معلموا](paper-crops/213_midterm/22-1.png)",
@@ -190,6 +212,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![فاز .......... الشركة في المنافسة.](paper-crops/213_midterm/23-q.png)",
     "options": [
       "![صاحبان](paper-crops/213_midterm/23-1.png)",
@@ -199,6 +222,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(كلا) الطالبين مجدٌ.](paper-crops/213_midterm/24-q.png)",
     "options": [
       "![مرفوع بالألف](paper-crops/213_midterm/24-1.png)",
@@ -208,6 +232,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![كنت ......... في طلبي](paper-crops/213_midterm/25-q.png)",
     "options": [
       "![أ- واضِحًا](paper-crops/213_midterm/25-1.png)",

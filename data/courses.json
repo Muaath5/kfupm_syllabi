@@ -504,18 +504,188 @@
     ],
     "exams": [
       {
+        "term": 261,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 253,
+        "assessment": "final",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 253,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 252,
+        "assessment": "final",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 252,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 251,
+        "assessment": "final",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 251,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 243,
+        "assessment": "final",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 243,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 242,
+        "assessment": "final",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 242,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 241,
+        "assessment": "final",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 241,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 233,
+        "assessment": "final",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 233,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 232,
+        "assessment": "final",
+        "chapter_set": "ias121-topics"
+      },
+      {
         "term": 232,
         "assessment": "midterm",
         "duration_minutes": 45,
         "duration_source": {
           "file": "old_exams/232_midterm_source.pdf",
           "page": 1
-        }
+        },
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 231,
+        "assessment": "final",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 231,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 223,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 222,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 221,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 213,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 212,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 211,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 203,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": 191,
+        "assessment": "midterm",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": "undated",
+        "assessment": "model1",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": "undated",
+        "assessment": "model2",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": "undated",
+        "assessment": "model3",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": "undated",
+        "assessment": "model4",
+        "chapter_set": "ias121-topics"
+      },
+      {
+        "term": "undated",
+        "assessment": "model5",
+        "chapter_set": "ias121-topics"
       }
     ],
     "exam_duration_minutes": {
       "midterm": 45,
       "final": 45
+    },
+    "chapter_sets": {
+      "ias121-topics": {
+        "title": "IAS121",
+        "chapters": {
+          "1": "الكتاب",
+          "2": "العدد والمعدود",
+          "3": "الأسماء الخمسة",
+          "4": "الإملاء",
+          "5": "الأخطاء الشائعة",
+          "6": "الممنوع من الصرف",
+          "7": "الإعراب"
+        }
+      }
     }
   },
   {

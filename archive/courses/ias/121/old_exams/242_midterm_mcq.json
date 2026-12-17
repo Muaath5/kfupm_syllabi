@@ -6,6 +6,7 @@
       "خطأ"
     ],
     "correct_index": 1,
+    "section": "1",
     "explanation": [
       "هذا التعريف لابن جني."
     ]
@@ -17,11 +18,13 @@
       "خطأ"
     ],
     "correct_index": 1,
+    "section": "3",
     "explanation": [
       "الضمة مقدرة على ما قبل ياء المتكلم لاشتغال المحل بحركة المناسبة."
     ]
   },
   {
+    "section": "6",
     "question_text": "ذهبتُ مع … إلى ثلاثة مساجدَ.",
     "options": [
       "أحمدِ",
@@ -31,6 +34,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "في «فيهما فاكهة ونخل ورمان»، ما إعراب «فاكهة»؟",
     "options": [
       "خبر المبتدأ مرفوع",
@@ -40,6 +44,7 @@
     "correct_index": 2
   },
   {
+    "section": "3",
     "question_text": "يحترمك … مثل أخته.",
     "options": [
       "حماك",
@@ -49,6 +54,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "هذا قاضٍ …",
     "options": [
       "عادلٍ",
@@ -58,6 +64,7 @@
     "correct_index": 2
   },
   {
+    "section": "6",
     "question_text": "ما حكم الصرف في نحو «هند» و«مصر»، وهما علمان مؤنثان ثلاثيان ساكنا الوسط؟",
     "options": [
       "يجوز فيهما الصرف والمنع",
@@ -67,6 +74,7 @@
     "correct_index": 0
   },
   {
+    "section": "3",
     "question_text": "أدّيت الصلاة خلف إمامٍ … خلقٍ حسن.",
     "options": [
       "ذو",
@@ -76,6 +84,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "في «كلا المهندسين فائزان»، ما علامة رفع المبتدأ «كلا»؟",
     "options": [
       "الضمة الظاهرة",
@@ -85,6 +94,7 @@
     "correct_index": 2
   },
   {
+    "section": "1",
     "question_text": "القراءة الناجحة مدخل لـ …",
     "options": [
       "الانتباه",
@@ -94,6 +104,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "في «كان في القرية مسجدان كبيران»، ما خبر الناسخ؟",
     "options": [
       "مسجدان",
@@ -103,6 +114,7 @@
     "correct_index": 2
   },
   {
+    "section": "3",
     "question_text": "في «أُخَيُّك رجل طيب»، ما علامة رفع المبتدأ؟",
     "options": [
       "الواو",
@@ -112,6 +124,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "في «إن في السماوات آيات عظيمة»، ما إعراب «آيات»؟",
     "options": [
       "منصوب بالفتحة",
@@ -121,6 +134,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "استفتيتُ … في مسألة فقهية.",
     "options": [
       "مفتٍ",
@@ -130,6 +144,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "كان الفريقان … بارعَين.",
     "options": [
       "المتنافسانِ",
@@ -139,6 +154,7 @@
     "correct_index": 0
   },
   {
+    "section": "6",
     "question_text": "في «نظرت إلى مصابيح جميلة»، ما الضبط الصحيح لكلمة «مصابيح»؟",
     "options": [
       "مصابيحِ",
@@ -148,6 +164,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "أطع …، فهما بمقام رفيع.",
     "options": [
       "أبوك وأخاك",
@@ -157,6 +174,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "إن فوق المبنى … يعملون.",
     "options": [
       "عمالٌ",
@@ -166,6 +184,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "في «فاز في المسابقة الطالبان كلاهما»، ما إعراب «كلاهما»؟",
     "options": [
       "صفة",
@@ -175,6 +194,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "هذا مستشفى …",
     "options": [
       "كبيرًا",
@@ -184,6 +204,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "في «فاز قارئو القرآن الكريم بالأجر العظيم»، ما علامة رفع «قارئو»؟",
     "options": [
       "الضمة المقدرة",
@@ -193,6 +214,7 @@
     "correct_index": 2
   },
   {
+    "section": "6",
     "question_text": "عطفت امرأةٌ على حيوانٍ …",
     "options": [
       "عطشانَ",
@@ -202,6 +224,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "في «هذان الرجلان كريمان»، ما إعراب «الرجلان»؟",
     "options": [
       "صفة",
@@ -218,11 +241,13 @@
       "صحراءُ"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "تُجر بالكسرة لأنها مضافة."
     ]
   },
   {
+    "section": "7",
     "question_text": "«سلمى بيتها واسع». ما نوع خبر «سلمى»؟",
     "options": [
       "مفرد",

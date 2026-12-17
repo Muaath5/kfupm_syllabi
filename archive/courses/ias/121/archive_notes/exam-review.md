@@ -4,6 +4,12 @@ All 27 dated exams and five undated midterm models are available as interactive 
 
 The practice sets cover the available questions and three written items from the 252 midterm. Image-based questions preserve the original Arabic typography. Their answer choices retain the original order when used for practice.
 
+## Chapter practice
+
+IAS121 groups 875 multiple-choice items from 32 archived papers into seven chapters. The three written items in the 252 midterm also have chapter tags.
+
+The chapter **الكتاب** includes course material on language, identity, characteristics of Arabic, communication skills, and computational language tools. Where a question draws on two chapters, the tag follows the rule directly tested. The undated midterm models use the same chapter list as the dated papers.
+
 ## Answer review
 
 - **232 final, Q34** — the answer depends on the phrasing used in the textbook. Interactive practice covers the other 34 questions.

@@ -1,5 +1,6 @@
 [
   {
+    "section": "1",
     "question_text": "![أُ غة» نقل الفكر الإنساى من أدوار اللغة» نقل الفكر الإنسائئ](paper-crops/232_midterm/01-q.png)",
     "options": [
       "![صح](paper-crops/232_midterm/01-1.png)",
@@ -8,6 +9,7 @@
     "correct_index": 0
   },
   {
+    "section": "1",
     "question_text": "![من صور الانتقطاع عن التراث سيطرة اللغات](paper-crops/232_midterm/02-q.png)",
     "options": [
       "![صح](paper-crops/232_midterm/02-1.png)",
@@ -16,6 +18,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![ضار تتيييييي. امتيييييث ثم ثاثالل](paper-crops/232_midterm/03-q.png)",
     "options": [
       "![الماء ثلجّ](paper-crops/232_midterm/03-1.png)",
@@ -25,6 +28,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 4 من الورقة الأصلية](paper-crops/232_midterm/04-q.png)",
     "options": [
       "![كلتاهما](paper-crops/232_midterm/04-1.png)",
@@ -34,6 +38,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![نص السؤال 5 من الورقة الأصلية](paper-crops/232_midterm/05-q.png)",
     "options": [
       "![أخاك](paper-crops/232_midterm/05-1.png)",
@@ -43,6 +48,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (إِنَّ كتاب الأبرار لفي عليينَ): مجرور بالياء؟ أنه](paper-crops/232_midterm/06-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/232_midterm/06-1.png)",
@@ -52,6 +58,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (والذين يؤذون المؤمنين والمؤمنات بغير ما اكتسبوا). المؤمنات:](paper-crops/232_midterm/07-q.png)",
     "options": [
       "![مرفوع](paper-crops/232_midterm/07-1.png)",
@@ -61,6 +68,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![........الكرة مبدعون.](paper-crops/232_midterm/08-q.png)",
     "options": [
       "![مدربون](paper-crops/232_midterm/08-1.png)",
@@ -70,6 +78,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال: والدهر ذو غلظة يوما وذو لين.](paper-crops/232_midterm/09-q.png)",
     "options": [
       "![مبتدأ مرفوع](paper-crops/232_midterm/09-1.png)",
@@ -79,6 +88,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![ااه ف الشعبة](paper-crops/232_midterm/10-q.png)",
     "options": [
       "![طالبان اثنان](paper-crops/232_midterm/10-1.png)",
@@ -88,6 +98,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![كان في السوق ...........](paper-crops/232_midterm/11-q.png)",
     "options": [
       "![حمويك](paper-crops/232_midterm/11-1.png)",
@@ -97,6 +108,7 @@
     "correct_index": 1
   },
   {
+    "section": "1",
     "question_text": "![البرنامج التقني الذي يقوم على اكتشاف الأخطاء الإملائية النحويّة في النصوص ويصوها:](paper-crops/232_midterm/12-q.png)",
     "options": [
       "![برنامج ا محلل](paper-crops/232_midterm/12-1.png)",
@@ -106,6 +118,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (وأولو الأرحام بعضهم أولى ببعض في كتاب الله).](paper-crops/232_midterm/13-q.png)",
     "options": [
       "![مرفوع](paper-crops/232_midterm/13-1.png)",
@@ -115,6 +128,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (مَلَعَلّكَ تارك بَعْضَ ما يُوحئ إَِيِكَ) خبر الحرف الناسخ (لعكً):](paper-crops/232_midterm/14-q.png)",
     "options": [
       "![تارك](paper-crops/232_midterm/14-1.png)",
@@ -124,6 +138,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (يا أيها الذين آمنوا عليكم الصيامٌ).](paper-crops/232_midterm/15-q.png)",
     "options": [
       "![فاعل](paper-crops/232_midterm/15-1.png)",
@@ -133,6 +148,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 16 من الورقة الأصلية](paper-crops/232_midterm/16-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/232_midterm/16-1.png)",
@@ -142,6 +158,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![يجتمع المثنى مع جمع المذكر والأسماء 00](paper-crops/232_midterm/17-q.png)",
     "options": [
       "![رفعها بالواو](paper-crops/232_midterm/17-1.png)",
@@ -151,6 +168,7 @@
     "correct_index": 2
   },
   {
+    "section": "3",
     "question_text": "![لا تخرج من ......... إلا الكلام الطيب](paper-crops/232_midterm/18-q.png)",
     "options": [
       "![فوك](paper-crops/232_midterm/18-1.png)",
@@ -160,6 +178,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 19 من الورقة الأصلية](paper-crops/232_midterm/19-q.png)",
     "options": [
       "![حمزون](paper-crops/232_midterm/19-1.png)",
@@ -169,6 +188,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![نص السؤال 20 من الورقة الأصلية](paper-crops/232_midterm/20-q.png)",
     "options": [
       "![أباك](paper-crops/232_midterm/20-1.png)",
@@ -178,6 +198,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![أمامَ المسجد (مصلونَ) فضلاء.](paper-crops/232_midterm/21-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/232_midterm/21-1.png)",
@@ -187,6 +208,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![تُقَدَّرْ حركات الإعراب الثلاث في:](paper-crops/232_midterm/22-q.png)",
     "options": [
       "![المقصور](paper-crops/232_midterm/22-1.png)",
@@ -196,6 +218,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![نات يُذْهينَ قال تعاللىى: (إن الحسنات يُذه](paper-crops/232_midterm/23-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/232_midterm/23-1.png)",
@@ -205,6 +228,7 @@
     "correct_index": 1
   },
   {
+    "section": "3",
     "question_text": "![غمره. + فاعل مرفوع: رجعٌ أخي من سفره. اخي](paper-crops/232_midterm/24-q.png)",
     "options": [
       "![بالضمة ‎!١‏ ‏لظاهرة](paper-crops/232_midterm/24-1.png)",
@@ -214,6 +238,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 25 من الورقة الأصلية](paper-crops/232_midterm/25-q.png)",
     "options": [
       "![كلتا الطالبتان](paper-crops/232_midterm/25-1.png)",

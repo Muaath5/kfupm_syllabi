@@ -1,5 +1,6 @@
 [
   {
+    "section": "1",
     "question_text": "![الأمم الي لا تحافظ على لغتها عرضة للانحلال والتفكك.](paper-crops/222_midterm/01-q.png)",
     "options": [
       "![صح](paper-crops/222_midterm/01-1.png)",
@@ -8,6 +9,7 @@
     "correct_index": 0
   },
   {
+    "section": "1",
     "question_text": "![اللغة هي الوعاء الأول للفكر.](paper-crops/222_midterm/02-q.png)",
     "options": [
       "![اصح](paper-crops/222_midterm/02-1.png)",
@@ -16,6 +18,7 @@
     "correct_index": 0
   },
   {
+    "section": "1",
     "question_text": "![البيع والشراء لا يكونان إلا باستخدام اللغة](paper-crops/222_midterm/03-q.png)",
     "options": [
       "![صح](paper-crops/222_midterm/03-1.png)",
@@ -24,6 +27,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![(كأنَّ) حرف ناسخ يفيد:](paper-crops/222_midterm/04-q.png)",
     "options": [
       "![التوكيد](paper-crops/222_midterm/04-1.png)",
@@ -33,6 +37,7 @@
     "correct_index": 1
   },
   {
+    "section": "1",
     "question_text": "![من أدوار اللغة:](paper-crops/222_midterm/05-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/222_midterm/05-1.png)",
@@ -42,6 +47,7 @@
     "correct_index": 2
   },
   {
+    "section": "3",
     "question_text": "![لا يحل لمسلم أن يهجر (أخاه) فوق ثلاث.](paper-crops/222_midterm/06-q.png)",
     "options": [
       "![فاعل مرفوع بالألف](paper-crops/222_midterm/06-1.png)",
@@ -51,6 +57,7 @@
     "correct_index": 1
   },
   {
+    "section": "6",
     "question_text": "![يقع جبل اللوز في مدينة (تبوك).](paper-crops/222_midterm/07-q.png)",
     "options": [
       "![' ممنوع من الصرف](paper-crops/222_midterm/07-1.png)",
@@ -60,6 +67,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![(المدعي) مجرور ب:](paper-crops/222_midterm/08-q.png)",
     "options": [
       "![بالكسرة الظاهرة](paper-crops/222_midterm/08-1.png)",
@@ -69,6 +77,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 9 من الورقة الأصلية](paper-crops/222_midterm/09-q.png)",
     "options": [
       "![منصوب](paper-crops/222_midterm/09-1.png)",
@@ -78,6 +87,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![الخبر في جملة (المدينةٌ أسواقٌها كبيرةٌ)](paper-crops/222_midterm/10-q.png)",
     "options": [
       "![مفرد](paper-crops/222_midterm/10-1.png)",
@@ -87,6 +97,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![استعد ....... الشركة للمهمة الجديدة.](paper-crops/222_midterm/11-q.png)",
     "options": [
       "![مسؤولوا](paper-crops/222_midterm/11-1.png)",
@@ -96,6 +107,7 @@
     "correct_index": 1
   },
   {
+    "section": "6",
     "question_text": "![نص السؤال 12 من الورقة الأصلية](paper-crops/222_midterm/12-q.png)",
     "options": [
       "![سعاة](paper-crops/222_midterm/12-1.png)",
@@ -105,6 +117,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![لم أك كسولاً في طلب العلم. (أك):](paper-crops/222_midterm/13-q.png)",
     "options": [
       "![مجزوم بالسكون](paper-crops/222_midterm/13-1.png)",
@@ -114,6 +127,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى في سورة مريم: (قال إنما أنا رسول ريك لأهب لك غلاماً زكياً) (رسول):](paper-crops/222_midterm/14-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/222_midterm/14-1.png)",
@@ -123,6 +137,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (يوم ترى المؤمنين والمؤمنات يسى نورهم). (المؤمنات):](paper-crops/222_midterm/15-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/222_midterm/15-1.png)",
@@ -132,6 +147,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![نص السؤال 16 من الورقة الأصلية](paper-crops/222_midterm/16-q.png)",
     "options": [
       "![المهندد 500](paper-crops/222_midterm/16-1.png)",
@@ -141,6 +157,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![أخرج الغريق من البحر أخواه. (أخواه):](paper-crops/222_midterm/17-q.png)",
     "options": [
       "![فاعل مرفوع بالواو](paper-crops/222_midterm/17-1.png)",
@@ -150,6 +167,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (وفي السماء رزقكم وما توعدون). (رزقكم):](paper-crops/222_midterm/18-q.png)",
     "options": [
       "![فاعل](paper-crops/222_midterm/18-1.png)",
@@ -159,6 +177,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![تدل (صار) على:](paper-crops/222_midterm/19-q.png)",
     "options": [
       "![1 الماضي](paper-crops/222_midterm/19-1.png)",
@@ -168,6 +187,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![اخترع الآلة الحاسية ............](paper-crops/222_midterm/20-q.png)",
     "options": [
       "![طالبا الهندسة](paper-crops/222_midterm/20-1.png)",
@@ -177,6 +197,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![لقدكنتٌ أولى منكِ بالدمع مقلة ولكنّ دمي في الحوادث غال](paper-crops/222_midterm/21-q.png)",
     "options": [
       "![الخيار 1 كما ورد في الورقة الأصلية](paper-crops/222_midterm/21-1.png)",
@@ -186,6 +207,7 @@
     "correct_index": 2
   },
   {
+    "section": "7",
     "question_text": "![خبر (ليت) في جملة (ليتني أكون حيّاً):](paper-crops/222_midterm/22-q.png)",
     "options": [
       "![أكون حياً](paper-crops/222_midterm/22-1.png)",
@@ -195,6 +217,7 @@
     "correct_index": 0
   },
   {
+    "section": "7",
     "question_text": "![و(عيناك) إِنْ أبدث إليكَ معايبًا فَدَعهاء وقل يا عينٌ للئّاس أعينٌ](paper-crops/222_midterm/23-q.png)",
     "options": [
       "![3 مرف فوع با لضمة ال لمقدرة](paper-crops/222_midterm/23-1.png)",
@@ -204,6 +227,7 @@
     "correct_index": 1
   },
   {
+    "section": "7",
     "question_text": "![قال تعالى: (إِنَّ الذين جاؤوا بالإفك عصبةٌ](paper-crops/222_midterm/24-q.png)",
     "options": [
       "![جاؤوا](paper-crops/222_midterm/24-1.png)",
@@ -213,6 +237,7 @@
     "correct_index": 2
   },
   {
+    "section": "3",
     "question_text": "![قال تعالى: (وكان أبوهما صالحاً). (أبوهما):](paper-crops/222_midterm/25-q.png)",
     "options": [
       "![مرفوع بالواو](paper-crops/222_midterm/25-1.png)",
