@@ -1,0 +1,522 @@
+[
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nf=open(\"data2.txt\",\"r\")\nm=f.readlines()\nprint(len(m), end=' ')\nfor i in m:\n      print(len(i.split()), end=' ')\n```\n\nContents of `data2.txt`:\n\n```text\nHello world\nPython is fun\nAI\n```",
+    "options": [
+      "`3 11 13 2`",
+      "`3 12 14 2`",
+      "`3 2 3 1`",
+      "`3 3 4 1`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "readlines returns three strings. Splitting the lines on whitespace finds two words, then three, then one."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nd1 = {\"x\": 5, \"y\": 10}\nd2 = {\"y\": 20, \"z\": 30}\nd1.update(d2)\na = d1.get(\"y\")\nb = d1.get(\"z\", 40)\nprint(a, b)\n```",
+    "options": [
+      "`20 40`",
+      "`10 40`",
+      "`10 30`",
+      "`20 30`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "update overwrites the old y with 20 and adds z = 30. get finds z, so it does not use the default 40."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ni = 1\nwhile i < 4:\n    try:\n        print(i, end=\" \")\n        if i == 3:\n            raise ValueError (\"stop\")\n    except:\n        print(\"error\",end=\" \")\n    finally:\n        print(\"ICS104\", end=\" \")\n    i += 2\n```",
+    "options": [
+      "`1 3 stop ICS104`",
+      "`1 ICS104 3 error ICS104`",
+      "`1 3 error ICS104`",
+      "`The program will crash when i = 3`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The loop visits 1 and 3. finally runs on both iterations, and the raised ValueError at 3 triggers the except block before finally."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nd = {\"A\": {\"x\": 1, \"y\": 2}, \"B\": {\"x\": 3, \"y\": 4}}\nd[\"A\"][\"y\"] = d[\"B\"][\"x\"]\nd.update({\"C\": {\"x\": d[\"A\"][\"y\"]}})\nprint(d[\"A\"][\"x\"] + d[\"C\"][\"x\"], len(d))\n```",
+    "options": [
+      "`4 2`",
+      "`4 3`",
+      "`5 2`",
+      "`5 3`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The nested assignment sets A's y to 3. C gets x = 3 from that value, so the sum of the two selected x values is 4 and there are three outer keys."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ncom = [1, 2, 3, 4, 5]\ni = 0\nwhile i < len(com):\n    if com[i] % 2 == 0:\n        com.pop(i)\n    else:\n        i += 1\ncom.insert(1, sum(com))\nprint(com)\n```",
+    "options": [
+      "`[1, 9, 3, 5]`",
+      "`[1, 8, 3, 5]`",
+      "`[1, 9, 3, 4, 5]`",
+      "`[1, 8, 3, 4, 5]`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Removing an even item shifts the next item into the same index, which the loop checks next. The odd entries remain and sum to 9, inserted at index 1."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nf = open(\"file.txt\", \"w\")\nf.write(\"123\")\nf.close()\nf = open(\"file.txt\", \"a\")\nline = f.readline()\nprint(line)\nf.close()\n```",
+    "options": [
+      "`123`",
+      "`Empty`",
+      "`None`",
+      "It cannot read from the file: so it will generate runtime error."
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Mode a opens the file for appending, not reading. readline raises an unsupported-operation error."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ntext = \"apple,banana,grape\"\nresult = \" | \".join(text.split(\",\"))\nprint(result)\n```",
+    "options": [
+      "`apple|banana|grape`",
+      "`apple , banana , grape`",
+      "`apple | banana | grape`",
+      "`['apple', 'banana', 'grape']`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "split separates the three comma-delimited words. join inserts exactly one space, a vertical bar, and one space between them."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\n#include <stdio.h>\nvoid change(int a) {\n    a = a + 10;}\nint main() {\n    int a = 5;\n    change(a);\n    printf(\"%d\", a);\n    return 0;}\n```",
+    "options": [
+      "`15`",
+      "`5`",
+      "`10`",
+      "It will generate runtime error."
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The function receives a copy of a. Reassigning that parameter leaves main's a equal to 5."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nx = [2, 3, 5]\ndef modify(m):\n    m[2] = 10\n    m = [4, 5, 6]\nmodify(x)\nprint(x)\n```",
+    "options": [
+      "`[4, 5, 6]`",
+      "`[4, 5, 10]`",
+      "`[2, 3, 5]`",
+      "`[2, 3, 10]`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Assigning m[2] mutates the caller's list. Reassigning the local parameter m afterward does not replace the caller's reference."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nst=\"btarg\"\nwhile \"a\" in st:\n    print(st[-1],end=\" \")\n    st = st[:-1]\n```",
+    "options": [
+      "`g r a`",
+      "`r a t`",
+      "`b t a`",
+      "`t a r`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The loop prints and removes the final character while a still exists, so it prints g, r, then a and stops."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\np = {'a':1, 'b':2, 'c':1, 'd':5}\nnew_d = {}\nfor k, v in p.items():\n    new_d[v] = k\nprint( new_d)\n```",
+    "options": [
+      "`{'a':1, 'b':2, 'c':1, 'd':5}`",
+      "`{1: 'a', 2: 'b', 1: 'c', 5: 'd'}`",
+      "`{1: 'c', 2: 'b', 5: 'd'}`",
+      "It will generate runtime error."
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The duplicate value 1 becomes a duplicate key in new_d. Assigning it a second time replaces 'a' with 'c'."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint x = 5;\nif(x/2*2 == x)\n   printf(\"NR\");\nelse if(x % 2)\n   printf(\"ME\");\nelse\n   printf(\"KM\");\n   printf(\"CC\");\n```",
+    "options": [
+      "`NR`",
+      "`ME`",
+      "`KMCC`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Integer division gives 5 / 2 = 2, so the first comparison fails. The odd remainder triggers ME, and the unbraced last printf runs regardless, giving MECC."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nc = 1\nwhile (c >= 0):\n    try:\n        print(2 // c, end =\" \")\n    except ZeroDivisionError :\n        print( \"Error\", end=\" \")\n    finally:\n        print(\"F\", end=\" \")\n    c = c - 1\n```",
+    "options": [
+      "`2 F F Error`",
+      "`2 F Error`",
+      "`2 Error F`",
+      "`2 F Error F`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "For c = 1, the code prints 2 and then F. For c = 0 it prints Error from the handler and F from finally."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef f(x, y = 10):\n    return 2 * x + y\nprint(f(5), f(y = 5, x = 10))\n```",
+    "options": [
+      "`10 25`",
+      "`10 20`",
+      "`20 25`",
+      "`20 20`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "f(5) uses y = 10. The second call explicitly sets x = 10 and y = 5. Evaluating 2*x + y gives 20 and 25."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ns = \"immutable\"\ns.replace(\"m\", \"M\")\ns = s[0:4] + \"!\"\nprint(s)\n```",
+    "options": [
+      "`iMMu!`",
+      "`iMMut!`",
+      "`iMmu!`",
+      "`immu!`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "replace returns a new string; it does not modify s. The original first four letters, immu, are followed by an exclamation mark."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nw = \"pRa254BadQ\"\nfor i in range(len(w)-1):\n    if w[i].isalpha() and w[i+1].isdigit():\n        print(i,end=\" \")\n    elif w[i].isdigit() and w[i+1].isalpha():\n        print(i,end=\" \")\n```",
+    "options": [
+      "`3 6`",
+      "`2 3 4 5`",
+      "`2 5`",
+      "`a 4`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The letter-to-digit change is between indices 2 and 3. The digit-to-letter change is between indices 5 and 6."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nlab = \"Data Science 2025\"\nwords = lab.split()\nmsg = \"\"\nfor w in words:\n    if w.isalpha():\n        msg += w[::2].upper()\n    else:\n        msg += w[::3]\nprint(msg)\n```",
+    "options": [
+      "`DACN 25`",
+      "`DTSINE25`",
+      "`DTSINE22`",
+      "`DACN 22`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Alternate characters of Data and Science become DT and SINE after uppercasing. Indices 0 and 3 of 2025 supply 2 and 5."
+    ]
+  },
+  {
+    "question_text": "Consider the following two Python statements?\n\n```python\nstring1 = \"footprint\"\nstring2 = \"balloon\"\n```\n\nWhich of the following print statements would display football ?",
+    "options": [
+      "`print( string1[:4] + string2[-7:-3])`",
+      "`print( string1[:4] + string2[-7:-2])`",
+      "`print( string1[1:4] + string2[1:4])`",
+      "`print( string1[0:4] + string2[1:5])`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The first slice selects foot. On balloon, [-7:-3] selects the first four letters, ball."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\npairs = [[1, 3], [7, 4]]\ntotal = 0\nfor a in pairs:\n    total = total + max(a) - min(a)\nprint(total)\n```",
+    "options": [
+      "`6`",
+      "`5`",
+      "`4`",
+      "None of the given values is correct."
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The ranges max − min for the two inner lists are 2 and 3; their sum is 5."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nx = 5\ndef func1():\n    x = 7\n    func2()\n    print(x, end=\" \")\ndef func2():\n    global x\n    x = 10\nfunc1()\nprint(x)\n```",
+    "options": [
+      "`7 10`",
+      "`10 10`",
+      "`7 5`",
+      "`5 10`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "func1 prints its own local x = 7. func2 changes the global x to 10, which the final print then reads."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint i, count;\ncount = 0;\nfor (i = 5 ; i >= 1; i = i-2)\n   count = count + 1;\n   printf(\"%d %d \",count,i);\n```",
+    "options": [
+      "`1 5 2 3 3 1`",
+      "`3 1`",
+      "`3 -1`",
+      "`5 1`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The loop visits 5, 3, and 1. It increments count three times, then leaves i at −1. The printf is outside the loop."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ntext = \"Final\"\nvalue = 95\nprint(f'{value:*<6}{text:@>8}')\n```",
+    "options": [
+      "`****95Final@@@`",
+      "`95****@@@Final`",
+      "`95******Final@@@`",
+      "`******95Final@@@`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The integer is left-aligned in width six with four asterisks. Final is right-aligned in width eight with three at signs."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint a = 5;\ndouble b = a / 2;\ndouble c = (double)a / 2;\nprintf(\"%.1f %.1f\", b, c);\n```",
+    "options": [
+      "`2.5 2.5`",
+      "`2.0 2.5`",
+      "`2.0 2.0`",
+      "`2.5 2.0`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "In a / 2 both operands are int, so division truncates before conversion to double. The explicit cast in the other expression produces floating-point division."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ntry:\n    x = 10\n    y = \"5\"\n    z = 0\n    m = x + y\n    print (x // z)\nexcept TypeError:\n    print(\"mismatch error.\", end = \" \")\n    z = 2\nexcept ZeroDivisionError:\n    print(\"No division by zero.\", end = \" \")\n```",
+    "options": [
+      "`105 No division by zero.`",
+      "`mismatch error. No division by zero.`",
+      "`No division by zero.`",
+      "`mismatch error.`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Adding int and str raises TypeError before the division statement executes. The TypeError handler prints the mismatch message."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nplayers = {    \"Ronaldo\": {\"number\": 7, \"goals\": 3},\n               \"Messi\": {\"number\": 10, \"goals\": 2},\n               \"Mbappe\": {\"number\": 9, \"goals\": 4}   }\nresult = []\nfor name, info in players.items():\n    if 10 in info.values():\n        result.append(name)\n    else:\n        result.append(str(info[\"number\"]) + name[0])\nprint(result)\n```",
+    "options": [
+      "`['7R', 'Messi', '9M']`",
+      "`['R7', 'Messi', 'M9']`",
+      "`['Ronaldo', 'Messi', 'Mbappe']`",
+      "`['7R', '10M', '9M']`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Only Messi's inner dictionary contains the value 10. For the others the code concatenates the number and the first letter of the name."
+    ]
+  },
+  {
+    "question_text": "Consider the following Python code:\n\n```python\nwords = [\"apple\", \"banana\", \"cherry\"]\nwords.append(\"date\")\nwords.insert(1, \"elderberry\")\nwords.remove(\"banana\")\n```\n\nWhich of the following statements, if placed after the above code, will not generate an error?",
+    "options": [
+      "`w1, w2, w3 = words`",
+      "`w1, w2 = words`",
+      "`w1, w2, w3, w4, w5 = words`",
+      "`w1, w2, w3, w4 = words`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The append and insert add two items, and removing banana removes one, leaving four items for unpacking."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ns = \"hello world Hello\"\nprint(s.find(\"hello\", 1), s.rfind(\"hello\"))\n```",
+    "options": [
+      "`0 1`",
+      "`12 12`",
+      "`0 -5`",
+      "`-1 0`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "After index 0, the only similar word starts with uppercase H and does not match. The reverse search still finds the lowercase occurrence at 0."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint n = 4157;\nwhile(n % 10){\n     printf(\"%d\",n%10);\n     n = n / 10;\n     n = n - 1 ;\n}\n```",
+    "options": [
+      "`47`",
+      "`74`",
+      "`740`",
+      "`7403`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The first remainder is 7. Integer division and subtracting one change n to 414, giving 4 next. The next n is 40, and its zero remainder stops the loop."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nz = 15\ndef myst(x = 6, y = 7, z = 10):\n    z -= 5\n    return x + y * z\nvar = myst(5, y = 5, z = 5)\nprint(var, z)\n```",
+    "options": [
+      "`5 15`",
+      "`15 5`",
+      "`5 10`",
+      "`It will generate runtime error.`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The local parameter z starts at 5 and becomes 0. The return value is 5, and the global z remains 15."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nlst = [\"ics\"]\nm = [\"mark\", \"full\", \"252\", \"104\"]\nm.sort(reverse=True)\nalias = lst\nfor ind in range(0,3,2):\n    alias.append(m[ind])\n    lst.append(m[ind + 1])\nprint(alias)\n```",
+    "options": [
+      "`['ics', 'mark', '252']`",
+      "`['ics', '104', '252', 'full', 'mark']`",
+      "`['ics', 'mark', 'full', '252', '104']`",
+      "`['ics', 'full', '104']`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Both references point to the same list. The reversed lexical sort gives mark, full, 252, 104, and the pairwise appends add all four in that order."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nd = {\"a\": 1, \"b\": 2, \"c\": 3}\nx = d.pop(\"b\")\ny = d.pop(\"b\", x)\nd[\"c\"] = d.get(\"b\", y)\nprint(x, y, d)\n```",
+    "options": [
+      "`2 2 {'a': 1, 'c': 2}`",
+      "`'b' 'b' {'a': 1, 'c': 'b'}`",
+      "`2 2 {'a': 1, 'c': 3}`",
+      "`It will generate runtime error.`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The first pop returns 2 and removes b. The second pop uses default x = 2, and get likewise uses its default when looking for the absent b."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef fun(x):\n    if x % 3 == 0:\n        raise ValueError('Invalid input')\n    print(x // 3, end =',')\n    return x % 3\ntry:\n    val = 6\n    m = fun(val)\n    print (m)\n    print( m / 0)\nexcept ValueError as ve:\n    print(ve, end=\" \")\nexcept ZeroDivisionError:\n    print('Divide by zero', end =\" \")\n```",
+    "options": [
+      "`Invalid input 2 0 Divide by zero`",
+      "`Invalid input`",
+      "`Invalid input 2 0`",
+      "`Divide by zero`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "6 is divisible by 3, so fun raises ValueError before producing any output or a return value. The enclosing handler prints the message."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\n#include <stdio.h>\nint myfunc(int *a, int *b){\n    *a = *b ;\n    *b = *a ;}\nint main(){\n    int x = 1, y = 5;\n    myfunc (&x, &y);\n    printf(\"%d  %d\", x, y);\n    return 0;}\n```",
+    "options": [
+      "`1 5`",
+      "`5 1`",
+      "`1 1`",
+      "`5 5`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The first pointer assignment copies y's value 5 into x. The second copies that same 5 from x into y."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint a = 11, b = 12;\nint *pt1 = &a;\nint *pt2 = &b;\n*pt1 = b + 2;\n*pt2 = a + 3;\n*pt1 = b + 2;\nprintf(\"%d  %d \", *pt1, *pt2);\n```",
+    "options": [
+      "`19 17`",
+      "`19 14`",
+      "`16 14`",
+      "`16 17`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The writes leave a = 14, then b = 17, then a = 19. Dereferencing the pointers prints the final a and b."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ngrid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\nmod = []\nfor i in range(len(grid)):\n    mod.append(grid[i].pop(i))\nprint(mod)\n```",
+    "options": [
+      "`[1, 4, 7]`",
+      "`[2, 5, 8]`",
+      "`[1, 5, 9]`",
+      "`[3, 6, 9]`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The loop pops index i from row i, taking 1 from the first row, 5 from the second, and 9 from the third."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nwith open(\"file.txt\", \"w\") as f:\n    f.write(\"A\\n\")\n    f.write(\"B\")\nwith open(\"file.txt\", \"r\") as f:\n    x = f.read()\n    y = f.read()\nprint(len(x), len(y))\n```",
+    "options": [
+      "`3 0`",
+      "`4 0`",
+      "`3 None`",
+      "`2 1`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The first read consumes A, a newline, and B. The second read starts at the end of the file, returning an empty string."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nlist1 = [\"bananas\", \"apples\", \"grapes\"]\nlist2 = [\"bananas\", \"grapes\"]\nresult = [list1.index(x) for x in list1 if x not in list2]\nprint(result)\n```",
+    "options": [
+      "`[0]`",
+      "`[1]`",
+      "`[1,2]`",
+      "`[0,1,2]`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Only apples belongs to list1 without also belonging to list2. Its index in list1 is 1."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nm = 3\ndef f1():\n    m = m + 1\n    f2()\n    print(m, end=\" \")\ndef f2():\n    print(m, end=\" \")\nf1()\n```",
+    "options": [
+      "`3 4`",
+      "`4 4`",
+      "It will generate runtime error.",
+      "`4 3`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The assignment creates a local m in f1. The right-hand side tries to read it before assignment, raising UnboundLocalError."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint i, j, c;\nc = 0;\nfor (i = 5; i > 2; i = i-2)\n  for (j = 1; j < 4; ++j)\n      c++ ;\nprintf(\"%d\",c);\n```",
+    "options": [
+      "`6`",
+      "`8`",
+      "`9`",
+      "`5`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The outer loop runs for i = 5 and 3. The inner loop runs three times for each outer iteration, giving six increments."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndef fun(x , y):\n    if x != y:\n        return y * 2\n    return x // 2\nprint(fun( 10, 10), end = ' ')\nprint(fun( 4, 'ICS'))\n```",
+    "options": [
+      "`5 ICS`",
+      "`5 ICS2`",
+      "`5 ICSICS`",
+      "`5 ICSICS 2`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "For equal numeric arguments 10 and 10, the function returns 10 // 2. For unequal arguments it repeats the string ICS twice."
+    ]
+  }
+]

@@ -477,6 +477,33 @@
         }
       },
       {
+        "term": 241,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/241_midterm_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/242_midterm_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "final",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/242_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
         "term": 251,
         "assessment": "midterm",
         "duration_minutes": 120,
@@ -493,6 +520,31 @@
           "file": "old_exams/251_final_solution.pdf",
           "page": 1
         }
+      },
+      {
+        "term": 252,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/252_midterm_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 252,
+        "assessment": "final",
+        "duration_minutes": 100,
+        "duration_source": {
+          "file": "old_exams/252_final_solution.pdf",
+          "page": 1
+        }
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "ics104-exam-review",
+        "title": "ICS104 exam coverage and source notes",
+        "file": "archive_notes/exam-review.md"
       }
     ]
   },

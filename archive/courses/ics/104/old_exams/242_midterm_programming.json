@@ -1,0 +1,10 @@
+[
+  {
+    "question_text": "Write a Python program that implements the flowchart using nested if–else statements. Use only nested `if` and `else` for the decisions. Assume valid integer input.\n\n[![Read a. If a is at least 70, print high when a is below 90, otherwise very high. If a is below 70, print outside when a is below 30, otherwise medium.](assets/242_midterm/nested-if-flowchart.png)](assets/242_midterm/nested-if-flowchart.png)",
+    "solution": "```python\na = int(input())\nif  a >= 70:\n    if a < 90:\n       print (\"high\")\n    else:\n       print(\"very high\")\nelse:\n    if a < 30:\n       print(\"outside\")\n    else:\n       print(\"medium\")\n```"
+  },
+  {
+    "question_text": "Write a Python program that reads how many integers the user will enter, then reads them into a list and prints that list. Create a second list for the odd values. Store each as a string with the value and its zero-based index separated by a comma. Print the second list. Assume valid input.\n\n```text\nnumber of values: 7\nvalue: 6\nvalue: 9\nvalue: 4\nvalue: 12\nvalue: 11\nvalue: 8\nvalue: 3\ninitial list\n[6, 9, 4, 12, 11, 8, 3]\nodd values with index\n['9,1', '11,4', '3,6']\n```",
+    "solution": "```python\nn=int(input(\"number of values: \"))\nvalues=[]\nfor i in range(n):\n    value=int(input(\"value: \"))\n    values.append(value)\nodd_values=[]\nprint(\"initial list\")\nprint(values)\nfor ind in range(n):\n    if values[ind]%2!=0:\n        result=str(values[ind])+\",\"+str(ind)\n        odd_values.append(result)\nprint(\"odd values with index\")\nprint(odd_values)\n```"
+  }
+]

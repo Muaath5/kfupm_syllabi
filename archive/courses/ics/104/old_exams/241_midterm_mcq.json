@@ -1,0 +1,509 @@
+[
+  {
+    "question_text": "Consider the following Python code?\n\n```python\nm = int(input()) * input()\nprint(m)\n```\n\nWhat will be the output if the user enters the integer values 5 followed by 3 ?",
+    "options": [
+      "`15`",
+      "`555`",
+      "`33333`",
+      "It will generate an error."
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The first input becomes integer 5, while the second remains the string '3'. Multiplication repeats that string five times."
+    ]
+  },
+  {
+    "question_text": "How many values are printed by the following Python code?\n\n```python\ni=0\nwhile i < 4 :\n    print(i)\n    i = i+1\nwhile i <= 10 :\n    print(i)\n    i = i+1\n```",
+    "options": [
+      "`11`",
+      "`10`",
+      "`9`",
+      "It will generate an error."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The first loop prints 0 through 3 and leaves i at 4. The second prints 4 through 10, for eleven values altogether."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following python code when the input is 99 ?\n\n```python\nm = int(input())\nif m % 100 > 0:\n    if m%2 == 1 :\n        print(\"First\",end=\"\")\n    elif 3 * 33 == m:\n        print(\"Second\",end=\"\")\n    else:\n        print(\"Third\",end=\"\")\nelse:\n    print(\"Fourth\")\n```",
+    "options": [
+      "`First`",
+      "`FirstSecond`",
+      "`Third`",
+      "`Fourth`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "99 has a positive remainder modulo 100 and is odd. The first inner branch runs, so the elif is skipped."
+    ]
+  },
+  {
+    "question_text": "Variable m is assigned the integer value 78942. Which of the following statements prints 9 ?",
+    "options": [
+      "`print(m//100%100)`",
+      "`print(m//1000%10)`",
+      "`print(m//10//10//10)`",
+      "`print(m%1000//100)`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Taking the remainder modulo 1000 gives 942. Floor-dividing by 100 extracts 9."
+    ]
+  },
+  {
+    "question_text": "How many times is the word Test printed by the following Python code?\n\n```python\ni = 7\nwhile i > 0 :\n  print(\"Test\")\n  i-=2\n```",
+    "options": [
+      "`7 times`",
+      "`6 times`",
+      "`5 times`",
+      "`4 times`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The loop prints for i equal to 7, 5, 3, and 1 before subtracting down to −1."
+    ]
+  },
+  {
+    "question_text": "How many times will the following Python code print  KFUPM?\n\n```python\nfor i in range(1 , 11):\n    if i % 5 == 0:\n        break\n    print(\"KFUPM\")\n```",
+    "options": [
+      "`4 times`",
+      "`5 times`",
+      "`8 times`",
+      "`9 times`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The values 1 through 4 reach print. At 5 the break runs before print."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nflag = True\na = [5, 2, 1, 6, 3]\nidx = 0\ns = 0\nwhile flag and (idx <len(a)-1):\n    if a[idx]%2 == 1:\n        s += a[idx]\n    if a[idx]%3 == 0:\n        flag = False\n    idx += 1\nprint(s)\n```",
+    "options": [
+      "`6`",
+      "`8`",
+      "`9`",
+      "`17`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The loop adds 5 and 1, skips the even entries, and clears the flag when it reaches 6."
+    ]
+  },
+  {
+    "question_text": "What should be the value for ? in the while loop condition, in order to print 7 integer values ?\n\n```python\nn = 1\nwhile n < ? :\n    print(n + 2)\n    n = n + 1\n```",
+    "options": [
+      "`14`",
+      "`8`",
+      "`22`",
+      "`7`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The loop starts at n = 1 and increments by one. A strict upper bound of 8 includes exactly 1 through 7."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nx = 25\ny = 15\nz = 10\nif y >= z:\n    if z >= 10:\n        if z != 10:\n            print(\"10\")\n        else:\n            print(\"not 10\")\n    else:\n        print(\"z less than 10\")\nelse:\n    print(\"y less than z\")\n```",
+    "options": [
+      "`not 10`",
+      "`10`",
+      "`z less than 10`",
+      "`y less than z`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Both outer tests succeed. Because z is exactly 10, the innermost inequality is false and its else runs."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nvar = {\"James\": \"Toyota\", \"John\": \"Nissan\", \"Patrick\": \"Audi\"}\nfor c in var:\n    if \"i\" in c:\n        print(f\"{c}\", end=\" \")\n    else:\n        print(f\"{var[c]}\", end=\" \")\n```",
+    "options": [
+      "`James John Audi`",
+      "`Toyota Nissan Patrick`",
+      "`James Nissan Audi`",
+      "`The code will generate an error`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Iteration follows key insertion order. Only Patrick contains lowercase i, so the first two entries print their values and the third prints its key."
+    ]
+  },
+  {
+    "question_text": "How many times will the following Python code print  ICS?\n\n```python\nfor i in range(10):\n    if i % 3 == 0:\n        continue\n    print(\"ICS\")\n```",
+    "options": [
+      "`4 times`",
+      "`5 times`",
+      "`6 times`",
+      "`7 times`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "range(10) supplies 0 through 9. The continue skips 0, 3, 6, and 9, leaving six print calls."
+    ]
+  },
+  {
+    "question_text": "Which of the following is NOT typically considered a high-level programming language?",
+    "options": [
+      "`C++`",
+      "`Java`",
+      "Assembly language",
+      "`Python`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Assembly instructions closely reflect a processor's instruction set, so assembly is classified as a low-level language."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following python code?\n\n```python\ntemp = 65\nif temp >= 60:\n    print(\"High\",end=\"\")\nif temp >= 30:\n    print(\"Average\",end=\"\")\nelse:\n    if temp == 65:\n        print(\"Good\")\n```",
+    "options": [
+      "`High`",
+      "`HighAverage`",
+      "`HighAverageGood`",
+      "`HighGood`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The two conditions are separate if statements and both are true. Their print calls use an empty separator after the text."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nprint(f\"The student ID is s{{224:05d}}@kfupm.edu.sa\")\n```",
+    "options": [
+      "`The student ID is s00224@kfupm.edu.sa`",
+      "`The student ID is s{224:05d}@kfupm.edu.sa`",
+      "`The student ID is s22400@kfupm.edu.sa`",
+      "`The code will result in an error.`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Doubled braces in an f-string emit literal braces. The expression inside is displayed as text instead of being formatted."
+    ]
+  },
+  {
+    "question_text": "What will be the value of G3 after executing the following code?\n\n```python\nG1 = ['A+']\nG2 = ['A']\nG3 = ['B']\nG4 = G1 + G2\nG3 = G4 + G3\nG3.append('B')\nG3.pop(0)\nG3.append('D')\nG3.append('C')\nG3.remove('B')\n```",
+    "options": [
+      "`['A', 'B', 'D', 'C']`",
+      "`['A+', 'B', 'C', 'D']`",
+      "`['A', 'D', 'C']`",
+      "`['A+', 'B', 'D', 'C']`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "After concatenation there are two B entries. pop(0) removes A+, and remove('B') removes only the first B."
+    ]
+  },
+  {
+    "question_text": "What is the output after executing the following python code?\n\n```python\nLetters = [\"H\", \"L\", \"E\", \"L\", \"O\"]\nprint( Letters.index(\"E\") + Letters.count('L') )\n```",
+    "options": [
+      "`3`",
+      "`4`",
+      "`5`",
+      "It will generate an error."
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "E appears at index 2, and L appears twice. The sum is 4."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following python code?\n\n```python\nage = 20\nif age >= 0 and age <= 30:\n    if age <= 16:\n        print(\"Child\")\n    else age <= 30:\n        print(\"Young\")\nelse age > 65:\n        print(\"Senior\")\n```",
+    "options": [
+      "`Child`",
+      "`Young`",
+      "`Senior`",
+      "`It will generate an error.`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "An else clause cannot have a condition. A conditional alternative requires elif, so Python raises a syntax error before execution."
+    ]
+  },
+  {
+    "question_text": "Consider the Python code shown below:\n\n```python\nx=int(input())\nif x >= 0:\n    if x == 0 :\n        print(1)\n    else:\n        print(2)\nelse:\n    if x < 2:\n        print(3)\n    else :\n        print(4)\n```\n\nFor which values of x will the program print the value 4 ?",
+    "options": [
+      "`x < 0 or x >=2`",
+      "`x >= 2`",
+      "`x < 0`",
+      "`No value of x will make the program print 4`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The print(4) branch would require x < 0 from the outer else and x >= 2 from the inner else. Those conditions are incompatible."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ni = 1\ns = 0\nwhile i <= 2:\n    for j in range(1, 4):\n        s += j\n    i += 1\nprint(s)\n```",
+    "options": [
+      "`6`",
+      "`12`",
+      "`9`",
+      "`8`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The inner loop adds 1 + 2 + 3 on each of two outer iterations."
+    ]
+  },
+  {
+    "question_text": "Which one of the following is a valid variable name in Python?",
+    "options": [
+      "`3Class`",
+      "`while`",
+      "`price$`",
+      "`_net2sal`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "A variable name can start with an underscore and include letters and digits. The selected identifier is valid."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code if the user inputs the following values in order: 2, 3, 4, 5, -1?\n\n```python\nnumbers = [ ]\ne = 6\nwhile e > 0:\n    e = int(input(\"Enter a number: \"))\n    if e > 2:\n        numbers.append(e)\nprint(numbers)\n```",
+    "options": [
+      "`[3, 4, 5]`",
+      "`[6, 3, 4, 5]`",
+      "`[2, 3, 4, 5]`",
+      "`[6, 2, 3, 4, 5]`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Only entered values greater than 2 are appended. The final −1 ends the loop after it fails that test."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nsum = 0\nfor i in range(10, 4, -3):\n    sum += i\n    print(sum, end= \" \")\n```",
+    "options": [
+      "`10 17`",
+      "`10 17 21`",
+      "`10 19 27 34 40`",
+      "`10 19 27 34 40 45`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "range(10, 4, -3) produces 10 and 7. The cumulative totals printed are 10 and 17."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements are True ?\n\ni. The relational and equality operators do not work with strings. ii. Floating-point types should not be compared using the equality operators, due to the imprecise representation of floating-point numbers. iii. To be equal, two dictionaries must have the same set of keys and the same corresponding value for each key.",
+    "options": [
+      "ii and iii",
+      "`i and ii`",
+      "i and iii",
+      "All are True"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Python supports string comparisons. Approximate floating-point results often need a tolerance, and dictionaries compare equal when their key–value associations match."
+    ]
+  },
+  {
+    "question_text": "What is the type of error in the following print statement, if any?\n\n```python\nx = 10\ny = int (1/2)\nprint(x/y)\n```",
+    "options": [
+      "Logic error",
+      "Syntax error",
+      "Run-time error",
+      "`No error`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "int(1/2) truncates 0.5 to 0, so division by y raises ZeroDivisionError during execution."
+    ]
+  },
+  {
+    "question_text": "Which of the following arguments completes print() to output two digits after the decimal point?\n\n```python\nprint(f'{(7.0 / 3.0)_____ )\n```",
+    "options": [
+      "`.2f}'`",
+      "`2:f}'`",
+      "`:2f}'`",
+      "`:.2f}'`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The colon starts the format specifier, and .2f requests fixed-point notation with two digits after the decimal."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ns={3, 4, 4, 3, 10, 10}\ns.add(4)\ns.remove(10)\nprint(len(s))\n```",
+    "options": [
+      "`4`",
+      "`3`",
+      "`2`",
+      "`It will generate an error.`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The set starts with the three distinct values 3, 4, and 10. Adding 4 changes nothing, then removing 10 leaves two values."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following python code?\n\n```python\nm = 12\nn = 16\nfor i in range(1, m+1):\n    if((m % i == 0) and (n % i == 0)):\n        res = i\nprint(res,end= \" \")\n```",
+    "options": [
+      "`1 2 4`",
+      "`4`",
+      "`2`",
+      "`None of the given answers is correct`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Each common divisor overwrites res. The last common divisor found in ascending order is the greatest one, 4."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nmy_string = \"hello\"\nmy_string[0] = \"H\"\nprint(my_string)\n```",
+    "options": [
+      "`Hello`",
+      "`hello`",
+      "`H`",
+      "`The code will result in an error`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Strings are immutable. You can build a new string, but assigning to s[0] raises TypeError."
+    ]
+  },
+  {
+    "question_text": "Which Python expression represents the following equation?\n\n$$\\frac{6}{xy}+\\frac{4}{3m^y}$$",
+    "options": [
+      "`6/x*y+4/(3*m**y)`",
+      "`6/(x*y)+4/m**y*3`",
+      "`6/(x*y)+4/(3*m**y)`",
+      "`6/(x*y)+4/3*(m**y)`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Parenthesize the two denominators. Use ** for the exponent and * for explicit multiplication."
+    ]
+  },
+  {
+    "question_text": "What should be the values assigned to first_num and second_num so that the following Python code\n\nprints the value 12 ?\n\n```python\nfirst_num = ???\nsecond_num = ???\ncount = 0\ni = 0\nwhile i < first_num:\n    j = 1\n    while j < second_num :\n        count += 1\n        j += 1\n    i += 1\nprint(count)\n```",
+    "options": [
+      "first_num = 3 and second_num =  4",
+      "first_num = 4 and second_num = 3",
+      "first_num = 5 and second_num = 3",
+      "first_num = 3 and second_num = 5"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The outer loop runs three times and the inner loop runs for j = 1, 2, 3, and 4 each time, so the count is 12."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code fragment?\n\n```python\na = \"Dhahran\"\nb = \"Jubail\"\nc = \"Dammam\"\nif a < b:\n    print(\"DJ\", end=\"\")\nif b < c:\n    print(\"JJ\", end=\"\")\nelif a < c:\n    print(\"DD\", end=\"\")\nelse:\n    print(\"RR\", end=\"\")\n```",
+    "options": [
+      "`DJ`",
+      "`DJDD`",
+      "`RR`",
+      "`DJRR`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Dhahran sorts before Jubail, so the first test prints DJ. Jubail and Dhahran are both after Dammam, so the final else prints RR."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code ?\n\n```python\nColors= [\"Green\", \"Blue\", \"Yellow\"]\nselectedColors = Colors[1]+Colors[len(Colors)-1]\nprint(selectedColors)\n```",
+    "options": [
+      "`GreenYellow`",
+      "`BlueYellow`",
+      "`YellowBlue`",
+      "`BlueGreen`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The two selections are Colors[1] (Blue) and the last entry (Yellow). The + operator concatenates them without a space."
+    ]
+  },
+  {
+    "question_text": "Which of the following is not a valid expression? Assume x and y are integer variables.",
+    "options": [
+      "`x / (-y ** 7)`",
+      "`y / x * -2`",
+      "`x + 3y`",
+      "`(x – 3 * y)`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Python does not allow implicit multiplication as in 3y. Use 3 * y."
+    ]
+  },
+  {
+    "question_text": "What will be the value of m after executing the following Python statement?\n\n```python\nm = 2.5e3 + 2.5e1\n```",
+    "options": [
+      "`2.5e4`",
+      "`2525`",
+      "`25.75e2`",
+      "`2525.0`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "2.5e3 means 2500.0 and 2.5e1 means 25.0. Adding the floats gives 2525.0."
+    ]
+  },
+  {
+    "question_text": "Which statement adds key 'Quiz1' to the following dictionary with the corresponding value 5.0?\n\n```python\ndictionary = {\"Name\":\"John\",\"ID\":140664,'Course': 'ICS104'}\n```",
+    "options": [
+      "`dictionary.append('Quiz1',5.0)`",
+      "`dictionary['Quiz1',5.0]`",
+      "`dictionary['Quiz1'] = 5.0`",
+      "`dictionary.add('Quiz1',5.0)`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Assigning to dictionary['Quiz1'] associates the new key with the value 5.0."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nmy_dict = {'C': 'ICS104', 'dept': \"ICS\"}\nmy_dict[\"COURSE\"] = 'ICS104'\nprint(my_dict)\n```",
+    "options": [
+      "`{''COURSE'': 'ICS104', 'dept': 'ICS'}`",
+      "`{'C': 'ICS104', 'dept': 'ICS', 'COURSE': 'ICS104'}`",
+      "`{['C', 'COURSE']: 'ICS104', 'dept': 'ICS'}`",
+      "It will generate an error."
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Python dictionary keys are case-sensitive. COURSE is a new key, appended after the two existing keys."
+    ]
+  },
+  {
+    "question_text": "What are the last 2 values printed by the following Python code?\n\n```python\ni1 = 1\nwhile i1 < 19:\n    i2 = 3\n    while i2 <= 6:\n        print(i1,i2)\n        i2 = i2 + 2\n    i1 = i1 + 10\n```",
+    "options": [
+      "`18 6`",
+      "`18 5`",
+      "`11 5`",
+      "`11 6`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The outer loop uses 1 and 11, and the inner loop uses 3 and 5. The last pair is therefore 11 and 5."
+    ]
+  },
+  {
+    "question_text": "Considering operator precedence, which list orders the operators in this Python expression from higher to lower precedence?\n\n```python\nx + 1 > y * z or z == 3 and not m\n```",
+    "options": [
+      "`+, *, not, and, or, >, ==`",
+      "`*, +, >, ==, not, and, or`",
+      "`+, >, *, or, ==, and, not`",
+      "`*, +, >, ==, and, or, not`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Arithmetic binds more tightly than comparisons, followed by not, and, and or. This describes grouping by precedence; actual evaluation can short-circuit."
+    ]
+  },
+  {
+    "question_text": "Consider the following Python code:\n\n```python\nx=3\ny=7\n```\n\nWhich of the following print statements generates an error?",
+    "options": [
+      "`print( x is not y )`",
+      "`print( x is y )`",
+      "`print( x is not == y )`",
+      "`print( not ( x is y ))`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The spelling is not a valid comparison operator. You can use is not or !=, but not is not ==."
+    ]
+  }
+]

@@ -1,0 +1,457 @@
+[
+  {
+    "question_text": "What will be the output of the following C code fragment?\n\n```c\nint a=5, b=2, sum=0, i, j;\nfor( i = 3; i < 5; i++){\n    j = i;\n    while(j > 1){\n      sum = sum + j;\n      j--;}\n}\nprintf(\"%d\", sum);\n```",
+    "options": [
+      "`14`",
+      "`16`",
+      "`24`",
+      "`28`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "With i = 3, the inner loop adds 3 + 2. With i = 4, it adds 4 + 3 + 2. The total is 14."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nprint(\"Machine\"[1:5] , \"Learning\"[-5:-2] , \"ics104\"[::-4])\n```",
+    "options": [
+      "`Mach rni 4c`",
+      "`achi rnin i0`",
+      "`achi rni 4c`",
+      "`Mach rnin i0`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The three slices pick indices 1 through 4, the indicated middle of Learning, and indices 5 then 1 of ics104."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nSz = {'S':38, 'M':40, 'L':42, 'XL':44}\nprint(Sz.get('S', 100), end=' ')\nval = Sz.pop('XL', 46)\nprint(val, end=' ')\nif 'L' in Sz:\n    print(len(Sz))\n```",
+    "options": [
+      "`38 46 4`",
+      "`100 44 4`",
+      "`100 46`",
+      "`38 44 3`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "get returns the existing S value 38. pop removes XL and returns 44. Three keys remain, including L."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ns = \"abracadabra\"\ns = s.replace('a', \"\")\nprint(s.rfind('b'))\n```",
+    "options": [
+      "`4`",
+      "`0`",
+      "`-3`",
+      "`-1`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Replacing a produces 'brcdbr'. The last b is at zero-based index 4."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following C code fragment?\n\n```c\nint x = 100, y = 99;\nif (y > 99)\n  x = 99;\nif (x > 99)\n  y = 100;\n  if (x + y < 200)\n    { x++; ++y; }\n  else\n    { x--; y--; }\nprintf(\"%d, %d\", x, y);\n```",
+    "options": [
+      "`99, 99`",
+      "`100, 99`",
+      "`99, 100`",
+      "`It will generate an error.`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Without braces, the second outer if controls only y = 100. The sum is now 200, so the next if's else decrements both values from 100 to 99."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\na = [7.5, 100, 0, 'Ahmad']\ntry:\n    for elt in a:\n        if elt == 0:\n            raise ValueError(\"done\")\n        print(elt, end=' ')\nexcept ValueError as x:\n    print(x, end=' ')\n```",
+    "options": [
+      "`7.5 100 done Ahmad`",
+      "`7.5 100 done`",
+      "`7.5 100 done 0 Ahmad`",
+      "`7.5 100 done 0`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The loop prints 7.5 and 100. At zero it raises ValueError, and the handler prints the message done instead of continuing to Ahmad."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nclass Logger:\n    def log(message = \"Default\"):\n        print(message)\nobj=Logger()\nobj.log(\"Started\")\n```",
+    "options": [
+      "`Started`",
+      "`Default`",
+      "`No output`",
+      "`It will generate an error.`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Calling obj.log supplies the instance implicitly and Started explicitly. The method defines only one parameter, so the call raises TypeError."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nnames = [\"Ali\", \"Zara\", \"Omar\", \"Bilal\", \"fatima\"]\nnames.sort(key=str.lower)\nprint(names)\n```",
+    "options": [
+      "`['ali', 'bilal', 'fatima', 'omar', 'zara']`",
+      "`['Zara', 'Omar', 'fatima', 'Bilal', 'Ali']`",
+      "`['Ali', 'Bilal', 'fatima', 'Omar', 'Zara']`",
+      "`['Omar', 'fatima', 'Zara', 'Bilal', 'Ali']`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The sort compares lowercase keys but keeps each original string unchanged. Bilal and fatima sort between Ali and Omar."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nlst1 = [8, 14, 27, 30]\nfor m in range(len(lst1)):\n    if m % 2 == 0:\n        lst1[m] += m\nprint(lst1)\n```",
+    "options": [
+      "`[8, 15, 29, 33]`",
+      "`[8, 16, 29, 34]`",
+      "`[8, 15, 31, 33]`",
+      "`[8, 14, 29, 30]`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Only indices 0 and 2 satisfy the condition. Adding 0 leaves the first entry unchanged, and adding 2 changes 27 to 29."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nV = { 2:'a', 3:'b', 4:'c', 5:'d', 6:'e'}\nfor n in V.items():\n    if ((n[0]+1)%2==0):\n        print(n[1], end=\" \")\n```",
+    "options": [
+      "`b d`",
+      "`3 5`",
+      "`a c e`",
+      "`2 4 6`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The key plus one is even only when the original key is odd. Keys 3 and 5 map to b and d."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following C code fragment?\n\n```c\nint num = 75 ;\nif (num >= 70) {\n    if (num >= 90)\n        printf(\"Level 1\\n\");\n    else if (num > 75)\n        printf(\"Level 2\\n\");\n    else\n        printf(\"Level 3\\n\");}\nelse\n       printf(\"Level 4\\n\");\n```",
+    "options": [
+      "`Level 3`",
+      "`Level 4`",
+      "`Level 2`",
+      "`Level 1`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "75 reaches the nested conditions, but it is below 90 and not greater than 75, so the final nested else prints Level 3."
+    ]
+  },
+  {
+    "question_text": "Consider the following Python statement:\n\n```python\ndata = \"emp_00023_active\"\n```\n\nWhich of the following statements extracts the substring \"00023\"",
+    "options": [
+      "`data[4:8]`",
+      "`data.split(\"_\")[1]`",
+      "`data[4:-8]`",
+      "`data[5:10]`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Splitting on underscores produces ['emp', '00023', 'active']. The middle element is at index 1."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ndef my_func(a, b):\n    for idx, e in enumerate(a):\n        a[idx] += b\n        b += 1\nlist_1 = [1, 3, 5]\nx = 2\nmy_func(list_1, x)\nprint(x, list_1)\n```",
+    "options": [
+      "`2 [1, 3, 5]`",
+      "`5 [1, 3, 5]`",
+      "`2 [3, 6, 9]`",
+      "`5 [3, 6, 9]`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The function mutates the original list, adding 2, 3, and 4 to its elements. Its local b changes without reassigning x in the caller."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nD={3:'d', 1:'c', 2:'a'}\nfor h in sorted(D.values()):\n    print(h,end=\" \")\n```",
+    "options": [
+      "`d c a`",
+      "`2:a 1:c 3:d`",
+      "`a c d`",
+      "`1 2 3`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "D.values() yields d, c, and a. sorted places those values in ascending lexical order."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ndef func(a, b=3):\n    if a > b:\n        return a - b\nx, y = 4, 6\nprint(func(x), func(x, y))\n```",
+    "options": [
+      "`1`",
+      "`2`",
+      "`2 None`",
+      "`1 None`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "func(4) uses default b = 3 and returns 1. func(4, 6) reaches the end without returning a value, so it returns None."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nmyList = [6, 7]\nyourList = myList\nmyList.append( 3 )\nyourList.remove( 7 )\nmyList.insert( 1 , 2)\nprint(myList,yourList)\n```",
+    "options": [
+      "`[6, 2, 7, 3] [6]`",
+      "`[6, 3, 1] [6, 3, 1]`",
+      "`[6, 2, 3] [6, 2, 3]`",
+      "`None of the given answers is correct.`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The two names reference the same list. Appending 3, removing 7, and inserting 2 update the one shared object."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ntext = \"   #St#art H!ere!!   \"\nclean = text.strip(\" !#\")\nprint(clean)\n```",
+    "options": [
+      "`StartHere`",
+      "`#St#art H!ere!!`",
+      "`St#art H!ere`",
+      "`#StartH!ere!!`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "strip removes the specified characters only from the ends. The interior # and ! stay in place."
+    ]
+  },
+  {
+    "question_text": "What is the range of values of x so that the following C code fragment prints \"Zone 3\"?\n\n```c\nint x;\nscanf(\"%d\", &x);\nif (x >= 0 && x <= 100) {\n    if (x < 30)\n        printf(\"Zone 1\");\n    else if (x < 60)\n        printf(\"Zone 2\");\n    else\n        printf(\"Zone 3\");\n} else\n    printf(\"Out of Range\");\n```",
+    "options": [
+      "`x between 0 and 29`",
+      "`x between 30 and 59`",
+      "`x between 60 and 100`",
+      "`x greater than 100`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Zone 3 requires passing the 0-through-100 check and failing both x < 30 and x < 60. The resulting bounds are inclusive."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nlst = [10, 20, 30, 40, 50, 60, 70, 80]\nresult = lst[1:7:2]\nresult = result[::-1]\nprint(result)\n```",
+    "options": [
+      "`[70, 50, 30]`",
+      "`[80, 70, 60, 50, 40, 30, 20]`",
+      "`[60, 40, 20]`",
+      "`[50, 30, 10]`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The slice picks indices 1, 3, and 5, giving [20, 40, 60]. The reverse slice flips their order."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ndef my_function():\n    print(x)\n    x = 5\nx = 10\nmy_function()\nprint(x)\n```",
+    "options": [
+      "`10 10`",
+      "`10 5`",
+      "`5 10`",
+      "`It will generate an error.`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The assignment makes x local throughout the function. The first print attempts to read the local x before it has a value."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nn = 0\nm = 5\ntry:\n    n = m / n\nexcept ValueError:\n    n = 5\nexcept:\n    n = 10\nfinally:\n    m = 7\nprint(n, m)\n```",
+    "options": [
+      "`10 7`",
+      "`5 7`",
+      "`0 5`",
+      "`0 7`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Division by zero reaches the general except block, which sets n to 10. The finally block then sets m to 7."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements are true according to Python?",
+    "options": [
+      "When you open a file for reading, if the file does not exist, an error occurs",
+      "When you open a file for writing, if the file does not exist, a new file is created",
+      "When you open a file for writing, if the file exists, the existing file is overwritten with the new file",
+      "Each of the other statements is true."
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Read mode requires an existing file. Write mode creates a missing file and truncates an existing one, so all three statements are true."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following C code fragment?\n\n```c\nint a=2, b=15;\ndo{\n    a++; b--;\n}while (b-a > 8);\nprintf(\"%d %d\", a, b);\n```",
+    "options": [
+      "`6 11`",
+      "`5 12`",
+      "`6 12`",
+      "`5 11`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Successive differences b − a are 11, 9, and 7. The do–while loop stops after the third iteration, at a = 5 and b = 12."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nz = [[2, 3], [1, 3], [7, 4], [4, 6]]\nt = 0\nfor i in range (1,2):\n    for j in range(len(z)):\n        t = t + z[j][i]\nprint(t)\n```",
+    "options": [
+      "`14`",
+      "`30`",
+      "`18`",
+      "`16`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The outer range supplies only i = 1. Adding the second entries of all four rows gives 3 + 3 + 4 + 6 = 16."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nst=['Python', \"ics104\"]\nprint(st[0].isalnum(), st[1].islower())\n```",
+    "options": [
+      "`True True`",
+      "`True False`",
+      "`False True`",
+      "`False False`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "'Python' contains only letters. 'ics104' has lowercase cased letters, and digits are ignored by islower."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\ntry:\n    index = 10\n    if index > 5:\n        raise IndexError(\"Index out of range\")\n    print(index)\nexcept ValueError:\n    print(\"ValueError\")\nexcept IndexError:\n    print(\"IndexError\")\nexcept Exception:\n    print(\"Exception\")\n```",
+    "options": [
+      "`ValueError`",
+      "`IndexError 10`",
+      "`Index out of range 10`",
+      "`IndexError`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The raised exception is an IndexError, so its specific handler runs before the general Exception handler."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nclass BankAccount:\n    def __init__(self, deposit=500):\n        self.balance = deposit\n    def withdraw(self, amount):\n        if amount + 100 < self.balance:\n            self.balance -= amount\n    def deposit(self, amount):\n        self.balance += amount\ndeposit=1000\na = BankAccount()\nb = BankAccount()\na.withdraw(1000)\na.deposit(200)\nb.withdraw(300)\nprint(a.balance, b.balance)\n```",
+    "options": [
+      "`1200 700`",
+      "`1200 200`",
+      "`700 700`",
+      "`700 200`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Both accounts start at the default 500. The first withdrawal fails and a deposit raises its balance to 700. The second withdrawal succeeds, leaving 200."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nfile = open(\"data.txt\", \"r\")            # data.txt consists of  the following 3 lines\nk1 = file.readline ()\nk2 = file.readlines ()\nprint(len (k1), len (k2))\n```\n\nContents of `data.txt`:\n\n```text\nHello\nToday is Thursday\nAll the best\n```",
+    "options": [
+      "`6 3`",
+      "`1 2`",
+      "`6 2`",
+      "`6 6`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "readline returns 'Hello' with its newline, a string of length 6. readlines returns a list containing the two remaining lines."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nm=20\ndef modify ():\n    global m\n    m = 10\nprint(m,end=\" \")\nmodify()\nprint(m,end=\" \")\n```",
+    "options": [
+      "`20 10`",
+      "`20 20`",
+      "`10 10`",
+      "`10 20`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The first print sees 20. The global declaration lets modify reassign the same m to 10 before the second print."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nD = {'A':1, 'B':2, 'C':3, 'D':4}\nZ = {'A':5, 'C':6, 'Z':7}\nD.update(Z)\nprint(D['A'] + D['Z'])\n```",
+    "options": [
+      "`8`",
+      "`12`",
+      "`1`",
+      "`It will generate an error.`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "update overwrites A with 5 and adds Z with value 7. Their sum is 12."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nclass Employee:\n    def __init__(self, name, ID=\"001\", city=\"Dhahran\"):\n        self.name = name\n        self.ID = ID\n        self.city = city\n    def show(self):\n        print(f\"Name: {self.name}, ID: {self.ID}, City: {self.city}\")\nemployee = Employee(\"Charlie\", \"Riyadh\", city=\"002\")\nemployee.show()\n```",
+    "options": [
+      "`Name: Charlie, ID: 002, City: Riyadh`",
+      "`Name: Charlie, ID: Riyadh, City: 002`",
+      "`Name: Charlie, ID: 001, City: Dhahran`",
+      "`It will generate an error.`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The second positional argument is ID, so it receives 'Riyadh'. city is passed by keyword and receives '002'."
+    ]
+  },
+  {
+    "question_text": "What will be the value of st after executing the following Python code?\n\n```python\nlst = [\"ICS104\", \"Final\", \"Exam\"]\nwith open (\"myfile.txt\", 'w') as f:\n    for s in lst:\n         f.write (s + '$')\nwith open (\"myfile.txt\", 'r') as f:\n    line = f.readline()\n    st=\"\"\n    for m in line:\n        if not m.isalpha():\n            st = st + m\n```",
+    "options": [
+      "`\"104\"`",
+      "`\"104$$$\"`",
+      "`\"104$$$\\n\"`",
+      "It will generate an error since the file was not closed"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The file contains ICS104$Final$Exam$. The code collects the digits and separators while skipping every alphabetic character."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nclass Tracker:\n    log_level = \"Info\"\n    def __init__(self, log=None):\n        self.log = log\n        if self.log != None:\n            Tracker.log_level = log\nt1 = Tracker()\nprint(Tracker.log_level,end=\" \")\nTracker.log_level=\"Debug\"\nt2 = Tracker(\"End\")\nprint(Tracker.log_level, t2.log)\n```",
+    "options": [
+      "`Info End End`",
+      "`None End End`",
+      "`None Debug End`",
+      "`Info Debug End`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The first object leaves the class log level as Info. Constructing the second with End changes the class log level to End and also stores End on that object."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following Python code?\n\n```python\nclass Demo:\n    counter = 0\n    def __init__(self):\n        Demo.counter = self.counter + 1\na = Demo()\nb = Demo()\nprint(Demo.counter, a.counter, b.counter)\n```",
+    "options": [
+      "`0 1 2`",
+      "`2 0 0`",
+      "`2 2 2`",
+      "`It will generate an error.`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Each construction increments the shared class counter. Neither instance defines its own counter, so all three lookups give 2."
+    ]
+  },
+  {
+    "question_text": "When executing the following Python code, What should be xxxxxx\n\nto have the following output: [3, 7, 11]\n\n```python\nx=[2*i+1 for i in xxxxxx ]\nprint(x)\n```",
+    "options": [
+      "`[3, 7, 11]`",
+      "`[1, 3, 5]`",
+      "`[1, 3, 6]`",
+      "`[1, 2, 5]`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Substituting 1, 3, and 5 into 2*i + 1 gives 3, 7, and 11 respectively."
+    ]
+  }
+]

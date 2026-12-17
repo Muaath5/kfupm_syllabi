@@ -1,0 +1,38 @@
+[
+  {
+    "question_text": "What is the output of this Python code?\n\n```python\nlst = [11, 22, 33]\nfor i in range(-1, 1):\n    for j in range(i, 1):\n        print(lst[j], end=\" \")\n```",
+    "solution": "```text\n33 11 11\n```"
+  },
+  {
+    "question_text": "What is the output of this Python code?\n\n```python\ndic={'A':10, 1:'B', 'C':20}\ndic['B'] = 7\ndic[1] = 10\nfor n in reversed(dic):\n     print(n,end=' ')\n```",
+    "solution": "```text\nB C 1 A\n```"
+  },
+  {
+    "question_text": "What is the output of this Python code?\n\n```python\nmy_list = [1, 'ics']\nmy_list.pop(1)\nprint(my_list)\nif 'ics' in my_list:\n    my_list.remove('ics')\n    print(my_list)\nelse:\n    print(\"Error\")\n```",
+    "solution": "```text\n[1]\nError\n```"
+  },
+  {
+    "question_text": "What is the output of this Python code?\n\n```python\nx = 3\ny = 7\nif x * 2 != y:\n    if y // 2 == x:\n        y = x + y\n        x = y + 1\n    else:\n        x = y - x\n        y = x +1\nelse:\n    y = x + y\nprint(x,y)\n```",
+    "solution": "```text\n11 10\n```"
+  },
+  {
+    "question_text": "What is the output of this Python code?\n\n```python\ni = 0\nwhile i < 6:\n    if i == 4:\n        break\n    if i % 2 == 0:\n        i += 1\n        continue\n    print(i)\n    i += 1\n```",
+    "solution": "```text\n1\n3\n```"
+  },
+  {
+    "question_text": "What is the output of this Python code?\n\n```python\nx = 6\nif x < 12:\n    print(x, end=' ')\n    y = 3\n    while y < 6:\n        print(y, end=' ')\n        y += 1\n    x += 3\n```",
+    "solution": "```text\n6 3 4 5\n```"
+  },
+  {
+    "question_text": "What is the output of this Python code?\n\n```python\nx = 9 ** 1/2 + 4 > 9 ** (1/2) + 4\nprint(x)\n```",
+    "solution": "```text\nTrue\n```"
+  },
+  {
+    "question_text": "What is the output of this Python code?\n\n```python\nx = 5\ny = \"5\"\nz = [1, 20, 3]\na = [2, 2, 3]\nresult1 = x == y\nresult2 = z < a\nresult3 = str(x) >= y\nprint(result1, result2, result3)\n```",
+    "solution": "```text\nFalse True True\n```"
+  },
+  {
+    "question_text": "What is the output of this Python code?\n\n```python\nprint(4368 % 100 //10)\nprint(7845 // 100 % 10)\n```",
+    "solution": "```text\n6\n8\n```"
+  }
+]

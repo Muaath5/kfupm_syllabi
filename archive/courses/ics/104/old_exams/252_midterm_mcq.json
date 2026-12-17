@@ -1,0 +1,483 @@
+[
+  {
+    "question_text": "Consider the following function calls:\n\n```python\n1. float('35')       2. float(20)       3. int (15.7)         4. int('19.0')\n```\n\nWhich call will result in an error?",
+    "options": [
+      "`1 only`",
+      "`1 and 3`",
+      "`1 and 4`",
+      "`4 only`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "int accepts an integer-form string, but '19.0' includes a decimal point and raises ValueError. The other three conversions succeed."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nd={7:4, 6:3, 4:7}\nd[4] = 50\ndel d[7]\nd[2] = 8\nprint(d)\n```",
+    "options": [
+      "`{50: 4, 6: 3, 8: 2}`",
+      "`{6: 3, 4: 7, 4: 50, 2: 8}`",
+      "`{6: 3, 4: 50, 2: 8}`",
+      "It will generate an error"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Updating key 4 preserves its position, deleting 7 removes its entry, and assigning to new key 2 appends it."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ns = \"Hi2U#ok\"\ncount = 0\nfor ch in s:\n    if ('A' <= ch <= 'Z') or ('a' <= ch <= 'z'):\n        count += 1\nprint(count)\n```",
+    "options": [
+      "`3`",
+      "`4`",
+      "`5`",
+      "`6`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The uppercase and lowercase comparisons count H, i, U, o, and k. Digits and punctuation fail both tests."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nmk = [1, 2, 4, 5]\ncd = [2, 4, 5, 1]\nrslt = cd + mk\nprint(rslt.index(2), rslt.index(1), rslt.index(5))\n```",
+    "options": [
+      "`0 0 2`",
+      "`1 0 3`",
+      "`0 3 2`",
+      "`1 4 3`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Concatenation starts with cd, so the first positions of 2, 1, and 5 are 0, 3, and 2."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\norder_id = 450\nreceipt = order_id + \"USD\"\nprint(receipt)\n```",
+    "options": [
+      "`450USD`",
+      "`\"450USD\"`",
+      "`450 + USD`",
+      "It will generate runtime error."
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Python cannot concatenate an integer and a string using +. The assignment raises TypeError."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ns = \"DataScience\"\nprint(s[-len(s)] + s[1] + s[-2])\n```",
+    "options": [
+      "`DDe`",
+      "`Dae`",
+      "`Dac`",
+      "It will generate runtime error."
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The indices select the first character D, the second character a, and the second-to-last character c."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nnum = 5\nz = 3.785\nprint(f\"{z:.1f}{num:04d}\")\n```",
+    "options": [
+      "`3.75.0000`",
+      "`3.80005`",
+      "`3.8    5`",
+      "`3.78500005`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The float rounds to one decimal place as 3.8, and the integer is padded to four digits as 0005. No separator is inserted."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ntemperature = 100\nstate = \"\"\nif temperature <= 0:\n    state = \"solid\"\nelse:\n    if temperature < 100:\n        state = \"liquid\"\n    else:\n        state = \"gas\"\nprint(f\"state = {state}\")\n```",
+    "options": [
+      "`state = solid`",
+      "`state = liquid`",
+      "`state = gas`",
+      "`state =`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "100 fails both temperature <= 0 and temperature < 100. The nested else sets the state to gas."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nscores = {3: 2, 4: 1, 2: 5}\ntotal = 0\nfor num in scores:\n    total += num\nprint(total)\n```",
+    "options": [
+      "`8`",
+      "`9`",
+      "`17`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Iteration over a dictionary supplies keys. Their sum is 3 + 4 + 2 = 9."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nword = \"dAta\"\nif \"a\" in word:\n    print(\"A\")\n    if \"A\" in word:\n        print(\"B\")\n    if word[2] in \"aeiou\":\n        print(\"C\")\n    else:\n        print(\"D\")\nelse:\n    print(\"E\")\n```",
+    "options": [
+      "`A only`",
+      "`A and B`",
+      "`A and B and D`",
+      "`E only`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The word contains both lowercase a and uppercase A, so A and B are printed. At index 2 is t, a consonant, so the inner else prints D."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\na = [4, 2, 6]\nb = a\nc = [4, 2, 6]\nprint(a == c, a is c, a is b)\n```",
+    "options": [
+      "`True False True`",
+      "`True True True`",
+      "`False False True`",
+      "`True False False`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "a and c have equal values but distinct identities. b is another name for a, so a is b is true."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nprint(\"WeLcome\" == \"WelCome\", \"5\" > \"49\")\n```",
+    "options": [
+      "`False False`",
+      "`False True`",
+      "`True True`",
+      "`True False`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "String equality is case-sensitive. Lexicographic comparison decides '5' > '49' at the first character, since '5' is greater than '4'."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following python code?\n\n```python\nm = 7\nt = 5\nu = 3\nresult = t // 2 * 2  - u % m\nprint(result)\n```",
+    "options": [
+      "`5`",
+      "`2`",
+      "`4`",
+      "`1`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Compute 5 // 2 = 2, multiply by 2, then subtract 3 % 7 = 3. The result is 1."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ncount = 0\nfor i in range(10, -1, -3):\n     count += 1\nprint(count,i)\n```",
+    "options": [
+      "`4 -1`",
+      "`4 1`",
+      "`4 0`",
+      "`11 0`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The range yields 10, 7, 4, and 1. count is 4 and i retains its last assigned value, 1."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following python code?\n\n```python\nprint(2 + 10 // 2 + 7 % 2 ** 2)\n```",
+    "options": [
+      "`10`",
+      "`9`",
+      "`8`",
+      "`7`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Evaluate 2 ** 2 first. Then 10 // 2 is 5 and 7 % 4 is 3. The sum is 10."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following python code?\n\n```python\nprint(\"Hello\\nWorld\", end='\\t')\nprint(\"ICS\")\n```",
+    "options": [
+      "`Hello World ICS`",
+      "```text\nHello\nWorld\tICS\n```",
+      "`Hello\\nWorld\\tICS`",
+      "`It generates SyntaxError.`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The newline embedded in the first string places World on the second line. The first print ends with a tab, so ICS follows it on that line."
+    ]
+  },
+  {
+    "question_text": "According to Python's naming rules, which of the following is a valid variable name?",
+    "options": [
+      "`2_level_index`",
+      "`_if`",
+      "`is`",
+      "`total-cost`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "_if is valid because an underscore may start an identifier, and the full name is distinct from the keyword if."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndata = [8, 3]\noutput = []\ni = 0\nwhile i < len(data):\n    curr = data[i]\n    if curr % 2 == 0:\n        output.append(curr)\n        i += 1\n    else:\n        output.append(-1)\n        i += 2\nprint(output)\n```",
+    "options": [
+      "`[8, -1]`",
+      "`Infinite Loop`",
+      "`[8, 3, -1]`",
+      "`[8]`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "8 is even and is copied into the output. At 3 the code appends −1 and advances i beyond the list."
+    ]
+  },
+  {
+    "question_text": "Given the following Python code, how many times is \"KFUPM\" printed?\n\n```python\nfor i in range(1, 5, 2):\n    for j in range(5, 0, -1):\n        print(\"KFUPM\")\n```",
+    "options": [
+      "`5 times`",
+      "`7 times`",
+      "`4 times`",
+      "`10 times`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The outer loop runs twice and the inner loop runs five times per outer iteration."
+    ]
+  },
+  {
+    "question_text": "Consider the Python code shown below:\n\n```python\nx = int(input(\"Enter value: \"))\nprint(x)\n```\n\nWhat happens if the user enters the letter A as input?",
+    "options": [
+      "`It prints A`",
+      "It prints the code of A which is 65.",
+      "It generates runtime error.",
+      "It generates SyntaxError."
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "input returns the string 'A'. int('A') raises ValueError at runtime before print runs."
+    ]
+  },
+  {
+    "question_text": "Given a non-negative variable m, which expression has the range of  5 to 10?",
+    "options": [
+      "`m % 5`",
+      "`m % 10`",
+      "`m % 11`",
+      "`(m % 6) + 5`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "For nonnegative integer m, m % 6 ranges from 0 through 5. Adding 5 shifts the range to 5 through 10."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\na = 17\nb = 5\nc = 2\nprint((a // (b - c) == 5) or (a % b + a // b > 6 and b - c == 3))\n```",
+    "options": [
+      "`True`",
+      "`False`",
+      "`5`",
+      "It generates runtime error."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The left side of or is true because 17 // (5 − 2) is 5. Python short-circuits the right side."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nset1 = set([2,4,5,2,4,6])\nset2 = {1, 2, 6, 2, 6}\nprint(len(set1),len(set2),len(set1.intersection(set2)))\n```",
+    "options": [
+      "`4 3 2`",
+      "`6 5 3`",
+      "`4 3 1`",
+      "`6 5 0`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Sets deduplicate their values. The intersection contains only 2 and 6, while the two sets have four and three elements."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ndata = [0]\nif data:\n    if data[0]:\n        print(\"Inner True\")\n    else:\n        print(\"Inner False\")\nelse:\n    print(\"Outer False\")\n```",
+    "options": [
+      "`Inner True`",
+      "`Inner False`",
+      "`Outer False`",
+      "`It will generate runtime error.`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The nonempty list is truthy, so the outer if runs. Its first element is zero, which is false in the inner test."
+    ]
+  },
+  {
+    "question_text": "What is the order of evaluation of the following Python expression?\n\n```python\n((12 // 4) ** 2 ) + ( 7 - 5 / 2 ) * 2.0\n```",
+    "options": [
+      "`**, *, //, /, +, -`",
+      "`**, //, /, *, +, -`",
+      "`//, **,*, /, -, +`",
+      "`// , **, /, -, *, +`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Python evaluates the left operand of + first. The operators are floor division, exponentiation, ordinary division, subtraction, multiplication, and finally addition."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nst=\"\"\norig =\"ics104\"\nfor i in range(4, -1, -2):\n    st = st + orig[i]\nprint(st)\n```",
+    "options": [
+      "`1sci`",
+      "`01sci`",
+      "`401sci`",
+      "`0si`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The range visits indices 4, 2, and 0. Those characters of 'ics104' are 0, s, and i."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ntemp = [10, 12, 10, 12]\ntemp.pop(1)\ntemp.append(temp[1])\ntemp.remove(10)\nprint(len(temp),temp.count(10),temp[2])\n```",
+    "options": [
+      "`3 0 12`",
+      "`4 2 10`",
+      "`3 2 10`",
+      "`4 1 12`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "pop removes the first 12. The append copies the next 10, then remove deletes just the first 10, leaving [10, 12, 10]."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nset1 = set(['ICS', '104', 'ISE', '291'])\nset2 = {'COE', '292', 'ICS'}\nset1.update(set2)\nset1.add('104')\nprint(len(set1))\n```",
+    "options": [
+      "`8`",
+      "`7`",
+      "`6`",
+      "`5`"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The update adds COE and 292, while ICS is already present. Adding 104 again does not increase the size."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ns = \"Python\"\ns[0] = \"J\"\nprint(s)\n```",
+    "options": [
+      "`Jython`",
+      "`Python`",
+      "`Pjython`",
+      "It will generate runtime error."
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "A Python string cannot be changed by index assignment. The attempted mutation raises TypeError."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ngrade = 65\nif grade < 50:\n  print(\"Fail\",end=\"\")\nelif grade < 70:\n  print(\"Good\",end=\"\")\nif grade < 70:\n  print(\"Good\",end=\"\")\nelif grade < 80:\n  print(\"Very Good\")\n```",
+    "options": [
+      "`GoodGoodVery Good`",
+      "`GoodGood`",
+      "`GoodVeryGood`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The first if–elif selects Good. The second is a separate if that also selects Good. Neither print adds a separator."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nx = 10\nif x < 5:\n    print(\"M\")\n    if x < 10:\n        print(\"T\")\n    elif x == 10:\n        print(\"A\")\n    else:\n        print(\"D\")\n```",
+    "options": [
+      "`T`",
+      "`A`",
+      "`D`",
+      "`No output.`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The only outer condition, x < 5, is false. All print calls are inside that block, so nothing is printed."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nmy_list = [12, 9, 6, 3]\nmy_list[3] = my_list[3] // 3\nmy_list[1] = my_list[3] + 1\nmy_list[2] = my_list[1] - 1\nprint(my_list)\n```",
+    "options": [
+      "`[12, 2, 1, 1]`",
+      "`[8, 4, 6, 1]`",
+      "`[3, 2, 2, 3]`",
+      "`[12, 4, 8, 1]`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The assignments set elements at indices 3, 1, and 2 to 1, 2, and 1 respectively. Index 0 stays 12."
+    ]
+  },
+  {
+    "question_text": "Which of the following is the correct condition for a sentinel-controlled loop where 0 is the sentinel\n\nvalue?",
+    "options": [
+      "`while number == 0:`",
+      "`while number != 0:`",
+      "`while True:`",
+      "`while number > 0:`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The loop body should continue for each value except the sentinel. It therefore runs while number != 0."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nwords = [\"Cat\", \"Dog\", \"Bird\", \"Fish\"]\ni = 0\nj = 0\nwhile i < 4:\n    while j < i:\n        print(words[j], end=\"\")\n        j = j + 1\n    i = i + 1\n```",
+    "options": [
+      "`infinite loop`",
+      "`CatDogBird`",
+      "`CatDogBirdFish`",
+      "`CatCatCatDogDogDog`"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "j is not reset. As i grows from 1 to 3, the inner loop prints Cat, Dog, and Bird one at a time."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\np = 1\nnum = 2\nwhile num < 11:\n  num = num + p\n  print(num,end=\"  \")\n  p += 2\nprint(p)\n```",
+    "options": [
+      "`3  6  11  7`",
+      "`3  6  9  7`",
+      "`3  6  11  5`",
+      "`3  6  9  5`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Successive additions use p = 1, 3, and 5, making num = 3, 6, and 11. The final increment leaves p = 7."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\ns = 0\nfor m in range(1, 8):\n    if m == 2:\n        continue\n    s += m\n    if m == 5:\n        break\nprint(s)\n```",
+    "options": [
+      "`13`",
+      "`9`",
+      "`8`",
+      "`14`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The continue skips 2. The break comes after adding 5, so the sum includes 1, 3, 4, and 5."
+    ]
+  },
+  {
+    "question_text": "What is the output of the following Python code?\n\n```python\nx = 5\nif x > 3:\n    print(\"A\",end=\"\")\nelif x > 4:\n    print(\"B\",end=\"\")\nelif x > 2:\n    print(\"C\",end=\"\")\nelse:\n    print(\"D\")\n```",
+    "options": [
+      "`A`",
+      "`AB`",
+      "`ABC`",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Only the first true branch runs in an if–elif chain. Here x > 3 is already true."
+    ]
+  }
+]
