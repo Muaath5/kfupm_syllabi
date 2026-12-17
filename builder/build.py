@@ -882,6 +882,7 @@ def build(root=ROOT):
     for item in (root/'archive'/'courses').rglob('*'):
         require(not item.is_symlink(), f'{item}: symlinks are forbidden')
     shutil.copyfile(root/'CNAME', output/'CNAME')
+    shutil.copyfile(root/'SKILL.md', output/'SKILL.md')
     catalog, index = catalog_page(courses,departments,majors,plans)
     (output/'index.html').write_text(shell(root,assets,'catalog','Courses',catalog,site,data=index),encoding='utf-8')
     (output/'compare').mkdir()
