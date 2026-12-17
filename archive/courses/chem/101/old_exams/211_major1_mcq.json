@@ -9,6 +9,7 @@
       "II, IV, and V"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "Souring, browning, and burning produce new substances. Dissolving salt and breaking glass are physical changes in this question."
     ]
@@ -23,6 +24,7 @@
       "III"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "The sand makes the original mixture heterogeneous. It stays on the filter while the dissolved sugar passes through with the water as a homogeneous solution."
     ]
@@ -37,6 +39,7 @@
       "8.9 × 10¹⁰ kg/hour"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "Multiply 7.0 million barrels per day by 159 L per barrel and 0.80 kg/L, then divide by 24 h/day."
     ]
@@ -51,6 +54,7 @@
       "287K"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "Use \n\n$$T_K=(T_F-32)\\times 5/9+273.15$$\n\n. At −40 °F the Celsius reading is also −40, giving about 233 K."
     ]
@@ -65,6 +69,7 @@
       "3.0832 × 10³"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "The denominator is 0.005, which has one significant figure. The unrounded quotient is about 3,083, so report $3\\times 10^3$."
     ]
@@ -79,6 +84,7 @@
       "only II is false."
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Chadwick discovered the neutron. Carbon allotropes contain a single element, and Dalton's theory is consistent with conservation of mass."
     ]
@@ -93,6 +99,7 @@
       "I and III only"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Millikan measured the electron's charge, and negatively charged beta particles are repelled by a negative plate. Rutherford's scattering experiment established a small positive nucleus."
     ]
@@ -107,6 +114,7 @@
       "32 protons, 44 neutrons, and 34 electrons"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Selenium has atomic number 34, so the isotope has $78-34=44$ neutrons. The 2− charge gives it 36 electrons."
     ]
@@ -121,6 +129,7 @@
       "Sb-120"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Solve \n\n$$121.759788=0.5721(120.903818)+0.4279m$$\n\n to get about 122.90 amu, corresponding to Sb-123."
     ]
@@ -135,6 +144,7 @@
       "Al₂(CO₃)₃(s) aluminium carbonate"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "IO₃⁻ is iodate, so NH₄IO₃ is ammonium iodate. Iodite is IO₂⁻."
     ]
@@ -149,6 +159,7 @@
       "CoP"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Three Co²⁺ ions balance two PO₃³⁻ ions, giving Co₃(PO₃)₂."
     ]
@@ -163,6 +174,7 @@
       "8"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "The balanced coefficients are 2, 6, 10, 6, 10, and 1 in the given order. Ten carbon atoms leave as ten CO molecules."
     ]
@@ -177,6 +189,7 @@
       "80.02%"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "Cr³⁺ and S²⁻ give Cr₂S₃. Sulfur contributes $3(32.06)/(2(52.00)+3(32.06))\\times100\\%$."
     ]
@@ -191,6 +204,7 @@
       "1.35 × 10²⁴"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "Divide 25.0 g by the molar mass of (NH₄)₃PO₄, then multiply by 12 hydrogen atoms per formula unit and Avogadro's constant."
     ]
@@ -205,6 +219,7 @@
       "C₅H₉N"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "Convert the three product masses to about 0.0525 mol C, 0.1226 mol H, and 0.0175 mol N. Dividing by the smallest gives 3:7:1."
     ]
@@ -219,6 +234,7 @@
       "81.5 g"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "The theoretical CaO mass is $35.2/0.825$ g. Convert that mass to moles of CaO, then use the 1:1 ratio to find the CaCO₃ mass."
     ]
@@ -233,6 +249,7 @@
       "O₂(g)"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "F goes from oxidation state 0 in F₂ to −1 in F⁻. The substance that is reduced is the oxidizing agent."
     ]
@@ -247,6 +264,7 @@
       "I and IV only"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "The two aqueous acid/base solutions form ions. Pure HCl is listed as a gas and ethanol stays molecular. HCl dissolved in water would be a strong electrolyte."
     ]
@@ -261,6 +279,7 @@
       "+5"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "Assign +1 to K and −2 to each O. Bromine must be +7 to make KBrO₄ neutral."
     ]
@@ -275,6 +294,7 @@
       "21.66 g"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "Iodide limits the reaction. Divide its moles by two and multiply by the molar mass of PbI₂ to obtain about 13.83 g."
     ]

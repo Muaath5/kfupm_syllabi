@@ -9,6 +9,7 @@
       "N₂O₅"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Use $M=mRT/(PV)$. The given mass, pressure, temperature, and volume give about 76.3 g/mol, matching N₂O₃."
     ]
@@ -23,6 +24,7 @@
       "21.4 L"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Convert Al mass to moles and apply the 3:4 O₂-to-Al ratio. Use $V=nRT/P$ with 245 mmHg converted to atm."
     ]
@@ -37,6 +39,7 @@
       "4.50 seconds"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Time is proportional to the square root of molar mass for a fixed volume. $25.0\\sqrt{16.04/44.01}=15.1$ s."
     ]
@@ -51,6 +54,7 @@
       "II and III only"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Only II is correct. Molecular speed varies as $1/\\sqrt M$. Attractive forces and high pressure at low temperature make real gases depart from the ideal model."
     ]
@@ -65,6 +69,7 @@
       "0.25 atm"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Use the formula and mole ratios printed in the problem. The 150 g corresponds to about 2.50 mol reactant, giving 7.49 mol N₂. Then \n\n$$P_{N_2}=n_{N_2}RT/V\\approx0.74$$\n\n atm."
     ]
@@ -79,6 +84,7 @@
       "W < 0, ΔU = 0"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Work done by the system is negative under the chemistry sign convention. With $q=0$, $\\Delta U=w$, so both are negative."
     ]
@@ -93,6 +99,7 @@
       "1.13 × 10¹ kJ"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "3.00 g CO is 0.107 mol. Apply −624.7 kJ per 2 mol CO to obtain −33.5 kJ."
     ]
@@ -107,6 +114,7 @@
       "-314 kJ/mol"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Water and the calorimeter gain about 111.8 kJ. Divide by the methanol burned, about 0.156 mol, and use a negative sign for the reaction."
     ]
@@ -121,6 +129,7 @@
       "-255 kJ"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Add twice the first equation, reverse the second, and add half of the third. Intermediates cancel, giving −580.5 kJ."
     ]
@@ -135,6 +144,7 @@
       "-1103.84 kJ"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Subtract the sum for 2 H₂O and 2 SO₂ from the sum for 2 H₂S and 3 O₂. The standard formation enthalpy of elemental O₂ is zero."
     ]
@@ -149,6 +159,7 @@
       "2.25 × 10¹⁶ photons"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "Divide 0.366 J by the energy per photon, $hc/(655\\,\\mathrm{nm})$."
     ]
@@ -163,6 +174,7 @@
       "5"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "Apply the hydrogen Rydberg equation with $n_i=6$ and 410.2 nm. The matching final level is $n_f=2$."
     ]
@@ -177,6 +189,7 @@
       "8.5 × 10⁻¹⁷ J"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "Subtract the binding energy, $4.0(1.602\\times10^{-19})$ J, from the photon energy $hc/\\lambda$."
     ]
@@ -191,6 +204,7 @@
       "II, III and IV only"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "Higher frequency means higher photon energy. Emission lowers atomic energy and can take hydrogen from $n=4$ to $n=2$."
     ]
@@ -205,6 +219,7 @@
       "4 1 1 -1/2"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Fe in FeBr₃ is Fe³⁺, or 3d⁵. In the usual orbital-box convention, the fifth electron occupies $m_l=+2$ with spin +½."
     ]
@@ -219,6 +234,7 @@
       "V⁺"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Neutral Cr has [Ar] 3d⁵ 4s¹, giving six unpaired electrons."
     ]
@@ -233,6 +249,7 @@
       "Al < Mg < Si"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "All three have 36 electrons. A higher proton count pulls the same electron population closer, so Rb⁺ is smallest and Br⁻ largest."
     ]
@@ -247,6 +264,7 @@
       "silicon releases less energy when receive the electron as compared to phosphorus."
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "P has a half-filled 3p³ subshell. The added electron must pair in an occupied orbital, increasing repulsion."
     ]
@@ -261,6 +279,7 @@
       "Na⁺"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Among these species, Mg²⁺ has a neon-like electron shell and the greatest nuclear charge acting on that shell."
     ]
@@ -275,6 +294,7 @@
       "Mg"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "The large jump after IE₃ indicates three valence electrons. The given values match Al."
     ]

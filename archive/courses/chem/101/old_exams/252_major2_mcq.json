@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "What height of a methanol (CH₃OH) column is supported by 1 atm? Use a density of 0.787 g/cm³, a gravitational acceleration of 9.80665 m/s², and 1 atm = 101325 Pa.",
+    "options": [
+      "13.1 m",
+      "62.2 m",
+      "43.4 m",
+      "22.8 m",
+      "10.7 m"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Use hydrostatic pressure, $P=\\rho gh$. The density is 787 kg/m³, so $h$ is 101325 Pa divided by 787 kg/m³ and 9.80665 m/s², about 13.1 m."
+    ]
+  },
+  {
+    "question_text": "A 0.100 g of an unknown gas occupies a volume of 22.1 mL and exerts a pressure of 1.02 atm at 24°C. Identify this unknown gas.",
+    "options": [
+      "SF₄",
+      "S₂F₃",
+      "SF₂",
+      "SF₃",
+      "S₂F₄"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Use $n=PV/(RT)$ with 0.0221 L and 297.15 K. Divide 0.100 g by the resulting moles to obtain about 108 g/mol, consistent with SF₄."
+    ]
+  },
+  {
+    "question_text": "The temperature in the stratosphere region is −23°C. Calculate the root mean square speed of ozone, O₃, molecules in the stratosphere region. [See Periodic Table for the value of R]",
+    "options": [
+      "360 m/s",
+      "440 m/s",
+      "150 m/s",
+      "101 m/s",
+      "535 m/s"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Use the root-mean-square speed, $u=\\sqrt{3RT/M}$, with 250.15 K and a molar mass of 0.0480 kg/mol to obtain about 360 m/s."
+    ]
+  },
+  {
+    "question_text": "When equal masses of N₂(g) and NH₃(g) are placed in separate containers of equal volume at the same temperature, which of the following statements is correct?",
+    "options": [
+      "The pressure in the NH₃ container is greater than N₂ container.",
+      "There are more N₂ molecules than NH₃ molecules.",
+      "The average speed of the NH₃ molecules is less than N₂ molecules.",
+      "The average kinetic energy of N₂ molecules is greater than NH₃ molecules.",
+      "The pressures of both gases are the same."
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "An equal mass of NH₃ contains more moles because NH₃ has a lower molar mass. At the same temperature and volume, the larger amount gives higher pressure."
+    ]
+  },
+  {
+    "question_text": "A certain volume of CO₂(g) effuses through a tiny hole in 25.0 seconds. How long would it take for the same volume of CH₄(g) to effuse under the same conditions?",
+    "options": [
+      "15.1 seconds",
+      "41.4 seconds",
+      "9.11 seconds",
+      "68.6 seconds",
+      "4.50 seconds"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "For the same volume, the effusion time is proportional to the square root of molar mass. The time is 25.0 s × √(16.04/44.01) = 15.1 s."
+    ]
+  },
+  {
+    "question_text": "A system absorbs 42.8 kJ of heat while performing 13.1 kJ of work on the surroundings. What is the change in internal energy (∆U)?",
+    "options": [
+      "+29.7 kJ",
+      "+55.9 kJ",
+      "-29.7 kJ",
+      "-55.9 kJ",
+      "+42.8 kJ"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "The absorbed heat is +42.8 kJ and work done by the system is −13.1 kJ. Their sum is +29.7 kJ."
+    ]
+  },
+  {
+    "question_text": "In the following thermochemical reaction, 701 kJ of heat was evolved when SO₂ gas  \nburned in excess oxygen. Calculate the mass in grams of SO₂ burned.  \n2SO₂(g) + O₂(g) → 2SO₃(g) ΔH°ᵣₓₙ = –198 kJ/mol",
+    "options": [
+      "454 g",
+      "227 g",
+      "672 g",
+      "336 g",
+      "15.7 g"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "For every 198 kJ released, two moles of SO₂ react. Multiply 701/198 by 2 mol and 64.06 g/mol to get about 454 g."
+    ]
+  },
+  {
+    "question_text": "In a constant-pressure calorimeter, 50.75 g of water at 75.6 °C is added to water at 24.1 °C. The calorimeter starts at 24.1 °C and has a heat capacity of 26.3 J/°C. The final temperature is 39.4 °C. What was the mass of the cooler water? Use 4.184 J/(g·°C) for the specific heat of water.",
+    "options": [
+      "114 g",
+      "125 g",
+      "103 g",
+      "137 g",
+      "158 g"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "The hot water loses heat to both the cooler water and the calorimeter. Subtract the calorimeter’s gain, 26.3 × 15.3 J, from the hot water’s loss. Divide by 4.184 × 15.3 J/g to obtain about 114 g."
+    ]
+  },
+  {
+    "question_text": "Use Hess’s law to calculate ΔH for this reaction:  \nCH₄(g) + NH₃(g) → HCN(g) + 3H₂(g)  \ngiven:  \nN₂(g) + 3H₂(g) → 2NH₃(g) ΔH = −91.8 kJ  \nC(s) + 2H₂(g) → CH₄(g) ΔH = −74.9 kJ  \nH₂(g) + 2C(s) + N₂(g) → 2HCN(g) ΔH = +270.3 kJ",
+    "options": [
+      "+256 kJ",
+      "+181 kJ",
+      "+211 kJ",
+      "+121 kJ",
+      "+302 kJ"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Reverse half of the ammonia equation and the methane equation. Add half of the HCN equation. The enthalpy sum is +45.9 + 74.9 + 135.15 ≈ +256 kJ."
+    ]
+  },
+  {
+    "question_text": "Calculate the standard enthalpy change for the combustion of ethanol.\n\nC₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(g)\n\n| Substance | Standard enthalpy of formation (kJ/mol) |\n| --- | ---: |\n| C₂H₅OH(l) | −277.0 |\n| CO₂(g) | −393.5 |\n| H₂O(g) | −241.8 |",
+    "options": [
+      "–1235 kJ",
+      "–751.8 kJ",
+      "–338.6 kJ",
+      "+358.3 kJ",
+      "+1789 kJ"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Subtract the reactants’ standard formation enthalpies from the products’. The result is 2(−393.5) + 3(−241.8) − (−277.0) ≈ −1235 kJ."
+    ]
+  },
+  {
+    "question_text": "Determine the binding energy (in eV) of a metal if the kinetic energy possessed by an ejected electron, using a photon of light with wavelength 410 nm, is 2.93 × 10⁻¹⁹ J. [1 eV = 1.602 × 10⁻¹⁹ J]",
+    "options": [
+      "1.20 eV",
+      "3.03 eV",
+      "7.77 eV",
+      "4.86 eV",
+      "1.83 eV"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "The photon supplies about 4.85 × 10⁻¹⁹ J. Subtract the kinetic energy and divide by 1.602 × 10⁻¹⁹ J/eV to obtain 1.20 eV."
+    ]
+  },
+  {
+    "question_text": "An electron in the first excited state (n=2) in a hydrogen atom absorbed a photon of frequency of 7.55 × 10¹⁴ Hz. What is the principal quantum number of the final energy state (nf)?",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "The absorbed photon supplies about 5.00 × 10⁻¹⁹ J. Set that equal to the hydrogen energy difference from the $n=2$ level and solve for the final level, $n=7$."
+    ]
+  },
+  {
+    "question_text": "Using the de Broglie equation, calculate the wavelength (in nm) of a hydrogen atom moving at a velocity of 9.49 × 10⁵ m/s.",
+    "options": [
+      "4.17 × 10⁻⁴ nm",
+      "1.18 × 10⁻¹³ nm",
+      "5.39 × 10⁻⁵⁵ nm",
+      "6.98 × 10⁻⁴⁰ nm",
+      "2.33 × 10⁻² nm"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "Apply the de Broglie relation $\\lambda=h/(mv)$ using the mass of a hydrogen atom. The result is about 4.17 × 10⁻¹³ m, or 4.17 × 10⁻⁴ nm."
+    ]
+  },
+  {
+    "question_text": "Which set of quantum numbers $(n,l,m_l,m_s)$ describes the last electron placed in the Ca²⁺ orbital diagram for CaBr₂? Order the p orbitals by increasing $m_l$ and fill spin-up before pairing.",
+    "options": [
+      "3, 1, +1, -1/2",
+      "3, 2, +1, -1/2",
+      "4, 0, 0, -1/2",
+      "4, 0, 0, +1/2",
+      "3, 0, 0, -1/2"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Ca²⁺ ends in 3p⁶. In the stated filling order, the sixth p electron has $n=3$, $l=1$, $m_l=+1$, and $m_s=-1/2$."
+    ]
+  },
+  {
+    "question_text": "Which of the following electron configuration correctly represents the Ag atom?",
+    "options": [
+      "[Kr] 5s¹ 4d¹⁰",
+      "[Kr] 5s² 4d⁹",
+      "[Ar] 5s² 4d¹⁰",
+      "[Ar] 5s¹ 3d¹⁰",
+      "[Xe] 5s¹ 3d¹⁰"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "The Ag ground state has one 5s electron and a filled 4d subshell after the krypton core."
+    ]
+  },
+  {
+    "question_text": "Of the following, which element does not match its classification?",
+    "options": [
+      "Mercury (Hg, atomic number = 80) is a main group metal.",
+      "Boron (B, atomic number = 5) is a representative metalloid.",
+      "Tin (Sn, atomic number = 50) is a main group element.",
+      "Selenium (Se, atomic number = 34) is a representative nonmetal.",
+      "Molybdenum (Mo, atomic number = 42) is a transition metal."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Mercury is in group 12 of the d block. The other elements are assigned to their correct groups or classes."
+    ]
+  },
+  {
+    "question_text": "Which electrons in bromine (Br) will experience the maximum effective nuclear charge?",
+    "options": [
+      "electrons in a 1s orbital",
+      "electrons in a 2s and 2p orbitals",
+      "electrons in a 3s, 3p and 3d orbitals",
+      "electrons in a 4s and 4p orbitals",
+      "electrons in a 4s and 3d orbitals"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "The innermost 1s electrons are closest to the nucleus and are shielded least by other electrons."
+    ]
+  },
+  {
+    "question_text": "Identify the element using the following Ionization Energies (IE) given in kJ/mol:  \nIE₁ = 787; IE₂ = 1577; IE₃ = 3232; IE₄ = 4356; IE₅ = 16091; IE₆ = 19805; IE₇ = 23780",
+    "options": [
+      "Si",
+      "Al",
+      "P",
+      "S",
+      "Cl"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "The largest jump occurs after removing four electrons. This indicates four valence electrons, matching silicon among the choices."
+    ]
+  },
+  {
+    "question_text": "Among the pairs listed, which two main groups are generally more favorable for adding an electron than the neighboring groups with filled or half-filled subshells?",
+    "options": [
+      "Group 1A and Group 4A",
+      "Group 2A and Group 5A",
+      "Group 1A and Group 5A",
+      "Group 2A and Group 4A",
+      "Group 1A and Group 2A"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Group 2A has a filled s subshell and group 5A has a half-filled p subshell. Adding an electron is generally more favorable for the corresponding group 1A and 4A atoms."
+    ]
+  },
+  {
+    "question_text": "[Ar]3d⁶ is the ground state electron configuration of a metal in the following compounds?",
+    "options": [
+      "CoCl₃",
+      "CrCl₃",
+      "FeBr₃",
+      "NiCl₂",
+      "MnO₂"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Three Cl⁻ ions require Co³⁺. Cobalt loses the two 4s electrons and one 3d electron, leaving [Ar]3d⁶."
+    ]
+  }
+]

@@ -24,6 +24,7 @@
       "56.8%"
     ],
     "correct_index": 0,
+    "section": "8",
     "explanation": [
       "A full unit charge at 0.156 nm would give about 7.49 D. The observed 6.32 D divided by that value gives 84.4%."
     ]
@@ -38,6 +39,7 @@
       "II and IV only"
     ],
     "correct_index": 0,
+    "section": "8",
     "explanation": [
       "BH₃ has an incomplete octet, SF₄ has an expanded octet, and NO₂ has an odd electron count. Carbon in CF₃⁻ has three bonds and a lone pair."
     ]
@@ -52,6 +54,7 @@
       "II only"
     ],
     "correct_index": 0,
+    "section": "8",
     "explanation": [
       "The formate ion and the conjugated ring can redistribute π electrons among different valid Lewis contributors. Hydrogen peroxide has no comparable delocalization."
     ]
@@ -66,6 +69,7 @@
       "288 kJ/mol"
     ],
     "correct_index": 0,
+    "section": "8",
     "explanation": [
       "The reactants break C≡O and two H–H bonds. The products form C–O, O–H, and three C–H bonds. The balance is \n\n$$-128=1072+2(436)-(358+463+3D_{C-H})$$\n\n."
     ]
@@ -80,6 +84,7 @@
       "tetrahedral and T-shape"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "Five bonds and one lone pair give six electron domains. That is octahedral electron geometry and square-pyramidal molecular geometry."
     ]
@@ -94,6 +99,7 @@
       "II only"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "Identical P–H bonds cancel in tetrahedral PH₄⁺, and the C–O bond dipoles cancel in trigonal-planar CO₃²⁻. The cis alkene's C–F and C–Cl dipoles do not cancel."
     ]
@@ -108,6 +114,7 @@
       "3σ and 3π bonds and one unbonded electron pair."
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "The least-formal-charge Lewis contributors have two Cl=O bonds, one Cl–O⁻ bond, and one lone pair on Cl. That gives three σ bonds and two π bonds."
     ]
@@ -122,6 +129,7 @@
       "1 sp³, 2 sp, 3 sp and 4 sp²"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "Sites 1 and 4 each have four local domains. The imine N and C at sites 2 and 3 have three domains each."
     ]
@@ -136,6 +144,7 @@
       "C₂²⁻, C₂²⁺, C₂, C₂⁻, C₂⁺"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "Relative to neutral C₂, removing electrons from bonding orbitals lowers bond order, and adding to those orbitals raises it. The five bond orders are 1, 1.5, 2, 2.5, and 3 in the correct order."
     ]
@@ -150,6 +159,7 @@
       "F₂⁺"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "The listed molecular orbitals contain 15 valence electrons. Neutral F₂ has 14, so the listed species is F₂⁻."
     ]
@@ -164,6 +174,7 @@
       "I, III and V only"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "Both molecules exhibit dispersion and dipole forces. Their O–H groups also give hydrogen bonding."
     ]
@@ -178,6 +189,7 @@
       "I, III and IV only"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "Heating normally lowers viscosity. Stronger attractions between particles increase viscosity. Molar mass alone is not a universal predictor across unlike liquids."
     ]
@@ -192,6 +204,7 @@
       "759 torr"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "Use the normal boiling point as the temperature at 760 torr and solve the two-point Clausius–Clapeyron equation for the pressure at 298.15 K."
     ]
@@ -206,6 +219,7 @@
       "94.3 pm"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "Use $\\rho=2M/(N_Aa^3)$ for BCC iron. Then $r=\\sqrt3a/4$ gives approximately 124 pm."
     ]
@@ -220,6 +234,7 @@
       "II and III only"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "Hydrogen bonding holds the molecules in an open crystal lattice. The extra space in the lattice lowers the density of ice."
     ]
@@ -234,6 +249,7 @@
       "4.04 × 10² kJ"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "Warm the ice to 0 °C, melt it, warm the liquid to 100 °C, vaporize it, and warm the steam to 146 °C. Adding those five heat terms gives about $3.03\\times10^3$ kJ."
     ]
@@ -248,6 +264,7 @@
       "solid ice would convert to vapor."
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "At the pressure through point C, cooling crosses the vapor–solid line without entering the liquid region."
     ]
@@ -262,6 +279,7 @@
       "of strong solvent-solute interactions"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "Mixing gives each gas more accessible arrangements. The increase in entropy favors spreading throughout the container."
     ]
@@ -276,6 +294,7 @@
       "decreases, is unaffected"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "A higher concentration of nonvolatile solute lowers the freezing point and the vapor pressure of the solvent."
     ]
@@ -290,6 +309,7 @@
       "4.8 × 10⁻⁵"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "Henry's law makes solubility proportional to partial pressure. Multiply 0.034 mol/L by $0.00095/1$."
     ]
@@ -304,6 +324,7 @@
       "7.1 atm"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "Complete dissociation gives $i=2$. Use $\\Pi=iMRT$ at 298.15 K to get about 6.4 atm."
     ]
@@ -318,6 +339,7 @@
       "330. torr"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "375 g hexane is 4.35 mol. The solvent mole fraction is $4.35/(4.35+0.600)$. Multiply by 400.0 torr."
     ]
@@ -332,6 +354,7 @@
       "2.88 M"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "One liter weighs 1,155 g and contains 184.8 g H₃PO₄. Divide that mass by the molar mass of H₃PO₄."
     ]
@@ -346,6 +369,7 @@
       "twice the electron affinity of O⁺."
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "The energy released in O capturing an electron equals the energy required for the reverse process, ionizing O⁻."
     ]
@@ -360,6 +384,7 @@
       "Cd"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Cu is [Ar] 3d¹⁰ 4s¹. Removing the 4s electron and one 3d electron gives Cu²⁺ with 3d⁹."
     ]
@@ -374,6 +399,7 @@
       "1.2 × 10²⁷ photons"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "The ice requires $(5.0\\times10^2)(334)$ J. Divide by the energy per photon, $hc/\\lambda$."
     ]
@@ -388,6 +414,7 @@
       "3, 0, 0, 1/2"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "In the ionic model, Al in AlCl₃ is Al³⁺ with a 2p⁶ outer subshell. In the standard orbital-box order, the sixth 2p electron has $m_l=+1$ and spin −½."
     ]
@@ -402,6 +429,7 @@
       "25.6 °C"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "KOH is limiting at 0.0300 mol. The released $0.0300(56.2)$ kJ heats 135 g solution by about 3.0 °C."
     ]
@@ -416,6 +444,7 @@
       "−907.7 kJ"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Reverse the first equation, reverse three times the second and third, then add the fourth. The remaining reaction is formation of B₂O₃, with $-2035-132+858+36=-1273$ kJ/mol."
     ]
@@ -430,6 +459,7 @@
       "7.60 atm"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Each O₂ consumed gives one CO₂ gas molecule, so the total gas moles remain the initial O₂ moles. Apply $P=nRT/V$ at 455.15 K."
     ]
@@ -444,6 +474,7 @@
       "NH₃"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Use $M=dRT/P$. The supplied density, temperature, and pressure give about 70.8 g/mol, matching Cl₂."
     ]
@@ -458,6 +489,7 @@
       "0.835 M"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "Reverse the two dilutions by multiplying 0.00383 M by $1000.0/25.00$ and then $125.0/15.00$."
     ]
@@ -472,6 +504,7 @@
       "121 mL"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "The balanced equation needs two KI per Cu(NO₃)₂. Multiply 0.04388 L by 0.3842 M and two, then divide by 0.2089 M."
     ]
@@ -486,6 +519,7 @@
       "6"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "Four NH₃ gives four NO₂ and six H₂O. Fourteen oxygen atoms are required, equivalent to seven O₂."
     ]
@@ -500,6 +534,7 @@
       "1.65 g"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "KO₂ is limiting. Convert 2.45 g to moles, multiply by 3/4, and convert the resulting oxygen moles to grams."
     ]
@@ -514,6 +549,7 @@
       "Mercury(II) dichromate"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Chromate has a 2− charge. Its partner is the mercury(I) dimer ion Hg₂²⁺."
     ]
@@ -528,6 +564,7 @@
       "SrN₃"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Sr²⁺ and N³⁻ balance at a 3:2 ratio, giving Sr₃N₂."
     ]
@@ -542,6 +579,7 @@
       "148.163"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "The fraction is approximately 32.12 and is limited to three significant figures. Add it to 116.044 and report the result to one decimal place."
     ]
@@ -556,6 +594,7 @@
       "1.8 × 10⁻⁹ m"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "Compute the volume from mass divided by density. Then use $r=(3V/(4\\pi))^{1/3}$ and convert centimeters to meters."
     ]

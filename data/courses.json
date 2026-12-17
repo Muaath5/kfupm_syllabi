@@ -50,6 +50,104 @@
         "title": "CHEM101 exam sources and answer corrections",
         "file": "archive_notes/exam-review.md"
       }
+    ],
+    "chapter_sets": {
+      "burdge-4e": {
+        "title": "Burdge Chemistry, 4th edition",
+        "chapters": {
+          "1": "Chapter 1 · Matter, measurement and scientific methods",
+          "2": "Chapter 2 · Atoms, molecules and ions",
+          "3": "Chapter 3 · Stoichiometry",
+          "4": "Chapter 4 · Reactions in aqueous solution",
+          "5": "Chapter 5 · Thermochemistry",
+          "6": "Chapter 6 · Quantum theory and atomic structure",
+          "7": "Chapter 7 · Electron configurations and periodic trends",
+          "8": "Chapter 8 · Chemical bonding and Lewis structures",
+          "9": "Chapter 9 · Molecular geometry and bonding theories",
+          "10": "Chapter 10 · Gases",
+          "11": "Chapter 11 · Intermolecular forces, liquids and solids",
+          "13": "Chapter 13 · Properties of solutions"
+        },
+        "source_file": "syllabi/261.pdf",
+        "source_page": 1
+      }
+    },
+    "exams": [
+      {
+        "term": 252,
+        "assessment": "major2",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 252,
+        "assessment": "major1",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 252,
+        "assessment": "final",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 222,
+        "assessment": "major2",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 222,
+        "assessment": "major1",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 222,
+        "assessment": "final",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 221,
+        "assessment": "major2",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 221,
+        "assessment": "major1",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 221,
+        "assessment": "final",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 212,
+        "assessment": "major2",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 212,
+        "assessment": "major1",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 212,
+        "assessment": "final",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 211,
+        "assessment": "major2",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 211,
+        "assessment": "major1",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 211,
+        "assessment": "final",
+        "chapter_set": "burdge-4e"
+      }
     ]
   },
   {

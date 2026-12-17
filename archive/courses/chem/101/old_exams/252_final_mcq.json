@@ -1,0 +1,452 @@
+[
+  {
+    "question_text": "Among the listed forces, which describes the interaction between a water molecule and a dissolved CO₂ molecule?",
+    "options": [
+      "Dipole-induced dipole",
+      "Ion-dipole",
+      "Ion-induced dipole",
+      "Dipole-dipole",
+      "Dipole-hydrogen bonding"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Water has a permanent dipole and CO₂ has no permanent dipole. Water’s electric field can induce a dipole in CO₂."
+    ]
+  },
+  {
+    "question_text": "Calculate the mass of water required to prepare a 0.125 molal (m) solution using 10.25 g of potassium nitrate (KNO₃).",
+    "options": [
+      "0.811 kg",
+      "0.128 kg",
+      "0.972 kg",
+      "1.26 kg",
+      "0.792 kg"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "The solute is 10.25/101.10 ≈ 0.1014 mol. Divide by the molality, 0.125 mol/kg, to obtain 0.811 kg of water."
+    ]
+  },
+  {
+    "question_text": "According to Henry’s law, at constant temperature, the solubility of a gas in a liquid is:",
+    "options": [
+      "directly proportional to the pressure of the gas over the solution",
+      "directly proportional to the density of the gas over the solution",
+      "directly proportional to temperature",
+      "directly proportional to volume of the liquid",
+      "inversely proportional to molal concentration (m) of solution"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "At constant temperature, Henry’s law relates dissolved concentration to the gas’s partial pressure above the liquid by direct proportionality."
+    ]
+  },
+  {
+    "question_text": "A solution is prepared by dissolving 0.750 moles of a nonvolatile solute in 425 g of n-hexane (C₆H₁₄). What is the vapor pressure of this solution at 49.6°C? (MM of n-hexane = 86.18 g/mol; vapor pressure of pure n-hexane at 49.6°C is 400.0 mmHg)",
+    "options": [
+      "347 mmHg",
+      "154 mmHg",
+      "246 mmHg",
+      "547 mmHg",
+      "455 mmHg"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "There are about 4.93 mol of hexane, giving a hexane mole fraction of about 0.868. Multiply by 400.0 mmHg using Raoult’s law."
+    ]
+  },
+  {
+    "question_text": "Calculate the osmotic pressure of an HCl electrolyte solution prepared by dissolving 15.5 g of HCl in enough water to make 0.750 L of solution at 20.0°C. Assume there is no ion pairing.",
+    "options": [
+      "27.3 atm",
+      "1.10 atm",
+      "8.95 atm",
+      "17.9 atm",
+      "13.6 atm"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "HCl dissociates into two ions per formula unit. Use $\\Pi=iMRT$ with $i=2$, $M$ about 0.567 mol/L, and $T=293.15$ K to get 27.3 atm."
+    ]
+  },
+  {
+    "question_text": "Diethyl ether (CH₃CH₂–O–CH₂CH₃) has a normal boiling point of 35.0 °C and a vapor pressure of 400. mmHg at 18.0 °C. Use the Clausius–Clapeyron equation to find its molar enthalpy of vaporization.",
+    "options": [
+      "28.2 kJ/mol",
+      "19.5 kJ/mol",
+      "33.4 kJ/mol",
+      "16.7 kJ/mol",
+      "42.6 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "The pressure at the normal boiling point is 760 mmHg. Use the two pressures with 308.15 K and 291.15 K in the integrated Clausius–Clapeyron equation to get 28.2 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Lithium crystallizes in a body-centered cubic (BCC) structure and has a density of 0.534 g/cm³. Find the radius of a lithium atom.",
+    "options": [
+      "152 pm",
+      "201 pm",
+      "351 pm",
+      "121 pm",
+      "288 pm"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "A BCC unit cell contains two Li atoms. Its density gives an edge length of about 351 pm. The body diagonal equals four atomic radii, giving $r=\\sqrt{3}a/4$ ≈ 152 pm."
+    ]
+  },
+  {
+    "question_text": "Which pairs correctly match a solid with its type of crystal?\n\n- I. Quartz (SiO₂) — ionic crystal\n- II. Cesium (Cs) — metallic crystal\n- III. Solid iodine (I₂) — molecular crystal",
+    "options": [
+      "II and III only",
+      "II only",
+      "I and III only",
+      "III only",
+      "I and II only"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Cesium is a metallic solid and solid iodine consists of I₂ molecules. Quartz is a covalent network solid."
+    ]
+  },
+  {
+    "question_text": "Calculate the total heat required to raise the temperature of 25.0 g of water from 25.0°C to 111.0°C. The specific heats of water and water vapor are 4.184 and 1.99 J/g.°C, respectively; the molar heat of vaporization of water (ΔHᵥₐₚ) is 40.79 kJ/mol.",
+    "options": [
+      "65.0 kJ",
+      "7.85 kJ",
+      "56.6 kJ",
+      "43.2 kJ",
+      "73.8 kJ"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Heat the liquid to 100 °C, vaporize it, then heat the vapor to 111.0 °C. The three heat contributions are approximately 7.85, 56.6 and 0.547 kJ."
+    ]
+  },
+  {
+    "question_text": "Refer to the phase diagram and choose the correct statement.\n\n[![Pressure–temperature phase diagram with three labeled points. A is above and to the left of the junction, B is above and to the right, and C is below it.](assets/252_final/q10.png)](assets/252_final/q10.png)",
+    "options": [
+      "starting from point C to point A is a deposition process",
+      "starting from point C to point B is a melting process",
+      "starting from point B to point A is a vaporization process",
+      "starting from point A to point B is a sublimation process",
+      "starting from point B to point C is a condensation process"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Point C lies in the gas region and point A in the solid region. A direct gas-to-solid transition is deposition."
+    ]
+  },
+  {
+    "question_text": "According to the VSEPR model, which one of the following is a correct molecular geometry of IBr₃ molecule?",
+    "options": [
+      "T-shape",
+      "trigonal pyramidal",
+      "trigonal bipyramidal",
+      "square planar",
+      "square pyramidal"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "Iodine has three bonding domains and two lone pairs. The two lone pairs occupy equatorial positions, leaving a T-shaped molecule."
+    ]
+  },
+  {
+    "question_text": "Based on molecular geometry, which one of the following molecules/ions is a polar?",
+    "options": [
+      "H₂S",
+      "XeF₂",
+      "PBr₅",
+      "CO₃²⁻",
+      "NO₃⁻"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "H₂S is bent, so its bond dipoles do not cancel. The other choices have symmetric geometries in this model."
+    ]
+  },
+  {
+    "question_text": "How many lone pairs of electrons are in this structure when the octet rule is satisfied?\n\n[![CH₃ single bond S single bond N double bond N single bond C triple bond C single bond Cl](assets/252_final/q13.png)](assets/252_final/q13.png)",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "5",
+      "9"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Sulfur has two lone pairs, the two nitrogen atoms have one each, and chlorine has three. The total is seven."
+    ]
+  },
+  {
+    "question_text": "Choose the correct hybridization of O, C and N in this structure.\n\n[![H single bond O single bond C double bond N single bond H, with F attached to C by a single bond](assets/252_final/q14.png)](assets/252_final/q14.png)",
+    "options": [
+      "O = sp³, C = sp², N = sp²",
+      "O = sp², C = sp, N = sp²",
+      "O = sp³, C = sp², N = sp",
+      "O = sp², C = sp², N = sp",
+      "O = sp, C = sp², N = sp³"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "O has four electron domains. The central C and N each have three electron domains, counting the C=N double bond as one domain at each atom."
+    ]
+  },
+  {
+    "question_text": "According to molecular orbital theory, which properties describe the CN⁻ ion?",
+    "options": [
+      "diamagnetic with bond order of 3",
+      "diamagnetic with bond order of 2.5",
+      "paramagnetic with bond order of 2.5",
+      "paramagnetic with bond order of 2",
+      "paramagnetic with bond order of 3"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "CN⁻ has ten valence electrons. In the molecular-orbital model, all are paired and the net bond order is three."
+    ]
+  },
+  {
+    "question_text": "Use the following Born–Haber cycle data to calculate the energy released when a gaseous Cl atom gains an electron.\n\n| Quantity | Energy (kJ/mol) |\n| --- | ---: |\n| Standard enthalpy of formation of K(g) | +89.0 |\n| First ionization energy of K(g) | +418.7 |\n| Standard enthalpy of formation of Cl(g) | +122 |\n| Standard enthalpy of formation of KCl(s) | −437 |\n| Lattice dissociation energy of KCl(s) | +699 |",
+    "options": [
+      "368 kJ/mol",
+      "490. kJ/mol",
+      "902 kJ/mol",
+      "246 kJ/mol",
+      "1766 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "The Born–Haber sum gives −437 = 89.0 + 418.7 + 122 − 699 + ΔH for electron attachment. Solving gives about −368 kJ/mol, so about 368 kJ/mol is released."
+    ]
+  },
+  {
+    "question_text": "What is the formal charge on the central sulfur atom (S) in the Lewis structure of the sulfate ion (SO₄²⁻) that obeys the octet rule?",
+    "options": [
+      "+2",
+      "+1",
+      "0",
+      "–1",
+      "–2"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "An octet on sulfur requires four single S–O bonds and no lone pairs on sulfur. Assign one electron from each bond to sulfur: its formal charge is 6 − 4 = +2."
+    ]
+  },
+  {
+    "question_text": "Which of the following will show resonance structures that obeys the octet rule?",
+    "options": [
+      "NO₂⁻",
+      "NH₄⁺",
+      "SeF₄",
+      "POBr₃",
+      "OCl₂"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Nitrite has two resonance forms that interchange the N=O double bond. In both forms, each atom has an octet."
+    ]
+  },
+  {
+    "question_text": "Which of these species cannot have a Lewis structure in which each atom obeys the octet rule?\n\n- i. N₂O\n- ii. ClO₂\n- iii. SCl₂",
+    "options": [
+      "ii only",
+      "ii and iii only",
+      "i and ii only",
+      "iii only",
+      "i only"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "ClO₂ has 19 valence electrons. This odd number prevents a closed-shell Lewis structure in which every atom has an octet."
+    ]
+  },
+  {
+    "question_text": "Estimate the enthalpy of reaction using the bond energies below.\n\n2NCl₃(g) → 3Cl₂(g) + N₂(g)\n\n| Bond | Energy (kJ/mol) |\n| --- | ---: |\n| N–Cl | 200. |\n| Cl–Cl | 242.7 |\n| N–N | 193 |\n| N=N | 418 |\n| N≡N | 941.3 |",
+    "options": [
+      "–469 kJ/mol",
+      "–169 kJ/mol",
+      "+227 kJ/mol",
+      "-1168 kJ/mol",
+      "+926 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Break six N–Cl bonds, then form three Cl–Cl bonds and one N≡N bond. The enthalpy estimate is 6(200) − 3(242.7) − 941.3 ≈ −469 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Select the correct ground state electron configuration of Ni in Ni(OH)₃.",
+    "options": [
+      "[Ar]3d⁷",
+      "[Ar]4s²3d⁵",
+      "[Ar]4s¹3d⁵",
+      "[Ar]4s²3d⁸",
+      "[Ar]3d⁵"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Each hydroxide ion has a −1 charge, so nickel is Ni³⁺. Remove the two 4s electrons and one 3d electron from neutral Ni to get [Ar]3d⁷."
+    ]
+  },
+  {
+    "question_text": "Which set of quantum numbers describes the last electron placed in the Ti³⁺ orbital diagram for TiCl₃? Order the d orbitals by increasing $m_l$ and fill spin-up before pairing.",
+    "options": [
+      "n = 3; l = 2; mₗ = -2; mₛ = +½",
+      "n = 4; l = 2; mₗ = –1; mₛ = -½",
+      "n = 3; l = 1; mₗ = -1; mₛ = –½",
+      "n = 3; l = 3; mₗ = 2; mₛ = +½",
+      "n = 4; l = 3; mₗ = -1; mₛ = +½"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Ti³⁺ has one 3d electron. In the stated order the first 3d box has $n=3$, $l=2$, $m_l=-2$, and $m_s=+1/2$."
+    ]
+  },
+  {
+    "question_text": "Use Hess’s law to calculate the standard enthalpy change for:\n\nP₄O₁₀(s) + 6PCl₅(g) → 10POCl₃(g)\n\n1. P₄(s) + 6Cl₂(g) → 4PCl₃(g), ΔH° = −1225.6 kJ/mol\n2. P₄(s) + 5O₂(g) → P₄O₁₀(s), ΔH° = −2967.3 kJ/mol\n3. PCl₃(g) + Cl₂(g) → PCl₅(g), ΔH° = −84.2 kJ/mol\n4. PCl₃(g) + ½ O₂(g) → POCl₃(g), ΔH° = −285.7 kJ/mol",
+    "options": [
+      "−610.1 kJ/mol",
+      "−104.9 kJ/mol",
+      "−1115 kJ/mol",
+      "−1836 kJ/mol",
+      "−917.9 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Add the first reaction, reverse the second and six copies of the third, and add ten copies of the fourth. The intermediate species cancel and the enthalpies sum to −610.1 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Methane burns according to the reaction:\n\nCH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)\n\nIf 540.6 g of water forms, what volume of carbon dioxide is produced at 23.0 °C and 0.981 atm?",
+    "options": [
+      "372 L",
+      "743 L",
+      "136 L",
+      "252 L",
+      "492 L"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Two moles of water are formed for every mole of CO₂. The water mass corresponds to about 15.0 mol CO₂. Use $V=nRT/P$ with 296.15 K and 0.981 atm to get about 372 L."
+    ]
+  },
+  {
+    "question_text": "Determine the resulting nitrate ion concentration when 95.0 mL of 0.992 M potassium nitrate and 155.5 mL of 1.570 M calcium nitrate are combined.",
+    "options": [
+      "2.33 M",
+      "1.35 M",
+      "0.376 M",
+      "1.95 M",
+      "2.88 M"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "KNO₃ contributes 0.0950 × 0.992 mol of nitrate, and calcium nitrate contributes 2 × 0.1555 × 1.570 mol. Divide the sum by 0.2505 L."
+    ]
+  },
+  {
+    "question_text": "What is the average oxidation state of sulfur in sodium thiosulfate, Na₂S₂O₃?",
+    "options": [
+      "+2",
+      "+5",
+      "+3",
+      "+4",
+      "+8"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "For neutral Na₂S₂O₃, the sum is $2(+1)+2x+3(-2)=0$, so the average sulfur oxidation state is +2. The two sulfur sites are inequivalent."
+    ]
+  },
+  {
+    "question_text": "What is the coefficient of O₂(g) when the equation below is balanced with the smallest whole-number coefficients?\n\nFeS₂(s) + O₂(g) → Fe₂O₃(s) + SO₂(g)",
+    "options": [
+      "11",
+      "8",
+      "2",
+      "4",
+      "25"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The balanced equation has coefficients 4, 11, 2 and 8. The products contain 22 oxygen atoms, requiring 11 O₂ molecules."
+    ]
+  },
+  {
+    "question_text": "Calculate the percent yield of O₂ if 200. g of the reactant (molar mass 227.1 g/mol) gives 6.55 g of O₂ in the following reaction:\n\n4C₃H₅N₃O₉(s) → 6N₂(g) + 12CO₂(g) + 10H₂O(g) + O₂(g)",
+    "options": [
+      "93.0%",
+      "7.10%",
+      "23.2%",
+      "46.4%",
+      "69.6%"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The mole ratio of oxygen to reactant is 1:4, so the theoretical oxygen mass is about 7.05 g. The measured 6.55 g gives a percent yield of 93.0%."
+    ]
+  },
+  {
+    "question_text": "What is the correct name of the chemical formula Hg₂(ClO₃)₂?",
+    "options": [
+      "Mercury(I) chlorate",
+      "Mercury(I) chlorite",
+      "Mercury(II) chlorite",
+      "Mercury(II) chlorate",
+      "Mercury chloride"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Hg₂²⁺ is the mercury(I) ion, and ClO₃⁻ is chlorate. Two chlorate ions balance the dimeric cation."
+    ]
+  },
+  {
+    "question_text": "Choose the correct statement:",
+    "options": [
+      "Density is an intensive property",
+      "Volume is an intensive property",
+      "Color is an extensive property",
+      "Boiling point is an extensive property",
+      "Distance is an intensive property"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Density is mass per unit volume. It remains the same when a uniform sample is divided into smaller portions."
+    ]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "A teacher observes that students who sleep at least eight hours tend to score higher. To test the idea, the teacher compares test scores across different sleep durations under otherwise controlled conditions. Which step of the scientific method is the teacher carrying out?",
+    "options": [
+      "Experiment",
+      "Hypothesis",
+      "Observation",
+      "Theory",
+      "Law"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The teacher is testing whether sleep duration affects scores by comparing groups with different sleep durations."
+    ]
+  },
+  {
+    "question_text": "Helium is the first noble gas in the periodic table. Which statement best describes the helium?",
+    "options": [
+      "A substance made up of helium atoms",
+      "A heterogeneous mixture of different gases",
+      "A compound made up of helium atoms",
+      "A homogeneous mixture of different gases",
+      "It is very reactive with other elements"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Helium is an element. A pure helium sample contains helium atoms of a single element."
+    ]
+  },
+  {
+    "question_text": "Add the numerical Fahrenheit readings −40 °F and 122 °F. Interpret the sum as a Fahrenheit reading and convert it to kelvins (K).",
+    "options": [
+      "301 K",
+      "363 K",
+      "27.8 K",
+      "162 K",
+      "435 K"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The readings add to 82 °F. Converting that Fahrenheit reading gives (82 − 32) × 5/9 + 273.15 = 300.93 K, or 301 K."
+    ]
+  },
+  {
+    "question_text": "Evaluate the expression and report the result to the correct number of significant figures.\n\n$$\\frac{12.036-11.98}{3.205\\times4.02}$$",
+    "options": [
+      "0.004",
+      "0.0044",
+      "0.00435",
+      "0.004346",
+      "0.040"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The subtraction is precise to the hundredths place, making the numerator precise to one significant figure. Carry 0.056 through division and round the final result to 0.004."
+    ]
+  },
+  {
+    "question_text": "A metal cylinder has a diameter of 2.50 cm, a height of 2.52 inches, and a mass of 245.3 g. Calculate the density of the metal. [volume of cylinder = πr²h] [ π = 3.14]",
+    "options": [
+      "7.81 g/cm³",
+      "1.95 g/cm³",
+      "19.8 g/cm³",
+      "4.96 g/cm³",
+      "0.128 g/cm³"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The radius is 1.25 cm and the height is 6.40 cm. Dividing 245.3 g by the cylindrical volume of about 31.4 cm³ gives 7.81 g/cm³."
+    ]
+  },
+  {
+    "question_text": "In one hydrocarbon, 2.65 g of carbon combines with 0.665 g of hydrogen. In a second hydrocarbon, the hydrogen-to-carbon mass ratio is one-third as large. How much hydrogen combines with 4.56 g of carbon in the second compound?",
+    "options": [
+      "0.381 g of hydrogen",
+      "0.135 g of hydrogen",
+      "1.59 g of hydrogen",
+      "1.88 g of hydrogen",
+      "0.200 g of hydrogen"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "The first compound contains 0.665/2.65 g H per gram of C. One third of that ratio, multiplied by 4.56 g C, gives 0.381 g H."
+    ]
+  },
+  {
+    "question_text": "Which observation from Rutherford’s gold foil experiment showed that atoms contain a small, positively charged nucleus?",
+    "options": [
+      "Some alpha (α) particles were deflected at large angles.",
+      "most alpha (α) particles were absorbed by the gold foils",
+      "some of the beta (β) particles were deflected at large angles",
+      "most beta (β) particles were absorbed by the gold foils",
+      "alpha (α) and beta (β) particles moved together in circular path"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "A few positively charged alpha particles were deflected through large angles. This indicated that positive charge was concentrated in a small nucleus."
+    ]
+  },
+  {
+    "question_text": "Silicon has three naturally occurring isotopes. Isotope ²⁸Si has a mass of 27.98 amu and 92.23% abundance. Isotope ²⁹Si has a mass of 28.98 amu, and ³⁰Si has a 3.105% abundance. Using an average atomic mass of 28.09 amu for silicon, estimate the mass of ³⁰Si.",
+    "options": [
+      "30.02 amu",
+      "29.26 amu",
+      "27.78 amu",
+      "31.05 amu",
+      "28.68 amu"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "The abundance of ²⁹Si is 4.665%. Write 28.09 as the sum of each isotopic mass times its fractional abundance. Solving for the mass of ³⁰Si gives 30.02 amu."
+    ]
+  },
+  {
+    "question_text": "Which is the correct formula for manganese(II) phosphate?",
+    "options": [
+      "Mn₃(PO₄)₂",
+      "Mn₂(PO₄)₃",
+      "Mn(PO₄)₂",
+      "Mn₂PO₄",
+      "MnPO₄"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Three Mn²⁺ ions give charge +6, which balances the −6 charge of two PO₄³⁻ ions."
+    ]
+  },
+  {
+    "question_text": "What is the correct name of Br₂O molecule?",
+    "options": [
+      "dibromine monoxide",
+      "dibromine oxide",
+      "bromine monoxide",
+      "bromine oxide",
+      "bromous oxide"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "The prefixes di- and mono- indicate two bromine atoms and one oxygen atom. Mono- combines with oxide to give monoxide."
+    ]
+  },
+  {
+    "question_text": "One metal reacts with bromine (Br) to form a bromide compound which contains 77.66% Br by mass. What is the chemical formula of this metallic compound?",
+    "options": [
+      "NaBr",
+      "RbBr",
+      "KBr",
+      "LiBr",
+      "CsBr"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "In a 1:1 bromide, 79.90 g of Br corresponds to 22.98 g of metal at 77.66% Br by mass. That molar mass matches Na."
+    ]
+  },
+  {
+    "question_text": "Balance the equation using the smallest positive whole-number coefficients. What coefficient goes in front of carbon?\n\nAl₂(SO₄)₃(s) + SiO₂(s) + C(s) → Al₂O₃(s) + Si(s) + CO(g) + SO₂(g)",
+    "options": [
+      "5",
+      "7",
+      "3",
+      "4",
+      "6"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "One formula unit each of Al₂(SO₄)₃ and SiO₂ yields one Al₂O₃, one Si and three SO₂. Five oxygen atoms remain for five CO molecules, requiring five C atoms."
+    ]
+  },
+  {
+    "question_text": "Calculate the number of calcium atoms in 7.45 g of Ca₃(PO₄)₂ compound.",
+    "options": [
+      "4.34 × 10²²",
+      "1.45 x 10²²",
+      "2.55 x 10²³",
+      "3.30 x 10²²",
+      "5.65 x 10²³"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "Divide 7.45 g by 310.18 g/mol. Multiply by three calcium atoms per formula unit and Avogadro’s constant to obtain 4.34 × 10²² calcium atoms."
+    ]
+  },
+  {
+    "question_text": "Ethylene glycol is used as an antifreeze coolant in automobiles. It contains carbon, hydrogen, and oxygen elements only. When 0.01595 g of ethylene glycol is completely combusted, it produces 0.02265 g CO₂ and 0.01395 g H₂O. Determine the empirical formula of ethylene glycol.",
+    "options": [
+      "CH₃O",
+      "C₂H₃O",
+      "C₃H₄O",
+      "CHO",
+      "C₃H₂O"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "Obtain carbon from CO₂ and hydrogen from H₂O. Find oxygen by subtracting the masses of carbon and hydrogen from the sample mass. The mole ratio C:H:O is approximately 1:3:1."
+    ]
+  },
+  {
+    "question_text": "When 16.45 g of ammonia (NH₃) reacts with 35.43 g oxygen (O₂), how many grams  \nof nitric oxide (NO) can be produced if the percent yield is 75.88%?  \n4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(l)",
+    "options": [
+      "20.17 g",
+      "22.00 g",
+      "28.99 g",
+      "26.58 g",
+      "31.52 g"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "O₂ limits the reaction. It can form about 0.886 mol NO, or 26.58 g theoretically. Multiplying by 0.7588 gives 20.17 g."
+    ]
+  },
+  {
+    "question_text": "Which one of these compounds is a nonelectrolyte in aqueous solution?",
+    "options": [
+      "C₂H₅OH",
+      "HNO₃",
+      "HC₂H₃O₂",
+      "NaOH",
+      "NH₃"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Ethanol dissolves as neutral molecules, so it produces essentially no mobile ions in water."
+    ]
+  },
+  {
+    "question_text": "What is the correct net ionic equation for the reaction that occurs when aqueous solutions of Pb(NO₃)₂ and NH₄Cl are mixed?",
+    "options": [
+      "Pb²⁺(aq) + 2Cl–(aq) → PbCl₂(s)",
+      "Pb(NO₃)₂(aq) + 2NH₄Cl(aq) → 2NH₄NO₃(aq) + PbCl₂(s)",
+      "Pb²⁺(aq) + 2NO₃–(aq) + 2NH₄⁺(aq) + 2Cl–(aq) → 2NH₄⁺(aq) + 2NO₃–(aq) + PbCl₂(s)",
+      "NH₄⁺(aq) + NO₃–(aq) → NH₄NO₃(s)",
+      "NH₄⁺(aq) + NO₃–(aq) → 2NO(g) + 2H₂O(l)"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Pb²⁺ and Cl⁻ form the solid PbCl₂. Ammonium and nitrate ions remain in solution as spectators."
+    ]
+  },
+  {
+    "question_text": "Which of these chemical equations does not represent a redox reaction?",
+    "options": [
+      "2LiOH(aq) + H₂SO₄(aq) → Li₂SO₄(aq) + 2H₂O(l)",
+      "2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)",
+      "3NO₂(g) + H₂O(l) → 2HNO₃(aq) + NO(g)",
+      "2KNO₃(s) → 2KNO₂(s) + O₂(g)",
+      "2KBr(aq) + Cl₂(g) → 2KCl(aq) + Br₂(l)"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "The lithium hydroxide and sulfuric acid reaction is an acid–base neutralization. The oxidation states remain constant."
+    ]
+  },
+  {
+    "question_text": "A 525 mL monoprotic acid solution has a molar concentration of 0.125 M. A 125 mL portion of this solution is diluted to 225 mL. Then, 145 mL of this diluted solution is further diluted to a final volume of 255 mL. Determine the molar concentration of the final solution.",
+    "options": [
+      "0.0395 M",
+      "0.0694 M",
+      "0.0197 M",
+      "0.0625 M",
+      "0.0313 M"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Multiply the original molarity by both dilution factors: 0.125 × (125/225) × (145/255) = 0.0395 M."
+    ]
+  },
+  {
+    "question_text": "What volume of 1.42 M NaOH is required to completely neutralize all three acidic protons in 25.0 mL of 1.50 M H₃PO₄?",
+    "options": [
+      "79.2 mL",
+      "158 mL",
+      "238 mL",
+      "26.4 mL",
+      "52.8 mL"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Complete neutralization uses three moles of NaOH per mole of H₃PO₄. The volume is 3 × 0.0250 L × 1.50 mol/L ÷ 1.42 mol/L = 79.2 mL."
+    ]
+  }
+]

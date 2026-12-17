@@ -9,6 +9,7 @@
       "i only"
     ],
     "correct_index": 0,
+    "section": "8",
     "explanation": [
       "I in IF₃ and S in SBr₄ can exceed eight electrons in the introductory Lewis structures. N in NH₄⁺ has four single bonds and a complete octet."
     ]
@@ -23,6 +24,7 @@
       "All three species contain the same number of protons."
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "O²⁻ has $8+2=10$ electrons, F⁻ has $9+1=10$, and neon has 10."
     ]
@@ -37,6 +39,7 @@
       "3 N-Cl bonds and 9 lone pairs of electrons."
     ],
     "correct_index": 0,
+    "section": "8",
     "explanation": [
       "There are three N–Cl single bonds. N retains one lone pair and each of the three Cl atoms has three, for a total of ten."
     ]
@@ -51,6 +54,7 @@
       "-262.5 kJ/mol"
     ],
     "correct_index": 0,
+    "section": "8",
     "explanation": [
       "The Born–Haber sum is \n\n$$-354=61.0+383+\\Delta H_f(\\mathrm I(g))-246.5-617$$\n\n kJ/mol."
     ]
@@ -65,6 +69,7 @@
       "378 kJ/mol"
     ],
     "correct_index": 0,
+    "section": "8",
     "explanation": [
       "Break twelve N–H and five O=O bonds, and form twelve O–H and four N–O bonds. Solve the bond-enthalpy balance for the unknown N–O bond energy."
     ]
@@ -79,6 +84,7 @@
       "See-saw"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "BrCl₃ has three bonds and two lone pairs on Br. Five total domains give trigonal-bipyramidal electron geometry."
     ]
@@ -93,6 +99,7 @@
       "iii only"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "BrF₅ is square pyramidal and OCS is linear with unlike ends. Both are polar. Linear IF₂⁻ is symmetric."
     ]
@@ -107,6 +114,7 @@
       "8 sigma and 3 pi bonds"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "The molecule has six C–H and four C–C σ bonds. The triple bond adds two π bonds and the double bond adds one."
     ]
@@ -121,6 +129,7 @@
       "Ne₂²⁺"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "Ne₂⁴⁺ has two unpaired electrons in its degenerate antibonding π orbitals after the other valence MOs fill."
     ]
@@ -135,6 +144,7 @@
       "1"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "CN⁺ has eight valence electrons. In the expected ordering, the bonding count is six and antibonding count two, so the bond order is 2."
     ]
@@ -149,6 +159,7 @@
       "The molecule has 1 double bond"
     ],
     "correct_index": 0,
+    "section": "9",
     "explanation": [
       "In the valence-bond model, each nitrogen uses one sp hybrid for the σ bond and another for its lone pair. The two unhybridized p orbitals make the π bonds."
     ]
@@ -163,6 +174,7 @@
       "London dispersion force"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "NaCl separates into ions. Water's permanent dipoles interact strongly with those charged species."
     ]
@@ -177,6 +189,7 @@
       "the volume and mass of the liquid"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "Attraction to the container competes with the liquid's internal cohesion. Their relative strength controls whether the liquid climbs the walls."
     ]
@@ -191,6 +204,7 @@
       "39.2 kJ/mol"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "Insert 400 mmHg at 291.05 K and 760 mmHg at 307.75 K in the two-point Clausius–Clapeyron equation."
     ]
@@ -205,6 +219,7 @@
       "9.819 g/cm³"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "An FCC cell contains four Ni atoms. Divide their mass by the cube of 352.4 pm expressed in centimeters."
     ]
@@ -219,6 +234,7 @@
       "91.9 kJ"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "Add heat for warming ice to 0 °C, melting it, warming water to 100 °C, vaporizing it, and heating the steam to 109 °C."
     ]
@@ -233,6 +249,7 @@
       "solid and liquid"
     ],
     "correct_index": 0,
+    "section": "11",
     "explanation": [
       "Above both critical coordinates, the liquid–vapor distinction vanishes. The substance is a supercritical fluid."
     ]
@@ -247,6 +264,7 @@
       "Both solvent and solute molecules do not have a dipole moment."
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "Separating solvent and solute particles costs energy. The overall process is exothermic if new solute–solvent attractions release more than that cost."
     ]
@@ -261,6 +279,7 @@
       "0.511m"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "Take 100 g of solution. It contains 5.50 g NaCl and 94.50 g water. Divide salt moles by 0.09450 kg of solvent."
     ]
@@ -275,6 +294,7 @@
       "8.8 × 10⁵ mol/L.atm"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "Henry's law gives $k_H=C/P=(0.034/0.50)/26$ in mol/(L·atm)."
     ]
@@ -289,6 +309,7 @@
       "25.5 mmHg"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "Find the mole fraction of water from the given water and sucrose masses. Multiply it by 31.8 mmHg using Raoult's law."
     ]
@@ -303,6 +324,7 @@
       "2.68"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "Use \n\n$$i=\\Pi/(MRT)=0.605/(0.010\\times0.08206\\times298.15)$$\n\n."
     ]
@@ -317,6 +339,7 @@
       "358 g/mol"
     ],
     "correct_index": 0,
+    "section": "13",
     "explanation": [
       "The freezing depression is 1.20 °C. It implies molality $1.20/5.12$, and multiplying by 0.0250 kg gives the moles of solute."
     ]
@@ -331,6 +354,7 @@
       "half the electron affinity of O⁺"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Adding an electron to O and removing it from O⁻ are reverse processes. The energy released by attachment equals the energy required for removal."
     ]
@@ -345,6 +369,7 @@
       "Ru³⁺"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Ag loses its 5s electron to form [Kr] 4d¹⁰."
     ]
@@ -359,6 +384,7 @@
       "1.26 × 10¹⁰ m"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "Convert $1.673\\times10^{-24}$ g to $1.673\\times10^{-27}$ kg and use $\\lambda=h/(mv)$."
     ]
@@ -373,6 +399,7 @@
       "iv<ii<i< iii"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "The sets represent 2p, 1s, 3d, and 3p respectively. The order for a multielectron atom is 1s, 2p, 3p, 3d."
     ]
@@ -387,6 +414,7 @@
       "2.68 J/°C"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Heat lost by hot water minus heat gained by cold water is about 795 J. Divide it by the calorimeter's 16.9 °C rise."
     ]
@@ -401,6 +429,7 @@
       "−907.7 kJ"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Combine −2 times (1), −1 times (2), 4 times (3), (4), and −2 times (5). Cancellation gives −815.3 kJ."
     ]
@@ -415,6 +444,7 @@
       "528 s"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Use Graham's law to obtain \n\n$$r_{I_2}=0.0260\\sqrt{39.95/253.8}$$\n\n L/s. Divide 3.00 L by this rate."
     ]
@@ -429,6 +459,7 @@
       "S₂O₃"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Use $M=mRT/(PV)$ to obtain about 80.0 g/mol, matching SO₃."
     ]
@@ -443,6 +474,7 @@
       "4.83 × 10⁻³ M"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "1.68 g phenol is approximately 0.0179 mol. The monoprotic acid consumes that many moles of NaOH in 11.61 mL."
     ]
@@ -457,6 +489,7 @@
       "2Cr³⁺"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "Iodide loses electrons as it changes from −1 to 0 in I₂. An oxidized reactant is the reducing agent."
     ]
@@ -471,6 +504,7 @@
       "6"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "Balance C and H to get 6 CO₂ and 6 H₂O. They contain 18 oxygen atoms, requiring 9 O₂."
     ]
@@ -485,6 +519,7 @@
       "7.31 × 10²³ O atoms"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Divide 27.2 L by the molar volume at STP. Multiply by five O atoms per molecule and Avogadro's constant."
     ]
@@ -499,6 +534,7 @@
       "86.5 %"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "ClO₂ is limiting. Convert its amount to theoretical HClO₃ with the 5:6 ratio, then divide 4.22 g by the theoretical mass."
     ]
@@ -513,6 +549,7 @@
       "K⁺ and Ca⁺"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Both nuclides have ten protons but different mass numbers, so they are isotopes of neon."
     ]
@@ -527,6 +564,7 @@
       "Copper(II) chromate"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Cr₂O₇²⁻ is dichromate. The two copper atoms each contribute +1."
     ]
@@ -541,6 +579,7 @@
       "Li₂IO₅"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Lithium is Li⁺ and periodate is IO₄⁻, giving a 1:1 formula."
     ]
@@ -555,6 +594,7 @@
       "135"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "Carry guard digits in the bracketed quotient and round the final sum to the thousandths place, as set by 135.281 and the quotient's precision."
     ]

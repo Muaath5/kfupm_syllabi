@@ -6,10 +6,17 @@
 | 212 | 20 | 20 | 40 |
 | 221 | 20 | 20 | 40 |
 | 222 | 20 | 20 | 40 |
+| 252 | 20 | 20 | 30 |
 
-The archive retains the supplied PDFs as Original PDF downloads. The two term 211 major exams include a printed answer key. An extract of each key appears under Solution PDF. The other papers have no separate key in the supplied files. Their interactive answers were checked from the questions and figures. All questions have written explanations. Section numbers appear where printed in the source paper.
+The archive retains the supplied PDFs as Original PDF downloads. The two term 211 major exams include a printed answer key. An extract of each key appears under Solution PDF. The other papers have no separate key in the supplied files. Their interactive answers were checked from the questions and figures. All questions have written explanations.
 
 The papers supply no exam durations. The archived sets open untimed. Custom and chapter exams accept a user-selected time limit.
+
+## Chapter practice
+
+All 390 multiple-choice questions have chapter tags. Printed subsection numbers are retained where available. For other questions, the archive assigns a chapter by the main concept tested. Questions that draw on more than one chapter use the chapter most directly tied to the answer.
+
+The chapter set follows Julia Burdge’s *Chemistry*, 4th edition, as assigned in the course’s term 261 syllabus and the [KFUPM term 221 syllabus](https://forms.kfupm.edu.sa/media/course_files/CHEM_101.pdf). The term 252 papers were tagged against this shared chapter numbering. The term 252 syllabus was unavailable for verification.
 
 ## Corrected interactive choices
 
@@ -21,3 +28,16 @@ The papers supply no exam durations. The archived sets open untimed. Custom and 
 | Major 2 (222) | 6 | 209 kJ/mol | −209 kJ/mol. The calorimeter gains heat, so the combustion reaction loses it. |
 
 The interactive transcription also clarifies a few source wordings. Major 1 (212), question 4 asks for the numerical result to the appropriate precision, as indicated by the choices. Major 2 (212), question 12 refers to the wavelength of the emitted photon. Final (212), question 1 specifies the simplified particle-interaction model. Final (222), question 28 states the ionic model assumed by the question. The original PDFs retain the printed wording and choices.
+
+## Term 252 transcription corrections
+
+| Exam | Question | Choice in the source | Interactive choice and reason |
+| --- | ---: | --- | --- |
+| Major 1 | 6 | 0.383 g of hydrogen | 0.381 g of hydrogen. The interactive prompt specifies the one-third ratio implied by the intended answer. The law of multiple proportions alone cannot specify a unique second compound. |
+| Major 1 | 13 | 4.35 × 10²² | 4.34 × 10²². Using 310.18 g/mol and three Ca atoms per formula unit gives 4.339 × 10²² atoms. |
+| Major 2 | 7 | 453 g | 454 g. The unrounded result is about 453.6 g. |
+| Final | 5 | 27.2 atm | 27.3 atm. Complete dissociation with the supplied temperature, mass and volume gives about 27.27 atm. |
+| Final | 26 | NaS₂O₃ in the prompt | Na₂S₂O₃. The question specifies the average oxidation state of sulfur, which is +2. |
+| Final | 28 | 92.9% | 93.0%. The unrounded percent yield is about 92.97%. |
+
+Major 1 clarifies the experiment in Q1, the Fahrenheit calculation in Q3, the silicon average atomic mass in Q8 and complete neutralization in Q20. Major 2 makes the calorimeter’s starting temperature explicit in Q8 and states the orbital-box convention in Q14. The final explicitly asks for the energy released in Q16 and states the orbital-box convention in Q22. The final also includes the three source figures in Q10, Q13 and Q14. The Original PDF links preserve the source papers.

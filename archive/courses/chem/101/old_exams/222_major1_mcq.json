@@ -9,6 +9,7 @@
       "experiment"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "The Big Bang is a scientific theory that accounts for multiple lines of observed evidence."
     ]
@@ -23,6 +24,7 @@
       "i and ii only"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "Gasoline and hand sanitizer are treated as uniform mixtures. Soil and concrete have visibly different components."
     ]
@@ -37,6 +39,7 @@
       "9.7504 × 10⁸"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "The quotient is about $9.75\\times10^8$. The numerator subtraction rounds to the ten-thousands place, leaving one significant figure in the result."
     ]
@@ -51,6 +54,7 @@
       "1.01 × 10⁶ L"
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "The height is 11.55 ft. Multiply the three dimensions and use $1\\ \\mathrm{ft}^3\\approx28.3168\\ \\mathrm L$."
     ]
@@ -65,6 +69,7 @@
       "Figures (a) and (c) both good accuracy and poor precision."
     ],
     "correct_index": 0,
+    "section": "1",
     "explanation": [
       "Figure (b) shows the darts grouped together but away from the center. That is high precision and low accuracy."
     ]
@@ -79,6 +84,7 @@
       "19 protons, 18 electrons, 21 neutrons"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Potassium has 19 protons. The isotope has $41-19=22$ neutrons, and the +1 ion has 18 electrons."
     ]
@@ -93,6 +99,7 @@
       "Alkali Metal"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Germanium is on the metalloid boundary of the periodic table and exhibits intermediate properties."
     ]
@@ -107,6 +114,7 @@
       "81.3%"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "The two heavier isotopes are equally abundant and average 207.48 amu. Let $x$ be the fraction of Pb-206. Use the weighted mean $207.2=205.98x+207.48(1-x)$ to obtain about 0.187."
     ]
@@ -121,6 +129,7 @@
       "Cobalt(IV) manganate"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Each MnO₄⁻ is permanganate. Two of them require cobalt in the +2 oxidation state."
     ]
@@ -135,6 +144,7 @@
       "HBr₂O₃"
     ],
     "correct_index": 0,
+    "section": "2",
     "explanation": [
       "Bromous acid has the formula HBrO₂. The corresponding anion is bromite, BrO₂⁻."
     ]
@@ -149,6 +159,7 @@
       "C₅H₇O₂"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "Use CO₂ to find C and H₂O to find H. Determine O by subtracting those masses from the sample mass. The resulting mole ratio is 3:3:2."
     ]
@@ -163,6 +174,7 @@
       "39"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "In the printed species order the coefficients are 4, 12, 6, 10, and 1. Their sum is 33."
     ]
@@ -177,6 +189,7 @@
       "5.10 × 10²² H atoms"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "Urea has four H atoms per molecule. Divide the sample mass by the molar mass, then multiply by four and Avogadro's constant."
     ]
@@ -191,6 +204,7 @@
       "C₃H₅Cl"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "The 9.00 g sample contains 4.95 g Cl and 0.701 g H. The rest is C. Convert each mass to moles to get about 2:5:1."
     ]
@@ -205,6 +219,7 @@
       "146 g"
     ],
     "correct_index": 0,
+    "section": "3",
     "explanation": [
       "Cl₂ limits the reaction. Its moles times 2/3 give the theoretical moles of AlCl₃. Apply the 95.05% yield to the theoretical mass."
     ]
@@ -219,6 +234,7 @@
       "I, II and III only"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "Acetic acid is a weak acid and diethylamine is a weak base. Both partially form ions in water."
     ]
@@ -233,6 +249,7 @@
       "I, III, II"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "Iodine has oxidation state 0 in I₂, +1 in IF₂⁻, and +7 in HIO₄."
     ]
@@ -247,6 +264,7 @@
       "0.139 M"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "Add the two nitrate solutions' moles of Ca(NO₃)₂ and double for nitrate ions, then divide by the total of 0.1267 L."
     ]
@@ -261,6 +279,7 @@
       "0.625 M"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "The base provides 0.1875 mol OH⁻. Complete neutralization requires three OH⁻ per H₃PO₄, giving 0.06250 mol acid in 0.0250 L."
     ]
@@ -275,6 +294,7 @@
       "1.66 × 10⁻⁵ g"
     ],
     "correct_index": 0,
+    "section": "4",
     "explanation": [
       "Ag⁺ precipitates as AgCl at a 1:1 ratio with Cl⁻. Multiply the moles of Ag⁺ by the molar mass of NaCl."
     ]

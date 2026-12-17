@@ -9,6 +9,7 @@
       "O₂"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Use $n=PV/RT$ with 934 torr converted to atm and 56.0 °C converted to kelvins. The molar mass is approximately 17.0 g/mol."
     ]
@@ -23,6 +24,7 @@
       "24.8 L"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "For a fixed amount of gas, volume is proportional to absolute temperature divided by pressure. The two changes quadruple 8.40 L."
     ]
@@ -37,6 +39,7 @@
       "HCl"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "For the same volume effused, time is proportional to the square root of molar mass. $131.29(163.5/354)^2\\approx28.0$ g/mol."
     ]
@@ -51,6 +54,7 @@
       "737 mmHg"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Convert H₂ and N₂ masses to moles. O₂ has a mole fraction of about 0.167, so total pressure is $78.00/x_{O_2}$."
     ]
@@ -65,6 +69,7 @@
       "37.8 mL"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Dry hydrogen has a pressure of $745.0-22.39=722.61$ mmHg. Apply the combined gas law to reach STP."
     ]
@@ -79,6 +84,7 @@
       "CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l)"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "For ideal gases, \n\n$$\\Delta H-\\Delta U=\\Delta n_{gas}RT$$\n\n. The HBr reaction has two gas moles on each side, so the correction is zero."
     ]
@@ -93,6 +99,7 @@
       "3.12 J/g°.C"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Set heat lost by the metal equal to the heat gained by 100.0 g water and the calorimeter. Divide that heat by the metal's mass and temperature drop."
     ]
@@ -107,6 +114,7 @@
       "-143.2 kJ/g B₅H₉"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Use formation enthalpies to get about −9.04 × 10³ kJ per reaction as written. Divide by the mass of two moles of B₅H₉."
     ]
@@ -121,6 +129,7 @@
       "-1564 kJ"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "O₂ is limiting. The 152.5 g of O₂ produces twice as many moles of H₂O. Apply −241.8 kJ per mole formed."
     ]
@@ -135,6 +144,7 @@
       "-1.5 × 10⁴ J"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Expansion gives negative work on the system. Multiply $-735/760$ atm by 4.0 L and then by 101.3 J/(L·atm)."
     ]
@@ -149,6 +159,7 @@
       "-91.2 kJ"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Reverse the first two equations, take half of the third, and add the fourth. All intermediates cancel and the sum is −128.85 kJ/mol."
     ]
@@ -163,6 +174,7 @@
       "Gold plate requires lesser photon energy to emit electrons than copper plate"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "The photon energy is approximately 4.95 eV. It exceeds copper's 4.70 eV binding energy and falls below gold's 5.17 eV threshold."
     ]
@@ -177,6 +189,7 @@
       "612 nm"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "The energy difference from $n=1$ to $n=3$ is about 12.09 eV. Using $\\lambda=hc/E$ gives about 103 nm."
     ]
@@ -191,6 +204,7 @@
       "452 kJ/mol"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "Multiply the energy per photon $hc/\\lambda$ by Avogadro's constant and convert to kJ."
     ]
@@ -205,6 +219,7 @@
       "[Kr]5s²4d⁵"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Mo's ground state has a half-filled 4d subshell and one 5s electron, [Kr] 4d⁵ 5s¹."
     ]
@@ -219,6 +234,7 @@
       "3, 1, 1, +½"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "V loses its two 4s electrons to give 3d³. In the usual orbital-box ordering, the third 3d electron has $m_l=0$ and spin +½."
     ]
@@ -233,6 +249,7 @@
       "2A group elements have lower ionization energies than 1A group elements"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "A group 2 element already has a filled ns subshell. Its added electron must enter the higher-energy np subshell."
     ]
@@ -247,6 +264,7 @@
       "Ne"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "The large jump from IE₆ to IE₇ signals six valence electrons. In period 2, that element is O."
     ]
@@ -261,6 +279,7 @@
       "Cs, S, In, Ge, F"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Atomic radius increases down a group and generally decreases from left to right across a period. These trends put Cs last and F first."
     ]
@@ -275,6 +294,7 @@
       "The inner-most electrons experience no effective nuclear charge and outer-most electrons experience no shielding."
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Inner electrons experience little shielding. Outer electrons are screened by the inner electron population."
     ]

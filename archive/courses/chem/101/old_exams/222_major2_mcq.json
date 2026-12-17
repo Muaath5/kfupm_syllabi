@@ -9,6 +9,7 @@
       "3.46 L"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Doubling the Celsius reading gives 30.0 °C. Multiply 2.58 L by the ratio $303.15/288.15$ because gas-law temperatures must be absolute."
     ]
@@ -23,6 +24,7 @@
       "0.256 mol"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "The gas sample contains about 1.85 mol O₂, which limits the reaction. The 4:3 H₂O-to-O₂ ratio gives about 2.47 mol H₂O."
     ]
@@ -37,6 +39,7 @@
       "0.090"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "The bulbs start at the same temperature, so each gas amount is proportional to $PV$. The helium fraction is $0.63(1.2)/(0.63(1.2)+2.8(3.4))\\approx0.074$."
     ]
@@ -51,6 +54,7 @@
       "22.7 minutes"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "The time ratio equals the square root of the Ne-to-He molar mass ratio. $4.50\\sqrt{20.18/4.00}\\approx10.1$ min."
     ]
@@ -65,6 +69,7 @@
       "NO₂"
     ],
     "correct_index": 0,
+    "section": "10",
     "explanation": [
       "Multiply the measured density by the molar volume at STP. The result is close to 16.0 g/mol, matching CH₄."
     ]
@@ -79,6 +84,7 @@
       "58.3 kJ/mol"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "The calorimeter absorbs 15.6 kJ, so the reaction loses that heat. Divide by $13.5/180.16$ mol fructose. At constant volume the measured change is $\\Delta U$; for combustion to CO₂ and liquid water, $\\Delta n_\\text{gas}=0$, so $\\Delta H\\approx-209$ kJ/mol."
     ]
@@ -93,6 +99,7 @@
       "1.8 L"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Use the work magnitude $P\\Delta V=950$ J. Convert 650 torr to atm and use 101.3 J/(L·atm). The initial 0.040 L barely changes the rounded result."
     ]
@@ -107,6 +114,7 @@
       "33.4 °C"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Equate $m c (T_i-T_f)$ for brass to $m c (T_f-T_i)$ for water and solve for the common final temperature."
     ]
@@ -121,6 +129,7 @@
       "-465 kJ"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Add half of the first equation and the second, plus 1.5 times the third and three times the fourth reversed. This cancels Br₂, BrF, NaBr, and NaF and gives about −158 kJ."
     ]
@@ -135,6 +144,7 @@
       "449.3 kJ/mol"
     ],
     "correct_index": 0,
+    "section": "5",
     "explanation": [
       "Solve \n\n$$-292.0=4(-157.3)-2\\Delta H_f^\\circ(\\mathrm{Cu_2O})$$\n\n."
     ]
@@ -149,6 +159,7 @@
       "The square of the wave function indicates the probability of finding an electron near a particular point in space"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "Hund's rule fills orbitals of equal energy one at a time with parallel spins before pairing occurs."
     ]
@@ -163,6 +174,7 @@
       "3043 nm"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "Use $1/\\lambda=R_H(1-1/16)$ for hydrogen falling from $n=4$ to $n=1$."
     ]
@@ -177,6 +189,7 @@
       "6.6 × 10⁻²⁷ m"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "Convert the mass to $1.0\\times10^{-8}$ kg and apply $\\lambda=h/(mv)$."
     ]
@@ -191,6 +204,7 @@
       "(3, 2, −3, ½) and (3, 2, −3, −½)"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "The two electrons can share the same 4p orbital with $m_l=-1$ because their spin quantum numbers are opposite."
     ]
@@ -205,6 +219,7 @@
       "3.2 × 10⁻⁶ m"
     ],
     "correct_index": 0,
+    "section": "6",
     "explanation": [
       "Use $\\Delta x\\ge h/(4\\pi m\\Delta v)$ with the electron mass in kilograms."
     ]
@@ -219,6 +234,7 @@
       "Transition metal; Noble Gas; Main Group; Metalloid; Actinide"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Cu is a transition metal, P a main-group element, Kr a noble gas, U an actinide, and Sb a metalloid."
     ]
@@ -233,6 +249,7 @@
       "decreased metallic character"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "O has a paired 2p orbital. Repulsion between its paired electrons makes removing one easier than from nitrogen's half-filled 2p³ subshell."
     ]
@@ -247,6 +264,7 @@
       "I, III and IV only"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Across the relevant periods, radii shrink, electron affinity generally increases, and ionization energy generally increases. Metallic character decreases from Al to S."
     ]
@@ -261,6 +279,7 @@
       "Kr < Ge < Rb < S < F"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "Kr's closed shell makes electron attachment least favorable. Electron affinity rises through Rb, Ge, S, and F among the listed choices."
     ]
@@ -275,6 +294,7 @@
       "As³⁻"
     ],
     "correct_index": 0,
+    "section": "7",
     "explanation": [
       "The ions are isoelectronic. Sr²⁺ has the largest nuclear charge in the set, which draws in the shared electron configuration most strongly."
     ]
