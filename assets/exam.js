@@ -22,6 +22,8 @@
   const examKey = exam => `${exam.term}-${exam.assessment}`;
   const examByKey = new Map(course.exams.map(exam=>[examKey(exam), exam]));
   function courseFile(path) { return new URL(path.split('/').map(encodeURIComponent).join('/'), courseRoot).href; }
+  const formulaSheet = course.formula_sheet ? escape(courseFile(course.formula_sheet.file)) : '';
+  const formulaPreview = course.formula_sheet ? escape(courseFile(course.formula_sheet.preview)) : '';
   function title(label, detail='') {
     return `<section class="page-intro exam-intro"><a class="back-link" href="${courseRoot.href}#exams">${course.code} · Old exams</a><h1>${escape(label)}</h1>${detail?`<p class="meta">${escape(detail)}</p>`:''}</section>`;
   }
@@ -34,8 +36,8 @@
     return items;
   }
   function dependentOptions(question) {
-    return question.options.some(option=>option.includes('(paper-crops/')) ||
-      [question.question_text,...question.options].some(text=>/\b(?:all|none)\s+(?:of\s+)?the above\b|\b(?:both|either)\s+[A-Z]\s+(?:and|or)\s+[A-Z]\b|\b[A-D]\s+and\s+[A-D]\s+(?:only|are)\b/i.test(text));
+    return question.options.some(option=>option.includes('(paper-crops/') ||
+      /\b(?:all|none)\s+(?:of\s+)?the above\b|\b(?:both|either)\s+[A-Z]\s+(?:and|or)\s+[A-Z]\b|\b[A-D]\s+and\s+[A-D]\s+(?:only|are)\b/i.test(option));
   }
   function optionOrder(question) {
     const order=question.options.map((_,i)=>i);
@@ -68,6 +70,10 @@
       if (node.tagName==='A') {
         const href=secureUrl(node.getAttribute('href'),base);
         if (href) result.href=href;
+        if (node.querySelector('img')) {
+          result.target='_blank';
+          result.rel='noopener';
+        }
       }
       if (node.tagName==='IMG') {
         const src=secureUrl(node.getAttribute('src'),base);
@@ -169,6 +175,8 @@
   }
   function showMCQ(config,items,attempt,storeId) {
     clearInterval(timer);
+    let showSheet=false;
+    const sheetLink=formulaSheet ? `<a href="${formulaSheet}" target="_blank" rel="noopener">Open PDF in a new tab</a>` : '';
     function render() {
       clearInterval(timer);
       window.MathJax?.typesetClear?.([host]);
@@ -177,11 +185,12 @@
       const answered=()=>attempt.answers.filter(value=>value!==null).length;
       const total=items.length;
       const timing=config.minutes ? `${config.minutes} min` : 'Untimed';
+      const sheetControls=formulaSheet ? `<button type="button" class="button quiet formula-toggle" aria-expanded="${showSheet}" aria-controls="formula-panel">Formula sheet</button><a class="button quiet formula-mobile" href="${formulaSheet}" target="_blank" rel="noopener">Formula sheet</a>` : '';
       host.innerHTML=title(config.title,`${total} MCQs · ${timing}`)+
         (config.exam?references(config.exam):'')+
-        `<div class="exam-bar"><div><span class="exam-clock" id="exam-clock" role="timer">${attempt.submitted?'Submitted':attempt.deadline?'':'Untimed'}</span><span id="exam-progress" class="meta">${answered()} / ${total} answered</span></div>${attempt.submitted?'<button id="retake" class="button quiet">Retake</button>':'<button id="submit-exam" class="button primary">Submit exam</button>'}</div>
+        `<div class="exam-bar"><div><span class="exam-clock" id="exam-clock" role="timer">${attempt.submitted?'Submitted':attempt.deadline?'':'Untimed'}</span><span id="exam-progress" class="meta">${answered()} / ${total} answered</span></div><div class="exam-bar-actions">${sheetControls}${attempt.submitted?'<button id="retake" class="button quiet">Retake</button>':'<button id="submit-exam" class="button primary">Submit exam</button>'}</div></div>
         ${attempt.submitted?`<section class="score-summary" id="score" role="status" tabindex="-1"><div><h2>Score · ${correct} / ${total}</h2><p>${Math.round(correct/total*100)}% · ${total-answered()} unanswered</p></div></section>`:''}
-        <form class="question-paper" id="question-paper">${items.map((item,index)=>{
+        <div class="exam-workspace"><form class="question-paper" id="question-paper">${items.map((item,index)=>{
           const {question,base}=item;
           const order=attempt.orders[index];
           const chosen=attempt.answers[index];
@@ -197,7 +206,16 @@
           const hints=(question.hints||[]).map(text=>markdown(text,base)).join('');
           return `<section class="exam-question" id="question-${index+1}"><h2>Question ${index+1}${question.section?` <small>· Section ${escape(question.section)}</small>`:''}</h2><div class="markdown exam-prompt" dir="auto" id="prompt-${index}">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="prompt-${index}">${options}</fieldset>
             ${attempt.submitted?`<p class="answer-feedback">${status} · Correct answer ${label}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}`:attempt.deadline?'':`<details class="solution"><summary>Reveal answer</summary><p>Correct answer ${label}</p><div class="markdown" dir="auto">${explanation}</div></details>${hints?`<details class="solution"><summary>Hints</summary><div class="markdown" dir="auto">${hints}</div></details>`:''}`}</section>`;
-        }).join('')}</form><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button>${attempt.submitted||!attempt.deadline?'<button id="print-solution" class="button quiet">Print model solution</button>':''}</div>`;
+        }).join('')}</form>${formulaSheet?`<aside class="formula-panel course-section" id="formula-panel" aria-label="Formula sheet" ${showSheet?'':'hidden'}><h2>Formula sheet</h2>${sheetLink}<a href="${formulaSheet}" target="_blank" rel="noopener"><img loading="lazy" src="${formulaPreview}" alt="${course.code} formula sheet"></a></aside>`:''}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button>${attempt.submitted||!attempt.deadline?'<button id="print-solution" class="button quiet">Print model solution</button>':''}</div>`;
+      const sheetToggle=host.querySelector('.formula-toggle');
+      if (sheetToggle) {
+        const panel=document.getElementById('formula-panel');
+        sheetToggle.onclick=()=>{
+          showSheet=!showSheet;
+          panel.hidden=!showSheet;
+          sheetToggle.setAttribute('aria-expanded', String(showSheet));
+        };
+      }
       function submit() {
         if (attempt.submitted) return;
         attempt.submitted=true;

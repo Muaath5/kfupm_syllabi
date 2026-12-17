@@ -142,6 +142,16 @@ label > span:first-child { display: block; font-size: .9rem; margin-bottom: 4px;
 .exam-references { margin: -8px 0 15px; }
 .exam-bar { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); padding: 9px 13px; margin-bottom: 14px; box-shadow: 0 3px 8px #0001; }
 .exam-bar button { flex: none; }
+.exam-bar-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+.formula-toggle.button, .formula-panel { display: none; }
+.formula-panel img { display: block; width: 100%; height: auto; margin-top: 8px; }
+@media (min-width: 900px) {
+  .formula-toggle.button { display: inline-flex; }
+  .formula-mobile.button { display: none; }
+  #exam-view:has(.formula-panel:not([hidden])) { width: 100%; }
+  .exam-workspace:has(.formula-panel:not([hidden])) { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 14px; align-items: start; }
+  .formula-panel { display: block; position: sticky; top: 78px; padding: 13px; min-width: 0; max-height: calc(100vh - 95px); overflow: auto; }
+}
 .exam-clock { font-size: 1.17rem; margin-right: 10px; font-variant-numeric: tabular-nums; }
 .exam-clock.timer-low { color: var(--danger); }
 .exam-question { padding: 17px 20px; margin-bottom: 12px; scroll-margin-top: 80px; min-width: 0; }
@@ -197,6 +207,7 @@ footer { display: flex; justify-content: center; padding: 35px 0; }
   .course-card .card-actions .text-link { margin-left: 0; }
   .card-heading { align-items: baseline; }
   .exam-bar #exam-progress { display: block; }
+  .exam-bar-actions .button { font-size: .9rem; padding-inline: 8px; }
   .exam-option { grid-template-columns: 18px 1.2rem minmax(0,1fr); gap: 6px; padding: 8px 5px; }
 }
 @media print {

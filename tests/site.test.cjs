@@ -5,9 +5,10 @@ const {JSDOM} = require('jsdom');
 const ROOT = path.resolve(__dirname,'../dist');
 const wait = (ms=35)=>new Promise(resolve=>setTimeout(resolve,ms));
 
-async function open(page,{query='',storage={},modify,questionData}={}) {
+async function open(page,{query='',storage={},modify,questionData,random}={}) {
   const dom=new JSDOM(fs.readFileSync(path.join(ROOT,page),'utf8'),{url:`https://archive.test/kfupm_syllabi/${page}${query}`,runScripts:'outside-only',pretendToBeVisual:true});
   const w=dom.window, d=w.document;
+  if (random) w.Math.random=random;
   w.scrollTo=()=>{};
   w.print=()=>{w.didPrint=true};
   w.HTMLElement.prototype.scrollIntoView=()=>{};
@@ -170,7 +171,39 @@ const practicePage='courses/ics108/exam/index.html';
   assert.ok(!site.d.querySelector('#exam-241-final').hidden);
   change(site.w,site.d.querySelector('#exams .term-filter select'),'241');
   assert.equal(site.d.querySelectorAll('#exams .filter-row:not([hidden])').length,1);
+  change(site.w,site.d.querySelector('#exams .term-filter select'),'222');
+  assert.deepEqual([...site.d.querySelector('.assessment-filter select').options].map(option=>option.value),['all','midterm']);
+  assert.equal(site.d.querySelector('#exams .filter-row:not([hidden])').id,'exam-222-midterm');
   site.close();
+  for (const [code,term,sheet] of [
+    ['phys101',252,'physics-101-unified-formula-sheet.pdf'],
+    ['phys102',253,'phys102-unified-formula-sheet-241.pdf'],
+  ]) {
+    site=await open('courses/'+code+'/index.html');
+    const types=site.d.querySelector('.assessment-filter select');
+    assert.deepEqual([...types.options].map(option=>option.textContent),['All exam types','Major 1','Major 2','Final']);
+    assert.equal(site.d.querySelectorAll('#exams a[href$="'+sheet+'"]').length,3);
+    change(site.w,types,'major2');
+    assert.deepEqual([...site.d.querySelectorAll('#exams .exam-row:not([hidden])')].map(row=>row.id),['exam-'+term+'-major2']);
+    site.close();
+  }
+
+  site=await open('courses/phys101/exam/index.html',{query:'?exam=252-major1',random:()=>0});
+  assert.equal(site.d.querySelectorAll('.exam-question').length,20);
+  assert.ok(site.d.querySelector('#question-3 .exam-prompt a img').src.endsWith('q03-prompt1.webp'));
+  assert.deepEqual([...site.d.querySelectorAll('#question-1 input')].map(input=>input.value),['1','2','3','4','0']);
+  assert.deepEqual([...site.d.querySelectorAll('#question-3 input')].map(input=>input.value),['1','2','3','4','0']);
+  const sheetToggle=site.d.querySelector('.formula-toggle');
+  sheetToggle.click();
+  assert.equal(sheetToggle.getAttribute('aria-expanded'),'true');
+  assert.ok(!site.d.getElementById('formula-panel').hidden);
+  assert.match(site.d.querySelector('#formula-panel img').src,/phys101\/materials\/physics-101-unified-formula-sheet\.webp$/);
+  site.d.querySelector('#question-3 input[value="0"]').click();
+  site.d.getElementById('submit-exam').click();
+  assert.match(site.d.getElementById('score').textContent,/1 \/ 20/);
+  assert.ok(!site.d.getElementById('formula-panel').hidden);
+  site.close();
+
   site=await open('saved/index.html',{storage:{'kfupm-archive-preferences':bookmarks}});
   assert.match(site.d.querySelector('#saved-resources a').href,/courses\/ics108\/#exam-241-midterm/);
   site.d.querySelector('#saved-resources button').click();

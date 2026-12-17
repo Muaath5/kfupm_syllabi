@@ -1,0 +1,332 @@
+[
+  {
+    "question_text": "[![Suppose A = B°/C™, where A has dimensions (L?T), B has dimensions (LT~'), and C has dimensions (LT?). The values of the exponents n and m are:](assets/252_final/q01-prompt1.webp)](assets/252_final/q01-prompt1.webp)",
+    "options": [
+      "![n= 3/7, m= —5/7](assets/252_final/q01-choice1.webp)",
+      "![n=5/7, m= -3/7](assets/252_final/q01-choice2.webp)",
+      "![n=5/3, m=-2/3](assets/252_final/q01-choice3.webp)",
+      "![n=-5/3, m =2/3](assets/252_final/q01-choice4.webp)",
+      "![n=2/5, m= 3/5](assets/252_final/q01-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A ball is thrown straight upward from the ground with an initial velocity of 30 m/s. How long does it take for the ball to return to the ground?](assets/252_final/q02-prompt1.webp)](assets/252_final/q02-prompt1.webp)",
+    "options": [
+      "![6.1s](assets/252_final/q02-choice1.webp)",
+      "![3.1s](assets/252_final/q02-choice2.webp)",
+      "![4.55](assets/252_final/q02-choice3.webp)",
+      "![5.0s](assets/252_final/q02-choice4.webp)",
+      "![72s](assets/252_final/q02-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two vectors are given as A= (2.0? - 5.0j) and B = (4.07 + 3.0f). Find the component (projection) of vector B along the direction of vector A.](assets/252_final/q03-prompt1.webp)](assets/252_final/q03-prompt1.webp)",
+    "options": [
+      "![-13](assets/252_final/q03-choice1.webp)",
+      "![13](assets/252_final/q03-choice2.webp)",
+      "![-0.24](assets/252_final/q03-choice3.webp)",
+      "![0.24](assets/252_final/q03-choice4.webp)",
+      "![-5.4](assets/252_final/q03-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A projectile is fired over flat, horizontal ground. It takes 8.0 s to reach a horizontal range of 160 m. What is the speed of the projectile at the highest point of its trajectory?](assets/252_final/q04-prompt1.webp)](assets/252_final/q04-prompt1.webp)",
+    "options": [
+      "![20 m/s](assets/252_final/q04-choice1.webp)",
+      "![10 m/s](assets/252_final/q04-choice2.webp)",
+      "![25 m/s](assets/252_final/q04-choice3.webp)",
+      "![32 m/s](assets/252_final/q04-choice4.webp)",
+      "![40 m/s](assets/252_final/q04-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 4.00 kg block is pushed upward by a constant force F along a frictionless inclined plane making an angle of 30.0° with the horizontal (See Figure 1). If the block moves with constant speed, find the magnitude of the force BF.](assets/252_final/q05-prompt1.webp)](assets/252_final/q05-prompt1.webp)\n\n[![Ge) mn i) F SOME ee et](assets/252_final/q05-prompt2.webp)](assets/252_final/q05-prompt2.webp)",
+    "options": [
+      "![19.6N](assets/252_final/q05-choice1.webp)",
+      "![34.0 N](assets/252_final/q05-choice2.webp)",
+      "![22.6N](assets/252_final/q05-choice3.webp)",
+      "![28.3N](assets/252_final/q05-choice4.webp)",
+      "![16.9N](assets/252_final/q05-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 3.0-kg mass has an initial velocity ¥) = (6.02 — 2.0f) m/s. A single force F is applied for 5.0 s, changing its velocity to ¥ = (8.07 + 4.07) m/s. What is the average power delivered by the force during this time interval?](assets/252_final/q06-prompt1.webp)](assets/252_final/q06-prompt1.webp)",
+    "options": [
+      "![12 W](assets/252_final/q06-choice1.webp)",
+      "![48 W](assets/252_final/q06-choice2.webp)",
+      "![20 W](assets/252_final/q06-choice3.webp)",
+      "![24 W](assets/252_final/q06-choice4.webp)",
+      "![32 W](assets/252_final/q06-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A rough inclined plane has a height of 1.00 m, and makes an angle of 45.0° above the horizontal. An object of mass 1.00 kg is released from rest at the top of the incline, and has a speed of 3.50 m/s at the bottom of the incline. Calculate the absolute value of the work done by the frictional force.](assets/252_final/q07-prompt1.webp)](assets/252_final/q07-prompt1.webp)",
+    "options": [
+      "![3.68 J](assets/252_final/q07-choice1.webp)",
+      "![2.43 J](assets/252_final/q07-choice2.webp)",
+      "![5.25)](assets/252_final/q07-choice3.webp)",
+      "![1.74)](assets/252_final/q07-choice4.webp)",
+      "![4.87)](assets/252_final/q07-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A pendulum has length ZL = 1.5 m. A ball attached to the end of the string has a speed of vo = 1.6 m/s when the string makes an angle of 25° with the vertical (See Figure 2). What is the speed of the ball when it passes through the lowest vertical position?](assets/252_final/q08-prompt1.webp)](assets/252_final/q08-prompt1.webp)\n\n[![25° ; H 16m, mabe,](assets/252_final/q08-prompt2.webp)](assets/252_final/q08-prompt2.webp)",
+    "options": [
+      "![2.3 m/s](assets/252_final/q08-choice1.webp)",
+      "![1.6 m/s](assets/252_final/q08-choice2.webp)",
+      "![2.8 m/s](assets/252_final/q08-choice3.webp)",
+      "![1.8 m/s](assets/252_final/q08-choice4.webp)",
+      "![3.1 m/s](assets/252_final/q08-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Sphere A has mass 1.5 kg and moves with speed v. It makes an elastic collision (one dimension) with a stationary sphere B of mass 2.5 kg. After the collision, the speeds of spheres A and B are va and vp, respectively. What are va and vp?](assets/252_final/q09-prompt1.webp)](assets/252_final/q09-prompt1.webp)",
+    "options": [
+      "![va= 0.25y, vg= 0.75v](assets/252_final/q09-choice1.webp)",
+      "![va= 0.50”, vp = 0.50v](assets/252_final/q09-choice2.webp)",
+      "![va = 0.75v, vp = 0.25v](assets/252_final/q09-choice3.webp)",
+      "![va=0, vp=0](assets/252_final/q09-choice4.webp)",
+      "![va =0.33v, vp =0.67v](assets/252_final/q09-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A constant torque of 1.20 N.m is applied to a pulley. Its angular speed increases from 60.0 rev/min to 240 rev/min in 4.00 s. Determine the pulley's rotational inertia.](assets/252_final/q10-prompt1.webp)](assets/252_final/q10-prompt1.webp)",
+    "options": [
+      "![0.255 kg.m?](assets/252_final/q10-choice1.webp)",
+      "![0.180 kg.m?](assets/252_final/q10-choice2.webp)",
+      "![0.480 kg.m?](assets/252_final/q10-choice3.webp)",
+      "![0.120 kg.m?](assets/252_final/q10-choice4.webp)",
+      "![0.360 kg.m?](assets/252_final/q10-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A hoop has a mass of 0.30 kg and a radius of 0.40 m. It rolls without slipping along flat ground at a speed of 3.0 m/s. What is its total kinetic energy?](assets/252_final/q11-prompt1.webp)](assets/252_final/q11-prompt1.webp)",
+    "options": [
+      "![2.7)](assets/252_final/q11-choice1.webp)",
+      "![1.3)](assets/252_final/q11-choice2.webp)",
+      "![5.6)](assets/252_final/q11-choice3.webp)",
+      "![3.6)](assets/252_final/q11-choice4.webp)",
+      "![4.5)](assets/252_final/q11-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two uniform rods connected at a right-angle are suspended by a string at point O (Figure 3). The shorter arm has length L; and mass my. The longer arm has length L2 = 1.3 I, and mass m2 = 2.1 my. Find the equilibrium angle 6 between the shorter arm (Z1) and the vertical.](assets/252_final/q12-prompt1.webp)](assets/252_final/q12-prompt1.webp)\n\n[![PERE eg fe) L Ly rome](assets/252_final/q12-prompt2.webp)](assets/252_final/q12-prompt2.webp)",
+    "options": [
+      "![70°](assets/252_final/q12-choice1.webp)",
+      "![25°](assets/252_final/q12-choice2.webp)",
+      "![60°](assets/252_final/q12-choice3.webp)",
+      "![85°](assets/252_final/q12-choice4.webp)",
+      "![55°](assets/252_final/q12-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![For a body to be in equilibrium under the action of several forces, which of the following conditions must be satisfied?](assets/252_final/q13-prompt1.webp)](assets/252_final/q13-prompt1.webp)",
+    "options": [
+      "![The sum of the torques about any point must be zero](assets/252_final/q13-choice1.webp)",
+      "![All forces must occur in equal and opposite pairs](assets/252_final/q13-choice2.webp)",
+      "![Any two forces must be balanced by a third force](assets/252_final/q13-choice3.webp)",
+      "![All forces must act at the same point](assets/252_final/q13-choice4.webp)",
+      "![All forces must pass through the center of gravity of the body](assets/252_final/q13-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A steel wire of length 2.0 m stretches by 1.0 mm when a tensile force of 500 N is applied perpendicular to its cross-sectional area. Find the cross-sectional area of the wire. (Take Young’s modulus of steel as 2.0«10!\" N/m?)](assets/252_final/q14-prompt1.webp)](assets/252_final/q14-prompt1.webp)",
+    "options": [
+      "![5.0«10°° m?](assets/252_final/q14-choice1.webp)",
+      "![2.1«10°° m?](assets/252_final/q14-choice2.webp)",
+      "![1.0«10°° m?](assets/252_final/q14-choice3.webp)",
+      "![7.2x10°° m?](assets/252_final/q14-choice4.webp)",
+      "![3.610°° m?](assets/252_final/q14-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A uniform beam of length 4.00 m and weight 24.0 N rests on two supports at its ends A and B. A block of weight W = 36.0 N is placed at a distance 1.20 m from A (see Figure 4). Find the vertical reaction forces at supports A and B, respectively.](assets/252_final/q15-prompt1.webp)](assets/252_final/q15-prompt1.webp)\n\n[![Ww. A Ea B Beam](assets/252_final/q15-prompt2.webp)](assets/252_final/q15-prompt2.webp)",
+    "options": [
+      "![Fa = 37.2 N, Fp = 22.8 N](assets/252_final/q15-choice1.webp)",
+      "![Fa =22.8N, Fp =37.2N](assets/252_final/q15-choice2.webp)",
+      "![Fa = 32.0 N, Fp = 28.0 N](assets/252_final/q15-choice3.webp)",
+      "![Fa = 40.0 N, Fp = 20.0 N](assets/252_final/q15-choice4.webp)",
+      "![Fa = 30.0 N, Fa = 30.0 N](assets/252_final/q15-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A uniform beam is 6.00 m long and has a mass of 80.0 kg. The beam is supported horizontally by a hinge at one end and a cable attached to the other end, making an angle 6 = 40.0° with the beam (Figure 5). What is the magnitude of the horizontal component of the force exerted by the hinge on the beam?](assets/252_final/q16-prompt1.webp)](assets/252_final/q16-prompt1.webp)\n\n[![1 Cable, H hinge | 0=40° if Beam](assets/252_final/q16-prompt2.webp)](assets/252_final/q16-prompt2.webp)",
+    "options": [
+      "![467N](assets/252_final/q16-choice1.webp)",
+      "![610N](assets/252_final/q16-choice2.webp)",
+      "![392 N](assets/252_final/q16-choice3.webp)",
+      "![784N](assets/252_final/q16-choice4.webp)",
+      "![320 N](assets/252_final/q16-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A satellite is projected vertically upward from the surface of Earth with an initial speed v. Air resistance is negligible. The satellite reaches a maximum height equal to 3.36 times the Earth’s radius above the surface. Determine the required launch speed v.](assets/252_final/q17-prompt1.webp)](assets/252_final/q17-prompt1.webp)",
+    "options": [
+      "![9.82 km/s](assets/252_final/q17-choice1.webp)",
+      "![8.20 km/s](assets/252_final/q17-choice2.webp)",
+      "![7.91 km/s](assets/252_final/q17-choice3.webp)",
+      "![5.60 km/s](assets/252_final/q17-choice4.webp)",
+      "![11.2 km/s](assets/252_final/q17-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Three identical particles each of mass m are placed on the circumference of a circle of radius R (Figure 6). The gravitational force exerted by m2 on m is 2.0x10~°N. What is the magnitude of the net gravitational force acting on m) due to m2 and m3? <—lL— m ae m, L raw,](assets/252_final/q18-prompt1.webp)](assets/252_final/q18-prompt1.webp)",
+    "options": [
+      "![2.8x10°°N](assets/252_final/q18-choice1.webp)",
+      "![2.0x10°°N](assets/252_final/q18-choice2.webp)",
+      "![4.0x10°°N](assets/252_final/q18-choice3.webp)",
+      "![1.4x10°°N](assets/252_final/q18-choice4.webp)",
+      "![3.2x10 °N](assets/252_final/q18-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A satellite of mass 1000 kg moves in a circular orbit around Earth at a radius of 2.75Re, where Re is Earth’s radius. How much energy is required to transfer the satellite into a higher circular orbit of radius 5.36Re ?](assets/252_final/q19-prompt1.webp)](assets/252_final/q19-prompt1.webp)",
+    "options": [
+      "![5.52109 J](assets/252_final/q19-choice1.webp)",
+      "![3.25x10° J](assets/252_final/q19-choice2.webp)",
+      "![1.17«10° J](assets/252_final/q19-choice3.webp)",
+      "![2.73109 J](assets/252_final/q19-choice4.webp)",
+      "![8.90x10° J](assets/252_final/q19-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![At what height above the surface of Earth does the magnitude of the gravitational acceleration decrease to 4.0 m/s??](assets/252_final/q20-prompt1.webp)](assets/252_final/q20-prompt1.webp)",
+    "options": [
+      "![3.6x10°m](assets/252_final/q20-choice1.webp)",
+      "![1.5x10°m](assets/252_final/q20-choice2.webp)",
+      "![2.1x10°m](assets/252_final/q20-choice3.webp)",
+      "![4.2x10°m](assets/252_final/q20-choice4.webp)",
+      "![5.8«10° m](assets/252_final/q20-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An object of mass 150 kg is located on the surface of a certain planet. The escape speed from the planet is 40 km/s. What is the gravitational potential energy of the object-planet system when the object is on the planet’s surface?](assets/252_final/q21-prompt1.webp)](assets/252_final/q21-prompt1.webp)",
+    "options": [
+      "![—-1.2x10\"'J](assets/252_final/q21-choice1.webp)",
+      "![-5.7x10''J](assets/252_final/q21-choice2.webp)",
+      "![—3,2x10\"'J](assets/252_final/q21-choice3.webp)",
+      "![—2.5x10\"J](assets/252_final/q21-choice4.webp)",
+      "![—4.5x10\"'J](assets/252_final/q21-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A force F acts uniformly on a flat piston of area A = 5.0x10™ m?. What is the value of F if the pressure on the piston is 5.0x10 Pa?](assets/252_final/q22-prompt1.webp)](assets/252_final/q22-prompt1.webp)",
+    "options": [
+      "![250 N](assets/252_final/q22-choice1.webp)",
+      "![150 N](assets/252_final/q22-choice2.webp)",
+      "![350 N](assets/252_final/q22-choice3.webp)",
+      "![600 N](assets/252_final/q22-choice4.webp)",
+      "![400 N](assets/252_final/q22-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A hydraulic lift has a small piston of radius r; = 3.0 cm and a large piston of radius r= 12 cm. A force F' applied to the small piston supports a load F2 = 7200 N on the large piston. What is Fi?](assets/252_final/q23-prompt1.webp)](assets/252_final/q23-prompt1.webp)",
+    "options": [
+      "![450 N](assets/252_final/q23-choice1.webp)",
+      "![300 N](assets/252_final/q23-choice2.webp)",
+      "![240 N](assets/252_final/q23-choice3.webp)",
+      "![180 N](assets/252_final/q23-choice4.webp)",
+      "![SION](assets/252_final/q23-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Water flows through a pipe as shown in Figure 7. At the lower elevation point A, the water speed is va= 4.0 m/s and the gauge pressure is Pa, = 9.0x10 Pa. Find the gauge pressure at the higher elevation point B. The pipe diameters are Da = 7.0 cm and Dp = 5.0 cm, and point B is 1.5 m above point A.](assets/252_final/q24-prompt1.webp)](assets/252_final/q24-prompt1.webp)\n\n[![Ps - B>}socm B 1.5m P= 9.0104 Pa Fe 70m}: e + A va= 4.0 m/s](assets/252_final/q24-prompt2.webp)](assets/252_final/q24-prompt2.webp)",
+    "options": [
+      "![5.3x104 Pa](assets/252_final/q24-choice1.webp)",
+      "![7.5x107 Pa](assets/252_final/q24-choice2.webp)",
+      "![3.8107 Pa](assets/252_final/q24-choice3.webp)",
+      "![9.0x10 Pa](assets/252_final/q24-choice4.webp)",
+      "![1.2x10 Pa](assets/252_final/q24-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A uniform block is completely submerged in two liquids, as shown in Figure 8. The top liquid is oil with density , = 850 kg/m?. The bottom liquid is salt water with density p, = 1020 kg/m}, The block is at rest, with 30.0% of its volume in the oil and 70.0% in the salt water. What is the density of the block?](assets/252_final/q25-prompt1.webp)](assets/252_final/q25-prompt1.webp)\n\n[![Oil Po = 850 kg/m? 30% of block volume in oil 70% of block volume in salt water Salt Water Ps = 1020 kg/m?](assets/252_final/q25-prompt2.webp)](assets/252_final/q25-prompt2.webp)",
+    "options": [
+      "![969 kg/m?](assets/252_final/q25-choice1.webp)",
+      "![750 kg/m?](assets/252_final/q25-choice2.webp)",
+      "![850 kg/m?](assets/252_final/q25-choice3.webp)",
+      "![1020 kg/m?](assets/252_final/q25-choice4.webp)",
+      "![675 kg/m?](assets/252_final/q25-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Water flows steadily through a pipe that narrows from diameter D; = 6.0 cm to D2=3.0 cm. If the speed in the wide section is v; = 2.0 m/s, what is the speed v2 in the narrow section?](assets/252_final/q26-prompt1.webp)](assets/252_final/q26-prompt1.webp)",
+    "options": [
+      "![8.0 m/s](assets/252_final/q26-choice1.webp)",
+      "![4.0 m/s](assets/252_final/q26-choice2.webp)",
+      "![6.0 m/s](assets/252_final/q26-choice3.webp)",
+      "![2.0 m/s](assets/252_final/q26-choice4.webp)",
+      "![12.0 m/s](assets/252_final/q26-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 2.0 kg mass is attached to a spring with spring constant k = 80 N/m. If the amplitude of oscillation is 0.25 m, what is the maximum speed of the mass?](assets/252_final/q27-prompt1.webp)](assets/252_final/q27-prompt1.webp)",
+    "options": [
+      "![1.6 m/s](assets/252_final/q27-choice1.webp)",
+      "![4.3 m/s](assets/252_final/q27-choice2.webp)",
+      "![2.0 m/s](assets/252_final/q27-choice3.webp)",
+      "![2.7 m/s](assets/252_final/q27-choice4.webp)",
+      "![3.1 m/s](assets/252_final/q27-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 0.50 kg object is attached to a spring and oscillates on a horizontal frictionless surface. Its displacement is given by x(t) = 0.20 cos(6.0¢) where x is in meters and ¢ is in seconds. What is the elastic potential energy when x = 0.10 m?](assets/252_final/q28-prompt1.webp)](assets/252_final/q28-prompt1.webp)",
+    "options": [
+      "![0.090 J](assets/252_final/q28-choice1.webp)",
+      "![0.15 J](assets/252_final/q28-choice2.webp)",
+      "![0.063 J](assets/252_final/q28-choice3.webp)",
+      "![0.045 J](assets/252_final/q28-choice4.webp)",
+      "![0.12 J](assets/252_final/q28-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A physical pendulum consists of a uniform solid disk (radius R = 4.0 cm) supported in a vertical plane by a pivot located a distance d= 2.5m from the center of the disk (see Figure 9). The disk is displaced by a small angle and released. What is the period of the resulting simple harmonic motion?](assets/252_final/q29-prompt1.webp)](assets/252_final/q29-prompt1.webp)\n\n[![nN”](assets/252_final/q29-prompt2.webp)](assets/252_final/q29-prompt2.webp)",
+    "options": [
+      "![0.48 5](assets/252_final/q29-choice1.webp)",
+      "![0.32 s](assets/252_final/q29-choice2.webp)",
+      "![0.655](assets/252_final/q29-choice3.webp)",
+      "![0.955](assets/252_final/q29-choice4.webp)",
+      "![0.21 s](assets/252_final/q29-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A simple harmonic oscillator consists of a block attached to a horizontal spring, with the other end fixed to a wall. The block moves on a frictionless surface with the equilibrium position at x = 0.500 and the amplitude 0.670 m. A graph of the block’s velocity v as a function of time ¢ (See Figure 10). Find the angular frequency @ of the block.](assets/252_final/q30-prompt1.webp)](assets/252_final/q30-prompt1.webp)\n\n[![v(m/s) 2.50 }-------5 POY + t(s)](assets/252_final/q30-prompt2.webp)](assets/252_final/q30-prompt2.webp)",
+    "options": [
+      "![3.73 rad/s](assets/252_final/q30-choice1.webp)",
+      "![0.807 rad/s](assets/252_final/q30-choice2.webp)",
+      "![3.14 rad/s](assets/252_final/q30-choice3.webp)",
+      "![2.50 rad/s](assets/252_final/q30-choice4.webp)",
+      "![6.28 rad/s](assets/252_final/q30-choice5.webp)"
+    ],
+    "correct_index": 0
+  }
+]

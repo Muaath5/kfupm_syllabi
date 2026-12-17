@@ -1170,6 +1170,11 @@
     "title": "General Physics I",
     "description": "Studies mechanics through motion, forces, energy, momentum, and rotation. Also covers gravitation, simple harmonic motion, and fluid mechanics, with recitation and laboratory work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS#accord-1-heading-PHYS101",
+    "formula_sheet": {
+      "file": "materials/physics-101-unified-formula-sheet.pdf",
+      "preview": "materials/physics-101-unified-formula-sheet.webp",
+      "source_url": "https://physics.kfupm.edu.sa/docs/default-source/phys101/physics-101-unified-formula-sheet.pdf"
+    },
     "books": [
       {
         "title": "Principles of Physics",
@@ -1199,6 +1204,11 @@
     "title": "General Physics II",
     "description": "Continues general physics with waves, sound, and thermodynamics, followed by electric fields, capacitance, DC circuits, magnetism, and induction. Includes recitations and lab work.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PHYS#accord-1-heading-PHYS102",
+    "formula_sheet": {
+      "file": "materials/phys102-unified-formula-sheet-241.pdf",
+      "preview": "materials/phys102-unified-formula-sheet-241.webp",
+      "source_url": "https://physics.kfupm.edu.sa/docs/default-source/phys102/phys102-unified-formula-sheet-241.pdf"
+    },
     "telegram_groups": [
       {
         "title": "PHYS102 Telegram group",

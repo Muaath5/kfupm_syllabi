@@ -1,0 +1,222 @@
+[
+  {
+    "question_text": "[![A particle moves in the xy-plane from the point (1.0, ~2.0) m to the point (5.0, 4.0) m while being acted upon by a constant force F = (3.02 + 6.0f + 2.0k) N. Determine the work done by this force on the particle during the displacement](assets/252_major2/q01-prompt1.webp)](assets/252_major2/q01-prompt1.webp)",
+    "options": [
+      "![48 J](assets/252_major2/q01-choice1.webp)",
+      "![24)](assets/252_major2/q01-choice2.webp)",
+      "![32 J](assets/252_major2/q01-choice3.webp)",
+      "![55)](assets/252_major2/q01-choice4.webp)",
+      "![67 J](assets/252_major2/q01-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An object of mass 4.0 kg falls from rest through a vertical distance of 25 m and reaches a speed of 15 m/s. How much work was done by air resistance on the object?](assets/252_major2/q02-prompt1.webp)](assets/252_major2/q02-prompt1.webp)",
+    "options": [
+      "![—530J](assets/252_major2/q02-choice1.webp)",
+      "![530)](assets/252_major2/q02-choice2.webp)",
+      "![450 J](assets/252_major2/q02-choice3.webp)",
+      "![450 J](assets/252_major2/q02-choice4.webp)",
+      "![0](assets/252_major2/q02-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 0.80 kg block is attached to an ideal spring on a horizontal frictionless surface, The spring is stretched 6.0 cm from its equilibrium position and released from rest. When the block reaches the equilibrium position, its speed is 1.2 m/s. What is the spring constant?](assets/252_major2/q03-prompt1.webp)](assets/252_major2/q03-prompt1.webp)",
+    "options": [
+      "![320 N/m](assets/252_major2/q03-choice1.webp)",
+      "![240 N/m](assets/252_major2/q03-choice2.webp)",
+      "![400 N/m](assets/252_major2/q03-choice3.webp)",
+      "![180 N/m](assets/252_major2/q03-choice4.webp)",
+      "![500 N/m](assets/252_major2/q03-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A single force acts on a 3.0 kg body moving along the x-axis. The velocity time graph is shown in Figure 1. What is the average power supplied to the body during the time interval 8.0 to 11 ms? ¥ (m/s) 7.0 t (ms) 2.0 5.0 8.0 11 -7.0](assets/252_major2/q04-prompt1.webp)](assets/252_major2/q04-prompt1.webp)",
+    "options": [
+      "![2.5x104 W](assets/252_major2/q04-choice1.webp)",
+      "![—2.5x104 W](assets/252_major2/q04-choice2.webp)",
+      "![—).2x104 W](assets/252_major2/q04-choice3.webp)",
+      "![1.2104 W](assets/252_major2/q04-choice4.webp)",
+      "![4.9104 W](assets/252_major2/q04-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 2.0-kg block slides on the surface shown in Figure 2. The curved surface is frictionless, but the horizontal surface is rough and the coefficient of kinetic friction of the block is 0.20. The block starts from rest 4.0 m above the rough surface. What is the distance traveled by the block on the rough surface before coming to rest?](assets/252_major2/q05-prompt1.webp)](assets/252_major2/q05-prompt1.webp)\n\n[![oy iy Block 40m Rough Surface](assets/252_major2/q05-prompt2.webp)](assets/252_major2/q05-prompt2.webp)",
+    "options": [
+      "![20m](assets/252_major2/q05-choice1.webp)",
+      "![15m](assets/252_major2/q05-choice2.webp)",
+      "![10m](assets/252_major2/q05-choice3.webp)",
+      "![25m](assets/252_major2/q05-choice4.webp)",
+      "![30m](assets/252_major2/q05-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A worker does 600 J of work while pushing a 25 kg box over a distance d along a rough horizontal floor. The box starts from rest and reaches a final speed of 3.0 m/s after moving the distance d. What is the work done by the friction force on the box over the distance d?](assets/252_major2/q06-prompt1.webp)](assets/252_major2/q06-prompt1.webp)",
+    "options": [
+      "![—4,9x102 J](assets/252_major2/q06-choice1.webp)",
+      "![—3.8x10- J](assets/252_major2/q06-choice2.webp)",
+      "![7.9x10 J](assets/252_major2/q06-choice3.webp)",
+      "![-—6.0«107 J](assets/252_major2/q06-choice4.webp)",
+      "![-1.1«107 J](assets/252_major2/q06-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![In the three cases shown in Figure 3, an object is released from rest from the same vertical height h and moves to the bottom without friction or air resistance. In cases (1) and (2) the object has mass m, while in case (3) the object has mass 2m. Rank the three cases according to the speed of the object at the bottom, from greatest to least.](assets/252_major2/q07-prompt1.webp)](assets/252_major2/q07-prompt1.webp)\n\n[![(1) m (2) m (3) 2m](assets/252_major2/q07-prompt2.webp)](assets/252_major2/q07-prompt2.webp)",
+    "options": [
+      "![All tie](assets/252_major2/q07-choice1.webp)",
+      "![(1 and 2 tie), then 3](assets/252_major2/q07-choice2.webp)",
+      "![1 then (2 and 3 tie)](assets/252_major2/q07-choice3.webp)",
+      "![3 then (1 and 2 tie)](assets/252_major2/q07-choice4.webp)",
+      "![(2 and 3 tie), then 1](assets/252_major2/q07-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 2.5 kg block is pushed against a spring with spring constant k = 600 N/m, compressing it by 0.20 m. The block is released from rest and slides along a frictionless horizontal surface. Then it moves up a frictionless incline that makes an angle of 30° above the horizontal (Figure 4). What is the speed of the block after it has moved 0.60 m up the incline? (Assume the block is not attached to the spring)](assets/252_major2/q08-prompt1.webp)](assets/252_major2/q08-prompt1.webp)\n\n[![en va f 8](assets/252_major2/q08-prompt2.webp)](assets/252_major2/q08-prompt2.webp)",
+    "options": [
+      "![1.9 m/s](assets/252_major2/q08-choice1.webp)",
+      "![3.5 m/s](assets/252_major2/q08-choice2.webp)",
+      "![5.2 m/s](assets/252_major2/q08-choice3.webp)",
+      "![6.1 m/s](assets/252_major2/q08-choice4.webp)",
+      "![2.8 m/s](assets/252_major2/q08-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A carbon dioxide molecule CO: consists of a Carbon atom (M = 12.0 u) located at the origin with two Oxygen atoms, each of mass (m = 16.0u) bonded to it as in Figure 5 (COd is symmetric with respect to y-axis). The angle between the two bonds is 150°. If each bond length d is 0.120nm, find the y-coordinates of the center of mass of the molecule in nm. (1 u=1.66x1027 Kg)](assets/252_major2/q09-prompt1.webp)](assets/252_major2/q09-prompt1.webp)\n\n[![Original exam figure or continuation](assets/252_major2/q09-prompt2.webp)](assets/252_major2/q09-prompt2.webp)",
+    "options": [
+      "![0.0226](assets/252_major2/q09-choice1.webp)",
+      "![0.0311](assets/252_major2/q09-choice2.webp)",
+      "![0.0153](assets/252_major2/q09-choice3.webp)",
+      "![0.0651](assets/252_major2/q09-choice4.webp)",
+      "![0.0452](assets/252_major2/q09-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 2.0 kg particle moving with velocity D; = (62 — 2j)m/s collides with a vertical wall and rebounds with velocity = (—4i — 2j)m/s. If the collision lasts 0.02 s, what is the average force (in N) on the particle?](assets/252_major2/q10-prompt1.webp)](assets/252_major2/q10-prompt1.webp)",
+    "options": [
+      "![—10007](assets/252_major2/q10-choice1.webp)",
+      "![—800? — 2007](assets/252_major2/q10-choice2.webp)",
+      "![—1000? — 2007](assets/252_major2/q10-choice3.webp)",
+      "![—4007](assets/252_major2/q10-choice4.webp)",
+      "![0](assets/252_major2/q10-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 2.5 kg gun is loaded with a bullet of mass m. When the gun is fired, the bullet leaves the barrel with a speed of 360 m/s. If the recoil speed of the gun is 0.48 m/s, what is the mass of the bullet? (Assume the gun-bullet system is initially at rest)](assets/252_major2/q11-prompt1.webp)](assets/252_major2/q11-prompt1.webp)",
+    "options": [
+      "![3.3 g](assets/252_major2/q11-choice1.webp)",
+      "![1L.5¢g](assets/252_major2/q11-choice2.webp)",
+      "![4.0¢](assets/252_major2/q11-choice3.webp)",
+      "![5.6 g](assets/252_major2/q11-choice4.webp)",
+      "![2.7¢](assets/252_major2/q11-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 1.0 kg block moving at 6.0 m/s collides with a 3.0 kg block moving at an unknown speed v in the same direction. After the collision, the blocks stick together and move with a common velocity of 3.6 m/s. What was the initial velocity v of the 3.0 kg block?](assets/252_major2/q12-prompt1.webp)](assets/252_major2/q12-prompt1.webp)",
+    "options": [
+      "![2.8 m/s](assets/252_major2/q12-choice1.webp)",
+      "![2.4 m/s](assets/252_major2/q12-choice2.webp)",
+      "![1.2 m/s](assets/252_major2/q12-choice3.webp)",
+      "![3.0 m/s](assets/252_major2/q12-choice4.webp)",
+      "![4.5 m/s](assets/252_major2/q12-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 5.00 kg mass is suspended from a light cord wrapped around the rim of a frictionless pulley with radius R = 12.0 cm and moment of inertia J= 0.300 kg.m2. The system is released from rest. Determine the angular acceleration of the pulley (Figure 6).](assets/252_major2/q13-prompt1.webp)](assets/252_major2/q13-prompt1.webp)\n\n[![4](assets/252_major2/q13-prompt2.webp)](assets/252_major2/q13-prompt2.webp)",
+    "options": [
+      "![15.8 rad/s?](assets/252_major2/q13-choice1.webp)",
+      "![18.8 rad/s?](assets/252_major2/q13-choice2.webp)",
+      "![14.3 rad/s?](assets/252_major2/q13-choice3.webp)",
+      "![12.4 rad/s?](assets/252_major2/q13-choice4.webp)",
+      "![21.0 rad/s?](assets/252_major2/q13-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 2.6 kg uniform disk of radius 20 cm starts from rest and rotates with a constant angular acceleration of 2.0 rad/s. Find its kinetic energy after 5.0 s.](assets/252_major2/q14-prompt1.webp)](assets/252_major2/q14-prompt1.webp)",
+    "options": [
+      "![2.6)](assets/252_major2/q14-choice1.webp)",
+      "![15 J](assets/252_major2/q14-choice2.webp)",
+      "![46)](assets/252_major2/q14-choice3.webp)",
+      "![5.2J](assets/252_major2/q14-choice4.webp)",
+      "![3.7)](assets/252_major2/q14-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A uniform thin rod of length 1.20 m and mass 3.00 kg is free to rotate in a vertical plane about a frictionless pin at one end. The rod is released from rest from a horizontal position (Figure 7). What is the angular speed of the rod as it passes through its lowest (vertical) position in rad/s?](assets/252_major2/q15-prompt1.webp)](assets/252_major2/q15-prompt1.webp)\n\n[![fo} initial](assets/252_major2/q15-prompt2.webp)](assets/252_major2/q15-prompt2.webp)",
+    "options": [
+      "![4,95](assets/252_major2/q15-choice1.webp)",
+      "![3.50](assets/252_major2/q15-choice2.webp)",
+      "![2.86](assets/252_major2/q15-choice3.webp)",
+      "![6.12](assets/252_major2/q15-choice4.webp)",
+      "![7.35](assets/252_major2/q15-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A disk starts from rest and rotates about a fixed axis with constant angular acceleration. The disk has a moment of inertia of 0.050 kg.m? and an angular acceleration of 4.0 rad/s. What is the power delivered to the disk when its angular velocity reaches 25 rad/s?](assets/252_major2/q16-prompt1.webp)](assets/252_major2/q16-prompt1.webp)",
+    "options": [
+      "![5.0 W](assets/252_major2/q16-choice1.webp)",
+      "![2.7W](assets/252_major2/q16-choice2.webp)",
+      "![3.4 W](assets/252_major2/q16-choice3.webp)",
+      "![6.0 W](assets/252_major2/q16-choice4.webp)",
+      "![4.5 W](assets/252_major2/q16-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An automobile traveling at 80.0 km/h has tires of 75.0 cm diameter. What is the angular speed of the tires about their axles?](assets/252_major2/q17-prompt1.webp)](assets/252_major2/q17-prompt1.webp)",
+    "options": [
+      "![59.3 rad/s](assets/252_major2/q17-choice1.webp)",
+      "![67.2 rad/s](assets/252_major2/q17-choice2.webp)",
+      "![33.5 rad/s](assets/252_major2/q17-choice3.webp)",
+      "![72.4 rad/s](assets/252_major2/q17-choice4.webp)",
+      "![44.4 rad/s](assets/252_major2/q17-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A hoop of mass m = 1.5 kg rolls from rest down a 25° incline with a height of 4.0 m. What is its speed at the bottom of the incline?](assets/252_major2/q18-prompt1.webp)](assets/252_major2/q18-prompt1.webp)",
+    "options": [
+      "![6.3 m/s](assets/252_major2/q18-choice1.webp)",
+      "![5.0 m/s](assets/252_major2/q18-choice2.webp)",
+      "![3.6 m/s](assets/252_major2/q18-choice3.webp)",
+      "![4.5 m/s](assets/252_major2/q18-choice4.webp)",
+      "![7.2 m/s](assets/252_major2/q18-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 3.0 kg particle moves in the xy-plane and, at a certain instant, its position relative to the origin is given by 7 = (3.02 + 2.07) m, while its acceleration is @ = 4.07 m/s. Determine the magnitude of the torque acting on the particle about the origin at that instant.](assets/252_major2/q19-prompt1.webp)](assets/252_major2/q19-prompt1.webp)",
+    "options": [
+      "![36N.m](assets/252_major2/q19-choice1.webp)",
+      "![S51 N.m](assets/252_major2/q19-choice2.webp)",
+      "![44N.m](assets/252_major2/q19-choice3.webp)",
+      "![18 N.m](assets/252_major2/q19-choice4.webp)",
+      "![29N.m](assets/252_major2/q19-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A uniform rod (M = 2.5 kg, L = 1.8 m) is pinned at its top and initially hangs straight down. A 0.40 kg mass m moves horizontally at 40 m/s, strikes the rod at a point Zi = 0.80Z from the hinge, and sticks to it (Figure 8). Determine the angular velocity of the system (rod and mass) immediately after impact.](assets/252_major2/q20-prompt1.webp)](assets/252_major2/q20-prompt1.webp)\n\n[![pivot M ly m v o—>-------£-)](assets/252_major2/q20-prompt2.webp)](assets/252_major2/q20-prompt2.webp)",
+    "options": [
+      "![6.5 rad/s](assets/252_major2/q20-choice1.webp)",
+      "![5.2 rad/s](assets/252_major2/q20-choice2.webp)",
+      "![4.9 rad/s](assets/252_major2/q20-choice3.webp)",
+      "![7.8 rad/s](assets/252_major2/q20-choice4.webp)",
+      "![9.1 rad/s](assets/252_major2/q20-choice5.webp)"
+    ],
+    "correct_index": 0
+  }
+]

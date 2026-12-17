@@ -1,0 +1,222 @@
+[
+  {
+    "question_text": "[![A stretched string has a length of 2.0 m and a mass of 3.0 g. A sinusoidal transverse wave traveling on the string is described by the equation: y(x,/) =0.020sin(5.0x — 751) , where x and y are in meters, and ¢ is in seconds. Find the tension in the string.](assets/253_major1/q01-prompt1.webp)](assets/253_major1/q01-prompt1.webp)",
+    "options": [
+      "![0.34N](assets/253_major1/q01-choice1.webp)",
+      "![0.22 N](assets/253_major1/q01-choice2.webp)",
+      "![O.15N](assets/253_major1/q01-choice3.webp)",
+      "![0.10 N](assets/253_major1/q01-choice4.webp)",
+      "![15 N](assets/253_major1/q01-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two identical sinusoidal waves travel simultaneously in the same direction along a stretched string. Each wave has an amplitude y,,. When the two waves interfere, the](assets/253_major1/q02-prompt1.webp)](assets/253_major1/q02-prompt1.webp)\n\n[![amplitude of the resultant wave is found to be . Find the phase difference between the two waves.](assets/253_major1/q02-prompt2.webp)](assets/253_major1/q02-prompt2.webp)",
+    "options": [
+      "![2.89 rad](assets/253_major1/q02-choice1.webp)",
+      "![1.35 rad](assets/253_major1/q02-choice2.webp)",
+      "![2.35 rad](assets/253_major1/q02-choice3.webp)",
+      "![2.03 rad](assets/253_major1/q02-choice4.webp)",
+      "![1.89 rad](assets/253_major1/q02-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A standing wave is produced on a string that is fixed at both ends. Consider the different harmonic modes that can exist on the string. Only one of the following statements is CORRECT.](assets/253_major1/q03-prompt1.webp)](assets/253_major1/q03-prompt1.webp)",
+    "options": [
+      "![The midpoint of the string is an antinode for all odd-numbered harmonics.](assets/253_major1/q03-choice1.webp)",
+      "![The midpoint of the string is an antinode for all even-numbered harmonics.](assets/253_major1/q03-choice2.webp)",
+      "![The midpoint of the string is always a node, regardless of the harmonic number.](assets/253_major1/q03-choice3.webp)",
+      "![The fundamental mode has the shortest wavelength of all allowed standing-wave modes.](assets/253_major1/q03-choice4.webp)",
+      "![Every point on the string oscillates with the same amplitude.](assets/253_major1/q03-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A string fixed at both ends is vibrating in one of its standing-wave modes. Two successive resonant frequencies of the string are found to be 320 Hz and 360 Hz, with no resonant frequencies between them. Find the frequency of the ninth harmonic of the string.](assets/253_major1/q04-prompt1.webp)](assets/253_major1/q04-prompt1.webp)",
+    "options": [
+      "![360 Hz](assets/253_major1/q04-choice1.webp)",
+      "![400 Hz](assets/253_major1/q04-choice2.webp)",
+      "![720 Hz](assets/253_major1/q04-choice3.webp)",
+      "![810 Hz](assets/253_major1/q04-choice4.webp)",
+      "![640 Hz](assets/253_major1/q04-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A point source emits sound uniformly in all directions. The sound intensity level is measured to be 32 dB at a distance of 1.0 m from the source. At what distance from the source will the sound intensity level be 16 dB?](assets/253_major1/q05-prompt1.webp)](assets/253_major1/q05-prompt1.webp)",
+    "options": [
+      "![63m](assets/253_major1/q05-choice1.webp)",
+      "![2.0 m](assets/253_major1/q05-choice2.webp)",
+      "![16 m](assets/253_major1/q05-choice3.webp)",
+      "![160m](assets/253_major1/q05-choice4.webp)",
+      "![10 m](assets/253_major1/q05-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A standing sound wave in a pipe, closed at one end and open at the other, has five nodes and five antinodes. Find the harmonic number 7 for this standing wave.](assets/253_major1/q06-prompt1.webp)](assets/253_major1/q06-prompt1.webp)",
+    "options": [
+      "![9](assets/253_major1/q06-choice1.webp)",
+      "![5](assets/253_major1/q06-choice2.webp)",
+      "![7](assets/253_major1/q06-choice3.webp)",
+      "![ll](assets/253_major1/q06-choice4.webp)",
+      "![8](assets/253_major1/q06-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 1 shows two speakers driven by the same oscillator. The speakers are facing each other and are separated by 5.0 m. A listener starts walking from the left speaker (at x = 0.0 m) toward the right one, along the line joining them. He hears the first minimum at x = 1.4m. Find the frequency of the oscillator.](assets/253_major1/q07-prompt1.webp)](assets/253_major1/q07-prompt1.webp)\n\n[![Fig# ¢—— 5.00m le](assets/253_major1/q07-prompt2.webp)](assets/253_major1/q07-prompt2.webp)",
+    "options": [
+      "![78 Hz](assets/253_major1/q07-choice1.webp)",
+      "![57 Hz](assets/253_major1/q07-choice2.webp)",
+      "![45 Hz](assets/253_major1/q07-choice3.webp)",
+      "![63 Hz](assets/253_major1/q07-choice4.webp)",
+      "![29 Hz](assets/253_major1/q07-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A stationary alarm emits sound waves of frequency 500 Hz. A motorcyclist travels directly away from the alarm at a speed of 15.1 m/s. What frequency does the motorcyclist hear?](assets/253_major1/q08-prompt1.webp)](assets/253_major1/q08-prompt1.webp)",
+    "options": [
+      "![478 Hz](assets/253_major1/q08-choice1.webp)",
+      "![409 Hz](assets/253_major1/q08-choice2.webp)",
+      "![452 Hz](assets/253_major1/q08-choice3.webp)",
+      "![520 Hz](assets/253_major1/q08-choice4.webp)",
+      "![512 Hz](assets/253_major1/q08-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 100.0 g block of ice, initially at —10.00 °C is placed in an insulated container. A total of 100 kJ of heat is transferred to the ice. Assume that no heat is exchanged with the container’s surroundings. If the specific heat of ice is 2220 J/kg.K, find the final state of the water sample inside the container.](assets/253_major1/q09-prompt1.webp)](assets/253_major1/q09-prompt1.webp)",
+    "options": [
+      "![A mixture of liquid water and water vapor at 100 C](assets/253_major1/q09-choice1.webp)",
+      "![A mixture of liquid water and ice at10.0 °C](assets/253_major1/q09-choice2.webp)",
+      "![A mixture of liquid water and ice at 0.00 “C](assets/253_major1/q09-choice3.webp)",
+      "![Only water vapor at 100 °C](assets/253_major1/q09-choice4.webp)",
+      "![Only liquid water at 50.0 °C](assets/253_major1/q09-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two solid objects of equal mass are initially at the same temperature. Each absorbs the same amount of heat without undergoing any phase change, but they reach different final temperatures. Which property of the objects explains this difference?](assets/253_major1/q10-prompt1.webp)](assets/253_major1/q10-prompt1.webp)",
+    "options": [
+      "![Specific heat capacities](assets/253_major1/q10-choice1.webp)",
+      "![Coefficients of thermal expansion](assets/253_major1/q10-choice2.webp)",
+      "![Heats of fusion](assets/253_major1/q10-choice3.webp)",
+      "![Volumes](assets/253_major1/q10-choice4.webp)",
+      "![Thermal conductivities](assets/253_major1/q10-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A gas is enclosed in a container with adiabatic walls (no heat can enter or leave the container). During a thermodynamic process, the internal energy of the gas decreases by 800 J. What happened during this process?](assets/253_major1/q11-prompt1.webp)](assets/253_major1/q11-prompt1.webp)",
+    "options": [
+      "![The gas did 800 J of work on its surroundings.](assets/253_major1/q11-choice1.webp)",
+      "![The gas lost 800 J of heat to its surroundings.](assets/253_major1/q11-choice2.webp)",
+      "![The gas gained 800 J of heat from its surroundings.](assets/253_major1/q11-choice3.webp)",
+      "![The surroundings did 800 J of work on the gas.](assets/253_major1/q11-choice4.webp)",
+      "![The gas gained 800 J of heat and did 800 J of work.](assets/253_major1/q11-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 2 shows a metal bar that conducts heat at a rate of 95.0 J/s when its ends are maintained at 90.0 °C and 30.0 °C. If the hot end is cooled to 80.0 °C while the cold end remains at 30.0 °C while keeping the bar's dimensions and thermal conductivity unchanged, find the new rate of heat conduction through the bar. Fig# Rate = 95 j/s Rate =?](assets/253_major1/q12-prompt1.webp)](assets/253_major1/q12-prompt1.webp)",
+    "options": [
+      "![79.2 Is](assets/253_major1/q12-choice1.webp)",
+      "![W1B3BIs](assets/253_major1/q12-choice2.webp)",
+      "![55.0 J/s](assets/253_major1/q12-choice3.webp)",
+      "![99.8 J/s](assets/253_major1/q12-choice4.webp)",
+      "![89.2 Js](assets/253_major1/q12-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 3 shows the p-V diagram of a cyclic process ABCDA performed by an ideal monatomic gas. During one complete cycle, the gas does a net work of 2.0105 J. Find the amount of heat added to the gas during the process AB.](assets/253_major1/q13-prompt1.webp)](assets/253_major1/q13-prompt1.webp)\n\n[![Fig#](assets/253_major1/q13-prompt2.webp)](assets/253_major1/q13-prompt2.webp)\n\n[![Pp (atm) EY i rv 1D H i 20 4.0 Vim)](assets/253_major1/q13-prompt3.webp)](assets/253_major1/q13-prompt3.webp)",
+    "options": [
+      "![3.0~105 J](assets/253_major1/q13-choice1.webp)",
+      "![6.0~10° J](assets/253_major1/q13-choice2.webp)",
+      "![5.0©10° J](assets/253_major1/q13-choice3.webp)",
+      "![2.0x10° J)](assets/253_major1/q13-choice4.webp)",
+      "![7.010° J)](assets/253_major1/q13-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A6.0-L container holds a diatomic ideal gas at a pressure of 5.0 atm. Find the internal energy of the gas.](assets/253_major1/q14-prompt1.webp)](assets/253_major1/q14-prompt1.webp)",
+    "options": [
+      "![76kI](assets/253_major1/q14-choice1.webp)",
+      "![L5kI](assets/253_major1/q14-choice2.webp)",
+      "![6.1kI](assets/253_major1/q14-choice3.webp)",
+      "![4A0kI](assets/253_major1/q14-choice4.webp)",
+      "![50k)](assets/253_major1/q14-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A sample of an ideal gas contains 0.100 mol of gas and occupies a volume of 1.50 L. The root-mean-square (rms) speed of the gas molecules is 350 m/s. The molar mass of the gas is 18.0x10> kg/mol. Find the pressure of the gas.](assets/253_major1/q15-prompt1.webp)](assets/253_major1/q15-prompt1.webp)",
+    "options": [
+      "![49.0 kPa](assets/253_major1/q15-choice1.webp)",
+      "![22.7 kPa](assets/253_major1/q15-choice2.webp)",
+      "![33.2 kPa](assets/253_major1/q15-choice3.webp)",
+      "![41.7 kPa](assets/253_major1/q15-choice4.webp)",
+      "![18.3 kPa](assets/253_major1/q15-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 2.00-mol sample of diatomic oxygen ideal gas (y = 1.40) expands adiabatically from a volume of 10.0 L to a final volume of 40.0 L. If its initial temperature is 350 K, then find the final temperature of the gas.](assets/253_major1/q16-prompt1.webp)](assets/253_major1/q16-prompt1.webp)",
+    "options": [
+      "![201K](assets/253_major1/q16-choice1.webp)",
+      "![290 K](assets/253_major1/q16-choice2.webp)",
+      "![301K](assets/253_major1/q16-choice3.webp)",
+      "![390 Kk](assets/253_major1/q16-choice4.webp)",
+      "![490 Kk](assets/253_major1/q16-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A hot metal block is placed in a room maintained at 25 °C. The block cools down until it reaches room temperature. Only one of the following statements is CORRECT.](assets/253_major1/q17-prompt1.webp)](assets/253_major1/q17-prompt1.webp)",
+    "options": [
+      "![The entropy of the metal block decreases, and the entropy of the room increases.](assets/253_major1/q17-choice1.webp)",
+      "![The entropy of both the metal block and the room decreases.](assets/253_major1/q17-choice2.webp)",
+      "![The entropy of the metal block increases, and the entropy of the room decreases.](assets/253_major1/q17-choice3.webp)",
+      "![The entropy of both the metal block and the room increases.](assets/253_major1/q17-choice4.webp)",
+      "![The entropy of the metal block remains constant, and the entropy of the room increases.](assets/253_major1/q17-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A container holds 9.00 mol of a monatomic ideal gas. The gas is heated at constant volume, causing its pressure to increase from 4.00 atm to 8.00 atm. Find the change in entropy of the gas due to this process.](assets/253_major1/q18-prompt1.webp)](assets/253_major1/q18-prompt1.webp)",
+    "options": [
+      "![+77.8 UK](assets/253_major1/q18-choice1.webp)",
+      "![38.9 TK](assets/253_major1/q18-choice2.webp)",
+      "![+228 UK](assets/253_major1/q18-choice3.webp)",
+      "![22.8 VK](assets/253_major1/q18-choice4.webp)",
+      "![Zero](assets/253_major1/q18-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A Carnot heat engine operates between a hot reservoir and a cold reservoir. The engine has an efficiency of 50.0%, and the temperature of the hot reservoir is 400 °C. Find the temperature of the cold reservoir.](assets/253_major1/q19-prompt1.webp)](assets/253_major1/q19-prompt1.webp)",
+    "options": [
+      "![63.5 C](assets/253_major1/q19-choice1.webp)",
+      "![20.0 C](assets/253_major1/q19-choice2.webp)",
+      "![13.5 °C](assets/253_major1/q19-choice3.webp)",
+      "![33.5 °C](assets/253_major1/q19-choice4.webp)",
+      "![Zero](assets/253_major1/q19-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A Carnot refrigerator operates between temperatures of —3.00 °C and 47.0°C. If it removes 540 J of heat from the cold reservoir during each cycle and completes 120 cycles per minute, find the required input power to operate it.](assets/253_major1/q20-prompt1.webp)](assets/253_major1/q20-prompt1.webp)",
+    "options": [
+      "![200 W](assets/253_major1/q20-choice1.webp)",
+      "![100 W](assets/253_major1/q20-choice2.webp)",
+      "![150 W](assets/253_major1/q20-choice3.webp)",
+      "![2350 W](assets/253_major1/q20-choice4.webp)",
+      "![540 W](assets/253_major1/q20-choice5.webp)"
+    ],
+    "correct_index": 0
+  }
+]

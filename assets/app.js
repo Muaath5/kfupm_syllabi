@@ -131,6 +131,8 @@
       for (const label of labels) label.hidden=false;
       const termPicker = section.querySelector('.term-filter select');
       const assessmentPicker = section.querySelector('.assessment-filter select');
+      const assessmentOptions = [...(assessmentPicker?.options || [])];
+      const rows = [...section.querySelectorAll('.filter-row')];
       const id = `${location.pathname}#${section.id}`;
       function remember(picker,key) {
         if (!picker) return;
@@ -139,12 +141,18 @@
         picker.onchange = () => { filters[id]=picker.value; save(); update(); };
       }
       function update() {
-        const rows = [...section.querySelectorAll('.filter-row')];
+        const matchesTerm = row => !termPicker || termPicker.value==='all' ||
+          !row.dataset.terms || row.dataset.terms.split(' ').includes(termPicker.value);
+        if (assessmentPicker) {
+          const selection = assessmentPicker.value;
+          const available = new Set(rows.filter(matchesTerm).map(row=>row.dataset.assessment));
+          const options = assessmentOptions.filter(option=>option.value==='all'||available.has(option.value));
+          assessmentPicker.replaceChildren(...options);
+          assessmentPicker.value = available.has(selection) ? selection : 'all';
+        }
         for (const row of rows) {
-          const terms = row.dataset.terms;
-          const termMismatch = termPicker && termPicker.value!=='all' && terms && !terms.split(' ').includes(termPicker.value);
           const typeMismatch = assessmentPicker && assessmentPicker.value!=='all' && row.dataset.assessment!==assessmentPicker.value;
-          row.hidden = Boolean(termMismatch||typeMismatch);
+          row.hidden = !matchesTerm(row)||Boolean(typeMismatch);
         }
         for (const group of section.querySelectorAll('.resource-group')) group.hidden=!group.querySelector('.filter-row:not([hidden])');
         section.querySelector('.term-empty').hidden=rows.some(row=>!row.hidden);

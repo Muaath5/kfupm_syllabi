@@ -1,0 +1,222 @@
+[
+  {
+    "question_text": "[![Two identical conducting and insulated spheres. Initially, they were separated by a distance d and carried charges of +9Q and —Q, respectively. Then they are touched together and then separated to their original distance d. Only one statement is CORRECT regarding the magnitude of the final electrostatic force between them.](assets/253_major2/q01-prompt1.webp)](assets/253_major2/q01-prompt1.webp)",
+    "options": [
+      "![Greater than initial electrostatic force between them](assets/253_major2/q01-choice1.webp)",
+      "![Smaller than initial electrostatic force between them](assets/253_major2/q01-choice2.webp)",
+      "![Same as initial electrostatic force between them](assets/253_major2/q01-choice3.webp)",
+      "![Zero](assets/253_major2/q01-choice4.webp)",
+      "![It cannot be determined from the information given](assets/253_major2/q01-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 1 shows an arrangement of three point charges. Charge gi = +1.40x10° C is placed at the origin. Charges q2 =-1.80x10° C and g3 = +2.10x10°° C are placed at points (0.180 m, 0.000 m) and (0.000 m, 0.240 m), respectively. Find the magnitude of the net electrostatic force on charge qs.](assets/253_major2/q02-prompt1.webp)](assets/253_major2/q02-prompt1.webp)\n\n[![Fig# y 3 0.240 m | 1 2 % | —o.180 m—|](assets/253_major2/q02-prompt2.webp)](assets/253_major2/q02-prompt2.webp)",
+    "options": [
+      "![2.80“ 10° N](assets/253_major2/q02-choice1.webp)",
+      "![1.80x107° N](assets/253_major2/q02-choice2.webp)",
+      "![3.30x107° N](assets/253_major2/q02-choice3.webp)",
+      "![1.60107 N](assets/253_major2/q02-choice4.webp)",
+      "![2.30x10\"° N](assets/253_major2/q02-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 2 shows two small metallic spheres of identical charge, each with amass of 2.00 g, are suspended from a common point by two strings of negligible mass and of length 10.0 cm. The two strings make an angle of 60.0° with each other. Find the magnitude of the charge on each sphere.](assets/253_major2/q03-prompt1.webp)](assets/253_major2/q03-prompt1.webp)\n\n[![Fig#](assets/253_major2/q03-prompt2.webp)](assets/253_major2/q03-prompt2.webp)\n\n[![60° 10.0 cm 10.0cm 2.00 g 2.00 g](assets/253_major2/q03-prompt3.webp)](assets/253_major2/q03-prompt3.webp)",
+    "options": [
+      "![0.112 uc](assets/253_major2/q03-choice1.webp)",
+      "![3.20 nC](assets/253_major2/q03-choice2.webp)",
+      "![1.56 uC](assets/253_major2/q03-choice3.webp)",
+      "![3.20 uC](assets/253_major2/q03-choice4.webp)",
+      "![2.25 uC](assets/253_major2/q03-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A particle with charge 2.57 uC on the negative x-axis and a second particle with charge 5.14 uC on the positive x-axis are each a distance 0.0569 m from the origin. Where should a third particle with charge 7.71 uC be placed so that the magnitude of the electric field at the origin is zero?](assets/253_major2/q04-prompt1.webp)](assets/253_major2/q04-prompt1.webp)",
+    "options": [
+      "![(0.0986 m, 0)](assets/253_major2/q04-choice1.webp)",
+      "![(+0.0986 m, 0)](assets/253_major2/q04-choice2.webp)",
+      "![(+0.0986 m, —0.0986 m)](assets/253_major2/q04-choice3.webp)",
+      "![(+0.0986 m, + 0.0986 m)](assets/253_major2/q04-choice4.webp)",
+      "![(0, —0.0986 m)](assets/253_major2/q04-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two fixed positive point charges, +4q and +q, are separated by a distance L. A third point charge Q is placed somewhere between them along the line joining the charges and is found to experience zero net electrostatic force. Only one statement is CORRECT.](assets/253_major2/q05-prompt1.webp)](assets/253_major2/q05-prompt1.webp)",
+    "options": [
+      "![The equilibrium position is at 2L/3 from the +4q charge.](assets/253_major2/q05-choice1.webp)",
+      "![The equilibrium position depends on the magnitude of the charge Q.](assets/253_major2/q05-choice2.webp)",
+      "![The equilibrium position depends on whether Q is positive or negative.](assets/253_major2/q05-choice3.webp)",
+      "![The equilibrium position is at L/3 from the +4q charge.](assets/253_major2/q05-choice4.webp)",
+      "![Static equilibrium is impossible because all three charges repel one another.](assets/253_major2/q05-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An electric dipole is placed in a 300 N/C uniform electric field with its dipole moment initially perpendicular to the field. The dipole rotates until its dipole moment makes an angle of 15.0° with the electric field. If the dipole moment has a magnitude of 2.00«10~? C.m, then find the work done by the electric field.](assets/253_major2/q06-prompt1.webp)](assets/253_major2/q06-prompt1.webp)",
+    "options": [
+      "![+5.80«107 J](assets/253_major2/q06-choice1.webp)",
+      "![—4.18«10°7° J](assets/253_major2/q06-choice2.webp)",
+      "![+3,.22«10°7 J](assets/253_major2/q06-choice3.webp)",
+      "![2.21«10 7° I](assets/253_major2/q06-choice4.webp)",
+      "![+2.21«1077 J](assets/253_major2/q06-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An electron, initially moving with a velocity of +3.0010'? (m/s), enters aregion of a uniform electric field that is parallel to the x-axis. The electron comes to rest after travelling a distance of 2.00 cm in the field. Find the electric field? (Ignore gravity force on the electron)](assets/253_major2/q07-prompt1.webp)](assets/253_major2/q07-prompt1.webp)",
+    "options": [
+      "![40.128 IN/C](assets/253_major2/q07-choice1.webp)",
+      "![0.128 7N/C](assets/253_major2/q07-choice2.webp)",
+      "![+1L.127N/C](assets/253_major2/q07-choice3.webp)",
+      "![1.12 iN/C](assets/253_major2/q07-choice4.webp)",
+      "![Zero](assets/253_major2/q07-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 3 shows a point charge ¢ =-8.85 pC is exactly placed at the center of a Gaussian surface that is cubical in shape, with side length a. Only one statement is CORRECT.](assets/253_major2/q08-prompt1.webp)](assets/253_major2/q08-prompt1.webp)\n\n[![Fig# q al2 a x— a —](assets/253_major2/q08-prompt2.webp)](assets/253_major2/q08-prompt2.webp)",
+    "options": [
+      "The electric flux through the shaded bottom face is less than zero.",
+      "The electric field is everywhere normal to the cube's surfaces.",
+      "The electric flux through the shaded bottom face is greater than zero.",
+      "Doubling the side length of the cube doubles the electric flux through the shaded bottom face.",
+      "The electric flux through the shaded bottom face is $-1\\ \\mathrm{N\\cdot m^2/C}$."
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A particle, with a mass of 10.0 g and a charge of —0.700 uC, is suspended in equilibrium above the center of a large, horizontal, insulating uniformly charged sheet. Find the surface charge density on the sheet.](assets/253_major2/q09-prompt1.webp)](assets/253_major2/q09-prompt1.webp)",
+    "options": [
+      "![2.48 wC/m?](assets/253_major2/q09-choice1.webp)",
+      "![+2.48 wC/m>](assets/253_major2/q09-choice2.webp)",
+      "![Zero](assets/253_major2/q09-choice3.webp)",
+      "![—5.88 wC/m?](assets/253_major2/q09-choice4.webp)",
+      "![+5.88 wC/m](assets/253_major2/q09-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 4 shows a pyramid with a square base of area 4.00 m? and a height of 3.5 m. Its walls are four isosceles triangles. The pyramid is in a uniform electric field of 655 N/C pointing downward. Find the electric flux through the square base and the side wall shown, respectively. (Hint: the isosceles triangle has two sides equal)](assets/253_major2/q10-prompt1.webp)](assets/253_major2/q10-prompt1.webp)\n\n[![Fig#](assets/253_major2/q10-prompt2.webp)](assets/253_major2/q10-prompt2.webp)\n\n[![: |](assets/253_major2/q10-prompt3.webp)](assets/253_major2/q10-prompt3.webp)",
+    "options": [
+      "![+2620 N.m?/C and —655.0 N.m7/C](assets/253_major2/q10-choice1.webp)",
+      "![—2620 N.m7/C and —655.0 N.m?/C](assets/253_major2/q10-choice2.webp)",
+      "![+2620 N.m7/C and —873.0 N.m7/C](assets/253_major2/q10-choice3.webp)",
+      "![—~2620 N.m/C and —2293 N.m7/C](assets/253_major2/q10-choice4.webp)",
+      "![+2620 N.m?/C and —286.5 N.m7/C](assets/253_major2/q10-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An electron experiences an electric force of magnitude F when it is located 1.0 cm from a very long straight wire carrying a uniform positive linear charge density +). If the linear charge density of the wire is increased to +2A, find the distance from the wire at which the electron will experience the same force magnitude F.](assets/253_major2/q11-prompt1.webp)](assets/253_major2/q11-prompt1.webp)",
+    "options": [
+      "![2.0 cm](assets/253_major2/q11-choice1.webp)",
+      "![1.0 cm](assets/253_major2/q11-choice2.webp)",
+      "![3.0 em](assets/253_major2/q11-choice3.webp)",
+      "![4.0 cm](assets/253_major2/q11-choice4.webp)",
+      "![5.0 em](assets/253_major2/q11-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![In a certain region of space, the electric field is given by E(x) =0.4x7 NIC. If xis measured in meters and the electric potential at the origin is —5.0 V, find the electric potential at the point (2.0, 0, 0) m.](assets/253_major2/q12-prompt1.webp)](assets/253_major2/q12-prompt1.webp)",
+    "options": [
+      "![5.8 V](assets/253_major2/q12-choice1.webp)",
+      "![+3.2V](assets/253_major2/q12-choice2.webp)",
+      "![+4.2 V](assets/253_major2/q12-choice3.webp)",
+      "![-1.2V](assets/253_major2/q12-choice4.webp)",
+      "![Zero](assets/253_major2/q12-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 5 shows three negatively charged particles held together at the vertices of an equilateral triangle with sides r = 0.090 m. The magnitudes of the charges are q, 2q, and 3q where q = 360 nC. Find the electric potential energy of the system.](assets/253_major2/q13-prompt1.webp)](assets/253_major2/q13-prompt1.webp)\n\n[![Fig#](assets/253_major2/q13-prompt2.webp)](assets/253_major2/q13-prompt2.webp)\n\n[![2 2q r ¥ 3 1 3q r q](assets/253_major2/q13-prompt3.webp)](assets/253_major2/q13-prompt3.webp)",
+    "options": [
+      "![+0.142 J](assets/253_major2/q13-choice1.webp)",
+      "![—0.230 J](assets/253_major2/q13-choice2.webp)",
+      "![+0.895 J](assets/253_major2/q13-choice3.webp)",
+      "![+0.230 J](assets/253_major2/q13-choice4.webp)",
+      "![0.140 J](assets/253_major2/q13-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 6 shows a region of space that has a uniform electric field, directed towards the right. Find the correct choice regarding the electric potential.](assets/253_major2/q14-prompt1.webp)](assets/253_major2/q14-prompt1.webp)\n\n[![Fig# +————\" E tA L____L__,, i} °c 1B 1 ————>](assets/253_major2/q14-prompt2.webp)](assets/253_major2/q14-prompt2.webp)",
+    "options": [
+      "![Va = Vpand Va > Ve](assets/253_major2/q14-choice1.webp)",
+      "![Va=Vecand Va > VB](assets/253_major2/q14-choice2.webp)",
+      "![Vaz Vpand Ve> Va](assets/253_major2/q14-choice3.webp)",
+      "![Va-= Vap=Ve](assets/253_major2/q14-choice4.webp)",
+      "![Vco> Vp > Va](assets/253_major2/q14-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 100 pF capacitor is charged to a potential difference of 60.0 V, and the charging battery is disconnected. The capacitor is then connected in parallel with a second capacitor (initially uncharged). If the potential difference across the first capacitor drops to 10.0 V, find the capacitance of the first and second capacitors, respectively.](assets/253_major2/q15-prompt1.webp)](assets/253_major2/q15-prompt1.webp)",
+    "options": [
+      "![C1 = 100 pF. C2 = 500 pF](assets/253_major2/q15-choice1.webp)",
+      "![C, = 100 pF, C2 = 16.7 pF](assets/253_major2/q15-choice2.webp)",
+      "![C, = 100 pF, C2 = 350 pF](assets/253_major2/q15-choice3.webp)",
+      "![C, = 50.0 pF, C2 = 50.0 pF](assets/253_major2/q15-choice4.webp)",
+      "![Ci = 166 pF, C2 = 166 pF](assets/253_major2/q15-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two capacitors, Ci = 18.0 uF and C2 = 4.00 WF are connected in parallel and charged with a 30.0 V power supply. What potential difference would be required across the same capacitors connected in series so that the combination stores the same energy as when connected in parallel?](assets/253_major2/q16-prompt1.webp)](assets/253_major2/q16-prompt1.webp)",
+    "options": [
+      "![TB&V](assets/253_major2/q16-choice1.webp)",
+      "![10.0 V](assets/253_major2/q16-choice2.webp)",
+      "![125 V](assets/253_major2/q16-choice3.webp)",
+      "![60.0 V](assets/253_major2/q16-choice4.webp)",
+      "![50.0 V](assets/253_major2/q16-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 9.00 pF air-filled capacitor is required to store an energy of 7.40 uJ with a potential difference of 750 V by inserting a dielectric material that completely fills the space between the plates of the capacitor. Find the dielectric constant.](assets/253_major2/q17-prompt1.webp)](assets/253_major2/q17-prompt1.webp)",
+    "options": [
+      "![2.92](assets/253_major2/q17-choice1.webp)",
+      "![8.80](assets/253_major2/q17-choice2.webp)",
+      "![3.85](assets/253_major2/q17-choice3.webp)",
+      "![4.66](assets/253_major2/q17-choice4.webp)",
+      "![5.11](assets/253_major2/q17-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Each of the four capacitors shown in Figure 7 is 500.0 pF. If the voltmeter reading is 1000 V, then find the magnitude of the charge on each capacitor plate.](assets/253_major2/q18-prompt1.webp)](assets/253_major2/q18-prompt1.webp)\n\n[![Fig#](assets/253_major2/q18-prompt2.webp)](assets/253_major2/q18-prompt2.webp)",
+    "options": [
+      "![0.5000 C](assets/253_major2/q18-choice1.webp)",
+      "![0.2000 C](assets/253_major2/q18-choice2.webp)",
+      "![20.00 C](assets/253_major2/q18-choice3.webp)",
+      "![50.00 C](assets/253_major2/q18-choice4.webp)",
+      "![100.0 C](assets/253_major2/q18-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An electric water heater converts electrical energy into heat at a rate of 200 W when connected across a 12.0 V source. If the length of the heating wire is doubled while its cross- sectional area and resistivity remain unchanged, find the new heating power when connected to the same 12.0 V source?](assets/253_major2/q19-prompt1.webp)](assets/253_major2/q19-prompt1.webp)",
+    "options": [
+      "![100 W](assets/253_major2/q19-choice1.webp)",
+      "![50.0 W](assets/253_major2/q19-choice2.webp)",
+      "![400 W](assets/253_major2/q19-choice3.webp)",
+      "![175 W](assets/253_major2/q19-choice4.webp)",
+      "![300 W](assets/253_major2/q19-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 8 shows a conducting wire of length L = 1.00 m and cross-sectional area A (not to scale). A potential difference of 100 V is applied to the ends of a conducting wire, causing a current of 12.0 A to pass through it. If the resistivity of its material is 2.0010~6 Q.m, find the radius r of the wire.](assets/253_major2/q20-prompt1.webp)](assets/253_major2/q20-prompt1.webp)\n\n[![Fig# a |](assets/253_major2/q20-prompt2.webp)](assets/253_major2/q20-prompt2.webp)",
+    "options": [
+      "![0.276 mm](assets/253_major2/q20-choice1.webp)",
+      "![0.134 mm](assets/253_major2/q20-choice2.webp)",
+      "![1.13 mm](assets/253_major2/q20-choice3.webp)",
+      "![2.16mm](assets/253_major2/q20-choice4.webp)",
+      "![3.86 mm](assets/253_major2/q20-choice5.webp)"
+    ],
+    "correct_index": 0
+  }
+]

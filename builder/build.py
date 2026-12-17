@@ -122,6 +122,10 @@ def assessment_title(assessment):
     return 'Major ' + assessment[5:] if assessment.startswith('major') else assessment.title()
 
 
+def exam_type(exam):
+    return 'midterm' if exam['term'] == 'undated' else exam['assessment']
+
+
 def exam_title(term, assessment):
     if term == 'undated':
         return f'Undated midterm · Model {assessment[5:]}'
@@ -173,6 +177,14 @@ def validate_questions(questions, fmt, label, folder):
 
 def discover_course(root, cid, course):
     folder = archive_course_dir(root, cid)
+    if 'formula_sheet' in course:
+        sheet = course['formula_sheet']
+        require(isinstance(sheet, dict) and isinstance(sheet.get('file'), str)
+                and sheet['file'].endswith('.pdf') and isinstance(sheet.get('preview'), str)
+                and web_url(sheet.get('source_url')),
+                f'{cid}: invalid formula sheet')
+        file_path(folder, sheet['file'])
+        file_path(folder, sheet['preview'])
     syllabi = []
     for path in sorted((folder / 'syllabi').glob('*.pdf')):
         match = re.fullmatch(r'(\d{3})(_lab)?\.pdf', path.name)
@@ -238,7 +250,7 @@ def discover_course(root, cid, course):
             exam['files'][role] = {'file': rel}
     for key, exam in exam_records.items():
         require(exam['files'], f'{cid} {key}: exam metadata has no matching files')
-        kind = 'midterm' if exam['term'] == 'undated' else exam['assessment']
+        kind = exam_type(exam)
         if kind in durations:
             exam.setdefault('duration_minutes', durations[kind])
     return sorted(syllabi, key=lambda item: (-item['term'], not item['lab'])), sorted(exam_records.values(), key=lambda item: (-item['term'] if type(item['term']) is int else 0, item['assessment']))
@@ -529,6 +541,9 @@ def exam_row(course, base, exam):
         if fmt in files:
             href = escape(base + course_file_url(cid, files[fmt]['file']))
             links.append(f'<a href="{href}" download>{label}</a>')
+    if sheet := course.get('formula_sheet'):
+        href = escape(base + course_file_url(cid, sheet['file']))
+        links.append(f'<a href="{href}" target="_blank" rel="noopener">Formula sheet</a>')
     details = []
     if 'mcq' in files:
         details.append(str(files['mcq']['count'])+' MCQs')
@@ -539,7 +554,7 @@ def exam_row(course, base, exam):
     practice = action(exam_url(key, first), 'Try this Old Exam', primary=True) if first else ''
     downloads = f'<div class="exam-downloads">{"".join(links)}</div>' if links else ''
     actions = f'<div class="file-actions exam-actions"><div class="exam-secondary">{"".join(secondary)}</div><div class="exam-primary">{practice}{downloads}</div></div>'
-    assessment = 'midterm' if exam['term']=='undated' else exam['assessment']
+    assessment = exam_type(exam)
     return f'<article class="file-row filter-row exam-row" id="exam-{key}" data-terms="{exam["term"]}" data-assessment="{assessment}"><div><h3>{escape(exam["title"])}</h3><p class="meta">{" · ".join(details)}</p></div>{actions}</article>'
 
 
@@ -635,8 +650,9 @@ def course_page(course, courses):
                 options += '<option value="undated">Undated</option>'
             parts.append(f'<label class="term-filter" hidden><span>Term</span><select aria-label="{escape(title)} term"><option value="all">All terms</option>{options}</select></label>')
         if key=='exams' and course['exams']:
-            assessments = sorted({'midterm' if exam['term']=='undated' else exam['assessment']
-                                  for exam in course['exams']}, key=lambda value:(value=='final',value))
+            assessments = sorted({exam_type(exam) for exam in course['exams']},
+                                 key=lambda value: (0, int(value[5:])) if value.startswith('major')
+                                 else (1, value == 'final'))
             options = ''.join(f'<option value="{value}">{assessment_title(value)}</option>' for value in assessments)
             parts.append(f'<label class="assessment-filter" hidden><span>Exam type</span><select aria-label="Exam type"><option value="all">All exam types</option>{options}</select></label>')
         parts.append('</div></div>')
@@ -876,6 +892,8 @@ def build(root=ROOT):
             ]
             exam_data['books'] = course['resources'].get('books', [])
             exam_data['chapter_sets'] = course.get('chapter_sets', {})
+            if 'formula_sheet' in course:
+                exam_data['formula_sheet'] = course['formula_sheet']
             (path/'exam/index.html').write_text(shell(root,assets,'exam',course['code']+' Exam',exercise,site,'../../../',exam_data,f'courses/{cid}/exam/',noindex=True),encoding='utf-8')
         code = course['department'].lower()+'_'+course['number']
         redirect(output,f'courses/{code}/index.html',f'../{cid}/')

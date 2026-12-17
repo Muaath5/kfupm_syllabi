@@ -1,0 +1,332 @@
+[
+  {
+    "question_text": "[![A sinusoidal wave travels along a string with a frequency of 500 Hz and a speed of 320 m/s. At a fixed point on the string, determine the phase difference between two successive displacements measured at At = 1.20 ms apart.](assets/253_final/q01-prompt1.webp)](assets/253_final/q01-prompt1.webp)",
+    "options": [
+      "![216°](assets/253_final/q01-choice1.webp)",
+      "![68.3°](assets/253_final/q01-choice2.webp)",
+      "![92.0°](assets/253_final/q01-choice3.webp)",
+      "![§§.1°](assets/253_final/q01-choice4.webp)",
+      "![180°](assets/253_final/q01-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two sinusoidal waves, each having an amplitude of 12.0 em and wavelength 4.80 m, travel in the same direction along a string. At a certain point on the string, one wave has traveled 0.400 m farther than the other. Find the amplitude of the resultant wave.](assets/253_final/q02-prompt1.webp)](assets/253_final/q02-prompt1.webp)",
+    "options": [
+      "![23.2cm](assets/253_final/q02-choice1.webp)",
+      "![16.9 cm](assets/253_final/q02-choice2.webp)",
+      "![20.5 em](assets/253_final/q02-choice3.webp)",
+      "![17.9 cm](assets/253_final/q02-choice4.webp)",
+      "![14.5 cm](assets/253_final/q02-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 1 shows four situations in which a moving source of sound S and a detector D are either moving or stationary. The arrows indicate the directions of motion. The speeds v of the source and the detector are the same. Detector 3 is stationary. Rank the situations according to the frequency at the detector, LOWEST to HIGHEST.](assets/253_final/q03-prompt1.webp)](assets/253_final/q03-prompt1.webp)\n\n[![vi Vv v. Mw Vv vv <7 - +e << > e o> << Ss D s D Ss D Ss D 1 2 3 4](assets/253_final/q03-prompt2.webp)](assets/253_final/q03-prompt2.webp)",
+    "options": [
+      "![1.2.3.4](assets/253_final/q03-choice1.webp)",
+      "![4.3.2.1](assets/253_final/q03-choice2.webp)",
+      "![2.3.1.4](assets/253_final/q03-choice3.webp)",
+      "![1, 2 and 3 tie, then 4](assets/253_final/q03-choice4.webp)",
+      "![1,3,2,4](assets/253_final/q03-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A solid cylindrical metal rod transfers 600 J of thermal energy in 30.0 s under steady- state conditions. It is replaced by another rod made of the same material and having the same mass, but its length is doubled. The temperature difference between the ends of the new rod is also doubled. Find the time required for the new rod to steadily transfer the same 600 J of thermal energy.](assets/253_final/q04-prompt1.webp)](assets/253_final/q04-prompt1.webp)",
+    "options": [
+      "![60.0s](assets/253_final/q04-choice1.webp)",
+      "![120s](assets/253_final/q04-choice2.webp)",
+      "![240s](assets/253_final/q04-choice3.webp)",
+      "![15.0s](assets/253_final/q04-choice4.webp)",
+      "![30.0s](assets/253_final/q04-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A sample of an ideal gas initially occupies a volume of 500 cm? at a pressure of 200 kPa and a temperature of 40.0°C. The gas is then compressed to a volume of 250 cm? and cooled to 10.0°C. Assuming the amount of gas remains constant, determine the final pressure of the gas.](assets/253_final/q05-prompt1.webp)](assets/253_final/q05-prompt1.webp)",
+    "options": [
+      "![362 kPa](assets/253_final/q05-choice1.webp)",
+      "![322 kPa](assets/253_final/q05-choice2.webp)",
+      "![413 kPa](assets/253_final/q05-choice3.webp)",
+      "![398 kPa](assets/253_final/q05-choice4.webp)",
+      "![271 kPa](assets/253_final/q05-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A sample of 6.00 moles of an ideal gas undergoes a compression from an initial volume of 9.00 mé to a final volume of 3.00 m while the temperature remains constant. During the process, 16.4 kJ of heat is transferred from the gas to its surroundings. Find the temperature of the gas during the compression.](assets/253_final/q06-prompt1.webp)](assets/253_final/q06-prompt1.webp)",
+    "options": [
+      "![299K](assets/253_final/q06-choice1.webp)",
+      "![215k](assets/253_final/q06-choice2.webp)",
+      "![167K](assets/253_final/q06-choice3.webp)",
+      "![337K](assets/253_final/q06-choice4.webp)",
+      "![Cannot be determined because the pressure is not given](assets/253_final/q06-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A block of ice initially at 0.00°C is heated at constant atmospheric pressure until it becomes liquid water at 50.0°C. During this process, the total entropy increase of the substance is 1.18 kJ/K. Find the mass of the ice.](assets/253_final/q07-prompt1.webp)](assets/253_final/q07-prompt1.webp)",
+    "options": [
+      "![613 g](assets/253_final/q07-choice1.webp)",
+      "![445 g](assets/253_final/q07-choice2.webp)",
+      "![545 g](assets/253_final/q07-choice3.webp)",
+      "![713.8](assets/253_final/q07-choice4.webp)",
+      "![658 g](assets/253_final/q07-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A proton enters a region of uniform electric field with an initial velocity +4,50%105/ mis. The electric field in the region is -1100/N/C. Ignoring gravity effects, find the final velocity of the proton after 6.00 us after it enters the electric field region.](assets/253_final/q08-prompt1.webp)](assets/253_final/q08-prompt1.webp)",
+    "options": [
+      "![1.82105) m/s](assets/253_final/q08-choice1.webp)",
+      "![—3.25<105i m/s](assets/253_final/q08-choice2.webp)",
+      "![-2.52«105im/s](assets/253_final/q08-choice3.webp)",
+      "![+1.82«105/ m/s](assets/253_final/q08-choice4.webp)",
+      "![+2.52«105i m/s](assets/253_final/q08-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Two large parallel nonconducting sheets are separated by a small distance and carry equal and opposite charges of +8.85x107!? C and -8.8510\" C, respectively. Each plate is square with a side length of 10.0 m. Neglect edge effects and assume the electric field between the plates is uniform. Find the magnitude of the electric field between the plates.](assets/253_final/q09-prompt1.webp)](assets/253_final/q09-prompt1.webp)",
+    "options": [
+      "![0.01 N/C](assets/253_final/q09-choice1.webp)",
+      "![0.005 N/C](assets/253_final/q09-choice2.webp)",
+      "![0.02 N/C](assets/253_final/q09-choice3.webp)",
+      "![1.00 N’/C](assets/253_final/q09-choice4.webp)",
+      "![2.00 N/C](assets/253_final/q09-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 2 shows a square loop of copper wire being pulled through a region of uniform magnetic field. Rank the pulling forces Fa, Fo, Fc, and Fa, SMALLEST to GREATEST, that must be applied to keep the loop moving at constant speed.](assets/253_final/q10-prompt1.webp)](assets/253_final/q10-prompt1.webp)\n\n[![Bee oF FS be e 2. eed oe e . Bs ere or Fy = => eo ap ee ¥ Vig eo eo eve ee g](assets/253_final/q10-prompt2.webp)](assets/253_final/q10-prompt2.webp)",
+    "options": [
+      "![F, and F, tie, then Fp and Fg tie](assets/253_final/q10-choice1.webp)",
+      "![Fp and Fg tie, then Fa and F, tie](assets/253_final/q10-choice2.webp)",
+      "![F., then Fp and Fg tie, then Fy](assets/253_final/q10-choice3.webp)",
+      "![F,, then Fp and F¢ tie. then Fa](assets/253_final/q10-choice4.webp)",
+      "![Fy, then Fe, then Fa, then Fp](assets/253_final/q10-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An isolated conducting sphere has an electric potential of 150 V at its surface (with the electric potential taken to be zero at infinity). At a point located 12.0 cm outside the surface of the sphere, the electric potential is measured to be 120 V. Determine the radius of the conducting sphere.](assets/253_final/q11-prompt1.webp)](assets/253_final/q11-prompt1.webp)",
+    "options": [
+      "![48.0 cm](assets/253_final/q11-choice1.webp)",
+      "![30.0 em](assets/253_final/q11-choice2.webp)",
+      "![40.0 em](assets/253_final/q11-choice3.webp)",
+      "![20.0 em](assets/253_final/q11-choice4.webp)",
+      "![60.0 em](assets/253_final/q11-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An air-filled parallel-plate capacitor has a plate area of 1.0 cm? and a plate separation of 0.10 mm. The capacitor is connected to a 1.5 V battery. A dielectric material with dielectric constant (k =10) is then inserted so that it completely fills the space between the plates while the capacitor remains connected to the battery. Find the CORRECT statements.](assets/253_final/q12-prompt1.webp)](assets/253_final/q12-prompt1.webp)",
+    "options": [
+      "![The energy stored and charge in the capacitor increase](assets/253_final/q12-choice1.webp)",
+      "![The energy stored decreases while the charge in the capacitor increases](assets/253_final/q12-choice2.webp)",
+      "![The electric field between the plates increases by a factor of 10](assets/253_final/q12-choice3.webp)",
+      "![The voltage across the capacitor increases by a factor of 10](assets/253_final/q12-choice4.webp)",
+      "![The capacitance increases by a factor of 10, while the potential difference decreases by a](assets/253_final/q12-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![An electron is shot directly toward the center of a large metal plate that has surface charge density —2.5010° C/m”. If the initial kinetic energy of the electron is 3.93107’ J and if the electron is to stop (only due to electrostatic repulsion from the plate) just as it reaches the plate, how far from the plate must the launch point be? (Ignore gravity)](assets/253_final/q13-prompt1.webp)](assets/253_final/q13-prompt1.webp)",
+    "options": [
+      "![87.0 um](assets/253_final/q13-choice1.webp)",
+      "![1.50 mm](assets/253_final/q13-choice2.webp)",
+      "![5.50 mm](assets/253_final/q13-choice3.webp)",
+      "![5.50 um](assets/253_final/q13-choice4.webp)",
+      "![6.10 mm](assets/253_final/q13-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![In Figure 3, a 24.0V battery and four uncharged capacitors of capacitances C1 = 1.00 uF, C2 = 2.00 pF, C3 = 3.00 uF, and C4 = 4.00 uF. If both switches are closed, find the charge on capacitor C;](assets/253_final/q14-prompt1.webp)](assets/253_final/q14-prompt1.webp)\n\n[![g + — S](assets/253_final/q14-prompt2.webp)](assets/253_final/q14-prompt2.webp)",
+    "options": [
+      "![16.8 uc](assets/253_final/q14-choice1.webp)",
+      "![21.6 uc](assets/253_final/q14-choice2.webp)",
+      "![28.8 uC](assets/253_final/q14-choice3.webp)",
+      "![11.3 uc](assets/253_final/q14-choice4.webp)",
+      "![11.8 ue](assets/253_final/q14-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A car's starting motor draws a current of 300 A from the battery through a copper wire](assets/253_final/q15-prompt1.webp)](assets/253_final/q15-prompt1.webp)\n\n[![that is 0.430 m long and has a cross-sectional area of 0.170 cm?. If the number of conduction electrons per unit volume in copper is 8.49x1078 m™ and assuming the current is steady, determine how long it takes an electron to drift from the battery to the starting motor.](assets/253_final/q15-prompt2.webp)](assets/253_final/q15-prompt2.webp)",
+    "options": [
+      "![331s](assets/253_final/q15-choice1.webp)",
+      "![3.738](assets/253_final/q15-choice2.webp)",
+      "![2.25 ms](assets/253_final/q15-choice3.webp)",
+      "![115s](assets/253_final/q15-choice4.webp)",
+      "![1.15 ms](assets/253_final/q15-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Three identical light bulbs are connected in series across an ideal 12 V battery. The total electrical power supplied by the battery is 24 W. The circuit is then rearranged so that one bulb is connected in series with the parallel combination of the other two bulbs, and the same battery is used, see Figure 4. Find the power dissipated by each bulb in the parallel branch.](assets/253_final/q16-prompt1.webp)](assets/253_final/q16-prompt1.webp)\n\n[![R R R](assets/253_final/q16-prompt2.webp)](assets/253_final/q16-prompt2.webp)",
+    "options": [
+      "![8.0 W](assets/253_final/q16-choice1.webp)",
+      "![40 W](assets/253_final/q16-choice2.webp)",
+      "![12W](assets/253_final/q16-choice3.webp)",
+      "![16W](assets/253_final/q16-choice4.webp)",
+      "![6.0 W](assets/253_final/q16-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A 5.00 pF capacitor is initially charged to 120 V and is then discharged through a 2.00 MQ resistor. Assuming an ideal RC discharge circuit, determine the time required for the instantaneous power dissipated in the resistor to decrease to 25.0% of its initial value.](assets/253_final/q17-prompt1.webp)](assets/253_final/q17-prompt1.webp)",
+    "options": [
+      "![6.935](assets/253_final/q17-choice1.webp)",
+      "![3.475](assets/253_final/q17-choice2.webp)",
+      "![10.0s](assets/253_final/q17-choice3.webp)",
+      "![13.95](assets/253_final/q17-choice4.webp)",
+      "![2.505](assets/253_final/q17-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![In the circuit shown in Figure 5, if the voltage difference Va— Vp = 3.2 V, find the voltage difference Va— Ve.](assets/253_final/q18-prompt1.webp)](assets/253_final/q18-prompt1.webp)\n\n[![42 ¢ 49 4 12V | be : fa) d b](assets/253_final/q18-prompt2.webp)](assets/253_final/q18-prompt2.webp)",
+    "options": [
+      "![96 V](assets/253_final/q18-choice1.webp)",
+      "![+9.6 V](assets/253_final/q18-choice2.webp)",
+      "![3.6V](assets/253_final/q18-choice3.webp)",
+      "![13.6 V](assets/253_final/q18-choice4.webp)",
+      "![-12 V](assets/253_final/q18-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 6 shows four long, straight wires that are parallel to the (z)-axis and located at the indicated positions in the (xy)-plane. Each wire carries a current of 8.00 A. The currents in wires A and B are directed out of the page (along the positive (z)-axis), while the currents in wires C and D are directed into the page (along the negative (z)-axis). Find the resultant magnetic field at the origin.](assets/253_final/q19-prompt1.webp)](assets/253_final/q19-prompt1.webp)\n\n[![¥ (—50.0 cm, 50.0 cm) | (50.0 cm, 50.0 cm) Q-----}----0 Al 'B H 1 H 1 1 Z dl 1 | I 1 H 1 Ci 'D @----|-----® (—50.0 em, —50.0 cm) | (50.0 em, —50.0 em)](assets/253_final/q19-prompt2.webp)](assets/253_final/q19-prompt2.webp)",
+    "options": [
+      "![+6.407 wT](assets/253_final/q19-choice1.webp)",
+      "![—6.40 7 wT](assets/253_final/q19-choice2.webp)",
+      "![(3.207 wT](assets/253_final/q19-choice3.webp)",
+      "![+9.10 7 wT](assets/253_final/q19-choice4.webp)",
+      "![Zero](assets/253_final/q19-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![In Figure 7, the resistances are Ri = 1.0 Q and R= 2.0 Q, and the ideal batteries have emfs 6 = 4.0 V and & = &3=6.0 V. Find the size and direction of current inemf &1, respectively.](assets/253_final/q20-prompt1.webp)](assets/253_final/q20-prompt1.webp)\n\n[![R a o At b](assets/253_final/q20-prompt2.webp)](assets/253_final/q20-prompt2.webp)",
+    "options": [
+      "![0.67 A, down](assets/253_final/q20-choice1.webp)",
+      "![0.67 A, up](assets/253_final/q20-choice2.webp)",
+      "![0.33 A, up](assets/253_final/q20-choice3.webp)",
+      "![0.33 A, down](assets/253_final/q20-choice4.webp)",
+      "![1.5 A. up](assets/253_final/q20-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A straight wire of length 1.00 m carries a current of 0.500 A in the positive (y-direction. The wire is placed ina uniform magnetic field given by B=(2.00i -3.00j+5.00k)T. Find the magnitude of the magnetic force on the wire.](assets/253_final/q21-prompt1.webp)](assets/253_final/q21-prompt1.webp)",
+    "options": [
+      "![2.69N](assets/253_final/q21-choice1.webp)",
+      "![5.21N](assets/253_final/q21-choice2.webp)",
+      "![3.88 N](assets/253_final/q21-choice3.webp)",
+      "![Zero](assets/253_final/q21-choice4.webp)",
+      "![6.55 N](assets/253_final/q21-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 8 shows a charged particle, which could be an electron or a proton (you must decide which), moving in a region of a uniform magnetic field (directed out of the page), and goes through half a circle, and then exits that region after spending 120 ns. Ignoring gravity, find the magnitude of the magnetic field.](assets/253_final/q22-prompt1.webp)](assets/253_final/q22-prompt1.webp)\n\n[![Original exam figure or continuation](assets/253_final/q22-prompt2.webp)](assets/253_final/q22-prompt2.webp)",
+    "options": [
+      "![0.273 T](assets/253_final/q22-choice1.webp)",
+      "![0.137 T](assets/253_final/q22-choice2.webp)",
+      "![0.377 T](assets/253_final/q22-choice3.webp)",
+      "![0.337 T](assets/253_final/q22-choice4.webp)",
+      "![0.412 T](assets/253_final/q22-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 9 shows a square coil of side length 0.300 m, consisting of 80.0 closely wound turns, that carries a current of 0.500 A. The plane of the coil makes an angle of 60.0° with the positive x-axis. The coil is in a region of uniform magnetic field with magnitude 0.200 T directed along the positive y-axis. Find the magnitude of the magnetic torque acting on the coil.](assets/253_final/q23-prompt1.webp)](assets/253_final/q23-prompt1.webp)\n\n[![z I — af x](assets/253_final/q23-prompt2.webp)](assets/253_final/q23-prompt2.webp)",
+    "options": [
+      "![0.624 N.m](assets/253_final/q23-choice1.webp)",
+      "![0.360 N.m](assets/253_final/q23-choice2.webp)",
+      "![0.422 N.m](assets/253_final/q23-choice3.webp)",
+      "![0.156 N.m](assets/253_final/q23-choice4.webp)",
+      "![0.346 N.m](assets/253_final/q23-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 10 shows the cross-sectional view of three wires carrying identical currents ij and four Amperian loops (a through d) encircling them. Rank the loops according to the](assets/253_final/q24-prompt1.webp)](assets/253_final/q24-prompt1.webp)\n\n[![magnitude of p Bas along each, SMALLEST to GREATEST.](assets/253_final/q24-prompt2.webp)](assets/253_final/q24-prompt2.webp)\n\n[![weno ot L P= Pee ie Be ag Rak ae \"~% oi z % es if @ @i@} ys Teenie Be i  esses NLS rn oe %. a in, “7 Fe a ae](assets/253_final/q24-prompt3.webp)](assets/253_final/q24-prompt3.webp)",
+    "options": [
+      "![b, then (a and c) tie. then d](assets/253_final/q24-choice1.webp)",
+      "![d, (a and c) tie, then b](assets/253_final/q24-choice2.webp)",
+      "![b.a, dvec](assets/253_final/q24-choice3.webp)",
+      "![ce, (aand b) tie, d](assets/253_final/q24-choice4.webp)",
+      "![a,b,c andd](assets/253_final/q24-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A square conducting loop of side length 30.0 cm rotates in a uniform magnetic field of magnitude 2.50 T. At a particular instant, the angle between the magnetic field and the normal (area vector) to the plane of the loop is 30.0° and is increasing at a constant angular speed of 0.150 rad/s. Determine the magnitude of the induced emf in the loop at that instant.](assets/253_final/q25-prompt1.webp)](assets/253_final/q25-prompt1.webp)",
+    "options": [
+      "![16.9 mV](assets/253_final/q25-choice1.webp)",
+      "![12.3 mV](assets/253_final/q25-choice2.webp)",
+      "![4.93 mV](assets/253_final/q25-choice3.webp)",
+      "![10.5 mV](assets/253_final/q25-choice4.webp)",
+      "![11.5 mV](assets/253_final/q25-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A long solenoid has 250 turns/em and carries a current of 0.350 A. An electron enters the interior of the solenoid with its velocity perpendicular to the solenoid's axis and moves in a circular path of radius 2.20 cm. Assuming the magnetic field inside the solenoid is uniform and neglecting the effects of gravity, determine the speed of the electron.](assets/253_final/q26-prompt1.webp)](assets/253_final/q26-prompt1.webp)",
+    "options": [
+      "![4.2410) m/s](assets/253_final/q26-choice1.webp)",
+      "![1.3410) m/s](assets/253_final/q26-choice2.webp)",
+      "![2.2210’ m/s](assets/253_final/q26-choice3.webp)",
+      "![1.9610) m/s](assets/253_final/q26-choice4.webp)",
+      "![3.5510) m/s](assets/253_final/q26-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 11 shows three long, straight, parallel wires arranged as indicated. Each wire carries the same current of 1.63 A directed in the +z direction (out of the page). If the distance between the wires is r = 0.256 m, find the magnetic force per unit length exerted on wire A due to the other two wires.](assets/253_final/q27-prompt1.webp)](assets/253_final/q27-prompt1.webp)\n\n[![A @» y ’ ) r / % t /  , © © pie \" lee](assets/253_final/q27-prompt2.webp)](assets/253_final/q27-prompt2.webp)",
+    "options": [
+      "![3.60 7 wN’m](assets/253_final/q27-choice1.webp)",
+      "![+3.60 7 WN/m](assets/253_final/q27-choice2.webp)",
+      "![—5.20 7 wN/m](assets/253_final/q27-choice3.webp)",
+      "![+5.20 7 wN/m](assets/253_final/q27-choice4.webp)",
+      "![—1.30 7 pN/m](assets/253_final/q27-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A long solid cylindrical wire has aradius R = 1.0 cm and carries a uniformly distributed current. Determine the ratio of the magnetic field magnitude at a point 0.50 cm from the center of the wire to that at a point 5.0 cm from the center of the wire (Bos em/Bs cm).](assets/253_final/q28-prompt1.webp)](assets/253_final/q28-prompt1.webp)",
+    "options": [
+      "![5/2](assets/253_final/q28-choice1.webp)",
+      "![1/10](assets/253_final/q28-choice2.webp)",
+      "![5.0](assets/253_final/q28-choice3.webp)",
+      "![10](assets/253_final/q28-choice4.webp)",
+      "![122](assets/253_final/q28-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![A conducting loop has an area of 0.080 m? and is positioned such that a uniform magnetic field is perpendicular to the plane of the loop. When the magnitude of the magnetic field decreases to 0.300 T in 0.085 s, the induced emf in the loop is 2.20 V. What is the initial value of the magnetic field?](assets/253_final/q29-prompt1.webp)](assets/253_final/q29-prompt1.webp)",
+    "options": [
+      "![2.64 T](assets/253_final/q29-choice1.webp)",
+      "![1.75 T](assets/253_final/q29-choice2.webp)",
+      "![3.32T](assets/253_final/q29-choice3.webp)",
+      "![5.22 T](assets/253_final/q29-choice4.webp)",
+      "![1.21 T](assets/253_final/q29-choice5.webp)"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "[![Figure 12 shows a square loop of resistance R = 0.200 Q. If the magnetic field is increasing at a rate of 4.69 T/s, find the magnitude and direction of the induced current in the loop.](assets/253_final/q30-prompt1.webp)](assets/253_final/q30-prompt1.webp)\n\n[![80cm](assets/253_final/q30-prompt2.webp)](assets/253_final/q30-prompt2.webp)",
+    "options": [
+      "![0.150 A, counterclockwise](assets/253_final/q30-choice1.webp)",
+      "![0.150 A, clockwise](assets/253_final/q30-choice2.webp)",
+      "![0.250 A, clockwise](assets/253_final/q30-choice3.webp)",
+      "![0.250 A, counterclockwise](assets/253_final/q30-choice4.webp)",
+      "![0.350 A, counterclockwise](assets/253_final/q30-choice5.webp)"
+    ],
+    "correct_index": 0
+  }
+]
