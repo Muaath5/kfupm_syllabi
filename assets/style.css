@@ -193,6 +193,7 @@ label > span:first-child { display: block; font-size: .9rem; margin-bottom: 4px;
 .markdown table { border-collapse: collapse; display: block; overflow-x: auto; max-width: 100%; }
 .markdown td, .markdown th { border: 1px solid var(--line); padding: 3px 8px; }
 .markdown mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+.markdown mjx-container:not([display]) { display: inline-block; vertical-align: middle; }
 .solution, .explanation { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 7px; }
 .solution summary { cursor: pointer; color: var(--green); }
 .exam-setup fieldset { border: 1px solid var(--line); border-radius: 8px; margin: 0 0 12px; }

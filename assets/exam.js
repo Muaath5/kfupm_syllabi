@@ -319,7 +319,7 @@
     render();
   }
   function showWritten(config, items) {
-    host.innerHTML=title(config.title,`${items.length} ${items.length===1?'question':'questions'} · ${config.format==='programming'?'Programming':'Written'}`)+references(config.exam)+
+    host.innerHTML=title(config.title,`${items.length} ${items.length===1?'question':'questions'} · ${config.format==='programming'?'Programming':'Written'}`)+(config.exam?references(config.exam):'')+
       `<div class="question-paper">${items.map(({question,base},i)=>`<section class="exam-question"><h2>Question ${i+1}</h2><div class="markdown" dir="auto">${markdown(question.question_text,base)}</div><details class="solution"><summary>Show solution</summary><div class="markdown" dir="auto">${markdown(question.solution,base)}</div></details></section>`).join('')}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button><button id="print-solution" class="button quiet">Print model solution</button></div>`;
     document.getElementById('print-exam').onclick=()=>print(config,items,[],false);
     document.getElementById('print-solution').onclick=()=>print(config,items,[],true);
@@ -331,10 +331,12 @@
       const key=exam.chapter_set||examKey(exam);
       const labels=course.chapter_sets[key]?.chapters||{};
       const source=course.chapter_sets[key]?.title||exam.title;
-      for (const number of exam.files.mcq.chapters) {
-        const id=key+':'+number;
-        if (!pools.has(id)) pools.set(id,{number,title:`${labels[number]||'Chapter '+number} · ${source}`,exams:[]});
-        pools.get(id).exams.push(examKey(exam));
+      for (const format of ['mcq','written']) {
+        for (const number of exam.files[format]?.chapters||[]) {
+          const id=key+':'+number;
+          if (!pools.has(id)) pools.set(id,{number,title:`${labels[number]||'Chapter '+number} · ${source}`,mcq:[],written:[]});
+          pools.get(id)[format].push(examKey(exam));
+        }
       }
     }
     return pools;
@@ -343,19 +345,34 @@
     const exams=course.exams.filter(exam=>exam.files.mcq);
     const chapter=mode==='chapter';
     const heading=chapter?'Exam by Chapter':'Custom Exam';
-    const pools=chapterPools(exams);
+    const pools=chapter?chapterPools(course.exams):new Map();
     const storeId=`builder:${mode}`;
     const prior=saved[storeId];
     if (chapter&&!pools.size) {
-      host.innerHTML=title(heading)+'<p class="notice">No archived questions for this course have chapter tags yet.</p>'+buttonLink('?mode=custom','Build a custom exam');
+      host.innerHTML=title(heading)+'<p class="notice">No archived questions for this course have chapter tags yet.</p>'+(exams.length?buttonLink('?mode=custom','Build a custom exam'):'');
       return;
     }
     const chapterOptions=[...pools].sort(([,left],[,right])=>Number(left.number)-Number(right.number));
     const selector=chapter ? `<label><span>Chapter</span><select id="chapter-select">${chapterOptions.map(([id,pool])=>`<option value="${escape(id)}">${escape(pool.title)}</option>`).join('')}</select></label>` : `<fieldset><legend>Old exams</legend><div class="source-checks">${exams.map(exam=>`<label><input type="checkbox" name="source" value="${examKey(exam)}" checked> ${escape(exam.title)} <small>· ${exam.files.mcq.count} MCQs</small></label>`).join('')}</div></fieldset>`;
-    host.innerHTML=title(heading)+`<form class="course-section exam-setup" id="exam-builder">${selector}<div class="setup-fields"><label><span>Questions</span><input type="number" id="question-count" min="1" placeholder="All available"></label><label><span>Time limit in minutes (optional)</span><input type="number" id="time-limit" min="1" step="1" placeholder="Untimed"></label></div><div class="card-actions"><button class="button primary" type="submit">Start exam</button>${prior?`<button id="resume-exam" class="button quiet" type="button">${prior.attempt.submitted?'Review last exam':'Resume exam'}</button>`:''}</div><p class="notice" id="builder-message" role="status" hidden></p></form>`;
+    const writtenAction=chapterOptions.some(([,pool])=>pool.written.length)?'<button class="button quiet" type="submit" value="written" formnovalidate>Practice written questions</button>':'';
+    host.innerHTML=title(heading)+`<form class="course-section exam-setup" id="exam-builder">${selector}<div class="setup-fields"><label><span>Questions</span><input type="number" id="question-count" min="1" placeholder="All available"></label><label><span>Time limit in minutes (optional)</span><input type="number" id="time-limit" min="1" step="1" placeholder="Untimed"></label></div><div class="card-actions"><button class="button primary" type="submit" value="mcq">Start exam</button>${writtenAction}${prior?`<button id="resume-exam" class="button quiet" type="button">${prior.attempt.submitted?'Review last exam':'Resume exam'}</button>`:''}</div><p class="notice" id="builder-message" role="status" hidden></p></form>`;
     const form=document.getElementById('exam-builder');
     const message=document.getElementById('builder-message');
     function setMessage(text) { message.hidden=!text;message.textContent=text; }
+    const chapterSelect=form.querySelector('#chapter-select');
+    const start=form.querySelector('button[value=mcq]');
+    const writtenButton=form.querySelector('button[value=written]');
+    if (chapterSelect) {
+      const fields=form.querySelector('.setup-fields');
+      function updateActions() {
+        const selected=pools.get(chapterSelect.value);
+        start.hidden=fields.hidden=!selected.mcq.length;
+        if (writtenButton) writtenButton.hidden=!selected.written.length;
+        setMessage('');
+      }
+      chapterSelect.onchange=updateActions;
+      updateActions();
+    }
     async function resume() {
       try {
         await Promise.all([...new Set(prior.attempt.refs.map(item=>item.exam))].map(key=>questionsFor(key,'mcq')));
@@ -368,23 +385,30 @@
     if (resumeButton) resumeButton.onclick=resume;
     form.onsubmit=async event=>{
       event.preventDefault();
-      const start=form.querySelector('[type=submit]'); start.disabled=true;
-      const selected=chapter?pools.get(document.getElementById('chapter-select').value):null;
-      const keys=selected?.exams||[...form.querySelectorAll('input[name=source]:checked')].map(input=>input.value);
+      const format=event.submitter?.value==='written'?'written':'mcq';
+      const selected=chapterSelect?pools.get(chapterSelect.value):null;
+      const keys=selected?.[format]||[...form.querySelectorAll('input[name=source]:checked')].map(input=>input.value);
       const count=Number(document.getElementById('question-count').value);
       const minutes=Number(document.getElementById('time-limit').value);
+      const pending=[start,writtenButton,chapterSelect].filter(Boolean);
+      pending.forEach(control=>{control.disabled=true;});
       try {
-        const all=(await Promise.all(keys.map(key=>questionsFor(key,'mcq')))).flat();
+        const all=(await Promise.all(keys.map(key=>questionsFor(key,format)))).flat();
         const filtered=selected?all.filter(item=>item.question.section?.trim().match(/^\d+(?=\.|$)/)?.[0]===selected.number):all;
+        if (!filtered.length) throw new Error('Choose a source with available questions.');
+        if (format==='written') {
+          showWritten({title:selected.title,format},filtered);
+          return;
+        }
         const pool=[...uniqueQuestions(filtered).values()];
-        if (!pool.length) throw new Error('Choose a source with available questions.');
         if (count>pool.length) throw new Error(`This selection has ${pool.length} questions.`);
         const items=shuffle(pool).slice(0,count||pool.length);
         const config={title:selected?selected.title:'Custom Exam',minutes};
         const attempt=createAttempt(items,minutes);
         saveAttempt(storeId,config,attempt);
         showMCQ(config,items,attempt,storeId);
-      } catch (error) { setMessage(error.message);start.disabled=false; }
+      } catch (error) { setMessage(error.message); }
+      finally { pending.forEach(control=>{control.disabled=false;}); }
     };
 
   }

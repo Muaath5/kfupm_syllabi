@@ -364,6 +364,21 @@ const practicePage='courses/ics108/exam/index.html';
   assert.equal(site.d.getElementById('exam-clock').textContent,'Untimed');
   site.close();
 
+  site=await open('courses/ics253/exam/index.html',{query:'?mode=chapter'});
+  const chapterSelect=site.d.getElementById('chapter-select');
+  const writtenPractice=site.d.querySelector('button[value="written"]');
+  change(site.w,chapterSelect,'ics253-261:3');
+  assert.equal(writtenPractice.hidden,true);
+  change(site.w,chapterSelect,'ics253-261:2');
+  assert.equal(writtenPractice.hidden,false);
+  writtenPractice.click();
+  await wait();
+  assert.equal(site.d.querySelectorAll('.exam-question').length,4);
+  assert.equal(site.d.querySelectorAll('details.solution').length,4);
+  assert.match(site.d.getElementById('exam-view').textContent,/Prove by contraposition/);
+  assert.doesNotMatch(site.d.getElementById('exam-view').textContent,/inference and logical equivalences/);
+  site.close();
+
   // This fixture checks LaTeX and optional timing without changing archived questions.
   const tagged=[{question_text:'What is **$2^3$**? <script>throw 1</script>',options:['`8`','`6`'],correct_index:0,section:'7.8'}];
   const modify=data=>{

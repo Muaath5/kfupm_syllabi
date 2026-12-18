@@ -1,0 +1,527 @@
+[
+  {
+    "question_text": "A bin has 40 balls labeled 1 to 40. What is the probability of drawing 5, 11, and 22 in that order with replacement?",
+    "options": [
+      "$(1/40)(1/39)(1/38)$",
+      "$(5/40)(11/40)(22/40)$",
+      "$5/40+11/40+22/40$",
+      "$1/40^3$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "Each draw is independent and the specified ball has probability $1/40$ at each draw."
+    ]
+  },
+  {
+    "question_text": "Which of the following are linear homogeneous recurrences with constant coefficients?\n\n1. $a_n=3a_{n-1}+4a_{n-2}+5a_{n-3}$\n2. $a_n=2na_{n-1}+a_{n-2}$\n3. $a_n=a_{n-1}+a_{n-4}$\n4. $a_n=a_{n-1}^2+a_{n-2}$\n5. $a_n=a_{n-1}+2$\n6. $a_n=a_{n-2}$\n7. $a_n=a_{n-1}+n$",
+    "options": [
+      "Only 2, 3 and 5",
+      "Only 1 and 2",
+      "Only 5 and 7",
+      "Only 1, 3 and 6",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "8",
+    "explanation": [
+      "A valid term is a fixed constant times one preceding term, with no standalone forcing term. The index-dependent coefficient, squared term, and standalone terms disqualify 2, 4, 5, and 7."
+    ]
+  },
+  {
+    "question_text": "Let $F(p)$ mean printer $p$ is out of service, $B(p)$ mean it is busy, $L(j)$ mean job $j$ is lost, and $Q(j)$ mean job $j$ is queued. Translate $\\forall p\\exists j((\\neg F(p)\\lor\\neg B(p))\\to(L(j)\\lor Q(j)))$.",
+    "options": [
+      "There is one job such that for every printer that is working or not busy, that job is lost or queued.",
+      "For every printer there is a job such that, if the printer is working or is not busy, the job is lost or queued.",
+      "All printers out of service or busy have all their jobs lost or queued.",
+      "There is a printer out of service with all its jobs neither lost nor queued.",
+      "Some printer is out of service or busy, and all its jobs are lost or queued."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "The quantifier over printers comes first, so the existential choice of job can vary with the printer."
+    ]
+  },
+  {
+    "question_text": "For $a_n=6a_{n-1}-11a_{n-2}+6a_{n-3}$, which characteristic equation is written with $r^3$ alone on the left?",
+    "options": [
+      "$r^3=6r^2+11r-6$",
+      "$r^3=6r^2-11r+6$",
+      "$r^3+6r^2-11r+6=0$",
+      "$r^3-6r^2+11r-6=0$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "Substituting a trial sequence $r^n$ gives $r^3=6r^2-11r+6$. The fourth equation is equivalent, but has all terms on the left."
+    ]
+  },
+  {
+    "question_text": "Solve $a_n=2a_{n-1}$ for $n\\ge1$ with $a_0=3$.",
+    "options": [
+      "$a_n=2\\cdot3^n$",
+      "$a_n=2\\cdot2^n$",
+      "$a_n=3\\cdot2^n$",
+      "$a_n=3\\cdot3^n$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 2,
+    "section": "8",
+    "explanation": [
+      "Start with 3 and multiply by 2 exactly $n$ times."
+    ]
+  },
+  {
+    "question_text": "What is the contrapositive of “If it rained last night, then the sidewalk is wet”?",
+    "options": [
+      "If it did not rain last night, then the sidewalk is not wet.",
+      "If the sidewalk is wet, then it rained last night.",
+      "If it did not rain last night, then the sidewalk is wet.",
+      "If the sidewalk is not wet, then it did not rain last night.",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "The contrapositive of $p\\to q$ is $\\neg q\\to\\neg p$."
+    ]
+  },
+  {
+    "question_text": "A random variable $X$ takes values 2, 4, 5 and 6. The probabilities of 2, 5 and 6 are 0.1, 0.2 and 0.3, respectively. Find $P(X=4)$ and $P(X=17)$.",
+    "options": [
+      "0.4 and 0",
+      "$4/17$ and 0",
+      "0.4 and $17/17$",
+      "$1-0.4$ and 0.4",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "The listed probabilities must sum to 1. The value 17 is outside the support."
+    ]
+  },
+  {
+    "question_text": "Which recurrence has the characteristic equation $r^2-6r+9=0$?",
+    "options": [
+      "$a_n=6a_{n-1}+9a_{n-2}$",
+      "$a_n=6a_{n-1}-9a_{n-2}$",
+      "$a_n=-6a_{n-1}+9a_{n-2}$",
+      "$a_n=-6a_{n-1}-9a_{n-2}$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "Rearrange the characteristic equation as $r^2=6r-9$ and read the coefficients of the preceding terms."
+    ]
+  },
+  {
+    "question_text": "A function has graph $\\{(1,2),(2,4),(3,3),(4,6),(5,5)\\}$. What is its range?",
+    "options": [
+      "$\\{1,2,3,4,5\\}$",
+      "$\\{3,4,5,6\\}$",
+      "$\\{2,3,4,5,6\\}$",
+      "$\\{1,2,3,4,5,6\\}$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 2,
+    "section": "4",
+    "explanation": [
+      "The range consists of the second coordinates in the ordered pairs."
+    ]
+  },
+  {
+    "question_text": "What minimum number of students from 13 regions guarantees that at least 50 are from one region?",
+    "options": [
+      "$49\\cdot13+1$",
+      "$49\\cdot13$",
+      "$50\\cdot13+1$",
+      "$50\\cdot13$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "At most 49 students per region can avoid a group of 50. One additional student forces a group of 50."
+    ]
+  },
+  {
+    "question_text": "A length-four bit string is uniformly random. Given that its first bit is 1, what is the probability that it has at least two consecutive ones?",
+    "options": [
+      "$1/2$",
+      "$5/8$",
+      "$(1/16)/(5/16)$",
+      "$1/4$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "9",
+    "explanation": [
+      "Of the eight strings beginning with 1, those satisfying the event are 1011, 1100, 1101, 1110, and 1111."
+    ]
+  },
+  {
+    "question_text": "Which is a recursive definition of the positive integers not divisible by 11?",
+    "options": [
+      "Start with 11 and add 11 at each step.",
+      "Start with 11 and send $x$ to $2x+11$.",
+      "Start with 1 through 10 and send $x$ to $2x+11$.",
+      "No recursive definition exists.",
+      "Start with 1 through 10 and add 11 at each step."
+    ],
+    "correct_index": 4,
+    "section": "6",
+    "explanation": [
+      "The ten initial values represent all the nonzero residues modulo 11. Adding 11 reaches every positive integer with one of those residues."
+    ]
+  },
+  {
+    "question_text": "Suppose $P(E)=0.9$, $P(F)=0.5$, and $P(E\\cap F)=0.45$. Are $E$ and $F$ independent?",
+    "options": [
+      "Yes, they are independent.",
+      "No, they are dependent.",
+      "$E$ is independent of $F$, but $F$ depends on $E$.",
+      "$F$ is independent of $E$, but $E$ depends on $F$.",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "$P(E)P(F)=0.9\\cdot0.5=0.45=P(E\\cap F)$."
+    ]
+  },
+  {
+    "question_text": "Take $\\mathbb N$ to mean the positive integers. Let $f:\\mathbb N\\to\\mathbb N$ be given by $f(n)=3n^2-1$. Which statement is correct?",
+    "options": [
+      "It is onto but not one-to-one.",
+      "It is neither onto nor one-to-one.",
+      "It is one-to-one and onto.",
+      "It is not a function.",
+      "It is one-to-one but not onto."
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "The formula strictly increases on positive integers, and no input has output 1."
+    ]
+  },
+  {
+    "question_text": "When is $\\neg p\\to(q\\to r)$ false?",
+    "options": [
+      "It never is, since this is a tautology.",
+      "It is always false.",
+      "Only when $p,q,r$ are all true.",
+      "When $p$ is false, $q$ is true, and $r$ is false.",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "The outer implication is false exactly when $\\neg p$ is true and $q\\to r$ is false. The latter requires $q$ true and $r$ false."
+    ]
+  },
+  {
+    "question_text": "Which cardinality claims are correct?\n\n1. Positive integers below 1,000,000,000 form a finite set.\n2. Integer multiples of 11 are countably infinite.\n3. Real numbers between 0 and 0.5 are uncountable.\n4. Real numbers between 2 and 10 are uncountable.",
+    "options": [
+      "None",
+      "Only 1 and 2",
+      "Only 2 and 4",
+      "Only 1 and 3",
+      "All four"
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "The second set is in bijection with the integers, and both nontrivial real intervals are uncountable."
+    ]
+  },
+  {
+    "question_text": "What is the coefficient of $x^6y^{11}$ in $(3x+2y)^{17}$?",
+    "options": [
+      "$\\binom{17}{11}3^6 2^{11}$",
+      "$\\binom{17}{6}3^{11}2^6$",
+      "$\\binom{11}{6}3^6 2^{11}$",
+      "$\\binom{11}{6}3^{11}2^6$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Choose the 11 factors supplying $2y$. The six remaining factors supply $3x$."
+    ]
+  },
+  {
+    "question_text": "Assume three people have independent, uniformly distributed birth months. What is the probability that at least two share a birth month?",
+    "options": [
+      "$1-(1/12)(2/12)$",
+      "$1-(1/12)(2/12)(3/12)$",
+      "$1-(11/12)(10/12)(9/12)$",
+      "$1-(11/12)(10/12)$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "For all three months to differ, the second person avoids one month and the third avoids two. Subtract this joint probability from 1."
+    ]
+  },
+  {
+    "question_text": "Let $f:\\{1,2,3,4,5\\}\\to\\{2,3,4,5,6\\}$ have graph $\\{(1,2),(2,4),(3,3),(4,6),(5,5)\\}$. What is the graph of $f^{-1}$?",
+    "options": [
+      "$\\{(1,2),(2,4),(3,3),(4,6),(5,5)\\}$",
+      "$\\{(1,1),(2,2),(3,3),(4,4),(5,5)\\}$",
+      "$\\{(2,1),(3,3),(4,2),(5,5),(6,4)\\}$",
+      "$\\{(1,1),(2,2),(4,4),(3,3),(6,6),(5,5)\\}$",
+      "$f$ has no inverse because it is not one-to-one."
+    ],
+    "correct_index": 2,
+    "section": "4",
+    "explanation": [
+      "The outputs are distinct and cover the codomain. Swap each pair's coordinates to get the inverse."
+    ]
+  },
+  {
+    "question_text": "How many three-digit strings have exactly two occurrences of the digit 6? Leading zeroes are allowed.",
+    "options": [
+      "$\\binom32\\cdot9^2$",
+      "$\\binom32\\cdot9$",
+      "$\\binom32\\cdot10$",
+      "$\\binom32\\cdot10^2$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "Choose the two positions for 6 and fill the remaining position with any of the other nine digits."
+    ]
+  },
+  {
+    "question_text": "Let $F(x)$ mean friendly, $T(x)$ mean tall, and $A(x)$ mean angry. Translate “Tall angry people are not friendly.”",
+    "options": [
+      "$\\forall x(\\neg F(x)\\to(T(x)\\land A(x)))$",
+      "$\\exists x(T(x)\\land A(x)\\land\\neg F(x))$",
+      "$\\exists x((T(x)\\land A(x))\\to\\neg F(x))$",
+      "$\\forall x((T(x)\\land A(x))\\to\\neg F(x))$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "Every person satisfying both tall and angry must satisfy not friendly."
+    ]
+  },
+  {
+    "question_text": "In the standard three-peg Tower of Hanoi, what is the minimum number of moves needed to transfer a stack of five disks from one peg to another without placing a larger disk on a smaller one?",
+    "options": [
+      "$3^5-1$",
+      "$2^5-1$",
+      "$5^2-1$",
+      "$5^3-1$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "Before and after moving the largest disk once, the other four must each be transferred as a stack. Thus $M_n=2M_{n-1}+1$, giving $M_5=31$."
+    ]
+  },
+  {
+    "question_text": "A uniformly random bit string has length eight. What is the probability that at least one bit is 0?",
+    "options": [
+      "$1/2^8$",
+      "$(1/2^8)^7$",
+      "$1-1/2^8$",
+      "$7/2^8$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "Exactly one of the $2^8$ strings has no zeroes: the all-ones string."
+    ]
+  },
+  {
+    "question_text": "Knights tell the truth, and knaves lie. A says “We are both knaves.” Which conclusion follows?",
+    "options": [
+      "Both are knights.",
+      "A is a knave and B is a knight.",
+      "A is a knight and B is a knave.",
+      "Both are knaves.",
+      "At least one identity cannot be determined."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "A cannot truthfully claim to be a knave. Thus A is a knave and the sentence is false, which forces B to be a knight."
+    ]
+  },
+  {
+    "question_text": "How many sequences of eight coin flips contain the same number of heads and tails?",
+    "options": [
+      "$8!/4!$",
+      "$4!$",
+      "$8!$",
+      "$8!/(4!\\,4!)$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "Choose the four head positions among the eight positions."
+    ]
+  },
+  {
+    "question_text": "What is the truth value of $(p\\lor\\neg q)\\to q$ when $p$ and $q$ are both false?",
+    "options": [
+      "True",
+      "False",
+      "Cannot be determined.",
+      "The compound proposition is ill-formed.",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "The antecedent is true because $\\neg q$ is true. The consequent is false."
+    ]
+  },
+  {
+    "question_text": "What is the cardinality of $\\{a,\\{a\\},\\{a,\\{a\\}\\}\\}$?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "Cannot be determined.",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "The outer set contains three distinct listed objects."
+    ]
+  },
+  {
+    "question_text": "What is the truth value of $\\exists x\\in\\mathbb R\\ (x^2=x)$?",
+    "options": [
+      "True",
+      "False",
+      "True when $x=1$ and false otherwise.",
+      "Cannot be determined.",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The existential statement is true, with either 0 or 1 as a witness."
+    ]
+  },
+  {
+    "question_text": "If $A$ has $m$ elements and $n$ is positive, how many elements are in the Cartesian power $A^n$?",
+    "options": [
+      "$n^m$",
+      "$m^n$",
+      "$m+n$",
+      "$nm$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "Each of the $n$ coordinates has $m$ choices, independently of the other coordinates."
+    ]
+  },
+  {
+    "question_text": "In a uniformly random five-bit string, let $E$ be the event that the first bit is 1 and $F$ the event that the total number of ones is even. Find $P(E),P(F),P(E\\cap F)$.",
+    "options": [
+      "$1/2,\\ 1/2,\\ 1/2$",
+      "$1/4,\\ 1/2,\\ 1/2$",
+      "$1/2,\\ 1/2,\\ 1/4$",
+      "$1/4,\\ 1/4,\\ 1/4$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "Sixteen strings start with 1 and sixteen have even parity. Starting with 1 requires the remaining four bits to have odd parity, which happens in eight strings."
+    ]
+  },
+  {
+    "question_text": "Begin with $(0,0)$. In each round add $(1,2)$ or $(2,1)$ to each pair produced in the preceding round. Which listed sets are the results of the next three rounds?\n\n1. $\\{(1,2),(2,1)\\}$\n2. $\\{(2,4),(3,3),(4,2)\\}$\n3. $\\{(3,6),(4,5),(5,4),(6,3)\\}$\n4. $\\{(4,8),(7,5),(6,6),(6,9)\\}$\n5. $\\{(7,4),(8,5),(9,6)\\}$\n6. $\\{(10,7),(11,8),(11,7),(12,8)\\}$",
+    "options": [
+      "Only 1, 2 and 3",
+      "Only 3",
+      "Only 1 and 2",
+      "All six",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "Each application increases the coordinate sum by 3. The first three levels have sums 3, 6, and 9, and the listed pairs are exactly those obtained by applying both increments."
+    ]
+  },
+  {
+    "question_text": "Let $w$ range over $\\{7,9\\}$ and $z$ over $\\{3,7,9\\}$. Expand $\\forall w\\exists z\\,R(w,z)$.",
+    "options": [
+      "$(R(7,3)\\lor R(7,7)\\lor R(7,9))\\land(R(9,3)\\lor R(9,7)\\lor R(9,9))$",
+      "$(R(7,3)\\land R(7,7)\\land R(7,9))\\lor(R(9,3)\\land R(9,7)\\land R(9,9))$",
+      "$R(7,3)\\lor R(7,7)\\lor R(7,9)\\lor R(9,3)\\lor R(9,7)\\lor R(9,9)$",
+      "$R(7,3)\\land R(7,7)\\land R(7,9)\\land R(9,3)\\land R(9,7)\\land R(9,9)$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Make a conjunction across values of $w$, and within each group make a disjunction across values of $z$."
+    ]
+  },
+  {
+    "question_text": "How is the recurrence $a_n=a_{n-1}^2$ classified by linearity and order?",
+    "options": [
+      "Linear of order 1",
+      "Linear of order 2",
+      "Nonlinear of order 2",
+      "Nonlinear of order 1",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "8",
+    "explanation": [
+      "There is only one lag, so the order is one. Squaring the preceding term makes the recurrence nonlinear."
+    ]
+  },
+  {
+    "question_text": "Let $a_n$ count length-$n$ binary strings with no consecutive zeroes. Which recurrence and initial values are correct?",
+    "options": [
+      "$a_n=2^n-a_{n-2}$ for $n\\ge3$, with $a_1=2,a_2=3$.",
+      "$a_n=a_{n-1}+a_{n-2}$ for $n\\ge3$, with $a_1=2,a_2=3$.",
+      "$a_n=2a_{n-1}+2a_{n-2}$ for $n\\ge3$, with $a_1=1,a_2=2$.",
+      "$a_n=a_{n-1}-a_{n-2}$ for $n\\ge3$, with $a_1=1,a_2=2$.",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "A valid string ends either in 1 after any valid prefix, or in 10 after any valid prefix two positions shorter."
+    ]
+  },
+  {
+    "question_text": "Which collection of these disjunctions can be made simultaneously true?\n\n1. $p\\lor\\neg q\\lor s$\n2. $\\neg p\\lor\\neg r\\lor s$\n3. $\\neg p\\lor\\neg r\\lor\\neg s$\n4. $\\neg p\\lor q\\lor\\neg s$\n5. $q\\lor r\\lor\\neg s$\n6. $q\\lor\\neg r\\lor\\neg s$\n7. $\\neg p\\lor\\neg q\\lor\\neg s$\n8. $p\\lor r\\lor s$\n9. $p\\lor r\\lor\\neg s$",
+    "options": [
+      "Only 1, 2, 3 and 4",
+      "Only 3, 4, 6, 7, 8 and 9",
+      "None can be made true.",
+      "All nine",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "The assignment $p=q=\\mathrm T$ and $r=s=\\mathrm F$ satisfies all nine clauses."
+    ]
+  }
+]

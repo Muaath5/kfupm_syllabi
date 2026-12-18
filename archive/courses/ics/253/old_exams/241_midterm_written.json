@@ -1,0 +1,7 @@
+[
+  {
+    "question_text": "Prove by contraposition that if an integer $n$ has an even cube $n^3$, then $n$ is even.",
+    "section": "2",
+    "solution": "Assume $n$ is odd, so $n=2k+1$ for some integer $k$. Then $(2k+1)^3=2(4k^3+6k^2+3k)+1$ is odd. This proves the contrapositive and therefore the claimed implication."
+  }
+]

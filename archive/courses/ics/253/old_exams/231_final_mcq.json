@@ -1,0 +1,377 @@
+[
+  {
+    "question_text": "Which statements about singletons are true?\n\n1. $\\varnothing$ is a proper subset of $\\{0\\}$.\n2. $x\\in\\{x\\}$.\n3. $\\{x\\}\\subseteq\\{x\\}$.\n4. $\\{x\\}\\in\\{\\{x\\}\\}$.\n5. $\\varnothing\\subseteq\\{x\\}$.",
+    "options": [
+      "All statements are true.",
+      "All except 2 and 3.",
+      "All except 4 and 5.",
+      "All except 1.",
+      "The correct answer is not shown."
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The empty set is a subset of every set. Membership in a singleton refers to its one element, which may itself be a set."
+    ]
+  },
+  {
+    "question_text": "Which cardinality statements are true?\n\n1. The positive integers below 1,999,888,777 form a finite set.\n2. The integer multiples of 13 are countably infinite.\n3. The real numbers between 0 and 0.2 are uncountable.\n4. The real numbers between 10 and 100 are uncountable.",
+    "options": [
+      "The correct answer is not shown.",
+      "Only 1 and 2.",
+      "Only 2 and 4.",
+      "Only 1 and 3.",
+      "All four."
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "The first set is bounded and discrete. The second is in bijection with the integers. Any nontrivial real interval is uncountable."
+    ]
+  },
+  {
+    "question_text": "If I go swimming, I stay in the sun too long. If I stay in the sun too long, I get sunburned. Therefore, if I go swimming, I get sunburned. Which inference rule is used?",
+    "options": [
+      "Simplification",
+      "Modus ponens",
+      "Modus tollens",
+      "Hypothetical syllogism",
+      "Addition"
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "Hypothetical syllogism derives $p\\to r$ from $p\\to q$ and $q\\to r$."
+    ]
+  },
+  {
+    "question_text": "Which steps first use an inference rule incorrectly in this attempted proof?\n\n1. $\\forall x(P(x)\\lor Q(x))$ (premise)\n2. $P(c)\\lor Q(c)$ (universal instantiation)\n3. $P(c)$ (simplification from 2)\n4. $\\forall x P(x)$ (universal generalization from 3)\n5. $Q(c)$ (simplification from 2)\n6. $\\forall x Q(x)$ (universal generalization from 5)\n7. $\\forall x P(x)\\lor\\forall x Q(x)$ (disjunction from 4 and 6)",
+    "options": [
+      "Steps 3 and 5",
+      "Steps 1 and 4",
+      "Steps 2 and 6",
+      "The correct answer is not shown.",
+      "There is no error."
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Simplification extracts part of a conjunction. A disjunction alone does not tell us which side holds."
+    ]
+  },
+  {
+    "question_text": "Start with $(0,0)$ and from each $(a,b)$ generate $(a+2,b+3)$ and $(a+3,b+2)$. Which pairs are produced for the first time after applying this rule twice to successive levels?",
+    "options": [
+      "$(2,3)$ and $(3,2)$",
+      "The correct answer is not shown.",
+      "$(6,6),(7,8),(8,7),(9,6)$",
+      "$(4,6),(5,5),(6,4)$",
+      "$(0,0),(2,3),(3,2)$"
+    ],
+    "correct_index": 3,
+    "section": "6",
+    "explanation": [
+      "Start the second application from $(2,3)$ and $(3,2)$. The mixed increments both produce $(5,5)$."
+    ]
+  },
+  {
+    "question_text": "Let $n(T)$ be the vertex count of a full binary tree $T$ and $h(T)$ its height in edges. Which lower bound holds for every such tree?",
+    "options": [
+      "$n(T)=2h(T)+1$",
+      "The correct answer is not shown.",
+      "$n(T)\\ge2h(T)+1$",
+      "$n(T)\\le2h(T)+1$",
+      "$n(T)\\le2h(T)$"
+    ],
+    "correct_index": 2,
+    "section": "6",
+    "explanation": [
+      "A deepest path contains $h(T)+1$ vertices. Each of its $h(T)$ internal vertices has a second child off that path."
+    ]
+  },
+  {
+    "question_text": "The original statement is “If there is a quiz, then I come to class.” Classify these three statements.\n\n1. If I come to class, then there is a quiz.\n2. If I do not come to class, then there is no quiz.\n3. If there is no quiz, then I do not come to class.",
+    "options": [
+      "Converse, inverse, contrapositive",
+      "The correct answer is not shown.",
+      "Converse, contrapositive, inverse",
+      "Contrapositive, inverse, converse",
+      "Inverse, converse, contrapositive"
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "Swap the two sides for the converse. Negate and swap for the contrapositive. Negate without swapping for the inverse."
+    ]
+  },
+  {
+    "question_text": "Which of the following are tautologies?\n\n1. $(\\neg q\\land(p\\to q))\\to\\neg p$\n2. $(p\\land q)\\to(p\\lor\\neg q)$",
+    "options": [
+      "Only 2",
+      "Only 1",
+      "The correct answer is not shown.",
+      "Both 1 and 2",
+      "Neither"
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "The first encodes modus tollens. For the second, any assignment that makes the antecedent true has $p$ true and therefore satisfies the consequent."
+    ]
+  },
+  {
+    "question_text": "Translate “At least one tool is not in the correct place but is in excellent condition.” Let $T(x)$ mean tool, $P(x)$ mean in the correct place, and $C(x)$ mean in excellent condition.",
+    "options": [
+      "$\\exists x(T(x)\\land\\neg P(x)\\land C(x))$",
+      "$\\exists!x(T(x)\\land\\neg P(x)\\land C(x))$",
+      "$\\forall x(T(x)\\land\\neg P(x)\\land C(x))$",
+      "$\\forall x((T(x)\\land\\neg P(x))\\to C(x))$",
+      "The correct answer is not shown."
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "One witness must satisfy all three requirements. The prompt does not require uniqueness."
+    ]
+  },
+  {
+    "question_text": "There is one knight, one knave, and one spy. Knights tell the truth, knaves lie, and spies can do either. A says “C is a knave,” B says “A is a knight,” and C says “I am the spy.” Identify A, B, and C.",
+    "options": [
+      "The types cannot be determined.",
+      "A is the knave, B the spy, and C the knight.",
+      "A is the spy, B the knave, and C the knight.",
+      "A is the knight, B the spy, and C the knave.",
+      "A is the knave, B the knight, and C the spy."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "C cannot be a knight because C would then falsely claim to be a spy. If C were the spy, A and B would both be lying. Thus C is the knave, A is truthful, and B is the spy."
+    ]
+  },
+  {
+    "question_text": "The domain is students in a class, and $C(x,y)$ means $x$ and $y$ have chatted. Translate $\\exists x\\exists y\\exists z(x\\ne y\\land x\\ne z\\land y\\ne z\\land\\neg C(x,z)\\land\\neg C(y,z))$.",
+    "options": [
+      "The correct answer is not shown.",
+      "At least two students have chatted with a third student.",
+      "Exactly two students have not chatted with a third student.",
+      "Exactly two students have chatted with a third student.",
+      "At least two students have not chatted with a third distinct student."
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "The three inequalities require distinct students. The existential quantifiers require two such non-chatters with a shared third student, without limiting the number."
+    ]
+  },
+  {
+    "question_text": "Given $A=\\{a\\}$, $B=\\{\\{a\\}\\}$, $C=\\{a,\\{a\\}\\}$, and $D=\\{a,\\{a\\},\\{a,\\{a\\}\\}\\}$, what are their cardinalities, respectively?",
+    "options": [
+      "1, 2, 3, 4",
+      "1, 1, 2, 4",
+      "1, 1, 1, 1",
+      "The correct answer is not shown.",
+      "1, 1, 2, 3"
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "Read only the elements at the outermost level of each set."
+    ]
+  },
+  {
+    "question_text": "Which set relations always hold?\n\n1. $(A\\cap B\\cap C)\\subseteq A\\cap B$.\n2. $(A-B)-C\\subseteq A-C$.\n3. $(A-C)\\cap(C-B)=\\varnothing$.",
+    "options": [
+      "Only 1",
+      "Only 1 and 3",
+      "All three",
+      "The correct answer is not shown.",
+      "Only 2 and 3"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "The extra condition in statement 1 can only remove elements. The left side of 2 excludes B and C. For 3, membership in C would have to be both false and true."
+    ]
+  },
+  {
+    "question_text": "For each positive integer $d$, let $M(d,k)=\\lfloor k/d\\rfloor$. Which expression counts the integers from 20 through 2000 divisible by 5 or 7?",
+    "options": [
+      "$M(5,1980)+M(7,1980)-M(35,1980)$",
+      "Subtract the counts through 20 from the counts through 2000 for 5 and 7, then subtract the corresponding difference for 35.",
+      "Subtract the counts through 19 from the counts through 2000 for 5 and 7, then subtract the corresponding difference for 35.",
+      "$M(35,2000)-M(35,19)$",
+      "$M(35,1980)$"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "Count multiples of each divisor through 2000, subtract those below 20, and use inclusion–exclusion to remove double-counted multiples of 35."
+    ]
+  },
+  {
+    "question_text": "Which statements are true?\n\n1. For real $x$ and integer $n$, $x<n$ iff $\\lfloor x\\rfloor<n$.\n2. For real $x$ and integer $n$, $n<x$ iff $n<\\lceil x\\rceil$.\n3. Function composition is always commutative.",
+    "options": [
+      "Only 1",
+      "Only 1 and 2",
+      "All three",
+      "The correct answer is not shown.",
+      "Only 2 and 3"
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "An integer threshold can be compared using these floor and ceiling identities. Composition need not commute, for example when composing doubling and adding one."
+    ]
+  },
+  {
+    "question_text": "Evaluate the double sum.\n\n$$\\sum_{i=0}^{10}\\sum_{j=1}^{8}(2^j-j3^i)$$",
+    "options": [
+      "$10(2^9-2)-36(3^{10}-1)/2$",
+      "$11(2^9-2)-36(3^{11}-1)/2$",
+      "$11(2^9)-36(3^{11}-1)/2$",
+      "$10(2^9-1)-36(3^{10}-1)/2$",
+      "$11(2^9-1)-36(3^{11}-1)/2$"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "The first inner sum is $2^9-2$ for each of 11 values of $i$. The other inner sum is $36\\cdot3^i$, whose outer sum is geometric."
+    ]
+  },
+  {
+    "question_text": "Among 20 million students, what minimum group size is guaranteed to share the same three initials and birthday (month and day)? Allow 26 letters in each initial and 366 possible birthdays.",
+    "options": [
+      "$\\lceil 20000000/26^3\\rceil$",
+      "$\\lceil 20000000/(26\\cdot25\\cdot24)\\rceil$",
+      "$\\lceil 20000000/366\\rceil$",
+      "$\\lceil 20000000/(366\\cdot26\\cdot25\\cdot24)\\rceil$",
+      "$\\lceil 20000000/(366\\cdot26^3)\\rceil$"
+    ],
+    "correct_index": 4,
+    "section": "7",
+    "explanation": [
+      "Initials may repeat. There are $366\\cdot26^3$ categories, so apply the generalized pigeonhole principle."
+    ]
+  },
+  {
+    "question_text": "A 30-question true/false exam has 13 true answers. How many distinct answer keys are possible when the questions can be reordered?",
+    "options": [
+      "$\\binom{30}{17}$",
+      "$P(30,13)$",
+      "$P(30,17)$",
+      "$30!/17!$",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Choose the 17 positions occupied by false answers, or equivalently choose the 13 true positions."
+    ]
+  },
+  {
+    "question_text": "How many paths from $(0,0)$ to $(3,8)$ use only unit steps to the right or upward?",
+    "options": [
+      "24",
+      "$8^3$",
+      "$\\binom83$",
+      "$\\binom{11}8$",
+      "$\\binom{24}8$"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "Each path has 11 steps. The 8 positions of the upward steps determine the path."
+    ]
+  },
+  {
+    "question_text": "A club has 40 members. In how many ways can it choose a president, vice president, secretary and treasurer, with four different people?",
+    "options": [
+      "$\\binom{40}4$",
+      "$P(40,4)$",
+      "$40^4$",
+      "$40\\cdot4$",
+      "$\\frac{40}{4}\\cdot\\frac{39}{4}\\cdot\\frac{38}{4}\\cdot\\frac{37}{4}$"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "The offices are distinct, so there are $40\\cdot39\\cdot38\\cdot37$ ordered selections."
+    ]
+  },
+  {
+    "question_text": "What is the probability of ten consecutive heads in ten independent flips of a fair coin?",
+    "options": [
+      "$1/2$",
+      "$1/10$",
+      "$1/10^2$",
+      "$1/2^{10}$",
+      "$1/20$"
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "All ten flips must be heads, so multiply ten factors of $1/2$."
+    ]
+  },
+  {
+    "question_text": "Choose a recurrence for the number $a_n$ of length-$n$ binary strings containing the substring 01.",
+    "options": [
+      "$a_1=0$ and $a_n=a_{n-1}+2^{n-1}-1$ for $n\\ge2$.",
+      "$a_1=0,a_2=1$ and $a_n=a_{n-1}+a_{n-2}+3$ for $n\\ge3$.",
+      "$a_1=0,a_2=1$ and $a_n=a_{n-1}+a_{n-2}+2^{n-2}$ for $n\\ge3$.",
+      "$a_1=0,a_2=1$ and $a_n=a_{n-1}+2a_{n-2}+3$ for $n\\ge3$.",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "A string avoids 01 exactly when all ones precede all zeros. Thus $a_n=2^n-(n+1)$, and its increment is $2^{n-1}-1$."
+    ]
+  },
+  {
+    "question_text": "What is the probability of rolling at least one six in four rolls of a fair die?",
+    "options": [
+      "$(1/6)^4$",
+      "$(5/6)^4$",
+      "$1-(1/6)^4$",
+      "$1-(5/6)^4$",
+      "$(1/6)(2/6)(3/6)(4/6)$"
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "Subtract the probability that all four rolls miss six."
+    ]
+  },
+  {
+    "question_text": "What is the probability that a uniformly random four-bit string has adjacent ones, given that its first and last bits are 1?",
+    "options": [
+      "$3/16$",
+      "$1/4$",
+      "$1/2$",
+      "$3/4$",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "The four eligible strings are 1001, 1011, 1101, and 1111. Only 1001 fails to have adjacent ones."
+    ]
+  },
+  {
+    "question_text": "In a uniformly random permutation of the integers from 1 through 10, what is the probability that 4 is immediately followed by 1?",
+    "options": [
+      "$1/2$",
+      "$1/3$",
+      "$1/4$",
+      "$1/5$",
+      "$1/10$"
+    ],
+    "correct_index": 4,
+    "section": "9",
+    "explanation": [
+      "Treat the ordered pair 41 as a single block. The favorable permutations number $9!$, out of $10!$ total."
+    ]
+  }
+]

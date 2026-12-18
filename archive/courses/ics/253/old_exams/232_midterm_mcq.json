@@ -1,0 +1,392 @@
+[
+  {
+    "question_text": "Which set statement is false?",
+    "options": [
+      "If $2\\in A\\cup B$ and $2\\notin A$, then $2\\in B$.",
+      "If $\\{2,3\\}\\subseteq A$, then $2$ and $3$ belong to $A$.",
+      "If $A\\cap B\\supseteq\\{2,3\\}$, then $\\{2,3\\}$ is a subset of both $A$ and $B$.",
+      "The correct answer is not listed.",
+      "If $\\{2\\}\\in A$ and $\\{3\\}\\in A$, then $\\{2,3\\}\\subseteq A$."
+    ],
+    "correct_index": 4,
+    "section": "3",
+    "explanation": [
+      "Having two singleton sets as elements does not give membership to the two numbers they contain."
+    ]
+  },
+  {
+    "question_text": "Which formula is equivalent to $(p\\leftrightarrow r)\\to(q\\leftrightarrow r)$?",
+    "options": [
+      "$[(\\neg p\\lor r)\\land(p\\lor\\neg r)]\\lor\\neg[(\\neg q\\lor r)\\land(q\\lor\\neg r)]$",
+      "$\\neg[(\\neg p\\lor r)\\land(p\\lor\\neg r)]\\land[(\\neg q\\lor r)\\land(q\\lor\\neg r)]$",
+      "$[(\\neg p\\lor r)\\land(p\\lor\\neg r)]\\land[(\\neg q\\lor r)\\land(q\\lor\\neg r)]$",
+      "$\\neg[(\\neg p\\lor r)\\land(p\\lor\\neg r)]\\lor[(\\neg q\\lor r)\\land(q\\lor\\neg r)]$",
+      "The correct answer is not listed."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "Expand the biconditionals as pairs of implications. The outer implication negates its antecedent and joins it to its consequent with OR."
+    ]
+  },
+  {
+    "question_text": "Knights always tell the truth and knaves always lie. A says “B and C are knaves.” B says “A or C is a knave.” C says “At least one of us is a knight.” Which assignment is consistent?",
+    "options": [
+      "A is the knight and B and C are knaves.",
+      "B is the knight and A and C are knaves.",
+      "B and C are knights and A is a knave.",
+      "C is the knight and A and B are knaves.",
+      "None of the other choices."
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "If C were a knave, there would be no knight, in which case C’s statement would make sense but A’s claim would be true despite A being a knave. Thus C is a knight, A is a knave, and B tells the truth."
+    ]
+  },
+  {
+    "question_text": "Simplify $\\neg(p\\lor q)\\lor(\\neg p\\land q)$.",
+    "options": [
+      "$p$",
+      "$q$",
+      "$\\neg q$",
+      "$\\neg p$",
+      "$p\\land q$"
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "De Morgan’s law and factoring give $\\neg p\\land(\\neg q\\lor q)=\\neg p$."
+    ]
+  },
+  {
+    "question_text": "Let the domain of $P$ be $\\{-4,-2,1,2,5\\}$. Expand $\\exists x(P(x)\\land\\neg(x^2>4))$.",
+    "options": [
+      "$P(-2)\\land P(1)\\land P(2)$",
+      "$P(-2)\\lor P(1)\\lor P(2)$",
+      "$P(-4)\\lor P(5)$",
+      "$P(-4)\\land P(5)$",
+      "$P(-2)\\lor P(2)$"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "The witnesses with $x^2\\le4$ are −2, 1, and 2. The existential asks for at least one of them."
+    ]
+  },
+  {
+    "question_text": "Let $f(x)=10x+a$ and $g(x)=4x+b$. If $f\\circ g=g\\circ f$, what is $a$?",
+    "options": [
+      "$3b$",
+      "$2b$",
+      "$b$",
+      "$4b$",
+      "$5b$"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "The two compositions have constant terms $10b+a$ and $4a+b$. Equating them yields $a=3b$."
+    ]
+  },
+  {
+    "question_text": "How many free variables occur in $\\forall x[(P(x)\\to\\exists y(Q(x,y)\\land R(x,z)))\\land(z>2)]$?",
+    "options": [
+      "Two",
+      "Three",
+      "None",
+      "None of the other choices.",
+      "One"
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "The quantifiers bind $x$ and $y$. Neither occurrence of $z$ is bound."
+    ]
+  },
+  {
+    "question_text": "Let $p$ mean “I play football,” $q$ mean “I have a quiz,” and $r$ mean “I have an exam.” Translate “I am playing football unless I have a quiz or an exam.”",
+    "options": [
+      "$(\\neg q\\lor\\neg r)\\to p$",
+      "$(\\neg q\\land\\neg r)\\to p$",
+      "$p\\land\\neg q\\land\\neg r$",
+      "$p\\to\\neg(q\\lor r)$",
+      "None of the other choices."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "Express “unless” as an implication with antecedent $\\neg(q\\lor r)$, then apply De Morgan’s law."
+    ]
+  },
+  {
+    "question_text": "Which expression is equivalent to $p\\oplus\\neg q$?",
+    "options": [
+      "$p\\lor\\neg q$",
+      "$\\neg p\\land q$",
+      "$p\\to q$",
+      "None of the other choices.",
+      "$p\\leftrightarrow q$"
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "The exclusive OR is true when $p$ and $\\neg q$ disagree, which is exactly when $p$ and $q$ agree."
+    ]
+  },
+  {
+    "question_text": "Let $A=\\{x,\\{x\\},\\{x,\\{x\\}\\}\\}$. Which statement is true?",
+    "options": [
+      "$\\{x,\\{x\\}\\}$ is both a subset and an element of $A$.",
+      "It is a subset of $A$ only.",
+      "It is an element of $A$ only.",
+      "It is neither a subset nor an element of $A$.",
+      "$\\{\\{x\\}\\}$ is an element of $A$."
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The pair is explicitly listed in $A$, and both members of the pair are also listed separately."
+    ]
+  },
+  {
+    "question_text": "Let $A=\\{1,2,3\\}$ and $B=\\{2,4,6,8\\}$. What is $\\lvert\\mathcal P(A\\times B)\\rvert$?",
+    "options": [
+      "$2^8$",
+      "$2^7$",
+      "$2^6$",
+      "$2^{12}$",
+      "$2^5$"
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "The Cartesian product has $3\\cdot4=12$ elements. Each is either included or excluded in any subset."
+    ]
+  },
+  {
+    "question_text": "Let $U=\\{1,2,\\ldots,10\\}$ in ascending order. Let $A$ be the even numbers in $U$ and $B$ the multiples of 3 in $U$. What bit string represents $\\overline{A\\cap B}$?",
+    "options": [
+      "1000101010",
+      "1111101111",
+      "1010101010",
+      "1010101000",
+      "0000010000"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "Only 6 is in both sets, so the complement has a zero in position 6 and ones everywhere else."
+    ]
+  },
+  {
+    "question_text": "Which function $f:\\mathbb Z\\times\\mathbb Z\\to\\mathbb Z$ is onto?",
+    "options": [
+      "$f(m,n)=m^2+n^2$",
+      "$f(m,n)=2n+1$",
+      "$f(m,n)=2m$",
+      "$f(m,n)=n^3$",
+      "$f(m,n)=m$"
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "Every integer $k$ is the first coordinate of $(k,0)$. The other rules each miss some integers."
+    ]
+  },
+  {
+    "question_text": "Which quantified equivalence holds for predicates $P,Q$ over a nonempty domain?",
+    "options": [
+      "$\\exists x(P(x)\\land Q(x))\\equiv(\\exists x P(x)\\land\\exists x Q(x))$",
+      "$\\forall x(P(x)\\lor Q(x))\\equiv(\\forall x P(x)\\lor\\forall x Q(x))$",
+      "$\\exists x(P(x)\\lor Q(x))\\equiv(\\exists x P(x)\\lor\\exists x Q(x))$",
+      "$\\forall x(P(x)\\to Q(x))\\equiv(\\forall x P(x)\\to\\forall x Q(x))$",
+      "None of the other choices."
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "A witness to the inner disjunction satisfies at least one predicate. Conversely, a witness to either predicate satisfies the disjunction."
+    ]
+  },
+  {
+    "question_text": "Sara is a software engineer and can code in Java. Therefore, some software engineers can code in Java. Which rules derive the conclusion?",
+    "options": [
+      "Existential generalization and modus ponens",
+      "Existential generalization and conjunction",
+      "Existential instantiation and modus ponens",
+      "Existential instantiation and addition",
+      "Existential generalization and modus tollens"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "Join the two facts about Sara by conjunction, then use Sara as a witness for existential generalization."
+    ]
+  },
+  {
+    "question_text": "Which statement about logic is false?",
+    "options": [
+      "Rules of logic help distinguish valid from invalid arguments.",
+      "Propositions are basic building blocks of logic.",
+      "No compound proposition is always false.",
+      "A bit string is a sequence of zero or more bits, with length equal to the number of bits.",
+      "Logic can be used to analyze puzzles."
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "A contradiction, for example $p\\land\\neg p$, is a compound proposition that is always false."
+    ]
+  },
+  {
+    "question_text": "Which function $f:\\mathbb Z\\to\\mathbb Z$ is one-to-one?",
+    "options": [
+      "$f(n)=n^2-2$",
+      "$f(n)=\\lfloor n/2\\rfloor$",
+      "$f(n)=n^3+7$",
+      "$f(n)=\\lceil n/2\\rceil$",
+      "$f(n)=n-\\lfloor n\\rfloor$"
+    ],
+    "correct_index": 2,
+    "section": "4",
+    "explanation": [
+      "The cube function strictly increases. Adding a constant preserves that property."
+    ]
+  },
+  {
+    "question_text": "Simplify $[\\neg(\\neg p\\land q)\\land\\neg(\\neg p\\land\\neg q)]\\lor(p\\land r)$.",
+    "options": [
+      "$p\\land r$",
+      "$p\\lor q$",
+      "$r$",
+      "$p$",
+      "The correct answer is not listed."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "De Morgan’s laws reduce the bracket to $(p\\lor\\neg q)\\land(p\\lor q)=p$. Absorption gives the final result."
+    ]
+  },
+  {
+    "question_text": "“If I have a car, I will go to the mall. I don’t have a car. Therefore I won’t go to the mall.” Which rule or fallacy is this?",
+    "options": [
+      "Modus ponens",
+      "Modus tollens",
+      "Affirming the conclusion",
+      "Denying the hypothesis",
+      "None of the other choices."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "A false hypothesis can coexist with a true conclusion. Thus $p\\to q$ and $\\neg p$ do not imply $\\neg q$."
+    ]
+  },
+  {
+    "question_text": "Find the truth set of $\\lfloor(x+2)/3\\rfloor=6$ over the real numbers.",
+    "options": [
+      "$[17,19)$",
+      "$[16,19)$",
+      "$[16,18)$",
+      "$[17,18)$",
+      "None of the other choices."
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "Solve $6\\le(x+2)/3<7$ to obtain $16\\le x<19$."
+    ]
+  },
+  {
+    "question_text": "Let $A=\\{a,b,\\{c,d\\}\\}$. What is $\\lvert A\\times A\\rvert$?",
+    "options": [
+      "9",
+      "3",
+      "4",
+      "8",
+      "16"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The set has three elements. Each ordered pair has three choices for each coordinate."
+    ]
+  },
+  {
+    "question_text": "Simplify $(A-B)\\cap(B-C)\\cap(C-A)$.",
+    "options": [
+      "$A\\cap B\\cap C$",
+      "$\\varnothing$",
+      "$\\overline A\\cap\\overline B\\cap\\overline C$",
+      "$\\overline A\\cup\\overline B\\cup\\overline C$",
+      "$(A\\cup B\\cup C)-(A\\cap B\\cap C)$"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "An element cannot be both in $B-C$ and in $A-B$, since those require opposite membership in B."
+    ]
+  },
+  {
+    "question_text": "What is the symmetric difference $\\mathbb Z\\oplus\\mathbb R$?",
+    "options": [
+      "$\\mathbb R-\\mathbb Z$",
+      "$\\mathbb Z$",
+      "$\\mathbb R$",
+      "$\\mathbb Q$",
+      "$\\varnothing$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The integers are a subset of the reals, so the symmetric difference removes precisely the integers."
+    ]
+  },
+  {
+    "question_text": "Let $S=\\{-1,0,2,4,7\\}$ and $f(x)=\\lfloor(1+x^2)/3\\rfloor$. What is the sum of the distinct elements of $f(S)$?",
+    "options": [
+      "20",
+      "24",
+      "18",
+      "16",
+      "22"
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "The image is $\\{0,1,5,16\\}$. The repeated value 0 belongs to the image set just once."
+    ]
+  },
+  {
+    "question_text": "Let $A_i=\\{i,i+2,i+4,\\ldots,i+10\\}$ for each positive integer $i$. Find $\\bigcap_{i=1}^{\\infty}A_i$.",
+    "options": [
+      "$\\varnothing$",
+      "$\\mathbb Z^+$",
+      "$\\mathbb R^+$",
+      "$\\{1,3,5,\\ldots\\}$",
+      "$\\{2,4,6,\\ldots\\}$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "$A_1$ contains only odds and $A_2$ only evens, so already $A_1\\cap A_2=\\varnothing$."
+    ]
+  },
+  {
+    "question_text": "Which statement is the contrapositive of “If $n$ is divisible by 30, then $n$ is divisible by 2, 3, and 5”?",
+    "options": [
+      "If $n$ is not divisible by 30, then it is divisible by 2, 3, or 5.",
+      "If $n$ is not divisible by at least one of 2, 3, or 5, then it is not divisible by 30.",
+      "If $n$ is not divisible by 30, it fails divisibility by 2, 3, or 5.",
+      "If $n$ is divisible by 2, 3, and 5, then it is divisible by 30.",
+      "The correct answer is not listed."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "Negate and reverse the conditional. The negation of “divisible by all three” is “fails divisibility by at least one.”"
+    ]
+  }
+]

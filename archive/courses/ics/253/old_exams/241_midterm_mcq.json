@@ -1,0 +1,332 @@
+[
+  {
+    "question_text": "For positive real numbers $x$ and $y$, either $\\sqrt{xy}\\ge x$ or $\\sqrt{xy}\\ge y$. What assumption starts a proof by contradiction?",
+    "options": [
+      "There exist positive $x,y$ such that $\\sqrt{xy}\\ge x$ or $\\sqrt{xy}\\ge y$.",
+      "There exist positive $x,y$ such that $\\sqrt{xy}\\ge x$ and $\\sqrt{xy}\\ge y$.",
+      "There exist positive $x,y$ such that $\\sqrt{xy}<x$ or $\\sqrt{xy}<y$.",
+      "None of the other choices.",
+      "There exist positive $x,y$ such that $\\sqrt{xy}<x$ and $\\sqrt{xy}<y$."
+    ],
+    "correct_index": 4,
+    "section": "2",
+    "explanation": [
+      "Negate the universal statement. De Morgan’s law changes the disjunction to a conjunction of strict inequalities."
+    ]
+  },
+  {
+    "question_text": "Let $p$ mean Alice plays volleyball, $w$ mean she works out, and $r$ mean it is raining. Translate “Alice plays volleyball or works out unless it is raining.”",
+    "options": [
+      "$(p\\lor w)\\to\\neg r$",
+      "$(p\\lor w)\\leftrightarrow\\neg r$",
+      "$r\\leftrightarrow(\\neg p\\land\\neg w)$",
+      "$\\neg r\\to(p\\lor w)$",
+      "None of the other choices."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "If it is not raining, the statement asserts that Alice plays volleyball or works out."
+    ]
+  },
+  {
+    "question_text": "Khalid is in our class and likes sport. Therefore, somebody in our class likes sport. Which rule of inference is used when the domain is the students in our class?",
+    "options": [
+      "Modus ponens",
+      "None of the other choices.",
+      "Existential instantiation",
+      "Modus tollens",
+      "Existential generalization"
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "Khalid is a specific witness for the existential conclusion."
+    ]
+  },
+  {
+    "question_text": "Knights always tell the truth and knaves always lie. A says “If B is a knight, then I am a knave.” B says nothing. What are A and B?",
+    "options": [
+      "A is a knave and B is a knight.",
+      "Both A and B are knaves.",
+      "Both A and B are knights.",
+      "There is insufficient information.",
+      "A is a knight and B is a knave."
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "If A were a knave, the implication would be true because its conclusion would be true. Thus A is a knight. The conclusion is then false, so B must be a knave for the implication to be true."
+    ]
+  },
+  {
+    "question_text": "Which expression is equivalent to $\\neg\\exists x\\bigl(Q(x)\\land\\neg(P(x)\\lor S(x))\\bigr)$?",
+    "options": [
+      "$\\forall x\\bigl(Q(x)\\lor P(x)\\lor S(x)\\bigr)$",
+      "$\\forall x\\bigl(\\neg Q(x)\\lor(P(x)\\lor S(x))\\bigr)$",
+      "$\\exists x\\bigl(\\neg Q(x)\\lor(P(x)\\lor S(x))\\bigr)$",
+      "$\\forall x\\bigl(\\neg Q(x)\\lor(P(x)\\land S(x))\\bigr)$",
+      "None of the other choices."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "Negating the existential gives a universal quantifier. Apply De Morgan’s law inside it and cancel the double negation."
+    ]
+  },
+  {
+    "question_text": "Which expression gives the shaded region? Here $\\oplus$ means symmetric difference.\n\n![Venn diagram with the parts of A overlapping exactly one of B and C shaded](assets/241_midterm/venn.png)",
+    "options": [
+      "$(B\\cup C)\\cap A$",
+      "$(B\\oplus C)\\cap A$",
+      "$A-(B\\cup C)$",
+      "$A-(B\\oplus C)$",
+      "None of the other choices."
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "The shaded points are inside A and in exactly one of B and C."
+    ]
+  },
+  {
+    "question_text": "Let $A=\\{a,b,c\\}$ and $B=\\{a,b\\}$. What is $|\\mathcal P(A)\\times B|$?",
+    "options": [
+      "16",
+      "6",
+      "8",
+      "18",
+      "None of the other choices."
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The power set of A has $2^3=8$ elements, and the Cartesian product pairs each one with two elements of B."
+    ]
+  },
+  {
+    "question_text": "Let $A=\\{x\\in\\mathbb Z:x\\text{ is even and }-4<x<17\\}$. Which statement is false?",
+    "options": [
+      "$|A|=10$",
+      "None of the other choices.",
+      "$0\\in A$",
+      "$A\\subseteq\\mathbb Z^+$",
+      "$A\\subseteq\\mathbb Z$"
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "A contains the ten integers from −2 to 16 in steps of 2. In particular, −2 is not positive."
+    ]
+  },
+  {
+    "question_text": "Let $C(x)$ mean “$x$ is from our class” and $L(x,y)$ mean “$x$ likes $y$.” The domain is all KFUPM students. Translate “Everybody likes somebody from our class.”",
+    "options": [
+      "$\\forall x\\exists y(C(y)\\land L(x,y))$",
+      "None of the other choices.",
+      "$\\exists y\\forall x(C(y)\\land L(x,y))$",
+      "$\\exists y\\forall x(C(y)\\to L(x,y))$",
+      "$\\forall x\\exists y(C(y)\\to L(x,y))$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Each student must have a witness who both belongs to the class and is liked by that student."
+    ]
+  },
+  {
+    "question_text": "Let $p$ be false, and $q$ and $r$ be true. Which expression evaluates to true?",
+    "options": [
+      "$(\\neg p\\land r)\\to q$",
+      "$q\\leftrightarrow(p\\land r)$",
+      "$\\neg(q\\lor p)\\leftrightarrow r$",
+      "None of the other choices.",
+      "$(q\\lor\\neg r)\\to p$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The first implication has both a true premise and a true conclusion. The other expressions evaluate to false."
+    ]
+  },
+  {
+    "question_text": "Let $A$ be the set of odd integers, $B=\\{1,2,3,4\\}$, and $C=\\{4,5,6,7\\}$. With all integers as the universe, find $\\overline{A\\oplus B}\\cap C$.",
+    "options": [
+      "$\\{2,4,6\\}$",
+      "None of the other choices.",
+      "$\\{4,6\\}$",
+      "$\\{6\\}$",
+      "$\\varnothing$"
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "In C, the numbers 4, 5 and 7 each belong to exactly one of A and B. The number 6 belongs to neither and survives the complement."
+    ]
+  },
+  {
+    "question_text": "Which of the following is true over the real numbers?",
+    "options": [
+      "$\\forall x((x\\ge1)\\to(x^2\\le1))$",
+      "$\\exists x((x>1)\\to(x^2<1))$",
+      "$\\exists x\\forall y((y\\ne0)\\to(xy=1))$",
+      "$\\forall x\\exists y(xy=1)$",
+      "None of the other choices."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "Take $x=0$ in the existential implication. The antecedent is false, so the implication is true."
+    ]
+  },
+  {
+    "question_text": "Which expression is equivalent to “Among any two consecutive positive integers, at least one is not prime”?",
+    "options": [
+      "If $x$ is a positive integer, then $x$ is not prime or $x+1$ is not prime.",
+      "If $x,y$ are positive integers, then neither is prime.",
+      "If $x$ is a positive integer, then neither $x$ nor $x+1$ is prime.",
+      "None of the other choices.",
+      "If $x,y$ are positive integers, then $x$ is not prime or $y$ is not prime."
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Represent consecutive integers as $x$ and $x+1$, and use a disjunction for “at least one.” The question asks for a translation, regardless of whether the translated claim is true."
+    ]
+  },
+  {
+    "question_text": "In a direct proof of “If $x$ and $y$ are both rational, then $x+y$ is rational,” what is assumed and what is proved?",
+    "options": [
+      "Assume $x+y$ is rational. Prove both $x$ and $y$ are irrational.",
+      "Assume $x+y$ is rational. Prove $x$ or $y$ is rational.",
+      "Assume $x$ or $y$ is rational. Prove $x+y$ is rational.",
+      "Assume both $x$ and $y$ are rational. Prove $x+y$ is rational.",
+      "None of the other choices."
+    ],
+    "correct_index": 3,
+    "section": "2",
+    "explanation": [
+      "A direct proof assumes the entire hypothesis and establishes the conclusion."
+    ]
+  },
+  {
+    "question_text": "Which equivalence holds over a nonempty domain?",
+    "options": [
+      "$\\forall x(P(x)\\to Q(x))\\equiv(\\forall x P(x)\\to\\forall x Q(x))$",
+      "$\\exists x(P(x)\\land Q(x))\\equiv(\\exists x P(x)\\land\\exists x Q(x))$",
+      "$\\forall x(P(x)\\lor Q(x))\\equiv(\\forall x P(x)\\lor\\forall x Q(x))$",
+      "None of the other choices.",
+      "$\\exists x(P(x)\\lor Q(x))\\equiv(\\exists x P(x)\\lor\\exists x Q(x))$"
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "A witness to the disjunction satisfies at least one predicate. A witness to either predicate satisfies the disjunction."
+    ]
+  },
+  {
+    "question_text": "Which of the following is not the power set of any set?",
+    "options": [
+      "None of the other choices.",
+      "$\\{\\varnothing,\\{\\varnothing\\}\\}$",
+      "$\\{\\varnothing\\}$",
+      "$\\{\\varnothing,\\{1\\},\\{2\\},\\{1,2\\}\\}$",
+      "$\\{\\varnothing,\\{2\\}\\}$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The four displayed sets are power sets of $\\{\\varnothing\\}$, $\\varnothing$, $\\{1,2\\}$ and $\\{2\\}$, respectively."
+    ]
+  },
+  {
+    "question_text": "Let $A=\\{\\{1,2\\},3,\\{4,5,6,7\\}\\}$. Select the true statement.",
+    "options": [
+      "$\\{3\\}\\subset\\mathcal P(A)$",
+      "$\\{1,2\\}\\in A$",
+      "$\\{3\\}\\in A$",
+      "None of the other choices.",
+      "$\\{1,2\\}\\in\\mathcal P(A)$"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "The set $\\{1,2\\}$ is itself an element of A. Its individual elements 1 and 2 are not elements of A, so it is not a subset of A."
+    ]
+  },
+  {
+    "question_text": "Over the positive real numbers, which option gives a counterexample to $\\forall x(x^2\\ge x)$?",
+    "options": [
+      "$x=\\tfrac12$ makes $x^2\\ge x$ false.",
+      "$x=1$ makes $x^2\\ge x$ true.",
+      "None of the other choices.",
+      "$x=-\\tfrac12$ makes $x^2\\ge x$ true.",
+      "$x=-1$ makes $x^2\\ge x$ false."
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "The positive value $x=\\tfrac12$ has square $\\tfrac14$, which is less than $\\tfrac12$."
+    ]
+  },
+  {
+    "question_text": "For job applicants, let $R(x)$ mean $x$ brought a résumé, $N(x)$ mean $x$ arrived on time, and $J(x)$ mean $x$ got the job. Translate “Every applicant who did not come on time or did not bring a résumé did not get the job.”",
+    "options": [
+      "$\\forall x((\\neg N(x)\\lor\\neg R(x))\\land\\neg J(x))$",
+      "$\\forall x((\\neg N(x)\\lor\\neg R(x))\\to\\neg J(x))$",
+      "None of the other choices.",
+      "$\\forall x((\\neg N(x)\\land\\neg R(x))\\to\\neg J(x))$",
+      "$\\forall x(\\neg N(x)\\to(\\neg R(x)\\land\\neg J(x)))$"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "For every applicant, the disjunction of the two failures implies that the applicant did not get the job."
+    ]
+  },
+  {
+    "question_text": "What is $p\\oplus\\neg q$ equivalent to?",
+    "options": [
+      "$\\neg p\\land q$",
+      "$p\\to q$",
+      "$p\\lor\\neg q$",
+      "$p\\leftrightarrow q$",
+      "None of the other choices."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "Exactly one of $p$ and $\\neg q$ is true precisely when $p$ and $q$ have the same truth value."
+    ]
+  },
+  {
+    "question_text": "If $x\\in(A\\cup B\\cup C)-(B\\cap C\\cap D)$, which one of the following sets must contain $x$?",
+    "options": [
+      "None of the other choices.",
+      "$D$",
+      "$B$",
+      "$A$",
+      "$C$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "It is enough that $x$ belongs to one of A, B and C and is outside the removed intersection. No individual listed set is forced."
+    ]
+  },
+  {
+    "question_text": "Which proposition is a contradiction?",
+    "options": [
+      "$\\neg(p\\lor q)\\land p$",
+      "$(\\neg p\\land\\neg q)\\to p$",
+      "$(p\\lor q)\\land p$",
+      "$(\\neg p\\land q)\\leftrightarrow p$",
+      "None of the other choices."
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The first expression requires both $p$ and $\\neg p$ to hold."
+    ]
+  }
+]

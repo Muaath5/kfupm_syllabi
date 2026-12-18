@@ -1,0 +1,392 @@
+[
+  {
+    "question_text": "Let $q$ mean humidity is above 70% and $r$ mean it rains. Translate “It does not rain unless humidity is above 70%.”",
+    "options": [
+      "$\\neg r\\to q$",
+      "$q\\to\\neg r$",
+      "$q\\to r$",
+      "$\\neg q\\to\\neg r$",
+      "$\\neg q\\to r$"
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "If the humidity is not above 70%, the statement says that it does not rain."
+    ]
+  },
+  {
+    "question_text": "Evaluate the bitwise expression $(0101\\oplus1101)\\oplus1010$.",
+    "options": [
+      "1111",
+      "0111",
+      "0010",
+      "0000",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "The first XOR gives 1000. XOR with 1010 gives 0010."
+    ]
+  },
+  {
+    "question_text": "A and B are each either a knight (truthful) or a knave (lying). A says “B is a knave,” and B says “At least one of us is a knight.” What are they?",
+    "options": [
+      "A is a knave and B is a knight.",
+      "Both are knaves.",
+      "Both are knights.",
+      "A is a knight and B is a knave.",
+      "B is a knight and A cannot be determined."
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "If B were a knave, B’s claim would be false, making both knaves. Then A’s claim would be true, a contradiction. So B is a knight and A’s claim is false."
+    ]
+  },
+  {
+    "question_text": "Which sum gives the first 40 terms of $58+64+70+\\cdots$?",
+    "options": [
+      "$\\sum_{i=0}^{40}(6i+58)$",
+      "$\\sum_{i=1}^{40}(6i+52)$",
+      "$\\sum_{i=0}^{39}(4i+58)$",
+      "$\\sum_{i=2}^{41}(3i+58)$",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "The first term is $6(1)+52=58$, the increment is 6, and the index range contains 40 integers."
+    ]
+  },
+  {
+    "question_text": "Which set does the hatching in the Venn diagram represent?\n\n![Venn diagram with C and the overlap of A and B hatched](assets/231_midterm/venn.png)",
+    "options": [
+      "$C\\cap(A-B)$",
+      "$C\\cup(A-B)$",
+      "$C\\cap\\overline{A\\cap B}$",
+      "More than one given answer is correct.",
+      "$C\\cup(A\\cap(B-C))$"
+    ],
+    "correct_index": 4,
+    "section": "3",
+    "explanation": [
+      "Everything in C is shaded. Outside C, only the overlap of A and B is shaded."
+    ]
+  },
+  {
+    "question_text": "Suppose $y$ ranges over $0,1,2$ in the predicate $Q(x,y,z)$. Expand $\\forall y\\,Q(0,y,0)$.",
+    "options": [
+      "$Q(0,0,0)$",
+      "$Q(0,1,0)\\land Q(0,2,0)$",
+      "$Q(0,1,0)\\lor Q(0,2,0)$",
+      "$Q(0,0,0)\\lor Q(0,1,0)\\lor Q(0,2,0)$",
+      "$Q(0,0,0)\\land Q(0,1,0)\\land Q(0,2,0)$"
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "A universal quantifier over three possible inputs requires the conjunction of all three instances."
+    ]
+  },
+  {
+    "question_text": "Sami earned SR 100,000 in year one and received a 10% raise each year thereafter. Which expression equals his total earnings over ten years?",
+    "options": [
+      "$\\sum_{i=0}^{9}100000(1.1)^i$",
+      "$100000(1.1)^9$",
+      "$100000(1.1)^{10}$",
+      "$\\sum_{i=0}^{10}100000(1.1)^i$",
+      "$\\sum_{i=0}^{9}(0.1\\cdot100000)^i$"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "The first earning is term 0 and the tenth is term 9. Each is 1.1 times the preceding earning."
+    ]
+  },
+  {
+    "question_text": "Evaluate the double sum.\n\n$$\\sum_{i=0}^{10}\\sum_{j=1}^{8}(2^j-j3^i)$$",
+    "options": [
+      "$10(2^9-2)-36(3^{10}-1)/2$",
+      "$11(2^9)-36(3^{11}-1)/2$",
+      "$11(2^9-2)-36(3^{11}-1)/2$",
+      "$10(2^9-1)-36(3^{10}-1)/2$",
+      "$11(2^9-1)-36(3^{11}-1)/2$"
+    ],
+    "correct_index": 2,
+    "section": "8",
+    "explanation": [
+      "The first inner sum is $2^9-2$ for each of 11 values of $i$. The other inner sum is $36\\cdot3^i$, whose outer sum is geometric."
+    ]
+  },
+  {
+    "question_text": "How many rows are in the truth table for $(p\\to r)\\lor(\\neg s\\land t)\\lor(v\\to s)$?",
+    "options": [
+      "10",
+      "20",
+      "32",
+      "64",
+      "120"
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "There are five distinct variables, hence $2^5$ assignments."
+    ]
+  },
+  {
+    "question_text": "Which sequences satisfy $a_n=a_{n-1}+2a_{n-2}+2n-9$ for $n\\ge2$?\n\n1. $a_n=n-2$\n2. $a_n=2-n$\n3. $a_n=7\\cdot2^n-n+2$",
+    "options": [
+      "Only 1",
+      "Only 2 and 3",
+      "Only 2",
+      "Only 1 and 2",
+      "All three"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "Substitution verifies $2-n$. The term $7\\cdot2^n$ solves the homogeneous recurrence and can be added. The first fails already at $n=2$."
+    ]
+  },
+  {
+    "question_text": "Let $p$ mean it is very hot, $q$ mean humidity is above 70%, and $r$ mean it rains. Translate “It is very hot, it rains, but humidity is not above 70%.”",
+    "options": [
+      "$p\\land(r\\to\\neg q)$",
+      "$(p\\land r)\\to\\neg q$",
+      "$p\\lor(r\\to\\neg q)$",
+      "$p\\land r\\land\\neg q$",
+      "$(p\\lor r)\\to\\neg q$"
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "The statement asserts all three respective conditions. Here “but” acts as conjunction."
+    ]
+  },
+  {
+    "question_text": "Let $B(p)$ mean printer $p$ is busy, $Q(j)$ mean job $j$ is queued, and $L(j)$ mean job $j$ is lost. Translate $(\\forall p\\,B(p)\\land\\forall j\\,Q(j))\\to\\exists j\\,L(j)$.",
+    "options": [
+      "If every printer is busy and every job is queued, then all jobs are lost.",
+      "If every printer is busy and every job is queued, then no job is lost.",
+      "If every printer is busy and every job is queued, then some job is lost.",
+      "If some printer is busy and some job is queued, then some job is lost.",
+      "If some printer is busy and some job is queued, then all jobs are lost."
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "The antecedent has two universal quantifiers. The conclusion asserts the existence of at least one lost job."
+    ]
+  },
+  {
+    "question_text": "If I work all night, I can answer all exercises. If I answer all exercises, I understand the material. Therefore, if I work all night, I understand the material. Which analysis is correct?",
+    "options": [
+      "The argument is invalid.",
+      "The argument follows directly by hypothetical syllogism.",
+      "The argument follows directly by modus ponens.",
+      "The argument follows directly by disjunctive syllogism.",
+      "All other statements are incorrect."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "Hypothetical syllogism chains two implications when the first conclusion is the second antecedent."
+    ]
+  },
+  {
+    "question_text": "Which of these facts about singletons are true?\n\n1. $\\varnothing$ is a proper subset of $\\{0\\}$.\n2. $x\\in\\{x\\}$.\n3. $\\{x\\}\\subseteq\\{x\\}$.\n4. $\\{x\\}\\in\\{\\{x\\}\\}$.\n5. $\\varnothing\\subseteq\\{x\\}$.",
+    "options": [
+      "All statements are true.",
+      "All except 2 and 3.",
+      "All except 4 and 5.",
+      "All except 1.",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "A set is a subset of itself, the empty set is a subset of every set, and the only element of a singleton is the object inside its outer braces."
+    ]
+  },
+  {
+    "question_text": "Which sets have cardinality at most one?\n\n1. $\\{a\\}$\n2. $\\varnothing$\n3. $\\{\\{a,b\\}\\}$",
+    "options": [
+      "Only 1 and 2",
+      "Only 1 and 3",
+      "Only 1",
+      "None of the other answers is correct.",
+      "All three"
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "The cardinalities are 1, 0, and 1, respectively. In the third set, the inner set counts as one element."
+    ]
+  },
+  {
+    "question_text": "Let $A=\\{a,b,c\\}$, $B=\\{x,y\\}$, and $C=\\{0,1\\}$. Which statements are true?\n\n1. $(b,y,0)\\in A\\times B\\times C$.\n2. $(0,y,c)$ and $(1,x,a)$ belong to $C\\times B\\times A$.\n3. $(y,y,y)$ and $(x,x,x)$ belong to $B^3$.",
+    "options": [
+      "Only 2 and 3",
+      "Only 1 and 3",
+      "Only 1",
+      "All three",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "In each case, every coordinate belongs to its corresponding factor of the product."
+    ]
+  },
+  {
+    "question_text": "Which set statement is false?",
+    "options": [
+      "If $2\\in A\\cup B$ and $2\\notin A$, then $2\\in B$.",
+      "If $\\{2,3\\}\\subseteq A$, then $2\\in A$ and $3\\in A$.",
+      "If $\\{2\\}\\subseteq A-B$ and $\\{3\\}\\subseteq B$, then $\\{2,3\\}\\subseteq A\\cup B$.",
+      "$A\\cap B\\subseteq A$.",
+      "If $\\{2\\}\\in A$ and $\\{3\\}\\in A$, then $\\{2,3\\}\\subseteq A$."
+    ],
+    "correct_index": 4,
+    "section": "3",
+    "explanation": [
+      "The last option confuses elements with their singleton sets."
+    ]
+  },
+  {
+    "question_text": "Let $P(x,y)$ mean student $x$ has taken math course $y$ and $Q(x)$ mean $x$ knows Java. Translate “No student has taken any math course or knows Java.”",
+    "options": [
+      "$\\forall x\\forall y(\\neg P(x,y)\\land\\neg Q(x))$",
+      "$\\exists x\\exists y(\\neg P(x,y)\\lor\\neg Q(x))$",
+      "$\\exists x\\exists y(\\neg P(x,y)\\land\\neg Q(x))$",
+      "$\\exists x\\forall y(\\neg P(x,y)\\lor\\neg Q(x))$",
+      "$\\forall x\\forall y(\\neg P(x,y)\\lor\\neg Q(x))$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "For each student both conditions fail: the student has taken no math course and does not know Java."
+    ]
+  },
+  {
+    "question_text": "Find the symmetric difference of $A=\\{1,2,3,4,5\\}$ and $B=\\{4,5,6,7,8\\}$.",
+    "options": [
+      "$\\{1,2,3,4,5,6,7,8\\}$",
+      "$\\{0,6,7,8,9,10\\}$",
+      "$\\{0,1,2,3,9,10\\}$",
+      "$\\{1,2,3,6,7,8\\}$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "Keep the elements from the union except the shared elements 4 and 5."
+    ]
+  },
+  {
+    "question_text": "Let $f(a)=2,f(b)=3,f(c)=3,f(d)=1,f(e)=2$. What is the image of $\\{a,b,c\\}$?",
+    "options": [
+      "$\\{1,2,3,4\\}$",
+      "$\\{1,2,3\\}$",
+      "$\\{2,3\\}$",
+      "$\\{1,4\\}$",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 2,
+    "section": "4",
+    "explanation": [
+      "The outputs are 2, 3, and 3. A set lists distinct values only."
+    ]
+  },
+  {
+    "question_text": "Over the positive rationals, determine the truth values in order.\n\n1. $\\neg\\forall x\\exists y(x=1/y)$.\n2. $\\forall x\\exists y(y^2-x<100)$.\n3. $\\forall x\\forall y(x^2\\ne y^3)$.",
+    "options": [
+      "True, false, true",
+      "False, true, false",
+      "True, false, false",
+      "True, true, true",
+      "True, true, false"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "For the first claim, $y=1/x$ always exists. For the second, $y=1$ works for each positive $x$. The third fails at $x=y=1$."
+    ]
+  },
+  {
+    "question_text": "In the ordered universe $(10,20,\\ldots,100)$, let $A=\\{30,40,50\\}$ and $B=\\{10,30,60,100\\}$. Which bit strings represent $A\\cup B$ and $A\\cap B$, respectively?",
+    "options": [
+      "1011110001 and 0010000000",
+      "0011100000 and 1010010001",
+      "They cannot be represented because A and B have different cardinalities.",
+      "They cannot be represented because the union and intersection have different cardinalities.",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The union sets positions 1, 3, 4, 5, 6, and 10. The intersection sets position 3 only."
+    ]
+  },
+  {
+    "question_text": "Which statement about floor and ceiling is false?",
+    "options": [
+      "For noninteger $x$, $\\lfloor-x\\rfloor\\ne-\\lfloor x\\rfloor$ and $\\lceil-x\\rceil\\ne-\\lceil x\\rceil$.",
+      "For integer $n$, $\\lfloor n\\rfloor=\\lceil n\\rceil=n$.",
+      "For real $x$ and integer $n$, $\\lfloor x+n\\rfloor=\\lfloor x\\rfloor+n$.",
+      "For real $x$ and integer $n$, $\\lceil x+n\\rceil=\\lceil x\\rceil+n$.",
+      "For real $x$ and integer $n$, $\\lfloor x+n\\rfloor=\\lceil x+n\\rceil$."
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "Floor equals ceiling only on integers. A counterexample to the last statement is $x=1/2,n=0$."
+    ]
+  },
+  {
+    "question_text": "Which argument forms are fallacies?\n\n1. $((r\\to s)\\land s)\\to r$\n2. $((r\\to s)\\land\\neg r)\\to\\neg s$\n3. $((r\\to s)\\land\\neg s)\\to\\neg r$",
+    "options": [
+      "Only 1",
+      "Only 1 and 2",
+      "Only 2",
+      "Only 2 and 3",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "The first affirms the consequent, the second denies the antecedent, and the third is valid modus tollens."
+    ]
+  },
+  {
+    "question_text": "Let $h=g\\circ f$ for $f:X\\to Y$ and a bijection $g:Y\\to Z$. Which statement is false?",
+    "options": [
+      "If $f$ is not onto, $h$ is not onto.",
+      "If $f$ is not one-to-one, $h$ is not one-to-one.",
+      "If $f$ is one-to-one, $h$ is one-to-one.",
+      "If $f$ is one-to-one, $h$ is one-to-one and onto.",
+      "If $f$ is onto, $h$ is onto."
+    ],
+    "correct_index": 3,
+    "section": "4",
+    "explanation": [
+      "Injectivity of $f$ gives injectivity of $h$, but missing values in the image of $f$ still produce missing values after the bijection $g$."
+    ]
+  },
+  {
+    "question_text": "Which functions from $\\mathbb R$ to $\\mathbb R$ are bijections?\n\n1. $f(x)=2x+1$\n2. $f(x)=x^3$\n3. $f(x)=(x^2+1)/(x^2+2)$",
+    "options": [
+      "All three",
+      "Only 1",
+      "Only 1 and 3",
+      "Only 1 and 2",
+      "None of the other answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "4",
+    "explanation": [
+      "The first two have real inverses on all reals. The last is even and bounded, so it is neither injective nor onto."
+    ]
+  }
+]

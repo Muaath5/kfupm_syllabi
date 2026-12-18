@@ -1041,7 +1041,74 @@
         ],
         "source_file": "syllabi/261.pdf"
       }
-    ]
+    ],
+    "exams": [
+      {
+        "term": 242,
+        "assessment": "midterm",
+        "chapter_set": "ics253-261"
+      },
+      {
+        "term": 241,
+        "assessment": "midterm",
+        "chapter_set": "ics253-261"
+      },
+      {
+        "term": 232,
+        "assessment": "midterm",
+        "chapter_set": "ics253-261"
+      },
+      {
+        "term": 231,
+        "assessment": "midterm",
+        "chapter_set": "ics253-261"
+      },
+      {
+        "term": 231,
+        "assessment": "final",
+        "chapter_set": "ics253-261"
+      },
+      {
+        "term": 211,
+        "assessment": "final",
+        "chapter_set": "ics253-261"
+      },
+      {
+        "term": 173,
+        "assessment": "final",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/173_final_source.pdf",
+          "page": 1
+        },
+        "chapter_set": "ics253-261"
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "ics253-exam-review",
+        "title": "ICS253 exam sources and answer review",
+        "file": "archive_notes/exam-review.md"
+      }
+    ],
+    "chapter_sets": {
+      "ics253-261": {
+        "title": "ICS253",
+        "chapters": {
+          "1": "Chapter 1 · Logic",
+          "2": "Chapter 2 · Proofs",
+          "3": "Chapter 3 · Sets",
+          "4": "Chapter 4 · Functions",
+          "5": "Chapter 5 · Number Theory",
+          "6": "Chapter 6 · Induction and Recursion",
+          "7": "Chapter 7 · Counting",
+          "8": "Chapter 8 · Relations",
+          "9": "Discrete Probability (older exams)"
+        },
+        "source_file": "syllabi/261.pdf",
+        "source_page": 2
+      }
+    }
   },
   {
     "credits": 3,

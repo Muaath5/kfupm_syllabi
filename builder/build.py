@@ -687,13 +687,16 @@ def course_page(course, courses):
             parts.append(f'<label class="assessment-filter" hidden><span>Exam type</span><select aria-label="Exam type"><option value="all">All exam types</option>{options}</select></label>')
         parts.append('</div></div>')
         if key=='exams' and course['exams']:
-            mcq = [exam['files']['mcq'] for exam in course['exams'] if 'mcq' in exam['files']]
-            if mcq:
-                chapter = action('exam/?mode=chapter','Exam by Chapter',primary=True) if any(f['chapters'] for f in mcq) else '<button class="button quiet" disabled title="No verified chapter tags yet">Exam by Chapter</button>'
-                custom = action('exam/?mode=custom', 'Custom Exam')
-                infinite = action('exam/?mode=infinite', 'Infinite Questions')
-                parts.append(f'<div class="card-actions exam-entry">{chapter}{custom}{infinite}</div>')
-                if not any(f['chapters'] for f in mcq):
+            exam_files = [exam['files'] for exam in course['exams']]
+            has_mcq = any('mcq' in files for files in exam_files)
+            has_chapters = any(files.get(fmt, {}).get('chapters') for files in exam_files for fmt in ('mcq', 'written'))
+            if has_mcq or has_chapters:
+                actions = [action('exam/?mode=chapter', 'Exam by Chapter', primary=True) if has_chapters else
+                           '<button class="button quiet" disabled title="No verified chapter tags yet">Exam by Chapter</button>']
+                if has_mcq:
+                    actions.extend([action('exam/?mode=custom', 'Custom Exam'), action('exam/?mode=infinite', 'Infinite Questions')])
+                parts.append(f'<div class="card-actions exam-entry">{"".join(actions)}</div>')
+                if not has_chapters:
                     parts.append('<p class="meta chapter-note">Chapter practice becomes available when archived questions are tagged.</p>')
             parts.append(''.join(exam_row(course,base,exam) for exam in course['exams']))
         for field in fields:

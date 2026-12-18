@@ -1,0 +1,17 @@
+[
+  {
+    "question_text": "Let $n$ be an integer. Prove that if $7n-6$ is odd then $n$ is odd.",
+    "section": "2",
+    "solution": "For the contrapositive assume $n=2k$ for an integer $k$. Then $7n-6=2(7k-3)$ is even. This proves the original implication."
+  },
+  {
+    "question_text": "Arrange the supplied equivalence steps to prove that $(p\\land q)\\to(p\\to q)$ is a tautology.\n\n[![The 8 numbered equivalence steps from the paper](assets/232_midterm/written-q02-steps.png)](assets/232_midterm/written-q02-steps.png)",
+    "section": "1",
+    "solution": "The sequence is **5, 1, 7, 3, 6, 2, 8, 4**. Converting both implications to disjunctions gives $(\\neg p\\lor\\neg q)\\lor(\\neg p\\lor q)$. Rearrange and simplify to $\\neg p\\lor(\\neg q\\lor q)$, which is true."
+  },
+  {
+    "question_text": "Given $p\\to(u\\land w)$, $s\\to w$, and $w\\to p$, use rules of inference and logical equivalences to derive $s\\to u$.",
+    "section": "1",
+    "solution": "Combine $w\\to p$ with $p\\to(u\\land w)$ by hypothetical syllogism to get $w\\to(u\\land w)$. This is equivalent to $(w\\to u)\\land(w\\to w)$. Simplify to $w\\to u$, then combine it with $s\\to w$ to get $s\\to u$."
+  }
+]

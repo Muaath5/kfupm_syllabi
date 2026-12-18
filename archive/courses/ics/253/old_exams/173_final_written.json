@@ -1,0 +1,62 @@
+[
+  {
+    "question_text": "What is the smallest number of students from 22 countries needed to guarantee that at least 100 students come from the same country?",
+    "section": "7",
+    "solution": "With 99 from each of 22 countries, there are $22\\cdot99=2178$ students without a group of 100. One more forces a group of 100, so the minimum is **2179**."
+  },
+  {
+    "question_text": "An arm wrestler had at least one match in each of 75 consecutive hours and at most 125 matches overall. Show that a block of consecutive hours contained exactly 23 matches.",
+    "section": "7",
+    "solution": "Let $s_i$ be the number of matches completed by the end of hour $i$, with $s_0=0$. The 76 values $s_i$ are distinct, and the 76 values $s_i+23$ are also distinct. Together they lie among the 149 integers from 0 through 148. By the pigeonhole principle there is a collision $s_j=s_i+23$. Since totals increase, $j>i$, and hours $i+1$ through $j$ contain exactly 23 matches."
+  },
+  {
+    "question_text": "How many strings of six lowercase English letters contain (a) exactly two vowels, and (b) at least one vowel? There are five vowels and 21 consonants.",
+    "section": "7",
+    "solution": "**(a)** Choose the two vowel positions, then fill the letters: $\\binom62 5^2 21^4$. **(b)** Subtract the all-consonant strings from all strings: $26^6-21^6$."
+  },
+  {
+    "question_text": "Evaluate $\\displaystyle\\sum_{j=1}^{100}\\binom{100}{j}3^{100-j}$.",
+    "section": "7",
+    "solution": "The binomial theorem gives $(3+1)^{100}$ when the sum begins at zero. The omitted term is $3^{100}$, giving $4^{100}-3^{100}$."
+  },
+  {
+    "question_text": "Three different prize winners are chosen uniformly from 50 contestants. What is the probability that a particular contestant wins one of the three prizes?",
+    "section": "9",
+    "solution": "Each contestant is equally likely to occupy any one of the 50 positions in a random ordering. The contestant wins if placed in one of the first three, so the probability is $3/50$."
+  },
+  {
+    "question_text": "Find the probability that a random five-card poker hand has five consecutive ranks. An ace can be low or high. Count any suit pattern, including straight flushes.",
+    "section": "9",
+    "solution": "There are 10 possible rank sequences, from A–2–3–4–5 through 10–J–Q–K–A. For each sequence, there are four independent choices of suit at each rank. Divide the $10\\cdot4^5$ qualifying hands by $\\binom{52}{5}$."
+  },
+  {
+    "question_text": "A player chooses seven different numbers from the first 80 positive integers. A computer draws 11 distinct numbers at random. What is the probability that all seven of the player's numbers are drawn?",
+    "section": "9",
+    "solution": "Every seven-number subset is symmetric. A given draw contains $\\binom{11}{7}$ winning subsets out of $\\binom{80}{7}$ possible tickets. The probability is their ratio."
+  },
+  {
+    "question_text": "With fair six-sided dice, is a sum of 10 more likely with two dice or with three dice?",
+    "section": "9",
+    "solution": "For two dice, the ordered outcomes are $(4,6),(5,5),(6,4)$, giving $3/36=1/12$. For three dice, write each result as $1+y_i$. There are $\\binom92=36$ nonnegative triples summing to 7. Subtract $3\\binom32=9$ triples with some $y_i\\ge6$. This gives $27/216=1/8$, so three dice are more likely."
+  },
+  {
+    "question_text": "Ten independent bits are generated, each with probability 0.6 of being 1. Find the probability that the string begins with 1 or ends with 00.",
+    "section": "9",
+    "solution": "Let $A$ be the first-bit event and $B$ the last-two-bits event. These concern disjoint positions. Thus $P(A\\cup B)=0.6+0.4^2-0.6\\cdot0.4^2=0.664$."
+  },
+  {
+    "question_text": "Suppose $P(E)=0.8$ and $P(F)=0.6$. Show that $P(E\\cup F)\\ge0.8$ and $P(E\\cap F)\\ge0.4$.",
+    "section": "9",
+    "solution": "The union contains E and so has probability at least 0.8. Inclusion–exclusion gives $P(E\\cap F)=0.8+0.6-P(E\\cup F)\\ge1.4-1=0.4$."
+  },
+  {
+    "question_text": "Find a recurrence and initial values for the number $a_n$ of length-$n$ ternary strings with no consecutive 0s.",
+    "section": "8",
+    "solution": "The empty string and all three one-character strings are allowed, so $a_0=1$ and $a_1=3$. A string ending in 1 or 2 has $2a_{n-1}$ possibilities. A string ending in 0 must end in 10 or 20, giving $2a_{n-2}$ further possibilities. Thus $a_n=2a_{n-1}+2a_{n-2}$ for $n\\ge2$."
+  },
+  {
+    "question_text": "Solve $a_n=7a_{n-1}-10a_{n-2}$ for $n\\ge2$, with $a_0=2,\\ a_1=1$.",
+    "section": "8",
+    "solution": "The characteristic equation is $(r-5)(r-2)=0$. Write $a_n=A5^n+B2^n$. The initial conditions give $A+B=2$ and $5A+2B=1$, so $A=-1$ and $B=3$. Hence $a_n=3\\cdot2^n-5^n$."
+  }
+]

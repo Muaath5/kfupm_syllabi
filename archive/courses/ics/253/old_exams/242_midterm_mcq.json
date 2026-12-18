@@ -1,0 +1,437 @@
+[
+  {
+    "question_text": "Classify $p\\to(p\\to r)$.",
+    "options": [
+      "A contradiction",
+      "A contingency",
+      "None of the other choices.",
+      "A tautology",
+      "A trivial proof"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "The expression simplifies to $p\\to r$. It is false when $p$ is true and $r$ is false, and true otherwise."
+    ]
+  },
+  {
+    "question_text": "If $A$ is uncountable and $B$ is countable, which of the following must be countable?",
+    "options": [
+      "$\\mathcal P(B)$",
+      "$A\\oplus B$",
+      "None of the other choices.",
+      "$A-B$",
+      "$A\\cup B$"
+    ],
+    "correct_index": 2,
+    "section": "4",
+    "explanation": [
+      "The latter three sets contain the uncountable set $A-B$. The power set of B is uncountable whenever B is countably infinite, so it is not necessarily countable."
+    ]
+  },
+  {
+    "question_text": "For $i\\in\\mathbb Z^+$ let $A_i=\\{i,i+2,i+4,i+6\\}$. Find $\\bigcap_{i=1}^{\\infty}A_i$.",
+    "options": [
+      "None of the other choices.",
+      "All even numbers",
+      "$\\mathbb Z^+$",
+      "$\\varnothing$",
+      "$\\{2,4,6,\\ldots\\}$"
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "The first set contains only odd numbers and the second only even numbers. Their intersection is already empty."
+    ]
+  },
+  {
+    "question_text": "Which of the following is true over the real numbers?",
+    "options": [
+      "$\\exists x\\forall y((y\\ne0)\\to(xy=1))$",
+      "$\\forall x((x>0)\\to(x^2<1))$",
+      "$\\forall x\\exists y(xy=1)$",
+      "$\\exists x((x>0)\\to(x^2<0))$",
+      "None of the other choices."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "The last quantified implication is true for a witness such as zero, because its antecedent is false."
+    ]
+  },
+  {
+    "question_text": "Let $x$ mean “I play football,” $y$ mean “I have a quiz,” and $z$ mean “I have an exam.” Translate “I am playing football unless I have a quiz or an exam.”",
+    "options": [
+      "None of the other choices.",
+      "$(\\neg y\\lor\\neg z)\\land x$",
+      "$(\\neg y\\land\\neg z)\\to x$",
+      "$x\\land\\neg y\\land\\neg z$",
+      "$x\\to\\neg(y\\lor z)$"
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "“Unless” gives $\\neg(y\\lor z)\\to x$. Apply De Morgan’s law to the antecedent."
+    ]
+  },
+  {
+    "question_text": "All students enrolled in logic must complete a proof assignment. Ali is a student, and at least one student is enrolled in logic. Which pair of rules can establish that Ali must complete the assignment from these premises?",
+    "options": [
+      "Universal instantiation and modus ponens",
+      "Existential generalization and addition",
+      "Existential instantiation and modus ponens",
+      "Existential generalization and conjunction",
+      "None of the other choices."
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "The existential witness is some logic student. The premises do not say Ali is enrolled, so they do not entail that Ali must complete the assignment."
+    ]
+  },
+  {
+    "question_text": "Translate “Among any two consecutive positive integers, at least one is not prime.”",
+    "options": [
+      "If $x,y$ are positive integers, then neither $x$ nor $y$ is prime.",
+      "If $x$ is a positive integer, then $x$ is not prime or $x+1$ is not prime.",
+      "If $x$ is a positive integer, then neither $x$ nor $x+1$ is prime.",
+      "None of the other choices.",
+      "If $x,y$ are positive integers, then $x$ is not prime or $y$ is not prime."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "Use $x,x+1$ for a consecutive pair and a disjunction for at least one. The question asks for the translation, regardless of whether the assertion is true."
+    ]
+  },
+  {
+    "question_text": "Which set statement is false?",
+    "options": [
+      "If $\\{7\\}\\in A$ and $\\{3\\}\\in A$, then $\\{7,3\\}\\subseteq A$.",
+      "If $\\{7,3\\}\\subseteq A$, then $7\\in A$ and $3\\in A$.",
+      "If $7\\in A\\cup B$ and $7\\notin A$, then $7\\in B$.",
+      "If $A\\cap B\\supseteq\\{7,3\\}$, then $\\{7,3\\}\\subseteq A$ and $\\{7,3\\}\\subseteq B$.",
+      "None of the above."
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "Membership of the singleton sets does not imply membership of the numbers inside them."
+    ]
+  },
+  {
+    "question_text": "How many elements are in $\\{0,1\\}^0\\cup\\{0,1\\}^2\\cup\\{0,1\\}^4$?",
+    "options": [
+      "22",
+      "21",
+      "24",
+      "20",
+      "18"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "The three families are disjoint because their strings have distinct lengths. They contribute $1$, $4$, and $16$."
+    ]
+  },
+  {
+    "question_text": "Let $C=\\{\\varnothing,\\{1,2\\},\\{3,\\{4\\}\\},5\\}$. Which statement is true?",
+    "options": [
+      "$\\{1,2\\}\\in C$ and $\\{1,2\\}\\nsubseteq C$.",
+      "$\\{3,\\{4\\}\\}\\in C$ and $\\{3,\\{4\\}\\}\\subseteq C$.",
+      "$\\varnothing\\notin C$ and $\\varnothing\\subseteq C$.",
+      "$5\\in C$ and $\\{5\\}\\nsubseteq C$.",
+      "None of the other choices."
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The set $\\{1,2\\}$ is listed as a single element of C. The individual numbers 1 and 2 are not elements of C."
+    ]
+  },
+  {
+    "question_text": "If $x\\in(A\\oplus B\\oplus C)-(B\\cap C\\cap D)$, which individual set must contain $x$?",
+    "options": [
+      "$A$",
+      "$C$",
+      "$D$",
+      "None of the other choices.",
+      "$B$"
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "The symmetric difference allows membership in exactly one of A, B, and C. An element in A alone, B alone, or C alone can satisfy the premise, so no listed individual set is forced."
+    ]
+  },
+  {
+    "question_text": "Which proposition is a contradiction?",
+    "options": [
+      "$\\neg(p\\lor q)\\land p$",
+      "$(\\neg p\\land q)\\leftrightarrow p$",
+      "$(p\\lor q)\\land p$",
+      "None of the other choices.",
+      "$(\\neg p\\land\\neg q)\\to p$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The expression requires $p$ true while also requiring both $p$ and $q$ false."
+    ]
+  },
+  {
+    "question_text": "Find $\\mathbb Z\\oplus\\mathbb R$, the symmetric difference of the integers and the reals.",
+    "options": [
+      "$\\mathbb R$",
+      "None of the other choices.",
+      "$\\mathbb Z$",
+      "$\\mathbb R-\\mathbb Z$",
+      "$\\mathbb Q$"
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "The integers are a subset of the reals. The symmetric difference keeps the real numbers that are not integers."
+    ]
+  },
+  {
+    "question_text": "Which set is shaded in the diagram? Here $\\oplus$ denotes symmetric difference.\n\n![Venn diagram with the parts of A overlapping exactly one of B and C shaded](assets/242_midterm/venn.png)",
+    "options": [
+      "None of the other choices.",
+      "$A-(B\\oplus C)$",
+      "$A-(B\\cup C)$",
+      "$(B\\cup C)\\cap A$",
+      "$(B\\oplus C)\\cap A$"
+    ],
+    "correct_index": 4,
+    "section": "3",
+    "explanation": [
+      "The shaded points are in A and in exactly one of B and C."
+    ]
+  },
+  {
+    "question_text": "Let $P,Q,R$ be nonempty subsets of a universal set $U$. Find $(P-Q)\\cap(Q-R)\\cap(R-P)$.",
+    "options": [
+      "$(P\\cup Q\\cup R)-(P\\cap Q\\cap R)$",
+      "$\\overline P\\cup\\overline Q\\cup\\overline R$",
+      "$\\varnothing$",
+      "None of the other choices.",
+      "$P\\cap Q\\cap R$"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "An element of $P-Q$ is outside Q, while an element of $Q-R$ is inside Q. No element can satisfy both requirements."
+    ]
+  },
+  {
+    "question_text": "Over the positive real numbers, which option gives a counterexample to $\\forall x(x^2\\ge x)$?",
+    "options": [
+      "None of the other choices.",
+      "$x=2$ makes $x^2\\ge x$ true.",
+      "$x=\\tfrac14$ makes $x^2\\ge x$ false.",
+      "$x=-\\tfrac13$ makes $x^2\\ge x$ true.",
+      "$x=-2$ makes $x^2\\ge x$ false."
+    ],
+    "correct_index": 2,
+    "section": "2",
+    "explanation": [
+      "The positive value $1/4$ has square $1/16$, which is less than $1/4$."
+    ]
+  },
+  {
+    "question_text": "Which rule defines a function from $\\mathbb Z\\times\\mathbb Z$ onto $\\mathbb Z$?",
+    "options": [
+      "$f(m,n)=7n+1$",
+      "$f(m,n)=7m$",
+      "$f(m,n)=m^2+n^2$",
+      "$f(m,n)=n^3$",
+      "None of the other choices."
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "The first two miss residue classes modulo 7. A sum of squares cannot be negative, and not every integer is a cube."
+    ]
+  },
+  {
+    "question_text": "Simplify $[\\neg(\\neg x\\land y)\\land\\neg(\\neg x\\land\\neg y)]\\lor(x\\land z)$.",
+    "options": [
+      "$x\\land z$",
+      "$x\\lor y$",
+      "$z$",
+      "$x$",
+      "None of the other choices."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "De Morgan’s laws give $(x\\lor\\neg y)\\land(x\\lor y)=x$. Then $x\\lor(x\\land z)=x$ by absorption."
+    ]
+  },
+  {
+    "question_text": "Knights always tell the truth and knaves always lie. A says “If I am a knight, then B is a knave.” B says “A is a knave.” What are A and B?",
+    "options": [
+      "A is a knave and B is a knight.",
+      "Both are knights.",
+      "There is insufficient information.",
+      "A is a knight and B is a knave.",
+      "Both are knaves."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "If A were a knave, A’s implication would be true because the antecedent would be false. Thus A is a knight and B is a knave, which also makes B’s statement false."
+    ]
+  },
+  {
+    "question_text": "Which is a direct proof that if an integer $n$ is even, then $n^2$ is even?",
+    "options": [
+      "Assume $n=2k$ for an integer $k$. Then $n^2=4k^2=2(2k^2)$.",
+      "Assume $n^2$ is odd and infer that $n$ is even.",
+      "Assume $n$ is even and write it as $2k+1$.",
+      "Assume $n^2$ is even and use that assumption to conclude $n$ is even.",
+      "None of the other choices."
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "A direct proof begins with the hypothesis that $n=2k$. Squaring produces an integer multiple of 2."
+    ]
+  },
+  {
+    "question_text": "For $f:\\mathbb Z\\times\\mathbb Z\\to\\mathbb Z\\times\\mathbb Z$ defined by $f(x,y)=(\\lceil x/5\\rceil,y-2)$, which statement is correct?",
+    "options": [
+      "$f$ is one-to-one but not onto.",
+      "$f$ is onto but not one-to-one.",
+      "None of the other choices.",
+      "$f$ is both one-to-one and onto.",
+      "$f$ is neither one-to-one nor onto."
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "Any pair $(a,b)$ has preimage $(5a,b+2)$. But $(1,y)$ and $(5,y)$ have the same image."
+    ]
+  },
+  {
+    "question_text": "Which quantified equivalence holds for predicates $P$ and $Q$ on a nonempty domain?",
+    "options": [
+      "None of the other choices.",
+      "$\\forall x(P(x)\\lor Q(x))\\equiv(\\forall x P(x)\\lor\\forall x Q(x))$",
+      "$\\exists x(P(x)\\lor Q(x))\\equiv(\\exists x P(x)\\lor\\exists x Q(x))$",
+      "$\\exists x(P(x)\\land Q(x))\\equiv(\\exists x P(x)\\land\\exists x Q(x))$",
+      "$\\forall x(P(x)\\to Q(x))\\equiv(\\forall x P(x)\\to\\forall x Q(x))$"
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "A witness for one predicate is a witness for their disjunction. Conversely, a witness for the disjunction satisfies at least one predicate."
+    ]
+  },
+  {
+    "question_text": "Which cardinality statement is true?",
+    "options": [
+      "The set of all finite subsets of $\\mathbb N$ is uncountable.",
+      "All of the other choices are true.",
+      "The Cartesian product of two countable sets is uncountable.",
+      "The power set of a countably infinite set is countable.",
+      "$\\mathcal P(\\mathbb N)$ and $\\mathbb R$ have the same cardinality."
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "Subsets of the naturals correspond to infinite binary sequences. This set has the cardinality of the continuum."
+    ]
+  },
+  {
+    "question_text": "Which of the following is not a power set of some set?",
+    "options": [
+      "$\\{\\varnothing,\\{\\varnothing\\}\\}$",
+      "$\\{\\varnothing\\}$",
+      "$\\{\\varnothing,\\{1\\},\\{2\\},\\{1,2\\}\\}$",
+      "$\\{\\varnothing,\\{2\\}\\}$",
+      "None of the other choices."
+    ],
+    "correct_index": 4,
+    "section": "3",
+    "explanation": [
+      "These are the power sets of $\\{\\varnothing\\}$, $\\varnothing$, $\\{1,2\\}$, and $\\{2\\}$, respectively."
+    ]
+  },
+  {
+    "question_text": "Over positive integers, which choice of predicates makes both $\\exists x P(x)$ and $\\exists x Q(x)$ true but makes $\\exists x(P(x)\\land Q(x))$ false?",
+    "options": [
+      "$P(x)$: $x$ is even. $Q(x)$: $x$ is divisible by 3.",
+      "$P(x)$: $x$ is prime. $Q(x)$: $x^2<x$.",
+      "$P(x)$: $x$ is prime. $Q(x)$: $x$ is a multiple of 4.",
+      "$P(x)$: $x$ is prime. $Q(x)$: $x$ is even.",
+      "All of the other choices are invalid."
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "There are primes and positive multiples of 4. Every positive multiple of 4 is composite, so there is no common witness."
+    ]
+  },
+  {
+    "question_text": "For real $x$, when is $\\lfloor(x+7)/3\\rfloor=6$?",
+    "options": [
+      "$x\\in(10,14)$",
+      "$x\\in[11,14)$",
+      "$x\\in[12,15)$",
+      "$x\\in(11,13)$",
+      "$x\\in[10,13)$"
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "Solve $6\\le(x+7)/3<7$ to obtain $11\\le x<14$."
+    ]
+  },
+  {
+    "question_text": "Let $C(x)$ mean “$x$ is in our class” and $P(x,y)$ mean “$x$ knows $y$,” with all KFUPM students as the domain. Translate “There is someone in our class whom everybody knows.”",
+    "options": [
+      "$\\exists y\\forall x(P(x,y)\\to C(y))$",
+      "None of the other choices.",
+      "$\\forall x\\exists y(C(y)\\land P(x,y))$",
+      "$\\forall x\\exists y(C(y)\\to P(x,y))$",
+      "$\\exists y\\forall x(P(x,y)\\land C(y))$"
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "Choose one student $y$ first. That student must belong to the class and be known by every $x$."
+    ]
+  },
+  {
+    "question_text": "Which pair proves that $(B-A)\\cup A=B$ is not a set identity?",
+    "options": [
+      "$A=\\{1\\}$ and $B=\\{1\\}$",
+      "$A=\\{2,4,5\\}$ and $B=\\{1,2,3,4,5\\}$",
+      "None of the other choices.",
+      "$A=\\{1\\}$ and $B=\\{1,2\\}$",
+      "$A=\\{1,2\\}$ and $B=\\{2,3\\}$"
+    ],
+    "correct_index": 4,
+    "section": "3",
+    "explanation": [
+      "The left side equals $A\\cup B$. In the last pair, it contains 1 whereas B does not."
+    ]
+  },
+  {
+    "question_text": "Which equation holds for every real number $x$?",
+    "options": [
+      "$\\lceil x\\rceil+\\lceil-x\\rceil=0$",
+      "$\\lfloor x\\rfloor+\\lceil-x\\rceil=0$",
+      "$\\lfloor x\\rfloor+\\lfloor-x\\rfloor=1$",
+      "$\\lceil x\\rceil+\\lceil-x\\rceil=1$",
+      "None of the other choices."
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "For every real $x$, $\\lceil-x\\rceil=-\\lfloor x\\rfloor$."
+    ]
+  }
+]

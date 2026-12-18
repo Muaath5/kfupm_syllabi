@@ -1,0 +1,152 @@
+[
+  {
+    "question_text": "Let $p$ mean “I have a valid password” and $q$ mean “I log on to the server.” Translate “Having a valid password is necessary for logging on.”",
+    "options": [
+      "$p\\to q$",
+      "$q\\to p$",
+      "$\\neg p\\to q$",
+      "$p\\leftrightarrow q$",
+      "$p\\oplus q$"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "A necessary condition must follow whenever the event occurs, so logging on implies having a valid password."
+    ]
+  },
+  {
+    "question_text": "Among 50 senators, at least one is honest, and every pair of distinct senators contains at least one corrupt senator. How many are honest and how many are corrupt?",
+    "options": [
+      "25 honest and 25 corrupt",
+      "1 honest and 49 corrupt",
+      "49 honest and 1 corrupt",
+      "2 honest and 48 corrupt",
+      "The numbers cannot be determined."
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "Two honest senators would contradict the condition on every pair. Exactly one is therefore honest."
+    ]
+  },
+  {
+    "question_text": "With the same domain for $x,y,z$, which formula is equivalent to $\\neg\\forall x(\\exists y\\forall z\\,P(x,y,z)\\land\\exists z\\forall y\\,P(x,y,z))$?",
+    "options": [
+      "$\\exists x(\\forall y\\exists z\\,\\neg P(x,y,z)\\land\\forall z\\exists y\\,\\neg P(x,y,z))$",
+      "$\\exists x\\forall z\\exists y(\\neg P(x,z,y)\\lor\\neg P(x,y,z))$",
+      "$\\exists x(\\forall z\\exists y\\,\\neg P(x,z,y)\\lor\\forall z\\exists y\\,\\neg P(x,y,z))$",
+      "Both (b) and (c).",
+      "None of the above."
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "Push the negation through the outer universal, the conjunction, and the two inner quantifier pairs. Rename the bound variables in the first disjunct to compare it with the options."
+    ]
+  },
+  {
+    "question_text": "On any day I take off, it rains or snows. I took Tuesday or Thursday off. Tuesday was sunny, with neither rain nor snow. It did not snow on Thursday. Which option lists both conclusions?",
+    "options": [
+      "I did not take Tuesday off.",
+      "I took Thursday off, and it snowed on Thursday.",
+      "I took Thursday off, and it rained on Thursday.",
+      "Both (a) and (b).",
+      "Both (a) and (c)."
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "Tuesday's weather rules out taking Tuesday off. Therefore Thursday was taken off, and it had to rain because it did not snow."
+    ]
+  },
+  {
+    "question_text": "For arbitrary sets $A,B,C$, which statement always holds?",
+    "options": [
+      "$(A-B)-C\\subseteq B-A$",
+      "$(A-B)-C\\subseteq B-C$",
+      "$(A-B)-C\\subseteq C-A$",
+      "$(A-B)-C\\subseteq A-C$",
+      "None of the above."
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "Members of $(A-B)-C$ belong to A and are in neither B nor C. In particular, they belong to $A-C$."
+    ]
+  },
+  {
+    "question_text": "Which listed sequence solves $a_n=8a_{n-1}-16a_{n-2}$ for $n\\ge2$?",
+    "options": [
+      "$a_n=1$",
+      "$a_n=2^n$",
+      "$a_n=n4^n$",
+      "$a_n=n^2 4^n$",
+      "Both (c) and (d)."
+    ],
+    "correct_index": 2,
+    "section": "8",
+    "explanation": [
+      "The characteristic polynomial is $(r-4)^2$. Its solutions have the form $(c_1+c_2 n)4^n$."
+    ]
+  },
+  {
+    "question_text": "Evaluate $\\displaystyle\\bigcap_{i=1}^{\\infty}[1/i,1+1/i]$.",
+    "options": [
+      "$[0,1)$",
+      "$(0,1]$",
+      "$\\varnothing$",
+      "$\\{1\\}$",
+      "None of the above."
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "The interval for $i=1$ forces $x\\ge1$. Any $x>1$ is above $1+1/i$ for large enough $i$, and $1$ belongs to every interval."
+    ]
+  },
+  {
+    "question_text": "Which claim about cardinality is false?",
+    "options": [
+      "The irrational numbers are uncountable.",
+      "$\\mathbb Z\\times\\mathbb Z$ is countable.",
+      "A subset of a finite set is finite.",
+      "A subset of a countable set is countable.",
+      "Every subset of an uncountable set is uncountable."
+    ],
+    "correct_index": 4,
+    "section": "4",
+    "explanation": [
+      "The reals are uncountable, but they contain countable subsets, including the integers."
+    ]
+  },
+  {
+    "question_text": "Which describes the inequality $2^n>n^2$ for nonnegative integers $n$?",
+    "options": [
+      "It holds for all nonnegative integers.",
+      "It holds for all positive integers.",
+      "It holds for every $n\\ge4$.",
+      "It holds for every $n\\ge5$.",
+      "It is false for infinitely many positive integers."
+    ],
+    "correct_index": 3,
+    "section": "6",
+    "explanation": [
+      "It fails at $n=4$, where both sides equal 16, and holds at $n=5$. For $n\\ge5$, $2n^2>(n+1)^2$, so the inequality continues by induction."
+    ]
+  },
+  {
+    "question_text": "Which option lists all the indicated linear homogeneous recurrence relations with constant coefficients?",
+    "options": [
+      "$a_n=3a_{n-2}$",
+      "$a_n=a_{n-1}+3$",
+      "$a_n=a_{n-1}+2a_{n-2}+na_{n-3}$",
+      "$a_n=3$",
+      "(a), (b), and (d)"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Only the first has constant coefficients and no separate forcing term. The term $na_{n-3}$ has a variable coefficient, and the standalone $3$ makes the other two nonhomogeneous."
+    ]
+  }
+]

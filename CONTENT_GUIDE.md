@@ -126,7 +126,7 @@ The course `exams` array records optional duration and chapter information. Use 
 }
 ```
 
-The leading numeric component of a `section` such as `7.8` identifies chapter `7`. Exams can share a chapter set when their chapter numbering comes from the same curriculum. Otherwise chapter practice separates them by exam. Full and custom exams also include untagged questions. ICS108 ships with chapter practice sourced to the term 252 syllabus.
+The leading numeric component of a `section` such as `7.8` identifies chapter `7`. Exams can share a chapter set when their chapter numbering comes from the same curriculum. Otherwise chapter practice separates them by exam. Exam by Chapter offers a graded MCQ exam and a separate written practice session when those formats have questions in the selected chapter. Full and custom exams also include untagged questions. ICS108 ships with chapter practice sourced to the term 252 syllabus.
 
 The timed viewer saves an absolute deadline, answer choices, and option order in the same browser. It grades on submission or expiry. Model-solution printing puts the correct answer first. Position-dependent options retain their source labels in print and their source order during the exam. This keeps answers such as “Both A and C” tied to the original labels.
 

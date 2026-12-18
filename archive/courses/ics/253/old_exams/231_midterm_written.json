@@ -1,0 +1,17 @@
+[
+  {
+    "question_text": "Prove that a positive integer $n$ is even if and only if $7n+4$ is even.",
+    "section": "2",
+    "solution": "If $n=2k$, then $7n+4=2(7k+2)$ is even. For the reverse direction, use the contrapositive: if $n=2k+1$, then $7n+4=2(7k+5)+1$ is odd. Both statements use integer $k$."
+  },
+  {
+    "question_text": "Arrange the supplied equivalence steps to prove that $y\\to(\\neg(y\\to x)\\lor x)$ is a tautology.\n\n[![The 13 numbered equivalence steps from the paper](assets/231_midterm/written-q02-steps.png)](assets/231_midterm/written-q02-steps.png)",
+    "section": "1",
+    "solution": "The sequence is **3, 2, 12, 7, 10, 8, 9, 5, 1, 13, 11, 4, 6**. Replace both conditionals with disjunctions, apply De Morgan’s law, and distribute. The expression simplifies to $\\neg y\\lor(y\\lor x)=\\mathrm T$."
+  },
+  {
+    "question_text": "Use $(v\\to r)$, $(s\\to p)$, $(\\neg v\\to s)$, and $(\\neg r\\land q)$ to derive $p$.",
+    "section": "1",
+    "solution": "From the last premise obtain $\\neg r$ by simplification. Modus tollens with $v\\to r$ gives $\\neg v$. Two applications of modus ponens, to $\\neg v\\to s$ and $s\\to p$, yield $s$ and then $p$."
+  }
+]
