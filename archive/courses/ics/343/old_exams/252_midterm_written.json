@@ -1,0 +1,14 @@
+[
+  {
+    "question_text": "**Question 3 [10 marks].** Use Base64 to convert the non-ASCII data `10101101 11001001 01110010` into ASCII. Fill in the blanks.",
+    "solution": "Split the 24 bits into four 6-bit groups, convert each to its Base64 index and then to its character:\n\n| 6-bit group | Index | Base64 character |\n| --- | ---: | --- |\n| 101011 | 43 | r |\n| 011100 | 28 | c |\n| 100101 | 37 | l |\n| 110010 | 50 | y |\n\nThe ASCII data is `rcly` (the key prints the third character as a capital I, which is the lowercase l by its index 37)."
+  },
+  {
+    "question_text": "**Question 4A [5 marks].** The following is a dump of a UDP header in hexadecimal: `0054FD0000850000`.\n\na. What is the source port number?\nb. What is the destination port number?\nc. What is the length of the data?\nd. Is the packet sent from the client to the server, or from the server to the client?\ne. Has the sender calculated a checksum for this packet?",
+    "solution": "Split the 8-byte header into four 16-bit fields: `0054`, `FD00`, `0085`, `0000`.\n\na. Source port = 0x0054 = **84**.\nb. Destination port = 0xFD00 = **64768**.\nc. Total length = 0x0085 = 133 bytes. The data length is $133 - 8 = $ **125 bytes**.\nd. The source port 84 is a well-known port and the destination is an ephemeral port, so the packet goes **from the server to the client**.\ne. The checksum field is 0x0000, so the sender **did not calculate a checksum**."
+  },
+  {
+    "question_text": "**Question 4B [5 marks].** Write the correct sequence of a recursive DNS query among Client, Root, TLD and Authoritative servers.",
+    "solution": "**Client → Root → TLD → Authoritative → Client.**\n\nIn the recursive query the client asks the resolver, which then queries the root server, which in turn forwards the request to the TLD server, which forwards it to the authoritative server. The answer then returns along the same path to the client."
+  }
+]

@@ -1,0 +1,753 @@
+[
+  {
+    "question_text": "What does the term \"telecommunication\" refer to________",
+    "options": [
+      "Communication at a distance",
+      "Local communication",
+      "Communication within a network",
+      "Communication between devices"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "In a fully connected mesh topology with six computers, we need ________ links",
+    "options": [
+      "6",
+      "36",
+      "15",
+      "None of the choices are correct"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "The main function of a router in a network is to",
+    "options": [
+      "Direct data packets between different networks",
+      "Connect computers within a LAN",
+      "Provide wireless connectivity",
+      "Encrypt data for transmission"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "The presentation layer in the OSI model does not ensure ___",
+    "options": [
+      "Synchronization",
+      "Compression",
+      "Translation",
+      "Encryption"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "IMAP4 follows the following strategy _____",
+    "options": [
+      "Both push and pull",
+      "Either push or pull",
+      "Push",
+      "Pull"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "What is the main characteristic of a circuit-switched network",
+    "options": [
+      "It uses packet switching.",
+      "It provides a dedicated communication path.",
+      "It allows multiple devices to share the same link.",
+      "It operates asynchronously."
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which layer in the TCP/IP model adds a header with the source and destination IP addresses",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "The term \"port number\" is associated with which layer in the TCP/IP model",
+    "options": [
+      "Physical layer",
+      "Data-link layer",
+      "Network layer",
+      "Transport layer"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which layer of the TCP/IP model is primarily responsible for error detection and correction",
+    "options": [
+      "Physical layer",
+      "Data-link layer",
+      "Network layer",
+      "Application layer"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "In the context of socket programming, what does the AF_INET constant represent",
+    "options": [
+      "Address Family for IPv6",
+      "Asynchronous File Input",
+      "Address Family for IPv4",
+      "Advanced File Integrity"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which protocol is connection-oriented and provides reliable, ordered data delivery",
+    "options": [
+      "UDP (`SOCK_DGRAM`)",
+      "TCP (`SOCK_STREAM`)",
+      "ICMP",
+      "HTTP"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "To create a UDP socket, you would use",
+    "options": [
+      "s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)",
+      "s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)",
+      "s = socket.socket(socket.UDP, socket.DATAGRAM)",
+      "s = socket.socket(socket.IP, socket.UDP)"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which of the following scenarios necessarily requires the operating system to assign an ephemeral port",
+    "options": [
+      "A server binds to a well-known port (e.g., 80) to listen for HTTP requests",
+      "A client initiates a TCP connection to a remote server",
+      "A DNS server listens on port 53 for incoming UDP requests",
+      "A raw socket is created for direct IP access"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "A zone is defined by",
+    "options": [
+      "A single IP address",
+      "Root server configuration",
+      "The top-level domain only",
+      "The portion of the DNS namespace managed by one server"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "In recursive resolution, if a resolver does not know the IP, it",
+    "options": [
+      "Queries other DNS servers until an answer is found",
+      "Returns an error immediately",
+      "Waits for client to provide IP",
+      "Stops resolution"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "In iterative resolution, the client",
+    "options": [
+      "Requests the resolver to find IP recursively",
+      "Contacts each server in sequence using referrals",
+      "Waits for resolver to resolve fully",
+      "Does not contact any server"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "In FTP active mode, which side opens the data connection",
+    "options": [
+      "Client",
+      "Both simultaneously",
+      "Server",
+      "Proxy"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "What is the primary function of the SMTP protocol",
+    "options": [
+      "Deliver emails to the recipient's inbox",
+      "Encrypt emails for secure transmission",
+      "Store emails on the mail server",
+      "Transfer emails between mail servers"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Observe the following diagram. What are the A, B, and C protocols used in the diagram?\n\n![E-mail architecture](assets/252_midterm_q19_email.jpg)",
+    "options": [
+      "SMTP – SMTP – POP3 or IMAP4",
+      "SMTP – POP3 – IMAP4",
+      "POP3 – SMTP – IMAP4",
+      "HTTP – POP3 - SMTP"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The sender's user agent talks to its mail server with SMTP (A), the two mail servers talk with SMTP (B), and the receiver pulls mail from its server with POP3 or IMAP4 (C)."
+    ]
+  },
+  {
+    "question_text": "Which of the following is true for passive mode",
+    "options": [
+      "Server initiates data connection",
+      "Client initiates data connection to server’s chosen port",
+      "Server listens only on port 20",
+      "Control and data use same socket"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which TCP port is used by default for FTP control connection",
+    "options": [
+      "20",
+      "22",
+      "23",
+      "21"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which of the following correctly describes the sender’s sliding window movement in Go-Back-N",
+    "options": [
+      "Moves by one for every ACK",
+      "Moves backward on timeout",
+      "Moves by number of packets acknowledged cumulatively",
+      "Moves independently of ACKs"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "In Go-Back-N, the sender window size is 4, and the receiver window size is 1. What happens if packet 2 arrives in the receiver while packet 1 is missing",
+    "options": [
+      "Packet 2 is buffered",
+      "Receiver sends ACK(3)",
+      "Receiver drops packet 2 and sends ACK(1)",
+      "Receiver sends NAK(2)"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Go-Back-N has a receive window of 1, so out-of-order packet 2 is dropped and the receiver repeats the ACK for the last good packet."
+    ]
+  },
+  {
+    "question_text": "Why does FTP separate control and data connections",
+    "options": [
+      "To simplify authentication",
+      "To allow simultaneous file and command exchange",
+      "To reduce TCP port usage",
+      "To avoid using SSL"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "In Go-Back-N, suppose packets 0, 1, 2, 3 and 4 are sent; packet 1 and ACK(2) are both lost. Which packets are re-transmitted after timeout",
+    "options": [
+      "Packet 1 only",
+      "Packets 2, 3, 4",
+      "Packet 0 only",
+      "Packets 1, 2, 3, 4"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Packet 1 is lost, so the sender never gets a valid ACK for it. After the time-out it goes back to packet 1 and resends 1, 2, 3, 4."
+    ]
+  },
+  {
+    "question_text": "Consider the following HTTP request:\n\n```text\nGET /index.html HTTP/1.0\nHost: www.example.com\n```\n\nWhat will the server assume about the connection?",
+    "options": [
+      "It will keep the connection open by default",
+      "It will close the connection by default",
+      "It depends on the Connection header",
+      "It will always pipeline requests"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "A sender is using Selective Repeat with a window size of 4. The sequence numbers available are from 0 to 7. What is the maximum number of outstanding packets that can be unacknowledged at a time",
+    "options": [
+      "4",
+      "8",
+      "7",
+      "3"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The window size 4 means 4 packets can be unacknowledged. With 8 sequence numbers the maximum window for Selective Repeat is 4."
+    ]
+  },
+  {
+    "question_text": "In non-persistent HTTP, downloading 4 objects from same server requires",
+    "options": [
+      "1 TCP connection",
+      "2 TCP connections",
+      "4 TCP connections",
+      "Unlimited reuse"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which version of HTTP made persistent connection default",
+    "options": [
+      "HTTP/0.9",
+      "HTTP/1.0",
+      "HTTP/1.1",
+      "HTTP/2"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "In Selective Repeat, Sender sends packets 0–3. Packet 1 lost, packets 2 and 3 buffered. If packet 1 retransmission is lost again, what happens",
+    "options": [
+      "Receiver discards packets 2 and 3",
+      "Receiver delivers packets 2 and 3 out of order",
+      "Receiver keeps waiting with packets 2 and 3 buffered",
+      "Receiver sends cumulative ACK"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "If Sf = 5, Sn = 8, and window size = 4, In Selective Repeat, which packets can the sender still send",
+    "options": [
+      "Packet 8",
+      "Packets 8 and 9",
+      "Packets 8,9,10",
+      "None"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The window covers 5 to 8, so only packet 8 can still be sent."
+    ]
+  },
+  {
+    "question_text": "Cookies are mainly used for",
+    "options": [
+      "Multiplexing connections",
+      "Maintaining state/session",
+      "Reducing packet size",
+      "Upgrading protocols"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Consider the following HTTP response:\n\n```text\nHTTP/1.1 200 OK\nSet-Cookie: theme=dark; Max-Age=3600\n```\n\nHow long does this cookie persist?",
+    "options": [
+      "Until browser closes",
+      "3600 seconds",
+      "Forever",
+      "Until logout"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "What is the primary function of TCP flow control",
+    "options": [
+      "To adjust the transmission rate based on congestion",
+      "To detect and correct packet loss",
+      "To ensure that the sender does not overwhelm the receiver with too much data",
+      "To terminate idle connections"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which is TRUE about Selective Repeat",
+    "options": [
+      "It always uses cumulative ACKs",
+      "Receiver discards out-of-order packets",
+      "Requires smaller buffer than Go-Back-N",
+      "Out-of-order packets are buffered"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "Which protocol requires the largest buffer space at the receiver",
+    "options": [
+      "Stop-and-Wait",
+      "Go-Back-N",
+      "Selective Repeat",
+      "All equally"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "In Selective Repeat, an ACK for packet 5 means",
+    "options": [
+      "Packets 0–5 are received",
+      "Only packet 5 is received",
+      "Packets 0–4 are received",
+      "All previous packets are acknowledged"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "UDP packets have a fixed-size header of _______ bytes",
+    "options": [
+      "8",
+      "16",
+      "40",
+      "32"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A UDP header is 8 bytes."
+    ]
+  },
+  {
+    "question_text": "Which of the following does UDP provide",
+    "options": [
+      "flow control",
+      "connection-oriented delivery",
+      "error control",
+      "None of the choices are correct"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "The ports ranging from 0 to 1,023 are called the ___________ ports. The ports ranging from 1,024 to 49,151 are called ___________ ports. The ports ranging from 49,152 to 65,535 are called the ___________ ports",
+    "options": [
+      "registered; dynamic or private; well-known",
+      "private or dynamic; well-known; registered",
+      "well-known; registered; dynamic or private",
+      "private or dynamic; registered; well-known"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Ports 0 to 1023 are well-known, 1024 to 49151 are registered, and 49152 to 65535 are dynamic (private)."
+    ]
+  },
+  {
+    "question_text": "A UDP packet is called a",
+    "options": [
+      "Segment",
+      "Frame",
+      "Datagram",
+      "Cell"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which application is best suited for UDP",
+    "options": [
+      "Real-time video call",
+      "Email transfer",
+      "File transfer",
+      "Banking transaction"
+    ],
+    "correct_index": 0
+  },
+  {
+    "question_text": "The first step in TCP connection establishment sets which flag",
+    "options": [
+      "ACK",
+      "FIN",
+      "RST",
+      "SYN"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "TCP provides which type of delivery",
+    "options": [
+      "Message-oriented",
+      "Stream-oriented",
+      "Frame-based",
+      "Datagram-based"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which TCP field indicates how much data the receiver can accept",
+    "options": [
+      "Sequence number",
+      "ACK number",
+      "rwnd",
+      "Urgent pointer"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "TCP uses which mechanisms for reliability",
+    "options": [
+      "GBN only",
+      "SR only",
+      "Combination of GBN and SR",
+      "None"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which protocol balances features of TCP and UDP for multimedia",
+    "options": [
+      "FTP",
+      "SCTP",
+      "ARP",
+      "HTTP"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which TCP flag is used for connection termination",
+    "options": [
+      "SYN",
+      "FIN",
+      "ACK",
+      "URG"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "TCP buffers are necessary because",
+    "options": [
+      "IP is unreliable",
+      "Applications write/read at different rates",
+      "Ports are limited",
+      "Segments are fixed size"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Which TCP feature limits the size of the receiver's buffer to avoid overwhelming it",
+    "options": [
+      "Window Scaling",
+      "Congestion Control",
+      "Time-Wait Timer",
+      "Flow Control"
+    ],
+    "correct_index": 3
+  },
+  {
+    "question_text": "If an ACK is corrupted, how does Selective Repeat recover",
+    "options": [
+      "Sender assumes success",
+      "Receiver retransmits ACK",
+      "Sender retransmits the packet after timeout",
+      "Deadlock occurs"
+    ],
+    "correct_index": 2
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for packet delivery between networks",
+    "options": [
+      "Application layer",
+      "Network layer",
+      "Transport layer",
+      "Data-link layer"
+    ],
+    "correct_index": 1
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nIn TCP, one end can stop sending data while still receiving data. The server needs all the data before processing can begin (sorted process).",
+    "options": [
+      "ICANN",
+      "WAN",
+      "Proxy",
+      "Star",
+      "Half-Close"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this description with **Half-Close**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nMeasured by the frequency of failure, the time it takes a link to recover from a failure, and the network's robustness in the case of a catastrophe.",
+    "options": [
+      "DDNS",
+      "ICANN",
+      "WAN",
+      "Reliability",
+      "Proxy"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this description with **Reliability**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nIn ____ topology, each device has a dedicated point-to-point link to a central controller known as a hub.",
+    "options": [
+      "Half-Close",
+      "MIME",
+      "TCP",
+      "Circuit-Switched Network",
+      "Star"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this description with **Star**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nThis figure represents:\n\n![Figure](assets/252_midterm_q2_item4.jpg)",
+    "options": [
+      "DDNS",
+      "Half-Close",
+      "MIME",
+      "Circuit-Switched Network",
+      "TCP"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this description with **Circuit-Switched Network**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nDefines the electrical characteristics of the signals used to transmit the data (signal voltage, duration of voltages).",
+    "options": [
+      "Circuit-Switched Network",
+      "DDNS",
+      "Physical Layer",
+      "Half-Close",
+      "MIME"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this description with **Physical Layer**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nA set of instructions that provide communication between the application layer and the operating system.",
+    "options": [
+      "Reliability",
+      "DNSSEC",
+      "TCP",
+      "Circuit-Switched Network",
+      "Socket Interface"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this description with **Socket Interface**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nUpdates the DNS records automatically when an IP changes.",
+    "options": [
+      "TCP",
+      "DDNS",
+      "Circuit-Switched Network",
+      "nslookup",
+      "ICANN"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this description with **DDNS**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nIn UNIX and Windows, the ______ utility can be used to retrieve address/name mapping.",
+    "options": [
+      "Circuit-Switched Network",
+      "DDNS",
+      "nslookup",
+      "ICANN",
+      "WAN"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this description with **nslookup**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nNetwork that covers a large geographical area.",
+    "options": [
+      "Socket",
+      "Reliability",
+      "DNSSEC",
+      "WAN",
+      "TCP"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this description with **WAN**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nNew domains are added to the DNS through a registrar, which is a commercial entity registered with _____.",
+    "options": [
+      "ICANN",
+      "DNSSEC",
+      "Socket Interface",
+      "Physical Layer",
+      "Socket"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this description with **ICANN**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nTechnology provides message origin authentication and message integrity using a digital signature.",
+    "options": [
+      "Socket Interface",
+      "DNSSEC",
+      "Physical Layer",
+      "Socket",
+      "Reliability"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this description with **DNSSEC**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nThe ____ server reduces the load on the original server, decreases traffic, and improves latency.",
+    "options": [
+      "Socket Interface",
+      "Proxy",
+      "Circuit-Switched Network",
+      "DDNS",
+      "Half-Close"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this description with **Proxy**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nSupplementary protocol that allows non-ASCII data to be sent through email.",
+    "options": [
+      "Physical Layer",
+      "Socket",
+      "MIME",
+      "Reliability",
+      "DNSSEC"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this description with **MIME**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nA combination of IP address and port number forms a _______ address.",
+    "options": [
+      "Socket",
+      "MIME",
+      "TCP",
+      "Circuit-Switched Network",
+      "nslookup"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this description with **Socket**."
+    ]
+  },
+  {
+    "question_text": "Match the description with the correct term:\n\nNot good for multimedia (too much delay), but great for reliable file transfer.",
+    "options": [
+      "TCP",
+      "DNSSEC",
+      "Socket Interface",
+      "Circuit-Switched Network",
+      "DDNS"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this description with **TCP**."
+    ]
+  }
+]

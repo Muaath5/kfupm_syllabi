@@ -1,0 +1,46 @@
+[
+  {
+    "question_text": "**Question 4 [16 pts].** Use the following two tables.\n\nEmployee\n\n| Id | name | city |\n| --- | --- | --- |\n| 5001 | Ibrahim | Dammam |\n| 5005 | Khan | NULL |\n\nCustomer\n\n| Id | name | city | sales_id |\n| --- | --- | --- | --- |\n| 3003 | Sarah | Riyadh | 5001 |\n| 4005 | Osama | Jeddah | NULL |\n\nWhat are the resulting tables of these four queries (INNER, FULL, LEFT, RIGHT)?\n\n```sql\nSELECT Employee.name, Customer.name\nFROM Employee\n<JOIN TYPE> JOIN Customer\nON Employee.id = Customer.sales_id\n```",
+    "solution": "**INNER JOIN**\n\n| Employee.name | Customer.name |\n| --- | --- |\n| Ibrahim | Sarah |\n\n**FULL JOIN**\n\n| Employee.name | Customer.name |\n| --- | --- |\n| Ibrahim | Sarah |\n| Khan | NULL |\n| NULL | Osama |\n\n**LEFT JOIN**\n\n| Employee.name | Customer.name |\n| --- | --- |\n| Ibrahim | Sarah |\n| Khan | NULL |\n\n**RIGHT JOIN**\n\n| Employee.name | Customer.name |\n| --- | --- |\n| Ibrahim | Sarah |\n| NULL | Osama |"
+  },
+  {
+    "question_text": "**Question 5.1 [5 pts].** Tables: **Student**(SID, Name, MID, GPA) with rows (1011, Ahmed, SWE, 3.66), (4122, Dana, CS, 2.34), (2012, Saeed, CS, 3.00), (2211, Fahad, SWE, 4.00), (3012, Juri, NULL, 1.50). **Major**(MID, Name, Department) with rows (SWE, Software Engineering, ICS), (CS, Computer Science, ICS). Student.MID is a foreign key to Major.MID.\n\nCreate the table Student including constraints.",
+    "solution": "```sql\nCREATE TABLE IF NOT EXISTS STUDENT (\n    SID   INTEGER,\n    NAME  VARCHAR(20),\n    MID   VARCHAR(4),\n    GPA   DECIMAL(3, 2),\n    PRIMARY KEY (SID),\n    FOREIGN KEY (MID) REFERENCES MAJOR(MID)\n);\n```"
+  },
+  {
+    "question_text": "**Question 5.2 [5 pts].** Tables: **Student**(SID, Name, MID, GPA) with rows (1011, Ahmed, SWE, 3.66), (4122, Dana, CS, 2.34), (2012, Saeed, CS, 3.00), (2211, Fahad, SWE, 4.00), (3012, Juri, NULL, 1.50). **Major**(MID, Name, Department) with rows (SWE, Software Engineering, ICS), (CS, Computer Science, ICS). Student.MID is a foreign key to Major.MID.\n\nList the IDs of all students who have Computer Science as their major.",
+    "solution": "```sql\nSELECT SID\nFROM STUDENT\nWHERE MID IN (\n    SELECT MID\n    FROM MAJOR\n    WHERE NAME = 'Computer Science'\n);\n```"
+  },
+  {
+    "question_text": "**Question 5.3 [5 pts].** Tables: **Student**(SID, Name, MID, GPA) with rows (1011, Ahmed, SWE, 3.66), (4122, Dana, CS, 2.34), (2012, Saeed, CS, 3.00), (2211, Fahad, SWE, 4.00), (3012, Juri, NULL, 1.50). **Major**(MID, Name, Department) with rows (SWE, Software Engineering, ICS), (CS, Computer Science, ICS). Student.MID is a foreign key to Major.MID.\n\nList the ID of all students whose GPA is above the average GPA.",
+    "solution": "```sql\nSELECT SID\nFROM STUDENT\nWHERE GPA > (\n    SELECT AVG(GPA)\n    FROM STUDENT\n);\n```"
+  },
+  {
+    "question_text": "**Question 5.4 [5 pts].** Tables: **Student**(SID, Name, MID, GPA) with rows (1011, Ahmed, SWE, 3.66), (4122, Dana, CS, 2.34), (2012, Saeed, CS, 3.00), (2211, Fahad, SWE, 4.00), (3012, Juri, NULL, 1.50). **Major**(MID, Name, Department) with rows (SWE, Software Engineering, ICS), (CS, Computer Science, ICS). Student.MID is a foreign key to Major.MID.\n\nList the names of the students who have 'e' as the third letter in their name.",
+    "solution": "```sql\nSELECT NAME\nFROM STUDENT\nWHERE NAME LIKE '__e%';\n```\n\nSQL keywords are not case sensitive. `LIKE` wildcards: `%` matches any string and `_` matches exactly one character."
+  },
+  {
+    "question_text": "**Question 5.5 [5 pts].** Tables: **Student**(SID, Name, MID, GPA) with rows (1011, Ahmed, SWE, 3.66), (4122, Dana, CS, 2.34), (2012, Saeed, CS, 3.00), (2211, Fahad, SWE, 4.00), (3012, Juri, NULL, 1.50). **Major**(MID, Name, Department) with rows (SWE, Software Engineering, ICS), (CS, Computer Science, ICS). Student.MID is a foreign key to Major.MID.\n\nList the names of the students who have letter 'z' in their name.",
+    "solution": "```sql\nSELECT NAME\nFROM STUDENT\nWHERE NAME LIKE '%z%';\n```"
+  },
+  {
+    "question_text": "**Question 5.6 [5 pts].** Tables: **Student**(SID, Name, MID, GPA) with rows (1011, Ahmed, SWE, 3.66), (4122, Dana, CS, 2.34), (2012, Saeed, CS, 3.00), (2211, Fahad, SWE, 4.00), (3012, Juri, NULL, 1.50). **Major**(MID, Name, Department) with rows (SWE, Software Engineering, ICS), (CS, Computer Science, ICS). Student.MID is a foreign key to Major.MID.\n\nList the name, major, and department of all students.",
+    "solution": "```sql\nSELECT S.NAME, S.MID, M.NAME, M.DEPARTMENT\nFROM STUDENT S LEFT JOIN MAJOR M ON S.MID = M.MID;\n```"
+  },
+  {
+    "question_text": "**Question 5.7 [5 pts].** Tables: **Student**(SID, Name, MID, GPA) with rows (1011, Ahmed, SWE, 3.66), (4122, Dana, CS, 2.34), (2012, Saeed, CS, 3.00), (2211, Fahad, SWE, 4.00), (3012, Juri, NULL, 1.50). **Major**(MID, Name, Department) with rows (SWE, Software Engineering, ICS), (CS, Computer Science, ICS). Student.MID is a foreign key to Major.MID.\n\nList the name of the students who do not have a major.",
+    "solution": "```sql\nSELECT NAME\nFROM STUDENT\nWHERE MID IS NULL;\n```"
+  },
+  {
+    "question_text": "**Question 5.8 [5 pts].** Tables: **Student**(SID, Name, MID, GPA) with rows (1011, Ahmed, SWE, 3.66), (4122, Dana, CS, 2.34), (2012, Saeed, CS, 3.00), (2211, Fahad, SWE, 4.00), (3012, Juri, NULL, 1.50). **Major**(MID, Name, Department) with rows (SWE, Software Engineering, ICS), (CS, Computer Science, ICS). Student.MID is a foreign key to Major.MID.\n\nList the number of students who have a GPA >= 3.",
+    "solution": "```sql\nSELECT COUNT(*)\nFROM STUDENT\nWHERE GPA >= 3;\n```"
+  },
+  {
+    "question_text": "**Question 5.9 [5 pts].** Tables: **Student**(SID, Name, MID, GPA) with rows (1011, Ahmed, SWE, 3.66), (4122, Dana, CS, 2.34), (2012, Saeed, CS, 3.00), (2211, Fahad, SWE, 4.00), (3012, Juri, NULL, 1.50). **Major**(MID, Name, Department) with rows (SWE, Software Engineering, ICS), (CS, Computer Science, ICS). Student.MID is a foreign key to Major.MID.\n\nList the maximum and the minimum GPA.",
+    "solution": "```sql\nSELECT MAX(GPA), MIN(GPA)\nFROM STUDENT;\n```"
+  },
+  {
+    "question_text": "**Question 5.10 [5 pts].** Tables: **Student**(SID, Name, MID, GPA) with rows (1011, Ahmed, SWE, 3.66), (4122, Dana, CS, 2.34), (2012, Saeed, CS, 3.00), (2211, Fahad, SWE, 4.00), (3012, Juri, NULL, 1.50). **Major**(MID, Name, Department) with rows (SWE, Software Engineering, ICS), (CS, Computer Science, ICS). Student.MID is a foreign key to Major.MID.\n\nCreate the view STU_VIEW with three attributes: major name, number of students in the major and average GPA in that major.",
+    "solution": "```sql\nCREATE VIEW STU_VIEW AS\n    SELECT M.NAME, COUNT(*), AVG(GPA)\n    FROM MAJOR M JOIN STUDENT S ON M.MID = S.MID\n    GROUP BY M.MID;\n```"
+  }
+]

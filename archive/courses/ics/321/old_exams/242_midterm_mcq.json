@@ -1,0 +1,524 @@
+[
+  {
+    "question_text": "In mapping a weak entity type with owner entity type in an ER schema,",
+    "options": [
+      "the primary key is formed by combining the partial key of the weak entity with any foreign key of owner entity",
+      "the primary key is formed by combining the partial key of the weak entity with the any attribute of owner entity",
+      "the primary key is formed by combining the partial key of the weak entity with the primary key of owner entity",
+      "the primary key is formed by combining any attribute of the weak entity with the primary key of owner entity"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The weak entity's relation includes the owner's primary key as a foreign key. Its primary key is that foreign key combined with the weak entity's partial key."
+    ]
+  },
+  {
+    "question_text": "Which of the following is not a data model?",
+    "options": [
+      "Hierarchical",
+      "Network",
+      "Distributed",
+      "Decentralized"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Hierarchical and network are classic data models. 'Decentralized' is not a data model at all ('distributed' describes an architecture). The key is the transcriber's choice, as the photo shows no printed key."
+    ]
+  },
+  {
+    "question_text": "The number of entities to which another entity can be related through a relationship set is called?",
+    "options": [
+      "Cardinality",
+      "Entity",
+      "Schema",
+      "Attributes"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The cardinality (ratio) of a relationship states how many entities on one side can be related to an entity on the other side."
+    ]
+  },
+  {
+    "question_text": "The primary key in a many (N) to one (1) relationship acts as a foreign key on which side?",
+    "options": [
+      "On both the sides",
+      "On the side where a single (1) relationship is defined",
+      "On the side where many (N) relationships are defined",
+      "On neither of the sides"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The foreign key is placed on the N side and references the primary key of the 1 side."
+    ]
+  },
+  {
+    "question_text": "What is the purpose of the SQL keyword \"DISTINCT\" in a SELECT statement?",
+    "options": [
+      "To filter NULL values",
+      "To delete duplicate records",
+      "To retrieve unique values from a column",
+      "To sort the result set"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "DISTINCT removes duplicate rows from the result of the query. It does not change the stored data."
+    ]
+  },
+  {
+    "question_text": "To access a library system using my mobile, I must go through an application server and then a database server. What is the architecture of the library database system?",
+    "options": [
+      "Hierarchical",
+      "Centralized",
+      "2-tier",
+      "3-tier"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Client → application server → database server is a three-tier architecture."
+    ]
+  },
+  {
+    "question_text": "Which of the following is TRUE for relations?",
+    "options": [
+      "The columns can be in any order",
+      "Two rows may be identical",
+      "There can be a field with a non-atomic value",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "In the relational model the order of attributes (columns) is not significant. Tuples are distinct and values are atomic."
+    ]
+  },
+  {
+    "question_text": "Multivalued attributes can be mapped",
+    "options": [
+      "by creating a new relation",
+      "can be mapped by creating multiple attributes in the parent relation",
+      "can be mapped by applying the rule for simple attributes",
+      "can be mapped by using a composite attribute"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A multivalued attribute gets its own relation with the owner's key as a foreign key."
+    ]
+  },
+  {
+    "question_text": "NOSQL based systems are designed for",
+    "options": [
+      "rapid search and retrieval from documents",
+      "processing of huge graphs occurring on social networks",
+      "Both choices A & B",
+      "None of the other answers are correct"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Document stores and graph databases are both NoSQL systems."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements are FALSE?\n\nI. Data Manipulation Language is used by the DBA and database designers to specify the conceptual schema of a database.\n\nII. Data stored by the DBMS in the form of a database catalog is user data.\n\nIII. In a relational model, a rule that ensures that every record in a relation is unique is called the referential integrity constraint.",
+    "options": [
+      "Only statements II and III are False",
+      "Only statements I and II are False",
+      "All the three statements are False",
+      "Only statement III is False"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "I is false (that is DDL). II is false (the catalog holds metadata, not user data). III is false (uniqueness is the key/entity integrity constraint; referential integrity concerns foreign keys)."
+    ]
+  },
+  {
+    "question_text": "True or false: A maximum of two entity types can participate in one relationship type.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "A relationship type can have any degree (ternary and higher)."
+    ]
+  },
+  {
+    "question_text": "True or false: If a primary key is composite key, one of its component attributes can be null.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "No component of a primary key may be null (entity integrity)."
+    ]
+  },
+  {
+    "question_text": "True or false: A partial key attribute in a weak entity type is NOT unique.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A partial key is only unique among the weak entities of the same owner."
+    ]
+  },
+  {
+    "question_text": "True or false: Changing the number of rows in a table changes the schema of a table.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "That changes the database state, not the schema."
+    ]
+  },
+  {
+    "question_text": "True or false: Deleting a row from a relation may cause referential integrity constraint violations.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Deleting a referenced row leaves dangling foreign keys unless an action such as CASCADE is specified."
+    ]
+  },
+  {
+    "question_text": "True or false: DROP SCHEMA COMPANY RESTRICT works only if the COMPANY schema has no data, otherwise the drop operation will fail.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "RESTRICT fails if the schema still contains any elements such as tables. It is not only about whether there is data. The marker's X shows this statement was marked false."
+    ]
+  },
+  {
+    "question_text": "True or false: When you use NOT NULL, the DBMS will reject any attempt to insert a null in the column.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "That is what NOT NULL enforces."
+    ]
+  },
+  {
+    "question_text": "True or false: The database schema changes very frequently whereas the database state changes rarely.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "It is the other way around: the state changes often and the schema rarely."
+    ]
+  },
+  {
+    "question_text": "True or false: In mapping each regular binary 1:N relationship type, we identify the relation that represents the participating entity type at the N-side of the relationship type.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The foreign key is added to the N-side relation."
+    ]
+  },
+  {
+    "question_text": "True or false: In a federated or multi-database system, the participating databases are loosely coupled with high degree of autonomy.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Federated systems keep local autonomy."
+    ]
+  },
+  {
+    "question_text": "True or false: If WHERE is used with GROUP BY, WHERE is applied after GROUP BY.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "WHERE filters rows before grouping; HAVING filters groups afterwards."
+    ]
+  },
+  {
+    "question_text": "True or false: Relational systems concepts incorporated from object databases leading to object-relational systems.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Object-relational systems add object concepts to relational ones."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nINSTRUCTOR(ID, NAME, Salary): (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000). SUBJECT(CODE, NAME, LID): (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333). Salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nINSERT (777, 'Salem', 20000) INTO INSTRUCTOR\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "ID 777 is new and the salary is in range."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nINSTRUCTOR(ID, NAME, Salary): (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000). SUBJECT(CODE, NAME, LID): (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333). Salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nINSERT (111, 'Saeed', 25000) INTO INSTRUCTOR\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "ID 111 already exists (entity integrity) and the salary 25000 is above 20000 (domain)."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nINSTRUCTOR(ID, NAME, Salary): (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000). SUBJECT(CODE, NAME, LID): (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333). Salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nUPDATE INSTRUCTOR SET ID = 222 WHERE ID = 333\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 5,
+    "explanation": [
+      "ID 222 already exists (entity integrity), and SUBJECT rows referencing 333 are left dangling (referential integrity)."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nINSTRUCTOR(ID, NAME, Salary): (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000). SUBJECT(CODE, NAME, LID): (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333). Salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nUPDATE SUBJECT SET LID = 444 WHERE LID = 222\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Instructor 444 exists, so no constraint is violated."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nINSTRUCTOR(ID, NAME, Salary): (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000). SUBJECT(CODE, NAME, LID): (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333). Salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nDELETE FROM INSTRUCTOR WHERE ID = 222\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The SUBJECT row ICS321 still references 222 (referential integrity)."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nINSTRUCTOR(ID, NAME, Salary): (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000). SUBJECT(CODE, NAME, LID): (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333). Salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nINSERT (NULL, 'Ahmed', 15000) INTO INSTRUCTOR\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "A primary key cannot be NULL (entity integrity)."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nINSTRUCTOR(ID, NAME, Salary): (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000). SUBJECT(CODE, NAME, LID): (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333). Salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nINSERT (888, 'Amin', 50000) INTO LECTURER\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The salary 50000 is outside the allowed range (domain). The paper writes LECTURER, but the table is INSTRUCTOR."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nINSTRUCTOR(ID, NAME, Salary): (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000). SUBJECT(CODE, NAME, LID): (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333). Salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nUPDATE SUBJECT SET LID = 878 WHERE LID = 111\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "There is no instructor 878 (referential integrity)."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nPrimary key cannot be null.",
+    "options": [
+      "Entity integrity",
+      "Referential integrity",
+      "Database state",
+      "Logical data independence",
+      "Physical data independence"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The matching term is **Entity integrity**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nChanges when we add or delete or modify the values in a table.",
+    "options": [
+      "Entity integrity",
+      "Database state",
+      "Physical data model",
+      "Key constraint",
+      "Primary key"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The matching term is **Database state**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nYou cannot delete an employee record unless you delete or update all of its corresponding foreign key references.",
+    "options": [
+      "Database approach advantage",
+      "Conceptual schema",
+      "Referential integrity",
+      "Data model",
+      "Entity integrity"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The matching term is **Referential integrity**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nIf an employee is deleted, then ______ delete automatically deletes all rows in all the tables which correspond to that employee.",
+    "options": [
+      "Cascade",
+      "Database state",
+      "Logical data independence",
+      "Physical data independence",
+      "3-tier"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The matching term is **Cascade**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nProviding persistent storage for program objects.",
+    "options": [
+      "Database state",
+      "Degree",
+      "Cascade",
+      "Database approach advantage",
+      "3-tier"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The matching term is **Database approach advantage**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nThe ability to change the conceptual schema without having to change the external schemas and their associated application programs.",
+    "options": [
+      "Logical data independence",
+      "Degree",
+      "Cascade",
+      "3-tier",
+      "Restrict"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The matching term is **Logical data independence**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nIs used to specify database retrievals and updates.",
+    "options": [
+      "Cascade",
+      "Entity integrity",
+      "Physical data model",
+      "Data manipulation language",
+      "Database approach advantage"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The matching term is **Data manipulation language**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nDescribes details of how data is stored in the computer.",
+    "options": [
+      "Physical data independence",
+      "Data manipulation language",
+      "Referential integrity",
+      "Candidate key",
+      "Physical data model"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The matching term is **Physical data model**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nIncludes descriptions of the database structure, data types, and the constraints on the database.",
+    "options": [
+      "Conceptual schema",
+      "Data model",
+      "Database schema",
+      "Super key",
+      "Foreign key"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The matching term is **Database schema**. The photographed paper has no printed key, so this key is the transcriber's choice."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nDescribes the structure and constraints for the whole database for a community of users.",
+    "options": [
+      "Database schema",
+      "Super key",
+      "Conceptual schema",
+      "Foreign key",
+      "Key constraint"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The matching term is **Conceptual schema**. The photographed paper has no printed key, so this key is the transcriber's choice."
+    ]
+  }
+]

@@ -1145,6 +1145,55 @@
         ],
         "source_file": "syllabi/261.pdf"
       }
+    ],
+    "exams": [
+      {
+        "term": 251,
+        "assessment": "major1",
+        "duration_minutes": 100,
+        "duration_source": {
+          "file": "old_exams/251_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 251,
+        "assessment": "major2",
+        "duration_minutes": 100,
+        "duration_source": {
+          "file": "old_exams/251_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 251,
+        "assessment": "final",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/251_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 252,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/252_midterm_source.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "midterm"
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "ics321-exam-review",
+        "title": "ICS321 exam coverage and source notes",
+        "file": "archive_notes/exam-review.md"
+      }
     ]
   },
   {
@@ -1171,6 +1220,46 @@
         ],
         "source_file": "syllabi/261.pdf",
         "url": "https://gaia.cs.umass.edu/kurose_ross/"
+      }
+    ],
+    "exams": [
+      {
+        "term": 231,
+        "assessment": "final",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/231_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 241,
+        "assessment": "midterm",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/241_midterm_source.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "midterm",
+        "duration_minutes": 100,
+        "duration_source": {
+          "file": "old_exams/242_midterm_source.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 252,
+        "assessment": "midterm"
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "ics343-exam-review",
+        "title": "ICS343 exam coverage and source notes",
+        "file": "archive_notes/exam-review.md"
       }
     ]
   },
@@ -1317,6 +1406,24 @@
     ],
     "prerequisites": [
       "ics202"
+    ],
+    "exams": [
+      {
+        "term": 181,
+        "assessment": "final",
+        "duration_minutes": 150,
+        "duration_source": {
+          "file": "old_exams/181_final_source.pdf",
+          "page": 1
+        }
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "ics353-exam-review",
+        "title": "ICS353 exam coverage and source notes",
+        "file": "archive_notes/exam-review.md"
+      }
     ]
   },
   {

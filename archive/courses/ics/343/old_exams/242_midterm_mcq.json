@@ -1,0 +1,792 @@
+[
+  {
+    "question_text": "TCP is a ______ protocol.",
+    "options": [
+      "byte stream-oriented",
+      "message-oriented",
+      "block-oriented",
+      "none of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "TCP delivers an ordered stream of bytes, not messages or blocks."
+    ]
+  },
+  {
+    "question_text": "A SYN + ACK segment cannot carry data; it consumes ______ sequence number(s).",
+    "options": [
+      "one",
+      "three",
+      "two",
+      "none of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "SYN and SYN+ACK segments each consume one sequence number even though they carry no data."
+    ]
+  },
+  {
+    "question_text": "Which of the following does UDP guarantee?",
+    "options": [
+      "flow control",
+      "connection-oriented delivery",
+      "error control",
+      "none of the above"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "UDP only has an optional checksum for error detection. It gives no flow control, connection, or error control (no retransmission)."
+    ]
+  },
+  {
+    "question_text": "TCP packets are called ______.",
+    "options": [
+      "user datagrams",
+      "frames",
+      "segments",
+      "none of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "A TCP packet is a segment; UDP packets are user datagrams and link-layer packets are frames."
+    ]
+  },
+  {
+    "question_text": "______ is a supplementary protocol that allows non-ASCII data to be sent through e-mail.",
+    "options": [
+      "SMPT",
+      "MPEG",
+      "POP",
+      "MIME"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "MIME converts non-ASCII data to ASCII (for example with Base64) so that e-mail can carry it."
+    ]
+  },
+  {
+    "question_text": "Given non-ASCII data (11001000 10000001 00111000), the equivalent ASCII data using Base64 conversion is (Hint: 0 to 25 → A to Z, 26 to 51 → a to z, 52 to 61 → 0 to 9, 62 → +, 63 → /):",
+    "options": [
+      "\"y H D 4\"",
+      "\"y I E 4\"",
+      "\"M M I A D J\"",
+      "\"N N H / C I\""
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Regroup into 6-bit blocks: 110010 001000 000100 111000 = 50, 8, 4, 56. These map to y, I, E, 4."
+    ]
+  },
+  {
+    "question_text": "Which of the following is an application layer service?",
+    "options": [
+      "Remote log-in",
+      "File transfer and access",
+      "Mail service",
+      "All the above"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Remote login, file transfer and mail are all application-layer services."
+    ]
+  },
+  {
+    "question_text": "______ is the protocol suite for the current Internet.",
+    "options": [
+      "OSI",
+      "TCP/IP",
+      "UNIX",
+      "ACM"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The Internet uses the TCP/IP protocol suite."
+    ]
+  },
+  {
+    "question_text": "The ports ranging from 49,152 to 65,535 can be used as temporary or private port numbers. They are called the ______ ports.",
+    "options": [
+      "well-known",
+      "dynamic",
+      "registered",
+      "none of the above"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Ports 0–1023 are well-known, 1024–49151 registered, and 49152–65535 dynamic (private)."
+    ]
+  },
+  {
+    "question_text": "What is the minimum header size for UDP and TCP in the transport layer of the TCP/IP protocol suite?",
+    "options": [
+      "UDP: 16 bytes, TCP: 32 bytes",
+      "UDP: 4 bytes, TCP: 16 bytes",
+      "UDP: 8 bytes, TCP: 20 bytes",
+      "UDP: 12 bytes, TCP: 24 bytes"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The UDP header is a fixed 8 bytes and the TCP header is at least 20 bytes."
+    ]
+  },
+  {
+    "question_text": "The bytes of data being transferred in each connection are numbered by TCP. The numbering starts with a ______.",
+    "options": [
+      "0",
+      "1",
+      "randomly generated number",
+      "none of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "TCP picks a random initial sequence number for each connection."
+    ]
+  },
+  {
+    "question_text": "Why was the OSI model developed?",
+    "options": [
+      "Manufacturers disliked the TCP/IP protocol suite",
+      "The rate of data transfer was increasing exponentially",
+      "Standards were needed to allow any two systems to communicate",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "OSI was created as a standard so that any two systems could communicate regardless of their architecture."
+    ]
+  },
+  {
+    "question_text": "The socket address of the receiver contains:",
+    "options": [
+      "Destination IP address",
+      "Source IP address and Port",
+      "Destination Port",
+      "Destination IP address and Port"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "A socket address is an IP address plus a port number, here the receiver's (destination) pair."
+    ]
+  },
+  {
+    "question_text": "The connection establishment procedure in TCP is susceptible to a serious security problem called the ______ attack.",
+    "options": [
+      "ACK flooding",
+      "FIN flooding",
+      "SYN flooding",
+      "none of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "In a SYN flooding attack many forged SYNs exhaust the server's half-open connection resources."
+    ]
+  },
+  {
+    "question_text": "In the common scenario, the electronic mail system needs ______.",
+    "options": [
+      "Two UAs, two MTAs, and one MAA",
+      "Two UAs, two MTAs, and two MAAs",
+      "Two UAs, two pairs of MTAs, and a pair of MAAs",
+      "Two UAs, two pairs of MTAs, and two pairs of MAAs"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The common e-mail scenario uses two user agents, two pairs of MTAs (client and server), and one pair of MAAs."
+    ]
+  },
+  {
+    "question_text": "The ______ layer establishes, maintains, and synchronizes the interactions between communicating devices.",
+    "options": [
+      "transport",
+      "network",
+      "session",
+      "physical"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "This is the session layer's job in the OSI model."
+    ]
+  },
+  {
+    "question_text": "UDP uses ______ to handle outgoing user datagrams from multiple processes on one host.",
+    "options": [
+      "multiplexing",
+      "flow control",
+      "demultiplexing",
+      "none of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The sender multiplexes datagrams from many processes onto one transport service; the receiver demultiplexes."
+    ]
+  },
+  {
+    "question_text": "When does TCP transition from Slow Start to Congestion Avoidance?",
+    "options": [
+      "When a packet is lost",
+      "When the congestion window (cwnd) reaches the slow start threshold (ssthresh)",
+      "When the receiver sends an acknowledgment (ACK)",
+      "When the sender runs out of packets to send"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Slow start grows cwnd exponentially until it reaches ssthresh, then growth becomes linear (congestion avoidance)."
+    ]
+  },
+  {
+    "question_text": "Which type of switching is primarily used in modern internet communications?",
+    "options": [
+      "Circuit switching",
+      "Manual switching",
+      "Message switching",
+      "Packet switching"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The Internet is a packet-switched network."
+    ]
+  },
+  {
+    "question_text": "Which of the following is not a field in the UDP header?",
+    "options": [
+      "Acknowledgement number",
+      "Destination port",
+      "Length",
+      "Checksum"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The UDP header has source port, destination port, length, and checksum. There is no acknowledgement number."
+    ]
+  },
+  {
+    "question_text": "Why does the DNS perform caching?",
+    "options": [
+      "To provide faster replies, if the reply to the query is found in the cache.",
+      "To provides prioritized access to the root servers, since the DNS request is from a local DNS cache.",
+      "To help reach the destination node when it changes the domain name.",
+      "To help reach the destination node when it changes IP address."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Caching lets a name server answer repeated queries immediately without contacting other servers."
+    ]
+  },
+  {
+    "question_text": "TCP uses ______ to check the safe and sound arrival of data.",
+    "options": [
+      "an acknowledgment mechanism",
+      "out-of-band signaling",
+      "the services of another protocol",
+      "none of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "TCP reliability is based on acknowledgments (with retransmission)."
+    ]
+  },
+  {
+    "question_text": "If an application-layer protocol is written to use the services of UDP, can it use the services of TCP without any changes?",
+    "options": [
+      "Yes, because both UDP and TCP operate at the transport layer",
+      "No, because TCP and UDP have different communication characteristics",
+      "Yes, because both protocols use the same port numbers",
+      "No, because TCP is faster than UDP"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "UDP is message-oriented and connectionless; TCP is a connection-oriented byte stream, so the application would need changes."
+    ]
+  },
+  {
+    "question_text": "In the OSI model, what is the main function of the transport layer?",
+    "options": [
+      "node-to-node delivery",
+      "synchronization",
+      "updating and maintenance of routing tables",
+      "process-to-process message delivery"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The transport layer provides process-to-process delivery; node-to-node delivery is the data-link layer."
+    ]
+  },
+  {
+    "question_text": "In TCP/IP, a port address is ______ bits whereas an IPv4 address has ______ bits.",
+    "options": [
+      "16 bits, 128 bits",
+      "32 bits, 64 bits",
+      "8 bits, 128 bits",
+      "16 bits, 32 bits"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Port numbers are 16 bits and IPv4 addresses are 32 bits."
+    ]
+  },
+  {
+    "question_text": "How does the TCP/IP protocol suite optimize packet size for efficient transmission?",
+    "options": [
+      "By dynamically adjusting the segment size",
+      "By always sending the maximum possible packet size",
+      "By eliminating error checking",
+      "By using fixed-size packets regardless of network conditions"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "TCP adapts the segment size (for example using MSS and path MTU) rather than using a fixed size."
+    ]
+  },
+  {
+    "question_text": "In a ______ connection, two and only two devices are connected by a dedicated link.",
+    "options": [
+      "multipoint",
+      "point-to-point",
+      "(a) and (b)",
+      "none of the above"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "That is the definition of a point-to-point connection."
+    ]
+  },
+  {
+    "question_text": "When a host on network A sends a message to a host on network B, which address does the router look at?",
+    "options": [
+      "logical",
+      "port",
+      "physical",
+      "none of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Routers forward based on the logical (IP) address."
+    ]
+  },
+  {
+    "question_text": "The ______ is the physical path over which a message travels.",
+    "options": [
+      "Protocol",
+      "Medium",
+      "Signal",
+      "All the above"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The transmission medium is the physical path."
+    ]
+  },
+  {
+    "question_text": "Which of the following is NOT a characteristic of circuit switching?",
+    "options": [
+      "Dedicated path during communication",
+      "Minimal delay once a circuit is established",
+      "Efficient for bursty traffic",
+      "Used in traditional telephone networks"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "A reserved circuit sits idle between bursts, so circuit switching is inefficient for bursty traffic."
+    ]
+  },
+  {
+    "question_text": "Which of the following applications is most sensitive to delay?",
+    "options": [
+      "Email services",
+      "Online document editing",
+      "File transfer",
+      "Video conferencing"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Real-time interactive media such as video conferencing is the most delay-sensitive."
+    ]
+  },
+  {
+    "question_text": "______ refers to the structure or format of the data, meaning the order in which they are presented.",
+    "options": [
+      "Semantics",
+      "Syntax",
+      "Timing",
+      "All of the above"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Syntax is the structure or format of data; semantics is its meaning; timing is when and how fast it is sent."
+    ]
+  },
+  {
+    "question_text": "Which of the following is a key advantage of packet-switched networks over circuit-switched networks?",
+    "options": [
+      "Lower latency",
+      "Higher reliability in voice transmission",
+      "More efficient utilization of bandwidth",
+      "Dedicated resources for each call"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Packet switching shares links statistically, so bandwidth is used more efficiently."
+    ]
+  },
+  {
+    "question_text": "What does the receiver do when it receives an out-of-order frame in Go-Back-N?",
+    "options": [
+      "Discards it and resends the last ACK",
+      "Accepts and buffers it",
+      "Sends a NAK (Negative Acknowledgment)",
+      "Only discards it"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A Go-Back-N receiver has a window of 1, so it discards out-of-order frames and re-sends the ACK for the last in-order frame."
+    ]
+  },
+  {
+    "question_text": "Connection establishment in TCP is called ______ handshaking.",
+    "options": [
+      "two-way",
+      "four-way",
+      "one-way",
+      "none of the above"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "TCP uses a three-way handshake, which is not among the listed options."
+    ]
+  },
+  {
+    "question_text": "How does TCP Reno react to packet loss detected by triple duplicate ACKs?",
+    "options": [
+      "It resets cwnd to 1 and restarts Slow Start",
+      "It reduces cwnd by half and enters Fast Recovery",
+      "It continues increasing cwnd exponentially",
+      "It stops sending packets completely"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Reno halves cwnd (and ssthresh) and enters fast recovery on three duplicate ACKs; only a timeout resets cwnd to 1."
+    ]
+  },
+  {
+    "question_text": "What happens when a timeout occurs during the Congestion Avoidance phase?",
+    "options": [
+      "TCP resets cwnd to 1 and enters Slow Start",
+      "TCP increases cwnd exponentially",
+      "TCP ignores the timeout and continues sending packets",
+      "TCP increases the slow start threshold (ssthresh)"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "On a timeout TCP sets ssthresh to half of cwnd, resets cwnd to 1 and enters slow start."
+    ]
+  },
+  {
+    "question_text": "A television broadcast is an example of ______ transmission.",
+    "options": [
+      "half-duplex",
+      "full-duplex",
+      "simplex",
+      "automatic"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Television broadcast is one-way, so it is simplex."
+    ]
+  },
+  {
+    "question_text": "The ______ address uniquely defines a host on the Internet.",
+    "options": [
+      "physical",
+      "IP",
+      "port",
+      "specific"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The logical (IP) address uniquely identifies a host on the Internet. Physical (MAC) addresses are only local to a link."
+    ]
+  },
+  {
+    "question_text": "______ refers to the physical or logical arrangement of a network.",
+    "options": [
+      "Topology",
+      "Data flow",
+      "Mode of operation",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "That is the definition of topology."
+    ]
+  },
+  {
+    "question_text": "What happens if a timeout occurs in Selective Repeat?",
+    "options": [
+      "All unacknowledged frames are retransmitted",
+      "The receiver resends all frames",
+      "Only the lost frame is retransmitted",
+      "The sender ignores the timeout"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Each Selective Repeat frame has its own timer, so only the frame that timed out is resent."
+    ]
+  },
+  {
+    "question_text": "Devices may be arranged in a ______ topology.",
+    "options": [
+      "mesh",
+      "ring",
+      "bus",
+      "all of the above"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Mesh, ring, bus and star are all valid topologies."
+    ]
+  },
+  {
+    "question_text": "When retrieving multiple objects from the same server, which HTTP connection strategy can impose a high overhead due to the server needing different buffers each time a connection is opened?",
+    "options": [
+      "Dynamic connection",
+      "Nonpersistent connection",
+      "Persistent connection",
+      "Parallel connection"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Non-persistent HTTP opens a new TCP connection (with new buffers and a handshake) for every object."
+    ]
+  },
+  {
+    "question_text": "Which type of delay is most critical for real-time applications like VoIP and gaming?",
+    "options": [
+      "Jitter",
+      "Processing delay",
+      "Propagation delay",
+      "Queuing delay"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Real-time media needs a steady delay. Jitter (variation in delay) is the most damaging. The paper has no printed key, so this key is the transcriber's choice."
+    ]
+  },
+  {
+    "question_text": "Frequency of failure and network recovery time after a failure are measures of the ______ of a network.",
+    "options": [
+      "Performance",
+      "Reliability",
+      "Security",
+      "Feasibility"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Reliability is measured by failure frequency and recovery time."
+    ]
+  },
+  {
+    "question_text": "Which networking protocol is commonly used for real-time applications to minimize delay?",
+    "options": [
+      "TCP",
+      "UDP",
+      "FTP",
+      "HTTP"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "UDP has no connection setup, retransmission or congestion control, so it has the least delay."
+    ]
+  },
+  {
+    "question_text": "What is the growth pattern of cwnd in the Congestion Avoidance phase?",
+    "options": [
+      "Exponential growth",
+      "Linear growth",
+      "Decreasing growth",
+      "No growth"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "In congestion avoidance (additive increase) cwnd grows by about one MSS per RTT."
+    ]
+  },
+  {
+    "question_text": "A ______ is a data communication system spanning states, countries, or the whole world.",
+    "options": [
+      "MAN",
+      "LAN",
+      "WAN",
+      "none of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "A wide area network covers states, countries or the world."
+    ]
+  },
+  {
+    "question_text": "What is an effective strategy for optimizing large file transfers in a packet-switched network?",
+    "options": [
+      "Using the largest possible packets to minimize transmission time",
+      "Sending all data in one massive packet",
+      "Disabling error detection to speed up transmission",
+      "Using an appropriate segment size to balance efficiency and reliability"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Segment size must balance header overhead against the cost of retransmitting large lost segments."
+    ]
+  },
+  {
+    "question_text": "The value of the window size is determined by ______.",
+    "options": [
+      "the receiver",
+      "the sender",
+      "both the sender and receiver",
+      "none of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The effective window is min(rwnd, cwnd): rwnd comes from the receiver (flow control) and cwnd from the sender (congestion control)."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Node-to-node error correction and retransmission**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Hop-by-hop (node-to-node) error handling belongs to the data-link layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Mechanical and electrical interface to transmission media**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "Physical layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Process-to-process delivery**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The transport layer delivers data between processes using port numbers."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Route determination**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The network layer chooses routes."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Establishes, manages, and terminates user sessions**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The TCP/IP model has no separate session layer; session functions are part of the application layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Provides user services such as e-mail and file transfer**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Application layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Ensures node-to-node transmission of data**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Data-link layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**End-to-end flow control**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Flow control between the end hosts is a transport-layer function (TCP)."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Responsibility for carrying frames between adjacent nodes**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Data-link layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Transmits bits through transmission media**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "Physical layer."
+    ]
+  }
+]

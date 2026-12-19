@@ -1,0 +1,142 @@
+[
+  {
+    "question_text": "Write the most appropriate term for the statement:\n\n**______ is a collection of data in a structured format.**",
+    "options": [
+      "Database",
+      "DBMS",
+      "Transaction",
+      "Conceptual design",
+      "Physical design"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The best term is **Database**."
+    ]
+  },
+  {
+    "question_text": "Write the most appropriate term for the statement:\n\n**______ is software that reads and writes data in a database.**",
+    "options": [
+      "Query processor",
+      "DBMS",
+      "Logical design",
+      "NULL",
+      "Database"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The best term is **DBMS**."
+    ]
+  },
+  {
+    "question_text": "Write the most appropriate term for the statement:\n\n**______ is a specialized programming language, designed specifically for database systems.**",
+    "options": [
+      "Physical design",
+      "Referential integrity",
+      "SQL",
+      "DBMS",
+      "Query processor"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The best term is **SQL**."
+    ]
+  },
+  {
+    "question_text": "Write the most appropriate term for the statement:\n\n**______ is a group of queries that must be either completed or rejected as a whole.**",
+    "options": [
+      "Database",
+      "SQL",
+      "Conceptual design",
+      "Transaction",
+      "Physical design"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The best term is **Transaction**."
+    ]
+  },
+  {
+    "question_text": "Write the most appropriate term for the statement:\n\n**______ interprets queries, creates a plan to modify the database or retrieve data, and returns query results to the application.**",
+    "options": [
+      "Transaction",
+      "Logical design",
+      "NULL",
+      "Database",
+      "Query processor"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The best term is **Query processor**."
+    ]
+  },
+  {
+    "question_text": "Write the most appropriate term for the statement:\n\n**______ specifies database requirements without regard to a specific database system.**",
+    "options": [
+      "Conceptual design",
+      "Physical design",
+      "Referential integrity",
+      "DBMS",
+      "Transaction"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The best term is **Conceptual design**."
+    ]
+  },
+  {
+    "question_text": "Write the most appropriate term for the statement:\n\n**______ implements database requirements in a specific database system.**",
+    "options": [
+      "Database",
+      "Logical design",
+      "SQL",
+      "Query processor",
+      "Physical design"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The best term is **Logical design**."
+    ]
+  },
+  {
+    "question_text": "Write the most appropriate term for the statement:\n\n**______ adds indexes and specifies how tables are organized on storage media.**",
+    "options": [
+      "Transaction",
+      "Conceptual design",
+      "Physical design",
+      "NULL",
+      "Database"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The best term is **Physical design**."
+    ]
+  },
+  {
+    "question_text": "Write the most appropriate term for the statement:\n\n**______ is a special value that represents either unknown or inapplicable data.**",
+    "options": [
+      "Logical design",
+      "Referential integrity",
+      "DBMS",
+      "NULL",
+      "Transaction"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The best term is **NULL**."
+    ]
+  },
+  {
+    "question_text": "Write the most appropriate term for the statement:\n\n**______ is a relational rule that requires foreign key values are either fully NULL or match some primary key value.**",
+    "options": [
+      "Database",
+      "SQL",
+      "Query processor",
+      "Logical design",
+      "Referential integrity"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The best term is **Referential integrity**."
+    ]
+  }
+]

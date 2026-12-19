@@ -1,0 +1,647 @@
+[
+  {
+    "question_text": "A new organization is setting up its network. The organization requests the ISP a block of “2105” addresses. Suppose that the ISP has an available block of addresses starting from “18.14.12.0”. Which of the following networks will be granted to the organization?",
+    "options": [
+      "18.14.12.0/19",
+      "18.14.12.0/20",
+      "18.14.12.0/21",
+      "18.14.12.0/22"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "2105 addresses need $\\lceil\\log_2 2105\\rceil = 12$ host bits ($2^{12}=4096$), so the mask is /20."
+    ]
+  },
+  {
+    "question_text": "In the _________ mode, the IPSec header is added between the IP header and the rest of the packet.",
+    "options": [
+      "Transport",
+      "Tunnel",
+      "Transition",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "In transport mode the IPSec header is inserted between the IP header and the rest of the packet. In tunnel mode it is placed in front of the original IP header."
+    ]
+  },
+  {
+    "question_text": "In a community of 19 people, how many shared secrets are needed for symmetric-key cryptography?",
+    "options": [
+      "19",
+      "342",
+      "18",
+      "171"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Symmetric keys need $N(N-1)/2 = 19 \\times 18 / 2 = 171$ shared secrets."
+    ]
+  },
+  {
+    "question_text": "Given a classless address “167.199.170.82/27”, find the last valid host address.",
+    "options": [
+      "167.199.170.94/27",
+      "167.199.170.255/27",
+      "167.199.170.82/27",
+      "167.199.170.95/27"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "/27 blocks hold 32 addresses. 82 lies in the block 64 to 95. The broadcast address is .95, so the last valid host is 167.199.170.94/27."
+    ]
+  },
+  {
+    "question_text": "_________ is a supplementary protocol that allows non-ASCII data to be sent through e-mail.",
+    "options": [
+      "SMPT",
+      "MPEG",
+      "MIME",
+      "POP"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "MIME encodes non-ASCII data for e-mail."
+    ]
+  },
+  {
+    "question_text": "A receiver receives (10110 11011 01100 00101 11101 11111) from the sender. Does the data contain an error if a negative checksum approach is used? The leftmost bit in the checksum indicates the complement of the sum (0: no complement, 1: complement).",
+    "options": [
+      "Yes, there is an error in the data.",
+      "No, there is no error in the data."
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key says that the data contain no error."
+    ]
+  },
+  {
+    "question_text": "In a TCP/IP protocol suite, the compression of data is done in ____________ layer.",
+    "options": [
+      "Application layer",
+      "Presentation layer",
+      "Session layer",
+      "Transport layer"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "TCP/IP has no presentation layer, so compression is done by the application layer."
+    ]
+  },
+  {
+    "question_text": "If the ASCII character G is sent and the character D is received, what type of error is this?",
+    "options": [
+      "Single-bit",
+      "Multiple-bit",
+      "Burst",
+      "Recoverable"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "G = 01000111 and D = 01000100 differ in two adjacent bits (a burst of length 2), so the key says burst error."
+    ]
+  },
+  {
+    "question_text": "In the digital signature technique when the whole message is signed using an asymmetric key, the receiver of the message uses _______ to verify the signature.",
+    "options": [
+      "Her or his own public key",
+      "Her or his own private key",
+      "The sender's public key",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The receiver verifies a signature with the sender's public key."
+    ]
+  },
+  {
+    "question_text": "SSL uses __________ protocol(s).",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "Four"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "SSL uses four protocols: Handshake, ChangeCipherSpec, Alert and Record."
+    ]
+  },
+  {
+    "question_text": "________is the rate of change with respect to time.",
+    "options": [
+      "Amplitude",
+      "Time",
+      "Frequency",
+      "Phase"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Frequency is the rate of change with respect to time."
+    ]
+  },
+  {
+    "question_text": "We can have a control connection without a data-transfer connection in FTP.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "This is the printed key's answer. FTP always has a control connection and opens data connections only when files or listings are transferred."
+    ]
+  },
+  {
+    "question_text": "If the ASCII character H is sent and the character L is received, what type of error is this?",
+    "options": [
+      "Burst",
+      "Recoverable",
+      "Single-bit",
+      "Multiple-bit"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "H = 01001000 and L = 01001100 differ in one bit."
+    ]
+  },
+  {
+    "question_text": "Alice wants to send some data to Bob. Show the addressing in the data-link layer at the Router R1 for the departing frame.\n\n![Figure for question 14](assets/231_final_q14_addressing.jpg)",
+    "options": [
+      "NA, NB, L2, L3",
+      "L2, L3, NA, NB",
+      "L2, L3, NB, NA",
+      "L3, L2, NA, NB",
+      "NB, NA, L2, L3 Frame"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The frame leaving R1 is addressed with the link-layer addresses of the next hop and of R1, and the figure shows the network-layer addresses inside it. The printed key marks the option listing L3 and L2 first and then NA and NB."
+    ]
+  },
+  {
+    "question_text": "If there is a single path between the source host and the destination host, we need a router between the two hosts.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key says False: two hosts on a single link or path need no intermediate router if they are directly connected."
+    ]
+  },
+  {
+    "question_text": "In unicast routing, every route in an autonomous system is running an intradomain protocol.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Every router inside an autonomous system runs an intradomain protocol such as RIP or OSPF."
+    ]
+  },
+  {
+    "question_text": "Assume we have a plaintext of 1000 characters. How many keys do we need to encrypt or decrypt the message when using autokey cipher?",
+    "options": [
+      "1",
+      "500",
+      "1000",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "An autokey cipher uses one key per character, so 1000 characters need 1000 key values (the key stream)."
+    ]
+  },
+  {
+    "question_text": "VPN technology uses two simultaneous techniques to guarantee privacy for an organization: ________ and ___________.",
+    "options": [
+      "SSL; tunneling",
+      "IPSec; SSL",
+      "IPSec; tunneling",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "A VPN combines IPSec and tunneling."
+    ]
+  },
+  {
+    "question_text": "To translate other characters which are not in the ASCII set, Pretty Good Privacy (PGP) protocol uses Base-64 conversion.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "PGP uses Radix-64 (Base64) to turn non-ASCII data into ASCII."
+    ]
+  },
+  {
+    "question_text": "As frequency increases, the period ________.",
+    "options": [
+      "Decreases",
+      "Increases",
+      "Remains the same",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Period is $1/f$, so as frequency increases the period decreases."
+    ]
+  },
+  {
+    "question_text": "How many bits are in the divisor if we use CRC-8?",
+    "options": [
+      "8",
+      "16",
+      "9",
+      "4"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "CRC-8 uses a degree-8 polynomial, so the divisor has 9 bits."
+    ]
+  },
+  {
+    "question_text": "An Address Resolution Protocol (ARP) reply is normally _______.",
+    "options": [
+      "Broadcast",
+      "Multicast",
+      "Unicast",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "An ARP request is broadcast and the reply is sent unicast to the requester."
+    ]
+  },
+  {
+    "question_text": "___________ is an interdomain routing protocol using path vector routing.",
+    "options": [
+      "BGP",
+      "RIP",
+      "RIP",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "BGP is the interdomain path-vector protocol. RIP is distance vector."
+    ]
+  },
+  {
+    "question_text": "The following Internet is using OSPF protocol. What is the cost to reach to network N3 from router R1?\n\n![Figure for question 24](assets/231_final_q24_ospf.jpg)",
+    "options": [
+      "3",
+      "5",
+      "8",
+      "2"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The cost to N3 is read from the OSPF figure; the key marks 8."
+    ]
+  },
+  {
+    "question_text": "Given a ciphertext letter (M) and a key (02), select the corresponding plaintext letter.",
+    "options": [
+      "k",
+      "o",
+      "i",
+      "m"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Shifting M back by 2 gives K in a shift cipher (the key marks the option 'k')."
+    ]
+  },
+  {
+    "question_text": "How many chip sequences are required for a network of 129 stations?",
+    "options": [
+      "129",
+      "228",
+      "128",
+      "256"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "CDMA needs a Walsh table whose size is a power of 2 that is at least the number of stations: 256 for 129 stations."
+    ]
+  },
+  {
+    "question_text": "Stop-and-Wait ARQ belongs to:",
+    "options": [
+      "Noiseless channel",
+      "Noisy channel",
+      "Both (a) and (b)",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Stop-and-Wait ARQ is a protocol for noisy channels."
+    ]
+  },
+  {
+    "question_text": "If the codeword 01011 is sent and 01101 is received. What is the hamming distance?",
+    "options": [
+      "5",
+      "3",
+      "1",
+      "2"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "01011 and 01101 differ in two positions."
+    ]
+  },
+  {
+    "question_text": "The addresses used in an internet employing the TCP/IP protocols are:",
+    "options": [
+      "Physical",
+      "Specific",
+      "Port",
+      "Logical",
+      "All the above"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "TCP/IP uses physical, logical, port and specific addresses."
+    ]
+  },
+  {
+    "question_text": "S/MIME provides security in the:",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Physical layer"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "S/MIME works at the application layer."
+    ]
+  },
+  {
+    "question_text": "Consider the graph shown below and the use of Dijkstra’s algorithm to compute a least cost path from a to all destinations. Suppose that nodes b and d have already been added to the tree. What is the next node to be added to tree?\n\n![Figure for question 31](assets/231_final_q31_dijkstra.jpg)",
+    "options": [
+      "c",
+      "e",
+      "f",
+      "d"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Dijkstra adds next the node with the smallest cost that is not yet in the tree. The key marks e."
+    ]
+  },
+  {
+    "question_text": "What is the definition of a “good” path for a routing protocol?",
+    "options": [
+      "A high bandwidth path",
+      "A low delay path",
+      "A path that has a minimum number of hops",
+      "A path that has little or no congestion",
+      "Routing algorithms typically work with abstract link weights that could represent any of, or combinations of, all of the other answers Consider routers 2c and 2d in Autonomous System AS2 in the figure below. Indicate the flavor of BGP and the router from which each of 2c and 2d learns about the path to destination x."
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "Routing algorithms work with abstract link weights that can represent any of these metrics."
+    ]
+  },
+  {
+    "question_text": "How does router 2c learn of the path AS3, X to destination network X?\n\n![Figure for question 33](assets/231_final_q33_bgp.jpg)",
+    "options": [
+      "From 3a via iBGP",
+      "From 2c via iBGP",
+      "From x via eBGP",
+      "From 2c via eBGP",
+      "From 3a via eBGP"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "Router 2c learns the path from 3a (in AS3) over an eBGP session."
+    ]
+  },
+  {
+    "question_text": "How does router 2d learn of the path AS3, X to destination network X?\n\n![Figure for question 34](assets/231_final_q33_bgp.jpg)",
+    "options": [
+      "From 3a via iBGP",
+      "From 2c via iBGP",
+      "From x via eBGP",
+      "From 2c via eBGP",
+      "From 3a via eBGP"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Router 2d learns the path from router 2c over an iBGP session."
+    ]
+  },
+  {
+    "question_text": "Which of these properties is only a property of MAC addresses?",
+    "options": [
+      "This is a link-layer address",
+      "This address remains the same as a host moves from one network to another",
+      "This is a 48-bit address",
+      "All the above"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "All three properties are listed, and the key marks the 'all the above' option."
+    ]
+  },
+  {
+    "question_text": "What is the purpose of the Dynamic Host Configuration Protocol?",
+    "options": [
+      "To get the 48-bit link-layer MAC address associated with a network-layer IP address",
+      "To obtain an IP address for a host attaching to an IP network",
+      "To configure the set of available open ports (and hence well-known services) for a server",
+      "To configure the interface speed to be used, for hardware like Ethernet, which can be used at different speeds"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "DHCP gives a host an IP address when it joins a network."
+    ]
+  },
+  {
+    "question_text": "Which of the following routing protocol requires a map of the complete topology?",
+    "options": [
+      "Link state routing (LS)",
+      "Distance vector routing (DV),",
+      "Path vector routing (PV)",
+      "All the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Link-state routing needs the complete topology (a map). Distance-vector and path-vector routing do not."
+    ]
+  },
+  {
+    "question_text": "Why do e-mail applications typically not use the services of SSL/TLS and instead rely on either PGP or S/MIME?",
+    "options": [
+      "SSL/TLS requires a session, and emails do not establish sessions",
+      "SSL/TLS is not compatible with email protocols",
+      "PGP and S/MIME provide better encryption for email communication",
+      "SSL/TLS is only suitable for web-based communication, not for emails"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The key marks that SSL/TLS needs a session, and e-mail does not establish sessions."
+    ]
+  },
+  {
+    "question_text": "What is the primary purpose of sequence numbers in the Encapsulating Security Payload (ESP) protocol used in IPsec?",
+    "options": [
+      "To identify the source and destination IP addresses",
+      "To ensure the integrity of the payload",
+      "To facilitate routing of encrypted packets",
+      "To prevent replay attacks and maintain packet order"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "ESP sequence numbers prevent replay attacks and preserve packet order."
+    ]
+  },
+  {
+    "question_text": "In TCP, how many sequence numbers are consumed by each of the following segments: SYN, ACK, SYN+ACK, and Data (n bytes)?",
+    "options": [
+      "SYN: 1, ACK: 0, SYN+ACK: 1, Data (n bytes): n+1",
+      "SYN: 0, ACK: 1, SYN+ACK: 2, Data (n bytes): n",
+      "SYN: 1, ACK: 1, SYN+ACK: 2, Data (n bytes): n",
+      "SYN: 1, ACK: 0, SYN+ACK: 1, Data (n bytes): n"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "SYN and SYN+ACK each use one sequence number. A pure ACK uses none. n data bytes use n."
+    ]
+  },
+  {
+    "question_text": "In which Denial-of-Service (DoS) attack the attacker establishes a large number of half-open or fully open TCP connections at the target host?",
+    "options": [
+      "ACK flooding",
+      "Ping of Death",
+      "Teardrop Attack",
+      "Connection Flooding"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "In connection flooding the attacker opens many half-open or fully open TCP connections at the target."
+    ]
+  },
+  {
+    "question_text": "Which security service is most threatened by replaying and masquerading?",
+    "options": [
+      "Confidentiality",
+      "Integrity",
+      "Availability",
+      "Both A and B"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Replaying and masquerading threaten integrity (and authentication). The key marks integrity."
+    ]
+  },
+  {
+    "question_text": "Which of the following does not provide a non-repudiation service?",
+    "options": [
+      "Digital Signature",
+      "MAC",
+      "Both provide non-repudiation",
+      "Neither provides non-repudiation"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "A MAC uses a shared secret key, so it cannot provide non-repudiation. A digital signature can."
+    ]
+  },
+  {
+    "question_text": "Which IPSec protocol and mode are commonly used by VPN technology to encapsulate a private datagram, including its header, for secure communication?",
+    "options": [
+      "Authentication Header (AH) Protocol in transport mode",
+      "Authentication Header (AH) Protocol in tunnel mode",
+      "Encapsulating Security Payload (ESP) Protocol in transport mode",
+      "Encapsulating Security Payload (ESP) Protocol in tunnel mode"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "VPNs use ESP in tunnel mode to encapsulate the whole private datagram, header included."
+    ]
+  },
+  {
+    "question_text": "We can define the bandwidth-delay product (BDP) in a network as the number of packets that can be in the pipe during the round-trip time (RTT). What is the bandwidth-delay product if the bandwidth is 1 Gbps, RTT is 4 ms, and packet size is 10,000 bits.",
+    "options": [
+      "400 packets",
+      "40 packets",
+      "20 packets",
+      "40,000 packets"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "BDP = $10^9 \\text{ bps} \\times 0.004 \\text{ s} / 10{,}000 \\text{ bits} = 400$ packets."
+    ]
+  },
+  {
+    "question_text": "The period of a signal is 100 ms, its frequency in hertz is _________",
+    "options": [
+      "5 Hz",
+      "10 Hz",
+      "20 Hz",
+      "50 Hz"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "$f = 1/T = 1/0.1 = 10$ Hz."
+    ]
+  },
+  {
+    "question_text": "What is the bandwidth of the signal?\n\n![Figure for question 47](assets/231_final_q47_spectrum.jpg)",
+    "options": [
+      "25 Hz",
+      "150 Hz",
+      "155 Hz",
+      "180 Hz"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The key marks 25 Hz. The figure's spikes are 5 Hz apart."
+    ]
+  },
+  {
+    "question_text": "If the transmission rate is 50 pages per second and each page has 20 lines with 60 characters in each line, and assume one character requires 7 bits, what is the bit rate?",
+    "options": [
+      "420",
+      "6,000",
+      "72,000",
+      "420,000"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "$50 \\times 20 \\times 60 \\times 7 = 420{,}000$ bits per second."
+    ]
+  },
+  {
+    "question_text": "A digital signal has eight levels. How many bits are needed per level?",
+    "options": [
+      "2 bits",
+      "3 bits",
+      "4 bits",
+      "8 bits"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "$\\log_2 8 = 3$ bits per level."
+    ]
+  },
+  {
+    "question_text": "A sine wave is offset 1/4 cycle with respect to time 0. What is its phase in degrees?",
+    "options": [
+      "45",
+      "90",
+      "120",
+      "180"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "One quarter of a cycle is 90 degrees."
+    ]
+  }
+]

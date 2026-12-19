@@ -1,0 +1,403 @@
+[
+  {
+    "question_text": "When retrieving multiple objects from the same server, which connection strategy can impose a high overhead due to the server needing different buffers each time a connection is opened?",
+    "options": [
+      "Dynamic connection",
+      "Persistent connection",
+      "Nonpersistent connection",
+      "Parallel connection"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Non-persistent HTTP opens a new TCP connection (and allocates new buffers) for each object."
+    ]
+  },
+  {
+    "question_text": "Suppose that the header of a packet allows 6 bits to store the sequence number. What will be the sequence number assigned to the 64th segment?",
+    "options": [
+      "00",
+      "63",
+      "32",
+      "64"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "6 bits give sequence numbers 0–63. The 1st segment is 0, so the 64th segment is 63."
+    ]
+  },
+  {
+    "question_text": "Which TCP algorithm specifically reduces the rate of data transmission as part of its initial congestion control mechanism?",
+    "options": [
+      "Nagle's Algorithm",
+      "Slow Start",
+      "Karn's Algorithm",
+      "Congestion Avoidance"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Slow Start begins with a very small congestion window to probe the network gently. Nagle's algorithm is about small segments and Karn's about RTT estimation. This paper has no printed key, so this key is the transcriber's choice."
+    ]
+  },
+  {
+    "question_text": "The \"Content-Length\" header in HTTP response messages is important:",
+    "options": [
+      "To inform the client about the remaining space available at the receiver buffer",
+      "To inform the client the length of the server buffer",
+      "To inform the client of how many bytes compose the message body of an HTTP response",
+      "All of the above"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Content-Length gives the size in bytes of the response body."
+    ]
+  },
+  {
+    "question_text": "Which of the following is not a characteristic of POP3?",
+    "options": [
+      "POP3 is stateless across sessions",
+      "POP3 follows the client-server paradigm",
+      "POP3 allows users to access and manage their email remotely",
+      "POP3 supports synchronization of email across multiple user devices"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "POP3 normally downloads and deletes mail from the server, so it does not synchronize mail across several devices (IMAP does). Option c is also weak for POP3, so the key is the transcriber's choice (no printed key)."
+    ]
+  },
+  {
+    "question_text": "What does the Delayed ACK mechanism do in TCP?",
+    "options": [
+      "Delays sending an acknowledgment to group multiple segments",
+      "Immediately acknowledges every segment received",
+      "Avoids acknowledgment if no data is pending",
+      "Delays retransmission of lost segments"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A receiver waits briefly (up to about 500 ms) so a single ACK can acknowledge several segments."
+    ]
+  },
+  {
+    "question_text": "______ is a supplementary protocol that allows non-ASCII data to be sent through e-mail.",
+    "options": [
+      "SMPT",
+      "MIME",
+      "MPEG",
+      "POP"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "MIME encodes non-ASCII data into ASCII for e-mail."
+    ]
+  },
+  {
+    "question_text": "The socket address of the receiver contains:",
+    "options": [
+      "Destination IP address",
+      "Source IP address and Port",
+      "Destination Port",
+      "Destination IP address and Port"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "A socket address is an IP address plus a port, here the destination's."
+    ]
+  },
+  {
+    "question_text": "Correct order of the process of interaction between the Web Browser and Web Server is:\n\n(1) Web page is requested by the web browser using HTTP.\n(2) TCP connection is established by the web browser to the web server.\n(3) Requested webpage is sent back to the web browser using the HTTP.\n(4) Domain name is resolved by the web browser using the DNS (Domain Name System).",
+    "options": [
+      "1, 2, 3, 4",
+      "4, 1, 2, 3",
+      "4, 2, 1, 3",
+      "2, 4, 1, 3"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Resolve the name (DNS), open the TCP connection, send the HTTP request, then receive the HTTP response."
+    ]
+  },
+  {
+    "question_text": "If the window size is set to 8 and the sequence number field is 3 bits, what could happen in Go-Back-N?",
+    "options": [
+      "Sequence number ambiguity occurs",
+      "The window size is adjusted automatically",
+      "The network throughput is reduced",
+      "The sender stops transmitting"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Go-Back-N needs a send window of at most $2^m - 1 = 7$. With 8, a new packet could carry the same number as an old one, so the receiver cannot tell them apart."
+    ]
+  },
+  {
+    "question_text": "Currently, ______ is responsible for the management of Internet domain names and addresses.",
+    "options": [
+      "NIC",
+      "ICANN",
+      "ISOC",
+      "IEFE"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "ICANN manages domain names and IP address allocation."
+    ]
+  },
+  {
+    "question_text": "In a TCP/IP protocol suite, the compression of data is done in ______ layer.",
+    "options": [
+      "Presentation layer",
+      "Session layer",
+      "Application layer",
+      "Transport layer"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "TCP/IP has no separate presentation layer; compression is an application-layer function."
+    ]
+  },
+  {
+    "question_text": "In TCP, the sequence number for each segment is the number of the ______ byte (virtual byte) carried in that segment.",
+    "options": [
+      "First",
+      "Last",
+      "Middle",
+      "None of the choices is correct"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The sequence number is the number of the first byte of data in the segment."
+    ]
+  },
+  {
+    "question_text": "Which of the following segments carries one imaginary byte?",
+    "options": [
+      "FIN segment",
+      "PSH segment",
+      "SYN segment",
+      "ACK segment"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "A SYN segment consumes one sequence number (one imaginary byte) even though it carries no data. A FIN can also do so, but the paper has no printed key, so this is the transcriber's choice."
+    ]
+  },
+  {
+    "question_text": "TCP uses the following tools for error control:",
+    "options": [
+      "Time-out",
+      "Checksum",
+      "Acknowledgement",
+      "All the above",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "TCP error control uses checksums to detect corruption, acknowledgments and time-outs (retransmission)."
+    ]
+  },
+  {
+    "question_text": "Given non-ASCII data (11001000 10000001 00111000), the equivalent ASCII data using Base64 conversion is:",
+    "options": [
+      "\"y H D 4\"",
+      "\"y I E 4\"",
+      "\"M M I A D J\"",
+      "\"N N H / C I\""
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "110010 001000 000100 111000 = 50, 8, 4, 56, which map to y, I, E, 4."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is true about DNS caching?",
+    "options": [
+      "DNS caching provides for faster replies, if the reply to the query is found in the cache.",
+      "DNS caching provides prioritized access to the root servers, since the DNS request is from a local DNS cache.",
+      "DNS caching is helpful to reach the destination node when it changes the domain name.",
+      "DNS caching is helpful to reach the destination node when it changes IP address."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A cache lets the server answer repeated queries immediately."
+    ]
+  },
+  {
+    "question_text": "The HTTP request, conditional GET, is used for ______.",
+    "options": [
+      "Load distribution",
+      "Name to IP translation",
+      "Determining if a Web cache has an up-to-date copy of the requested object or not",
+      "Maintaining state across HTTP sessions"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "A conditional GET (If-Modified-Since) lets a cache check whether its copy is still current."
+    ]
+  },
+  {
+    "question_text": "In the TCP/IP protocol suite, a logical address is the identifier at the ______.",
+    "options": [
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Application layer"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The logical (IP) address is a network-layer identifier."
+    ]
+  },
+  {
+    "question_text": "When a TCP Receive Window closes (i.e., the application layer does not consume data at the receiver side), the following action executes:",
+    "options": [
+      "Left wall moves to the right; Right wall moves to the right",
+      "Left wall moves to the right; Right wall does not move",
+      "Left wall does not move; Right wall moves to the right",
+      "Left wall does not move; Right wall moves to the left"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Arriving data advances the left wall, but because the application is not consuming it no buffer is freed, so the right wall stays put and the window shrinks (closes)."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Error correction and retransmission**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "TCP (transport layer) corrects errors by retransmission."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Route determination**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The network layer chooses routes."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Establishes, manages, and terminates sessions**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "TCP/IP has no separate session layer; session functions are part of the application layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Flow control**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "End-to-end flow control is done by the transport layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Responsibility for carrying frames between adjacent nodes**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Data-link layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Provides user services such as e-mail and file transfer**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Application layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Ensures node-to-node transmission of data**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Data-link layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Mechanical and electrical interface to transmission media**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "Physical layer."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Process-to-Process delivery**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Transport layer, using port numbers."
+    ]
+  },
+  {
+    "question_text": "Which TCP/IP layer is responsible for the following function?\n\n**Transmits bits through transmission media**",
+    "options": [
+      "Application layer",
+      "Transport layer",
+      "Network layer",
+      "Data-link layer",
+      "Physical layer"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "Physical layer."
+    ]
+  }
+]

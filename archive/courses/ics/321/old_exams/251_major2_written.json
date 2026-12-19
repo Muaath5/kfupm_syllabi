@@ -1,0 +1,34 @@
+[
+  {
+    "question_text": "**Question 1(a) [5 pts].** Relational schema:\n\n```text\nS = STUDENT(sno, name, age, major, gpa)\nC = COURSE(cno, term, name, dept)\nI = INSTRUCTOR(ino, name, dept, area)\nT = TEACH(ino, cno, term)\nE = ENROLL(sno, cno, term, grade)\n```\n\nWrite a relational algebra query: List the student number (sno) and name of students who took ICS321 in the 251 term.",
+    "solution": "$$\\pi_{S.sno,\\,S.name}\\big(S \\bowtie_{S.sno=E.sno} (\\sigma_{E.cno=\\text{'ICS321'}\\ \\wedge\\ E.term=251}\\,E)\\big)$$"
+  },
+  {
+    "question_text": "**Question 1(b) [5 pts].** Relational schema:\n\n```text\nS = STUDENT(sno, name, age, major, gpa)\nC = COURSE(cno, term, name, dept)\nI = INSTRUCTOR(ino, name, dept, area)\nT = TEACH(ino, cno, term)\nE = ENROLL(sno, cno, term, grade)\n```\n\nWrite a relational algebra query: List all the course names and names of instructors who taught the course.",
+    "solution": "$$\\pi_{C.name,\\,I.name}\\big(C \\bowtie_{C.cno=T.cno} T \\bowtie_{T.ino=I.ino} I\\big)$$"
+  },
+  {
+    "question_text": "**Question 1(c) [5 pts].** Relational schema:\n\n```text\nS = STUDENT(sno, name, age, major, gpa)\nC = COURSE(cno, term, name, dept)\nI = INSTRUCTOR(ino, name, dept, area)\nT = TEACH(ino, cno, term)\nE = ENROLL(sno, cno, term, grade)\n```\n\nWrite a relational algebra query: List every instructor (ino and name) who has taught the student with sno = 123.",
+    "solution": "$$\\pi_{I.ino,\\,I.name}\\big((\\sigma_{sno=123}(E) \\bowtie_{E.cno=T.cno} T) \\bowtie_{T.ino=I.ino} I\\big)$$"
+  },
+  {
+    "question_text": "**Question 1(d) [5 pts].** Relational schema:\n\n```text\nS = STUDENT(sno, name, age, major, gpa)\nC = COURSE(cno, term, name, dept)\nI = INSTRUCTOR(ino, name, dept, area)\nT = TEACH(ino, cno, term)\nE = ENROLL(sno, cno, term, grade)\n```\n\nWrite a relational algebra query: List the names of courses which do not have an instructor.",
+    "solution": "$$\\pi_{C.name}(C) - \\pi_{C.name}\\big(C \\bowtie_{C.cno=T.cno} T\\big)$$"
+  },
+  {
+    "question_text": "**Question 1(e) [5 pts].** Relational schema:\n\n```text\nS = STUDENT(sno, name, age, major, gpa)\nC = COURSE(cno, term, name, dept)\nI = INSTRUCTOR(ino, name, dept, area)\nT = TEACH(ino, cno, term)\nE = ENROLL(sno, cno, term, grade)\n```\n\nWrite a relational algebra query: Count the students who have not taken ICS321.",
+    "solution": "$$\\gamma_{\\text{count}(sno)}\\big(\\pi_{sno}(S) - \\pi_{sno}(\\sigma_{E.cno=\\text{'ICS321'}}\\,E)\\big)$$"
+  },
+  {
+    "question_text": "**Question 2 [25 pts].** Create a Crow's foot ER diagram that correctly depicts the following requirements for a company that sells different products:\n\n- An invoice is created by a sales representative. The sales representative can create many invoices, but each invoice is associated with a single sales representative.\n- Each invoice is created for a single customer. However, each customer can have many invoices.\n- An invoice may include many lines, each of which describes one product bought by the customer.\n- Each product has product code, name, price.\n- Details of vendors who supply different products are also maintained.\n\nState any assumptions you make.",
+    "solution": "![Model answer](assets/251_exam2_q2_key_erd.jpg)\n\nThe diagram above is the key's model answer (the figure is reproduced from the key).\n\n- **SALESREP 1 — writes — N INVOICE**: a sales rep writes many invoices, and each invoice has exactly one rep (the foreign key SLSREP_NUM goes in INVOICE).\n- **CUSTOMER 1 — generates — N INVOICE**: each customer can have many invoices, and each invoice belongs to one customer.\n- **INVOICE 1 — contains — N INV_LINE**: an invoice contains many lines. INV_LINE is a weak (dependent) entity identified by the invoice number and the line number.\n- **INV_LINE N — is written in — 1 PRODUCT**: each line describes one product, and a product can appear on many lines.\n- **VENDOR 1 — supplies — N PRODUCT**: each product has one vendor in the model, and a vendor supplies many products.\n\nAssumption: a product is supplied by a single vendor. If a product could have several vendors, VENDOR—PRODUCT would be many-to-many and need a bridge entity."
+  },
+  {
+    "question_text": "**Question 3 [25 pts].** Map the following relational schema into an ER schema. This is part of a process known as reverse engineering, where a conceptual schema is created for an existing implemented database. State any assumptions you make.\n\n![Library schema](assets/251_exam2_q3_schema.jpg)",
+    "solution": "![Model answer](assets/251_exam2_q3_key_erd.jpg)\n\nThe diagram above is the key's model answer (reproduced from the key).\n\nHow the relations map back to entities and relationships:\n\n- **BOOK**(Book_id, Title, Publisher_name) is an entity. Its foreign key `Publisher_name` becomes a 1:N relationship *publishes* from PUBLISHER to BOOK.\n- **BOOK_AUTHORS**(Book_id, Author_name) is a multivalued attribute `Author` of BOOK (a separate relation because it is multivalued).\n- **PUBLISHER**(Name, Address, Phone) is an entity.\n- **LIBRARY_BRANCH**(Branch_id, Branch_name, Address) is an entity.\n- **BORROWER**(Card_no, Name, Address, Phone) is an entity.\n- **BOOK_COPIES**(Book_id, Branch_id, No_of_copies): a many-to-many relationship between BOOK and LIBRARY_BRANCH with the attribute `No_of_copies`.\n- **BOOK_LOANS**(Book_id, Branch_id, Card_no, Date_out, Due_date): a ternary relationship among BOOK, LIBRARY_BRANCH and BORROWER with attributes `Date_out` and `Due_date`.\n\nThe key's figure draws BOOK_COPIES and BOOK_LOANS as entities with attributes connected to the three main entities. Both drawings are accepted as long as the attributes and the cardinalities are right."
+  },
+  {
+    "question_text": "**Question 4 [25 pts].** Consider the relation $R = \\{A, B, C, D, E, F, G, H, I, J\\}$ and the functional dependencies\n\n$$\\{A,B\\}\\to\\{C\\},\\quad \\{A\\}\\to\\{D,E\\},\\quad \\{B\\}\\to\\{F\\},\\quad \\{F\\}\\to\\{G,H\\},\\quad \\{D\\}\\to\\{I,J\\}$$\n\n(a) What is the key for R?\n(b) Normalize R into 2NF and then 3NF relations (show your steps).",
+    "solution": "**(a)** The key is $\\{A, B\\}$. Its closure is everything: $A \\to D,E$ and then $D \\to I,J$; $B \\to F$ and then $F \\to G,H$; $\\{A,B\\} \\to C$. Neither $A$ nor $B$ alone determines all attributes.\n\n**(b)** *2NF*: remove partial dependencies on part of the key.\n\n- $R_1 = \\{A, B, C\\}$ (full dependency on $\\{A,B\\}$)\n- $R_2 = \\{A, D, E, I, J\\}$ (depends on $A$ only)\n- $R_3 = \\{B, F, G, H\\}$ (depends on $B$ only)\n\n*3NF*: remove transitive dependencies.\n\n- $R_1 = \\{A, B, C\\}$ stays.\n- $R_2$ splits into $R_{21} = \\{A, D, E\\}$ and $R_{22} = \\{D, I, J\\}$, because $A \\to D \\to I,J$.\n- $R_3$ splits into $R_{31} = \\{B, F\\}$ and $R_{32} = \\{F, G, H\\}$, because $B \\to F \\to G,H$."
+  }
+]

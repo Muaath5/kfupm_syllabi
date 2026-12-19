@@ -1,0 +1,492 @@
+[
+  {
+    "question_text": "Match the statement with the correct term:\n\nThe number of index entries per block is called the ________ of a multi-level index.",
+    "options": [
+      "In a heap table",
+      "Fan-out",
+      "Table cluster",
+      "Block",
+      "Flash memory"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this statement with **Fan-out**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ is a file containing column values, along with pointers to rows containing the column value.",
+    "options": [
+      "In a heap table",
+      "Table cluster",
+      "Block",
+      "A single-level index",
+      "Fan-out"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this statement with **A single-level index**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________, rows are assigned to buckets.",
+    "options": [
+      "In a heap table",
+      "Table cluster",
+      "Block",
+      "Fan-out",
+      "In a hash table"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this statement with **In a hash table**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ is the time required to access the first byte in a read or write operation.",
+    "options": [
+      "In a heap table",
+      "Table cluster",
+      "Access time",
+      "Block",
+      "Fan-out"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this statement with **Access time**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________, no order is imposed on rows, and the database maintains a list of blocks assigned to the table, along with the address of the first available space for inserts.",
+    "options": [
+      "In a heap table",
+      "Table cluster",
+      "Block",
+      "Fan-out",
+      "Flash memory"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **In a heap table**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nDatabases and file systems use a uniform size, called a ________, when transferring data between main memory and storage media.",
+    "options": [
+      "In a heap table",
+      "Table cluster",
+      "Fan-out",
+      "Flash memory",
+      "Block"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this statement with **Block**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ groups data in ________, usually between 2 kilobytes and 16 kilobytes.",
+    "options": [
+      "In a heap table",
+      "Table cluster",
+      "Block",
+      "Flash memory",
+      "Fan-out"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this statement with **Flash memory**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ is the speed at which data is read or written, following initial access.",
+    "options": [
+      "In a heap table",
+      "Transfer rate",
+      "Table cluster",
+      "Block",
+      "Fan-out"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this statement with **Transfer rate**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ minimizes block transfers as relational databases store an entire row within one block.",
+    "options": [
+      "Row-oriented storage",
+      "In a heap table",
+      "Table cluster",
+      "Block",
+      "Fan-out"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **Row-oriented storage**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________, each block stores values for a single column only. It benefits analytic applications.",
+    "options": [
+      "In column-oriented storage",
+      "In a heap table",
+      "Table cluster",
+      "Block",
+      "Fan-out"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **In column-oriented storage**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ are also called multi-tables and interleave rows of two or more tables in the same storage area.",
+    "options": [
+      "In a heap table",
+      "Block",
+      "Table cluster",
+      "Fan-out",
+      "Flash memory"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this statement with **Table cluster**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________, if an indexed value appears at a higher level, the value is not repeated at lower levels.",
+    "options": [
+      "In a heap table",
+      "Table cluster",
+      "Block",
+      "Fan-out",
+      "In a B-tree"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this statement with **In a B-tree**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________, if an indexed value appears at a higher level, the value is repeated at lower levels.",
+    "options": [
+      "In a heap table",
+      "Table cluster",
+      "In a B+-tree",
+      "Block",
+      "Fan-out"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this statement with **In a B+-tree**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nIn an online bank application that transfers funds from a checking account to a savings account, if a debit is made successfully from the checking account, the ________ property ensures that the corresponding credit is made to the savings account.",
+    "options": [
+      "isolation",
+      "durability",
+      "atomicity",
+      "consistency",
+      "In a heap table"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Atomicity: all of a transaction happens or none of it does."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nIn an online bank application that transfers funds from a checking account to a savings account, the ________ property ensures that another transaction sees the transferred funds in one account or the other, but not in both, nor in neither.",
+    "options": [
+      "durability",
+      "isolation",
+      "consistency",
+      "atomicity",
+      "In a heap table"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Isolation: concurrent transactions do not see each other's partial effects."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nIn an online bank application that transfers funds from a checking account to a savings account, the ________ property ensures that the changes made to each account will not be lost due to a computer failure.",
+    "options": [
+      "isolation",
+      "consistency",
+      "atomicity",
+      "durability",
+      "In a heap table"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Durability: committed changes survive a failure."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nIn which isolation level can dirty reads occur?",
+    "options": [
+      "Read uncommitted",
+      "Serializable",
+      "Repeatable read",
+      "Read committed",
+      "In a heap table"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **Read uncommitted**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nWhich isolation level prevents dirty and non-repeatable reads?",
+    "options": [
+      "Serializable",
+      "Repeatable read",
+      "Read committed",
+      "Read uncommitted",
+      "In a heap table"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this statement with **Repeatable read**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nWhich isolation level prevents dirty reads?",
+    "options": [
+      "Serializable",
+      "Repeatable read",
+      "Read uncommitted",
+      "Read committed",
+      "In a heap table"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this statement with **Read committed**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nWhich isolation level prevents dirty, non-repeatable, and phantom reads?",
+    "options": [
+      "Repeatable read",
+      "Read committed",
+      "Read uncommitted",
+      "In a heap table",
+      "Serializable"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this statement with **Serializable**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ is a recovery technique that creates a nearly synchronized backup of the primary database on another database server.",
+    "options": [
+      "Cold backup",
+      "In a heap table",
+      "Hot backup",
+      "Table cluster",
+      "Block"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this statement with **Hot backup**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nA ________ is a schedule in which transactions are executed one at a time.",
+    "options": [
+      "nonrecoverable",
+      "serial",
+      "cascading",
+      "strict",
+      "conflict"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this statement with **serial**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nOperations in different transactions ________ when the order of the operations may affect the result.",
+    "options": [
+      "serial",
+      "nonrecoverable",
+      "cascading",
+      "strict",
+      "conflict"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this statement with **conflict**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nIn a ________ schedule, one or more transactions cannot be rolled back.",
+    "options": [
+      "serial",
+      "cascading",
+      "strict",
+      "nonrecoverable",
+      "conflict"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this statement with **nonrecoverable**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ is permission for one transaction to read or write data.",
+    "options": [
+      "A shared lock",
+      "A lock",
+      "An exclusive lock",
+      "Lock scope",
+      "Two-phase locking"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this statement with **A lock**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ allows a transaction to read, but not write, data.",
+    "options": [
+      "A lock",
+      "An exclusive lock",
+      "Lock scope",
+      "A shared lock",
+      "Two-phase locking"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this statement with **A shared lock**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ allows a transaction to read and write data.",
+    "options": [
+      "An exclusive lock",
+      "A lock",
+      "A shared lock",
+      "Lock scope",
+      "Two-phase locking"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **An exclusive lock**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ is the collection of data reserved by a lock.",
+    "options": [
+      "A lock",
+      "A shared lock",
+      "Lock scope",
+      "An exclusive lock",
+      "Two-phase locking"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this statement with **Lock scope**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ is a specific locking technique that ensures serializable transactions.",
+    "options": [
+      "A lock",
+      "A shared lock",
+      "An exclusive lock",
+      "Lock scope",
+      "Two-phase locking"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this statement with **Two-phase locking**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nEach transaction requests all locks when the transaction starts. This is ________.",
+    "options": [
+      "A lock",
+      "Aggressive locking",
+      "A shared lock",
+      "An exclusive lock",
+      "Lock scope"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this statement with **Aggressive locking**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nIn a ________ schedule, rollback of one transaction forces rollback of other transactions.",
+    "options": [
+      "cascading",
+      "serial",
+      "nonrecoverable",
+      "strict",
+      "conflict"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **cascading**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\nIn a ________ schedule, rollback of one transaction never forces rollback of other transactions.",
+    "options": [
+      "serial",
+      "nonrecoverable",
+      "strict",
+      "cascading",
+      "conflict"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this statement with **strict**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ execute concurrent transactions without locks and, instead, detect and resolve conflicts when transactions commit.",
+    "options": [
+      "A lock",
+      "A shared lock",
+      "An exclusive lock",
+      "Optimistic techniques",
+      "Lock scope"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this statement with **Optimistic techniques**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ restores all transactions that were committed or rolled back since the last checkpoint.",
+    "options": [
+      "The redo phase",
+      "The undo phase",
+      "In a heap table",
+      "Table cluster",
+      "Block"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **The redo phase**."
+    ]
+  },
+  {
+    "question_text": "Match the statement with the correct term:\n\n________ rolls back transactions that were neither committed nor rolled back.",
+    "options": [
+      "The redo phase",
+      "In a heap table",
+      "The undo phase",
+      "Table cluster",
+      "Block"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this statement with **The undo phase**."
+    ]
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "A sorting algorithm is called *in place* if it does not require auxiliary storage for the elements to be sorted. Which of these sorting algorithms are both **stable and in place**?\n\nThe original question allows more than one correct choice, so here the choices are combined.",
+    "options": [
+      "Bubble sort and insertion sort",
+      "Quick sort and radix sort",
+      "Merge sort and radix sort",
+      "Bubble sort and quick sort",
+      "Insertion sort and merge sort"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Bubble sort and insertion sort are stable and need only O(1) extra space. Quick sort is in place but not stable. Radix sort and merge sort are stable but need auxiliary storage."
+    ]
+  },
+  {
+    "question_text": "Which of the following arrays represent a max-heap?\n\n1. `2 5 3 9 6 4 12 11 10 9 8 7`\n2. `12 9 8 7 6 6 3 3 3`\n3. `15 14 7 12 13 6 11 5 4 3 2 1`\n4. `1`\n5. `8 2 5 1 3 10 12 6 5 1`\n\nThe original question allows more than one correct choice, so here the choices are combined.",
+    "options": [
+      "2 and 4",
+      "1 and 2",
+      "2 and 3",
+      "3 and 5",
+      "1, 2 and 4"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Array 2 satisfies parent ≥ children everywhere, and a single element is trivially a heap. Array 1 has root 2 smaller than its children. In array 3, 7 is smaller than its child 11. In array 5, 2 is smaller than its child 3."
+    ]
+  },
+  {
+    "question_text": "The time complexity of the dynamic programming algorithm that solves the integer (0-1) knapsack problem for $n$ items and capacity $C$ is\n\nThe original question allows more than one correct choice, so here the choices are combined.",
+    "options": [
+      "$\\Theta(nC)$, which is also $O(nC)$ and $\\Omega(nC)$",
+      "$O(n)$ only",
+      "$O(C)$ only",
+      "$\\Theta(n+C)$",
+      "$\\Theta(n \\log C)$"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The table has $n \\times C$ entries and each takes constant time, so the running time is $\\Theta(nC)$. That makes the bounds $O(nC)$ and $\\Omega(nC)$ true as well."
+    ]
+  },
+  {
+    "question_text": "In the following piece of code\n\n```text\ncount := 0;\nwhile n >= 1 do\n    for j := 1 to n do\n        execute_algorithm_x(j);\n        count := count + 1;\n    end for\n    n := n / 2;\nend while\nreturn count;\n```\n\nif `execute_algorithm_x(k)` costs $k$ operations, the code runs in",
+    "options": [
+      "$\\Theta(n^2)$",
+      "$\\Theta(n^3)$",
+      "$\\Theta(n^2 \\log n)$",
+      "$\\Theta(n \\log n)$",
+      "none of the above"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "One pass of the for loop costs $1+2+\\dots+n = n(n+1)/2$. The passes are for $n, n/2, n/4, \\dots$, giving $\\frac{n^2}{2}(1 + \\frac14 + \\frac1{16} + \\dots) = \\Theta(n^2)$."
+    ]
+  },
+  {
+    "question_text": "Algorithm SELECT for finding the $k$th smallest element belongs to which type of algorithms?",
+    "options": [
+      "Divide and conquer algorithms",
+      "Greedy algorithms",
+      "Dynamic programming algorithms",
+      "Intractable algorithms",
+      "Brute-force algorithms"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "SELECT (median of medians) splits the input, solves a smaller subproblem recursively and discards the rest. This is divide and conquer. The paper also lists induction-based, which fits in a loose sense.\n\n*This paper has no printed key. The answer was worked out by the transcriber.*"
+    ]
+  },
+  {
+    "question_text": "True or false: If Algorithm A runs in $\\Theta(n^2)$ and Algorithm B runs in $\\Theta(\\log n)$, then Algorithm B will always run faster than Algorithm A, regardless of the input size $n$.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Asymptotic bounds only describe large $n$. B is faster only for sufficiently large $n$: constants can make A faster on small inputs.\n\n*This paper has no printed key. The answer was worked out by the transcriber.*"
+    ]
+  },
+  {
+    "question_text": "True or false: The average case time complexity of Dijkstra's algorithm for the single source shortest path problem in a directed weighted graph with $n$ vertices and $m$ edges is in $\\Omega(n \\log n)$ when using a simple array to hold the distance values.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "With an array the running time is $\\Theta(n^2 + m)$, which grows at least as fast as $n \\log n$, so the statement is true (it is a lower bound, not a tight one).\n\n*This paper has no printed key. The answer was worked out by the transcriber.*"
+    ]
+  },
+  {
+    "question_text": "True or false: Radix sort can sort $n$ integers in the range $[1..2^n]$ in $\\Theta(n \\log n)$ time.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Each number has $n$ bits. With binary digits that is $n$ passes of a $\\Theta(n)$ counting sort, so $\\Theta(n^2)$. (If the range were polynomial in $n$, radix sort would take $\\Theta(n)$.)\n\n*This paper has no printed key. The answer was worked out by the transcriber.*"
+    ]
+  },
+  {
+    "question_text": "True or false: The space complexity of Strassen's Algorithm for multiplying two $2^n \\times 2^n$ matrices is $\\Theta(2^n)$.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Just storing a $2^n \\times 2^n$ matrix takes $2^{2n} = 4^n$ entries, so the space is $\\Theta(4^n)$.\n\n*This paper has no printed key. The answer was worked out by the transcriber.*"
+    ]
+  },
+  {
+    "question_text": "True or false: If a problem $x$ belongs to class P, then the complement problem $\\bar{x}$ also has to belong to class P.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A polynomial-time algorithm for $x$ can be run and its answer flipped, so P is closed under complement.\n\n*This paper has no printed key. The answer was worked out by the transcriber.*"
+    ]
+  },
+  {
+    "question_text": "True or false: With respect to the disjoint sets data structure, using the union-by-rank heuristic guarantees that the union operation between two vertices in the forest is carried out in $O(1)$.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Union by rank keeps trees shallow ($O(\\log n)$ height), but a union of two vertices first needs two find-set operations, so it costs $O(\\log n)$.\n\n*This paper has no printed key. The answer was worked out by the transcriber.*"
+    ]
+  },
+  {
+    "question_text": "True or false: The fractional knapsack problem is an example of a problem belonging to the class NP.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The fractional knapsack is solved in polynomial time by a greedy algorithm, so it is in P. (Strictly, $P \\subseteq NP$, but the intended point is that it is easy, unlike 0-1 knapsack.) The key is the transcriber's reading."
+    ]
+  },
+  {
+    "question_text": "True or false: The solution to the recurrence $T(n) = 4T(2n/3) + n^2$ (with $T(1)=1$) is $T(n) = \\Theta(n^2)$.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Here $a = 4$ and $b = 3/2$, so $n^{\\log_b a} = n^{\\log_{1.5} 4} \\approx n^{3.42}$, which is larger than $n^2$. By the master theorem $T(n) = \\Theta(n^{\\log_{3/2} 4})$.\n\n*This paper has no printed key. The answer was worked out by the transcriber.*"
+    ]
+  },
+  {
+    "question_text": "True or false: Let Problem $A$ be a decision problem. If Vertex Cover $\\leq_{polynomial} A$, then $A$ is NP-Hard.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Vertex Cover is NP-complete, so every NP problem reduces to it. Composing the reductions shows every NP problem reduces to $A$.\n\n*This paper has no printed key. The answer was worked out by the transcriber.*"
+    ]
+  },
+  {
+    "question_text": "True or false: A language that is recursively enumerable has a TM that halts on all inputs, accepting only those strings in the language.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "That describes a *recursive* language. A recursively enumerable language has a TM that halts and accepts exactly the strings in the language, but it may loop forever on strings that are not in it.\n\n*This paper has no printed key. The answer was worked out by the transcriber.*"
+    ]
+  }
+]

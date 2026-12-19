@@ -1,0 +1,428 @@
+[
+  {
+    "question_text": "True or false: If a primary key is composite key, one of its component attributes can be null.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "No component of a primary key may be null."
+    ]
+  },
+  {
+    "question_text": "True or false: The SQL keyword “DISTINCT” in a SELECT statement retrieves unique values from a column.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "DISTINCT removes duplicate rows from the result."
+    ]
+  },
+  {
+    "question_text": "True or false: Deleting a row from a relation may cause referential integrity constraint violations.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "If other rows reference the deleted row, their foreign keys would dangle."
+    ]
+  },
+  {
+    "question_text": "True or false: DML (Data Manipulation Language) is used to create and alter tables and databases.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "That is DDL. DML retrieves and modifies the data."
+    ]
+  },
+  {
+    "question_text": "True or false: When you use NOT NULL, the DBMS will reject any attempt to insert a null in the column.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "That is what NOT NULL enforces."
+    ]
+  },
+  {
+    "question_text": "True or false: If WHERE is used with GROUP BY, WHERE is applied after GROUP BY.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "WHERE filters rows before grouping. HAVING filters groups after grouping."
+    ]
+  },
+  {
+    "question_text": "True or false: Portability through the SQL standard allows queries to work on many database systems.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The SQL standard is what makes queries portable."
+    ]
+  },
+  {
+    "question_text": "True or false: NULL as an operand with an arithmetic operator results in NULL.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Any arithmetic with NULL yields NULL."
+    ]
+  },
+  {
+    "question_text": "True or false: The EXISTS operator returns TRUE if a subquery selects at least one row and FALSE otherwise.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "That is the definition of EXISTS."
+    ]
+  },
+  {
+    "question_text": "True or false: A view table is a table name associated with a SELECT statement, called the view query.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A view stores a query, not data."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nTables: INSTRUCTOR(ID, NAME, Salary) with rows (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000), and SUBJECT(CODE, NAME, LID) with rows (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333).\n\nBusiness rule: an instructor's salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nINSERT INTO INSTRUCTOR VALUES (777, 'Salem', 20000)\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "ID 777 is new, the salary 20000 is within the allowed range, and no foreign key is involved."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nTables: INSTRUCTOR(ID, NAME, Salary) with rows (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000), and SUBJECT(CODE, NAME, LID) with rows (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333).\n\nBusiness rule: an instructor's salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nINSERT INTO INSTRUCTOR VALUES (111, 'Saeed', 25000)\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "ID 111 already exists (primary key, entity integrity) and 25000 is above the allowed maximum (domain)."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nTables: INSTRUCTOR(ID, NAME, Salary) with rows (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000), and SUBJECT(CODE, NAME, LID) with rows (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333).\n\nBusiness rule: an instructor's salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nUPDATE INSTRUCTOR SET ID=222 WHERE ID=333\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 5,
+    "explanation": [
+      "ID 222 already exists (entity integrity), and changing 333 leaves SUBJECT rows with LID 333 pointing at nothing (referential integrity)."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nTables: INSTRUCTOR(ID, NAME, Salary) with rows (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000), and SUBJECT(CODE, NAME, LID) with rows (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333).\n\nBusiness rule: an instructor's salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nUPDATE SUBJECT SET LID = 444 WHERE LID = 222\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "444 is an existing instructor, so nothing is violated."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nTables: INSTRUCTOR(ID, NAME, Salary) with rows (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000), and SUBJECT(CODE, NAME, LID) with rows (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333).\n\nBusiness rule: an instructor's salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nDELETE FROM INSTRUCTOR WHERE ID=222\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "SUBJECT row ICS321 still references instructor 222 (referential integrity)."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nTables: INSTRUCTOR(ID, NAME, Salary) with rows (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000), and SUBJECT(CODE, NAME, LID) with rows (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333).\n\nBusiness rule: an instructor's salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nINSERT INTO INSTRUCTOR VALUES (NULL, 'Ahmed', 15000)\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "A primary key cannot be NULL (entity integrity). The salary is fine."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nTables: INSTRUCTOR(ID, NAME, Salary) with rows (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000), and SUBJECT(CODE, NAME, LID) with rows (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333).\n\nBusiness rule: an instructor's salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nINSERT INTO INSTRUCTOR VALUES (888, 'Amin', 50000)\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The salary 50000 is outside 10000 to 20000 (domain)."
+    ]
+  },
+  {
+    "question_text": "Which constraint(s) does this statement violate?\n\nTables: INSTRUCTOR(ID, NAME, Salary) with rows (111, Khalid, 11000), (222, Ali, 10000), (333, Fahd, 15000), (444, Hani, 12000), and SUBJECT(CODE, NAME, LID) with rows (ICS104, Python, 333), (ICS202, Data Structures, 111), (ICS321, Databases, 222), (ICS431, Operating Systems, 333).\n\nBusiness rule: an instructor's salary must be between 10000 and 20000, and SUBJECT.LID is a foreign key to INSTRUCTOR.ID.\n\n```sql\nUPDATE SUBJECT SET LID = 878 WHERE LID = 111\n```",
+    "options": [
+      "No violation",
+      "Entity integrity",
+      "Domain (allowed values)",
+      "Referential integrity",
+      "Entity integrity and Domain",
+      "Entity integrity and Referential integrity"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "There is no instructor 878, so the foreign key is violated (referential integrity)."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nA column (or group of columns) in one table that refers to the primary key of another table",
+    "options": [
+      "Foreign key",
+      "File System",
+      "Binary",
+      "Delete",
+      "Analog data"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **Foreign key**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nVisualize entities, relationships, and attributes in conceptual design",
+    "options": [
+      "Entity Relationship Diagrams",
+      "DBMS",
+      "Alter",
+      "Constraints",
+      "File System"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **Entity Relationship Diagrams**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nThis SQL clause supports adding, changing and deleting a column in a table.",
+    "options": [
+      "NULL",
+      "Create",
+      "Primary key",
+      "Alter",
+      "Programming Language"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this statement with **Alter**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nIf an employee is deleted, then ________ delete, automatically deletes all rows in all the tables which correspond to that employee.",
+    "options": [
+      "Cascade",
+      "Spatial",
+      "Key",
+      "Conceptual Model",
+      "Programming Language"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **Cascade**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nSpecifies how data is stored on physical media",
+    "options": [
+      "Physical Design",
+      "Drop Database",
+      "Relational Model",
+      "Update",
+      "Spatial"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **Physical Design**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nConsists of tables where each table is made up of rows or tuples, and columns or attributes.",
+    "options": [
+      "Auto Increment",
+      "Relational Model",
+      "Physical Design",
+      "Cascade",
+      "Update"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this statement with **Relational Model**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nTo delete a database permanently and remove all its data, we use ________.",
+    "options": [
+      "Binary",
+      "Drop Database",
+      "Delete",
+      "Analog data",
+      "Auto Increment"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The printed key matches this statement with **Drop Database**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nConsists of two or more columns, especially when no single column is unique alone",
+    "options": [
+      "Analog data",
+      "Auto Increment",
+      "Composite Primary Key",
+      "Physical Design",
+      "Cascade"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this statement with **Composite Primary Key**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nSoftware to read or write data, keep it secure, consistent, and always available",
+    "options": [
+      "Create",
+      "Primary key",
+      "DBMS",
+      "Delete",
+      "Analog data"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this statement with **DBMS**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nAdded to tables and columns in a database to ensure data is accurate, reliable, and follows certain rules",
+    "options": [
+      "Programming Language",
+      "Alter",
+      "Auto Increment",
+      "Constraints",
+      "Physical Design"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The printed key matches this statement with **Constraints**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nContinuous signals on physical media",
+    "options": [
+      "Structured Query Language",
+      "Drop Database",
+      "Relational Model",
+      "Update",
+      "Analog data"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this statement with **Analog data**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nNot the same as zero, an empty string, or any actual value",
+    "options": [
+      "Cascade",
+      "Entity Relationship Diagrams",
+      "NULL",
+      "Foreign key",
+      "Key"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The printed key matches this statement with **NULL**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nMany databases support automatically numbering the primary key for each new row.",
+    "options": [
+      "Update",
+      "Spatial",
+      "Create",
+      "Primary key",
+      "Auto Increment"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The printed key matches this statement with **Auto Increment**."
+    ]
+  },
+  {
+    "question_text": "Which term matches this statement?\n\nLanguage for creating, managing, and querying data in relational databases",
+    "options": [
+      "Structured Query Language",
+      "Analog data",
+      "Auto Increment",
+      "Drop Database",
+      "Relational Model"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The printed key matches this statement with **Structured Query Language**."
+    ]
+  }
+]
