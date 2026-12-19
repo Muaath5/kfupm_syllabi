@@ -1,6 +1,6 @@
 # KFUPM Course Archive
 
-An unofficial student archive of KFUPM course syllabi, exams, books, and study materials. Compare the published degree plans for CS, SWE, COE, AICS, SDE, DSE, EE, ME, Bioengineering, Chemical Engineering, and Aerospace Engineering.
+An unofficial student archive of KFUPM course syllabi, exams, books, and study materials. Compare the published degree plans for CS, SWE, COE, AICS, SDE, DSE, EE, ME, ISE, Bioengineering, Chemical Engineering, and Aerospace Engineering.
 
 Course materials live under [`archive/courses/`](archive/courses/), with a lowercase department folder and a course number folder. The builder, configuration, and layouts live at the repository root. GitHub Actions builds `dist/` and deploys it to [syllabi.muaath.dev](https://syllabi.muaath.dev).
 

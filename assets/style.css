@@ -247,3 +247,8 @@ footer { display: flex; justify-content: center; padding: 35px 0; }
   #print-area .markdown pre { white-space: pre-wrap; background: #eee; color: black; }
   #print-area li { break-inside: avoid; margin-top: 4px; }
 }
+
+/* Developer mode (cookie kfupm_dev=1, toggled by ten quick clicks on Reset filters) */
+html:not([data-dev="1"]) [data-dev-only] { display: none !important; }
+html[data-dev="1"] [data-non-dev] { display: none !important; }
+.dev-toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 50; padding: 10px 18px; border-radius: 999px; background: var(--green); color: #fff; font-size: .95rem; box-shadow: 0 4px 16px rgba(0,0,0,.25); }

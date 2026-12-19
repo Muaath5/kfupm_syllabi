@@ -98,5 +98,14 @@
       "ae_internship_2026"
     ],
     "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=86"
+  },
+  {
+    "id": "ise",
+    "title": "Industrial and Systems Engineering",
+    "department": "ISE",
+    "plan_ids": [
+      "ise_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=110"
   }
 ]

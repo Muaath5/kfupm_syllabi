@@ -1,0 +1,317 @@
+{
+  "id": "ise_summer_2026",
+  "major_id": "ise",
+  "title": "Industrial and Systems Engineering",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=110",
+  "checked_on": "2026-12-19",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ce101",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise205",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mse201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mse202",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee236",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ise315",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me322",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "me323",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "cie301",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "cie305",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise303",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise320",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise324",
+          "credits": 2
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias",
+          "code": "IAS xxx"
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "ise307",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise321",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise391",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ise499",
+          "credits": 0
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective",
+          "credits": 3,
+          "group": "technical",
+          "code": "XE xxx"
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ise399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ise402",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise405",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise411",
+          "credits": 0
+        },
+        {
+          "kind": "elective",
+          "label": "ISE Elective I",
+          "credits": 3,
+          "group": "ise",
+          "code": "ISE 4xx"
+        },
+        {
+          "kind": "elective",
+          "label": "ISE Elective II",
+          "credits": 3,
+          "group": "ise",
+          "code": "ISE 4xx"
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ise412",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise422",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs",
+          "code": "GS xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "ISE Elective III",
+          "credits": 3,
+          "group": "ise",
+          "code": "ISE 4xx"
+        },
+        {
+          "kind": "elective",
+          "label": "ISE Elective IV",
+          "credits": 3,
+          "group": "ise",
+          "code": "ISE 4xx"
+        }
+      ]
+    }
+  ],
+  "credits": 129
+}

@@ -6628,5 +6628,141 @@
       "coe233",
       "ics344"
     ]
+  },
+  {
+    "credits": 2,
+    "department": "CE",
+    "number": "101",
+    "title": "Engineering Graphics",
+    "description": "Introduces drafting as the language of engineering. Covers freehand sketching, orthographic, sectional and auxiliary views, dimensioning, working drawings, and an overview of computer graphics. For non-CE students.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE101"
+  },
+  {
+    "credits": 3,
+    "department": "ISE",
+    "number": "205",
+    "title": "Engineering Probability and Statistics",
+    "description": "Covers data description, basic probability, random variables and probability distributions, joint distributions, covariance and correlation, sampling distributions, and point estimation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE205",
+    "prerequisites": [
+      "math102"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "ISE",
+    "number": "315",
+    "title": "Engineering Statistics",
+    "description": "Reviews estimation and covers one- and two-sample hypothesis tests, simple and multiple linear regression, single-factor experiments with ANOVA, and multi-factor designs with engineering case studies.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE315",
+    "requirements_note": "Prerequisite options: ISE205 or STAT319 or STAT201."
+  },
+  {
+    "credits": 3,
+    "department": "ISE",
+    "number": "320",
+    "title": "Quality Control and Industrial Statistics",
+    "description": "Introduces quality control and process improvement. Covers cost of quality, variation, statistical process control, control charts for variables and attributes, process capability, and acceptance sampling.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE320",
+    "requirements_note": "Prerequisite options: ISE315 or ISE325; the bulletin marks both as allowed concurrently."
+  },
+  {
+    "credits": 2,
+    "department": "ISE",
+    "number": "324",
+    "title": "Work and Process Improvements",
+    "description": "Covers methods design and work measurement, process and operation analysis, introductory human engineering, standardization, predetermined motion-time systems, standard data, and work sampling.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE324",
+    "requirements_note": "Prerequisite options: ISE205 or STAT319 or STAT201."
+  },
+  {
+    "credits": 3,
+    "department": "ISE",
+    "number": "321",
+    "title": "Optimization Methods",
+    "description": "Formulates engineering and planning problems as integer or nonlinear programs. Covers cutting planes, branch and bound, optimality conditions, and algorithms for unconstrained and constrained problems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE321",
+    "prerequisites": [
+      "ise303"
+    ]
+  },
+  {
+    "credits": 2,
+    "department": "ISE",
+    "number": "391",
+    "title": "Industrial Engineering Design",
+    "description": "Introduces engineering design: problem formulation, the design process, quality function deployment, generating and evaluating alternatives, and communication. Includes a team project in a manufacturing or service setting.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE391",
+    "requirements_note": "Prerequisites: (ISE205 or STAT319 or STAT201) and ENGL214."
+  },
+  {
+    "credits": 0,
+    "department": "ISE",
+    "number": "499",
+    "title": "Seminars",
+    "description": "Builds awareness of contemporary issues in the discipline and beyond through required seminars, workshops, professional meetings, and industrial visits.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE499"
+  },
+  {
+    "credits": 1,
+    "department": "ISE",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "An eight-week industrial training program approved by the department, ending with a required report on the student's work.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE399",
+    "prerequisites": [
+      "engl214"
+    ],
+    "requirements_note": "Also requires junior standing or department approval."
+  },
+  {
+    "credits": 3,
+    "department": "ISE",
+    "number": "402",
+    "title": "Production Systems and Inventory Control",
+    "description": "Covers production organization, forecasting, product and process design, inventory systems with known and random demand, scheduling and line balancing, capacity planning, MRP, and case studies.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE402",
+    "requirements_note": "Prerequisites: (ISE303 and (ISE205 or STAT319 or STAT201)) or (MATH106, OM210 and OM311)."
+  },
+  {
+    "credits": 3,
+    "department": "ISE",
+    "number": "405",
+    "title": "Stochastic Systems Simulation",
+    "description": "Covers discrete-event simulation modeling, queuing models, simulation languages, random-number and random-variate generation, output analysis, and model validation, with a lab on real case studies.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE405",
+    "requirements_note": "Prerequisite options: ISE315 or ISE325."
+  },
+  {
+    "credits": 0,
+    "department": "ISE",
+    "number": "411",
+    "title": "Senior Design Project I",
+    "description": "First of two multidisciplinary capstone courses. Students form teams, define projects, and learn project management.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE411"
+  },
+  {
+    "credits": 3,
+    "department": "ISE",
+    "number": "422",
+    "title": "Facility Layout and Location",
+    "description": "Introduces facility planning: material handling, facility location and layout, computer-aided techniques, and storage and warehousing, with quantitative and simulation methods.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE422",
+    "prerequisites": [
+      "ise303"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "ISE",
+    "number": "412",
+    "title": "Senior Design Project II",
+    "description": "Second capstone course. Multidisciplinary teams define a product, develop conceptual designs, build it, and present the result under real constraints and engineering standards.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE412",
+    "prerequisites": [
+      "ise391",
+      "ise411",
+      "ise499"
+    ]
   }
 ]

@@ -36,6 +36,9 @@ GROUPS = {
     'materials': ['books', 'slides', 'presentations', 'other_resources'],
     'archive-notes': ['archive_notes'],
 }
+# Pages and course sections shown only in developer mode (cookie kfupm_dev=1; client-side only).
+DEV_ONLY_PAGES = {'completion'}
+DEV_ONLY_SECTIONS = {'archive-notes'}
 SECTION_TITLES = {'exams':'Old exams','quizzes':'Old quizzes','coursework':'Coursework','materials':'Materials','archive-notes':'Archive notes'}
 ELECTIVE_CODE = re.compile(r'[A-Z]+(?:/[A-Z]+)? (?:[1-9]xx|xxx)\Z')
 
@@ -663,7 +666,8 @@ def course_page(course, courses):
         parts.append('</section></div>')
     parts.append(cutoffs_panel(course, base))
     if groups:
-        parts.append('<nav class="course-nav" id="course-resource-nav" aria-label="Course resources">'+''.join(f'<a href="#{key}">{escape(title)}</a>' for title,key in groups.items())+'</nav>')
+        dev_nav = ' data-dev-only' if all(key in DEV_ONLY_SECTIONS for key in groups.values()) else ''
+        parts.append(f'<nav class="course-nav" id="course-resource-nav"{dev_nav} aria-label="Course resources">'+''.join(f'<a{" data-dev-only" if key in DEV_ONLY_SECTIONS else ""} href="#{key}">{escape(title)}</a>' for title,key in groups.items())+'</nav>')
     for title,key in groups.items():
         fields = GROUPS[key]
         terms = {exam['term'] for exam in course['exams']} if key=='exams' else set()
@@ -672,7 +676,8 @@ def course_page(course, courses):
                 terms.update(row.get('terms', []))
                 if 'term' in row:
                     terms.add(row['term'])
-        parts.append(f'<section class="course-section resource-section" data-course-panel id="{key}"><div class="section-title"><h2>{escape(title)}</h2>')
+        dev_only = ' data-dev-only' if key in DEV_ONLY_SECTIONS else ''
+        parts.append(f'<section class="course-section resource-section" data-course-panel{dev_only} id="{key}"><div class="section-title"><h2>{escape(title)}</h2>')
         parts.append('<div class="section-filters" hidden>')
         if terms:
             options = ''.join(f'<option>{term}</option>' for term in sorted((t for t in terms if type(t) is int), reverse=True))
@@ -822,13 +827,16 @@ def completion_page(courses, departments):
         for code in sorted(by_department)
     )
     headings = ''.join(f'<th scope="col">{label}</th>' for label in labels)
-    return f'''<section class="page-intro"><h1>Archive completion</h1></section>
+    return f'''<section class="page-intro" data-non-dev><h1>Developers only</h1><p>Archive completion is a maintainer view and is not available in the public site.</p></section>
+<div data-dev-only>
+<section class="page-intro"><h1>Archive completion</h1></section>
 <dl class="completion-summary">{cards}</dl>
 <p class="meta">Other resources include exams, quizzes, coursework, reading lists, and grade cutoffs. Syllabus totals count courses with their own PDF.</p>
 <section class="course-section completion-breakdown" aria-labelledby="by-department">
 <h2 id="by-department">By department</h2>
 <div class="table-scroll" tabindex="0"><table class="stats-table"><thead><tr><th scope="col">Department</th>{headings}</tr></thead><tbody>{rows}</tbody></table></div>
-</section>'''
+</section>
+</div>'''
 
 
 def shell(root, assets, page, title, content, site, base='', data=None, canonical='', desc=None, noindex=False):
@@ -850,7 +858,7 @@ def shell(root, assets, page, title, content, site, base='', data=None, canonica
         ('saved', base+'saved/', 'Saved'),
         ('completion', base+'completion/', 'Completion'),
     )
-    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics") and name=="catalog" else ""} href="{href}">{label}</a>' for name,href,label in nav_links)
+    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics") and name=="catalog" else ""}{" data-dev-only" if name in DEV_ONLY_PAGES else ""} href="{href}">{label}</a>' for name,href,label in nav_links)
     tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
     tokens.update(assets)
     template = (root/'layouts/base.html').read_text(encoding='utf-8')
@@ -902,7 +910,7 @@ def build(root=ROOT):
     completion = completion_page(courses, departments)
     (output/'completion/index.html').write_text(
         shell(root,assets,'completion','Archive completion',completion,site,'../',canonical='completion/',
-              desc='Course, syllabus, and study resource coverage by KFUPM department.'),
+              desc='Course, syllabus, and study resource coverage by KFUPM department.',noindex=True),
         encoding='utf-8',
     )
     for cid, course in courses.items():
@@ -938,7 +946,7 @@ def build(root=ROOT):
     redirect(output,'plans.html','compare/')
     redirect(output,'cses/index.html','https://cses.fi/',label='CSES')
     (output/'404.html').write_text(shell(root,assets,'404','Page not found','<section class="page-intro"><h1>Page not found</h1>'+action(site['url'],'Browse courses')+'</section>',site,site['url'].rstrip('/')+'/',noindex=True),encoding='utf-8')
-    urls = [site['url'].rstrip('/')+'/'+item for item in ('','compare/','completion/',*(f'courses/{cid}/' for cid in courses))]
+    urls = [site['url'].rstrip('/')+'/'+item for item in ('','compare/',*(f'courses/{cid}/' for cid in courses))]
     sitemap = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{escape(url)}</loc></url>' for url in urls)+'</urlset>'
     (output/'sitemap.xml').write_text(sitemap,encoding='utf-8')
     (output/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {site["url"].rstrip("/")}/sitemap.xml\n',encoding='utf-8')

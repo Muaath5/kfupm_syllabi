@@ -5,7 +5,7 @@ const {JSDOM} = require('jsdom');
 const ROOT = path.resolve(__dirname,'../dist');
 const wait = (ms=35)=>new Promise(resolve=>setTimeout(resolve,ms));
 
-async function open(page,{query='',storage={},modify,questionData,random}={}) {
+async function open(page,{query='',storage={},modify,questionData,random,cookie}={}) {
   const dom=new JSDOM(fs.readFileSync(path.join(ROOT,page),'utf8'),{url:`https://archive.test/kfupm_syllabi/${page}${query}`,runScripts:'outside-only',pretendToBeVisual:true});
   const w=dom.window, d=w.document;
   if (random) w.Math.random=random;
@@ -19,6 +19,7 @@ async function open(page,{query='',storage={},modify,questionData,random}={}) {
     const json=questionData?.(local)??JSON.parse(fs.readFileSync(path.join(ROOT,local),'utf8'));
     return {ok:true,json:async()=>json};
   };
+  if (cookie) d.cookie=cookie;
   Object.entries(storage).forEach(([key,value])=>w.localStorage.setItem(key,value));
   if (modify) {
     const script=d.getElementById('catalog-data');
@@ -249,13 +250,42 @@ const practicePage='courses/ics108/exam/index.html';
   assert.ok(totals[0]>totals[1] && totals[1]>0 && totals[2]>0);
   site.close();
 
+  // Developer mode: completion page, its nav link, and archive notes are developer-only.
+  site=await open('completion/index.html');
+  assert.ok(site.d.querySelector('.main-nav a[href="../completion/"][data-dev-only]'));
+  assert.ok(site.d.querySelector('[data-non-dev]') && site.d.querySelector('.completion-summary').closest('[data-dev-only]'));
+  assert.ok(!site.d.querySelector('meta[http-equiv=refresh]') && site.d.querySelector('meta[name=robots]').content.includes('noindex'));
+  assert.equal(site.d.documentElement.dataset.dev,undefined);
+  site.close();
+  site=await open('courses/math102/index.html');
+  assert.ok(site.d.querySelector('section#archive-notes[data-dev-only]') && site.d.querySelector('#course-resource-nav a[data-dev-only][href="#archive-notes"]'));
+  assert.ok(!site.d.querySelector('#exams[data-dev-only]'));
+  site.close();
+  site=await open('index.html');
+  const reset=site.d.getElementById('reset-filters');
+  assert.equal(reset.hidden,false);
+  for (let i=0;i<9;i++) reset.click();
+  assert.equal(site.d.documentElement.dataset.dev,undefined);
+  assert.ok(!site.w.document.cookie.includes('kfupm_dev=1'));
+  reset.click();
+  assert.equal(site.d.documentElement.dataset.dev,'1');
+  assert.ok(site.w.document.cookie.includes('kfupm_dev=1'));
+  assert.match(site.d.querySelector('.dev-toast').textContent,/enabled/);
+  for (let i=0;i<10;i++) reset.click();
+  assert.equal(site.d.documentElement.dataset.dev,undefined);
+  assert.ok(!site.w.document.cookie.includes('kfupm_dev=1'));
+  site.close();
+  site=await open('index.html',{cookie:'kfupm_dev=1'});
+  assert.equal(site.d.documentElement.dataset.dev,'1');
+  site.close();
+
   site=await open('courses/ics108/statistics/index.html');
   assert.match(site.d.querySelector('.stats-table').textContent,/Computer Science/);
   assert.equal(site.d.querySelectorAll('.stats-table tbody tr').length,6);
   site.close();
 
   site=await open('compare/index.html');
-  assert.equal(site.d.querySelector('#plan-left').options.length,12);
+  assert.equal(site.d.querySelector('#plan-left').options.length,13);
   const common=site.d.querySelector('.common-core');
   assert.match(common.textContent,/Common Core Courses/);
   assert.doesNotMatch(common.textContent,/Other Courses/);

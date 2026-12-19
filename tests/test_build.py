@@ -45,7 +45,7 @@ class BuildTests(unittest.TestCase):
         credits={p['major_id']:p['credits'] for p in self.plans if p['major_id']!='ae'}
         aerospace={p['option']:p['credits'] for p in self.plans if p['major_id']=='ae'}
         self.assertEqual(aerospace,{'Summer training':129,'Internship':128})
-        self.assertEqual(credits,{'cs':129,'swe':129,'coe':128,'aics':127,'sde':129,'dse':129,'ee':129,'me':129,'bioe':129,'che':129})
+        self.assertEqual(credits,{'cs':129,'swe':129,'coe':128,'aics':127,'sde':129,'dse':129,'ee':129,'me':129,'bioe':129,'che':129,'ise':129})
         for item in self.courses:
             folder=ROOT/'archive'/'courses'/item[:-3]/item[-3:]/'syllabi'
             self.assertTrue(folder.is_dir() and any(folder.iterdir()),str(folder))

@@ -20,7 +20,7 @@
   {{ROBOTS}}
   <link rel="icon" type="image/png" href="{{ROOT}}assets/kfupm-seal.png">
   <link rel="stylesheet" href="{{ROOT}}{{STYLE}}">
-  <script>try{document.documentElement.dataset.theme=localStorage.getItem("kfupm-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}catch(e){}</script>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("kfupm-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light")}catch(e){}try{if(/(?:^|; )kfupm_dev=1(?:;|$)/.test(document.cookie))document.documentElement.dataset.dev="1"}catch(e){}</script>
   <script type="application/ld+json">{{JSONLD}}</script>
   {{ANALYTICS}}
 </head>

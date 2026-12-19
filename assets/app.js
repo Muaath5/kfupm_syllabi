@@ -40,6 +40,32 @@
     try { localStorage.setItem('kfupm-theme',theme); } catch {}
   };
 
+  // Developer mode: ten quick clicks on "Reset filters" toggle the kfupm_dev cookie.
+  // This only reveals developer views in the browser; it is not access control.
+  try { if (/(?:^|; )kfupm_dev=1(?:;|$)/.test(document.cookie)) document.documentElement.dataset.dev = '1'; } catch {}
+  const DEV_CLICKS = 10, DEV_GAP_MS = 3000;
+  let devClicks = 0, devLast = 0;
+  function devToggle() {
+    const on = document.documentElement.dataset.dev !== '1';
+    const secure = location.protocol === 'https:' ? '; Secure' : '';
+    try {
+      document.cookie = `kfupm_dev=${on ? '1' : ''}; path=/; max-age=${on ? 31536000 : 0}; SameSite=Lax${secure}`;
+    } catch {}
+    if (on) document.documentElement.dataset.dev = '1'; else delete document.documentElement.dataset.dev;
+    const note = document.createElement('div');
+    note.className = 'dev-toast';
+    note.setAttribute('role', 'status');
+    note.textContent = on ? 'Developer mode enabled' : 'Developer mode disabled';
+    document.body.append(note);
+    setTimeout(() => note.remove(), 2500);
+  }
+  function devTrigger() {
+    const now = Date.now();
+    devClicks = now - devLast <= DEV_GAP_MS ? devClicks + 1 : 1;
+    devLast = now;
+    if (devClicks >= DEV_CLICKS) { devClicks = 0; devToggle(); }
+  }
+
   function catalog() {
     const form = document.getElementById('catalog-filters');
     const reset = document.getElementById('reset-filters');
@@ -84,7 +110,7 @@
     }
     form.onsubmit = event=>event.preventDefault();
     for (const field of fields) field.addEventListener(field.tagName==='INPUT'?'input':'change',filter);
-    reset.onclick = () => { fields[0].value=''; for (const field of fields.slice(1)) field.value='all'; filter(); };
+    reset.onclick = () => { fields[0].value=''; for (const field of fields.slice(1)) field.value='all'; filter(); devTrigger(); };
     form.hidden = false;
     reset.hidden = false;
     filter();

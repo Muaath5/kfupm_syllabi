@@ -32,6 +32,7 @@ The imported plans use KFUPM Bulletin semester tables checked 12 December 2026. 
 | Bioengineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=95) |
 | Chemical Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=96) |
 | Data Science and Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=1157) |
+| Industrial and Systems Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=110) |
 | Electrical Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=105) |
 | Mechanical Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=116) |
 | Semiconductor Design and Engineering | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=1159) |
@@ -43,3 +44,5 @@ Course codes are preserved as published, including AISC codes for Artificial Int
 Aerospace Engineering uses the KFUPM Bulletin’s [Summer Training plan](https://bulletin.kfupm.edu.sa/program?program_id=86) and [Internship plan](https://bulletin.kfupm.edu.sa/program?program_id=87). The semester tables total 129 and 128 credit hours respectively. The schedules identify elective requirements by category. Individual electives are compared only where a published source names the course codes.
 
 ICS480 uses the title, credits, and prerequisites in the [ICS undergraduate course listing](https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS). The 24 courses with current archived files were audited for descriptions.
+
+ISE (summer training option) was added 19 December 2026 from the bulletin's degree plan tab. The ISE electives are slots only, because the bulletin does not name a complete set; the internship option (program 109) is not yet imported. Prerequisite alternatives that the `prerequisites` array cannot express are in each course's `requirements_note`.
