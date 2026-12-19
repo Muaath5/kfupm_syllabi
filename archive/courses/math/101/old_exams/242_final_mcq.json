@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "By using differentials, the best estimate of $\\sqrt{16.5}$ is:",
+    "options": [
+      "$4.0625$",
+      "$4.125$",
+      "$4.050$",
+      "$4.150$",
+      "$4.025$"
+    ],
+    "correct_index": 0,
+    "section": "4.8",
+    "explanation": [
+      "With $f(x)=\\sqrt x$, $x=16$, and $dx=0.5$: $\\sqrt{16.5}\\approx4+\\dfrac{1}{2\\sqrt{16}}(0.5)=4+0.0625=4.0625$."
+    ]
+  },
+  {
+    "question_text": "The slant asymptote of $f(x)=\\dfrac{2x^3+x^2+x-3}{x^2+2x}$ is",
+    "options": [
+      "$y=2x-3$",
+      "$y=2x+3$",
+      "$y=7x+3$",
+      "$y=-7x+3$",
+      "$y=-2x-3$"
+    ],
+    "correct_index": 0,
+    "section": "4.6",
+    "explanation": [
+      "Long division gives $f(x)=2x-3+\\dfrac{7x-3}{x^2+2x}$, and the remainder term tends to $0$, so the slant asymptote is $y=2x-3$."
+    ]
+  },
+  {
+    "question_text": "One statement is False about $f(x)=x-\\ln x$.",
+    "options": [
+      "$f(x)$ is increasing over $(0,e)$",
+      "$x=0$ is a vertical asymptote of $f(x)$",
+      "The domain of $f(x)$ is $(0,\\infty)$",
+      "The range of $f(x)$ is $[1,\\infty)$",
+      "$f(x)$ is concave upwards on its domain"
+    ],
+    "correct_index": 0,
+    "section": "4.3",
+    "explanation": [
+      "$f'(x)=1-\\dfrac1x<0$ on $(0,1)$, so $f$ is not increasing on $(0,e)$. The minimum is $f(1)=1$, $f''(x)=\\frac1{x^2}>0$, and $f(x)\\to\\infty$ as $x\\to0^+$."
+    ]
+  },
+  {
+    "question_text": "The minimum vertical distance between the parabolas $y=x^2+1$ and $y=x-x^2$ is",
+    "options": [
+      "$7/8$",
+      "$1/8$",
+      "$5/8$",
+      "$3/8$",
+      "$1$"
+    ],
+    "correct_index": 0,
+    "section": "4.7",
+    "explanation": [
+      "The vertical distance is $d(x)=(x^2+1)-(x-x^2)=2x^2-x+1>0$. Then $d'(x)=4x-1=0$ at $x=\\frac14$, and $d\\left(\\frac14\\right)=\\frac18-\\frac14+1=\\frac78$."
+    ]
+  },
+  {
+    "question_text": "If the inflection point of $f(x)=1+\\dfrac1x+\\dfrac1{x^2}$ is $(a,b)$, then $a+b=$",
+    "options": [
+      "$-20/9$",
+      "$0$",
+      "$-3$",
+      "$-19/11$",
+      "$-14/17$"
+    ],
+    "correct_index": 0,
+    "section": "4.4",
+    "explanation": [
+      "$f''(x)=\\dfrac2{x^3}+\\dfrac6{x^4}=\\dfrac{2(x+3)}{x^4}$ changes sign only at $x=-3$. Then $f(-3)=1-\\frac13+\\frac19=\\frac79$, so $a+b=-3+\\frac79=-\\frac{20}9$."
+    ]
+  },
+  {
+    "question_text": "The function $f(x)=e^{-x}\\sin x$ over $[0,2\\pi]$ is decreasing over:",
+    "options": [
+      "$\\left(\\dfrac\\pi4,\\dfrac{5\\pi}4\\right)$",
+      "$\\left(0,\\dfrac{5\\pi}4\\right)$",
+      "$\\left(\\dfrac\\pi6,\\dfrac{3\\pi}2\\right)$",
+      "$\\left(\\dfrac\\pi6,\\dfrac{5\\pi}4\\right)$",
+      "$(0,2\\pi)$"
+    ],
+    "correct_index": 0,
+    "section": "4.3",
+    "explanation": [
+      "$f'(x)=e^{-x}(\\cos x-\\sin x)<0$ exactly when $\\sin x>\\cos x$, which on $[0,2\\pi]$ is the interval $\\left(\\frac\\pi4,\\frac{5\\pi}4\\right)$."
+    ]
+  },
+  {
+    "question_text": "The derivative of the function\n$$f(x)=\\ln\\sqrt{\\frac{x+1}{x-1}}+\\frac{\\cos x}{\\csc x}$$\nis",
+    "options": [
+      "$\\dfrac{1}{1-x^2}+\\cos2x$",
+      "$\\dfrac{1}{1-x^2}+\\dfrac{-\\sin x-\\cot x\\cos x}{\\csc x}$",
+      "$\\dfrac{x-1}{x+1}-1$",
+      "$\\dfrac{x-1}{x+1}+1$",
+      "$\\dfrac{x-1}{x+1}+\\cos2x$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "$f(x)=\\frac12\\left[\\ln(x+1)-\\ln(x-1)\\right]+\\sin x\\cos x$, so $f'(x)=\\frac12\\left(\\frac1{x+1}-\\frac1{x-1}\\right)+\\cos^2x-\\sin^2x=\\dfrac{1}{1-x^2}+\\cos2x$."
+    ]
+  },
+  {
+    "question_text": "If $y=Ax+B$ is an equation of the normal line to the graph of $x^2-y^2=20$ at the point $(6,4)$, then $AB=$",
+    "options": [
+      "$-\\dfrac{16}3$",
+      "$-\\dfrac{15}2$",
+      "$\\dfrac{39}2$",
+      "$\\dfrac32$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "$2x-2yy'=0$ gives $y'=\\frac xy=\\frac32$ at $(6,4)$, so the normal slope is $-\\frac23$. Then $y-4=-\\frac23(x-6)$, that is, $y=-\\frac23x+8$, and $AB=-\\frac{16}3$."
+    ]
+  },
+  {
+    "question_text": "The derivative of the function $f(x)=\\dfrac12\\arctan\\left(e^{2x}\\right)$ is",
+    "options": [
+      "$\\dfrac{e^{2x}}{1+e^{4x}}$",
+      "$\\dfrac{1}{2(1+e^{4x})}$",
+      "$\\dfrac{e^{2x}}{1-e^{2x}}$",
+      "$e^{2x}\\sec^2\\left(e^{2x}\\right)$",
+      "$\\dfrac{e^{2x}}{1-e^{4x}}$"
+    ],
+    "correct_index": 0,
+    "section": "3.6",
+    "explanation": [
+      "$f'(x)=\\dfrac12\\cdot\\dfrac{2e^{2x}}{1+\\left(e^{2x}\\right)^2}=\\dfrac{e^{2x}}{1+e^{4x}}$."
+    ]
+  },
+  {
+    "question_text": "Find the indefinite integral\n$$\\int\\frac{x^4-3x^2+5}{x^4}\\,dx$$",
+    "options": [
+      "$x+\\dfrac3x-\\dfrac{5}{3x^3}+C$",
+      "$x+\\dfrac1{x^3}-\\dfrac1{x^5}+C$",
+      "$x-\\dfrac3x+\\dfrac5{x^3}+C$",
+      "$-3x^2-\\dfrac{15}{x^2}-3+C$",
+      "$\\dfrac{x^5}5-x^3+5x+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.1",
+    "explanation": [
+      "$\\int\\left(1-3x^{-2}+5x^{-4}\\right)dx=x+3x^{-1}-\\dfrac53x^{-3}+C$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\cot x$, then $f''\\!\\left(\\dfrac\\pi6\\right)=$",
+    "options": [
+      "$8\\sqrt3$",
+      "$-8\\sqrt3$",
+      "$-4\\sqrt3$",
+      "$-2\\sqrt3$",
+      "$\\dfrac{8\\sqrt3}{9}$"
+    ],
+    "correct_index": 0,
+    "section": "3.3",
+    "explanation": [
+      "$f'(x)=-\\csc^2x$ and $f''(x)=2\\csc^2x\\cot x$. At $\\frac\\pi6$, $\\csc x=2$ and $\\cot x=\\sqrt3$, so $f''=2\\cdot4\\cdot\\sqrt3=8\\sqrt3$."
+    ]
+  },
+  {
+    "question_text": "If $y=(x+1)(x+2)(x+3)(x+4)(x+5)$, then $\\dfrac{d^6y}{dx^6}=$",
+    "options": [
+      "$0$",
+      "$5!$",
+      "$6!$",
+      "$1$",
+      "$5$"
+    ],
+    "correct_index": 0,
+    "section": "3.3",
+    "explanation": [
+      "$y$ is a polynomial of degree $5$, so its sixth derivative is $0$."
+    ]
+  },
+  {
+    "question_text": "The derivative of the function $y=x\\left(6^{-2x}\\right)$ is",
+    "options": [
+      "$6^{-2x}(1-2x\\ln6)$",
+      "$6^{-2x}(1+2x\\ln6)$",
+      "$6^{-2x}\\left(\\dfrac{-2x^2}{6}+1\\right)$",
+      "$6^{-2x}(1-2x)$",
+      "$-2x\\,6^{-2x}\\ln6$"
+    ],
+    "correct_index": 0,
+    "section": "3.4",
+    "explanation": [
+      "$\\dfrac{d}{dx}6^{-2x}=-2\\ln6\\cdot6^{-2x}$, so $y'=6^{-2x}+x\\left(-2\\ln6\\cdot6^{-2x}\\right)=6^{-2x}(1-2x\\ln6)$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to-\\infty}\\frac{x}{\\sqrt{x^2+1}}=$$",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$\\infty$",
+      "$-\\infty$",
+      "$\\dfrac12$"
+    ],
+    "correct_index": 0,
+    "section": "4.5",
+    "explanation": [
+      "For $x<0$, $\\sqrt{x^2+1}=-x\\sqrt{1+\\frac1{x^2}}$, so the quotient is $\\dfrac{-1}{\\sqrt{1+1/x^2}}\\to-1$."
+    ]
+  },
+  {
+    "question_text": "The number of vertical asymptotes of the graph of the function $f(x)=\\dfrac{x^2-9}{x^3+3x^2-x-3}$ is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$0$",
+      "$1$",
+      "$4$"
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "$f(x)=\\dfrac{(x-3)(x+3)}{(x+3)(x-1)(x+1)}=\\dfrac{x-3}{(x-1)(x+1)}$ for $x\\ne-3$, so $x=-3$ is a hole, and $x=\\pm1$ are the vertical asymptotes."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0^+}(\\sin x)^x=$$",
+    "options": [
+      "$1$",
+      "$0$",
+      "$\\infty$",
+      "$e$",
+      "$\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "5.6",
+    "explanation": [
+      "$\\ln L=\\lim\\dfrac{\\ln\\sin x}{1/x}=\\lim\\dfrac{\\cot x}{-1/x^2}=\\lim\\left(-x\\cdot\\dfrac{x}{\\sin x}\\cdot\\cos x\\right)=0$ by L'Hôpital's Rule, so $L=1$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to2}\\left(2x-[\\![x]\\!]\\right)$$",
+    "options": [
+      "Does not exist",
+      "equals $2$",
+      "equals $3$",
+      "equals $4$",
+      "equals $1$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "The right-hand limit is $4-2=2$ and the left-hand limit is $4-1=3$, so the limit does not exist."
+    ]
+  },
+  {
+    "question_text": "Which of the following is/are True?\n\n(I) If $\\displaystyle\\lim_{x\\to c}f(x)=f(c)$, then $f$ is continuous at $c$.\n\n(II) If $f(x)=g(x)$ for $x\\ne c$ and $f(c)\\ne g(c)$, then either $f$ or $g$ must be continuous at $c$.\n\n(III) The Intermediate Value Theorem guarantees that $f(a)$ and $f(b)$ differ in sign when a continuous function $f$ has at least one zero on $[a,b]$.",
+    "options": [
+      "I",
+      "I, II and III",
+      "II",
+      "III",
+      "I and III"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "(I) is the definition of continuity. (II) is false: both functions can be discontinuous at $c$ if neither value equals the common limit. (III) reverses the theorem: $f(x)=x^2$ on $[-1,1]$ has a zero, but $f(-1)$ and $f(1)$ have the same sign."
+    ]
+  },
+  {
+    "question_text": "If $\\sinh x=\\dfrac32$, then $\\tanh x=$",
+    "options": [
+      "$\\dfrac{3\\sqrt{13}}{13}$",
+      "$\\dfrac{2\\sqrt{13}}{13}$",
+      "$3\\sqrt{13}$",
+      "$\\dfrac{\\sqrt{13}}{26}$",
+      "$\\dfrac3{13}$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "$\\cosh x=\\sqrt{1+\\sinh^2x}=\\dfrac{\\sqrt{13}}2$, so $\\tanh x=\\dfrac{3/2}{\\sqrt{13}/2}=\\dfrac{3}{\\sqrt{13}}=\\dfrac{3\\sqrt{13}}{13}$."
+    ]
+  },
+  {
+    "question_text": "The value of the constant $a$ that will make the function\n$$g(x)=\\begin{cases}\\dfrac{x^2-a^2}{x-a}, & x\\ne a\\\\[4pt] 8, & x=a\\end{cases}$$\ncontinuous everywhere is",
+    "options": [
+      "$a=4$",
+      "$a=8$",
+      "$a=-8$",
+      "$a=-4$",
+      "there is no such value of $a$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "For $x\\ne a$, $g(x)=x+a\\to2a$ as $x\\to a$. Continuity at $a$ requires $2a=8$, so $a=4$."
+    ]
+  }
+]

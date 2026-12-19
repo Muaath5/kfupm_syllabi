@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "An equation of the **tangent line** to the curve $y=\\dfrac1x$ at the point $\\left(2,\\dfrac12\\right)$ is",
+    "options": [
+      "$x+4y=4$",
+      "$x-4y=0$",
+      "$8x+2y=17$",
+      "$3x+4y=8$",
+      "$x+4y=1$"
+    ],
+    "correct_index": 0,
+    "section": "3.1",
+    "explanation": [
+      "$y'=-\\dfrac1{x^2}$, so the slope at $x=2$ is $-\\frac14$. Then $y-\\frac12=-\\frac14(x-2)$, that is, $x+4y=4$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\sqrt{\\dfrac{x+1}{x-1}}$, then $f'(3)=$",
+    "options": [
+      "$-\\dfrac{\\sqrt2}{8}$",
+      "$\\dfrac{\\sqrt2}{4}$",
+      "$-\\dfrac{\\sqrt2}{2}$",
+      "$\\sqrt2$",
+      "$-\\dfrac{\\sqrt2}{6}$"
+    ],
+    "correct_index": 0,
+    "section": "3.4",
+    "explanation": [
+      "$f'(x)=\\dfrac12\\left(\\dfrac{x+1}{x-1}\\right)^{-1/2}\\cdot\\dfrac{-2}{(x-1)^2}$, so $f'(3)=2^{-1/2}\\cdot\\left(-\\dfrac14\\right)=-\\dfrac{\\sqrt2}{8}$."
+    ]
+  },
+  {
+    "question_text": "The **tangent line approximation** of $f(x)=\\dfrac\\pi4-\\arctan(x-2)$ at the point $(3,0)$ is given by",
+    "options": [
+      "$y=\\dfrac{3-x}{2}$",
+      "$y=3-x$",
+      "$y=\\dfrac{x-3}{2}$",
+      "$y=2x-6$",
+      "$y=1-\\dfrac x3$"
+    ],
+    "correct_index": 0,
+    "section": "4.8",
+    "explanation": [
+      "$f'(x)=-\\dfrac{1}{1+(x-2)^2}$, so $f'(3)=-\\frac12$, and $y=f(3)+f'(3)(x-3)=-\\frac12(x-3)=\\dfrac{3-x}{2}$."
+    ]
+  },
+  {
+    "question_text": "The **slant asymptote** for the graph of $f(x)=\\dfrac{2x^2-3x+2}{x-1}$ is",
+    "options": [
+      "$y=2x-1$",
+      "$y=2x+1$",
+      "$y=2x+2$",
+      "$y=x+2$",
+      "$y=x-2$"
+    ],
+    "correct_index": 0,
+    "section": "4.6",
+    "explanation": [
+      "Long division gives $f(x)=2x-1+\\dfrac{1}{x-1}$, and the remainder term tends to $0$, so the slant asymptote is $y=2x-1$."
+    ]
+  },
+  {
+    "question_text": "If $y=\\cos^4x$, then $y''=$",
+    "options": [
+      "$-4\\cos^2x\\cdot\\left(\\cos^2x-3\\sin^2x\\right)$",
+      "$-2\\cos^2x\\cdot\\left(2\\cos^2x-\\sin^2x\\right)$",
+      "$3\\cos^2x\\cdot\\left(\\cos^2x-2\\sin^2x\\right)$",
+      "$4\\cos^2x\\cdot\\left(\\cos^2x-2\\sin^2x\\right)$",
+      "$\\cos^2x\\cdot\\left(-4\\cos^2x+3\\sin^2x\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "3.4",
+    "explanation": [
+      "$y'=-4\\cos^3x\\sin x$, so $y''=-4\\left[\\cos^3x\\cos x+\\sin x\\cdot3\\cos^2x(-\\sin x)\\right]=-4\\cos^2x\\left(\\cos^2x-3\\sin^2x\\right)$."
+    ]
+  },
+  {
+    "question_text": "If $\\sinh x=-\\dfrac23$, then $\\coth x=$",
+    "options": [
+      "$-\\dfrac{\\sqrt{13}}{2}$",
+      "$\\dfrac{\\sqrt{13}}{2}$",
+      "$2\\sqrt3$",
+      "$-\\dfrac{\\sqrt{13}}{3}$",
+      "$-\\dfrac{\\sqrt{13}}{4}$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "$\\cosh^2x=1+\\sinh^2x=\\dfrac{13}{9}$ and $\\cosh x>0$, so $\\cosh x=\\dfrac{\\sqrt{13}}{3}$ and $\\coth x=\\dfrac{\\sqrt{13}/3}{-2/3}=-\\dfrac{\\sqrt{13}}{2}$."
+    ]
+  },
+  {
+    "question_text": "If $y=\\sqrt{\\cosh\\left(\\sqrt x\\right)}$, then $y\\cdot y'=$",
+    "options": [
+      "$\\dfrac{\\sinh\\left(\\sqrt x\\right)}{4\\sqrt x}$",
+      "$\\dfrac{\\sinh\\left(\\sqrt x\\right)}{\\sqrt x}$",
+      "$\\sinh\\left(\\sqrt x\\right)$",
+      "$2\\sqrt x\\sinh\\left(\\sqrt x\\right)$",
+      "$\\dfrac{\\sinh\\left(\\sqrt x\\right)}{2\\sqrt x}$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "$y'=\\dfrac{1}{2\\sqrt{\\cosh\\sqrt x}}\\cdot\\sinh\\sqrt x\\cdot\\dfrac{1}{2\\sqrt x}=\\dfrac{1}{2y}\\cdot\\dfrac{\\sinh\\sqrt x}{2\\sqrt x}$, so $yy'=\\dfrac{\\sinh\\sqrt x}{4\\sqrt x}$."
+    ]
+  },
+  {
+    "question_text": "In an electrical circuit, the voltage $V$, the resistance $R$, and the current $I$ are related by the equation\n$$V=IR$$\nIf $R$ is increasing at a rate of $2$ ohms per second and $V$ is increasing at a rate of $3$ volts per second, then the rate at which $I$ is changing when $V=12$ volts and $R=4$ ohms is equal to",
+    "options": [
+      "$-\\dfrac34$ amperes/sec",
+      "$-\\dfrac32$ amperes/sec",
+      "$-\\dfrac54$ amperes/sec",
+      "$-\\dfrac14$ amperes/sec",
+      "$-\\dfrac12$ amperes/sec"
+    ],
+    "correct_index": 0,
+    "section": "3.7",
+    "explanation": [
+      "At that instant $I=3$. Differentiating, $\\dfrac{dV}{dt}=I\\dfrac{dR}{dt}+R\\dfrac{dI}{dt}$, so $3=3\\cdot2+4\\dfrac{dI}{dt}$ and $\\dfrac{dI}{dt}=-\\dfrac34$."
+    ]
+  },
+  {
+    "question_text": "If $f'(x)=\\sqrt[3]{x}+\\dfrac{1}{2\\sqrt x}$ and $f(1)=\\dfrac34$, then $f(4)=$",
+    "options": [
+      "$3\\sqrt[3]{4}+1$",
+      "$4$",
+      "$\\sqrt[3]{4}+1$",
+      "$2\\sqrt[3]{4}-1$",
+      "$3\\sqrt[3]{4}+2$"
+    ],
+    "correct_index": 0,
+    "section": "5.1",
+    "explanation": [
+      "$f(x)=\\frac34x^{4/3}+\\sqrt x+C$, and $f(1)=\\frac34+1+C=\\frac34$ gives $C=-1$. Then $f(4)=\\frac34\\cdot4\\sqrt[3]4+2-1=3\\sqrt[3]4+1$."
+    ]
+  },
+  {
+    "question_text": "The set of all values of $x$ at which $f(x)=\\ln\\left(1-\\sqrt{x-1}\\right)$ is **continuous** is",
+    "options": [
+      "$[1,2)$",
+      "$[1,\\infty)$",
+      "$(-\\infty,1)\\cup[2,\\infty)$",
+      "$[1,4)$",
+      "$(1,2)$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "We need $x-1\\ge0$ and $1-\\sqrt{x-1}>0$, that is, $x\\ge1$ and $x-1<1$. So $f$ is continuous on its domain $[1,2)$."
+    ]
+  },
+  {
+    "question_text": "If\n$$f(x)=\\begin{cases}bx^2, & x\\le1\\\\ ax-2, & x>1\\end{cases}$$\nis **differentiable** at $x=1$, then $ab=$",
+    "options": [
+      "$8$",
+      "$-4$",
+      "$-1$",
+      "$6$",
+      "$3$"
+    ],
+    "correct_index": 0,
+    "section": "3.1",
+    "explanation": [
+      "Continuity at $1$ gives $b=a-2$, and matching one-sided derivatives gives $2b=a$. Solving, $b=2$ and $a=4$, so $ab=8$."
+    ]
+  },
+  {
+    "question_text": "If $M$ and $m$ are, respectively, the **absolute maximum value** and **absolute minimum value** of\n$$f(x)=x^3+6x^2$$\non the interval $[-6,1]$, then $M+m=$",
+    "options": [
+      "$32$",
+      "$0$",
+      "$39$",
+      "$-7$",
+      "$22$"
+    ],
+    "correct_index": 0,
+    "section": "4.1",
+    "explanation": [
+      "$f'(x)=3x(x+4)=0$ at $x=0,-4$. Comparing $f(0)=0$, $f(-4)=32$, $f(-6)=0$, and $f(1)=7$ gives $M=32$ and $m=0$, so $M+m=32$."
+    ]
+  },
+  {
+    "question_text": "The **absolute minimum** value of $f(x)=\\ln(x^2+2x+3)$ is equal to",
+    "options": [
+      "$\\ln2$",
+      "$\\ln3$",
+      "$2\\ln2$",
+      "$\\ln6$",
+      "$\\dfrac12\\ln3$"
+    ],
+    "correct_index": 0,
+    "section": "4.6",
+    "explanation": [
+      "$f'(x)=\\dfrac{2x+2}{x^2+2x+3}$, and $x^2+2x+3>0$ always. The only critical number is $x=-1$, where $f'$ changes from negative to positive, so the absolute minimum is $f(-1)=\\ln2$."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $f(x)=e^{-3/x}$",
+    "options": [
+      "has one inflection point",
+      "has two inflection points",
+      "is concave upward on $(0,\\infty)$",
+      "is concave upward on $\\left(\\dfrac32,\\infty\\right)$",
+      "is concave downward on $\\left(0,\\dfrac32\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "4.4",
+    "explanation": [
+      "$f'(x)=\\dfrac{3e^{-3/x}}{x^2}$ and $f''(x)=\\dfrac{3e^{-3/x}(3-2x)}{x^4}$. So $f$ is concave up on $(-\\infty,0)$ and $\\left(0,\\frac32\\right)$ and concave down on $\\left(\\frac32,\\infty\\right)$. $x=0$ is not in the domain, so the only inflection point is at $x=\\frac32$."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $f(x)=\\dfrac{x^3}{3}-\\ln x$ is",
+    "options": [
+      "increasing on $(1,\\infty)$",
+      "increasing on $(0,1)$",
+      "increasing on $(0,\\infty)$",
+      "decreasing on $(1,\\infty)$",
+      "decreasing on $(0,\\infty)$"
+    ],
+    "correct_index": 0,
+    "section": "4.3",
+    "explanation": [
+      "The domain is $(0,\\infty)$ and $f'(x)=x^2-\\dfrac1x=\\dfrac{x^3-1}{x}$, which is negative on $(0,1)$ and positive on $(1,\\infty)$."
+    ]
+  },
+  {
+    "question_text": "If the graph of $f(x)=x^3+3kx^2+1$ has a **local minimum** at $x=10$, then $k=$",
+    "options": [
+      "$-5$",
+      "$5$",
+      "$\\dfrac32$",
+      "$-\\dfrac32$",
+      "$-3$"
+    ],
+    "correct_index": 0,
+    "section": "4.3",
+    "explanation": [
+      "$f'(x)=3x(x+2k)=0$ at $x=0$ and $x=-2k$. We need $-2k=10$, so $k=-5$. Then $f'$ changes from negative to positive at $x=10$, which confirms a local minimum."
+    ]
+  },
+  {
+    "question_text": "If $(a,b)$, where $a>0$, is the point on the curve $y=x^2$ that is **closest** to the point $(0,4)$, then $ab=$",
+    "options": [
+      "$\\dfrac{7\\sqrt{14}}{4}$",
+      "$\\dfrac{7\\sqrt{14}}{2}$",
+      "$\\dfrac{\\sqrt{14}}{2}$",
+      "$\\dfrac{\\sqrt{14}}{4}$",
+      "$\\dfrac{\\sqrt{14}}{8}$"
+    ],
+    "correct_index": 0,
+    "section": "4.7",
+    "explanation": [
+      "Minimize $d^2=x^2+(x^2-4)^2=x^4-7x^2+16$. The derivative $4x^3-14x=2x(2x^2-7)$ vanishes at $x=\\sqrt{7/2}$ for $x>0$, and the second derivative there is $28>0$. So $a=\\sqrt{7/2}=\\dfrac{\\sqrt{14}}{2}$, $b=\\dfrac72$, and $ab=\\dfrac{7\\sqrt{14}}{4}$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0^+}x^2(\\ln x)^3=$$",
+    "options": [
+      "$0$",
+      "$-\\dfrac32$",
+      "$\\dfrac32$",
+      "$-\\dfrac34$",
+      "$-\\infty$"
+    ],
+    "correct_index": 0,
+    "section": "5.6",
+    "explanation": [
+      "Write it as $\\dfrac{(\\ln x)^3}{x^{-2}}$ and apply L'Hôpital's Rule three times: $\\dfrac{3(\\ln x)^2/x}{-2x^{-3}}=-\\dfrac32\\dfrac{(\\ln x)^2}{x^{-2}}\\to\\dfrac32\\dfrac{\\ln x}{x^{-2}}\\to-\\dfrac34x^2\\to0$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to\\infty}\\left(\\frac{2^x-1}{x}\\right)^{\\frac1x}=$$",
+    "options": [
+      "$2$",
+      "$1$",
+      "$\\dfrac12$",
+      "$2\\ln2$",
+      "$\\dfrac{\\ln2}{2}$"
+    ],
+    "correct_index": 0,
+    "section": "5.6",
+    "explanation": [
+      "This is an $\\infty^0$ form. With $y$ the expression, $\\ln y=\\dfrac{\\ln(2^x-1)-\\ln x}{x}$. By L'Hôpital's Rule this tends to $\\lim\\left(\\dfrac{2^x\\ln2}{2^x-1}-\\dfrac1x\\right)=\\ln2$, so the limit is $e^{\\ln2}=2$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements is **TRUE** about the function\n$$f(x)=\\begin{cases}x\\sin\\left(\\frac1x\\right), & x\\ne0\\\\ 0, & x=0\\end{cases}$$",
+    "options": [
+      "$f'(0)$ does not exist",
+      "$f'(0)=0$",
+      "$f'(0)=1$",
+      "$f$ is not continuous at $x=0$",
+      "$f$ is not continuous at $x=1$"
+    ],
+    "correct_index": 0,
+    "section": "3.1",
+    "explanation": [
+      "$\\dfrac{f(x)-f(0)}{x-0}=\\sin\\dfrac1x$ has no limit as $x\\to0$, so $f'(0)$ does not exist. $f$ is continuous everywhere: at $0$, $x\\sin\\frac1x\\to0$ by the Squeeze Theorem."
+    ]
+  }
+]

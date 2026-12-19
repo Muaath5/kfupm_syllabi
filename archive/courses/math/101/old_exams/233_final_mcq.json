@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "The function $f(x)=x+\\dfrac9x$ is decreasing on the interval",
+    "options": [
+      "$(-3,0)$",
+      "$(-9,9)$",
+      "$(3,\\infty)$",
+      "$(-\\infty,-3)$",
+      "$(-9,0)$"
+    ],
+    "correct_index": 0,
+    "section": "4.3",
+    "explanation": [
+      "$f'(x)=1-\\dfrac9{x^2}=\\dfrac{x^2-9}{x^2}<0$ for $0<|x|<3$, so $f$ decreases on $(-3,0)$ and $(0,3)$."
+    ]
+  },
+  {
+    "question_text": "If the function $f(x)=(x-1)^2(x+3)$ has a relative maximum at the point $(a,b)$, then $a=$",
+    "options": [
+      "$\\dfrac{-5}3$",
+      "$\\dfrac53$",
+      "$\\dfrac{-3}5$",
+      "$\\dfrac35$",
+      "$-1$"
+    ],
+    "correct_index": 0,
+    "section": "4.3",
+    "explanation": [
+      "$f'(x)=2(x-1)(x+3)+(x-1)^2=(x-1)(3x+5)$. It changes from $+$ to $-$ at $x=-\\frac53$, so the relative maximum is there."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $f(x)=\\dfrac{2x^2}{3x^2+1}$ is concave upward on the interval",
+    "options": [
+      "$\\left(-\\dfrac13,\\dfrac13\\right)$",
+      "$\\left(-\\infty,-\\dfrac13\\right)$",
+      "$\\left(\\dfrac13,\\infty\\right)$",
+      "$(-1,1)$",
+      "$\\left(-\\dfrac13,\\infty\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "4.4",
+    "explanation": [
+      "$f'(x)=\\dfrac{4x}{(3x^2+1)^2}$ and $f''(x)=\\dfrac{4(1-9x^2)}{(3x^2+1)^3}$, which is positive exactly when $|x|<\\frac13$."
+    ]
+  },
+  {
+    "question_text": "The number of inflection points for the graph of the function $f(x)=x+2\\cos x$ over $[0,2\\pi]$ is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$0$",
+      "$4$"
+    ],
+    "correct_index": 0,
+    "section": "4.4",
+    "explanation": [
+      "$f''(x)=-2\\cos x$ changes sign at $x=\\frac\\pi2$ and $x=\\frac{3\\pi}2$, which gives two inflection points."
+    ]
+  },
+  {
+    "question_text": "If $y=Ax+B$ is the slant asymptote for the graph of the function $f(x)=\\dfrac{-x^2-4x-7}{x+3}$, then $A+B=$",
+    "options": [
+      "$-2$",
+      "$2$",
+      "$-1$",
+      "$1$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "4.6",
+    "explanation": [
+      "Long division gives $f(x)=-x-1-\\dfrac{4}{x+3}$, so the slant asymptote is $y=-x-1$ and $A+B=-2$."
+    ]
+  },
+  {
+    "question_text": "Let $x$ and $y$ be two positive numbers such that their product is $147$ and the sum of the first number plus three times the second number is a minimum. Then $x+y=$",
+    "options": [
+      "$28$",
+      "$26$",
+      "$30$",
+      "$32$",
+      "$34$"
+    ],
+    "correct_index": 0,
+    "section": "4.7",
+    "explanation": [
+      "$S=x+3y=x+\\dfrac{441}{x}$, so $S'=1-\\dfrac{441}{x^2}=0$ gives $x=21$, which is a minimum since $S''>0$. Then $y=7$ and $x+y=28$."
+    ]
+  },
+  {
+    "question_text": "If $L(x)$ is the tangent line approximation to the graph of $f(x)=\\log_2x$ at the point $(2,1)$, then $L(1)=$",
+    "options": [
+      "$1-\\dfrac{1}{2\\ln2}$",
+      "$2-\\dfrac1{\\ln2}$",
+      "$0$",
+      "$1+\\dfrac1{\\ln2}$",
+      "$2+\\dfrac1{2\\ln2}$"
+    ],
+    "correct_index": 0,
+    "section": "4.8",
+    "explanation": [
+      "$f'(x)=\\dfrac{1}{x\\ln2}$, so $f'(2)=\\dfrac1{2\\ln2}$ and $L(x)=1+\\dfrac{x-2}{2\\ln2}$. Then $L(1)=1-\\dfrac1{2\\ln2}$."
+    ]
+  },
+  {
+    "question_text": "The radius of a spherical balloon is measured as $8$ inches, with a possible error of $0.02$ inch. The percent error, approximately, in computing the volume of the sphere is (Note: the volume of the sphere is $V=\\frac43\\pi r^3$)",
+    "options": [
+      "$\\dfrac34\\%$",
+      "$\\dfrac12\\%$",
+      "$\\dfrac14\\%$",
+      "$1\\%$",
+      "$2\\%$"
+    ],
+    "correct_index": 0,
+    "section": "4.8",
+    "explanation": [
+      "$\\dfrac{dV}{V}=\\dfrac{4\\pi r^2\\,dr}{\\frac43\\pi r^3}=3\\dfrac{dr}{r}=3\\cdot\\dfrac{0.02}{8}=0.0075$, that is, $0.75\\%$."
+    ]
+  },
+  {
+    "question_text": "If $f''(x)=\\dfrac2{x^2}$, $f'(1)=4$, and $f(1)=3$, then $f(-1)=$",
+    "options": [
+      "$-9$",
+      "$9$",
+      "$-6$",
+      "$6$",
+      "$-11$"
+    ],
+    "correct_index": 0,
+    "section": "5.1",
+    "explanation": [
+      "$f'(x)=-\\dfrac2x+C$ with $f'(1)=4$, so $C=6$. Then $f(x)=-2\\ln|x|+6x+D$ with $f(1)=3$, so $D=-3$, using the same constants for $x<0$ as the intended answer does. This gives $f(-1)=0-6-3=-9$."
+    ]
+  },
+  {
+    "question_text": "If $\\displaystyle\\lim_{x\\to0}\\frac{a-\\cos bx}{x^2}=2$, where $b>0$, then $a+b=$",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$0$",
+      "$4$"
+    ],
+    "correct_index": 0,
+    "section": "5.6",
+    "explanation": [
+      "For a finite limit the numerator must tend to $0$, so $a=1$. By L'Hôpital's Rule twice, $\\lim\\dfrac{1-\\cos bx}{x^2}=\\dfrac{b^2}{2}=2$, so $b=2$ and $a+b=3$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0^+}\\left(e^x+x\\right)^{2/x}=$$",
+    "options": [
+      "$e^4$",
+      "$e^3$",
+      "$e^2$",
+      "$e$",
+      "$1$"
+    ],
+    "correct_index": 0,
+    "section": "5.6",
+    "explanation": [
+      "$\\ln L=\\lim\\dfrac{2\\ln(e^x+x)}{x}=\\lim\\dfrac{2(e^x+1)}{e^x+x}=4$ by L'Hôpital's Rule, so $L=e^4$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\arctan(\\sinh x)$, then $f'(\\ln2)=$",
+    "options": [
+      "$\\dfrac45$",
+      "$\\dfrac54$",
+      "$\\dfrac34$",
+      "$\\dfrac43$",
+      "$2$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "$f'(x)=\\dfrac{\\cosh x}{1+\\sinh^2x}=\\dfrac{1}{\\cosh x}$. Since $\\cosh(\\ln2)=\\dfrac{2+\\frac12}{2}=\\dfrac54$, $f'(\\ln2)=\\dfrac45$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following functions is continuous on the entire real number line?",
+    "options": [
+      "$f(x)=\\begin{cases}x\\sin\\frac1x, & x\\ne0\\\\ 0, & x=0\\end{cases}$",
+      "$f(x)=\\begin{cases}\\sin\\frac1x, & x\\ne0\\\\ 0, & x=0\\end{cases}$",
+      "$f(x)=\\begin{cases}x^2\\sin\\frac1x, & x\\ne0\\\\ 1, & x=0\\end{cases}$",
+      "$f(x)=\\tan x$",
+      "$f(x)=[\\![x]\\!]$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "$\\left|x\\sin\\frac1x\\right|\\le|x|\\to0$, so the first function is continuous at $0$. $\\sin\\frac1x$ has no limit at $0$, the third function has limit $0\\ne1$ at $0$, $\\tan x$ is undefined at $\\frac\\pi2$, and $[\\![x]\\!]$ jumps at the integers."
+    ]
+  },
+  {
+    "question_text": "If $x\\sin y=y\\cos x$ defines $y$ as an implicit function of $x$, then $\\dfrac{dy}{dx}=$",
+    "options": [
+      "$\\dfrac{y\\sin x+\\sin y}{\\cos x-x\\cos y}$",
+      "$\\dfrac{y\\sin x-\\sin y}{\\cos x+x\\cos y}$",
+      "$\\dfrac{y\\cos x+\\cos y}{\\sin x-x\\sin y}$",
+      "$\\dfrac{y\\cos x-\\cos y}{\\sin x+x\\sin y}$",
+      "$\\dfrac{y\\sin x}{x\\cos y}$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "Differentiating, $\\sin y+x\\cos y\\,y'=y'\\cos x-y\\sin x$, so $y'(\\cos x-x\\cos y)=y\\sin x+\\sin y$."
+    ]
+  },
+  {
+    "question_text": "If $y=\\dfrac{(2x+1)^3(x^2-1)^2}{x+3}$, then $\\dfrac{dy}{dx}$ at $x=0$ equals",
+    "options": [
+      "$\\dfrac{17}9$",
+      "$\\dfrac{-17}9$",
+      "$\\dfrac9{17}$",
+      "$\\dfrac{-9}{17}$",
+      "$1$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "At $x=0$, $y=\\frac13$. Logarithmic differentiation gives $\\dfrac{y'}{y}=\\dfrac{6}{2x+1}+\\dfrac{4x}{x^2-1}-\\dfrac1{x+3}=6-\\dfrac13=\\dfrac{17}3$ at $x=0$, so $y'=\\dfrac13\\cdot\\dfrac{17}3=\\dfrac{17}9$."
+    ]
+  },
+  {
+    "question_text": "The slope of the graph of the function $f(x)=\\dfrac{3x+1}{(4x-3)^3}$ at the point $(1,4)$ is",
+    "options": [
+      "$-45$",
+      "$45$",
+      "$-54$",
+      "$54$",
+      "$55$"
+    ],
+    "correct_index": 0,
+    "section": "3.4",
+    "explanation": [
+      "$f'(x)=\\dfrac{3(4x-3)^3-(3x+1)\\cdot12(4x-3)^2}{(4x-3)^6}=\\dfrac{3(4x-3)-12(3x+1)}{(4x-3)^4}$, so $f'(1)=3-48=-45$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to\\infty}\\left(\\frac{-4}{3+3e^{2x}}+\\frac{6}{5+2e^{-4x}}\\right)$$",
+    "options": [
+      "$\\dfrac65$",
+      "$\\dfrac{-4}3$",
+      "$\\dfrac{-12}5$",
+      "$\\dfrac2{15}$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "4.5",
+    "explanation": [
+      "As $x\\to\\infty$, $e^{2x}\\to\\infty$ and $e^{-4x}\\to0$, so the limit is $0+\\dfrac65=\\dfrac65$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0^+}\\left(\\ln(\\sin x)-\\frac{\\cos^2x}{x}\\right)=$$",
+    "options": [
+      "$-\\infty$",
+      "$\\infty$",
+      "$0$",
+      "$1$",
+      "$-1$"
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "As $x\\to0^+$, $\\ln(\\sin x)\\to-\\infty$ and $\\dfrac{\\cos^2x}{x}\\to+\\infty$, so the difference tends to $-\\infty$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=x\\sin^2x$, then $f''\\!\\left(\\dfrac\\pi4\\right)=$",
+    "options": [
+      "$2$",
+      "$2\\pi$",
+      "$2+\\pi$",
+      "$2-\\pi$",
+      "$\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "3.3",
+    "explanation": [
+      "$f'(x)=\\sin^2x+x\\sin2x$ and $f''(x)=2\\sin2x+2x\\cos2x$. At $\\frac\\pi4$, $\\sin2x=1$ and $\\cos2x=0$, so $f''=2$."
+    ]
+  },
+  {
+    "question_text": "The equation of the normal line to the graph of the equation $\\ln(x+y)=x$ at the point $(0,1)$ is",
+    "options": [
+      "$x=0$",
+      "$y=1$",
+      "$x=1$",
+      "$y=0$",
+      "$y=x+1$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "$\\dfrac{1+y'}{x+y}=1$, so at $(0,1)$, $y'=0$. The tangent line is horizontal, so the normal line is the vertical line $x=0$."
+    ]
+  }
+]

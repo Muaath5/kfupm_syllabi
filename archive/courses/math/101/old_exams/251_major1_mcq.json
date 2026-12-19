@@ -1,0 +1,212 @@
+[
+  {
+    "question_text": "If the points $P_1(2,0)$, $P_2(0,y_1)$, and $P_3(1,y_2)$ lie on the graph of $y=f(x)$, and the slope of the secant line through $P_1$ and $P_2$ is $2$ while the slope of the secant line through $P_1$ and $P_3$ is $3$, then $f(0)+f(1)=$",
+    "options": [
+      "$-7$",
+      "$21$",
+      "$1$",
+      "$-3$",
+      "$-1$"
+    ],
+    "correct_index": 0,
+    "section": "2.1",
+    "explanation": [
+      "$\\dfrac{y_1-0}{0-2}=2\\Rightarrow y_1=-4$ and $\\dfrac{y_2-0}{1-2}=3\\Rightarrow y_2=-3$, so $f(0)+f(1)=y_1+y_2=-7$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to 2^-}\\frac{\\dfrac{x+1}{x}-\\dfrac{3}{2}}{x-2}=$$",
+    "options": [
+      "$-\\dfrac{1}{4}$",
+      "$-1$",
+      "$\\infty$",
+      "$-\\infty$",
+      "$\\dfrac{1}{2}$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Combine the fractions: $\\dfrac{2(x+1)-3x}{2x(x-2)}=\\dfrac{2-x}{2x(x-2)}=-\\dfrac{1}{2x}\\to-\\dfrac14$ as $x\\to2^-$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to 1}\\frac{|x+1|-|-x-1|}{x-1}=$$",
+    "options": [
+      "$0$",
+      "$2$",
+      "$-2$",
+      "DNE",
+      "$-1$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Since $|-x-1|=|x+1|$, the numerator is identically $0$, so the quotient is $0$ for $x\\ne1$ and the limit is $0$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to 0}\\frac{1-e^{-x}+4\\left(e^{2x}-1\\right)}{e^{x}-1}=$$",
+    "options": [
+      "$9$",
+      "$7$",
+      "DNE",
+      "$\\dfrac{9}{7}$",
+      "$\\dfrac{7}{9}$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Split the fraction. $\\dfrac{1-e^{-x}}{e^x-1}=\\dfrac{e^{-x}(e^x-1)}{e^x-1}=e^{-x}\\to1$ and $\\dfrac{4(e^{2x}-1)}{e^x-1}=4(e^x+1)\\to8$, so the limit is $1+8=9$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to 0}\\frac{2\\cos x-2}{x^{2}}=$$",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$0$",
+      "$\\dfrac{1}{2}$",
+      "DNE"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Multiply by $\\dfrac{\\cos x+1}{\\cos x+1}$: $\\dfrac{2(\\cos^2x-1)}{x^2(\\cos x+1)}=-2\\left(\\dfrac{\\sin x}{x}\\right)^2\\dfrac{1}{\\cos x+1}\\to-2(1)^2\\cdot\\dfrac12=-1$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to 2}\\left(2x-[\\![x]\\!]\\right)=$$",
+    "options": [
+      "DNE",
+      "$2$",
+      "$3$",
+      "$1$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "From the right, $[\\![x]\\!]=2$, so the limit is $4-2=2$. From the left, $[\\![x]\\!]=1$, so the limit is $4-1=3$. The one-sided limits differ, so the limit does not exist."
+    ]
+  },
+  {
+    "question_text": "The value of $a$ for which the function\n$$f(x)=\\begin{cases}\\dfrac{x^2-a^2}{x-a}, & x\\ne a\\\\[4pt] 8, & x=a\\end{cases}$$\nis continuous is equal to",
+    "options": [
+      "$4$",
+      "$8$",
+      "$2$",
+      "$0$",
+      "$-2$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "Continuity at $a$ needs $\\lim_{x\\to a}f(x)=f(a)$. Since $\\dfrac{(x-a)(x+a)}{x-a}=x+a\\to2a$, we need $2a=8$, so $a=4$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to-\\infty}\\left(x+\\sqrt{x^2+3}\\right)=$$",
+    "options": [
+      "$0$",
+      "$3$",
+      "DNE",
+      "$-\\infty$",
+      "$\\infty$"
+    ],
+    "correct_index": 0,
+    "section": "4.5",
+    "explanation": [
+      "Multiply by the conjugate: $\\dfrac{x^2-(x^2+3)}{x-\\sqrt{x^2+3}}=\\dfrac{-3}{x-\\sqrt{x^2+3}}$. The denominator tends to $-\\infty$, so the limit is $0$."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $f(x)=\\dfrac{|x(x+1)|}{x^2-1}$ has",
+    "options": [
+      "One horizontal and one vertical asymptotes.",
+      "Two horizontal and one vertical asymptotes.",
+      "One horizontal and two vertical asymptotes.",
+      "Two horizontal and two vertical asymptotes.",
+      "No horizontal and one vertical asymptotes."
+    ],
+    "correct_index": 0,
+    "section": "4.5",
+    "explanation": [
+      "$f(x)=\\dfrac{x}{x-1}$ for $x<-1$ or $x\\ge0$, and $f(x)=-\\dfrac{x}{x-1}$ for $-1<x<0$. The factor $x+1$ cancels, so $x=1$ is the only vertical asymptote. Since $\\lim_{x\\to\\pm\\infty}f(x)=1$, $y=1$ is the only horizontal asymptote."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $f(x)=\\dfrac{4x^2+4x-24}{x^4-2x^3-9x^2+18x}$ has",
+    "options": [
+      "Two vertical asymptotes and two holes",
+      "Three vertical asymptotes and one hole",
+      "Four vertical asymptotes and no holes",
+      "No vertical asymptotes and four holes",
+      "One vertical asymptote and one hole"
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "$f(x)=\\dfrac{4(x+3)(x-2)}{x(x-2)(x-3)(x+3)}=\\dfrac{4}{x(x-3)}$ for $x\\ne-3,2$. The graph has vertical asymptotes $x=0$ and $x=3$ and holes at $x=-3$ and $x=2$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\begin{cases}x^2+1, & x\\le 2\\\\ 4x-2, & x>2\\end{cases}$, then",
+    "options": [
+      "$f$ is not differentiable at $x=2$",
+      "$f'(2)=4$",
+      "$f'(2)=2$",
+      "$f'(2)=1$",
+      "$f'(2)=\\dfrac{1}{2}$"
+    ],
+    "correct_index": 0,
+    "section": "3.1",
+    "explanation": [
+      "$f(2)=5$ but $\\lim_{x\\to2^+}f(x)=4(2)-2=6$, so $f$ is not continuous at $x=2$ and therefore not differentiable there."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\begin{cases}x^2\\sin\\dfrac{1}{x}, & x\\ne 0\\\\[4pt] 0, & x=0\\end{cases}$, then",
+    "options": [
+      "$f'(0)=0$",
+      "$f$ is not differentiable at $x=0$",
+      "$f'(0)=1$",
+      "$f'(0)=2$",
+      "$f'(0)=\\dfrac{1}{2}$"
+    ],
+    "correct_index": 0,
+    "section": "3.1",
+    "explanation": [
+      "$f'(0)=\\lim_{x\\to0}\\dfrac{x^2\\sin(1/x)-0}{x-0}=\\lim_{x\\to0}x\\sin\\dfrac1x=0$, by the squeeze theorem since $\\left|x\\sin\\frac1x\\right|\\le|x|$."
+    ]
+  },
+  {
+    "question_text": "The value of $k$ for which the line $y=\\dfrac{kx}{4}+4$ is tangent to the graph of $f(x)=k\\sqrt{x}$ is equal to",
+    "options": [
+      "$4$",
+      "$-4$",
+      "$2$",
+      "$-2$",
+      "$\\dfrac{1}{4}$"
+    ],
+    "correct_index": 0,
+    "section": "3.2",
+    "explanation": [
+      "$f'(x)=\\dfrac{k}{2\\sqrt x}$. Matching the slope: $\\dfrac k4=\\dfrac{k}{2\\sqrt x}\\Rightarrow\\sqrt x=2\\Rightarrow x=4$. At $x=4$ the graphs meet: $k\\sqrt4=\\dfrac{4k}{4}+4\\Rightarrow2k=k+4\\Rightarrow k=4$."
+    ]
+  },
+  {
+    "question_text": "$$\\frac{d}{dx}\\left(e^2+x^e+\\frac{2}{\\sqrt[3]{x}}+3\\cos x\\right)=$$",
+    "options": [
+      "$ex^{e-1}-\\dfrac{2}{3x^{4/3}}-3\\sin x$",
+      "$ex^{e-1}+\\dfrac{2}{3x^{4/3}}-3\\sin x$",
+      "$ex^{e-1}-\\dfrac{2}{3x^{1/3}}+3\\sin x$",
+      "$2e+ex^{e-1}+2x^{-\\frac{2}{3}}-3\\sin x$",
+      "$ex^e\\ln x-\\dfrac{2}{3x^{4/3}}-3\\cos x$"
+    ],
+    "correct_index": 0,
+    "section": "3.2",
+    "explanation": [
+      "$e^2$ is a constant, $\\dfrac{d}{dx}x^e=ex^{e-1}$, $\\dfrac{d}{dx}\\left(2x^{-1/3}\\right)=-\\dfrac23x^{-4/3}$, and $\\dfrac{d}{dx}(3\\cos x)=-3\\sin x$."
+    ]
+  }
+]

@@ -1469,7 +1469,110 @@
         "source_file": "syllabi/261.pdf"
       }
     ],
-    "has_recitation": true
+    "has_recitation": true,
+    "chapter_sets": {
+      "larson-7e-261": {
+        "title": "Term 261 syllabus (Larson, Calculus: Early Transcendental Functions, 7th ed.)",
+        "chapters": {
+          "1": "Chapter 1 · Preparation for calculus (functions and graphs)",
+          "2": "Chapter 2 · Limits and their properties",
+          "3": "Chapter 3 · Differentiation",
+          "4": "Chapter 4 · Applications of differentiation",
+          "5": "Chapter 5 · Antiderivatives, L’Hôpital’s rule and hyperbolic functions (5.1, 5.6, 5.9)"
+        },
+        "source_file": "syllabi/261.pdf",
+        "source_page": 1
+      }
+    },
+    "exams": [
+      {
+        "term": 251,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 251,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 251,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 243,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 243,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 243,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 242,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 242,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 242,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 233,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 233,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 233,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 232,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "math101-exam-review",
+        "title": "MATH101 transcription notes and answer review",
+        "file": "archive_notes/exam-review.md"
+      }
+    ]
   },
   {
     "credits": 4,

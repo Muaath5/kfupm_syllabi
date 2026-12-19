@@ -1,0 +1,212 @@
+[
+  {
+    "question_text": "If $f(x)=e^x\\sin x$, then $f'''(0)=$",
+    "options": [
+      "$2$",
+      "$\\dfrac12$",
+      "$\\pi$",
+      "$1$",
+      "$\\dfrac12e^\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "3.3",
+    "explanation": [
+      "$f'=e^x(\\sin x+\\cos x)$, $f''=2e^x\\cos x$, and $f'''=2e^x(\\cos x-\\sin x)$, so $f'''(0)=2$."
+    ]
+  },
+  {
+    "question_text": "The slope of the tangent line to the curve $y=\\dfrac{1+\\csc x}{1-\\csc x}$ at $\\left(\\dfrac\\pi6,-3\\right)$ is equal to:",
+    "options": [
+      "$-4\\sqrt3$",
+      "$\\sqrt3$",
+      "$-3$",
+      "$2\\sqrt3$",
+      "$\\dfrac23\\sqrt3$"
+    ],
+    "correct_index": 0,
+    "section": "3.3",
+    "explanation": [
+      "With $u=\\csc x$, $y=\\dfrac{1+u}{1-u}$ gives $\\dfrac{dy}{du}=\\dfrac{2}{(1-u)^2}$ and $\\dfrac{du}{dx}=-\\csc x\\cot x$. At $x=\\frac\\pi6$, $u=2$ and $\\cot x=\\sqrt3$, so $y'=2\\cdot(-2\\sqrt3)=-4\\sqrt3$."
+    ]
+  },
+  {
+    "question_text": "If $y=\\ln\\left(\\dfrac{1+e^x}{1-e^x}\\right)$, then $y'=$",
+    "options": [
+      "$\\dfrac{2e^x}{1-e^{2x}}$",
+      "$\\dfrac{e^x}{(1-e^x)^2}$",
+      "$\\dfrac12e^x\\left(\\dfrac{1+e^x}{1-e^x}\\right)$",
+      "$\\left(\\dfrac{1+e^x}{1-e^x}\\right)^2$",
+      "$\\dfrac{1+e^x}{1-e^{2x}}$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "$y=\\ln(1+e^x)-\\ln(1-e^x)$, so $y'=\\dfrac{e^x}{1+e^x}+\\dfrac{e^x}{1-e^x}=\\dfrac{2e^x}{1-e^{2x}}$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\left(2+(x^2+1)^4\\right)^3$, then $f'(1)=$",
+    "options": [
+      "$3^5\\cdot2^8$",
+      "$3^2\\cdot2^6$",
+      "$3\\cdot2^9$",
+      "$3^4\\cdot2^6$",
+      "$3^3\\cdot2^7$"
+    ],
+    "correct_index": 0,
+    "section": "3.4",
+    "explanation": [
+      "$f'(x)=3\\left(2+(x^2+1)^4\\right)^2\\cdot4(x^2+1)^3\\cdot2x$, so $f'(1)=3\\cdot18^2\\cdot4\\cdot8\\cdot2=3\\cdot(2^2\\cdot3^4)\\cdot2^6=3^5\\cdot2^8$."
+    ]
+  },
+  {
+    "question_text": "The equation of the tangent line to the curve $\\tan(x+y)=x$ at $(0,0)$ is",
+    "options": [
+      "$y=0$",
+      "$y=x+\\dfrac\\pi4$",
+      "$y=x-\\dfrac\\pi4$",
+      "$y=1$",
+      "$y=-1$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "Differentiating, $\\sec^2(x+y)(1+y')=1$. At $(0,0)$, $1+y'=1$, so $y'=0$ and the tangent line is $y=0$."
+    ]
+  },
+  {
+    "question_text": "If $y=x^{\\ln x}$, $x>0$, then $y'(e)=$",
+    "options": [
+      "$2$",
+      "$e$",
+      "$2e$",
+      "$e^2$",
+      "$\\dfrac12$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "$\\ln y=(\\ln x)^2$, so $\\dfrac{y'}{y}=\\dfrac{2\\ln x}{x}$. At $x=e$, $y=e$ and $y'(e)=e\\cdot\\dfrac2e=2$."
+    ]
+  },
+  {
+    "question_text": "If $y=\\sin\\left(\\cos^{-1}x\\right)$, then $y'=$",
+    "options": [
+      "$\\dfrac{-x}{\\sqrt{1-x^2}}$",
+      "$\\dfrac{-1}{\\sqrt{1-x^2}}$",
+      "$\\dfrac{1}{\\sqrt{1-x^2}}$",
+      "$\\dfrac{2}{\\sqrt{1-x^2}}$",
+      "$\\dfrac{x}{\\sqrt{1-x^2}}$"
+    ],
+    "correct_index": 0,
+    "section": "3.6",
+    "explanation": [
+      "$y'=\\cos\\left(\\cos^{-1}x\\right)\\cdot\\dfrac{-1}{\\sqrt{1-x^2}}=\\dfrac{-x}{\\sqrt{1-x^2}}$. Equivalently, $y=\\sqrt{1-x^2}$."
+    ]
+  },
+  {
+    "question_text": "All edges of a cube are expanding at a rate of $6$ centimeters per second. How fast is the surface area changing when each edge is $3$ cm?",
+    "options": [
+      "$216\\text{ cm}^2/\\text{sec}$",
+      "$168\\text{ cm}^2/\\text{sec}$",
+      "$144\\text{ cm}^2/\\text{sec}$",
+      "$72\\text{ cm}^2/\\text{sec}$",
+      "$256\\text{ cm}^2/\\text{sec}$"
+    ],
+    "correct_index": 0,
+    "section": "3.7",
+    "explanation": [
+      "$S=6x^2$, so $\\dfrac{dS}{dt}=12x\\dfrac{dx}{dt}=12(3)(6)=216\\text{ cm}^2/\\text{sec}$."
+    ]
+  },
+  {
+    "question_text": "Starting with $x_1=2$, the second Newton's approximation $x_2$ to the root of $x^3-2x-5=0$ is",
+    "options": [
+      "$2.10$",
+      "$2.01$",
+      "$2.00$",
+      "$1.99$",
+      "$1.89$"
+    ],
+    "correct_index": 0,
+    "section": "3.8",
+    "explanation": [
+      "$f(2)=8-4-5=-1$ and $f'(x)=3x^2-2$, so $f'(2)=10$. Then $x_2=2-\\dfrac{-1}{10}=2.1$."
+    ]
+  },
+  {
+    "question_text": "The sum of all critical numbers of $f(x)=\\sin^2x+\\cos x$ over $(0,2\\pi)$ is",
+    "options": [
+      "$3\\pi$",
+      "$5\\pi$",
+      "$\\dfrac52\\pi$",
+      "$\\dfrac72\\pi$",
+      "$\\dfrac32\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "4.1",
+    "explanation": [
+      "$f'(x)=2\\sin x\\cos x-\\sin x=\\sin x(2\\cos x-1)$. In $(0,2\\pi)$ it vanishes at $x=\\pi$ and at $x=\\frac\\pi3,\\frac{5\\pi}3$, and the sum is $3\\pi$."
+    ]
+  },
+  {
+    "question_text": "The critical number of $f(x)=x^{-2}\\ln x$ is",
+    "options": [
+      "$\\sqrt e$",
+      "$e^{-2}$",
+      "$\\dfrac{1}{\\sqrt e}$",
+      "$\\dfrac12e$",
+      "$e\\sqrt e$"
+    ],
+    "correct_index": 0,
+    "section": "4.1",
+    "explanation": [
+      "$f'(x)=\\dfrac{x\\cdot\\frac1x\\cdot x-2x\\ln x}{x^4}=\\dfrac{1-2\\ln x}{x^3}$ on $(0,\\infty)$, which is zero when $\\ln x=\\frac12$, that is, $x=\\sqrt e$."
+    ]
+  },
+  {
+    "question_text": "If the range of $f(x)=3x^4-4x^3-12x^2+1$ over the domain $[-2,3]$ is $[m,M]$, then $m+M=$",
+    "options": [
+      "$2$",
+      "$61$",
+      "$-30$",
+      "$29$",
+      "$24$"
+    ],
+    "correct_index": 0,
+    "section": "4.1",
+    "explanation": [
+      "$f'(x)=12x(x-2)(x+1)$. Comparing $f(-2)=33$, $f(-1)=-4$, $f(0)=1$, $f(2)=-31$, and $f(3)=28$ gives $m=-31$ and $M=33$, so $m+M=2$."
+    ]
+  },
+  {
+    "question_text": "If $c$ is the number that satisfies the conclusion of the Mean Value Theorem of $f(x)=\\dfrac{x}{x+2}$ over $[1,4]$, then",
+    "options": [
+      "$2<c<3$",
+      "$1<c<2$",
+      "$3<c<4$",
+      "$\\dfrac52<c<\\dfrac72$",
+      "$\\dfrac12<c<\\dfrac32$"
+    ],
+    "correct_index": 0,
+    "section": "4.2",
+    "explanation": [
+      "$\\dfrac{f(4)-f(1)}{4-1}=\\dfrac{\\frac23-\\frac13}{3}=\\dfrac19$ and $f'(x)=\\dfrac{2}{(x+2)^2}$. Then $(c+2)^2=18$, so $c=3\\sqrt2-2\\approx2.24$."
+    ]
+  },
+  {
+    "question_text": "One statement is False about $f(x)=x^3+3x+1$.",
+    "options": [
+      "There is an interval $[a,b]$, $a<b$, where Rolle's Theorem is applicable",
+      "$f(x)$ has at most one $x$-intercept",
+      "$f(x)$ is differentiable over $(-\\infty,\\infty)$",
+      "$f(x)$ has no point where the tangent line is horizontal",
+      "$f'(-1)=f'(1)$"
+    ],
+    "correct_index": 0,
+    "section": "4.2",
+    "explanation": [
+      "$f'(x)=3x^2+3>0$, so $f$ is strictly increasing and $f(a)\\ne f(b)$ whenever $a<b$. Rolle's Theorem therefore never applies. The other statements follow from $f'>0$ and from $f'$ being even."
+    ]
+  }
+]

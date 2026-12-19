@@ -1,0 +1,212 @@
+[
+  {
+    "question_text": "If $g(x)=\\begin{cases}\\sqrt{1-x}, & x\\le1\\\\ x+1, & x>1\\end{cases}$, then $\\displaystyle\\lim_{x\\to1}g(x)$",
+    "options": [
+      "does not exist",
+      "is equal to $0$",
+      "is equal to $2$",
+      "is equal to $1$",
+      "is equal to $\\dfrac12$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "$\\lim_{x\\to1^-}\\sqrt{1-x}=0$ and $\\lim_{x\\to1^+}(x+1)=2$. The one-sided limits differ, so the limit does not exist."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to5^-}\\frac{x}{x-5}=$$",
+    "options": [
+      "$-\\infty$",
+      "$\\infty$",
+      "$5$",
+      "$\\dfrac15$",
+      "$1$"
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "The numerator tends to $5$ and $x-5\\to0^-$, so the quotient tends to $-\\infty$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements is **TRUE**? ($c$ and $L$ are real numbers)",
+    "options": [
+      "If $\\displaystyle\\lim_{x\\to c}f(x)=f(c)$, then $f$ is continuous at $c$.",
+      "If $f(c)=L$, then $\\displaystyle\\lim_{x\\to c}f(x)=L$",
+      "If $\\displaystyle\\lim_{x\\to c}f(x)=L$, then $f(c)=L$",
+      "If $f(c)$ is undefined, then $\\displaystyle\\lim_{x\\to c}f(x)$ does not exist.",
+      "If $\\displaystyle\\lim_{x\\to c}f(x)=\\infty$, then $f(c)$ is undefined."
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "The first statement is the definition of continuity. A function can have a value at $c$ different from its limit, a limit where it is undefined (a hole), or an infinite limit at $c$ while $f(c)$ is still assigned a value."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to-\\infty}\\left(5e^x-3x^3\\right)=$$",
+    "options": [
+      "$\\infty$",
+      "$-\\infty$",
+      "$2$",
+      "$0$",
+      "$-2$"
+    ],
+    "correct_index": 0,
+    "section": "4.5",
+    "explanation": [
+      "As $x\\to-\\infty$, $5e^x\\to0$ and $-3x^3\\to+\\infty$, so the limit is $\\infty$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0}\\frac{e^{3x}-1}{e^x-1}=$$",
+    "options": [
+      "$3$",
+      "$2$",
+      "$0$",
+      "$1$",
+      "$\\infty$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Factor the difference of cubes: $\\dfrac{(e^x-1)(e^{2x}+e^x+1)}{e^x-1}=e^{2x}+e^x+1\\to3$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to4}\\frac{x-2\\sqrt x}{x^2-3x-4}=$$",
+    "options": [
+      "$\\dfrac1{10}$",
+      "$\\dfrac1{20}$",
+      "$\\dfrac15$",
+      "$\\dfrac45$",
+      "$\\dfrac58$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Multiply by $x+2\\sqrt x$: $\\dfrac{x^2-4x}{(x^2-3x-4)(x+2\\sqrt x)}=\\dfrac{x(x-4)}{(x+1)(x-4)(x+2\\sqrt x)}=\\dfrac{x}{(x+1)(x+2\\sqrt x)}\\to\\dfrac45\\cdot\\dfrac18=\\dfrac1{10}$."
+    ]
+  },
+  {
+    "question_text": "Find the interval(s) on which $f(x)=\\dfrac{\\sqrt{x+3}}{x^2+4x}$ is continuous.",
+    "options": [
+      "$[-3,0)\\cup(0,\\infty)$",
+      "$(-4,-3)\\cup(-3,0)\\cup(0,\\infty)$",
+      "$(-\\infty,-4)\\cup(0,\\infty)$",
+      "$(-\\infty,-4)\\cup[-3,\\infty)$",
+      "$(-4,-3]$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "We need $x+3\\ge0$ and $x(x+4)\\ne0$, so $x\\ge-3$ with $x\\ne0$ ($x=-4$ is already excluded). $f$ is continuous on $[-3,0)\\cup(0,\\infty)$."
+    ]
+  },
+  {
+    "question_text": "If the function $f(x)=\\begin{cases}\\dfrac{\\tan(3x)}{x}, & x<0\\\\[4pt] 6a-x^2, & x\\ge0\\end{cases}$ is continuous at $x=0$, then $a=$",
+    "options": [
+      "$\\dfrac12$",
+      "$0$",
+      "$2$",
+      "$-1$",
+      "$\\dfrac13$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "$\\lim_{x\\to0^-}\\dfrac{\\tan3x}{x}=\\lim3\\cdot\\dfrac{\\sin3x}{3x}\\cdot\\dfrac{1}{\\cos3x}=3$ and $\\lim_{x\\to0^+}(6a-x^2)=6a$. So $6a=3$ and $a=\\frac12$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements is **TRUE** about $f(x)=\\dfrac{x^3+x}{x^2+x}$?",
+    "options": [
+      "$f$ has a nonremovable discontinuity at $x=-1$.",
+      "$f$ has a nonremovable discontinuity at $x=0$.",
+      "$f$ has a nonremovable discontinuity at $x=1$.",
+      "$f$ has a removable discontinuity at $x=-1$.",
+      "$f$ has a removable discontinuity at $x=1$."
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "$f(x)=\\dfrac{x(x^2+1)}{x(x+1)}=\\dfrac{x^2+1}{x+1}$ for $x\\ne0$. So $x=0$ is a removable discontinuity, and $x=-1$ is a nonremovable one (a vertical asymptote). $f$ is continuous at $x=1$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to\\infty}\\frac{\\sqrt{x^4-1}}{x^3-1}=$$",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\infty$",
+      "$-\\infty$",
+      "$-1$"
+    ],
+    "correct_index": 0,
+    "section": "4.5",
+    "explanation": [
+      "$\\dfrac{x^2\\sqrt{1-1/x^4}}{x^3(1-1/x^3)}=\\dfrac1x\\cdot\\dfrac{\\sqrt{1-1/x^4}}{1-1/x^3}\\to0\\cdot1=0$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to\\frac12}\\left([\\![2x]\\!]+[\\![-2x]\\!]\\right)$$",
+    "options": [
+      "is equal to $-1$",
+      "is equal to $1$",
+      "is equal to $0$",
+      "is equal to $2$",
+      "does not exist"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "From the left, $[\\![2x]\\!]=0$ and $[\\![-2x]\\!]=-1$, giving $-1$. From the right, $[\\![2x]\\!]=1$ and $[\\![-2x]\\!]=-2$, giving $-1$. Both one-sided limits equal $-1$."
+    ]
+  },
+  {
+    "question_text": "The graph of $f(x)=\\dfrac{x^4}{x^3-9x}$ has (V.A: vertical asymptote(s); H.A: horizontal asymptote(s))",
+    "options": [
+      "2 V. A. and no H. A.",
+      "2 V. A. and 1 H. A.",
+      "3 V. A. and no H. A.",
+      "3 V. A. and 1 H. A.",
+      "no V. A. and 1 H. A."
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "$f(x)=\\dfrac{x^3}{(x-3)(x+3)}$ for $x\\ne0$, so $x=0$ is a hole and $x=\\pm3$ are vertical asymptotes. Since $f(x)\\to\\pm\\infty$ as $x\\to\\pm\\infty$, there is no horizontal asymptote."
+    ]
+  },
+  {
+    "question_text": "If $y=Ax+B$ is an equation of the **tangent line** to the graph of $f(x)=8\\sqrt x+\\dfrac3{x^2}$ at the point $(1,11)$, then $A-B=$",
+    "options": [
+      "$-15$",
+      "$-11$",
+      "$0$",
+      "$-9$",
+      "$4$"
+    ],
+    "correct_index": 0,
+    "section": "3.2",
+    "explanation": [
+      "$f'(x)=\\dfrac{4}{\\sqrt x}-\\dfrac{6}{x^3}$, so $f'(1)=-2$. Then $y-11=-2(x-1)$, that is, $y=-2x+13$, and $A-B=-2-13=-15$."
+    ]
+  },
+  {
+    "question_text": "If the line $y=3x+1$ is **tangent** to the graph of $f(x)=kx^2$, then",
+    "options": [
+      "$k=-\\dfrac94$",
+      "$k=-\\dfrac32$",
+      "$k=\\dfrac54$",
+      "$k=\\dfrac92$",
+      "$k=\\dfrac32$"
+    ],
+    "correct_index": 0,
+    "section": "3.2",
+    "explanation": [
+      "At the point of tangency $x_0$: $3x_0+1=kx_0^2$ and $3=2kx_0$. Substituting $k=\\dfrac{3}{2x_0}$ gives $3x_0+1=\\frac32x_0$, so $x_0=-\\frac23$ and $k=\\dfrac{3}{2(-2/3)}=-\\dfrac94$."
+    ]
+  }
+]

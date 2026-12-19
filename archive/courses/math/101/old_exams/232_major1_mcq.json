@@ -1,0 +1,272 @@
+[
+  {
+    "question_text": "If the points $P_1=(1,1)$, $P_2=(3,y_1)$ and $P_3=(5,y_2)$ lie on the graph of $y=f(x)$, and the slope of the secant line through $P_1$ and $P_2$ is $2$ and the slope of the secant line through $P_1$ and $P_3$ is $-1$, then $f(3)+f(5)=$",
+    "options": [
+      "$2$",
+      "$1$",
+      "$-1$",
+      "$-2$",
+      "$4$"
+    ],
+    "correct_index": 0,
+    "section": "2.1",
+    "explanation": [
+      "$\\dfrac{f(3)-1}{3-1}=2$ gives $f(3)=5$, and $\\dfrac{f(5)-1}{5-1}=-1$ gives $f(5)=-3$. So $f(3)+f(5)=2$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements is always true?",
+    "options": [
+      "If $\\displaystyle\\lim_{x\\to a^-}f(x)=-\\infty$, then $x=a$ is a vertical asymptote.",
+      "If $\\displaystyle\\lim_{x\\to a^+}f(x)=f(a)=\\lim_{x\\to a^-}f(x)$, then $f$ is differentiable at $a$.",
+      "If $\\displaystyle\\lim_{x\\to a}f(x)$ and $\\displaystyle\\lim_{x\\to a}g(x)$ do not exist, then $\\displaystyle\\lim_{x\\to a}f(x)g(x)$ does not exist.",
+      "$\\displaystyle\\lim_{x\\to0}\\frac{\\cos x-1}{x}=-1$.",
+      "$f(x)=[\\![\\tfrac12-x]\\!]$ is continuous on $\\left[-\\tfrac12,\\tfrac12\\right)$."
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "The first statement is the definition of a vertical asymptote. $|x|$ is continuous but not differentiable at $0$. $f=\\pm1$ and $g=\\mp1$ (by sign of $x$) have no limits at $0$, but $fg=-1$. $\\lim\\frac{\\cos x-1}{x}=0$. And $[\\![\\frac12-x]\\!]$ equals $1$ at $x=-\\frac12$ but $0$ just to its right."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\begin{cases}x^2+3, & x\\ne1\\\\ 2, & x=1\\end{cases}$, then $f(1)-\\displaystyle\\lim_{x\\to1}f(x)=$",
+    "options": [
+      "$-2$",
+      "$2$",
+      "$0$",
+      "$3$",
+      "does not exist"
+    ],
+    "correct_index": 0,
+    "section": "2.2",
+    "explanation": [
+      "$\\lim_{x\\to1}f(x)=1+3=4$ and $f(1)=2$, so the difference is $-2$."
+    ]
+  },
+  {
+    "question_text": "If $y=x+4$ is the tangent line to $f(x)=k\\sqrt x$ at $(a,f(a))$, then $a+k=$",
+    "options": [
+      "$8$",
+      "$4$",
+      "$2$",
+      "$6$",
+      "$15$"
+    ],
+    "correct_index": 0,
+    "section": "3.2",
+    "explanation": [
+      "We need $k\\sqrt a=a+4$ and $f'(a)=\\dfrac{k}{2\\sqrt a}=1$, so $k=2\\sqrt a$. Substituting, $2a=a+4$, so $a=4$, $k=4$, and $a+k=8$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\dfrac{x^3-3x^2-4}{x^2}$, then $f'(1)=$",
+    "options": [
+      "$9$",
+      "$-7$",
+      "$5$",
+      "$-5$",
+      "$6$"
+    ],
+    "correct_index": 0,
+    "section": "3.2",
+    "explanation": [
+      "$f(x)=x-3-4x^{-2}$, so $f'(x)=1+8x^{-3}$ and $f'(1)=9$."
+    ]
+  },
+  {
+    "question_text": "Let\n$$f(x)=\\begin{cases}x^3, & x\\le2\\\\ ax^2, & x>2\\end{cases}$$\nThe value of $a$ that makes $f$ continuous is",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$1$",
+      "$3$",
+      "$-3$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "Both pieces are continuous elsewhere. At $x=2$ we need $2^3=a\\cdot2^2$, so $4a=8$ and $a=2$."
+    ]
+  },
+  {
+    "question_text": "Let\n$$f(x)=\\begin{cases}\\frac12x+1, & x\\le2\\\\ 3-x, & x>2\\end{cases}$$\nthen",
+    "options": [
+      "$f$ has a non-removable discontinuity at $x=2$.",
+      "$f$ has a removable discontinuity at $x=2$.",
+      "$f$ is continuous at $x=2$.",
+      "$\\displaystyle\\lim_{x\\to2}f(x)$ exists.",
+      "$\\displaystyle\\lim_{x\\to2^+}f(x)=f(2)$."
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "$\\lim_{x\\to2^-}f(x)=2=f(2)$ but $\\lim_{x\\to2^+}f(x)=1$. The one-sided limits differ, so the discontinuity at $x=2$ is a jump, which is non-removable."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to2^-}\\frac{|x-2|}{x-2}+\\lim_{x\\to2^+}\\frac{x-2}{|x-2|}=$$",
+    "options": [
+      "$0$",
+      "$2$",
+      "$-2$",
+      "does not exist",
+      "$1$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "For $x<2$, $|x-2|=-(x-2)$, so the first limit is $-1$. For $x>2$, $|x-2|=x-2$, so the second is $1$. The sum is $0$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to-2}\\frac{x^3+8}{x^4-16}=$$",
+    "options": [
+      "$-\\dfrac38$",
+      "$\\dfrac12$",
+      "$-\\dfrac12$",
+      "$0$",
+      "does not exist"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "$\\dfrac{(x+2)(x^2-2x+4)}{(x-2)(x+2)(x^2+4)}=\\dfrac{x^2-2x+4}{(x-2)(x^2+4)}\\to\\dfrac{12}{(-4)(8)}=-\\dfrac38$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0}\\frac{x-\\cos x+1}{2x+\\sin x}=$$",
+    "options": [
+      "$\\dfrac13$",
+      "$\\dfrac23$",
+      "$1$",
+      "$-\\dfrac12$",
+      "does not exist"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Divide the numerator and denominator by $x$: $\\dfrac{1+\\frac{1-\\cos x}{x}}{2+\\frac{\\sin x}{x}}\\to\\dfrac{1+0}{2+1}=\\dfrac13$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to64}\\frac{16-x^{\\frac13}}{16-\\sqrt x}=$$",
+    "options": [
+      "$\\dfrac32$",
+      "$0$",
+      "does not exist",
+      "$\\dfrac12$",
+      "$-\\infty$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "The function is continuous at $64$ (the denominator is $16-8=8\\ne0$), so substitute: $\\dfrac{16-4}{16-8}=\\dfrac{12}8=\\dfrac32$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to-\\infty}\\left(\\frac{2}{x+1}-\\frac{x+1}{2}\\right)=$$",
+    "options": [
+      "$\\infty$",
+      "$-\\infty$",
+      "$0$",
+      "$-4$",
+      "$4$"
+    ],
+    "correct_index": 0,
+    "section": "4.5",
+    "explanation": [
+      "$\\dfrac2{x+1}\\to0$ and $-\\dfrac{x+1}2\\to+\\infty$ as $x\\to-\\infty$, so the limit is $\\infty$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to-\\infty}\\frac{\\sqrt{3x^6+\\cos x}}{2x^3+\\sin x}=$$",
+    "options": [
+      "$-\\dfrac{\\sqrt3}{2}$",
+      "$+\\infty$",
+      "$-\\infty$",
+      "$-\\sqrt3$",
+      "$-\\dfrac{\\sqrt3}{3}$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Factor $x^6$ out of the root: $\\sqrt{x^6}=|x^3|=-x^3$ for $x<0$. The terms $\\frac{\\cos x}{x^6}$ and $\\frac{\\sin x}{x^3}$ tend to $0$ by the Squeeze Theorem, so the limit is $\\dfrac{-\\sqrt{3}}{2}$."
+    ]
+  },
+  {
+    "question_text": "The number of vertical asymptotes the function $f(x)=\\dfrac{x}{\\tan x}$ has in the interval $[-\\pi,\\pi]$ is",
+    "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$3$",
+      "$4$"
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "Write $f(x)=\\dfrac{x\\cos x}{\\sin x}$. The denominator vanishes at $x=0,\\pm\\pi$, and the numerator is non-zero at $\\pm\\pi$, so there are asymptotes at $x=\\pm\\pi$. At $x=0$ the limit is $1\\cdot1=1$, so there is none."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0^+}\\left(\\frac1x-\\sin\\frac1x\\right)=$$",
+    "options": [
+      "$+\\infty$",
+      "$0$",
+      "$1$",
+      "$-1$",
+      "$-\\infty$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Since $-1\\le\\sin\\frac1x\\le1$, we get $\\frac1x-1\\le\\frac1x-\\sin\\frac1x$. The lower bound tends to $+\\infty$, so by the Squeeze Theorem the limit is $+\\infty$."
+    ]
+  },
+  {
+    "question_text": "The equation of the tangent line to the curve $y=\\sqrt[3]{x-1}+2$ at the point $(1,2)$ is",
+    "options": [
+      "$x=1$",
+      "$x=2$",
+      "$y=1$",
+      "$y=2$",
+      "$y=x$"
+    ],
+    "correct_index": 0,
+    "section": "3.1",
+    "explanation": [
+      "$f'(1)=\\lim_{x\\to1}\\dfrac{\\sqrt[3]{x-1}}{x-1}=\\lim_{x\\to1}\\dfrac1{(x-1)^{2/3}}=\\infty$, so the tangent is vertical and its equation is $x=1$."
+    ]
+  },
+  {
+    "question_text": "The slope of the tangent line to the curve $y=\\dfrac1{x-1}$ at the point $\\left(3,\\dfrac12\\right)$ is",
+    "options": [
+      "$-\\dfrac14$",
+      "$\\dfrac13$",
+      "$-\\dfrac19$",
+      "$\\dfrac14$",
+      "$\\dfrac19$"
+    ],
+    "correct_index": 0,
+    "section": "3.1",
+    "explanation": [
+      "$f'(3)=\\lim_{x\\to3}\\dfrac{\\frac1{x-1}-\\frac12}{x-3}=\\lim_{x\\to3}\\dfrac{-1}{2(x-1)}=-\\dfrac14$."
+    ]
+  },
+  {
+    "question_text": "The sum of all values of $x$ in $[0,2\\pi)$ at which the function $f(x)=x+\\cos x$ has a horizontal tangent line is equal to",
+    "options": [
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{3\\pi}{2}$",
+      "$\\pi$",
+      "$2\\pi$",
+      "$3\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "3.2",
+    "explanation": [
+      "$f'(x)=1-\\sin x=0$ gives $\\sin x=1$, and the only solution in $[0,2\\pi)$ is $x=\\frac{\\pi}{2}$."
+    ]
+  }
+]

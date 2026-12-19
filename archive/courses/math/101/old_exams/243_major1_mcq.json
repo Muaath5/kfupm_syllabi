@@ -1,0 +1,212 @@
+[
+  {
+    "question_text": "If $\\sqrt{x}+\\dfrac1x\\le h(x)\\le x+e^{x-1}$ for all $x>0$, then $\\displaystyle\\lim_{x\\to1}h(x)=$",
+    "options": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$0$",
+      "does not exist"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "$\\lim_{x\\to1}\\left(\\sqrt x+\\frac1x\\right)=2$ and $\\lim_{x\\to1}\\left(x+e^{x-1}\\right)=2$, so $\\lim_{x\\to1}h(x)=2$ by the Squeeze Theorem."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to3^-}\\frac{1-2x}{x-3}=$$",
+    "options": [
+      "$\\infty$",
+      "$-\\infty$",
+      "$-2$",
+      "$-\\dfrac13$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "The numerator tends to $-5$ and the denominator tends to $0^-$, so the quotient tends to $+\\infty$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to\\frac\\pi4}\\frac{\\sin^3x-\\cos^3x}{\\sin x-\\cos x}=$$",
+    "options": [
+      "$\\dfrac32$",
+      "$1$",
+      "$3$",
+      "$\\dfrac12$",
+      "$\\dfrac14$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Factor the difference of cubes: the quotient is $\\sin^2x+\\sin x\\cos x+\\cos^2x$, which tends to $\\frac12+\\frac12+\\frac12=\\frac32$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to2}\\frac{x-2}{\\sqrt{4x+8}-2x}=$$",
+    "options": [
+      "$-\\dfrac23$",
+      "$-\\dfrac43$",
+      "$\\dfrac83$",
+      "$\\dfrac13$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Multiply by the conjugate: $\\dfrac{(x-2)\\left(\\sqrt{4x+8}+2x\\right)}{4x+8-4x^2}=\\dfrac{\\sqrt{4x+8}+2x}{-4(x+1)}\\to\\dfrac{4+4}{-12}=-\\dfrac23$."
+    ]
+  },
+  {
+    "question_text": "If\n$$f(x)=\\begin{cases}\\dfrac{2x^2-9x+4}{x-4}, & x\\ne4\\\\[4pt] 7a, & x=4\\end{cases}$$\nis **continuous** at $x=4$, then $a=$",
+    "options": [
+      "$1$",
+      "$0$",
+      "$2$",
+      "$\\dfrac17$",
+      "$\\dfrac27$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "$\\dfrac{2x^2-9x+4}{x-4}=\\dfrac{(x-4)(2x-1)}{x-4}=2x-1\\to7$, so continuity requires $7a=7$, that is, $a=1$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to-\\infty}\\frac{\\sqrt{16x^4+2x^3}+5x^2}{3x^2-2}=$$",
+    "options": [
+      "$3$",
+      "$\\dfrac43$",
+      "$\\dfrac53$",
+      "$1$",
+      "$-\\dfrac12$"
+    ],
+    "correct_index": 0,
+    "section": "4.5",
+    "explanation": [
+      "Divide the numerator and denominator by $x^2$ (note $\\sqrt{x^4}=x^2$): $\\dfrac{\\sqrt{16+\\frac2x}+5}{3-\\frac{2}{x^2}}\\to\\dfrac{4+5}{3}=3$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to2^-}\\frac{x^2-[\\![x]\\!]}{2x+[\\![1-x]\\!]}=$$",
+    "options": [
+      "$1$",
+      "$\\dfrac35$",
+      "$\\dfrac12$",
+      "$\\dfrac25$",
+      "$\\dfrac53$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "As $x\\to2^-$, $[\\![x]\\!]=1$, and $1-x\\to-1^+$, so $[\\![1-x]\\!]=-1$. The limit is $\\dfrac{4-1}{4-1}=1$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0}\\frac{x\\sin x}{1-\\cos x}=$$",
+    "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$\\infty$",
+      "$\\dfrac13$"
+    ],
+    "correct_index": 0,
+    "section": "2.3",
+    "explanation": [
+      "Multiply by $\\dfrac{1+\\cos x}{1+\\cos x}$: $\\dfrac{x\\sin x(1+\\cos x)}{\\sin^2x}=\\dfrac{x}{\\sin x}(1+\\cos x)\\to1\\cdot2=2$."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $f(x)=\\dfrac{x^2-4x+3}{2x^2-x-1}$ has",
+    "options": [
+      "One vertical asymptote and one horizontal asymptote.",
+      "Two vertical asymptotes and one horizontal asymptote.",
+      "Two vertical asymptotes and two horizontal asymptotes.",
+      "No vertical asymptote and one horizontal asymptote.",
+      "one vertical asymptote and no horizontal asymptote."
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "$f(x)=\\dfrac{(x-1)(x-3)}{(x-1)(2x+1)}=\\dfrac{x-3}{2x+1}$ for $x\\ne1$, so $x=1$ is a hole and $x=-\\frac12$ is the only vertical asymptote. $\\lim_{x\\to\\pm\\infty}f(x)=\\frac12$ gives the horizontal asymptote $y=\\frac12$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements is **FALSE**? ($\\lim_{x\\to a}f(x)=\\infty$ and $\\lim_{x\\to a}g(x)=-\\infty$, $a$ is a real number)",
+    "options": [
+      "$\\displaystyle\\lim_{x\\to a}[f(x)+g(x)]=0$",
+      "$\\displaystyle\\lim_{x\\to a}[f(x)-g(x)]=\\infty$",
+      "$\\displaystyle\\lim_{x\\to a}[-3f(x)+4g(x)]=-\\infty$",
+      "$\\displaystyle\\lim_{x\\to a}\\frac{a}{f(x)}=0$",
+      "$\\displaystyle\\lim_{x\\to a}[g(x)]^2=\\infty$"
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "$\\infty-\\infty$ is indeterminate. For example, with $a=0$, $f(x)=\\dfrac{2}{x^2}$ and $g(x)=-\\dfrac{1}{x^2}$ give $\\lim_{x\\to0}[f(x)+g(x)]=\\lim_{x\\to0}\\dfrac1{x^2}=\\infty\\ne0$."
+    ]
+  },
+  {
+    "question_text": "The set of **all values** of $x$ on which the function $f(x)=\\dfrac{x}{(x-1)\\sqrt{x+1}}$ is **continuous** is",
+    "options": [
+      "$(-1,1)\\cup(1,\\infty)$",
+      "$(1,\\infty)$",
+      "$(-1,0)\\cup(0,1)\\cup(1,\\infty)$",
+      "$(-\\infty,-1)\\cup(-1,\\infty)$",
+      "$[-1,1)$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "$f$ is continuous wherever it is defined: $x+1>0$ and $x\\ne1$, that is, on $(-1,1)\\cup(1,\\infty)$."
+    ]
+  },
+  {
+    "question_text": "The **Intermediate Value Theorem** guarantees that the function $f(x)=x^3-2x+3$ has a zero in the interval",
+    "options": [
+      "$[-2,0]$",
+      "$[-1,0]$",
+      "$[0,1]$",
+      "$[1,2]$",
+      "$[-3,-2]$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "$f$ is continuous, $f(-2)=-1<0$ and $f(0)=3>0$, so $f$ has a zero in $[-2,0]$. On each other interval $f$ has the same sign at both endpoints, so the theorem guarantees nothing there."
+    ]
+  },
+  {
+    "question_text": "If the line $y=2x-4$ is tangent to the graph of $f(x)=kx^3$, then $k=$",
+    "options": [
+      "$\\dfrac{2}{27}$",
+      "$\\dfrac29$",
+      "$\\dfrac13$",
+      "$\\dfrac43$",
+      "$\\dfrac49$"
+    ],
+    "correct_index": 0,
+    "section": "3.2",
+    "explanation": [
+      "At the point of tangency $x_0$: $kx_0^3=2x_0-4$ and $3kx_0^2=2$. Substituting $k=\\dfrac{2}{3x_0^2}$ gives $\\frac23x_0=2x_0-4$, so $x_0=3$ and $k=\\dfrac{2}{27}$."
+    ]
+  },
+  {
+    "question_text": "If $y=Ax+B$ is an equation of the tangent line to the graph of $f(x)=\\dfrac{4}{3x+1}$ at the point $(-1,-2)$, then $AB=$",
+    "options": [
+      "$15$",
+      "$6$",
+      "$-9$",
+      "$-12$",
+      "$-3$"
+    ],
+    "correct_index": 0,
+    "section": "3.1",
+    "explanation": [
+      "The slope is $\\lim_{x\\to-1}\\dfrac{\\frac{4}{3x+1}+2}{x+1}=\\lim_{x\\to-1}\\dfrac{6}{3x+1}=-3$. Then $y+2=-3(x+1)$, so $y=-3x-5$, $A=-3$, $B=-5$, and $AB=15$."
+    ]
+  }
+]

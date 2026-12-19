@@ -1,0 +1,272 @@
+[
+  {
+    "question_text": "If $f(t)=2t^3+3\\cos t$, then $f'(t)=$",
+    "options": [
+      "$6t^2-3\\sin t$",
+      "$6t^2+3\\sin t$",
+      "$2t^2-3\\cos t$",
+      "$3t^2-3\\sin t$",
+      "$2t^3+3\\cos t$"
+    ],
+    "correct_index": 0,
+    "section": "3.2",
+    "explanation": [
+      "Differentiate term by term: $\\dfrac{d}{dt}2t^3=6t^2$ and $\\dfrac{d}{dt}3\\cos t=-3\\sin t$."
+    ]
+  },
+  {
+    "question_text": "If $y=Ax+B$ is an equation of the **tangent line** to the curve $y=e^{\\sinh(2x)}$ at the point $(0,1)$, then $AB=$",
+    "options": [
+      "$2$",
+      "$3$",
+      "$-4$",
+      "$-3$",
+      "$1$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "$y'=e^{\\sinh2x}\\cdot2\\cosh2x$, so the slope at $0$ is $2$. The tangent line is $y=2x+1$, so $AB=2$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=(2x-1)^3(3-2x)^5$, then $f'(x)=$",
+    "options": [
+      "$4(7-8x)(2x-1)^2(3-2x)^4$",
+      "$2(9-10x)(2x-1)^2(3-2x)^4$",
+      "$4(7-2x)(2x-1)^2(3-2x)^4$",
+      "$2(4-2x)(2x-1)^2(3-2x)^4$",
+      "$(14-15x)(2x-1)^2(3-2x)^4$"
+    ],
+    "correct_index": 0,
+    "section": "3.4",
+    "explanation": [
+      "$f'(x)=6(2x-1)^2(3-2x)^5-10(2x-1)^3(3-2x)^4=(2x-1)^2(3-2x)^4\\left[6(3-2x)-10(2x-1)\\right]=(2x-1)^2(3-2x)^4(28-32x)$, which equals $4(7-8x)(2x-1)^2(3-2x)^4$."
+    ]
+  },
+  {
+    "question_text": "The function $f(x)=\\dfrac{\\sqrt{x-2}}{x^2-3x-4}$ is **continuous** on",
+    "options": [
+      "$[2,4)\\cup(4,\\infty)$",
+      "$[2,\\infty)$",
+      "$(-\\infty,-1)\\cup(-1,4)\\cup(4,\\infty)$",
+      "$(-\\infty,-1)\\cup(-1,2]$",
+      "$(-1,4)$"
+    ],
+    "correct_index": 0,
+    "section": "2.4",
+    "explanation": [
+      "We need $x\\ge2$ and $(x-4)(x+1)\\ne0$. With $x\\ge2$, only $x=4$ is excluded, so $f$ is continuous on $[2,4)\\cup(4,\\infty)$."
+    ]
+  },
+  {
+    "question_text": "If $y=e^x\\sin x$, then $y''-2y'+2y=$",
+    "options": [
+      "$0$",
+      "$e^x\\cos x$",
+      "$3e^x\\sin x$",
+      "$e^x(\\cos x-2\\sin x)$",
+      "$-2e^x\\sin x$"
+    ],
+    "correct_index": 0,
+    "section": "3.3",
+    "explanation": [
+      "$y'=e^x(\\sin x+\\cos x)$ and $y''=2e^x\\cos x$. Then $y''-2y'+2y=2e^x\\cos x-2e^x\\sin x-2e^x\\cos x+2e^x\\sin x=0$."
+    ]
+  },
+  {
+    "question_text": "If $(a,b)$ and $(c,d)$ are the points at which the graph of $f(x)=\\ln\\left|\\dfrac{x^2+5}{x+2}\\right|$ has a **horizontal tangent line**, then $2ac=$",
+    "options": [
+      "$-10$",
+      "$-6$",
+      "$12$",
+      "$15$",
+      "$18$"
+    ],
+    "correct_index": 0,
+    "section": "3.4",
+    "explanation": [
+      "$f(x)=\\ln(x^2+5)-\\ln|x+2|$, so $f'(x)=\\dfrac{2x}{x^2+5}-\\dfrac1{x+2}=\\dfrac{x^2+4x-5}{(x^2+5)(x+2)}=\\dfrac{(x+5)(x-1)}{(x^2+5)(x+2)}$. It is zero at $x=-5$ and $x=1$, so $2ac=2(-5)(1)=-10$."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $f(x)=x^4-4x^3+2$ has",
+    "options": [
+      "two inflection points",
+      "one inflection point",
+      "three inflection points",
+      "four inflection points",
+      "no inflection points"
+    ],
+    "correct_index": 0,
+    "section": "4.4",
+    "explanation": [
+      "$f''(x)=12x^2-24x=12x(x-2)$ changes sign at $x=0$ and at $x=2$, so the graph has two inflection points."
+    ]
+  },
+  {
+    "question_text": "If $\\tanh x=\\dfrac{-2}{3}$, then $\\sinh x=$",
+    "options": [
+      "$-\\dfrac2{\\sqrt5}$",
+      "$-\\dfrac3{\\sqrt5}$",
+      "$\\dfrac1{\\sqrt5}$",
+      "$\\dfrac2{\\sqrt5}$",
+      "$\\dfrac5{\\sqrt5}$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "$\\operatorname{sech}^2x=1-\\tanh^2x=\\frac59$, so $\\cosh x=\\dfrac3{\\sqrt5}$, since $\\cosh x>0$. Then $\\sinh x=\\tanh x\\cosh x=-\\dfrac23\\cdot\\dfrac3{\\sqrt5}=-\\dfrac2{\\sqrt5}$."
+    ]
+  },
+  {
+    "question_text": "If $f'(x)=e^x+\\dfrac1{\\sqrt x}$ and $f(1)=e$, then $f(4)=$",
+    "options": [
+      "$e^4+2$",
+      "$e^4+6$",
+      "$e^4-2$",
+      "$e^4-3$",
+      "$e^4-4$"
+    ],
+    "correct_index": 0,
+    "section": "5.1",
+    "explanation": [
+      "$f(x)=e^x+2\\sqrt x+C$, and $f(1)=e+2+C=e$ gives $C=-2$. Then $f(4)=e^4+4-2=e^4+2$."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $f(x)=x^2-\\dfrac1x$ is",
+    "options": [
+      "concave up on $(1,\\infty)$",
+      "concave up on $(0,\\infty)$",
+      "concave up on $(0,1)$",
+      "concave down on $(1,\\infty)$",
+      "concave down on $(-\\infty,0)$"
+    ],
+    "correct_index": 0,
+    "section": "4.4",
+    "explanation": [
+      "$f''(x)=2-\\dfrac2{x^3}=\\dfrac{2(x^3-1)}{x^3}$ is positive on $(-\\infty,0)$ and $(1,\\infty)$ and negative on $(0,1)$."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $g(x)=x^4e^{-2x}$ is",
+    "options": [
+      "increasing on $(0,2)$",
+      "increasing on $(2,\\infty)$",
+      "increasing on $(0,\\infty)$",
+      "decreasing on $(-\\infty,2)$",
+      "decreasing on $(0,2)$"
+    ],
+    "correct_index": 0,
+    "section": "4.3",
+    "explanation": [
+      "$g'(x)=4x^3e^{-2x}-2x^4e^{-2x}=2x^3e^{-2x}(2-x)$, which is negative on $(-\\infty,0)$, positive on $(0,2)$, and negative on $(2,\\infty)$."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $f(x)=8x^{\\frac13}-x^{\\frac43}$ has",
+    "options": [
+      "one local maximum only",
+      "one local minimum only",
+      "two local minima only",
+      "one local minimum and one local maximum",
+      "neither local minimum nor local maximum"
+    ],
+    "correct_index": 0,
+    "section": "4.6",
+    "explanation": [
+      "$f'(x)=\\dfrac83x^{-2/3}-\\dfrac43x^{1/3}=\\dfrac{4(2-x)}{3x^{2/3}}$. The critical numbers are $x=0$ and $x=2$. $f'$ is positive on both sides of $0$, so there is no extremum there, and it changes from $+$ to $-$ at $2$, which gives the only local maximum."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements is **TRUE**? (V.A: Vertical asymptote(s); H.A: Horizontal asymptote(s))",
+    "options": [
+      "The graph of $f(x)=\\dfrac{\\sin(2x)}{x}$ has no V.A.",
+      "The graph of $f(x)=\\dfrac{\\sin(2x)}{x}$ has no H.A.",
+      "Every rational function has at least one V.A.",
+      "Every rational function has two H.A.",
+      "Every rational function has a slant asymptote"
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "$\\lim_{x\\to0}\\dfrac{\\sin2x}{x}=2$ is finite, so there is no vertical asymptote, and $\\lim_{x\\to\\pm\\infty}\\dfrac{\\sin2x}{x}=0$ gives the horizontal asymptote $y=0$. $f(x)=\\dfrac1{x^2+1}$ is a counterexample to the three general statements."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to\\infty}\\left[\\cos\\left(\\frac3x\\right)\\right]^{2x^2}=$$",
+    "options": [
+      "$e^{-9}$",
+      "$e^{-3}$",
+      "$e^{-6}$",
+      "$1$",
+      "$\\infty$"
+    ],
+    "correct_index": 0,
+    "section": "5.6",
+    "explanation": [
+      "This is a $1^\\infty$ form. $\\ln y=\\dfrac{2\\ln\\cos(3/x)}{x^{-2}}$, and two applications of L'Hôpital's Rule give $\\lim\\ln y=\\lim\\left(-9\\sec^2\\frac3x\\right)=-9$. So the limit is $e^{-9}$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0^+}\\frac{2-3\\ln x}{e^{2/x}}=$$",
+    "options": [
+      "$0$",
+      "$\\dfrac32$",
+      "$1$",
+      "$\\infty$",
+      "$2$"
+    ],
+    "correct_index": 0,
+    "section": "5.6",
+    "explanation": [
+      "This is an $\\frac\\infty\\infty$ form. By L'Hôpital's Rule it equals $\\lim\\dfrac{-3/x}{e^{2/x}\\cdot(-2/x^2)}=\\lim\\dfrac32\\cdot\\dfrac{x}{e^{2/x}}=0$."
+    ]
+  },
+  {
+    "question_text": "The **absolute minimum value** of $f(x)=x\\ln x$ on $(0,\\infty)$ is equal to",
+    "options": [
+      "$-\\dfrac1e$",
+      "$-\\dfrac2e$",
+      "$\\dfrac3{e^2}$",
+      "$-\\dfrac2{e^2}$",
+      "$\\dfrac1{e^2}$"
+    ],
+    "correct_index": 0,
+    "section": "4.6",
+    "explanation": [
+      "$f'(x)=1+\\ln x=0$ at $x=e^{-1}$, and $f'$ changes from negative to positive there. With only one critical number, this local minimum is absolute: $f(e^{-1})=-\\dfrac1e$."
+    ]
+  },
+  {
+    "question_text": "What is the **minimum area** ($\\text{cm}^2$) of the triangle formed in the first quadrant by the $x$-axis, the $y$-axis and a line through the point $(1,2)$?",
+    "options": [
+      "$4$",
+      "$2$",
+      "$6$",
+      "$8$",
+      "$10$"
+    ],
+    "correct_index": 0,
+    "section": "4.7",
+    "explanation": [
+      "If the line meets the axes at $(x,0)$ and $(0,y)$ with $x>1$, the slope condition gives $y=\\dfrac{2x}{x-1}$, so $A(x)=\\dfrac{x^2}{x-1}$. Then $A'(x)=\\dfrac{x^2-2x}{(x-1)^2}=0$ at $x=2$, where $A''(2)>0$. So $y=4$ and the minimum area is $\\frac12\\cdot2\\cdot4=4$."
+    ]
+  },
+  {
+    "question_text": "Two lines are tangent to the curve $y=4x-x^2$ and both pass through the point $\\left(\\dfrac52,6\\right)$. The **product of the slopes** of these two lines is equal to",
+    "options": [
+      "$-8$",
+      "$-10$",
+      "$-\\dfrac34$",
+      "$-\\dfrac58$",
+      "$-12$"
+    ],
+    "correct_index": 0,
+    "section": "3.1",
+    "explanation": [
+      "At a point of tangency $x$, the slope is $4-2x=\\dfrac{4x-x^2-6}{x-\\frac52}$. This simplifies to $x^2-5x+4=0$, so $x=1$ or $x=4$. The slopes are $2$ and $-4$, and their product is $-8$."
+    ]
+  }
+]

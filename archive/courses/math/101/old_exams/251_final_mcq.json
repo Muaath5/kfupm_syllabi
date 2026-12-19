@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "If $f(x)=\\begin{cases}x^2, & x\\le 2\\\\ 8-2x, & 2<x<4\\\\ 4, & x\\ge 4\\end{cases}$, then",
+    "options": [
+      "$f'(2)$ does not exist",
+      "$f$ is continuous on $\\mathbb{R}$",
+      "$f$ is increasing on $(2,4)$",
+      "$\\displaystyle\\lim_{x\\to\\infty}f(x)=\\infty$",
+      "$\\displaystyle\\lim_{x\\to-\\infty}f(x)$ exists"
+    ],
+    "correct_index": 0,
+    "section": "3.1",
+    "explanation": [
+      "At $x=2$, the left-hand derivative is $2x=4$ and the right-hand derivative is $-2$, so $f'(2)$ does not exist. $f$ jumps from $0$ to $4$ at $x=4$, decreases on $(2,4)$, tends to $4$ as $x\\to\\infty$, and $x^2\\to\\infty$ as $x\\to-\\infty$."
+    ]
+  },
+  {
+    "question_text": "The function $f(x)=\\dfrac{\\ln(x^2+1)}{x+1}$",
+    "options": [
+      "has one vertical asymptote at $x=-1$",
+      "has one vertical asymptote at $x=1$",
+      "has two vertical asymptote at $x=0$ and $x=-1$",
+      "has no vertical asymptote",
+      "has two vertical asymptotes at $x=1$ and $x=-1$"
+    ],
+    "correct_index": 0,
+    "section": "2.5",
+    "explanation": [
+      "The denominator vanishes only at $x=-1$, where the numerator is $\\ln2\\ne0$, so $x=-1$ is the only vertical asymptote. $\\ln(x^2+1)$ is defined for all $x$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to-\\infty}\\left(3x+\\sqrt{9x^2-x}\\right)=$$",
+    "options": [
+      "$\\dfrac16$",
+      "$\\infty$",
+      "$-\\infty$",
+      "$\\dfrac13$",
+      "$\\dfrac12$"
+    ],
+    "correct_index": 0,
+    "section": "4.5",
+    "explanation": [
+      "Multiply by the conjugate: $\\dfrac{9x^2-(9x^2-x)}{3x-\\sqrt{9x^2-x}}=\\dfrac{x}{3x-\\sqrt{9x^2-x}}$. For $x<0$, $\\sqrt{9x^2-x}=-x\\sqrt{9-\\frac1x}$, so the expression equals $\\dfrac{1}{3+\\sqrt{9-\\frac1x}}\\to\\dfrac16$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=xe^{2x}$, then $f^{(4)}(1)=$",
+    "options": [
+      "$48e^2$",
+      "$36e^2$",
+      "$20e^2$",
+      "$28e^2$",
+      "$24e^2$"
+    ],
+    "correct_index": 0,
+    "section": "3.3",
+    "explanation": [
+      "By induction, $f^{(n)}(x)=\\left(2^nx+n2^{n-1}\\right)e^{2x}$, so $f^{(4)}(x)=(16x+32)e^{2x}$ and $f^{(4)}(1)=48e^2$."
+    ]
+  },
+  {
+    "question_text": "An equation of the tangent line to the curve $x^{\\frac23}+y^{\\frac23}=5$ at the point $(8,1)$ is",
+    "options": [
+      "$2y+x-10=0$",
+      "$y-x+7=0$",
+      "$y+2x-17=0$",
+      "$2y-x+6=0$",
+      "$y-2x+15=0$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "Implicitly, $\\frac23x^{-1/3}+\\frac23y^{-1/3}y'=0$, so $y'=-\\left(\\dfrac yx\\right)^{1/3}=-\\dfrac12$ at $(8,1)$. Then $y-1=-\\frac12(x-8)$, that is, $2y+x-10=0$."
+    ]
+  },
+  {
+    "question_text": "The sum of all critical numbers of the function $f(x)=\\dfrac{4x}{x^2+1}$ is equal to",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "$2$",
+      "$-3$"
+    ],
+    "correct_index": 0,
+    "section": "4.1",
+    "explanation": [
+      "$f'(x)=\\dfrac{4(x^2+1)-4x(2x)}{(x^2+1)^2}=\\dfrac{4(1-x^2)}{(x^2+1)^2}$, which is defined everywhere and is zero at $x=\\pm1$. The sum is $0$."
+    ]
+  },
+  {
+    "question_text": "Which of the following is/are true?\n\n(I) There is no function with an infinite number of critical numbers.<br>\n(II) Every polynomial has at least one critical number.<br>\n(III) A polynomial of degree $n\\ge1$ has at most $(n-1)$ critical numbers.",
+    "options": [
+      "III",
+      "II & III",
+      "II",
+      "I & III",
+      "I"
+    ],
+    "correct_index": 0,
+    "section": "4.1",
+    "explanation": [
+      "(I) is false: $\\sin x$ has infinitely many critical numbers. (II) is false: $f(x)=x$ has none. (III) is true: $f'$ is a polynomial of degree $n-1$, so it has at most $n-1$ zeros, and it exists everywhere."
+    ]
+  },
+  {
+    "question_text": "The function $f(x)=7x^3-21x+3$ is",
+    "options": [
+      "decreasing on $(-1,1)$",
+      "increasing on $(-1,1)$",
+      "decreasing on $(-\\infty,-1)$",
+      "increasing on $(0,\\infty)$",
+      "increasing on $(0,2)$"
+    ],
+    "correct_index": 0,
+    "section": "4.3",
+    "explanation": [
+      "$f'(x)=21(x^2-1)$, which is negative on $(-1,1)$ and positive on $(-\\infty,-1)\\cup(1,\\infty)$."
+    ]
+  },
+  {
+    "question_text": "Consider the function $f(x)=\\sqrt[3]{x}$. Which statement is **TRUE** about $f(x)$?",
+    "options": [
+      "$f(x)$ has one inflection point at $(0,0)$",
+      "$f(x)$ is decreasing for all $x>0$",
+      "$f(x)$ has no inflection point",
+      "$f(x)$ has two critical points",
+      "$f(x)$ concave down on $(-\\infty,0)$"
+    ],
+    "correct_index": 0,
+    "section": "4.4",
+    "explanation": [
+      "$f''(x)=-\\dfrac29x^{-5/3}$ is positive for $x<0$ and negative for $x>0$, and $f$ is continuous at $0$, so $(0,0)$ is the only inflection point. $f'(x)=\\frac13x^{-2/3}>0$ for $x\\ne0$, and $x=0$ is the only critical number."
+    ]
+  },
+  {
+    "question_text": "The graph of the function $f(x)=\\dfrac{\\cos x}{1+\\sin x}$ on $\\left(-\\dfrac\\pi2,\\dfrac\\pi2\\right)$",
+    "options": [
+      "is decreasing and concave upward",
+      "is decreasing and concave downward",
+      "is increasing and concave upward",
+      "is increasing and concave downward",
+      "intersects the $x$-axis at $x=0$"
+    ],
+    "correct_index": 0,
+    "section": "4.4",
+    "explanation": [
+      "$f'(x)=\\dfrac{-\\sin x(1+\\sin x)-\\cos^2x}{(1+\\sin x)^2}=-\\dfrac{1}{1+\\sin x}<0$ and $f''(x)=\\dfrac{\\cos x}{(1+\\sin x)^2}>0$ on the interval. Also $f(0)=1$."
+    ]
+  },
+  {
+    "question_text": "Consider the function $f(x)=\\dfrac{x}{x^2+1}$. Which statement is TRUE about the graph of $f$?",
+    "options": [
+      "$f(x)$ has a relative minimum at $\\left(-1,-\\dfrac12\\right)$ and a relative maximum at $\\left(1,\\dfrac12\\right)$",
+      "$f(x)$ is increasing on $(-\\infty,-1)$ and $(1,\\infty)$",
+      "$f(x)$ is concave upward on $(0,\\sqrt3)$ and concave downward on $(-\\sqrt3,0)$",
+      "$f(x)$ has exactly one point of inflection at $(0,0)$",
+      "The line $x=0$ is a vertical asymptote of $f(x)$"
+    ],
+    "correct_index": 0,
+    "section": "4.6",
+    "explanation": [
+      "$f'(x)=\\dfrac{1-x^2}{(x^2+1)^2}$ changes from negative to positive at $x=-1$ and from positive to negative at $x=1$. $f''(x)=\\dfrac{2x(x^2-3)}{(x^2+1)^3}$ gives three inflection points ($x=0,\\pm\\sqrt3$), and $f$ is concave down on $(0,\\sqrt3)$."
+    ]
+  },
+  {
+    "question_text": "Let $x$ and $y$ be two positive numbers such that the sum of the first number cubed and the second number is $500$, and the product of $x$ and $y$ is maximum. Then $x+y=$",
+    "options": [
+      "$380$",
+      "$375$",
+      "$385$",
+      "$240$",
+      "$120$"
+    ],
+    "correct_index": 0,
+    "section": "4.7",
+    "explanation": [
+      "$y=500-x^3$, so $P=500x-x^4$ and $P'=500-4x^3=0$ gives $x=5$. Since $P''<0$ there, $P$ is maximized at $x=5$, $y=375$, and $x+y=380$."
+    ]
+  },
+  {
+    "question_text": "If $y=e^{-\\frac x2}\\cos4x$, then $dy=$",
+    "options": [
+      "$e^{-\\frac x2}\\left(-4\\sin4x-\\dfrac12\\cos4x\\right)dx$",
+      "$e^{-\\frac x2}\\left(4\\sin4x-\\dfrac12\\cos4x\\right)dx$",
+      "$e^{-\\frac x2}\\left(-4\\cos4x-\\dfrac12\\sin4x\\right)dx$",
+      "$e^{-\\frac x2}\\left(4\\cos4x+\\dfrac12\\sin4x\\right)dx$",
+      "$e^{-\\frac x2}\\left(4\\cos4x-\\dfrac12\\sin4x\\right)dx$"
+    ],
+    "correct_index": 0,
+    "section": "4.8",
+    "explanation": [
+      "By the product rule, $y'=-\\frac12e^{-x/2}\\cos4x-4e^{-x/2}\\sin4x$, and $dy=y'\\,dx$."
+    ]
+  },
+  {
+    "question_text": "$$\\int(\\sec y)(\\tan y-\\sec y)\\,dy=$$",
+    "options": [
+      "$\\sec y-\\tan y+c$",
+      "$\\sec^2y-\\tan y+c$",
+      "$\\tan^2y+\\csc y+c$",
+      "$\\cos y+\\tan y+c$",
+      "$\\sec^2y+\\tan y+c$"
+    ],
+    "correct_index": 0,
+    "section": "5.1",
+    "explanation": [
+      "$\\int(\\sec y\\tan y-\\sec^2y)\\,dy=\\sec y-\\tan y+c$."
+    ]
+  },
+  {
+    "question_text": "If $f$ is a function such that $f''(x)=-2$, $f(-1)=3$ and $f(0)=1$, then $f(1)=$",
+    "options": [
+      "$-3$",
+      "$-2$",
+      "$-1$",
+      "$0$",
+      "$1$"
+    ],
+    "correct_index": 0,
+    "section": "5.1",
+    "explanation": [
+      "Integrating twice, $f(x)=-x^2+Cx+D$. Then $f(0)=1$ gives $D=1$, and $f(-1)=-C=3$ gives $C=-3$. So $f(1)=-1-3+1=-3$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{x+6}{\\sqrt x}\\,dx=$$",
+    "options": [
+      "$\\dfrac23x^{\\frac32}+12x^{\\frac12}+c$",
+      "$\\dfrac32x^{\\frac32}+12x^{\\frac12}+c$",
+      "$\\dfrac32x^{\\frac32}+6x^{\\frac12}+c$",
+      "$\\dfrac23x^{\\frac23}+12x^{\\frac12}+c$",
+      "$\\dfrac32x^{\\frac23}+12x^{\\frac12}+c$"
+    ],
+    "correct_index": 0,
+    "section": "5.1",
+    "explanation": [
+      "$\\int\\left(x^{1/2}+6x^{-1/2}\\right)dx=\\dfrac23x^{3/2}+12x^{1/2}+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0^+}(\\sin x)^x=$$",
+    "options": [
+      "$1$",
+      "$0$",
+      "$\\dfrac\\pi4$",
+      "$\\dfrac e4$",
+      "DNE"
+    ],
+    "correct_index": 0,
+    "section": "5.6",
+    "explanation": [
+      "Let $L$ be the limit. $\\ln L=\\lim\\dfrac{\\ln\\sin x}{1/x}=\\lim\\dfrac{\\cot x}{-1/x^2}=\\lim\\left(-\\dfrac{x^2\\cos x}{\\sin x}\\right)=0$ by L'Hôpital's Rule, so $L=e^0=1$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0^+}\\left(e^x+x\\right)^{\\frac2x}=$$",
+    "options": [
+      "$e^4$",
+      "$e^2$",
+      "$1$",
+      "$e$",
+      "$\\infty$"
+    ],
+    "correct_index": 0,
+    "section": "5.6",
+    "explanation": [
+      "$\\ln L=\\lim\\dfrac{2\\ln(e^x+x)}{x}=\\lim\\dfrac{2(e^x+1)}{e^x+x}=4$ by L'Hôpital's Rule, so $L=e^4$."
+    ]
+  },
+  {
+    "question_text": "The sum of all the relative maxima and minima of the function $f(x)=\\sin x\\sinh x-\\cos x\\cosh x$ on $(-4,4)$ is",
+    "options": [
+      "$2\\cosh\\pi-1$",
+      "$\\cosh\\pi-1$",
+      "$1-\\cosh\\pi$",
+      "$1-2\\cosh\\pi$",
+      "$-1$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "$f'(x)=\\cos x\\sinh x+\\sin x\\cosh x+\\sin x\\cosh x-\\cos x\\sinh x=2\\sin x\\cosh x$, which is zero at $x=0,\\pm\\pi$ in $(-4,4)$. The values are $f(0)=-1$ (a minimum) and $f(\\pm\\pi)=\\cosh\\pi$ (maxima), so the sum is $2\\cosh\\pi-1$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{x\\to0}\\frac{\\sinh2x}{x}=$$",
+    "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$-2$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "By L'Hôpital's Rule, $\\lim_{x\\to0}\\dfrac{2\\cosh2x}{1}=2$."
+    ]
+  }
+]

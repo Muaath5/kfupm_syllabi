@@ -1,0 +1,212 @@
+[
+  {
+    "question_text": "The value of $c$ that satisfies Rolle's Theorem when applied to $f(x)=(x-2)(x+3)^2$ on $[-3,2]$ is equal to",
+    "options": [
+      "$\\dfrac13$",
+      "$\\dfrac12$",
+      "$-3$",
+      "$2$",
+      "$-\\dfrac13$"
+    ],
+    "correct_index": 0,
+    "section": "4.2",
+    "explanation": [
+      "$f(-3)=f(2)=0$. $f'(x)=(x+3)^2+2(x-2)(x+3)=(x+3)(3x-1)$, and the only zero inside $(-3,2)$ is $c=\\frac13$."
+    ]
+  },
+  {
+    "question_text": "The value of $c$ that satisfies the Mean Value Theorem when applied to $f(x)=x-\\cos x$ on $\\left[-\\dfrac\\pi2,\\dfrac\\pi2\\right]$ is equal to",
+    "options": [
+      "$0$",
+      "$\\dfrac\\pi6$",
+      "$\\dfrac\\pi3$",
+      "$-\\dfrac\\pi4$",
+      "$-\\dfrac\\pi3$"
+    ],
+    "correct_index": 0,
+    "section": "4.2",
+    "explanation": [
+      "$\\dfrac{f(\\pi/2)-f(-\\pi/2)}{\\pi}=\\dfrac{\\pi/2+\\pi/2}{\\pi}=1$ and $f'(c)=1+\\sin c=1$, so $\\sin c=0$ and $c=0$."
+    ]
+  },
+  {
+    "question_text": "If $x=c$ is a critical number of the function $f(x)=\\sin^2x+\\cos x$ on $(0,2\\pi)$, then the sum of all possible values of $c$ is",
+    "options": [
+      "$3\\pi$",
+      "$2\\pi$",
+      "$\\pi$",
+      "$\\dfrac{5\\pi}3$",
+      "$\\dfrac{2\\pi}3$"
+    ],
+    "correct_index": 0,
+    "section": "4.1",
+    "explanation": [
+      "$f'(x)=\\sin x(2\\cos x-1)=0$ at $x=\\pi$ and at $x=\\frac\\pi3,\\frac{5\\pi}3$, so the sum is $3\\pi$."
+    ]
+  },
+  {
+    "question_text": "If $M$ and $m$ are the absolute maximum and absolute minimum respectively of the function $f(x)=3x^{2/3}-2x$ on $[-1,1]$, then $M+m=$",
+    "options": [
+      "$5$",
+      "$2$",
+      "$4$",
+      "$7$",
+      "$3$"
+    ],
+    "correct_index": 0,
+    "section": "4.1",
+    "explanation": [
+      "$f'(x)=2x^{-1/3}-2$ is zero at $x=1$ and undefined at $x=0$. Comparing $f(-1)=5$, $f(0)=0$, and $f(1)=1$ gives $M=5$ and $m=0$."
+    ]
+  },
+  {
+    "question_text": "Newton's Method is used to approximate a zero of the function $f(x)=x-e^{-x}$. If we choose $x_1=0$, then $x_2=$",
+    "options": [
+      "$\\dfrac12$",
+      "$-\\dfrac12$",
+      "$1$",
+      "$-1$",
+      "$2$"
+    ],
+    "correct_index": 0,
+    "section": "3.8",
+    "explanation": [
+      "$f(0)=-1$ and $f'(x)=1+e^{-x}$, so $f'(0)=2$ and $x_2=0-\\dfrac{-1}{2}=\\dfrac12$."
+    ]
+  },
+  {
+    "question_text": "A point moves along the curve $y=\\sqrt x$ in such a way that the $y$-component of the position of the point is increasing at a rate of $2$ units per second. At what rate is the $x$-component changing when $x=4$?",
+    "options": [
+      "increasing at a rate of $8$ units per second",
+      "decreasing at a rate of $8$ units per second",
+      "increasing at a rate of $\\dfrac12$ unit per second",
+      "decreasing at a rate of $\\dfrac12$ unit per second",
+      "increasing at a rate of $1$ unit per second"
+    ],
+    "correct_index": 0,
+    "section": "3.7",
+    "explanation": [
+      "$\\dfrac{dy}{dt}=\\dfrac{1}{2\\sqrt x}\\dfrac{dx}{dt}$, so $\\dfrac{dx}{dt}=2\\sqrt x\\cdot\\dfrac{dy}{dt}=2\\cdot2\\cdot2=8>0$."
+    ]
+  },
+  {
+    "question_text": "An airplane is flying at an altitude of $5$ miles and passes directly over a radar antenna. When the distance between the plane and the radar is $10$ miles, the radar detects that the distance between the radar and the plane is changing at a rate of $240$ miles per hour. What is the speed of the plane?",
+    "options": [
+      "$160\\sqrt3$",
+      "$320\\sqrt3$",
+      "$160$",
+      "$320$",
+      "$480$"
+    ],
+    "correct_index": 0,
+    "section": "3.7",
+    "explanation": [
+      "With horizontal distance $x$ and slant distance $s$, $s^2=x^2+25$. When $s=10$, $x=5\\sqrt3$. Differentiating, $ss'=xx'$, so $10(240)=5\\sqrt3\\,x'$ and $x'=\\dfrac{480}{\\sqrt3}=160\\sqrt3$ mi/h."
+    ]
+  },
+  {
+    "question_text": "If $y=\\arctan(3x)+\\arcsin\\left(\\sqrt x\\right)$, then $\\left.\\dfrac{dy}{dx}\\right|_{x=\\frac12}=$",
+    "options": [
+      "$\\dfrac{25}{13}$",
+      "$\\dfrac{23}{13}$",
+      "$\\dfrac{27}{13}$",
+      "$\\dfrac{29}{13}$",
+      "$\\dfrac{21}{13}$"
+    ],
+    "correct_index": 0,
+    "section": "3.6",
+    "explanation": [
+      "$y'=\\dfrac{3}{1+9x^2}+\\dfrac{1}{\\sqrt{1-x}}\\cdot\\dfrac{1}{2\\sqrt x}$. At $x=\\frac12$, this is $\\dfrac{3}{13/4}+\\dfrac{1}{2\\cdot\\frac12}=\\dfrac{12}{13}+1=\\dfrac{25}{13}$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\tan x$, $-\\dfrac\\pi4\\le x\\le\\dfrac\\pi4$, then $(f^{-1})'\\!\\left(\\dfrac{\\sqrt3}{3}\\right)=$",
+    "options": [
+      "$\\dfrac34$",
+      "$\\dfrac14$",
+      "$1$",
+      "$\\dfrac12$",
+      "$\\dfrac54$"
+    ],
+    "correct_index": 0,
+    "section": "3.6",
+    "explanation": [
+      "$f\\left(\\frac\\pi6\\right)=\\dfrac{\\sqrt3}3$ and $f'\\left(\\frac\\pi6\\right)=\\sec^2\\frac\\pi6=\\frac43$, so $(f^{-1})'\\!\\left(\\frac{\\sqrt3}3\\right)=\\frac34$."
+    ]
+  },
+  {
+    "question_text": "The slope of the graph of the relation $x+y-1=\\ln(x^2+y^2)$ at the point $(1,0)$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$-1$",
+      "$-2$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "Differentiating, $1+y'=\\dfrac{2x+2yy'}{x^2+y^2}$. At $(1,0)$ this gives $1+y'=2$, so $y'=1$."
+    ]
+  },
+  {
+    "question_text": "If $y=Ax+B$ is the equation of the normal line to the circle $x^2+y^2=25$ at the point $(4,3)$, then $A+B=$",
+    "options": [
+      "$\\dfrac34$",
+      "$\\dfrac{-3}4$",
+      "$\\dfrac43$",
+      "$\\dfrac{-4}3$",
+      "$\\dfrac15$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "The tangent slope is $y'=-\\frac xy=-\\frac43$, so the normal slope is $\\frac34$. The normal line $y-3=\\frac34(x-4)$ simplifies to $y=\\frac34x$, so $A+B=\\frac34$."
+    ]
+  },
+  {
+    "question_text": "If $y=(\\ln x)^{\\ln x}$, $x>1$, then $y'(e)=$",
+    "options": [
+      "$\\dfrac1e$",
+      "$e$",
+      "$e^2$",
+      "$1$",
+      "$\\dfrac1{e^2}$"
+    ],
+    "correct_index": 0,
+    "section": "3.5",
+    "explanation": [
+      "$\\ln y=\\ln x\\cdot\\ln(\\ln x)$, so $\\dfrac{y'}{y}=\\dfrac{\\ln(\\ln x)}{x}+\\dfrac1x$. At $x=e$, $y=1$ and $y'(e)=\\dfrac{0+1}{e}=\\dfrac1e$."
+    ]
+  },
+  {
+    "question_text": "If $h(x)=\\dfrac19(3x+1)^3$, then $h''(1)=$",
+    "options": [
+      "$24$",
+      "$22$",
+      "$26$",
+      "$20$",
+      "$28$"
+    ],
+    "correct_index": 0,
+    "section": "3.4",
+    "explanation": [
+      "$h'(x)=\\frac19\\cdot3(3x+1)^2\\cdot3=(3x+1)^2$ and $h''(x)=6(3x+1)$, so $h''(1)=24$."
+    ]
+  },
+  {
+    "question_text": "If $g(x)=\\left(\\dfrac{3x^2-2}{2x+3}\\right)^{-2}$, then $g'(0)=$",
+    "options": [
+      "$3$",
+      "$4$",
+      "$2$",
+      "$0$",
+      "$1$"
+    ],
+    "correct_index": 0,
+    "section": "3.4",
+    "explanation": [
+      "Let $u=\\dfrac{3x^2-2}{2x+3}$, so $u(0)=-\\frac23$ and $u'(x)=\\dfrac{6x(2x+3)-2(3x^2-2)}{(2x+3)^2}$, giving $u'(0)=\\frac49$. Then $g'(0)=-2u^{-3}u'=-2\\left(-\\frac{27}8\\right)\\frac49=3$."
+    ]
+  }
+]
