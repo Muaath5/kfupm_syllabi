@@ -1,0 +1,272 @@
+[
+  {
+    "question_text": "$$\\sum_{i=1}^7i(i+3)^2=$$",
+    "options": [
+      "$1876$",
+      "$1678$",
+      "$1786$",
+      "$1668$",
+      "$1787$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "Expand: $i(i+3)^2=i^3+6i^2+9i$. With $\\sum i^3=784$, $\\sum i^2=140$, $\\sum i=28$ for $n=7$, the sum is $784+6(140)+9(28)=784+840+252=1876$."
+    ]
+  },
+  {
+    "question_text": "Using the midpoint rule with $n=3$, the approximate area of the region bounded by the graph of $f(x)=\\sin\\pi x$ and the $x$-axis over $\\left[0,\\frac32\\right]$ is equal to",
+    "options": [
+      "$\\dfrac{\\sqrt2}4$",
+      "$\\dfrac34\\sqrt2$",
+      "$\\dfrac{\\sqrt2}2$",
+      "$\\dfrac{3\\sqrt2}2$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "The width is $\\Delta x=\\frac12$ and the midpoints are $\\frac14,\\frac34,\\frac54$. The values are $\\sin\\frac\\pi4=\\frac{\\sqrt2}2$, $\\sin\\frac{3\\pi}4=\\frac{\\sqrt2}2$, $\\sin\\frac{5\\pi}4=-\\frac{\\sqrt2}2$. The sum is $\\frac12\\cdot\\frac{\\sqrt2}2=\\frac{\\sqrt2}4$."
+    ]
+  },
+  {
+    "question_text": "When evaluating the limit of $\\displaystyle\\sum_{i=1}^n\\left(1+\\frac3{c_i}\\right)\\Delta x$ as $\\|\\Delta x\\|\\to0$ over $[1,5]$, where $c_i$ is any point in the $i^{th}$ subinterval, the value is equal to:",
+    "options": [
+      "$4+\\ln(125)$",
+      "$4\\ln(5)$",
+      "$\\dfrac{-12}5$",
+      "$\\dfrac85$",
+      "$\\dfrac35$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "The limit is $\\int_1^5\\left(1+\\frac3x\\right)dx=\\left[x+3\\ln x\\right]_1^5=4+3\\ln5=4+\\ln125$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{n\\to\\infty}\\frac{\\sqrt1+\\sqrt2+\\sqrt3+\\cdots+\\sqrt n}{n^{3/2}}$$ equals to",
+    "options": [
+      "$\\dfrac23$",
+      "$\\dfrac32$",
+      "$\\sqrt3$",
+      "$0$",
+      "$\\infty$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "Write it as $\\frac1n\\sum_{i=1}^n\\sqrt{\\frac in}$, a right-endpoint Riemann sum for $\\sqrt x$ on $[0,1]$. The limit is $\\int_0^1\\sqrt x\\,dx=\\frac23$."
+    ]
+  },
+  {
+    "question_text": "Given that $\\displaystyle\\int_2^6x^3dx=A$ and $\\displaystyle\\int_2^6x\\,dx=B$, the integral of $\\displaystyle\\int_2^6\\left(6|x|-\\frac18x^3\\right)dx=$",
+    "options": [
+      "$6B-\\dfrac18A$",
+      "$-6B-\\dfrac18A$",
+      "$12B-\\dfrac18A$",
+      "$2B-\\dfrac18A$",
+      "$-12B+\\dfrac18A$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "On $[2,6]$, $|x|=x$. By linearity, $\\int_2^6\\left(6x-\\frac18x^3\\right)dx=6B-\\frac18A$."
+    ]
+  },
+  {
+    "question_text": "The constant $c$ that is guaranteed by the mean value theorem of integral of $f(x)=5-\\dfrac1x$ over $[1,4]$ is equal to",
+    "options": [
+      "$\\dfrac3{\\ln4}$",
+      "$\\dfrac1{\\ln4-10}$",
+      "$\\dfrac1{2\\ln2}$",
+      "$\\dfrac1{2\\ln2+10}$",
+      "$\\dfrac1{\\ln2}$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "The average value is $\\frac13\\int_1^4\\left(5-\\frac1x\\right)dx=\\frac13(15-\\ln4)=5-\\frac{\\ln4}3$. Setting $f(c)=5-\\frac1c$ equal to this gives $\\frac1c=\\frac{\\ln4}3$, so $c=\\frac3{\\ln4}$ (which lies in $[1,4]$)."
+    ]
+  },
+  {
+    "question_text": "If $F(x)=\\displaystyle\\int_0^{2x}\\cos t^4\\,dt$, then $F'(x)=$",
+    "options": [
+      "$2\\cos(16x^4)$",
+      "$-2\\cos(16x^4)$",
+      "$32\\cos(x^4)$",
+      "$\\cos(16x^4)$",
+      "$-\\cos(16x^4)$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "By the Fundamental Theorem of Calculus and the chain rule, $F'(x)=\\cos\\left((2x)^4\\right)\\cdot2=2\\cos(16x^4)$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_9^1\\frac{\\sqrt2}{\\sqrt x\\left(1+\\sqrt x\\right)^2}\\,dx=$$",
+    "options": [
+      "$\\dfrac{-\\sqrt2}2$",
+      "$\\dfrac{-1}2$",
+      "$\\dfrac{\\sqrt2}2$",
+      "$\\dfrac12$",
+      "$8\\sqrt2$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=1+\\sqrt x$, $du=\\frac{dx}{2\\sqrt x}$. The limits $x=9,1$ become $u=4,2$. So the integral is $2\\sqrt2\\int_4^2u^{-2}du=2\\sqrt2\\left[-\\frac1u\\right]_4^2=2\\sqrt2\\left(-\\frac12+\\frac14\\right)=-\\frac{\\sqrt2}2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int x\\sqrt{x+6}\\,dx=$$",
+    "options": [
+      "$\\dfrac25(x+6)^{3/2}(x-4)+C$",
+      "$\\dfrac25(x-4)^{3/2}(x+6)+C$",
+      "$\\dfrac23(x+6)^{2/3}(x-4)+C$",
+      "$\\dfrac32(x-6)^{1/2}(x-1)^{3/2}+C$",
+      "$\\dfrac45(x+6)^{3/2}(x+16)+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=x+6$, so $x=u-6$. Then $\\int(u-6)u^{1/2}du=\\frac25u^{5/2}-4u^{3/2}+C=\\frac25u^{3/2}(u-10)+C=\\frac25(x+6)^{3/2}(x-4)+C$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{x^4+x-4}{x^2+2}\\,dx=$$",
+    "options": [
+      "$\\dfrac13x^3-2x+\\ln\\sqrt{x^2+2}+C$",
+      "$\\dfrac12x^2-x+2\\ln\\sqrt{x^2+2}+C$",
+      "$\\dfrac13x^3+\\ln|x|+\\ln(x^2-4)+C$",
+      "$\\dfrac23x^3+\\ln|x|+\\ln(x^2+2)+C$",
+      "$\\dfrac13x^3+2x+\\ln(x^2-4)+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "Long division: $x^4+x-4=(x^2+2)(x^2-2)+x$, so the integrand is $x^2-2+\\frac x{x^2+2}$. Integrating gives $\\frac{x^3}3-2x+\\frac12\\ln(x^2+2)+C$, and $\\frac12\\ln(x^2+2)=\\ln\\sqrt{x^2+2}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\pi/2}\\cos x\\,\\sin(\\sin x)\\,dx=$$",
+    "options": [
+      "$1-\\cos1$",
+      "$0$",
+      "$\\pi-1$",
+      "$1$",
+      "$-1$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=\\sin x$, $du=\\cos x\\,dx$, with limits $0$ to $1$. Then $\\int_0^1\\sin u\\,du=\\left[-\\cos u\\right]_0^1=1-\\cos1$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{-\\pi/4}^{\\pi/4}\\left(x^3+x^4\\tan x\\right)dx=$$",
+    "options": [
+      "$0$",
+      "$\\dfrac\\pi2$",
+      "$-\\dfrac\\pi2$",
+      "$\\tan^{-1}\\left(\\dfrac1{\\sqrt2}\\right)$",
+      "$\\left(\\dfrac\\pi4\\right)^4\\tan^{-1}\\left(\\dfrac1{\\sqrt2}\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "$x^3$ is odd, and $x^4\\tan x$ is (even)·(odd), which is odd. The integral of an odd function over a symmetric interval is $0$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{\\pi/8}^{\\pi/4}\\left(\\csc2\\theta-\\cot2\\theta\\right)d\\theta=$$",
+    "options": [
+      "$\\ln\\sqrt{1+\\dfrac{\\sqrt2}2}$",
+      "$\\dfrac12\\ln(\\sqrt2-1)$",
+      "$\\dfrac14\\ln(\\pi-1)$",
+      "$\\dfrac{\\sqrt2}2\\ln(\\pi+1)$",
+      "$\\dfrac12\\ln\\left(\\dfrac{\\sqrt2+\\pi}{\\sqrt2-\\pi}\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "$\\csc2\\theta-\\cot2\\theta=\\frac{1-\\cos2\\theta}{\\sin2\\theta}=\\tan\\theta$. So the integral is $\\left[-\\ln\\cos\\theta\\right]_{\\pi/8}^{\\pi/4}=\\ln\\frac{\\cos(\\pi/8)}{\\cos(\\pi/4)}$. Squaring the ratio: $\\frac{\\cos^2(\\pi/8)}{1/2}=1+\\cos\\frac\\pi4=1+\\frac{\\sqrt2}2$, so the value is $\\ln\\sqrt{1+\\frac{\\sqrt2}2}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac1{x\\sqrt{x^4-4}}\\,dx=$$",
+    "options": [
+      "$\\dfrac14\\sec^{-1}\\left(\\dfrac{x^2}2\\right)+C$",
+      "$\\dfrac12\\sin^{-1}\\left(\\dfrac{x^2}4\\right)+C$",
+      "$\\dfrac12\\sec^{-1}\\left(\\dfrac{x^2}4\\right)+C$",
+      "$\\dfrac14\\sin^{-1}\\left(\\dfrac{x^2}2\\right)+C$",
+      "$\\dfrac12\\sin^{-1}\\left(\\dfrac{x^2}2\\right)+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.8",
+    "explanation": [
+      "Let $u=x^2$, $du=2x\\,dx$, so $\\frac{dx}x=\\frac{du}{2u}$. Then $\\frac12\\int\\frac{du}{u\\sqrt{u^2-4}}=\\frac12\\cdot\\frac12\\sec^{-1}\\frac u2+C=\\frac14\\sec^{-1}\\left(\\frac{x^2}2\\right)+C$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac x{x^4+25}\\,dx=$$",
+    "options": [
+      "$\\dfrac1{10}\\tan^{-1}\\left(\\dfrac{x^2}5\\right)+C$",
+      "$\\dfrac1{25}\\tan^{-1}\\left(\\dfrac{x^2}{25}\\right)+C$",
+      "$\\dfrac15\\tan^{-1}\\left(\\dfrac{x^2}{10}\\right)+C$",
+      "$\\dfrac1{10}\\tan^{-1}\\left(\\dfrac x5\\right)+C$",
+      "$\\dfrac15\\tan^{-1}\\left(\\dfrac x{10}\\right)+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.8",
+    "explanation": [
+      "Let $u=x^2$, $du=2x\\,dx$. Then $\\frac12\\int\\frac{du}{u^2+25}=\\frac12\\cdot\\frac15\\tan^{-1}\\frac u5+C=\\frac1{10}\\tan^{-1}\\left(\\frac{x^2}5\\right)+C$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded between $y_1=(x-1)^3$ and $y_2=x-1$ is equal to",
+    "options": [
+      "$\\dfrac12$",
+      "$\\dfrac14$",
+      "$1$",
+      "$2\\sqrt[3]2$",
+      "$\\dfrac12\\sqrt[3]2$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "The curves meet where $(x-1)^3=x-1$, i.e. $x-1\\in\\{-1,0,1\\}$, so $x=0,1,2$. With $t=x-1$, the region is symmetric and the area is $2\\int_0^1(t-t^3)\\,dt=2\\left(\\frac12-\\frac14\\right)=\\frac12$."
+    ]
+  },
+  {
+    "question_text": "If $A$ is the exact region bounded between the two curves $f(x)=\\cos x$ and $g(x)=2-\\cos x$ over the interval $[0,2\\pi]$, then",
+    "options": [
+      "$12<A<13$",
+      "$10<A<11$",
+      "$9<A<10$",
+      "$5<A<6$",
+      "$7<A<8$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "Since $\\cos x\\le1$, we have $2-\\cos x\\ge\\cos x$ everywhere (they only touch at $\\cos x=1$). So $A=\\int_0^{2\\pi}(2-2\\cos x)\\,dx=4\\pi\\approx12.57$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\ln2}2e^{-x}\\cosh x\\,dx=$$",
+    "options": [
+      "$\\dfrac38+\\ln2$",
+      "$\\dfrac{2+\\ln2}3$",
+      "$2\\ln2+e$",
+      "$\\dfrac{1+\\ln2}e$",
+      "$e^{-1}\\ln2$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "$2e^{-x}\\cosh x=e^{-x}(e^x+e^{-x})=1+e^{-2x}$. Then $\\left[x-\\frac12e^{-2x}\\right]_0^{\\ln2}=\\ln2-\\frac18+\\frac12=\\frac38+\\ln2$."
+    ]
+  }
+]

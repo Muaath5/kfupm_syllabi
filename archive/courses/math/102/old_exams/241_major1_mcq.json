@@ -1,0 +1,212 @@
+[
+  {
+    "question_text": "Use the left end points and $3$ rectangles to find an approximation of the area of the region between the graph of the function $f(x)=2x^2-x-1$ and the $x$-axis over the interval $[2,5]$.",
+    "options": [
+      "$46$",
+      "$47$",
+      "$49$",
+      "$51$",
+      "$45$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "$\\Delta x=1$ and the left endpoints are $2,3,4$, where $f=5,\\,14,\\,27$. The sum is $46$."
+    ]
+  },
+  {
+    "question_text": "The lower sum (in terms of $n$, the number of subintervals), for the region bounded by the graph of the function $f(x)=9-x^2$ on the interval $[0,2]$ is:",
+    "options": [
+      "$\\dfrac{46}3-\\dfrac4n-\\dfrac4{3n^2}$",
+      "$\\dfrac{64}3-\\dfrac4n+\\dfrac4{3n^2}$",
+      "$\\dfrac{46}3+\\dfrac4n-\\dfrac4{3n^2}$",
+      "$\\dfrac{46}3-\\dfrac4n+\\dfrac4{3n^2}$",
+      "$\\dfrac{46}3+\\dfrac4n+\\dfrac4{3n^2}$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "$f$ is decreasing, so the lower sum uses right endpoints $x_i=\\frac{2i}n$, $\\Delta x=\\frac2n$: $\\sum\\left(9-\\frac{4i^2}{n^2}\\right)\\frac2n=18-\\frac8{n^3}\\cdot\\frac{n(n+1)(2n+1)}6=18-\\frac{4(2n^2+3n+1)}{3n^2}=\\frac{46}3-\\frac4n-\\frac4{3n^2}$."
+    ]
+  },
+  {
+    "question_text": "On the interval $[0,\\pi]$, $\\displaystyle\\lim_{\\|\\Delta\\|\\to0}\\sum_{i=1}^n\\left(2^{-c_i}\\sin c_i\\right)\\Delta x_i$, where $c_i$ is any point in the $i$th subinterval, can be written as:",
+    "options": [
+      "$\\displaystyle\\int_0^\\pi2^{-x}\\sin x\\,dx$",
+      "$\\displaystyle\\int_\\pi^02^{-x}\\sin x\\,dx$",
+      "$\\displaystyle\\int_0^{2^{-\\pi}}\\sin x\\,dx$",
+      "$\\displaystyle\\int_0^\\pi2^x\\sin x\\,dx$",
+      "$\\displaystyle\\int_0^\\pi2^{-x}\\cos x\\,dx$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "The limit of Riemann sums of $g(x)=2^{-x}\\sin x$ over $[0,\\pi]$ is, by definition, $\\int_0^\\pi g(x)\\,dx$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_1^34\\,dx+\\int_{-2}^2\\sqrt{4-x^2}\\,dx=$$",
+    "options": [
+      "$8+2\\pi$",
+      "$4+2\\pi$",
+      "$8+\\pi$",
+      "$4+\\pi$",
+      "$8-\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "The first integral is the area of a rectangle: $4\\cdot2=8$. The second is the area of a semicircle of radius $2$: $\\frac12\\pi\\cdot2^2=2\\pi$. The total is $8+2\\pi$."
+    ]
+  },
+  {
+    "question_text": "Possible values of $a$ and $b$ that make the statement $\\displaystyle\\int_a^b\\cos x\\,dx=0$ true, are:",
+    "options": [
+      "$a=\\pi,\\ b=2\\pi$",
+      "$a=0,\\ b=\\dfrac\\pi2$",
+      "$a=\\dfrac\\pi2,\\ b=\\dfrac{3\\pi}2$",
+      "$a=0,\\ b=\\dfrac{3\\pi}2$",
+      "$a=\\dfrac\\pi2,\\ b=2\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "$\\int_a^b\\cos x\\,dx=\\sin b-\\sin a$. For $a=\\pi$, $b=2\\pi$ it is $0-0=0$. The others give $1$, $-2$, $-1$ and $-1$ respectively."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^2|2x-1|\\,dx=$$",
+    "options": [
+      "$\\dfrac52$",
+      "$\\dfrac72$",
+      "$\\dfrac92$",
+      "$\\dfrac32$",
+      "$\\dfrac{11}2$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "Split at $x=\\frac12$: $\\int_0^{1/2}(1-2x)\\,dx=\\frac14$ and $\\int_{1/2}^2(2x-1)\\,dx=\\left[x^2-x\\right]_{1/2}^2=2+\\frac14=\\frac94$. The total is $\\frac52$."
+    ]
+  },
+  {
+    "question_text": "If $F(x)=\\displaystyle\\int_2^{x^2}\\frac1{t^3}\\,dt$, then $F'(2)=$",
+    "options": [
+      "$\\dfrac1{16}$",
+      "$\\dfrac1{32}$",
+      "$\\dfrac18$",
+      "$\\dfrac14$",
+      "$\\dfrac12$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "By the FTC and the chain rule, $F'(x)=\\frac1{(x^2)^3}\\cdot2x=\\frac2{x^5}$. So $F'(2)=\\frac2{32}=\\frac1{16}$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of the equations $y=-x^2+3x+1$ and $y=-x+1$ is",
+    "options": [
+      "$\\dfrac{32}3$",
+      "$\\dfrac{31}3$",
+      "$11$",
+      "$\\dfrac{34}3$",
+      "$\\dfrac{35}3$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "They meet where $-x^2+3x+1=-x+1$, i.e. $-x^2+4x=0$, so $x=0,4$. The parabola is on top, so $A=\\int_0^4(4x-x^2)\\,dx=32-\\frac{64}3=\\frac{32}3$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\sqrt[3]{\\ln2}}x^2\\operatorname{sech}^2\\left(x^3\\right)dx=$$",
+    "options": [
+      "$\\dfrac15$",
+      "$\\dfrac25$",
+      "$\\dfrac35$",
+      "$\\dfrac75$",
+      "$\\dfrac65$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "Let $u=x^3$, $du=3x^2dx$, with limits $0$ to $\\ln2$. The integral is $\\frac13\\tanh u\\Big|_0^{\\ln2}$, and $\\tanh(\\ln2)=\\frac{2-\\frac12}{2+\\frac12}=\\frac35$. So the value is $\\frac13\\cdot\\frac35=\\frac15$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{-2}^3\\frac{dx}{x^2+4x+8}=$$",
+    "options": [
+      "$\\dfrac12\\arctan\\dfrac52$",
+      "$\\arctan\\dfrac52$",
+      "$\\arctan\\dfrac32$",
+      "$\\dfrac12\\arctan\\dfrac32$",
+      "$2\\arctan\\dfrac25$"
+    ],
+    "correct_index": 0,
+    "section": "5.8",
+    "explanation": [
+      "Complete the square: $x^2+4x+8=(x+2)^2+4$. So $\\int=\\frac12\\arctan\\frac{x+2}2\\Big|_{-2}^3=\\frac12\\arctan\\frac52-\\frac12\\arctan0=\\frac12\\arctan\\frac52$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{x(x-2)}{(x-1)^3}\\,dx=$$",
+    "options": [
+      "$\\ln|x-1|+\\dfrac1{2(x-1)^2}+c$",
+      "$\\ln|x-1|+\\dfrac1{(x-1)^2}+c$",
+      "$\\ln|x-1|+\\dfrac2{(x-1)^2}+c$",
+      "$\\ln|x|+\\dfrac1{2(x-1)^2}+c$",
+      "$\\ln|x|+\\dfrac1{(x-1)^2}+c$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "Since $x(x-2)=(x-1)^2-1$, the integrand is $\\frac1{x-1}-\\frac1{(x-1)^3}$. Integrating gives $\\ln|x-1|+\\frac1{2(x-1)^2}+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{\\sec x\\tan x}{\\sec x-1}\\,dx=$$",
+    "options": [
+      "$\\ln|\\sec x-1|+c$",
+      "$\\ln|\\tan x-1|+c$",
+      "$\\ln|\\sec x+1|+c$",
+      "$\\ln|\\tan x+1|+c$",
+      "$\\ln|\\sec x+\\tan x|+c$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "Let $u=\\sec x-1$, so $du=\\sec x\\tan x\\,dx$. Then $\\int\\frac{du}u=\\ln|u|+c=\\ln|\\sec x-1|+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{-\\pi/2}^{\\pi/2}\\left(\\sin4x+\\cos4x\\right)dx=$$",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$-2$",
+      "$-1$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "$\\sin4x$ is odd, so its integral over a symmetric interval is $0$. For the other term, $\\int_{-\\pi/2}^{\\pi/2}\\cos4x\\,dx=\\frac{\\sin4x}4\\Big|_{-\\pi/2}^{\\pi/2}=\\frac{\\sin2\\pi-\\sin(-2\\pi)}4=0$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^2\\frac{x\\,dx}{\\sqrt{1+2x^2}}=$$",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=1+2x^2$, $du=4x\\,dx$. Then $\\frac14\\int_1^9u^{-1/2}du=\\frac14\\cdot2\\sqrt u\\Big|_1^9=\\frac12(3-1)=1$."
+    ]
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "question_text": "$$\\int_{-\\infty}^\\infty\\frac{e^x}{1+e^{2x}}\\,dx=$$",
+    "options": [
+      "$\\dfrac\\pi2$",
+      "$\\dfrac\\pi4$",
+      "$-\\dfrac\\pi2$",
+      "$-\\dfrac\\pi4$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "Let $u=e^x$, $du=e^xdx$, with $u$ running from $0$ to $\\infty$. Then $\\int_0^\\infty\\frac{du}{1+u^2}=\\left[\\tan^{-1}u\\right]_0^\\infty=\\frac\\pi2-0=\\frac\\pi2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^2\\frac1{(x-1)^2}\\,dx$$",
+    "options": [
+      "diverges",
+      "is equal to $1$",
+      "is equal to $-2$",
+      "is equal to $2$",
+      "is equal to $0$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "The integrand is unbounded at $x=1$, inside the interval. Split at $1$: $\\int_0^1\\frac{dx}{(x-1)^2}=\\lim_{b\\to1^-}\\left[-\\frac1{x-1}\\right]_0^b=\\lim\\left(-\\frac1{b-1}-1\\right)=\\infty$. So the integral diverges. (Computing $\\left[-\\frac1{x-1}\\right]_0^2=-2$ by ignoring the singularity is the typical error.)"
+    ]
+  },
+  {
+    "question_text": "The sequence $\\left\\{\\sqrt n\\,\\ln\\left(1+\\frac1n\\right)\\right\\}$",
+    "options": [
+      "converges to $0$",
+      "converges to $1$",
+      "converges to $2$",
+      "converges to $e$",
+      "diverges"
+    ],
+    "correct_index": 0,
+    "section": "9.1",
+    "explanation": [
+      "For large $n$, $\\ln\\left(1+\\frac1n\\right)\\approx\\frac1n$. More precisely, $\\frac{\\ln(1+1/n)}{n^{-1/2}}\\to0$ (by L'Hospital with $x=\\frac1n$: $\\frac{\\ln(1+x)}{x^{1/2}}\\to0$ as $x\\to0^+$). So the sequence converges to $0$."
+    ]
+  },
+  {
+    "question_text": "$$\\sum_{n=0}^\\infty(0.3)^n=$$",
+    "options": [
+      "$\\dfrac{10}7$",
+      "$\\dfrac{11}7$",
+      "$\\dfrac{12}7$",
+      "$\\dfrac97$",
+      "$\\dfrac87$"
+    ],
+    "correct_index": 0,
+    "section": "9.2",
+    "explanation": [
+      "A geometric series with $a=1$ and $r=0.3$. The sum is $\\frac1{1-0.3}=\\frac1{0.7}=\\frac{10}7$."
+    ]
+  },
+  {
+    "question_text": "Consider the series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^{n+1}}{n^3}$. The least number of terms required to approximate the sum of the series with an error less than $0.001$ is\n\n(Hint: Use the Alternating Series Remainder Theorem)",
+    "options": [
+      "$10$",
+      "$8$",
+      "$12$",
+      "$14$",
+      "$6$"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "After $N$ terms, the error is less than the first omitted term, $\\frac1{(N+1)^3}$. We need $\\frac1{(N+1)^3}<0.001$, i.e. $(N+1)^3>1000$, so $N+1>10$ and $N+1\\ge11$. The least is $N=10$. (With $N=9$ the bound is exactly $0.001$, which is not less than $0.001$.)"
+    ]
+  },
+  {
+    "question_text": "Using the Root test for the series $\\displaystyle\\sum_{n=1}^\\infty a_n$ where $a_n=\\dfrac n{3^n}$, we have $\\displaystyle\\lim_{n\\to\\infty}\\sqrt[n]{|a_n|}=$",
+    "options": [
+      "$\\dfrac13$",
+      "$\\dfrac23$",
+      "$1$",
+      "$\\dfrac43$",
+      "$\\dfrac12$"
+    ],
+    "correct_index": 0,
+    "section": "9.6",
+    "explanation": [
+      "$\\sqrt[n]{\\frac n{3^n}}=\\frac{n^{1/n}}3$. Since $n^{1/n}\\to1$, the limit is $\\frac13$."
+    ]
+  },
+  {
+    "question_text": "If $F(x)=\\displaystyle\\int_0^{\\sin x}\\sqrt t\\,dt$, then $F'\\left(\\dfrac\\pi6\\right)=$",
+    "options": [
+      "$\\dfrac{\\sqrt6}4$",
+      "$\\sqrt6$",
+      "$\\dfrac{\\sqrt6}2$",
+      "$\\dfrac{\\sqrt6}3$",
+      "$\\dfrac{\\sqrt2}2$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "By the Fundamental Theorem and the chain rule, $F'(x)=\\sqrt{\\sin x}\\cdot\\cos x$. At $x=\\frac\\pi6$: $\\sqrt{\\frac12}\\cdot\\frac{\\sqrt3}2=\\frac{\\sqrt3}{2\\sqrt2}=\\frac{\\sqrt6}4$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of the equations $y=xe^{-x^2/4}$, $y=0$, $x=0$ and $x=\\sqrt6$ is",
+    "options": [
+      "$2-2e^{-3/2}$",
+      "$1-e^{-3/2}$",
+      "$2+2e^{-3/2}$",
+      "$-2-2e^{-3/2}$",
+      "$e^{-3/2}$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "The function is non-negative on $[0,\\sqrt6]$. With $u=-\\frac{x^2}4$, $du=-\\frac x2dx$: $\\int_0^{\\sqrt6}xe^{-x^2/4}dx=\\left[-2e^{-x^2/4}\\right]_0^{\\sqrt6}=-2e^{-3/2}+2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\cosh^2(x-1)\\,\\sinh(x-1)\\,dx=$$",
+    "options": [
+      "$\\dfrac13\\cosh^3(x-1)+c$",
+      "$\\dfrac13\\sinh^3(x-1)+c$",
+      "$\\cosh^3(x-1)+c$",
+      "$\\sinh^3(x-1)+c$",
+      "$\\tanh^3(x-1)+c$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "Let $u=\\cosh(x-1)$, so $du=\\sinh(x-1)\\,dx$. Then $\\int u^2du=\\frac{u^3}3+c=\\frac13\\cosh^3(x-1)+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac x2\\sqrt{4+x^2}\\,dx=$$",
+    "options": [
+      "$\\dfrac16\\left(4+x^2\\right)^{3/2}+c$",
+      "$\\dfrac14\\left(4+x^2\\right)^{3/2}+c$",
+      "$\\dfrac16\\left(4+x^2\\right)^{1/2}+c$",
+      "$\\dfrac14\\left(4+x^2\\right)^{1/2}+c$",
+      "$\\dfrac16\\left(2+x^2\\right)^{3/2}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.4",
+    "explanation": [
+      "Let $u=4+x^2$, $du=2x\\,dx$. Then $\\frac14\\int u^{1/2}du=\\frac14\\cdot\\frac23u^{3/2}+c=\\frac16(4+x^2)^{3/2}+c$."
+    ]
+  },
+  {
+    "question_text": "If $\\dfrac{2x^3-4x-8}{(x^2-x)(x^2+4)}=\\dfrac2x-\\dfrac2{x-1}+\\dfrac{Cx+D}{x^2+4}$, then $C+D=$",
+    "options": [
+      "$6$",
+      "$8$",
+      "$10$",
+      "$4$",
+      "$2$"
+    ],
+    "correct_index": 0,
+    "section": "8.5",
+    "explanation": [
+      "Multiply through by $x(x-1)(x^2+4)$: $2x^3-4x-8=2(x-1)(x^2+4)-2x(x^2+4)+(Cx+D)\\,x(x-1)$. The first two terms simplify to $-2x^2-8$. Comparing $x^3$ terms gives $C=2$. Comparing $x^2$ terms gives $-2-C+D=0$, so $D=4$. Then $C+D=6$."
+    ]
+  },
+  {
+    "question_text": "Given that the sequence $\\sqrt2,\\ \\sqrt{2+\\sqrt2},\\ \\sqrt{2+\\sqrt{2+\\sqrt2}},\\dots$ is a convergent sequence, its limit is equal to",
+    "options": [
+      "$2$",
+      "$\\sqrt2$",
+      "$\\sqrt3$",
+      "$3$",
+      "$2+\\sqrt2$"
+    ],
+    "correct_index": 0,
+    "section": "9.1",
+    "explanation": [
+      "The sequence satisfies $a_{n+1}=\\sqrt{2+a_n}$. If the limit is $L$, then $L=\\sqrt{2+L}$, so $L^2-L-2=0$ and $(L-2)(L+1)=0$. Since the terms are positive, $L=2$."
+    ]
+  },
+  {
+    "question_text": "$$\\sum_{k=1}^\\infty\\frac1{9k^2+3k-2}=$$",
+    "options": [
+      "$\\dfrac16$",
+      "$\\dfrac15$",
+      "$\\dfrac17$",
+      "$\\dfrac14$",
+      "$\\dfrac13$"
+    ],
+    "correct_index": 0,
+    "section": "9.2",
+    "explanation": [
+      "Factor $9k^2+3k-2=(3k-1)(3k+2)$, so $\\frac1{(3k-1)(3k+2)}=\\frac13\\left(\\frac1{3k-1}-\\frac1{3k+2}\\right)$. The series telescopes ($\\frac1{3k+2}$ cancels with the next term's $\\frac1{3(k+1)-1}$), leaving $\\frac13\\cdot\\frac1{3\\cdot1-1}=\\frac13\\cdot\\frac12=\\frac16$."
+    ]
+  },
+  {
+    "question_text": "Using the integral test, and for positive values of $p$, the series $\\displaystyle\\sum_{n=1}^\\infty\\frac n{(1+n^2)^p}$ converges if",
+    "options": [
+      "$p>1$",
+      "$0<p<1$",
+      "$p\\ge1$",
+      "$0<p\\le1$",
+      "$p>0$"
+    ],
+    "correct_index": 0,
+    "section": "9.3",
+    "explanation": [
+      "Compare with $\\int_1^\\infty\\frac x{(1+x^2)^p}dx=\\frac12\\int_2^\\infty u^{-p}du$ (with $u=1+x^2$). This converges exactly when $p>1$. (The terms are eventually decreasing, so the integral test applies.)"
+    ]
+  },
+  {
+    "question_text": "If $P_3(x)=2+b(x-1)+c(x-1)^2+d(x-1)^3$ is the 3rd Taylor polynomial for the function $f(x)=\\dfrac2x$, centered at $x=1$, then $b+c+d=$",
+    "options": [
+      "$-2$",
+      "$-4$",
+      "$4$",
+      "$2$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "9.7",
+    "explanation": [
+      "$f(x)=2x^{-1}$, $f'(x)=-2x^{-2}$, $f''(x)=4x^{-3}$, $f'''(x)=-12x^{-4}$. At $x=1$: $f=2$, $f'=-2$, $f''=4$, $f'''=-12$. So $b=-2$, $c=\\frac4{2!}=2$, $d=\\frac{-12}{3!}=-2$. Then $b+c+d=-2$."
+    ]
+  },
+  {
+    "question_text": "The upper sum for the region bounded by the graph of $f(x)=x^2$ and the $x$-axis between $x=0$ and $x=2$ in terms of $n$ (the number of subintervals) is",
+    "options": [
+      "$\\dfrac83+\\dfrac4n+\\dfrac4{3n^2}$",
+      "$\\dfrac53+\\dfrac2n+\\dfrac2{3n^2}$",
+      "$\\dfrac83-\\dfrac4n+\\dfrac4{3n^2}$",
+      "$\\dfrac53-\\dfrac2n+\\dfrac2{3n^2}$",
+      "$\\dfrac83+\\dfrac4{3n^2}$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "$f$ is increasing, so the upper sum uses right endpoints $x_i=\\frac{2i}n$ with $\\Delta x=\\frac2n$. Then $\\sum\\frac{4i^2}{n^2}\\cdot\\frac2n=\\frac8{n^3}\\cdot\\frac{n(n+1)(2n+1)}6=\\frac43\\cdot\\frac{2n^2+3n+1}{n^2}=\\frac83+\\frac4n+\\frac4{3n^2}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{dx}{1+\\sqrt{2x}}=$$",
+    "options": [
+      "$\\sqrt{2x}-\\ln\\left(1+\\sqrt{2x}\\right)+c$",
+      "$\\sqrt{2x}+\\ln\\left(1+\\sqrt{2x}\\right)+c$",
+      "$\\ln\\left(1+\\sqrt{2x}\\right)+c$",
+      "$\\sqrt{2x}+c$",
+      "$\\sqrt x-\\ln\\left(1+\\sqrt x\\right)+c$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "Let $u=\\sqrt{2x}$, so $x=\\frac{u^2}2$ and $dx=u\\,du$. Then $\\int\\frac u{1+u}du=\\int\\left(1-\\frac1{1+u}\\right)du=u-\\ln(1+u)+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{2\\,dx}{\\sqrt{4x-x^2}}=$$",
+    "options": [
+      "$2\\arcsin\\left(\\dfrac{x-2}2\\right)+c$",
+      "$\\arcsin\\left(\\dfrac{x-2}2\\right)+c$",
+      "$\\arcsin\\left(\\dfrac{x+2}2\\right)+c$",
+      "$2\\arcsin\\left(\\dfrac{x+2}2\\right)+c$",
+      "$4\\arcsin(x-2)+c$"
+    ],
+    "correct_index": 0,
+    "section": "5.8",
+    "explanation": [
+      "Complete the square: $4x-x^2=4-(x-2)^2$. So $2\\int\\frac{dx}{\\sqrt{4-(x-2)^2}}=2\\arcsin\\frac{x-2}2+c$."
+    ]
+  },
+  {
+    "question_text": "The arc length of the graph of the function $y=\\ln(\\cos x)$ over the interval $\\left[0,\\frac\\pi3\\right]$ is",
+    "options": [
+      "$\\ln\\left(2+\\sqrt3\\right)$",
+      "$\\ln\\left(1+\\sqrt3\\right)$",
+      "$\\ln\\left(2+\\sqrt2\\right)$",
+      "$\\ln\\left(2-\\sqrt3\\right)$",
+      "$\\ln\\left(1-\\sqrt3\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "7.4",
+    "explanation": [
+      "$y'=-\\tan x$ and $\\sqrt{1+\\tan^2x}=\\sec x$ on this interval. So $L=\\int_0^{\\pi/3}\\sec x\\,dx=\\left[\\ln|\\sec x+\\tan x|\\right]_0^{\\pi/3}=\\ln(2+\\sqrt3)-\\ln1=\\ln(2+\\sqrt3)$."
+    ]
+  },
+  {
+    "question_text": "Which of the following series is convergent?\n\nI. $\\displaystyle\\sum_{n=0}^\\infty\\frac1{n!}$\n\nII. $\\displaystyle\\sum_{n=1}^\\infty\\sin\\frac1n$\n\nIII. $\\displaystyle\\sum_{n=0}^\\infty\\frac{n!}{2(n!)+1}$",
+    "options": [
+      "I only",
+      "I and II only",
+      "I and III only",
+      "I, II and III",
+      "II and III only"
+    ],
+    "correct_index": 0,
+    "section": "9.4",
+    "explanation": [
+      "I: the ratio is $\\frac1{n+1}\\to0$, so it converges (to $e$). II: $\\lim\\frac{\\sin(1/n)}{1/n}=1$ and $\\sum\\frac1n$ diverges, so by limit comparison II diverges. III: the terms tend to $\\frac12\\ne0$, so it diverges by the $n$th-term test. Only I converges."
+    ]
+  },
+  {
+    "question_text": "Which of the following series is convergent?\n\nI. $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^nn}{\\ln(n+1)}$\n\nII. $\\displaystyle\\sum_{n=1}^\\infty\\sin\\frac{(2n-1)\\pi}2$\n\nIII. $\\displaystyle\\sum_{n=1}^\\infty\\frac1n\\cos n\\pi$",
+    "options": [
+      "III only",
+      "I and III only",
+      "I and II only",
+      "I only",
+      "I, II and III"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "I: $\\frac n{\\ln(n+1)}\\to\\infty$, so the terms do not tend to $0$ and it diverges. II: $\\sin\\frac{(2n-1)\\pi}2=(-1)^{n+1}$, whose terms do not tend to $0$, so it diverges. III: $\\frac1n\\cos n\\pi=\\frac{(-1)^n}n$, the alternating harmonic series, which converges. Only III converges."
+    ]
+  },
+  {
+    "question_text": "Consider the following series\n\nI. $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^{n+1}}{n^{4/3}}$\n\nII. $\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^n}{\\sqrt{n+4}}$.\n\nThen",
+    "options": [
+      "I converges absolutely but II converges conditionally",
+      "I and II converge absolutely",
+      "I and II converge conditionally",
+      "I converges absolutely but II diverges",
+      "I diverges but II converges absolutely"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "I: $\\sum\\frac1{n^{4/3}}$ is a convergent $p$-series ($p=\\frac43>1$), so I converges absolutely. II: the terms decrease to $0$, so it converges by the alternating series test. But $\\sum\\frac1{\\sqrt{n+4}}$ is like a $p$-series with $p=\\frac12\\le1$ and diverges, so II converges only conditionally."
+    ]
+  },
+  {
+    "question_text": "The interval of convergence of the power series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^{n+1}(x-4)^n}{n\\,9^n}$ is",
+    "options": [
+      "$(-5,13]$",
+      "$[-5,13]$",
+      "$[-5,13)$",
+      "$(-5,13)$",
+      "$(-\\infty,\\infty)$"
+    ],
+    "correct_index": 0,
+    "section": "9.8",
+    "explanation": [
+      "The ratio test gives $\\frac{|x-4|}9<1$, so the radius is $9$ and the center is $4$, giving $(-5,13)$. At $x=13$ the series is $\\sum\\frac{(-1)^{n+1}}n$, which converges. At $x=-5$ it is $-\\sum\\frac1n$, which diverges. So the interval is $(-5,13]$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{1/2}\\arctan\\left(x^2\\right)dx=$$",
+    "options": [
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^n}{(4n+3)(2n+1)\\,2^{4n+3}}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^n}{(4n-3)(2n-1)\\,2^{4n+3}}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^n}{(4n+3)(2n+1)\\,2^{4n-3}}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^{n+1}}{(4n+3)(2n+1)\\,2^{4n+3}}$",
+      "$\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^n}{(4n+3)(2n+1)\\,2^{4n+3}}$"
+    ],
+    "correct_index": 0,
+    "section": "9.10",
+    "explanation": [
+      "Substitute $x^2$ into $\\arctan u=\\sum_{n=0}^\\infty\\frac{(-1)^nu^{2n+1}}{2n+1}$: $\\arctan(x^2)=\\sum\\frac{(-1)^nx^{4n+2}}{2n+1}$. Integrating term by term from $0$ to $\\frac12$ gives $\\sum\\frac{(-1)^n}{(2n+1)(4n+3)}\\left(\\frac12\\right)^{4n+3}$."
+    ]
+  },
+  {
+    "question_text": "The power series representation for the function $f(x)=\\dfrac{1+x}{(1-x)^2}$ is",
+    "options": [
+      "$\\displaystyle\\sum_{n=0}^\\infty(2n+1)x^n$, $|x|<1$",
+      "$\\displaystyle\\sum_{n=0}^\\infty(n+1)x^n$, $|x|<1$",
+      "$\\displaystyle\\sum_{n=0}^\\infty(2n-1)x^n$, $|x|<1$",
+      "$\\displaystyle\\sum_{n=0}^\\infty(2n+1)x^{n+1}$, $|x|<1$",
+      "$\\displaystyle\\sum_{n=0}^\\infty(n-1)x^n$, $|x|<1$"
+    ],
+    "correct_index": 0,
+    "section": "9.9",
+    "explanation": [
+      "$\\frac1{(1-x)^2}=\\sum_{n=0}^\\infty(n+1)x^n$ (differentiate the geometric series). Multiplying by $1+x$: $\\sum(n+1)x^n+\\sum(n+1)x^{n+1}=\\sum(n+1)x^n+\\sum nx^n=\\sum(2n+1)x^n$, valid for $|x|<1$."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid generated by revolving the region bounded by the graphs of the equations $y=2x-x^2$ and $y=0$ about the line $x=4$ is",
+    "options": [
+      "$8\\pi$",
+      "$6\\pi$",
+      "$4\\pi$",
+      "$10\\pi$",
+      "$12\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "7.3",
+    "explanation": [
+      "Shells with radius $4-x$ on $0\\le x\\le2$: $V=2\\pi\\int_0^2(4-x)(2x-x^2)\\,dx=2\\pi\\int_0^2\\left(8x-6x^2+x^3\\right)dx=2\\pi(16-16+4)=8\\pi$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{xe^{2x}}{(2x+1)^2}\\,dx=$$",
+    "options": [
+      "$\\dfrac{e^{2x}}{4(2x+1)}+c$",
+      "$\\dfrac{e^{2x}}{2(2x+1)}+c$",
+      "$\\dfrac{e^{2x}}{4(x+1)}+c$",
+      "$\\dfrac{e^x}{4(2x+1)}+c$",
+      "$\\dfrac{e^x}{2(2x+1)}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.2",
+    "explanation": [
+      "By parts with $u=xe^{2x}$ and $dv=\\frac{dx}{(2x+1)^2}$, so $v=-\\frac1{2(2x+1)}$. Then $-\\frac{xe^{2x}}{2(2x+1)}+\\frac12\\int\\frac{(2x+1)e^{2x}}{2x+1}dx=-\\frac{xe^{2x}}{2(2x+1)}+\\frac{e^{2x}}4=\\frac{e^{2x}\\left(-2x+2x+1\\right)}{4(2x+1)}=\\frac{e^{2x}}{4(2x+1)}$. (Check by differentiating: $\\frac{d}{dx}\\frac{e^{2x}}{4(2x+1)}=\\frac{xe^{2x}}{(2x+1)^2}$.)"
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^2\\frac x{1+e^{-x^2}}\\,dx=$$",
+    "options": [
+      "$\\dfrac12\\ln\\left(\\dfrac{1+e^4}2\\right)$",
+      "$\\dfrac12\\ln\\left(\\dfrac{1+e^{-4}}2\\right)$",
+      "$\\dfrac12\\ln\\left(1+e^4\\right)$",
+      "$\\dfrac12\\ln\\left(1+e^{-4}\\right)$",
+      "$\\ln\\left(\\dfrac{1+e^4}2\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "8.7",
+    "explanation": [
+      "Let $u=x^2$, $du=2x\\,dx$, with limits $0$ to $4$. Then $\\frac12\\int_0^4\\frac{du}{1+e^{-u}}=\\frac12\\int_0^4\\frac{e^u}{e^u+1}du=\\frac12\\left[\\ln(e^u+1)\\right]_0^4=\\frac12\\ln\\frac{e^4+1}2$."
+    ]
+  }
+]

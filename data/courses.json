@@ -1598,6 +1598,158 @@
         ],
         "source_file": "syllabi/261.pdf"
       }
+    ],
+    "chapter_sets": {
+      "larson-7e-261": {
+        "title": "Term 261 syllabus (Larson, Calculus: Early Transcendental Functions, 7th ed.)",
+        "chapters": {
+          "5": "Chapter 5 · Integration (5.2–5.9)",
+          "7": "Chapter 7 · Applications of integration",
+          "8": "Chapter 8 · Integration techniques and improper integrals",
+          "9": "Chapter 9 · Infinite series"
+        },
+        "source_file": "syllabi/261.pdf",
+        "source_page": 1
+      }
+    },
+    "exams": [
+      {
+        "term": 261,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 261,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 253,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 253,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 253,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 252,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 252,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 252,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 251,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 251,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 251,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 243,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 243,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 243,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 233,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 233,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 233,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 232,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 232,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 232,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 231,
+        "assessment": "final",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 231,
+        "assessment": "major2",
+        "chapter_set": "larson-7e-261"
+      },
+      {
+        "term": 231,
+        "assessment": "major1",
+        "chapter_set": "larson-7e-261"
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "math102-exam-review",
+        "title": "MATH102 transcription notes and answer review",
+        "file": "archive_notes/exam-review.md"
+      }
     ]
   },
   {

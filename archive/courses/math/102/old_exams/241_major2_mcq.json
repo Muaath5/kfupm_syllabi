@@ -1,0 +1,212 @@
+[
+  {
+    "question_text": "$$\\int_0^{\\pi/2}\\frac{d\\theta}{3-2\\cos\\theta}=$$",
+    "options": [
+      "$\\dfrac2{\\sqrt5}\\arctan\\sqrt5$",
+      "$\\dfrac1{\\sqrt5}\\arctan\\sqrt5$",
+      "$\\dfrac2{\\sqrt5}\\arctan5$",
+      "$\\dfrac1{\\sqrt5}\\arctan5$",
+      "$\\sqrt5\\arctan\\sqrt5$"
+    ],
+    "correct_index": 0,
+    "section": "8.7",
+    "explanation": [
+      "Use $t=\\tan\\frac\\theta2$: $\\cos\\theta=\\frac{1-t^2}{1+t^2}$, $d\\theta=\\frac{2\\,dt}{1+t^2}$. The denominator becomes $\\frac{1+5t^2}{1+t^2}$, so the integral is $\\int_0^1\\frac{2\\,dt}{1+5t^2}=\\frac2{\\sqrt5}\\arctan(\\sqrt5\\,t)\\Big|_0^1=\\frac2{\\sqrt5}\\arctan\\sqrt5$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{3-x}{3x^2-2x-1}\\,dx=$$",
+    "options": [
+      "$\\dfrac{-5}6\\ln|3x+1|+\\dfrac12\\ln|x-1|+c$",
+      "$\\dfrac{-5}3\\ln|3x+1|+\\dfrac12\\ln|x-1|+c$",
+      "$\\dfrac{-5}6\\ln|3x+1|-\\dfrac12\\ln|x-1|+c$",
+      "$\\dfrac{-5}3\\ln|3x+1|-\\dfrac12\\ln|x-1|+c$",
+      "$\\ln|3x+1|-\\ln|x-1|+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.5",
+    "explanation": [
+      "$3x^2-2x-1=(3x+1)(x-1)$. Partial fractions give $\\frac{3-x}{(3x+1)(x-1)}=\\frac{-5/2}{3x+1}+\\frac{1/2}{x-1}$ (cover-up at $x=-\\frac13$ and $x=1$). Integrating: $-\\frac56\\ln|3x+1|+\\frac12\\ln|x-1|+c$."
+    ]
+  },
+  {
+    "question_text": "If $\\dfrac{2x^3-4x-8}{x(x-1)(x^2+4)}=\\dfrac2x-\\dfrac2{x-1}+\\dfrac{Cx+D}{x^2+4}$, then $C+D=$",
+    "options": [
+      "$6$",
+      "$8$",
+      "$2$",
+      "$4$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "8.5",
+    "explanation": [
+      "Moving the known terms across: $\\frac{Cx+D}{x^2+4}=\\frac{2x^3-4x-8}{x(x-1)(x^2+4)}-\\frac2x+\\frac2{x-1}$. The numerators combine to $(Cx+D)\\,x(x-1)=2x(x-1)(x+2)$, so $Cx+D=2x+4$. Hence $C=2$, $D=4$ and $C+D=6$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac1{(16-x^2)^{3/2}}\\,dx=$$",
+    "options": [
+      "$\\dfrac1{16}\\left(\\dfrac{x}{\\sqrt{16-x^2}}\\right)+c$",
+      "$\\dfrac14\\left(\\dfrac{x}{\\sqrt{16-x^2}}\\right)+c$",
+      "$\\dfrac12\\left(\\dfrac{x}{\\sqrt{16-x^2}}\\right)+c$",
+      "$\\dfrac18\\left(\\dfrac{x}{\\sqrt{16-x^2}}\\right)+c$",
+      "$\\dfrac{x}{\\sqrt{16-x^2}}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.4",
+    "explanation": [
+      "Let $x=4\\sin\\theta$: $dx=4\\cos\\theta\\,d\\theta$ and $(16-x^2)^{3/2}=64\\cos^3\\theta$. The integral is $\\frac1{16}\\int\\sec^2\\theta\\,d\\theta=\\frac1{16}\\tan\\theta+c=\\frac1{16}\\frac{x}{\\sqrt{16-x^2}}+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{dx}{(x^2+1)^{3/2}}=$$",
+    "options": [
+      "$\\dfrac{x}{\\sqrt{x^2+1}}+c$",
+      "$\\dfrac{\\sqrt{x^2+1}}{x}+c$",
+      "$\\sqrt{x^2+1}+c$",
+      "$\\dfrac1{\\sqrt{x^2+1}}+c$",
+      "$\\dfrac{3x}{\\sqrt{x^2+1}}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.4",
+    "explanation": [
+      "Let $x=\\tan\\theta$: $dx=\\sec^2\\theta\\,d\\theta$ and $(x^2+1)^{3/2}=\\sec^3\\theta$. The integral is $\\int\\cos\\theta\\,d\\theta=\\sin\\theta+c=\\frac{x}{\\sqrt{x^2+1}}+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\pi/2}\\cos^3x\\,dx=$$",
+    "options": [
+      "$\\dfrac23$",
+      "$\\dfrac43$",
+      "$1$",
+      "$\\dfrac13$",
+      "$\\dfrac53$"
+    ],
+    "correct_index": 0,
+    "section": "8.3",
+    "explanation": [
+      "$\\cos^3x=(1-\\sin^2x)\\cos x$. With $u=\\sin x$: $\\int_0^1(1-u^2)\\,du=1-\\frac13=\\frac23$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\sec^64x\\,\\tan4x\\,dx=$$",
+    "options": [
+      "$\\dfrac{\\sec^64x}{24}+c$",
+      "$\\dfrac{\\sec^74x}{12}+c$",
+      "$\\dfrac{\\sec^64x}{12}+c$",
+      "$\\dfrac{\\sec^64x}{6}+c$",
+      "$\\dfrac{\\sec^64x}{4}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.3",
+    "explanation": [
+      "Write the integrand as $\\sec^54x\\cdot(\\sec4x\\tan4x)$ and let $u=\\sec4x$, $du=4\\sec4x\\tan4x\\,dx$. Then $\\frac14\\int u^5du=\\frac{u^6}{24}+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{5x}{e^{2x}}\\,dx=$$",
+    "options": [
+      "$\\dfrac{-5}{4}e^{-2x}(2x+1)+c$",
+      "$\\dfrac54e^{-2x}(2x+1)+c$",
+      "$\\dfrac{-5}{2}e^{-2x}(2x+1)+c$",
+      "$\\dfrac{-5}{4}e^{2x}(2x+1)+c$",
+      "$\\dfrac{-5}{4}e^{-2x}(2x-1)+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.2",
+    "explanation": [
+      "By parts with $u=5x$, $dv=e^{-2x}dx$, $v=-\\frac12e^{-2x}$: $-\\frac52xe^{-2x}+\\frac52\\int e^{-2x}dx=-\\frac52xe^{-2x}-\\frac54e^{-2x}+c=-\\frac54e^{-2x}(2x+1)+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int4\\arccos x\\,dx=$$",
+    "options": [
+      "$4x\\arccos x-4\\sqrt{1-x^2}+c$",
+      "$x\\arccos x-\\sqrt{1-x^2}+c$",
+      "$4\\arcsin x+c$",
+      "$4x\\arccos x+\\sqrt{1-x^2}+c$",
+      "$x\\arccos x-2\\sqrt{1-x^2}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.2",
+    "explanation": [
+      "By parts with $u=\\arccos x$, $dv=dx$: $\\int\\arccos x\\,dx=x\\arccos x+\\int\\frac{x}{\\sqrt{1-x^2}}dx=x\\arccos x-\\sqrt{1-x^2}$. Multiplying by $4$ gives the answer."
+    ]
+  },
+  {
+    "question_text": "$$\\int(\\cot x)\\ln(\\sin x)\\,dx=$$",
+    "options": [
+      "$\\dfrac12\\left[\\ln(\\sin x)\\right]^2+c$",
+      "$\\left[\\ln(\\sin x)\\right]^2+c$",
+      "$\\dfrac12\\ln(\\sin x)+c$",
+      "$\\ln(\\sin x)+c$",
+      "$\\left[\\ln(\\cos x)\\right]^2+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.1",
+    "explanation": [
+      "Let $u=\\ln(\\sin x)$, so $du=\\cot x\\,dx$. Then $\\int u\\,du=\\frac{u^2}2+c$."
+    ]
+  },
+  {
+    "question_text": "The arc length of the graph of the function $y=\\dfrac23\\left(x^2+1\\right)^{3/2}$ over the interval $[0,1]$ is",
+    "options": [
+      "$\\dfrac53$",
+      "$\\dfrac54$",
+      "$\\dfrac23$",
+      "$\\dfrac43$",
+      "$\\dfrac45$"
+    ],
+    "correct_index": 0,
+    "section": "7.4",
+    "explanation": [
+      "$y'=2x\\sqrt{x^2+1}$, so $1+y'^2=1+4x^2(x^2+1)=(2x^2+1)^2$. Then $L=\\int_0^1(2x^2+1)\\,dx=\\frac23+1=\\frac53$."
+    ]
+  },
+  {
+    "question_text": "The area of the surface generated by revolving the curve $y=\\dfrac13x^3$ on the interval $[0,3]$ about the $x$-axis is",
+    "options": [
+      "$\\dfrac\\pi9\\left(82\\sqrt{82}-1\\right)$",
+      "$\\dfrac\\pi3\\left(82\\sqrt{82}-1\\right)$",
+      "$\\dfrac\\pi9\\left(82\\sqrt{82}+1\\right)$",
+      "$\\dfrac\\pi9\\left(26\\sqrt{26}-1\\right)$",
+      "$\\dfrac\\pi3\\left(26\\sqrt{26}-1\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "7.4",
+    "explanation": [
+      "$y'=x^2$, so $S=2\\pi\\int_0^3\\frac{x^3}3\\sqrt{1+x^4}\\,dx$. With $u=1+x^4$, $du=4x^3dx$: $S=\\frac{2\\pi}{12}\\int_1^{82}\\sqrt u\\,du=\\frac\\pi6\\cdot\\frac23\\left(82^{3/2}-1\\right)=\\frac\\pi9\\left(82\\sqrt{82}-1\\right)$."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid formed by revolving the region bounded by the graphs of $y=x^2+1$, $y=0$, $x=0$, and $x=1$ about the $y$-axis is",
+    "options": [
+      "$\\dfrac{3\\pi}2$",
+      "$\\dfrac\\pi2$",
+      "$\\dfrac{5\\pi}2$",
+      "$2\\pi$",
+      "$\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "7.3",
+    "explanation": [
+      "Shells: $V=2\\pi\\int_0^1x(x^2+1)\\,dx=2\\pi\\left(\\frac14+\\frac12\\right)=\\frac{3\\pi}2$."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid formed by revolving the region bounded by the graphs of $y=\\sqrt x$, $y=0$, $x=1$ and $x=4$, about the $x$-axis is:",
+    "options": [
+      "$\\dfrac{15\\pi}2$",
+      "$\\dfrac{13\\pi}2$",
+      "$\\dfrac{11\\pi}2$",
+      "$\\dfrac{9\\pi}2$",
+      "$\\dfrac{17\\pi}2$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "explanation": [
+      "Disks: $V=\\pi\\int_1^4x\\,dx=\\pi\\cdot\\frac{16-1}{2}=\\frac{15\\pi}2$."
+    ]
+  }
+]

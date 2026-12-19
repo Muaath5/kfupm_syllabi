@@ -1,0 +1,212 @@
+[
+  {
+    "question_text": "Use the right end points and $3$ rectangles to find an approximation of the area of the region between the graph of the function $f(x)=2x^2-x-1$ and the $x$-axis over the interval $[2,5]$",
+    "options": [
+      "$85$",
+      "$86$",
+      "$87$",
+      "$88$",
+      "$84$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "$\\Delta x=1$ and the right endpoints are $3,4,5$. $f(3)=14$, $f(4)=27$, $f(5)=44$, so the sum is $14+27+44=85$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{x^2-3x+2}{x+1}\\,dx=$$",
+    "options": [
+      "$\\dfrac{x^2}{2}-4x+6\\ln|x+1|+C$",
+      "$x^2-2x+6\\ln|x+1|+C$",
+      "$\\dfrac{x^2}{2}+4x-6\\ln|x+1|+C$",
+      "$\\dfrac{x^2}{2}+4x+3\\ln|x+1|+C$",
+      "$\\dfrac{x^2}{2}-4x-3\\ln|x+1|+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "Long division: $\\frac{x^2-3x+2}{x+1}=x-4+\\frac{6}{x+1}$. Integrating gives $\\frac{x^2}{2}-4x+6\\ln|x+1|+C$."
+    ]
+  },
+  {
+    "question_text": "If the interval $[0,8]$ is partitioned at $x_0=0$, $x_1=1$, $x_2=3$, $x_3=7$ and $x_4=8$ with $c_1=1$, $c_2=2$, $c_3=5$ and $c_4=8$ ($c_i$ is the sample point in the $i$th subinterval), then the Riemann sum of $f(x)=x^2+3x$ on $[0,8]$ is equal to",
+    "options": [
+      "$272$",
+      "$274$",
+      "$276$",
+      "$278$",
+      "$270$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "The subinterval widths are $1,2,4,1$ and $f(1)=4$, $f(2)=10$, $f(5)=40$, $f(8)=88$. The sum is $4(1)+10(2)+40(4)+88(1)=4+20+160+88=272$."
+    ]
+  },
+  {
+    "question_text": "The average value of the function $f(x)=\\sin x$ over the interval $[0,\\pi]$ is",
+    "options": [
+      "$\\dfrac2\\pi$",
+      "$-\\dfrac2\\pi$",
+      "$\\dfrac1\\pi$",
+      "$-\\dfrac1\\pi$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "$f_{\\text{ave}}=\\frac1\\pi\\int_0^\\pi\\sin x\\,dx=\\frac1\\pi\\left[-\\cos x\\right]_0^\\pi=\\frac2\\pi$."
+    ]
+  },
+  {
+    "question_text": "Possible values of $a$ and $b$ such that $\\displaystyle\\int_a^b\\sin x\\,dx<0$ are:",
+    "options": [
+      "$a=\\dfrac\\pi2,\\ b=2\\pi$",
+      "$a=0,\\ b=\\dfrac\\pi2$",
+      "$a=\\dfrac\\pi2,\\ b=\\dfrac{3\\pi}2$",
+      "$a=0,\\ b=\\dfrac{3\\pi}2$",
+      "$a=\\dfrac\\pi2,\\ b=\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "$\\int_{\\pi/2}^{2\\pi}\\sin x\\,dx=-\\cos x\\Big|_{\\pi/2}^{2\\pi}=-1<0$. The other choices give $1$, $0$, $1$ and $1$ respectively, none of which is negative."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^5|2x-5|\\,dx=$$",
+    "options": [
+      "$\\dfrac{25}{2}$",
+      "$\\dfrac{23}{2}$",
+      "$\\dfrac{21}{2}$",
+      "$\\dfrac{19}{2}$",
+      "$\\dfrac{27}{2}$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "Split at $x=\\frac52$: $\\int_0^{5/2}(5-2x)\\,dx+\\int_{5/2}^5(2x-5)\\,dx=\\frac{25}{4}+\\frac{25}{4}=\\frac{25}{2}$."
+    ]
+  },
+  {
+    "question_text": "If $F(x)=\\displaystyle\\int_0^{\\sin x}\\sqrt t\\,dt$, then $F'\\!\\left(\\dfrac\\pi6\\right)=$",
+    "options": [
+      "$\\dfrac{\\sqrt6}{4}$",
+      "$\\dfrac{\\sqrt6}{2}$",
+      "$\\dfrac{\\sqrt6}{3}$",
+      "$\\dfrac{\\sqrt3}{2}$",
+      "$\\dfrac{\\sqrt2}{2}$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "$F'(x)=\\sqrt{\\sin x}\\,\\cos x$. At $x=\\frac\\pi6$: $\\sqrt{\\tfrac12}\\cdot\\frac{\\sqrt3}{2}=\\frac{\\sqrt3}{2\\sqrt2}=\\frac{\\sqrt6}{4}$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of the equations $x=y^2$ and $x=y+2$ is",
+    "options": [
+      "$\\dfrac92$",
+      "$\\dfrac72$",
+      "$\\dfrac52$",
+      "$\\dfrac32$",
+      "$\\dfrac{11}2$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "The curves meet where $y^2=y+2$, i.e. $y=-1$ and $y=2$. Integrating in $y$: $\\int_{-1}^2(y+2-y^2)\\,dy=\\left[\\frac{y^2}{2}+2y-\\frac{y^3}{3}\\right]_{-1}^2=\\frac{10}{3}+\\frac76=\\frac92$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{1/2}^{1}\\operatorname{sech}^2(2x-1)\\,dx=$$",
+    "options": [
+      "$\\dfrac12\\tanh 1$",
+      "$\\tanh 1$",
+      "$\\dfrac12\\operatorname{sech}1$",
+      "$\\operatorname{sech}1$",
+      "$\\dfrac12\\coth 1$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "$\\int\\operatorname{sech}^2(2x-1)\\,dx=\\frac12\\tanh(2x-1)$. Evaluating from $\\frac12$ to $1$: $\\frac12\\tanh1-\\frac12\\tanh0=\\frac12\\tanh1$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of $f(x)=\\dfrac{-4}{x^3}$, $y=0$, $x=-3$, and $x=-1$ is",
+    "options": [
+      "$\\dfrac{16}{9}$",
+      "$\\dfrac{25}{9}$",
+      "$\\dfrac{9}{16}$",
+      "$\\dfrac{9}{25}$",
+      "$\\dfrac94$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "For $x<0$, $f(x)=-4x^{-3}>0$. So $A=\\int_{-3}^{-1}-4x^{-3}\\,dx=\\left[2x^{-2}\\right]_{-3}^{-1}=2-\\frac29=\\frac{16}{9}$."
+    ]
+  },
+  {
+    "question_text": "The lower sum (in terms of $n$, which is the number of equal subintervals), for the region bounded by the graph of the function $f(x)=9-x^2$ and the $x$-axis on the interval $[0,2]$ is:",
+    "options": [
+      "$\\dfrac{46}{3}-\\dfrac4n-\\dfrac{4}{3n^2}$",
+      "$\\dfrac{46}{3}+\\dfrac4n-\\dfrac{4}{3n^2}$",
+      "$\\dfrac{46}{3}+\\dfrac4n+\\dfrac{2}{3n^2}$",
+      "$\\dfrac{46}{3}-\\dfrac4n+\\dfrac{2}{3n^2}$",
+      "$\\dfrac{23}{3}+\\dfrac4n+\\dfrac{2}{3n^2}$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "$f$ is decreasing on $[0,2]$, so use right endpoints $x_i=\\frac{2i}{n}$, $\\Delta x=\\frac2n$: $\\frac2n\\sum\\left(9-\\frac{4i^2}{n^2}\\right)=18-\\frac{8}{n^3}\\cdot\\frac{n(n+1)(2n+1)}{6}=\\frac{46}{3}-\\frac4n-\\frac4{3n^2}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{\\pi/8}^{\\pi/4}\\left(\\csc2\\theta-\\cot2\\theta\\right)d\\theta=$$",
+    "options": [
+      "$\\dfrac12\\ln\\!\\left(1+\\dfrac{\\sqrt2}{2}\\right)$",
+      "$\\ln\\!\\left(1+\\dfrac{\\sqrt2}{2}\\right)$",
+      "$\\dfrac12\\ln\\left(1+\\sqrt2\\right)$",
+      "$\\ln\\left(1+\\sqrt2\\right)$",
+      "$\\dfrac12\\ln\\!\\left(1+\\dfrac{\\sqrt2}{4}\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "Let $u=2\\theta$: $\\frac12\\int_{\\pi/4}^{\\pi/2}(\\csc u-\\cot u)\\,du$. An antiderivative is $-\\ln|\\csc u+\\cot u|-\\ln|\\sin u|=-\\ln(1+\\cos u)$. So the value is $\\frac12\\left[-\\ln1+\\ln\\left(1+\\frac{\\sqrt2}{2}\\right)\\right]=\\frac12\\ln\\left(1+\\frac{\\sqrt2}{2}\\right)$."
+    ]
+  },
+  {
+    "question_text": "$$\\int x\\sqrt{x+6}\\,dx=$$",
+    "options": [
+      "$\\dfrac25(x+6)^{3/2}(x-4)+C$",
+      "$\\dfrac15(x+6)^{3/2}(x-4)+C$",
+      "$\\dfrac25(x+6)^{1/2}(x-4)+C$",
+      "$\\dfrac25(x+6)^{3/2}(x+4)+C$",
+      "$\\dfrac15(x+6)^{3/2}(x+4)+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=x+6$: $\\int(u-6)u^{1/2}du=\\frac25u^{5/2}-4u^{3/2}+C=\\frac25u^{3/2}(u-10)+C=\\frac25(x+6)^{3/2}(x-4)+C$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{1}{\\sqrt{-x^2-4x}}\\,dx=$$",
+    "options": [
+      "$\\arcsin\\!\\left(\\dfrac{x+2}{2}\\right)+C$",
+      "$\\arcsin\\!\\left(\\dfrac{x+4}{2}\\right)+C$",
+      "$\\arccos\\!\\left(\\dfrac{x+2}{2}\\right)+C$",
+      "$\\arccos\\!\\left(\\dfrac{x+4}{2}\\right)+C$",
+      "$\\arcsin(x+2)+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.8",
+    "explanation": [
+      "Complete the square: $-x^2-4x=4-(x+2)^2$. Then $\\int\\frac{dx}{\\sqrt{4-(x+2)^2}}=\\arcsin\\frac{x+2}{2}+C$."
+    ]
+  }
+]

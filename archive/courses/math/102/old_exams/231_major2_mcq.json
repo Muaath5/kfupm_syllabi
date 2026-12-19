@@ -1,0 +1,272 @@
+[
+  {
+    "question_text": "The volume of the solid formed by revolving the region bounded by the graphs of $y=x^2+1$, $y=0$, $x=0$ and $x=1$ about the $y$-axis is:\n\n(Hint: The Shell Method is preferable in this question)",
+    "options": [
+      "$\\dfrac{3\\pi}2$",
+      "$\\dfrac{5\\pi}2$",
+      "$\\dfrac\\pi2$",
+      "$\\dfrac{7\\pi}2$",
+      "$\\dfrac{9\\pi}2$"
+    ],
+    "correct_index": 0,
+    "section": "7.3",
+    "explanation": [
+      "Shells: $V=2\\pi\\int_0^1x(x^2+1)\\,dx=2\\pi\\left[\\frac{x^4}4+\\frac{x^2}2\\right]_0^1=2\\pi\\cdot\\frac34=\\frac{3\\pi}2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^1\\frac2{e^{-x}+1}\\,dx=$$",
+    "options": [
+      "$2\\ln\\left(\\dfrac{e+1}2\\right)$",
+      "$\\ln\\left(\\dfrac{e+1}2\\right)$",
+      "$2\\ln\\left(\\dfrac{e-1}2\\right)$",
+      "$\\ln\\left(\\dfrac{e-1}2\\right)$",
+      "$2\\ln\\left(\\dfrac{e+2}2\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "8.1",
+    "explanation": [
+      "Multiply by $\\frac{e^x}{e^x}$: $\\frac2{e^{-x}+1}=\\frac{2e^x}{1+e^x}$. Then $2\\ln(1+e^x)\\Big|_0^1=2\\ln(1+e)-2\\ln2=2\\ln\\frac{e+1}2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\arctan x\\,dx=$$",
+    "options": [
+      "$x\\arctan x-\\dfrac12\\ln(1+x^2)+c$",
+      "$x\\arctan x+\\dfrac12\\ln(1+x^2)+c$",
+      "$x^2\\arctan x-\\dfrac12\\ln(1+x^2)+c$",
+      "$x\\arctan x-\\dfrac12\\ln(1+x)+c$",
+      "$x\\arctan x-\\dfrac12\\ln(x^2)+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.2",
+    "explanation": [
+      "By parts with $u=\\arctan x$, $dv=dx$: $x\\arctan x-\\int\\frac x{1+x^2}dx=x\\arctan x-\\frac12\\ln(1+x^2)+c$."
+    ]
+  },
+  {
+    "question_text": "If $\\displaystyle\\int\\sin^3x\\cos^4x\\,dx=-\\frac15(\\cos x)^m+\\frac17(\\cos x)^n+c$, then $m+n=$",
+    "options": [
+      "$12$",
+      "$14$",
+      "$13$",
+      "$11$",
+      "$10$"
+    ],
+    "correct_index": 0,
+    "section": "8.3",
+    "explanation": [
+      "$\\sin^3x\\cos^4x=(1-\\cos^2x)\\cos^4x\\sin x$. With $u=\\cos x$, $du=-\\sin x\\,dx$: $-\\int(u^4-u^6)\\,du=-\\frac{u^5}5+\\frac{u^7}7+c$. So $m=5$, $n=7$ and $m+n=12$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\pi/2}\\sin8x\\,\\cos7x\\,dx=$$",
+    "options": [
+      "$\\dfrac8{15}$",
+      "$-\\dfrac8{15}$",
+      "$\\dfrac35$",
+      "$-\\dfrac3{15}$",
+      "$\\dfrac23$"
+    ],
+    "correct_index": 0,
+    "section": "8.3",
+    "explanation": [
+      "$\\sin8x\\cos7x=\\frac12(\\sin15x+\\sin x)$. Then $\\frac12\\left[-\\frac{\\cos15x}{15}-\\cos x\\right]_0^{\\pi/2}=\\frac12\\left[0-\\left(-\\frac1{15}-1\\right)\\right]=\\frac12\\cdot\\frac{16}{15}=\\frac8{15}$."
+    ]
+  },
+  {
+    "question_text": "The area of the surface formed by revolving the graph of $f(x)=x^2$ on the interval $[0,\\sqrt2]$ about the $y$-axis is:",
+    "options": [
+      "$\\dfrac{13\\pi}3$",
+      "$\\dfrac{14\\pi}3$",
+      "$\\dfrac{16\\pi}3$",
+      "$\\dfrac{11\\pi}3$",
+      "$\\dfrac{10\\pi}3$"
+    ],
+    "correct_index": 0,
+    "section": "7.4",
+    "explanation": [
+      "$S=2\\pi\\int_0^{\\sqrt2}x\\sqrt{1+4x^2}\\,dx=2\\pi\\cdot\\frac1{12}\\left[(1+4x^2)^{3/2}\\right]_0^{\\sqrt2}=\\frac\\pi6(27-1)=\\frac{13\\pi}3$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{\\ln x}{x^3}\\,dx=$$",
+    "options": [
+      "$\\dfrac{-\\ln x}{2x^2}-\\dfrac1{4x^2}+c$",
+      "$\\dfrac{\\ln x}{2x^2}+\\dfrac1{4x^2}+c$",
+      "$\\dfrac{-\\ln x}{2x^2}-\\dfrac1{2x^2}+c$",
+      "$\\dfrac{-\\ln x}{x^2}-\\dfrac1{4x^2}+c$",
+      "$\\dfrac{-\\ln x}{2x^2}+\\dfrac1{4x^2}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.2",
+    "explanation": [
+      "By parts with $u=\\ln x$, $dv=x^{-3}dx$, so $v=-\\frac1{2x^2}$: $-\\frac{\\ln x}{2x^2}+\\int\\frac1{2x^3}dx=-\\frac{\\ln x}{2x^2}-\\frac1{4x^2}+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{dx}{\\sqrt{x^2-25}}=$$",
+    "options": [
+      "$\\ln\\left|x+\\sqrt{x^2-25}\\right|+c$",
+      "$\\ln\\left|x-\\sqrt{x^2-25}\\right|+c$",
+      "$\\ln\\left|\\dfrac x5+\\sqrt{x^2-25}\\right|+c$",
+      "$\\ln\\left|\\dfrac x5-\\sqrt{x^2-25}\\right|+c$",
+      "$\\ln\\left|x-\\dfrac{\\sqrt{x^2-25}}5\\right|+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.4",
+    "explanation": [
+      "Let $x=5\\sec\\theta$. Then $\\int\\sec\\theta\\,d\\theta=\\ln|\\sec\\theta+\\tan\\theta|=\\ln\\left|\\frac x5+\\frac{\\sqrt{x^2-25}}5\\right|$. Absorbing the constant $-\\ln5$ into $c$ gives $\\ln\\left|x+\\sqrt{x^2-25}\\right|+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{5x^2+20x+6}{x^3+2x^2+x}\\,dx=$$",
+    "options": [
+      "$\\ln\\left|\\dfrac{x^6}{x+1}\\right|-\\dfrac9{x+1}+c$",
+      "$\\ln\\left|\\dfrac{x^5}{x+1}\\right|-\\dfrac9{x+1}+c$",
+      "$\\ln\\left|\\dfrac{x^4}{x+1}\\right|-\\dfrac8{x+1}+c$",
+      "$6\\ln|x|-\\dfrac8{(x+1)^2}+c$",
+      "$\\ln\\left|\\dfrac{x^6}{x+1}\\right|-\\dfrac8{(x+1)^2}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.5",
+    "explanation": [
+      "The denominator is $x(x+1)^2$, so write $\\frac A x+\\frac B{x+1}+\\frac C{(x+1)^2}$. Setting $x=0$ gives $A=6$, setting $x=-1$ gives $C=9$, and comparing $x^2$ terms gives $A+B=5$, so $B=-1$. Integrating: $6\\ln|x|-\\ln|x+1|-\\frac9{x+1}+c=\\ln\\left|\\frac{x^6}{x+1}\\right|-\\frac9{x+1}+c$."
+    ]
+  },
+  {
+    "question_text": "If $\\dfrac{6x}{x^3-8}=\\dfrac A{x-2}+\\dfrac{Bx+C}{x^2+2x+4}$, then $A+B+C=$",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$-1$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "8.5",
+    "explanation": [
+      "Clear denominators: $6x=A(x^2+2x+4)+(Bx+C)(x-2)$. Setting $x=2$ gives $12=12A$, so $A=1$. The $x^2$ terms give $A+B=0$, so $B=-1$. The constants give $4A-2C=0$, so $C=2$. Then $A+B+C=1-1+2=2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\pi/2}\\frac{d\\theta}{1+\\sin\\theta+\\cos\\theta}=$$",
+    "options": [
+      "$\\ln2$",
+      "$\\ln3$",
+      "$2\\ln2$",
+      "$2\\ln3$",
+      "$\\ln5$"
+    ],
+    "correct_index": 0,
+    "section": "8.7",
+    "explanation": [
+      "With $t=\\tan\\frac\\theta2$: $1+\\sin\\theta+\\cos\\theta=\\frac{2+2t}{1+t^2}$ and $d\\theta=\\frac{2\\,dt}{1+t^2}$. The integral becomes $\\int_0^1\\frac{dt}{1+t}=\\ln2$."
+    ]
+  },
+  {
+    "question_text": "If $\\displaystyle\\int\\sec^43x\\,\\tan^33x\\,dx=\\frac{\\tan^43x}A+\\frac{\\tan^63x}B+C$, then $A+B=$",
+    "options": [
+      "$30$",
+      "$6$",
+      "$28$",
+      "$26$",
+      "$32$"
+    ],
+    "correct_index": 0,
+    "section": "8.3",
+    "explanation": [
+      "Write $\\sec^43x=(1+\\tan^23x)\\sec^23x$. With $u=\\tan3x$, $du=3\\sec^23x\\,dx$: $\\frac13\\int(u^3+u^5)\\,du=\\frac{u^4}{12}+\\frac{u^6}{18}$. So $A=12$, $B=18$ and $A+B=30$."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid generated by revolving the region bounded by the graphs of the equations $y=x$, $y=3$ and $x=0$ about the line $y=4$ is",
+    "options": [
+      "$18\\pi$",
+      "$17\\pi$",
+      "$16\\pi$",
+      "$19\\pi$",
+      "$20\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "explanation": [
+      "The region lies between $y=x$ and $y=3$ for $0\\le x\\le3$. Washers about $y=4$ have outer radius $4-x$ and inner radius $1$. So $V=\\pi\\int_0^3\\left[(4-x)^2-1\\right]dx=\\pi\\left[-\\frac{(4-x)^3}3-x\\right]_0^3=\\pi\\left(-\\frac13-3+\\frac{64}3\\right)=18\\pi$."
+    ]
+  },
+  {
+    "question_text": "The base of a solid is the region bounded by the graphs of $y=x+1$ and $y=x^2-1$. If the cross sections of the solid perpendicular to the $x$-axis are squares, then the volume of the solid is equal to:",
+    "options": [
+      "$\\displaystyle\\int_{-1}^2\\left(x^4-2x^3-3x^2+4x+4\\right)dx$",
+      "$\\displaystyle\\int_{-2}^1\\left(x^4-2x^3-3x^2+4x+4\\right)dx$",
+      "$\\displaystyle\\int_{-1}^2\\left(x^4+2x^3+3x^2+4x+4\\right)dx$",
+      "$\\displaystyle\\int_{-1}^{-2}\\left(x^4+2x^3+3x^2+4x+4\\right)dx$",
+      "$\\displaystyle\\int_{-1}^2\\left(x^4-2x^3-3x^2-4x+4\\right)dx$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "explanation": [
+      "The curves meet where $x+1=x^2-1$, i.e. $x^2-x-2=0$, so $x=-1,2$. On this interval the line is above the parabola, so the side of a square is $s=(x+1)-(x^2-1)=-x^2+x+2$. The area is $s^2=(x^2-x-2)^2=x^4-2x^3-3x^2+4x+4$, and $V=\\int_{-1}^2s^2\\,dx$."
+    ]
+  },
+  {
+    "question_text": "The arc length of the graph of $y=\\dfrac{x^3}6+\\dfrac1{2x}$ on the interval $\\left[\\frac12,2\\right]$ is:",
+    "options": [
+      "$\\dfrac{33}{16}$",
+      "$\\dfrac{31}{16}$",
+      "$\\dfrac{29}{16}$",
+      "$\\dfrac{27}{16}$",
+      "$\\dfrac{35}{16}$"
+    ],
+    "correct_index": 0,
+    "section": "7.4",
+    "explanation": [
+      "$y'=\\frac{x^2}2-\\frac1{2x^2}$, so $1+y'^2=\\left(\\frac{x^2}2+\\frac1{2x^2}\\right)^2$. Then $L=\\int_{1/2}^2\\left(\\frac{x^2}2+\\frac1{2x^2}\\right)dx=\\left[\\frac{x^3}6-\\frac1{2x}\\right]_{1/2}^2=\\left(\\frac43-\\frac14\\right)-\\left(\\frac1{48}-1\\right)=\\frac{33}{16}$."
+    ]
+  },
+  {
+    "question_text": "If $\\displaystyle\\int\\sin\\sqrt x\\,dx=a\\sqrt x\\cos\\sqrt x+b\\sin\\sqrt x+c$, then $a+b=$",
+    "options": [
+      "$0$",
+      "$4$",
+      "$1$",
+      "$-1$",
+      "$-4$"
+    ],
+    "correct_index": 0,
+    "section": "8.2",
+    "explanation": [
+      "Let $u=\\sqrt x$, $dx=2u\\,du$. Then $2\\int u\\sin u\\,du=2\\left(-u\\cos u+\\sin u\\right)$, so $a=-2$ and $b=2$. Therefore $a+b=0$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac x{\\sqrt{4x-x^2}}\\,dx=$$",
+    "options": [
+      "$2\\arcsin\\left(\\frac{x-2}2\\right)-\\sqrt{4x-x^2}+c$",
+      "$\\arcsin\\left(\\frac{x-2}2\\right)-\\sqrt{4x-x^2}+c$",
+      "$\\arccos\\left(\\frac{x-2}2\\right)-\\sqrt{4x-x^2}+c$",
+      "$2\\arcsin\\left(\\frac{x-2}2\\right)+\\sqrt{4x-x^2}+c$",
+      "$2\\arccos\\left(\\frac{x-2}2\\right)-\\sqrt{4x-x^2}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.4",
+    "explanation": [
+      "Complete the square: $4x-x^2=4-(x-2)^2$. With $u=x-2$ the numerator is $u+2$. Then $\\int\\frac{u}{\\sqrt{4-u^2}}du+2\\int\\frac{du}{\\sqrt{4-u^2}}=-\\sqrt{4-u^2}+2\\arcsin\\frac u2+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{\\sec^2x}{\\tan^2x+5\\tan x+6}\\,dx=$$",
+    "options": [
+      "$\\ln\\left|\\dfrac{\\tan x+2}{\\tan x+3}\\right|+c$",
+      "$\\ln\\left|\\dfrac{\\tan x-2}{\\tan x+3}\\right|+c$",
+      "$\\ln\\left|\\dfrac{\\tan x+2}{\\tan x-3}\\right|+c$",
+      "$\\ln\\left|\\dfrac{\\tan x-2}{\\tan x-3}\\right|+c$",
+      "$\\dfrac{\\tan x+2}{\\tan x+3}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.5",
+    "explanation": [
+      "Let $u=\\tan x$, $du=\\sec^2x\\,dx$. Then $\\int\\frac{du}{(u+2)(u+3)}=\\int\\left(\\frac1{u+2}-\\frac1{u+3}\\right)du=\\ln\\left|\\frac{u+2}{u+3}\\right|+c$."
+    ]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "$$\\int_4^\\infty\\frac{dx}{x(\\ln x)^3}$$",
+    "options": [
+      "converges to $\\dfrac1{2(\\ln4)^2}$",
+      "diverges",
+      "converges to $\\dfrac1{(\\ln4)^2}$",
+      "converges to $\\dfrac2{(\\ln4)^2}$",
+      "converges to $\\dfrac1{2(\\ln2)^2}$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "With $u=\\ln x$: $\\int\\frac{dx}{x(\\ln x)^3}=-\\frac1{2(\\ln x)^2}$. As $b\\to\\infty$ this tends to $0$, so the value is $0+\\frac1{2(\\ln4)^2}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^8\\frac{3}{\\sqrt{8-x}}\\,dx$$",
+    "options": [
+      "converges to $12\\sqrt2$",
+      "diverges",
+      "converges to $6\\sqrt2$",
+      "converges to $4\\sqrt2$",
+      "converges to $\\sqrt2$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "The integrand is unbounded at $x=8$. An antiderivative is $-6\\sqrt{8-x}$, so the value is $0-(-6\\sqrt8)=6\\cdot2\\sqrt2=12\\sqrt2$."
+    ]
+  },
+  {
+    "question_text": "The sequence whose $n$th term is $a_n=\\dfrac{\\ln(n^3)}{2n}$ converges to",
+    "options": [
+      "$0$",
+      "$\\dfrac32$",
+      "$3$",
+      "$\\dfrac23$",
+      "$2$"
+    ],
+    "correct_index": 0,
+    "section": "9.1",
+    "explanation": [
+      "$a_n=\\frac{3\\ln n}{2n}$. By L'Hôpital, $\\frac{\\ln x}{x}\\to0$, so $a_n\\to0$."
+    ]
+  },
+  {
+    "question_text": "$$\\sum_{n=1}^\\infty5\\left(\\frac23\\right)^n+\\sum_{n=1}^\\infty\\frac{4}{n(n+2)}=$$",
+    "options": [
+      "$13$",
+      "$14$",
+      "$15$",
+      "$16$",
+      "$18$"
+    ],
+    "correct_index": 0,
+    "section": "9.2",
+    "explanation": [
+      "The geometric series is $5\\cdot\\frac{2/3}{1-2/3}=10$. For the telescoping one, $\\frac4{n(n+2)}=2\\left(\\frac1n-\\frac1{n+2}\\right)$, which sums to $2\\left(1+\\frac12\\right)=3$. The total is $13$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is/are convergent?\n\n(I) $\\displaystyle\\sum_{n=1}^\\infty\\frac{\\arctan n}{n^2+1}$  (II) $\\displaystyle\\sum_{n=1}^\\infty3^{-n}$  (III) $\\displaystyle\\sum_{n=1}^\\infty\\frac1{n^{1.03}}$",
+    "options": [
+      "I, II and III",
+      "I and II only",
+      "I and III only",
+      "II and III only",
+      "III only"
+    ],
+    "correct_index": 0,
+    "section": "9.3",
+    "explanation": [
+      "(I) $\\frac{\\arctan n}{n^2+1}\\le\\frac{\\pi/2}{n^2}$, convergent by comparison. (II) is a geometric series with ratio $\\frac13$. (III) is a $p$-series with $p=1.03>1$. All three converge."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is/are divergent?\n\n(I) $\\displaystyle\\sum_{n=1}^\\infty\\frac{2+\\cos n}{\\sqrt n}$  (II) $\\displaystyle\\sum_{n=1}^\\infty\\frac1{n\\sqrt{n^2+1}}$  (III) $\\displaystyle\\sum_{n=1}^\\infty\\frac{n^k-1}{n^k+1},\\ k>2$",
+    "options": [
+      "I and III only",
+      "I and II only",
+      "II and III only",
+      "II only",
+      "I only"
+    ],
+    "correct_index": 0,
+    "section": "9.4",
+    "explanation": [
+      "(I) $\\frac{2+\\cos n}{\\sqrt n}\\ge\\frac1{\\sqrt n}$, which diverges. (II) behaves like $\\frac1{n^2}$, so it converges by limit comparison. (III) The terms tend to $1\\ne0$, so it diverges by the $n$th-term test."
+    ]
+  },
+  {
+    "question_text": "The least number of terms required to approximate the sum of the series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^n}{n!}$ with an error of less than $0.01$ is (Hint: use the Remainder Theorem)",
+    "options": [
+      "$4$",
+      "$6$",
+      "$2$",
+      "$8$",
+      "$10$"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "The error after $N$ terms is at most $\\frac1{(N+1)!}$. We need $(N+1)!>100$. Since $4!=24<100<120=5!$, $N+1=5$, so $N=4$."
+    ]
+  },
+  {
+    "question_text": "The series $\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^n}{\\sqrt{n+4}}$",
+    "options": [
+      "converges conditionally",
+      "diverges",
+      "converges absolutely",
+      "diverges by the Alternating Series Test",
+      "converges by the Integral Test"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "The terms $\\frac1{\\sqrt{n+4}}$ decrease to $0$, so the series converges by the Alternating Series Test. The series of absolute values behaves like $\\sum\\frac1{\\sqrt n}$, which diverges. So the convergence is conditional."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is/are divergent?\n\n(I) $\\displaystyle\\sum_{n=1}^\\infty\\frac{9^n}{n^5}$  (II) $\\displaystyle\\sum_{n=1}^\\infty\\frac{(2n)!}{n^5}$  (III) $\\displaystyle\\sum_{n=1}^\\infty\\left(\\frac{3n+2}{n+3}\\right)^n$",
+    "options": [
+      "I, II and III",
+      "I and II only",
+      "II and III only",
+      "I and III only",
+      "III only"
+    ],
+    "correct_index": 0,
+    "section": "9.6",
+    "explanation": [
+      "(I) The ratio tends to $9>1$. (II) The ratio is $\\frac{(2n+2)(2n+1)}{\\left(1+\\frac1n\\right)^5}\\to\\infty$ (the terms themselves tend to $\\infty$). (III) By the Root Test, $\\sqrt[n]{a_n}=\\frac{3n+2}{n+3}\\to3>1$. All three diverge."
+    ]
+  },
+  {
+    "question_text": "Using a second degree Maclaurin polynomial of the function $f(x)=\\sec x$, the approximation of the value $\\sec1$ is equal to",
+    "options": [
+      "$\\dfrac32$",
+      "$\\dfrac52$",
+      "$\\dfrac72$",
+      "$\\dfrac92$",
+      "$\\dfrac{11}2$"
+    ],
+    "correct_index": 0,
+    "section": "9.7",
+    "explanation": [
+      "$f(0)=1$, $f'(0)=0$ and $f''(0)=1$ (since $f''=\\sec x\\tan^2x+\\sec^3x$). So $p_2(x)=1+\\frac{x^2}2$ and $p_2(1)=\\frac32$."
+    ]
+  },
+  {
+    "question_text": "The interval of convergence for the series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^{n+1}(x-4)^n}{n\\,9^n}$ is",
+    "options": [
+      "$(-5,13]$",
+      "$[-5,13]$",
+      "$(4,9]$",
+      "$[4,9]$",
+      "$(-5,13)$"
+    ],
+    "correct_index": 0,
+    "section": "9.8",
+    "explanation": [
+      "The Ratio Test gives $\\frac{|x-4|}9<1$, so $-5<x<13$. At $x=13$ the series is $\\sum\\frac{(-1)^{n+1}}n$, which converges. At $x=-5$ it is $-\\sum\\frac1n$, which diverges. So the interval is $(-5,13]$."
+    ]
+  },
+  {
+    "question_text": "A power series representation for the function $f(x)=\\ln(x^2+1)$ centered at $c=0$ is",
+    "options": [
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^nx^{2n+2}}{n+1},\\ [-1,1]$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^nx^{2n}}{n+1},\\ [-1,1]$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^nx^{n+1}}{n+1},\\ [-1,1]$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^nx^{2n+1}}{n+1},\\ [-1,1]$",
+      "$\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^nx^{2n+2}}{n},\\ [-1,1]$"
+    ],
+    "correct_index": 0,
+    "section": "9.9",
+    "explanation": [
+      "$\\ln(1+u)=\\sum_{n=0}^\\infty\\frac{(-1)^nu^{n+1}}{n+1}$ with $u=x^2$ gives $\\sum\\frac{(-1)^nx^{2n+2}}{n+1}$. At $x=\\pm1$ it is the convergent alternating harmonic series, so the interval is $[-1,1]$."
+    ]
+  },
+  {
+    "question_text": "The coefficient of $x^{11}$ in the Maclaurin series for the function $f(x)=x\\sin(x^2)$ is",
+    "options": [
+      "$\\dfrac1{5!}$",
+      "$\\dfrac{-1}{5!}$",
+      "$\\dfrac{-1}{4!}$",
+      "$\\dfrac1{4!}$",
+      "$\\dfrac1{9!}$"
+    ],
+    "correct_index": 0,
+    "section": "9.10",
+    "explanation": [
+      "$x\\sin(x^2)=\\sum_{k=0}^\\infty\\frac{(-1)^kx^{4k+3}}{(2k+1)!}$. The power $x^{11}$ needs $4k+3=11$, i.e. $k=2$, giving $\\frac{(-1)^2}{5!}=\\frac1{5!}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^1\\frac{e^{2x}-e^{-2x}}{e^{2x}+e^{-2x}}\\,dx=$$",
+    "options": [
+      "$\\dfrac12\\ln\\dfrac{e^2+e^{-2}}{2}$",
+      "$\\ln\\left(e^2+e^{-2}\\right)$",
+      "$\\ln\\left(\\dfrac{e^2+e^{-2}}2\\right)$",
+      "$\\dfrac12\\ln2\\left(e^2+e^{-2}\\right)$",
+      "$\\ln\\left(e^2-e^{-2}\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "The numerator is the derivative of the denominator divided by $2$: $\\frac12\\frac{d}{dx}\\left(e^{2x}+e^{-2x}\\right)$. So the integral is $\\frac12\\ln\\left(e^{2x}+e^{-2x}\\right)\\Big|_0^1=\\frac12\\left[\\ln\\left(e^2+e^{-2}\\right)-\\ln2\\right]=\\frac12\\ln\\frac{e^2+e^{-2}}2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\sqrt3/2}\\frac{t^2}{(1-t^2)^{3/2}}\\,dt=$$",
+    "options": [
+      "$\\sqrt3-\\dfrac\\pi3$",
+      "$\\sqrt2+\\dfrac\\pi3$",
+      "$\\sqrt3+\\dfrac\\pi6$",
+      "$\\sqrt2+\\dfrac\\pi6$",
+      "$\\sqrt3-\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "8.4",
+    "explanation": [
+      "Let $t=\\sin\\theta$, $dt=\\cos\\theta\\,d\\theta$, $(1-t^2)^{3/2}=\\cos^3\\theta$. The integrand becomes $\\tan^2\\theta$, with antiderivative $\\tan\\theta-\\theta$. The upper limit $t=\\frac{\\sqrt3}2$ corresponds to $\\theta=\\frac\\pi3$, giving $\\sqrt3-\\frac\\pi3$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{x^2+12x+12}{x^3-4x}\\,dx=$$",
+    "options": [
+      "$5\\ln|x-2|-\\ln|x+2|-3\\ln|x|+C$",
+      "$\\ln|x-2|-\\ln|x+2|-\\ln|x|+C$",
+      "$5\\ln|x-2|-\\ln|x+2|+\\ln|x|+C$",
+      "$\\ln|x-2|+\\ln|x+2|-3\\ln|x|+C$",
+      "$5\\ln|x-2|+\\ln|x+2|-3\\ln|x|+C$"
+    ],
+    "correct_index": 0,
+    "section": "8.5",
+    "explanation": [
+      "$x^3-4x=x(x-2)(x+2)$. Partial fractions: $\\frac{x^2+12x+12}{x(x-2)(x+2)}=\\frac{-3}{x}+\\frac{5}{x-2}+\\frac{-1}{x+2}$ (for instance $A=\\frac{12}{-4}=-3$ at $x=0$). Integrating gives the stated answer."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid generated by revolving the region bounded by the graphs of $y=1-x^2$ (in the first quadrant) about the $x$-axis is",
+    "options": [
+      "$\\dfrac{8\\pi}{15}$",
+      "$\\dfrac{4\\pi}{15}$",
+      "$\\dfrac{8\\pi}{5}$",
+      "$\\dfrac{4\\pi}{5}$",
+      "$\\dfrac{2\\pi}{15}$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "explanation": [
+      "The region lies between the curve and the axes for $0\\le x\\le1$. Disks: $V=\\pi\\int_0^1(1-x^2)^2dx=\\pi\\left(1-\\frac23+\\frac15\\right)=\\frac{8\\pi}{15}$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of the equations $y=x^2+2x$ and $y=x+2$ is",
+    "options": [
+      "$\\dfrac92$",
+      "$\\dfrac72$",
+      "$\\dfrac52$",
+      "$\\dfrac{11}2$",
+      "$\\dfrac{13}2$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "They meet where $x^2+2x=x+2$, i.e. $x^2+x-2=0$, so $x=-2,1$. The line is on top, so $A=\\int_{-2}^1(2-x-x^2)\\,dx=\\left[2x-\\frac{x^2}2-\\frac{x^3}3\\right]_{-2}^1=\\frac76+\\frac{10}3=\\frac92$."
+    ]
+  },
+  {
+    "question_text": "The arc length of the graph of the function $f(x)=\\dfrac12\\left(e^x+e^{-x}\\right)$ over the interval $[0,2]$ is",
+    "options": [
+      "$\\dfrac12\\left(e^2-\\dfrac1{e^2}\\right)$",
+      "$\\dfrac14\\left(e^2+\\dfrac1{e^2}\\right)$",
+      "$\\left(e^2+\\dfrac1e\\right)$",
+      "$\\dfrac12\\left(e-\\dfrac1e\\right)$",
+      "$\\dfrac14\\left(e+\\dfrac1{e^2}\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "7.4",
+    "explanation": [
+      "$f(x)=\\cosh x$, so $f'=\\sinh x$ and $\\sqrt{1+\\sinh^2x}=\\cosh x$. Then $L=\\int_0^2\\cosh x\\,dx=\\sinh2=\\frac12\\left(e^2-e^{-2}\\right)$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{\\ln x}{x^3}\\,dx=$$",
+    "options": [
+      "$\\dfrac{-1}{2x^2}\\ln x-\\dfrac1{4x^2}+C$",
+      "$\\dfrac1{x^2}\\ln x-\\dfrac1{4x^2}+C$",
+      "$\\dfrac{-1}{x^2}\\ln x+\\dfrac1{x^2}+C$",
+      "$\\dfrac{-1}{2x^2}\\ln x+\\dfrac1{x^2}+C$",
+      "$\\dfrac{-1}{x^2}\\ln x+\\dfrac1{2x^2}+C$"
+    ],
+    "correct_index": 0,
+    "section": "8.2",
+    "explanation": [
+      "By parts with $u=\\ln x$, $dv=x^{-3}dx$, $v=-\\frac1{2x^2}$: $\\int=-\\frac{\\ln x}{2x^2}+\\frac12\\int x^{-3}dx=-\\frac{\\ln x}{2x^2}-\\frac1{4x^2}+C$."
+    ]
+  }
+]

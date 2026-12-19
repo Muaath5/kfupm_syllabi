@@ -1,0 +1,212 @@
+[
+  {
+    "question_text": "The lower sum (in terms of $n$, the number of subintervals) for the region bounded by the graph of $f(x)=4-x^2$ and the $x$-axis on the interval $[0,2]$ is",
+    "options": [
+      "$\\dfrac{4}{3n^2}\\left(4n^2-3n-1\\right)$",
+      "$\\dfrac{2}{n^2}\\left(4n^2-3n-1\\right)$",
+      "$\\dfrac{3}{4n^2}\\left(4n^2+3n-1\\right)$",
+      "$\\dfrac{4}{3n^2}\\left(4n^2+3n+1\\right)$",
+      "$\\dfrac{3}{4n^2}\\left(4n^2-3n+1\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "$f$ is decreasing on $[0,2]$, so the lower sum uses right endpoints $x_i=\\frac{2i}{n}$ with $\\Delta x=\\frac2n$. Then $\\frac2n\\sum_{i=1}^n\\left(4-\\frac{4i^2}{n^2}\\right)=8-\\frac{8}{n^3}\\cdot\\frac{n(n+1)(2n+1)}{6}=\\frac{4}{3n^2}\\left(4n^2-3n-1\\right)$."
+    ]
+  },
+  {
+    "question_text": "Using the Midpoint rule with $2$ rectangles, the approximate area of the region bounded by the graph of $f(x)=\\cos x$ and the $x$-axis over the interval $\\left[-\\frac\\pi2,\\frac\\pi2\\right]$ is equal to",
+    "options": [
+      "$\\dfrac{\\pi}{\\sqrt2}$",
+      "$\\dfrac\\pi2$",
+      "$\\sqrt2\\,\\pi$",
+      "$2\\pi$",
+      "$\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "$\\Delta x=\\frac\\pi2$ and the midpoints are $\\pm\\frac\\pi4$. The sum is $\\frac\\pi2\\left(\\cos\\frac\\pi4+\\cos\\frac\\pi4\\right)=\\frac\\pi2\\cdot\\sqrt2=\\frac{\\pi}{\\sqrt2}$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{n\\to\\infty}\\sum_{i=1}^{n}\\left(\\frac{i^4}{n^5}+\\frac{i}{n^2}\\right)=$$\nHint: Recognize the sum as a Riemann sum for a function defined on $[0,1]$.",
+    "options": [
+      "$\\dfrac{7}{10}$",
+      "$\\dfrac35$",
+      "$\\dfrac45$",
+      "$\\dfrac9{10}$",
+      "$\\dfrac15$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "Write the sum as $\\frac1n\\sum_{i=1}^n\\left[\\left(\\frac in\\right)^4+\\frac in\\right]$, a Riemann sum for $f(x)=x^4+x$ on $[0,1]$. The limit is $\\int_0^1(x^4+x)\\,dx=\\frac15+\\frac12=\\frac7{10}$."
+    ]
+  },
+  {
+    "question_text": "Consider an **odd** continuous function $f$ such that $\\displaystyle\\int_{-3}^{6}f(x)\\,dx=9$, and $\\displaystyle\\int_0^3f(x)\\,dx=-3$. Then $\\displaystyle\\int_0^6f(x)\\,dx=$",
+    "options": [
+      "$6$",
+      "$-6$",
+      "$12$",
+      "$-12$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "Since $f$ is odd, $\\int_{-3}^3f=0$, so $\\int_3^6f=9$. Then $\\int_0^6f=\\int_0^3f+\\int_3^6f=-3+9=6$."
+    ]
+  },
+  {
+    "question_text": "The average value of $f(x)=3x^2+8x$ on the interval $[-1,2]$ is equal to",
+    "options": [
+      "$7$",
+      "$6$",
+      "$5$",
+      "$4$",
+      "$3$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "$f_{\\text{ave}}=\\frac13\\int_{-1}^2(3x^2+8x)\\,dx=\\frac13\\left[x^3+4x^2\\right]_{-1}^2=\\frac13(24-3)=7$."
+    ]
+  },
+  {
+    "question_text": "If $F(x)=\\displaystyle\\int_0^{\\tan x}\\sqrt{t+\\sqrt t}\\,dt$, then $F'\\!\\left(\\dfrac\\pi4\\right)=$",
+    "options": [
+      "$2\\sqrt2$",
+      "$\\sqrt2$",
+      "$\\dfrac1{\\sqrt2}$",
+      "$4\\sqrt2$",
+      "$1$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "By the Fundamental Theorem and the chain rule, $F'(x)=\\sqrt{\\tan x+\\sqrt{\\tan x}}\\,\\sec^2x$. At $x=\\frac\\pi4$: $\\tan=1$ and $\\sec^2=2$, so $F'=\\sqrt2\\cdot2=2\\sqrt2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^1x(1-x)^9\\,dx=$$",
+    "options": [
+      "$\\dfrac1{110}$",
+      "$\\dfrac1{100}$",
+      "$\\dfrac1{10}$",
+      "$\\dfrac19$",
+      "$\\dfrac1{101}$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=1-x$, so $x=1-u$: $\\int_0^1(1-u)u^9\\,du=\\frac1{10}-\\frac1{11}=\\frac1{110}$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of $f(x)=\\sin x$ and $g(x)=\\dfrac2\\pi x$ on the interval $[0,\\pi]$ is equal to",
+    "options": [
+      "$\\dfrac\\pi2$",
+      "$\\dfrac\\pi4$",
+      "$\\dfrac\\pi3$",
+      "$\\pi$",
+      "$2\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "The graphs meet at $x=0$ and $x=\\frac\\pi2$. On $\\left[0,\\frac\\pi2\\right]$, $\\sin x\\ge\\frac{2x}\\pi$, giving $1-\\frac\\pi4$. On $\\left[\\frac\\pi2,\\pi\\right]$ the line is above, giving $\\int_{\\pi/2}^\\pi\\frac{2x}\\pi\\,dx-\\int_{\\pi/2}^\\pi\\sin x\\,dx=\\frac{3\\pi}{4}-1$. The total is $\\frac\\pi2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{-\\pi/2}^{\\pi/2}\\sin(7x)\\cos(3x)\\,dx=$$",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\pi$",
+      "$\\dfrac\\pi4$",
+      "$\\dfrac\\pi2$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "$\\sin(7x)$ is odd and $\\cos(3x)$ is even, so the product is odd. An odd function integrates to $0$ over an interval symmetric about the origin."
+    ]
+  },
+  {
+    "question_text": "$$\\int_1^4\\frac{1}{\\sqrt x\\,(1+\\sqrt x)}\\,dx=$$",
+    "options": [
+      "$2\\ln\\dfrac32$",
+      "$\\ln\\dfrac32$",
+      "$2\\ln\\dfrac23$",
+      "$\\ln\\dfrac23$",
+      "$\\ln\\dfrac43$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=\\sqrt x$, so $dx=2u\\,du$ and the limits are $1$ to $2$. The integral becomes $\\int_1^2\\frac{2\\,du}{1+u}=2\\ln(1+u)\\Big|_1^2=2\\ln\\frac32$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{x^2+1}{x+1}\\,dx=$$",
+    "options": [
+      "$\\dfrac{x^2}{2}-x+2\\ln|x+1|+C$",
+      "$\\dfrac{x^2}{2}+x-2\\ln|x+1|+C$",
+      "$\\dfrac{x^2}{4}-x+2\\ln|x+1|+C$",
+      "$\\dfrac{x^2}{2}+x+2\\ln|x+1|+C$",
+      "$\\dfrac{x^2}{2}-x-2\\ln|x+1|+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "Divide: $x^2+1=(x+1)(x-1)+2$, so $\\frac{x^2+1}{x+1}=x-1+\\frac{2}{x+1}$. Integrating gives $\\frac{x^2}2-x+2\\ln|x+1|+C$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{1/6}\\frac{3}{\\sqrt{1-9x^2}}\\,dx=$$",
+    "options": [
+      "$\\dfrac\\pi6$",
+      "$\\dfrac\\pi3$",
+      "$\\dfrac\\pi{18}$",
+      "$\\dfrac\\pi9$",
+      "$\\dfrac\\pi2$"
+    ],
+    "correct_index": 0,
+    "section": "5.8",
+    "explanation": [
+      "With $u=3x$, $du=3\\,dx$ and the limits $0$ to $\\frac12$: $\\int_0^{1/2}\\frac{du}{\\sqrt{1-u^2}}=\\sin^{-1}\\frac12=\\frac\\pi6$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\ln3}\\tanh x\\,dx=$$",
+    "options": [
+      "$\\ln\\dfrac53$",
+      "$\\ln\\dfrac35$",
+      "$\\ln\\dfrac34$",
+      "$\\ln\\dfrac43$",
+      "$\\ln\\dfrac54$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "$\\int\\tanh x\\,dx=\\ln\\cosh x$. Since $\\cosh(\\ln3)=\\frac{3+\\frac13}{2}=\\frac53$ and $\\cosh0=1$, the value is $\\ln\\frac53$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of the functions $f(x)=x(2-x)$ and $g(x)=-x$ is equal to",
+    "options": [
+      "$\\dfrac92$",
+      "$4$",
+      "$3$",
+      "$\\dfrac72$",
+      "$\\dfrac52$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "The graphs meet where $2x-x^2=-x$, i.e. $x=0$ and $x=3$. On $[0,3]$, $f\\ge g$, so $A=\\int_0^3(3x-x^2)\\,dx=\\frac{27}{2}-9=\\frac92$."
+    ]
+  }
+]

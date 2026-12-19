@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "$$\\int_0^\\infty\\frac{e^x}{1+e^x}\\,dx$$",
+    "options": [
+      "diverges",
+      "converges to $1$",
+      "converges to $0$",
+      "converges to $e$",
+      "converges to $\\dfrac1e$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "$\\int\\frac{e^x}{1+e^x}dx=\\ln(1+e^x)$, and $\\ln(1+e^b)\\to\\infty$ as $b\\to\\infty$. So the integral diverges."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^2\\frac{dx}{\\sqrt[3]{x-1}}$$",
+    "options": [
+      "converges to $0$",
+      "diverges",
+      "converges to $1$",
+      "converges to $2$",
+      "converges to $3$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "The integrand is unbounded at $x=1$, so split there. An antiderivative is $\\frac32(x-1)^{2/3}$, which is continuous at $1$. The value is $\\frac32(1)^{2/3}-\\frac32(-1)^{2/3}=\\frac32-\\frac32=0$, so both pieces converge and the total is $0$."
+    ]
+  },
+  {
+    "question_text": "The sequence whose $n$th term is $a_n=\\dfrac{\\sin n}{n}$ converges to",
+    "options": [
+      "$0$",
+      "$2\\pi$",
+      "$\\pi$",
+      "$\\dfrac\\pi2$",
+      "$2$"
+    ],
+    "correct_index": 0,
+    "section": "9.1",
+    "explanation": [
+      "$\\left|\\frac{\\sin n}{n}\\right|\\le\\frac1n\\to0$, so by the Squeeze Theorem $a_n\\to0$."
+    ]
+  },
+  {
+    "question_text": "$$\\sum_{n=0}^\\infty\\left[(0.3)^n+(0.8)^n\\right]=$$",
+    "options": [
+      "$\\dfrac{45}{7}$",
+      "$\\dfrac{44}{7}$",
+      "$\\dfrac{43}{7}$",
+      "$\\dfrac{46}{7}$",
+      "$\\dfrac{47}{7}$"
+    ],
+    "correct_index": 0,
+    "section": "9.2",
+    "explanation": [
+      "Two geometric series: $\\frac1{1-0.3}=\\frac{10}7$ and $\\frac1{1-0.8}=5$. The sum is $\\frac{10}7+\\frac{35}7=\\frac{45}7$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is/are divergent?\n\nI) $\\displaystyle\\sum_{n=2}^\\infty\\frac1{n\\sqrt{\\ln n}}$  II) $\\displaystyle\\sum_{n=1}^\\infty e^{-n}$  III) $\\displaystyle\\sum_{n=1}^\\infty\\frac1{n^\\pi}$",
+    "options": [
+      "I only",
+      "I and II only",
+      "II and III only",
+      "I, II and III",
+      "I and III only"
+    ],
+    "correct_index": 0,
+    "section": "9.3",
+    "explanation": [
+      "(I) The Integral Test: $\\int_2^\\infty\\frac{dx}{x\\sqrt{\\ln x}}=2\\sqrt{\\ln x}\\Big|_2^\\infty=\\infty$, so it diverges. (II) is geometric with ratio $\\frac1e$, so it converges. (III) is a $p$-series with $p=\\pi>1$, so it converges."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is/are convergent?\n\nI) $\\displaystyle\\sum_{n=1}^\\infty\\frac{\\sin^2n}{n^3}$  II) $\\displaystyle\\sum_{n=1}^\\infty\\frac{6^n+n}{5^n-1}$  III) $\\displaystyle\\sum_{n=1}^\\infty\\frac{n}{(n+1)2^{n-1}}$",
+    "options": [
+      "I and III only",
+      "I and II only",
+      "II and III only",
+      "II only",
+      "I only"
+    ],
+    "correct_index": 0,
+    "section": "9.4",
+    "explanation": [
+      "(I) $\\frac{\\sin^2n}{n^3}\\le\\frac1{n^3}$, convergent. (II) Limit comparison with $\\left(\\frac65\\right)^n$ shows it diverges. (III) $\\frac{n}{n+1}<1$, so the terms are at most $\\frac1{2^{n-1}}$, a convergent geometric series."
+    ]
+  },
+  {
+    "question_text": "The least number of terms required to approximate the sum of the series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^{n+1}}{n^3}$ with an error of less than $0.001$ is (Hint: use the Remainder Theorem)",
+    "options": [
+      "$10$",
+      "$12$",
+      "$14$",
+      "$16$",
+      "$18$"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "The error after $N$ terms is at most $\\frac1{(N+1)^3}$. We need $(N+1)^3>1000$. Since $10^3=1000$ is not greater than $1000$, $N+1\\ge11$, so $N=10$."
+    ]
+  },
+  {
+    "question_text": "The series $\\displaystyle\\sum_{n=0}^\\infty\\frac{\\cos n\\pi}{n+1}$",
+    "options": [
+      "converges conditionally",
+      "diverges",
+      "converges absolutely",
+      "diverges by the Alternating Series Test",
+      "converges absolutely by the Integral Test"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "$\\cos n\\pi=(-1)^n$, so this is the alternating harmonic series $\\sum\\frac{(-1)^n}{n+1}$, which converges by the Alternating Series Test. The series of absolute values is the harmonic series, which diverges. So the convergence is conditional."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is/are convergent?\n\nI) $\\displaystyle\\sum_{n=1}^\\infty\\frac{(n-1)!}{4^n}$  II) $\\displaystyle\\sum_{n=1}^\\infty n^2\\left(\\frac56\\right)^n$  III) $\\displaystyle\\sum_{n=1}^\\infty\\left(\\frac{n-2}{5n+1}\\right)^n$",
+    "options": [
+      "II and III only",
+      "II only",
+      "III only",
+      "I and II only",
+      "I and III only"
+    ],
+    "correct_index": 0,
+    "section": "9.6",
+    "explanation": [
+      "(I) The ratio $\\frac{a_{n+1}}{a_n}=\\frac n4\\to\\infty$, so it diverges. (II) The ratio tends to $\\frac56<1$, so it converges. (III) By the Root Test, $\\sqrt[n]{a_n}=\\frac{n-2}{5n+1}\\to\\frac15<1$, so it converges."
+    ]
+  },
+  {
+    "question_text": "Using a third degree Maclaurin polynomial of the function $f(x)=\\tan x$, the approximation of the value $\\tan1$ is equal to",
+    "options": [
+      "$\\dfrac43$",
+      "$\\dfrac53$",
+      "$\\dfrac73$",
+      "$\\dfrac23$",
+      "$\\dfrac83$"
+    ],
+    "correct_index": 0,
+    "section": "9.7",
+    "explanation": [
+      "$\\tan x=x+\\frac{x^3}3+\\cdots$ (since $f'(0)=1$, $f''(0)=0$, $f'''(0)=2$). So $p_3(x)=x+\\frac{x^3}{3}$ and $p_3(1)=\\frac43$."
+    ]
+  },
+  {
+    "question_text": "The interval of convergence for the series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(x-3)^{n+1}}{(n+1)4^{n+1}}$ is",
+    "options": [
+      "$[-1,7)$",
+      "$(-1,7)$",
+      "$[-1,7]$",
+      "$(-1,7]$",
+      "$(-\\infty,\\infty)$"
+    ],
+    "correct_index": 0,
+    "section": "9.8",
+    "explanation": [
+      "The Ratio Test gives $\\frac{|x-3|}4<1$, so $-1<x<7$. At $x=7$ the series is $\\sum\\frac1{n+1}$, which diverges. At $x=-1$ it is $\\sum\\frac{(-1)^{n+1}}{n+1}$, which converges. So the interval is $[-1,7)$."
+    ]
+  },
+  {
+    "question_text": "A power series representation for the function $f(x)=\\arctan(2x)$ centered at $c=0$ is",
+    "options": [
+      "$\\displaystyle2\\sum_{n=0}^\\infty\\frac{(-1)^n4^nx^{2n+1}}{2n+1}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^n4^nx^{2n+1}}{2n+1}$",
+      "$\\displaystyle2\\sum_{n=0}^\\infty\\frac{(-1)^n2^nx^{2n+1}}{2n+1}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^n2^nx^{2n+1}}{2n+1}$",
+      "$\\displaystyle2\\sum_{n=0}^\\infty(-1)^n4^nx^{2n+1}$"
+    ],
+    "correct_index": 0,
+    "section": "9.9",
+    "explanation": [
+      "$\\arctan u=\\sum_{n=0}^\\infty\\frac{(-1)^nu^{2n+1}}{2n+1}$. With $u=2x$: $\\frac{(-1)^n2^{2n+1}x^{2n+1}}{2n+1}=\\frac{2(-1)^n4^nx^{2n+1}}{2n+1}$."
+    ]
+  },
+  {
+    "question_text": "The coefficient of $x^9$ in the Maclaurin series for the function $f(x)=2\\sin x^3$ is",
+    "options": [
+      "$-\\dfrac13$",
+      "$\\dfrac13$",
+      "$\\dfrac12$",
+      "$-\\dfrac12$",
+      "$\\dfrac16$"
+    ],
+    "correct_index": 0,
+    "section": "9.10",
+    "explanation": [
+      "$\\sin u=u-\\frac{u^3}{3!}+\\cdots$ with $u=x^3$ gives $2\\sin x^3=2x^3-\\frac{2x^9}{6}+\\cdots$. The coefficient of $x^9$ is $-\\frac26=-\\frac13$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_1^4\\frac{2x+1}{2x}\\,dx=$$",
+    "options": [
+      "$3+\\ln2$",
+      "$2+\\ln3$",
+      "$3-\\ln2$",
+      "$2-\\ln3$",
+      "$3+\\ln3$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "$\\frac{2x+1}{2x}=1+\\frac1{2x}$, so the integral is $\\left[x+\\frac12\\ln x\\right]_1^4=3+\\frac12\\ln4=3+\\ln2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int e^x\\sqrt{1-e^{2x}}\\,dx=$$",
+    "options": [
+      "$\\dfrac12\\left(\\arcsin(e^x)+e^x\\sqrt{1-e^{2x}}\\right)+C$",
+      "$\\arcsin(e^x)+e^x\\sqrt{1-e^{2x}}+C$",
+      "$\\dfrac12\\left(\\arccos(e^x)+e^x\\sqrt{1-e^{2x}}\\right)+C$",
+      "$\\arccos(e^x)+e^x\\sqrt{1-e^{2x}}+C$",
+      "$\\dfrac12\\left(\\arcsin(e^x)-e^x\\sqrt{1-e^{2x}}\\right)+C$"
+    ],
+    "correct_index": 0,
+    "section": "8.4",
+    "explanation": [
+      "Let $u=e^x$, $du=e^xdx$. Then $\\int\\sqrt{1-u^2}\\,du=\\frac12\\left(\\arcsin u+u\\sqrt{1-u^2}\\right)+C$ (trigonometric substitution $u=\\sin\\theta$)."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^2\\frac{3}{4x^2+5x+1}\\,dx=$$",
+    "options": [
+      "$\\ln3$",
+      "$\\ln2$",
+      "$\\ln4$",
+      "$\\ln5$",
+      "$\\ln6$"
+    ],
+    "correct_index": 0,
+    "section": "8.5",
+    "explanation": [
+      "$4x^2+5x+1=(4x+1)(x+1)$ and $\\frac3{(4x+1)(x+1)}=\\frac4{4x+1}-\\frac1{x+1}$. So the integral is $\\left[\\ln(4x+1)-\\ln(x+1)\\right]_0^2=\\ln9-\\ln3=\\ln3$."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid generated by revolving the region bounded by the graphs of $y=2x^2$, $y=0$, and $x=2$ about the $x$-axis is",
+    "options": [
+      "$\\dfrac{128\\pi}{5}$",
+      "$\\dfrac{64\\pi}{5}$",
+      "$\\dfrac{32\\pi}{5}$",
+      "$\\dfrac{16\\pi}{5}$",
+      "$\\dfrac{8\\pi}{5}$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "explanation": [
+      "Disks: $V=\\pi\\int_0^2(2x^2)^2dx=4\\pi\\int_0^2x^4dx=4\\pi\\cdot\\frac{32}5=\\frac{128\\pi}5$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of the equations $y=\\dfrac{-4}{x^3}$, $y=0$, $x=-3$ and $x=-1$ is",
+    "options": [
+      "$\\dfrac{16}{9}$",
+      "$\\dfrac{14}{9}$",
+      "$\\dfrac{13}{9}$",
+      "$\\dfrac{17}{9}$",
+      "$\\dfrac{19}{9}$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "For $x<0$, $-\\frac4{x^3}>0$, so the curve lies above the axis. $A=\\int_{-3}^{-1}-4x^{-3}dx=\\left[2x^{-2}\\right]_{-3}^{-1}=2-\\frac29=\\frac{16}9$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{dx}{e^{2x}+e^{-2x}}=$$",
+    "options": [
+      "$\\dfrac12\\arctan\\left(e^{2x}\\right)+C$",
+      "$\\arctan\\left(e^{2x}\\right)+C$",
+      "$\\dfrac12\\arctan\\left(e^{-2x}\\right)+C$",
+      "$\\arctan\\left(e^{-2x}\\right)+C$",
+      "$\\ln\\left(e^{2x}+e^{-2x}\\right)+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Multiply top and bottom by $e^{2x}$: $\\int\\frac{e^{2x}}{e^{4x}+1}dx$. With $u=e^{2x}$, $du=2e^{2x}dx$, this is $\\frac12\\int\\frac{du}{u^2+1}=\\frac12\\arctan\\left(e^{2x}\\right)+C$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^2x^2e^{-2x}\\,dx=$$",
+    "options": [
+      "$\\dfrac{-13+e^4}{4e^4}$",
+      "$\\dfrac{13+e^4}{4e^4}$",
+      "$\\dfrac{13-e^4}{4e^4}$",
+      "$\\dfrac{-13-e^4}{4e^4}$",
+      "$\\dfrac{-13+e^4}{e^4}$"
+    ],
+    "correct_index": 0,
+    "section": "8.2",
+    "explanation": [
+      "Integrating by parts twice gives the antiderivative $-e^{-2x}\\left(\\frac{x^2}2+\\frac x2+\\frac14\\right)$. At $x=2$ it is $-\\frac{13}{4}e^{-4}$ and at $x=0$ it is $-\\frac14$. So the value is $-\\frac{13}{4e^4}+\\frac14=\\frac{-13+e^4}{4e^4}$."
+    ]
+  }
+]

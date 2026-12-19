@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "$$\\int_1^\\infty\\frac{\\ln x}{x}\\,dx$$",
+    "options": [
+      "diverges",
+      "converges to $1$",
+      "converges to $0$",
+      "converges to $e$",
+      "converges to $e^2$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "$\\int\\frac{\\ln x}{x}dx=\\frac12(\\ln x)^2$, and $\\frac12(\\ln b)^2\\to\\infty$ as $b\\to\\infty$. So the integral diverges."
+    ]
+  },
+  {
+    "question_text": "$$\\int_3^6\\frac{dx}{\\sqrt{36-x^2}}$$",
+    "options": [
+      "converges to $\\dfrac\\pi3$",
+      "diverges",
+      "converges to $\\dfrac\\pi2$",
+      "converges to $\\dfrac\\pi6$",
+      "converges to $0$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "The integrand is unbounded at $x=6$, but $\\int\\frac{dx}{\\sqrt{36-x^2}}=\\arcsin\\frac x6$ is continuous there. So the integral is $\\arcsin1-\\arcsin\\frac12=\\frac\\pi2-\\frac\\pi6=\\frac\\pi3$."
+    ]
+  },
+  {
+    "question_text": "The sequence whose $n$th term is $a_n=\\dfrac{\\cos2n}{3^n}$ converges to:",
+    "options": [
+      "$0$",
+      "$\\dfrac32$",
+      "$3$",
+      "$\\dfrac23$",
+      "$2$"
+    ],
+    "correct_index": 0,
+    "section": "9.1",
+    "explanation": [
+      "$\\left|\\frac{\\cos2n}{3^n}\\right|\\le\\frac1{3^n}\\to0$, so by the Squeeze Theorem $a_n\\to0$."
+    ]
+  },
+  {
+    "question_text": "$$\\sum_{n=0}^\\infty\\left(-\\frac15\\right)^n+\\sum_{n=1}^\\infty\\frac{1}{(2n+1)(2n+3)}=$$",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_index": 0,
+    "section": "9.2",
+    "explanation": [
+      "The first is geometric: $\\frac{1}{1+\\frac15}=\\frac56$. The second telescopes: $\\frac1{(2n+1)(2n+3)}=\\frac12\\left(\\frac1{2n+1}-\\frac1{2n+3}\\right)$, whose sum from $n=1$ is $\\frac12\\cdot\\frac13=\\frac16$. The total is $\\frac56+\\frac16=1$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is/are convergent?\n\n(I) $\\displaystyle\\sum_{n=1}^\\infty\\frac{n}{n^4+2n^2+1}$  (II) $\\displaystyle\\sum_{n=1}^\\infty\\frac1{n^{1.001}}$  (III) $\\displaystyle\\sum_{n=1}^\\infty\\frac1{n^{0.9}}$",
+    "options": [
+      "I and II only",
+      "I, II and III",
+      "I and III only",
+      "II and III only",
+      "III only"
+    ],
+    "correct_index": 0,
+    "section": "9.3",
+    "explanation": [
+      "(I) behaves like $\\frac1{n^3}$ (a convergent $p$-series, $p=3$). (II) is a $p$-series with $p=1.001>1$, so it converges. (III) is a $p$-series with $p=0.9\\le1$, so it diverges."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is/are divergent?\n\n(I) $\\displaystyle\\sum_{n=1}^\\infty\\sin\\frac1n$  (II) $\\displaystyle\\sum_{n=1}^\\infty e^{-n^2}$  (III) $\\displaystyle\\sum_{n=1}^\\infty\\frac{5}{4^n+1}$",
+    "options": [
+      "I only",
+      "I and II only",
+      "II and III only",
+      "II only",
+      "I and III only"
+    ],
+    "correct_index": 0,
+    "section": "9.4",
+    "explanation": [
+      "(I) $\\lim\\frac{\\sin(1/n)}{1/n}=1$, so it diverges by limit comparison with the harmonic series. (II) $e^{-n^2}\\le e^{-n}$, a convergent geometric series. (III) $\\frac5{4^n+1}\\le5\\left(\\frac14\\right)^n$, convergent. Only I diverges."
+    ]
+  },
+  {
+    "question_text": "Using the Remainder Theorem, the least number of terms required to approximate the sum of the series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^{n+1}}{n^2}$ with an error of less than $0.02$ is:",
+    "options": [
+      "$7$",
+      "$9$",
+      "$4$",
+      "$3$",
+      "$10$"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "The error after $N$ terms is at most the first omitted term $\\frac{1}{(N+1)^2}$. We need $\\frac1{(N+1)^2}<0.02$, i.e. $(N+1)^2>50$. Since $7^2=49<50<64=8^2$, $N+1=8$, so $N=7$ terms."
+    ]
+  },
+  {
+    "question_text": "The series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^n}{\\sqrt n}$",
+    "options": [
+      "converges conditionally",
+      "diverges",
+      "converges absolutely",
+      "diverges by the Alternating Series Test",
+      "converges by the Integral Test"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "The terms $\\frac1{\\sqrt n}$ decrease to $0$, so the series converges by the Alternating Series Test. The series of absolute values $\\sum\\frac1{\\sqrt n}$ is a $p$-series with $p=\\frac12$, which diverges. So the convergence is conditional."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is/are divergent?\n\n(I) $\\displaystyle\\sum_{n=0}^\\infty\\frac{6^n}{(n+1)^3}$  (II) $\\displaystyle\\sum_{n=0}^\\infty\\frac{(n!)^2}{(3n)!}$  (III) $\\displaystyle\\sum_{n=1}^\\infty\\left(\\frac{-3n}{2n+1}\\right)^{3n}$",
+    "options": [
+      "I and III only",
+      "I and II only",
+      "II and III only",
+      "I, II and III",
+      "III only"
+    ],
+    "correct_index": 0,
+    "section": "9.6",
+    "explanation": [
+      "(I) The ratio is $6\\left(\\frac{n+1}{n+2}\\right)^3\\to6>1$, so it diverges. (II) The ratio is $\\frac{(n+1)^2}{(3n+1)(3n+2)(3n+3)}\\to0$, so it converges. (III) By the Root Test, $\\sqrt[n]{|a_n|}=\\left(\\frac{3n}{2n+1}\\right)^3\\to\\frac{27}{8}>1$, so it diverges."
+    ]
+  },
+  {
+    "question_text": "If a Taylor polynomial for $f(x)=\\sqrt x$ centered at $c=4$ is written in the form $p_2(x)=a_2x^2+a_1x+a_0$, then $64a_2+8a_1+4a_0=$",
+    "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$",
+      "$4$"
+    ],
+    "correct_index": 0,
+    "section": "9.7",
+    "explanation": [
+      "$f(4)=2$, $f'(4)=\\frac14$, $f''(4)=-\\frac1{32}$, so $p_2(x)=2+\\frac14(x-4)-\\frac1{64}(x-4)^2=-\\frac{x^2}{64}+\\frac38x+\\frac34$. Then $a_2=-\\frac1{64}$, $a_1=\\frac38$, $a_0=\\frac34$, and $64a_2+8a_1+4a_0=-1+3+3=5$."
+    ]
+  },
+  {
+    "question_text": "The series $\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^nn!(x-5)^n}{3^n}$ converges",
+    "options": [
+      "only for $x=5$",
+      "on the interval $(-5,5)$",
+      "on the interval $(-\\infty,\\infty)$",
+      "on the interval $[-5,5]$",
+      "on the interval $(-5,5]$"
+    ],
+    "correct_index": 0,
+    "section": "9.8",
+    "explanation": [
+      "By the Ratio Test, $\\left|\\frac{a_{n+1}}{a_n}\\right|=\\frac{(n+1)|x-5|}{3}\\to\\infty$ for every $x\\ne5$. So the radius of convergence is $0$ and the series converges only at $x=5$."
+    ]
+  },
+  {
+    "question_text": "A power series representation for the function $f(x)=\\dfrac{3x-1}{x^2-1}$ centered at $c=0$ is:",
+    "options": [
+      "$\\displaystyle\\sum_{n=0}^\\infty\\left[2(-1)^n-1\\right]x^n,\\ (-1,1)$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\left[2(-1)^n+1\\right]x^n,\\ (-1,1)$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\left[(-1)^n-1\\right]x^n,\\ (-1,1)$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\left[(-1)^n+1\\right]x^n,\\ (-1,1)$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\left[2(-1)^n+2\\right]x^n,\\ (-1,1)$"
+    ],
+    "correct_index": 0,
+    "section": "9.9",
+    "explanation": [
+      "Partial fractions: $\\frac{3x-1}{x^2-1}=\\frac1{x-1}+\\frac2{x+1}=-\\frac1{1-x}+\\frac2{1+x}$. Then $-\\sum x^n+2\\sum(-x)^n=\\sum\\left[2(-1)^n-1\\right]x^n$, valid for $|x|<1$."
+    ]
+  },
+  {
+    "question_text": "The coefficient of $x^7$ in the Maclaurin series for the function $f(x)=\\sinh x$ is:",
+    "options": [
+      "$\\dfrac1{7!}$",
+      "$\\dfrac{-1}{7!}$",
+      "$\\dfrac{2}{7!}$",
+      "$\\dfrac{3}{7!}$",
+      "$\\dfrac{4}{7!}$"
+    ],
+    "correct_index": 0,
+    "section": "9.10",
+    "explanation": [
+      "$\\sinh x=\\sum_{n=0}^\\infty\\frac{x^{2n+1}}{(2n+1)!}$, so the coefficient of $x^7$ (with $n=3$) is $\\frac1{7!}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{\\cos\\theta}{\\sqrt{1-\\sin\\theta}}\\,d\\theta=$$",
+    "options": [
+      "$-2\\sqrt{1-\\sin\\theta}+C$",
+      "$2\\sqrt{1-\\sin\\theta}+C$",
+      "$\\sqrt{1-\\sin\\theta}+C$",
+      "$-\\sqrt{1-\\sin\\theta}+C$",
+      "$\\ln\\left(\\sqrt{1-\\sin\\theta}\\right)+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=1-\\sin\\theta$, $du=-\\cos\\theta\\,d\\theta$. Then $-\\int u^{-1/2}du=-2\\sqrt u+C=-2\\sqrt{1-\\sin\\theta}+C$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{4}{x^2\\sqrt{4+x^2}}\\,dx=$$",
+    "options": [
+      "$\\dfrac{-\\sqrt{4+x^2}}{x}+C$",
+      "$\\dfrac{-\\sqrt{4+x^2}}{2}+C$",
+      "$\\dfrac{\\sqrt{4+x^2}}{x}+C$",
+      "$\\dfrac{\\sqrt{4+x^2}}{2}+C$",
+      "$\\dfrac{x\\sqrt{4+x^2}}{2}+C$"
+    ],
+    "correct_index": 0,
+    "section": "8.4",
+    "explanation": [
+      "Let $x=2\\tan\\theta$, $dx=2\\sec^2\\theta\\,d\\theta$, $\\sqrt{4+x^2}=2\\sec\\theta$. The integral becomes $\\int\\frac{\\cos\\theta}{\\sin^2\\theta}d\\theta=-\\csc\\theta+C=-\\frac{\\sqrt{4+x^2}}{x}+C$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{\\tan^3x}{\\sqrt{\\sec x}}\\,dx=$$",
+    "options": [
+      "$\\dfrac23(\\sec x)^{3/2}+2(\\sec x)^{-1/2}+C$",
+      "$\\dfrac13(\\sec x)^{3/2}+(\\sec x)^{-1/2}+C$",
+      "$\\dfrac23(\\sec x)^{3/2}-2(\\sec x)^{-1/2}+C$",
+      "$\\dfrac23(\\sec x)^{3/2}-(\\sec x)^{-1/2}+C$",
+      "$\\dfrac12(\\sec x)^{3/2}+(\\sec x)^{-1/2}+C$"
+    ],
+    "correct_index": 0,
+    "section": "8.3",
+    "explanation": [
+      "Write $\\tan^3x=(\\sec^2x-1)\\tan x$ and let $u=\\sec x$, $du=\\sec x\\tan x\\,dx$. Then the integral is $\\int(u^2-1)u^{-3/2}du=\\int\\left(u^{1/2}-u^{-3/2}\\right)du=\\frac23u^{3/2}+2u^{-1/2}+C$."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid generated by revolving the region bounded by the graphs of $y=e^{-x}$, $y=0$, $x=0$, and $x=1$ about the $x$-axis is:",
+    "options": [
+      "$\\dfrac\\pi2\\left(1-\\dfrac1{e^2}\\right)$",
+      "$\\dfrac\\pi2\\left(1-\\dfrac1e\\right)$",
+      "$\\dfrac\\pi2\\left(1+\\dfrac1{e^2}\\right)$",
+      "$\\dfrac\\pi2\\left(1+\\dfrac1e\\right)$",
+      "$\\pi\\left(1-\\dfrac1e\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "explanation": [
+      "Disk method: $V=\\pi\\int_0^1e^{-2x}dx=\\pi\\left[-\\frac12e^{-2x}\\right]_0^1=\\frac\\pi2\\left(1-e^{-2}\\right)$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of the equations $y=12-x^2$, $y=x$, $x=-1$ and $x=1$ is:",
+    "options": [
+      "$\\dfrac{70}{3}$",
+      "$\\dfrac{64}{3}$",
+      "$\\dfrac{62}{3}$",
+      "$\\dfrac{61}{3}$",
+      "$\\dfrac{65}{5}$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "On $[-1,1]$, $12-x^2\\ge11>x$. So $A=\\int_{-1}^1(12-x^2-x)\\,dx=24-\\frac23-0=\\frac{70}{3}$."
+    ]
+  },
+  {
+    "question_text": "The arc length of the graph of the function $f(x)=\\dfrac13x^{3/2}-1$ over the interval $[2,6]$ is:",
+    "options": [
+      "$\\dfrac13\\left(10^{3/2}-6^{3/2}\\right)$",
+      "$\\dfrac12\\left(10^{3/2}-6^{3/2}\\right)$",
+      "$\\dfrac14\\left(10^{3/2}-6^{3/2}\\right)$",
+      "$\\dfrac13\\left(10^{3/2}+6^{3/2}\\right)$",
+      "$\\dfrac12\\left(10^{3/2}+6^{3/2}\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "7.4",
+    "explanation": [
+      "$f'(x)=\\frac12x^{1/2}$, so $1+f'^2=1+\\frac x4=\\frac{x+4}{4}$ and $\\sqrt{1+f'^2}=\\frac12\\sqrt{x+4}$. Then $L=\\frac12\\int_2^6\\sqrt{x+4}\\,dx=\\frac13(x+4)^{3/2}\\Big|_2^6=\\frac13\\left(10^{3/2}-6^{3/2}\\right)$."
+    ]
+  },
+  {
+    "question_text": "$$\\int x\\sec^2x\\,dx=$$",
+    "options": [
+      "$x\\tan x+\\ln|\\cos x|+C$",
+      "$\\tan x+\\ln|\\cos x|+C$",
+      "$x^2\\tan x+\\ln|\\cos x|+C$",
+      "$x\\tan x-\\ln|\\cos x|+C$",
+      "$x\\sec x+\\ln|\\cos x|+C$"
+    ],
+    "correct_index": 0,
+    "section": "8.2",
+    "explanation": [
+      "By parts with $u=x$, $dv=\\sec^2x\\,dx$, $v=\\tan x$: $x\\tan x-\\int\\tan x\\,dx=x\\tan x+\\ln|\\cos x|+C$."
+    ]
+  }
+]

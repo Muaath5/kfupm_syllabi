@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "The Maclaurin series for the function $f(x)=\\cos^2x$ is:",
+    "options": [
+      "$\\dfrac12\\left[1+\\displaystyle\\sum_{n=0}^\\infty\\dfrac{(-1)^n(2x)^{2n}}{(2n)!}\\right]$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\dfrac{(-1)^n(2x)^{2n}}{(2n)!}$",
+      "$1+\\displaystyle\\sum_{n=0}^\\infty\\dfrac{(-1)^n(2x)^{2n}}{(2n)!}$",
+      "$\\dfrac12+\\displaystyle\\sum_{n=0}^\\infty\\dfrac{(-1)^n(2x)^{2n}}{(2n)!}$",
+      "$\\dfrac12\\left[1+\\displaystyle\\sum_{n=0}^\\infty\\dfrac{(-1)^n(2x)^{n}}{n!}\\right]$"
+    ],
+    "correct_index": 0,
+    "section": "9.10",
+    "explanation": [
+      "$\\cos^2x=\\frac{1+\\cos2x}2$ and $\\cos2x=\\sum_{n=0}^\\infty\\frac{(-1)^n(2x)^{2n}}{(2n)!}$. Substituting gives $\\frac12\\left[1+\\sum\\frac{(-1)^n(2x)^{2n}}{(2n)!}\\right]$."
+    ]
+  },
+  {
+    "question_text": "A power series for $f(x)=\\ln x$ centered at $x=1$ is",
+    "options": [
+      "$\\displaystyle\\sum_{n=0}^\\infty(-1)^n\\dfrac{(x-1)^{n+1}}{n+1}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\dfrac{(x-1)^{n+1}}{n+1}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\dfrac{x^{n+1}}{n+1}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty(-1)^n(x-1)^{n+1}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty(-1)^n\\dfrac{(x-1)^n}{n+2}$"
+    ],
+    "correct_index": 0,
+    "section": "9.9",
+    "explanation": [
+      "$\\frac1x=\\frac1{1+(x-1)}=\\sum_{n=0}^\\infty(-1)^n(x-1)^n$ for $|x-1|<1$. Integrating term by term with $\\ln1=0$: $\\ln x=\\sum_{n=0}^\\infty(-1)^n\\frac{(x-1)^{n+1}}{n+1}$."
+    ]
+  },
+  {
+    "question_text": "The interval of convergence for $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^nx^n}{n}$ is",
+    "options": [
+      "$(-1,1]$",
+      "$[-1,1)$",
+      "$[-1,1]$",
+      "$(-1,1)$",
+      "$(-\\infty,\\infty)$"
+    ],
+    "correct_index": 0,
+    "section": "9.8",
+    "explanation": [
+      "The Ratio Test gives $|x|<1$. At $x=1$ the series is $\\sum\\frac{(-1)^n}n$, which converges (alternating harmonic). At $x=-1$ it is $\\sum\\frac1n$, which diverges. So the interval is $(-1,1]$."
+    ]
+  },
+  {
+    "question_text": "If a Taylor polynomial for $f(x)=\\dfrac2x$ centered at $c=1$ is written in the form $p_3(x)=a_3x^3+a_2x^2+a_1x+a_0$, then $a_3+a_2+a_1+a_0=$",
+    "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$-2$"
+    ],
+    "correct_index": 0,
+    "section": "9.7",
+    "explanation": [
+      "The sum of the coefficients of a polynomial is its value at $x=1$: $a_3+a_2+a_1+a_0=p_3(1)$. Since $p_3$ is the Taylor polynomial centered at $c=1$, $p_3(1)=f(1)=2$."
+    ]
+  },
+  {
+    "question_text": "By calculating $L=\\displaystyle\\lim_{n\\to\\infty}\\sqrt[n]{|a_n|}$, where $a_n=\\dfrac{(n!)^n}{(n^n)^2}$, the series $\\displaystyle\\sum_{n=1}^\\infty a_n$",
+    "options": [
+      "diverges and $L=\\infty$",
+      "converges and $L=0$",
+      "converges and $L=\\dfrac12$",
+      "diverges and $L=2$",
+      "converges and $L=1$"
+    ],
+    "correct_index": 0,
+    "section": "9.6",
+    "explanation": [
+      "$\\sqrt[n]{a_n}=\\frac{n!}{n^2}$. Since $n!$ grows faster than any polynomial, $\\frac{n!}{n^2}\\to\\infty$. So $L=\\infty>1$ and the series diverges by the Root Test."
+    ]
+  },
+  {
+    "question_text": "The series $\\displaystyle\\sum_{n=2}^\\infty\\frac{(-1)^n}{n\\ln n}$",
+    "options": [
+      "converges conditionally",
+      "diverges",
+      "converges absolutely",
+      "diverges by the Alternating Series Test",
+      "converges absolutely by the Integral Test"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "The terms $\\frac1{n\\ln n}$ decrease to $0$, so the series converges by the Alternating Series Test. The absolute series $\\sum\\frac1{n\\ln n}$ diverges by the Integral Test, since $\\int\\frac{dx}{x\\ln x}=\\ln\\ln x\\to\\infty$. So the convergence is conditional."
+    ]
+  },
+  {
+    "question_text": "The least number of terms required to approximate the sum of the series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^{n+1}}{n^4}$ with an error of less than $0.001$ is",
+    "options": [
+      "$5$",
+      "$7$",
+      "$9$",
+      "$4$",
+      "$8$"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "The error after $N$ terms is at most $\\frac1{(N+1)^4}$. We need $(N+1)^4>1000$. Since $5^4=625<1000<1296=6^4$, $N+1=6$, so $N=5$."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is convergent?\n\nI) $\\displaystyle\\sum_{n=1}^\\infty\\frac n{n^2+1}$  II) $\\displaystyle\\sum_{n=1}^\\infty\\frac{2^n+1}{5^n+1}$  III) $\\displaystyle\\sum_{n=1}^\\infty\\sin\\frac1n$",
+    "options": [
+      "II only",
+      "I and II only",
+      "II and III only",
+      "I and III only",
+      "I, II, and III"
+    ],
+    "correct_index": 0,
+    "section": "9.4",
+    "explanation": [
+      "(I) Limit comparison with $\\frac1n$ shows it diverges. (II) It is bounded by a constant multiple of $\\left(\\frac25\\right)^n$ (limit comparison), so it converges. (III) $\\lim\\frac{\\sin(1/n)}{1/n}=1$, so it diverges like the harmonic series."
+    ]
+  },
+  {
+    "question_text": "Which one of the following series is divergent?\n\nI) $\\displaystyle\\sum_{n=1}^\\infty\\frac1{n^{5/3}}$  II) $\\displaystyle\\sum_{n=1}^\\infty\\frac1{\\sqrt[5]{n}}$  III) $\\displaystyle\\sum_{n=1}^\\infty ne^{-n/2}$",
+    "options": [
+      "II only",
+      "I and II only",
+      "II and III only",
+      "I and III only",
+      "I, II, and III"
+    ],
+    "correct_index": 0,
+    "section": "9.3",
+    "explanation": [
+      "(I) is a $p$-series with $p=\\frac53>1$, so it converges. (II) is a $p$-series with $p=\\frac15\\le1$, so it diverges. (III) By the Ratio Test, $\\frac{a_{n+1}}{a_n}=\\frac{n+1}{n}e^{-1/2}\\to e^{-1/2}<1$, so it converges."
+    ]
+  },
+  {
+    "question_text": "$$\\sum_{n=0}^\\infty\\frac3{2^n}+\\sum_{n=1}^\\infty\\frac2{4n^2-1}=$$",
+    "options": [
+      "$7$",
+      "$9$",
+      "$5$",
+      "$11$",
+      "$10$"
+    ],
+    "correct_index": 0,
+    "section": "9.2",
+    "explanation": [
+      "The first is geometric: $3\\cdot\\frac1{1-\\frac12}=6$. For the second, $\\frac2{4n^2-1}=\\frac1{2n-1}-\\frac1{2n+1}$ telescopes to $1$. The total is $7$."
+    ]
+  },
+  {
+    "question_text": "The sequence $a_n=\\dfrac{n^2}{2^n-1}$",
+    "options": [
+      "converges and its limit equals $0$",
+      "diverges",
+      "converges and its limit equals $1$",
+      "converges and its limit equals $4$",
+      "converges and its limit equals $2$"
+    ],
+    "correct_index": 0,
+    "section": "9.1",
+    "explanation": [
+      "Exponential growth beats polynomial growth. Applying L'Hôpital's rule twice to $\\frac{x^2}{2^x-1}$ gives $\\frac{2}{(\\ln2)^22^x}\\to0$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_1^\\infty(1-x)e^{-x}\\,dx=$$",
+    "options": [
+      "converges to $\\dfrac{-1}{e}$",
+      "diverges",
+      "converges to $e$",
+      "converges to $1$",
+      "converges to $0$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "Note that $\\frac{d}{dx}\\left(xe^{-x}\\right)=(1-x)e^{-x}$. So $\\int_1^b=be^{-b}-e^{-1}$, which tends to $-\\frac1e$ as $b\\to\\infty$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{-1}^2\\frac{dx}{x^3}$$",
+    "options": [
+      "diverges",
+      "converges to $\\dfrac38$",
+      "converges to $3$",
+      "converges to $0$",
+      "converges to $1$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "The integrand is unbounded at $x=0$, inside the interval, so the integral is split there. $\\int_0^2\\frac{dx}{x^3}=\\lim_{a\\to0^+}\\left[-\\frac1{2x^2}\\right]_a^2=\\infty$, so the integral diverges. (It is not $\\frac38$: that comes from ignoring the singularity.)"
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac5{x^2+3x-4}\\,dx=$$",
+    "options": [
+      "$\\ln\\left|\\dfrac{x-1}{x+4}\\right|+c$",
+      "$\\left|\\dfrac{x+1}{x+4}\\right|+c$",
+      "$\\ln\\left|\\dfrac{x+1}{x-4}\\right|+c$",
+      "$\\ln\\left|\\dfrac{x+4}{x+1}\\right|+c$",
+      "$\\left|\\dfrac{x+4}{x+1}\\right|+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.5",
+    "explanation": [
+      "$x^2+3x-4=(x-1)(x+4)$ and $\\frac5{(x-1)(x+4)}=\\frac1{x-1}-\\frac1{x+4}$. Integrating gives $\\ln\\left|\\frac{x-1}{x+4}\\right|+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{dx}{x^2\\sqrt{9-x^2}}=$$",
+    "options": [
+      "$-\\dfrac{\\sqrt{9-x^2}}{9x}+c$",
+      "$\\dfrac{\\sqrt{9-x^2}}{9x}+c$",
+      "$-\\dfrac{\\sqrt{9-x^2}}{x}+c$",
+      "$-\\dfrac{\\sqrt{9-x^2}}{9x^2}+c$",
+      "$\\dfrac{\\sqrt{9-x^2}}{9x^2}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.4",
+    "explanation": [
+      "Let $x=3\\sin\\theta$, $dx=3\\cos\\theta\\,d\\theta$, $\\sqrt{9-x^2}=3\\cos\\theta$. The integrand becomes $\\frac{3\\cos\\theta}{9\\sin^2\\theta\\cdot3\\cos\\theta}=\\frac1{9\\sin^2\\theta}$, so the integral is $-\\frac19\\cot\\theta+c=-\\frac{\\sqrt{9-x^2}}{9x}+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{\\ln x}{x^3}\\,dx=$$",
+    "options": [
+      "$-\\dfrac1{2x^2}\\ln x-\\dfrac1{4x^2}+c$",
+      "$-\\dfrac1{x^2}\\ln x-\\dfrac1{4x^2}+c$",
+      "$-\\dfrac1{2x^2}\\ln x+\\dfrac1{2x^2}+c$",
+      "$-\\dfrac1{2x^2}\\ln x+\\dfrac1{4x^2}+c$",
+      "$-\\dfrac1{x^2}\\ln x+\\dfrac1{x^2}+c$"
+    ],
+    "correct_index": 0,
+    "section": "8.2",
+    "explanation": [
+      "By parts with $u=\\ln x$, $dv=x^{-3}dx$, $v=-\\frac1{2x^2}$: $-\\frac{\\ln x}{2x^2}+\\frac12\\int x^{-3}dx=-\\frac{\\ln x}{2x^2}-\\frac1{4x^2}+c$."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid generated by revolving the region bounded by the graphs of $y=\\sqrt x$, $y=0$, and $x=3$ about the $x$-axis is",
+    "options": [
+      "$\\dfrac{9\\pi}2$",
+      "$\\dfrac{7\\pi}2$",
+      "$\\dfrac{11\\pi}2$",
+      "$\\dfrac{13\\pi}2$",
+      "$\\dfrac{15\\pi}2$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "explanation": [
+      "Disks: $V=\\pi\\int_0^3x\\,dx=\\pi\\cdot\\frac92=\\frac{9\\pi}2$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of the equations $y=x^2-1$, $y=-x+2$, $x=0$ and $x=1$ is",
+    "options": [
+      "$\\dfrac{13}6$",
+      "$\\dfrac{13}5$",
+      "$\\dfrac{17}6$",
+      "$\\dfrac{13}4$",
+      "$\\dfrac{13}2$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "On $[0,1]$ the line $y=-x+2$ is above the parabola. $A=\\int_0^1\\left[(-x+2)-(x^2-1)\\right]dx=\\int_0^1(3-x-x^2)\\,dx=3-\\frac12-\\frac13=\\frac{13}6$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac1{t^2}\\left(2^{-1/t}\\right)dt=$$",
+    "options": [
+      "$\\dfrac{2^{-1/t}}{\\ln2}+c$",
+      "$2^{-1/t}+c$",
+      "$\\dfrac{-2^{-1/t}}{\\ln2}+c$",
+      "$-2^{-1/t}+c$",
+      "$\\dfrac{2^{1/t}}{\\ln2}+c$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=-\\frac1t$, so $du=\\frac1{t^2}dt$. Then $\\int2^u\\,du=\\frac{2^u}{\\ln2}+c=\\frac{2^{-1/t}}{\\ln2}+c$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_1^e\\frac{\\ln x}{x}\\,dx=$$",
+    "options": [
+      "$\\dfrac12$",
+      "$1$",
+      "$0$",
+      "$\\dfrac1e$",
+      "$e$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=\\ln x$, $du=\\frac{dx}x$, with limits $0$ to $1$: $\\int_0^1u\\,du=\\frac12$."
+    ]
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "Using the Midpoint Rule with $n=3$, the approximation of the area of the region bounded by the graph of $f(x)=\\sin x$ and the $x$-axis for $0\\le x\\le\\pi$ is equal to",
+    "options": [
+      "$\\dfrac{2\\pi}3$",
+      "$\\dfrac{3\\pi}4$",
+      "$\\dfrac{3\\pi}5$",
+      "$\\left(\\dfrac{\\sqrt3+1}2\\right)\\pi$",
+      "$\\left(\\sqrt3+1\\right)\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "Each subinterval has width $\\frac\\pi3$, with midpoints $\\frac\\pi6,\\frac\\pi2,\\frac{5\\pi}6$. The sum is $\\frac\\pi3\\left(\\sin\\frac\\pi6+\\sin\\frac\\pi2+\\sin\\frac{5\\pi}6\\right)=\\frac\\pi3\\left(\\frac12+1+\\frac12\\right)=\\frac{2\\pi}3$."
+    ]
+  },
+  {
+    "question_text": "On the interval $[0,2\\sqrt3]$, $\\displaystyle\\lim_{\\|\\Delta\\|\\to0}\\sum_{i=1}^nc_i\\sqrt{c_i^2+4}\\,\\Delta x_i=$",
+    "options": [
+      "$\\dfrac{56}3$",
+      "$20\\sqrt3$",
+      "$24$",
+      "$20$",
+      "$24\\sqrt3$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "The limit of the Riemann sum is $\\int_0^{2\\sqrt3}x\\sqrt{x^2+4}\\,dx=\\frac13\\left[(x^2+4)^{3/2}\\right]_0^{2\\sqrt3}=\\frac13\\left(16^{3/2}-4^{3/2}\\right)=\\frac13(64-8)=\\frac{56}3$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{-1}^6|5-2x|\\,dx=$$",
+    "options": [
+      "$\\dfrac{49}2$",
+      "$\\dfrac{39}2$",
+      "$\\dfrac{45}2$",
+      "$\\dfrac{65}4$",
+      "$\\dfrac{73}4$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "$5-2x$ changes sign at $x=\\frac52$. Then $\\int_{-1}^{5/2}(5-2x)\\,dx=\\left[5x-x^2\\right]_{-1}^{5/2}=\\frac{49}4$ and $\\int_{5/2}^6(2x-5)\\,dx=\\left[x^2-5x\\right]_{5/2}^6=\\frac{49}4$. The total is $\\frac{49}2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{-\\pi/3}^{\\pi/3}\\left(\\sin^3x\\cos x+\\sec^2x\\tan^2x\\right)dx=$$",
+    "options": [
+      "$2\\sqrt3$",
+      "$0$",
+      "$\\sqrt3$",
+      "$\\dfrac{\\sqrt3}2$",
+      "$\\dfrac{2\\sqrt3}3$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "$\\sin^3x\\cos x$ is odd, so it integrates to $0$ over the symmetric interval. For the other term, $\\int\\sec^2x\\tan^2x\\,dx=\\frac{\\tan^3x}3$, so the value is $2\\cdot\\frac{(\\sqrt3)^3}3=2\\sqrt3$."
+    ]
+  },
+  {
+    "question_text": "The area of the surface formed by revolving the graph of $y=\\sqrt{25-x^2}$, $-1\\le x\\le4$ about the $x$-axis is equal to",
+    "options": [
+      "$50\\pi$",
+      "$60\\pi$",
+      "$55\\pi$",
+      "$65\\pi$",
+      "$45\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "7.4",
+    "explanation": [
+      "$\\sqrt{1+y'^2}=\\frac5y$, so $S=2\\pi\\int_{-1}^4y\\cdot\\frac5y\\,dx=10\\pi\\cdot5=50\\pi$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\cos^3(x)\\sin^4(x)\\,dx=$$",
+    "options": [
+      "$\\dfrac{\\sin^5(x)}5-\\dfrac{\\sin^7(x)}7+C$",
+      "$-\\dfrac{\\sin^5(x)}5+\\dfrac{\\sin^7(x)}7+C$",
+      "$\\dfrac{\\sin^5(x)}5-\\dfrac{\\sin^3(x)}3+C$",
+      "$-\\dfrac{\\sin^5(x)}5+\\dfrac{\\sin^3(x)}3+C$",
+      "$\\dfrac{\\sin^9(x)}5-\\dfrac{\\sin^8(x)}7+C$"
+    ],
+    "correct_index": 0,
+    "section": "8.3",
+    "explanation": [
+      "Split off one cosine: $\\cos^3x=(1-\\sin^2x)\\cos x$. With $u=\\sin x$, $\\int u^4(1-u^2)\\,du=\\frac{u^5}5-\\frac{u^7}7+C$."
+    ]
+  },
+  {
+    "question_text": "The improper integral $\\displaystyle\\int_0^5\\frac{10}x\\,dx$",
+    "options": [
+      "diverges",
+      "converges to $\\ln5$",
+      "converges to $2\\ln5$",
+      "converges to $10\\ln5$",
+      "converges to $5\\ln5$"
+    ],
+    "correct_index": 0,
+    "section": "8.8",
+    "explanation": [
+      "The integrand is unbounded at $x=0$. $\\int_a^5\\frac{10}xdx=10(\\ln5-\\ln a)\\to\\infty$ as $a\\to0^+$, so the integral diverges."
+    ]
+  },
+  {
+    "question_text": "The sequence $\\left\\{\\dfrac{n^3+1}{n^2+1}\\right\\}_{n=1}^\\infty$ is",
+    "options": [
+      "monotonic but not bounded",
+      "bounded but not monotonic",
+      "monotonic and bounded",
+      "neither monotonic nor bounded",
+      "convergent"
+    ],
+    "correct_index": 0,
+    "section": "9.1",
+    "explanation": [
+      "$\\frac{n^3+1}{n^2+1}=n-\\frac{n-1}{n^2+1}$. The terms are $1,\\frac95,\\frac{14}5,\\dots$, which increase, and the sequence grows without bound like $n$. It is increasing (so monotonic), unbounded, and therefore divergent."
+    ]
+  },
+  {
+    "question_text": "The sequence $\\left\\{\\dfrac{1+(-1)^n}{n^3}\\right\\}_{n=1}^\\infty$",
+    "options": [
+      "converges to $0$",
+      "converges to $1$",
+      "converges to $-1$",
+      "diverges",
+      "is not bounded"
+    ],
+    "correct_index": 0,
+    "section": "9.1",
+    "explanation": [
+      "The numerator is always $0$ or $2$, so $0\\le a_n\\le\\frac2{n^3}\\to0$. By the Squeeze Theorem the sequence converges to $0$."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is true about the two series $\\text{(I)}\\ \\displaystyle\\sum_{n=1}^\\infty\\ln\\left(\\frac{n+1}n\\right)$, $\\ \\text{(II)}\\ \\displaystyle\\sum_{n=1}^\\infty(\\sin2)^n$",
+    "options": [
+      "(I) is a divergent series but (II) is a convergent series",
+      "(I) is a convergent series but (II) is a divergent series",
+      "Both series are convergent",
+      "Both series are divergent",
+      "The sequence of partial sums of (I) is decreasing"
+    ],
+    "correct_index": 0,
+    "section": "9.2",
+    "explanation": [
+      "(I) telescopes: $\\ln\\frac{n+1}n=\\ln(n+1)-\\ln n$, so $S_N=\\ln(N+1)\\to\\infty$, and it diverges (the partial sums increase). (II) is geometric with ratio $|\\sin2|\\approx0.909<1$, so it converges."
+    ]
+  },
+  {
+    "question_text": "The first three terms of the Taylor series generated by the function $f(x)=\\dfrac1{4-x}$ centered at $c=2$ are",
+    "options": [
+      "$\\dfrac12+\\dfrac14(x-2)+\\dfrac18(x-2)^2$",
+      "$\\dfrac12+\\dfrac18(x-2)+\\dfrac1{16}(x-2)^2$",
+      "$\\dfrac12+\\dfrac14(x-2)-\\dfrac14(x-2)^2$",
+      "$2+2(x-4)-4(x-4)^2$",
+      "$\\dfrac12-\\dfrac14(x-2)+\\dfrac1{16}(x-2)^2$"
+    ],
+    "correct_index": 0,
+    "section": "9.10",
+    "explanation": [
+      "$f(2)=\\frac12$, $f'(x)=\\frac1{(4-x)^2}$ gives $f'(2)=\\frac14$, and $f''(x)=\\frac2{(4-x)^3}$ gives $f''(2)=\\frac14$, so the third coefficient is $\\frac{f''(2)}{2!}=\\frac18$. (Check: $\\frac1{4-x}=\\frac1{2-(x-2)}=\\frac12\\sum\\left(\\frac{x-2}2\\right)^n$.)"
+    ]
+  },
+  {
+    "question_text": "The geometric series $6-3+\\dfrac32-\\dfrac34+\\cdots$",
+    "options": [
+      "is convergent and its sum is $4$",
+      "is convergent and its sum is $5$",
+      "is convergent and its sum is $\\dfrac72$",
+      "is convergent and its sum is $\\dfrac92$",
+      "is divergent"
+    ],
+    "correct_index": 0,
+    "section": "9.2",
+    "explanation": [
+      "The first term is $a=6$ and the common ratio is $r=-\\frac12$, with $|r|<1$. The sum is $\\frac{a}{1-r}=\\frac6{3/2}=4$."
+    ]
+  },
+  {
+    "question_text": "The series $\\displaystyle\\sum_{n=2}^\\infty\\frac{n^2}{n^3+1}$ is",
+    "options": [
+      "divergent by the Integral Test",
+      "divergent by the $n$th-Term Test",
+      "convergent by the Integral Test",
+      "convergent by the Comparison Test",
+      "convergent by the Limit Comparison Test"
+    ],
+    "correct_index": 0,
+    "section": "9.3",
+    "explanation": [
+      "The terms tend to $0$, so the $n$th-Term Test is inconclusive. The function $\\frac{x^2}{x^3+1}$ is positive and decreasing for large $x$, and $\\int_2^\\infty\\frac{x^2}{x^3+1}dx=\\frac13\\ln(x^3+1)\\Big|_2^\\infty=\\infty$. So the series diverges by the Integral Test. (It also behaves like $\\sum\\frac1n$.)"
+    ]
+  },
+  {
+    "question_text": "The series $\\displaystyle\\sum_{n=1}^\\infty\\frac1{1+2+3+4+\\cdots+n}$",
+    "options": [
+      "converges by the limit comparison test",
+      "diverges by the integral test",
+      "converges by the ratio test",
+      "diverges by the $n$th term test for divergence",
+      "diverges by the comparison test"
+    ],
+    "correct_index": 0,
+    "section": "9.4",
+    "explanation": [
+      "Since $1+2+\\cdots+n=\\frac{n(n+1)}2$, the term is $\\frac2{n(n+1)}$. Compare with $\\sum\\frac1{n^2}$: $\\lim\\frac{2/(n(n+1))}{1/n^2}=2$, finite and positive. The $p$-series with $p=2$ converges, so the series converges. (The ratio test is inconclusive here since the ratio tends to $1$.)"
+    ]
+  },
+  {
+    "question_text": "The series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^n\\sqrt[3]n}{n+1}$",
+    "options": [
+      "converges conditionally",
+      "converges absolutely",
+      "diverges",
+      "is not bounded",
+      "is monotonic"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "explanation": [
+      "The terms $\\frac{n^{1/3}}{n+1}$ decrease to $0$ for $n\\ge1$ after the first step, so the alternating series converges. The absolute series behaves like $\\sum n^{-2/3}$, a $p$-series with $p=\\frac23\\le1$, which diverges (limit comparison). So the convergence is conditional."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is true about the two series $\\text{(I)}\\ \\displaystyle\\sum_{n=0}^\\infty\\frac{(n!)^3}{(3n)!}$, $\\ \\text{(II)}\\ \\displaystyle\\sum_{n=1}^\\infty\\left(\\frac{\\ln n}n\\right)^n$",
+    "options": [
+      "Both series converge",
+      "The series (I) converges but the series (II) diverges",
+      "The series (I) diverges but the series (II) converges",
+      "Both series diverge",
+      "The sequence of partial sums of (II) is not monotonic"
+    ],
+    "correct_index": 0,
+    "section": "9.6",
+    "explanation": [
+      "(I) Ratio test: $\\frac{a_{n+1}}{a_n}=\\frac{(n+1)^3}{(3n+1)(3n+2)(3n+3)}\\to\\frac1{27}<1$, so it converges. (II) Root test: $\\sqrt[n]{a_n}=\\frac{\\ln n}n\\to0<1$, so it converges. The partial sums of (II) are increasing, since its terms are positive."
+    ]
+  },
+  {
+    "question_text": "Using a fourth Maclaurin polynomial of the function $f(x)=e^{4x}$, the approximation of the value of $e$ is equal to",
+    "options": [
+      "$\\dfrac{65}{24}$",
+      "$\\dfrac{67}{24}$",
+      "$\\dfrac{63}{24}$",
+      "$\\dfrac{61}{24}$",
+      "$\\dfrac{69}{24}$"
+    ],
+    "correct_index": 0,
+    "section": "9.7",
+    "explanation": [
+      "$P_4(x)=1+4x+8x^2+\\frac{32}3x^3+\\frac{32}3x^4$. Since $e=f\\left(\\frac14\\right)$, $P_4\\left(\\frac14\\right)=1+1+\\frac12+\\frac16+\\frac1{24}=\\frac{65}{24}$."
+    ]
+  },
+  {
+    "question_text": "The interval of convergence of the power series $\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^nx^{2n+1}}{2n+1}$ is",
+    "options": [
+      "$[-1,1]$",
+      "$(-1,1]$",
+      "$[-1,1)$",
+      "$(-1,1)$",
+      "$(-\\infty,\\infty)$"
+    ],
+    "correct_index": 0,
+    "section": "9.8",
+    "explanation": [
+      "The ratio test gives $|x|^2<1$, so the radius is $1$. At $x=1$ the series is $\\sum\\frac{(-1)^n}{2n+1}$, which converges by the Alternating Series Test. At $x=-1$ the series is its negative, which also converges. So the interval is $[-1,1]$."
+    ]
+  },
+  {
+    "question_text": "A power series centered at $0$ for $f(x)=\\dfrac{2x+1}{x^2-1}$ is",
+    "options": [
+      "$-\\displaystyle\\sum_{n=0}^\\infty\\left(x^{2n}+2x^{(2n+1)}\\right)$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\left(x^{2n}-2x^{(2n+1)}\\right)$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\left(2x^{2n}-x^{(2n+1)}\\right)$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\left(-2x^{2n}+x^{(2n+1)}\\right)$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\left(x^{2n}+2x^{(2n+1)}\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "9.9",
+    "explanation": [
+      "Write $f(x)=-(2x+1)\\cdot\\frac1{1-x^2}=-(2x+1)\\sum_{n=0}^\\infty x^{2n}$, valid for $|x|<1$. Distributing gives $-\\sum\\left(2x^{2n+1}+x^{2n}\\right)$."
+    ]
+  },
+  {
+    "question_text": "The Maclaurin series for the function $f(x)=e^{x^2/2}$ is",
+    "options": [
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{x^{2n}}{2^n\\,n!}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{x^{n^2}}{2^n\\,n!}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{x^{2n}}{2^{n+1}\\,n!}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{x^{2n}}{n!}$",
+      "$\\displaystyle\\sum_{n=0}^\\infty\\frac{(-1)^nx^{2n}}{2^n\\,n!}$"
+    ],
+    "correct_index": 0,
+    "section": "9.10",
+    "explanation": [
+      "Substitute $u=\\frac{x^2}2$ into $e^u=\\sum\\frac{u^n}{n!}$. This gives $\\sum\\frac{(x^2/2)^n}{n!}=\\sum\\frac{x^{2n}}{2^nn!}$."
+    ]
+  }
+]

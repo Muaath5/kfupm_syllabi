@@ -1,0 +1,212 @@
+[
+  {
+    "question_text": "The graph of $y=f(x)$ is shown below. Using rectangles of width $1$, the **upper sum** for the region bounded by the graph of $f$ and the $x$-axis on the interval $[1,5]$ is equal to (Note: $f(4)=2$)\n\n![Graph of f on [1,5]](assets/261_major1_q01.jpg)",
+    "options": [
+      "$16$",
+      "$11$",
+      "$15$",
+      "$10$",
+      "$17$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "The function is decreasing on $[2,5]$ and the maximum on $[1,2]$ is $f(2)=5$. The upper sum is $[f(2)+f(2)+f(3)+f(4)]\\cdot1=(5+5+4+2)\\cdot1=16$."
+    ]
+  },
+  {
+    "question_text": "Using the **Midpoint Rule** with $n=3$, the approximate area of the region bounded by the graph of $f(x)=\\ln x$ and the $x$-axis over the interval $[1,7]$ is equal to",
+    "options": [
+      "$2\\ln(48)$",
+      "$\\ln(48)$",
+      "$2\\ln(105)$",
+      "$2\\ln(15)$",
+      "$\\ln(105)$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "explanation": [
+      "$\\Delta x=\\frac{7-1}{3}=2$, and the midpoints are $2,4,6$. So $M_3=(\\ln2+\\ln4+\\ln6)\\cdot2=2\\ln(48)$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\pi/4}\\frac{1}{\\sin^2x+4\\cos^2x}\\,dx=$$",
+    "options": [
+      "$\\dfrac12\\tan^{-1}\\!\\left(\\dfrac12\\right)$",
+      "$2\\tan^{-1}(2)$",
+      "$\\tan^{-1}(2)$",
+      "$2\\tan^{-1}\\!\\left(\\dfrac12\\right)$",
+      "$\\tan^{-1}\\!\\left(\\dfrac12\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Divide numerator and denominator by $\\cos^2x$: the integrand becomes $\\dfrac{\\sec^2x}{\\tan^2x+4}$. With $u=\\tan x$ the integral is $\\int_0^1\\dfrac{du}{u^2+4}=\\dfrac12\\tan^{-1}\\dfrac u2\\Big|_0^1=\\dfrac12\\tan^{-1}\\dfrac12$."
+    ]
+  },
+  {
+    "question_text": "If the graph of $y=f(x)$ consists of line segments, as shown below, then $\\displaystyle\\int_4^{10}f(x)\\,dx=$\n\n![Graph of f made of line segments](assets/261_major1_q04.jpg)",
+    "options": [
+      "$-2$",
+      "$-6$",
+      "$6$",
+      "$-10$",
+      "$12$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "explanation": [
+      "The net area is the sum of signed areas. From $x=4$ to $6$ the region above the axis is a triangle of area $\\frac12(6-4)\\cdot2=2$. From $x=6$ to $10$ the region below the axis is a triangle of area $\\frac12(10-6)\\cdot2=4$. So the integral is $2-4=-2$."
+    ]
+  },
+  {
+    "question_text": "The value of $c$ guaranteed by the Mean Value Theorem for integrals for the function $f(x)=2-e^x$ over the interval $[0,3]$ is",
+    "options": [
+      "$\\ln\\!\\left(\\dfrac{e^3-1}{3}\\right)$",
+      "$\\dfrac{7-e^3}{3}$",
+      "$\\ln(e^3-5)$",
+      "$\\ln(e^3-4)$",
+      "$3-\\ln 3$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "$f_{\\text{ave}}=\\frac13\\int_0^3(2-e^x)\\,dx=\\frac13(7-e^3)$. Setting $2-e^c=\\frac{7-e^3}{3}$ gives $e^c=\\frac{e^3-1}{3}$, so $c=\\ln\\frac{e^3-1}{3}\\in[0,3]$."
+    ]
+  },
+  {
+    "question_text": "If $F(x)=\\displaystyle\\int_{2\\sqrt x}^{x}\\sin(t^2)\\,dt$, then $F'(4)=$",
+    "options": [
+      "$\\dfrac12\\sin(16)$",
+      "$0$",
+      "$\\cos(16)$",
+      "$\\sin(16)$",
+      "$\\dfrac12\\cos(16)$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "explanation": [
+      "By the Fundamental Theorem and the chain rule, $F'(x)=\\sin(x^2)-\\sin(4x)\\cdot\\dfrac1{\\sqrt x}$. At $x=4$: $F'(4)=\\sin16-\\tfrac12\\sin16=\\tfrac12\\sin16$."
+    ]
+  },
+  {
+    "question_text": "$$\\int 3x^2\\sqrt{3x-1}\\,dx=$$",
+    "options": [
+      "$\\dfrac{2}{63}(3x-1)^{7/2}+\\dfrac{4}{45}(3x-1)^{5/2}+\\dfrac{2}{27}(3x-1)^{3/2}+C$",
+      "$\\dfrac19(3x-1)^{5/2}+\\dfrac29(3x-1)^{3/2}+\\dfrac19(3x-1)^{1/2}+C$",
+      "$\\dfrac27(3x-1)^{7/2}+\\dfrac45(3x-1)^{5/2}+\\dfrac23(3x-1)^{3/2}+C$",
+      "$\\dfrac{2}{63}(3x-1)^{7/2}+\\dfrac45(3x-1)^{5/2}+\\dfrac23(3x-1)^{3/2}+C$",
+      "$\\dfrac19(3x-1)^{7/2}+\\dfrac29(3x-1)^{5/2}+\\dfrac19(3x-1)^{3/2}+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=3x-1$, so $x=\\frac{u+1}{3}$ and $dx=\\frac13du$. Then $3x^2=\\frac{(u+1)^2}{3}$ and the integral is $\\frac19\\int(u^{5/2}+2u^{3/2}+u^{1/2})\\,du=\\frac19\\left[\\frac27u^{7/2}+\\frac45u^{5/2}+\\frac23u^{3/2}\\right]+C$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{\\pi/12}^{\\pi/4}\\csc(2x)\\cot(2x)\\,dx=$$",
+    "options": [
+      "$\\dfrac12$",
+      "$\\dfrac12-\\dfrac1{\\sqrt3}$",
+      "$-\\dfrac12$",
+      "$-\\dfrac12+\\dfrac1{\\sqrt3}$",
+      "$-1$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "explanation": [
+      "Let $u=2x$, $du=2\\,dx$, with limits $\\frac\\pi6$ to $\\frac\\pi2$. Then $\\frac12\\int_{\\pi/6}^{\\pi/2}\\csc u\\cot u\\,du=-\\frac12\\csc u\\Big|_{\\pi/6}^{\\pi/2}=-\\frac12(1-2)=\\frac12$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\pi/2}\\tan\\!\\left(\\frac x3\\right)dx=$$",
+    "options": [
+      "$3\\ln\\!\\left(\\dfrac{2}{\\sqrt3}\\right)$",
+      "$3\\ln 2$",
+      "$\\dfrac13\\ln\\!\\left(\\dfrac{2}{\\sqrt3}\\right)$",
+      "$\\dfrac13\\ln 2$",
+      "$\\ln\\!\\left(\\dfrac{\\sqrt3}{2}\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "Let $u=\\frac x3$, so $dx=3\\,du$ and the limits are $0$ to $\\frac\\pi6$. Then $3\\int_0^{\\pi/6}\\tan u\\,du=3\\ln|\\sec u|\\Big|_0^{\\pi/6}=3\\ln\\frac{2}{\\sqrt3}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{3x^2+x+27}{x^2+9}\\,dx=$$",
+    "options": [
+      "$3x+\\ln\\sqrt{x^2+9}+C$",
+      "$3x+\\ln(x^2+9)+C$",
+      "$3x+\\dfrac13\\tan^{-1}\\!\\left(\\dfrac x3\\right)+C$",
+      "$3x+\\tan^{-1}\\!\\left(\\dfrac x3\\right)+C$",
+      "$\\left(x^3+\\dfrac12x^2+27x\\right)\\ln(x^2+9)+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "explanation": [
+      "Long division gives $\\dfrac{3x^2+x+27}{x^2+9}=3+\\dfrac{x}{x^2+9}$. With $u=x^2+9$, $\\int\\frac{x}{x^2+9}dx=\\frac12\\ln(x^2+9)=\\ln\\sqrt{x^2+9}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_{5/2}^{15/4}\\frac{1}{\\sqrt{5x-x^2}}\\,dx=$$",
+    "options": [
+      "$\\dfrac\\pi6$",
+      "$\\dfrac\\pi3$",
+      "$\\dfrac{2\\pi}3$",
+      "$\\dfrac\\pi4$",
+      "$\\dfrac\\pi2$"
+    ],
+    "correct_index": 0,
+    "section": "5.8",
+    "explanation": [
+      "Complete the square: $5x-x^2=\\frac{25}4-\\left(x-\\frac52\\right)^2$. With $u=x-\\frac52$ the limits are $0$ to $\\frac54$, and the integral is $\\sin^{-1}\\frac{u}{5/2}\\Big|_0^{5/4}=\\sin^{-1}\\frac12=\\frac\\pi6$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_2^{2-\\ln4}\\sinh^2\\!\\left(1-\\frac x2\\right)\\cosh\\!\\left(1-\\frac x2\\right)dx=$$",
+    "options": [
+      "$-\\dfrac{9}{32}$",
+      "$-\\dfrac{27}{32}$",
+      "$-\\dfrac{125}{96}$",
+      "$-\\dfrac{9}{64}$",
+      "$-\\dfrac38$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "explanation": [
+      "Let $u=\\sinh\\!\\left(1-\\frac x2\\right)$, so $du=-\\frac12\\cosh\\!\\left(1-\\frac x2\\right)dx$. The limits are $u=0$ and $u=\\sinh(\\ln2)=\\frac{2-\\frac12}{2}=\\frac34$. Then $I=-2\\int_0^{3/4}u^2\\,du=-\\frac23\\left(\\frac34\\right)^3=-\\frac9{32}$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of $f(x)=\\dfrac{1}{1+x^2}$ and $g(x)=\\dfrac12x^2$ is equal to",
+    "options": [
+      "$\\dfrac\\pi2-\\dfrac13$",
+      "$\\dfrac\\pi2-\\dfrac16$",
+      "$\\dfrac\\pi4-\\dfrac16$",
+      "$\\dfrac\\pi4-\\dfrac13$",
+      "$\\dfrac\\pi4-\\dfrac23$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "The curves meet where $\\frac1{1+x^2}=\\frac{x^2}2$, i.e. $x^4+x^2-2=0$, so $x=\\pm1$. By symmetry $A=2\\int_0^1\\left(\\frac1{1+x^2}-\\frac{x^2}2\\right)dx=2\\left[\\tan^{-1}x-\\frac{x^3}{6}\\right]_0^1=2\\left(\\frac\\pi4-\\frac16\\right)=\\frac\\pi2-\\frac13$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graphs of $f(x)=\\sin x$, $g(x)=\\cos x$, $x=0$ and $x=\\pi$ is equal to",
+    "options": [
+      "$2\\sqrt2$",
+      "$2\\sqrt2-2$",
+      "$2$",
+      "$2\\sqrt2-1$",
+      "$2\\sqrt2+2$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "explanation": [
+      "The curves cross at $x=\\frac\\pi4$. $A=\\int_0^{\\pi/4}(\\cos x-\\sin x)dx+\\int_{\\pi/4}^{\\pi}(\\sin x-\\cos x)dx=(\\sqrt2-1)+(\\sqrt2+1)=2\\sqrt2$."
+    ]
+  }
+]
