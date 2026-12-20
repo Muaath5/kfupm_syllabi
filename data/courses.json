@@ -1017,6 +1017,30 @@
         "source_file": "syllabi/261.pdf",
         "isbn": "978-981-4239-23-3"
       }
+    ],
+    "homeworks": [
+      {
+        "term": 261,
+        "title": "Homework 1 — Complexity analysis",
+        "file": "assignments/261_Assignment1.pdf"
+      },
+      {
+        "term": 261,
+        "title": "Homework 2 — Sparse matrix with linked lists (Java)",
+        "file": "assignments/261_Assignment2.pdf"
+      },
+      {
+        "term": 261,
+        "title": "Homework 3 — AVL trees, heaps and B-trees",
+        "file": "assignments/261_Assignment3.pdf"
+      }
+    ],
+    "slides": [
+      {
+        "term": 261,
+        "title": "Lecture slides (Google Drive folder)",
+        "url": "https://drive.google.com/drive/folders/19zy8kymBcKMGsnzoImPbaORJzieOZeJT"
+      }
     ]
   },
   {
