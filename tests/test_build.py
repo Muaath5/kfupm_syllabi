@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import re
 import shutil
 import tempfile
 import unittest
@@ -168,6 +169,29 @@ class BuildTests(unittest.TestCase):
             self.assertEqual(build.question_key(original, folder, hashes), build.question_key(copy, folder, hashes))
             copy['question_text'] = 'Read the graph. ![Graph](other.png)'
             self.assertNotEqual(build.question_key(original, folder, hashes), build.question_key(copy, folder, hashes))
+
+    def test_question_ids_survive_reordering_and_differ_between_exams(self):
+        questions = [
+            {'question_text':'First','options':['a','b'],'correct_index':0},
+            {'question_text':'Second','options':['a','b'],'correct_index':1},
+            {'question_text':'First','options':['b','a'],'correct_index':0},
+        ]
+        ids = build.question_ids(questions, 'ics108', '241-midterm', 'mcq', ROOT, {})
+        self.assertEqual(len(set(ids)), 3)
+        self.assertTrue(all(re.fullmatch(r'[0-9a-f]{12}(?:-\d+)?', value) for value in ids))
+        self.assertTrue(ids[2].endswith('-2'))
+        reordered = build.question_ids(list(reversed(questions[:2])), 'ics108', '241-midterm', 'mcq', ROOT, {})
+        self.assertEqual(reordered, [ids[1], ids[0]])
+        other = build.question_ids(questions[:1], 'ics108', '241-final', 'mcq', ROOT, {})
+        self.assertNotEqual(other[0], ids[0])
+
+    def test_built_exam_catalog_carries_question_ids(self):
+        page = (ROOT/'dist/courses/ics108/exam/index.html').read_text(encoding='utf-8')
+        data = json.loads(re.search(r'<script id="catalog-data" type="application/json">(.*?)</script>', page, re.S)[1])
+        for exam in data['exams']:
+            for fmt, entry in exam['files'].items():
+                if 'count' in entry:
+                    self.assertEqual(len(entry['question_ids']), entry['count'])
 
     def test_cutoff_display_and_validation(self):
         course = {'id':'ics108','cutoffs':[{'term':261,'out_of':120,'grades':{'A+':110,'A':100.5}},{'term':252,'out_of':85,'grades':{'A':78}}]}

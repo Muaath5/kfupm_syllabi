@@ -7,10 +7,8 @@
   const courseRoot = new URL(`courses/${course.id}/`, root);
   const query = new URLSearchParams(location.search);
   const storageKey = `kfupm-exams:${course.id}`;
-  const missedKey = `${storageKey}:missed`;
   const infiniteKey = `${storageKey}:infinite`;
   const saved = readCache(storageKey,{});
-  let missedFallback=[];
   let timer;
   const loaded = new Map();
   function readCache(key, fallback) {
@@ -20,19 +18,20 @@
     try { localStorage.setItem(key, JSON.stringify(value)); } catch {}
   }
   function persist() { writeCache(storageKey,saved); }
-  function readMissed() {
-    const value=readCache(missedKey,missedFallback);
-    return new Set(Array.isArray(value)?value:[]);
+  const store=window.KfupmStore;
+  function itemMeta(item) {
+    const section=item.question.section||'';
+    return {
+      id:item.id,key:item.key,course:course.id,exam:examKey(item.exam),format:item.format,section,
+      chapterSet:item.exam.chapter_set||examKey(item.exam),chapter:store.chapterOf(section),text:item.question.question_text,
+    };
   }
+  function readMissed() { return store.activeKeys(course.id); }
   function recordMisses(items, answers) {
-    const missed=readMissed();
-    items.forEach(({key,question},i)=>{
+    items.forEach((item,i)=>{
       if (answers[i]===null) return;
-      if (answers[i]===question.correct_index) missed.delete(key);
-      else missed.add(key);
+      store.recordAnswer(itemMeta(item),answers[i]===item.question.correct_index);
     });
-    missedFallback=[...missed];
-    writeCache(missedKey,missedFallback);
   }
   function uniqueQuestions(items) {
     const byKey=new Map();
@@ -140,10 +139,13 @@
       if (!response.ok) throw new Error('Question file could not be loaded.');
       const questions=await response.json();
       if (!Array.isArray(questions)||questions.length!==file.count) throw new Error('The question file does not match the catalog.');
-      loaded.set(id,questions.map((q,index)=>({
+      const items=questions.map((q,index)=>({
         question:q,index,exam,file,base:new URL('.',address),format,
+        id:file.question_ids?.[index]??'',
         key:file.question_keys?.[index]??`${key}:${file.revision}:${index}`,
-      })));
+      }));
+      loaded.set(id,items);
+      if (format==='mcq') store.enrich(items.map(itemMeta));
     }
     return loaded.get(id);
   }

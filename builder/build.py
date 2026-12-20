@@ -187,7 +187,7 @@ def validate_questions(questions, fmt, label, folder):
                             file_path(folder, image)
 
 
-def question_key(question, folder, image_hashes):
+def normalize_question_text(text, folder, image_hashes):
     def image_id(match):
         url = match[1]
         if web_url(url):
@@ -197,14 +197,34 @@ def question_key(question, folder, image_hashes):
             image_hashes[path] = hashlib.sha256(path.read_bytes()).hexdigest()
         return f'![image]({image_hashes[path]})'
 
-    def normalize(text):
-        text = unicodedata.normalize('NFC', text).replace('\r\n', '\n')
-        text = QUESTION_IMAGE.sub(image_id, LINKED_QUESTION_IMAGE.sub(r'\1', text))
-        # Preserve meaningful indentation in programming questions.
-        return text.strip('\n') if '`' in text or re.search(r'(?:^|\n)(?: {4}|\t)', text) else ' '.join(text.split())
+    text = unicodedata.normalize('NFC', text).replace('\r\n', '\n')
+    text = QUESTION_IMAGE.sub(image_id, LINKED_QUESTION_IMAGE.sub(r'\1', text))
+    # Preserve meaningful indentation in programming questions.
+    return text.strip('\n') if '`' in text or re.search(r'(?:^|\n)(?: {4}|\t)', text) else ' '.join(text.split())
 
+
+def question_key(question, folder, image_hashes):
+    """Content hash shared by identical questions, whatever the exam or choice order."""
+    normalize = lambda text: normalize_question_text(text, folder, image_hashes)
     content = [normalize(question['question_text']), sorted(map(normalize, question['options']))]
     return hashlib.sha256(json_script(content).encode('utf-8')).hexdigest()[:32]
+
+
+def question_ids(questions, cid, exam_key, fmt, folder, image_hashes):
+    """Stable per-exam identifiers for bookmarks, mistakes and reports.
+
+    The id depends on the course, exam, format and question content, never on the array position,
+    so reordering or inserting questions keeps saved data attached to the right question.
+    """
+    ids, counts = [], {}
+    for question in questions:
+        content = normalize_question_text(question['question_text'], folder, image_hashes)
+        if fmt == 'mcq':
+            content = [content, sorted(normalize_question_text(option, folder, image_hashes) for option in question['options'])]
+        digest = hashlib.sha256(json_script([cid, exam_key, fmt, content]).encode('utf-8')).hexdigest()[:12]
+        counts[digest] = counts.get(digest, 0) + 1
+        ids.append(digest if counts[digest] == 1 else f'{digest}-{counts[digest]}')
+    return ids
 
 
 def discover_course(root, cid, course):
@@ -275,6 +295,7 @@ def discover_course(root, cid, course):
             chapters = sorted({m[0] for q in questions if (m := re.match(r'^\d+(?=\.|$)', q.get('section', '').strip()))}, key=int)
             fingerprint = hashlib.sha256(target.read_bytes()).hexdigest()[:16]
             exam['files'][fmt] = {'file': rel, 'count': len(questions), 'chapters': chapters, 'revision': fingerprint}
+            exam['files'][fmt]['question_ids'] = question_ids(questions, cid, f'{code}-{assessment}', fmt, path.parent, image_hashes)
             if fmt == 'mcq':
                 exam['files'][fmt]['question_keys'] = [question_key(q, path.parent, image_hashes) for q in questions]
         else:
@@ -873,7 +894,7 @@ def redirect(output, old, new, label='the course archive'):
 
 def fingerprint_assets(output):
     """Publish names tied to the CSS and JS bytes used by this release."""
-    names = {'STYLE':'style.css','APP':'app.js','EXAM':'exam.js','MATH_CONFIG':'math-config.js'}
+    names = {'STYLE':'style.css','STORE':'store.js','APP':'app.js','EXAM':'exam.js','MATH_CONFIG':'math-config.js'}
     paths = {}
     for token, name in names.items():
         source = output/'assets'/name
