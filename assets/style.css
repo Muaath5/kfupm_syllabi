@@ -306,3 +306,32 @@ html[data-dev="1"] [data-non-dev] { display: none !important; }
 .static-options p { margin: 2px 0; }
 .static-question .exam-image { max-width: 100%; height: auto; }
 .static-question pre { overflow-x: auto; padding: 10px; border-radius: 8px; background: var(--tint); }
+
+/* Completion dashboard */
+:root { --st-empty: #e0e5e2; --st-syllabus: #b4d9c4; --st-partial: #78bb97; --st-documented: #2b9561; --st-complete: #00573f; }
+:root[data-theme='dark'] { --st-empty: #2c3e36; --st-syllabus: #3b6b57; --st-partial: #55987a; --st-documented: #82cca6; --st-complete: #c3f2da; }
+.chart rect.st-empty, .swatch.st-empty { fill: var(--st-empty); background: var(--st-empty); stroke: var(--line); stroke-width: 1; }
+.chart .st-syllabus, .swatch.st-syllabus { fill: var(--st-syllabus); background: var(--st-syllabus); }
+.chart .st-partial, .swatch.st-partial { fill: var(--st-partial); background: var(--st-partial); }
+.chart .st-documented, .swatch.st-documented { fill: var(--st-documented); background: var(--st-documented); }
+.chart .st-complete, .swatch.st-complete { fill: var(--st-complete); background: var(--st-complete); }
+.chart path.st-empty, .chart circle.st-empty { stroke: var(--st-empty); fill: none; }
+.chart path.st-syllabus, .chart circle.st-syllabus { stroke: var(--st-syllabus); fill: none; }
+.chart path.st-partial, .chart circle.st-partial { stroke: var(--st-partial); fill: none; }
+.chart path.st-documented, .chart circle.st-documented { stroke: var(--st-documented); fill: none; }
+.chart path.st-complete, .chart circle.st-complete { stroke: var(--st-complete); fill: none; }
+.chart text { fill: var(--text); font: .75rem var(--mono); }
+.chart .chart-big { font: 700 2rem var(--mono); }
+.chart .chart-small { fill: var(--muted); }
+.chart.donut { width: 220px; max-width: 100%; flex: none; }
+.chart.bars { width: 100%; min-width: 520px; }
+.chart.heatmap { max-width: none; }
+.chart a:focus-visible rect { stroke: var(--text); stroke-width: 2; }
+.chart-row { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
+.chart-row > div { flex: 1 1 280px; min-width: 0; }
+.chart-legend { display: flex; flex-wrap: wrap; gap: 4px 16px; list-style: none; margin: 0 0 10px; padding: 0; }
+.chart-legend li { display: flex; align-items: center; gap: 6px; font-size: .92rem; }
+.swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-inline-end: 6px; border: 1px solid var(--line); }
+.chart-legend .swatch { margin: 0; }
+.work-next tbody { counter-reset: none; }
+.majors-cell { font: .8rem var(--mono); }

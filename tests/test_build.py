@@ -193,6 +193,32 @@ class BuildTests(unittest.TestCase):
                 if 'count' in entry:
                     self.assertEqual(len(entry['question_ids']), entry['count'])
 
+    def test_completion_status_rules_and_ranking(self):
+        base = {'syllabi': [], 'exams': [], 'resources': {}, 'cutoffs': []}
+        status = lambda **extra: build.course_status({**base, **extra})
+        self.assertEqual(status()[0], 'empty')
+        self.assertEqual(status(syllabi=[1])[0], 'syllabus')
+        self.assertEqual(status(resources={'books': [1]})[0], 'partial')
+        self.assertEqual(status(syllabi=[1], resources={'books': [1]})[0], 'partial')
+        self.assertEqual(status(syllabi=[1], resources={'books': [1]}, description='x')[0], 'documented')
+        mcq = [{'files': {'mcq': {'count': 1}}}]
+        full = status(syllabi=[1], exams=mcq, description='x', chapter_sets={'a': {}})
+        self.assertEqual(full, ('complete', []))
+        self.assertEqual(status(syllabi=[1], exams=mcq, description='x')[1], ['chapter tags'])
+        self.assertEqual(build.course_status({**base, 'syllabi': [1], 'resources': {'books': [1]}})[1], ['description'])
+        plans = [{'major_id': 'cs', 'courses': [{'id': 'a'}, {'id': 'b'}]}, {'major_id': 'swe', 'courses': [{'id': 'a'}]}]
+        self.assertEqual(build.plan_demand(plans), {'a': (2, ['cs', 'swe']), 'b': (1, ['cs'])})
+
+    def test_completion_page_is_developer_only_with_graphs_and_ranking(self):
+        page = (ROOT/'dist/completion/index.html').read_text(encoding='utf-8')
+        self.assertIn('data-non-dev', page)
+        for marker in ('class="chart donut"', 'class="chart bars"', 'class="chart heatmap"', 'id="work-table"', '<summary>Show as a table</summary>'):
+            self.assertIn(marker, page)
+        self.assertEqual(page.count('role="img"'), 3)
+        scores = [int(value) for value in re.findall(r'<td>(\d+)</td><td class="majors-cell">', page)]
+        self.assertEqual(scores, sorted(scores, reverse=True))
+        self.assertTrue(scores and scores[0] > 0)
+
     def test_cutoff_display_and_validation(self):
         course = {'id':'ics108','cutoffs':[{'term':261,'out_of':120,'grades':{'A+':110,'A':100.5}},{'term':252,'out_of':85,'grades':{'A':78}}]}
         build.course_resources(ROOT,'ics108',course)

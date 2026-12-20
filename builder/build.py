@@ -828,19 +828,144 @@ def catalog_page(courses, departments, majors, plans):
     return content, index
 
 
-def completion_page(courses, departments):
+STATUSES = (
+    ('empty', 'Empty', 'No syllabus and no other resources.'),
+    ('syllabus', 'Syllabus only', 'A syllabus PDF, nothing else.'),
+    ('partial', 'Partial', 'Has resources or a syllabus, but is missing the syllabus, a description or other resources.'),
+    ('documented', 'Documented', 'Syllabus, other resources and a description are all present.'),
+    ('complete', 'Complete', 'Documented, with interactive MCQ practice and chapter tags.'),
+)
+STATUS_KEYS = [key for key, _, _ in STATUSES]
+STATUS_LABEL = {key: label for key, label, _ in STATUSES}
+
+
+def course_signals(course):
+    has_resources = bool(course['exams'] or course.get('cutoffs') or any(
+        items for field, items in course['resources'].items() if field != 'archive_notes'))
+    mcq = any('mcq' in exam['files'] for exam in course['exams'])
+    return {
+        'syllabus': bool(course['syllabi']), 'resources': has_resources, 'description': bool(course.get('description')),
+        'interactive': mcq, 'chapters': bool(course.get('chapter_sets')) and mcq,
+    }
+
+
+def course_status(course):
+    """Return (status key, list of what is still missing). The rules are printed on the dashboard."""
+    sig = course_signals(course)
+    if not sig['syllabus'] and not sig['resources']:
+        return 'empty', ['syllabus', 'resources', 'description']
+    if sig['syllabus'] and not sig['resources']:
+        status = 'syllabus'
+    elif sig['syllabus'] and sig['resources'] and sig['description']:
+        status = 'complete' if sig['interactive'] and sig['chapters'] else 'documented'
+    else:
+        status = 'partial'
+    missing = [name for name in ('syllabus', 'resources', 'description') if not sig[name]]
+    if sig['resources'] and not sig['interactive'] and any(exam['files'] for exam in course['exams']):
+        missing.append('interactive exam')
+    if sig['interactive'] and not sig['chapters']:
+        missing.append('chapter tags')
+    return status, missing
+
+
+def plan_demand(plans):
+    """Map course id -> (number of degree plans that name it, sorted major ids)."""
+    need = defaultdict(lambda: [0, set()])
+    for plan in plans:
+        for course in plan['courses']:
+            need[course['id']][0] += 1
+            need[course['id']][1].add(plan['major_id'])
+    return {cid: (count, sorted(majors)) for cid, (count, majors) in need.items()}
+
+
+def donut_svg(counts, total):
+    import math
+    radius, width, cx, cy = 80, 30, 110, 110
+    parts, angle = [], -math.pi / 2
+    for key in STATUS_KEYS:
+        value = counts[key]
+        if not value:
+            continue
+        sweep = 2 * math.pi * value / total
+        if value == total:
+            parts.append(f'<circle class="st-{key}" cx="{cx}" cy="{cy}" r="{radius}" fill="none" stroke-width="{width}"><title>{STATUS_LABEL[key]}: {value}</title></circle>')
+            break
+        x1, y1 = cx + radius * math.cos(angle), cy + radius * math.sin(angle)
+        angle += sweep
+        x2, y2 = cx + radius * math.cos(angle), cy + radius * math.sin(angle)
+        large = 1 if sweep > math.pi else 0
+        parts.append(f'<path class="st-{key}" d="M{x1:.2f} {y1:.2f}A{radius} {radius} 0 {large} 1 {x2:.2f} {y2:.2f}" fill="none" stroke-width="{width}"><title>{STATUS_LABEL[key]}: {value}</title></path>')
+    done = counts['documented'] + counts['complete']
+    return (f'<svg class="chart donut" viewBox="0 0 220 220" role="img" aria-label="Courses by status: {done} of {total} documented or complete">'
+            + ''.join(parts)
+            + f'<text x="{cx}" y="{cy - 2}" text-anchor="middle" class="chart-big">{done}</text><text x="{cx}" y="{cy + 18}" text-anchor="middle" class="chart-small">of {total} documented</text></svg>')
+
+
+def legend_html():
+    return '<ul class="chart-legend">' + ''.join(f'<li><span class="swatch st-{key}"></span>{label}</li>' for key, label, _ in STATUSES) + '</ul>'
+
+
+def department_bars(by_department, statuses, departments):
+    rows = sorted(by_department, key=lambda code: (-len(by_department[code]), code))
+    label_w, bar_w, row_h = 64, 560, 22
+    parts = []
+    for index, code in enumerate(rows):
+        records = by_department[code]
+        y = index * row_h
+        x = label_w
+        parts.append(f'<text x="{label_w - 8}" y="{y + 15}" text-anchor="end" class="chart-small">{escape(code)}</text>')
+        for key in STATUS_KEYS:
+            count = sum(1 for course in records if statuses[course['id']][0] == key)
+            if not count:
+                continue
+            width = bar_w * count / max(len(by_department[c]) for c in rows)
+            parts.append(f'<rect class="st-{key}" x="{x:.1f}" y="{y + 3}" width="{max(width - 2, 1):.1f}" height="14" rx="3"><title>{escape(departments[code])} · {STATUS_LABEL[key]}: {count}</title></rect>')
+            x += width
+        parts.append(f'<text x="{x + 4:.1f}" y="{y + 15}" class="chart-small">{len(records)}</text>')
+    return (f'<svg class="chart bars" viewBox="0 0 {label_w + bar_w + 40} {len(rows) * row_h}" role="img" aria-label="Courses by status for each department">'
+            + ''.join(parts) + '</svg>')
+
+
+def course_heatmap(by_department, statuses, departments):
+    cell, gap, label_w = 14, 3, 56
+    rows = sorted(by_department, key=lambda code: (-len(by_department[code]), code))
+    longest = max(len(by_department[code]) for code in rows)
+    parts = []
+    for index, code in enumerate(rows):
+        y = index * (cell + gap + 3)
+        parts.append(f'<text x="{label_w - 8}" y="{y + 11}" text-anchor="end" class="chart-small">{escape(code)}</text>')
+        for column, course in enumerate(sorted(by_department[code], key=lambda item: int(item['number']))):
+            status, missing = statuses[course['id']]
+            note = f' · missing {", ".join(missing)}' if missing else ''
+            parts.append(f'<a href="../courses/{course["id"]}/"><rect class="st-{status}" x="{label_w + column * (cell + gap)}" y="{y}" width="{cell}" height="{cell}" rx="3"><title>{course["code"]} · {STATUS_LABEL[status]}{escape(note)}</title></rect></a>')
+    width = label_w + longest * (cell + gap)
+    return f'<svg class="chart heatmap" viewBox="0 0 {width} {len(rows) * (cell + gap + 3)}" width="{width}" role="img" aria-label="Every course colored by status, one row per department">' + ''.join(parts) + '</svg>'
+
+
+def work_next_rows(courses, statuses, demand):
+    ranked = []
+    for cid, course in courses.items():
+        if special_course(course['title']):
+            continue
+        plans_needing, majors = demand.get(cid, (0, []))
+        status, missing = statuses[cid]
+        if not plans_needing or not missing:
+            continue
+        ranked.append((plans_needing * len(missing), plans_needing, majors, course, status, missing))
+    ranked.sort(key=lambda row: (-row[0], -row[1], row[3]['code']))
+    return ranked
+
+
+def completion_page(courses, departments, plans=(), majors=()):
     by_department = defaultdict(list)
     for course in courses.values():
         by_department[course['department']].append(course)
+    statuses = {cid: course_status(course) for cid, course in courses.items()}
+    demand = plan_demand(plans)
 
     def counts(records):
         with_syllabi = sum(bool(course['syllabi']) for course in records)
-        with_resources = sum(
-            bool(course['exams'] or course.get('cutoffs') or any(
-                items for field, items in course['resources'].items() if field != 'archive_notes'
-            ))
-            for course in records
-        )
+        with_resources = sum(course_signals(course)['resources'] for course in records)
         return len(records), with_syllabi, with_resources
 
     labels = ('Total courses', 'With syllabi', 'With other resources')
@@ -855,19 +980,52 @@ def completion_page(courses, departments):
         for code in sorted(by_department)
     )
     headings = ''.join(f'<th scope="col">{label}</th>' for label in labels)
+    status_counts = {key: sum(1 for status, _ in statuses.values() if status == key) for key in STATUS_KEYS}
+    status_table = ''.join(f'<tr><th scope="row"><span class="swatch st-{key}"></span>{label}</th><td>{status_counts[key]}</td><td>{escape(rule)}</td></tr>' for key, label, rule in STATUSES)
+    dept_rows = ''.join(
+        f'<tr><th scope="row"><span class="mini-code">{escape(code)}</span></th>' + ''.join(f'<td>{sum(1 for course in by_department[code] if statuses[course["id"]][0] == key)}</td>' for key in STATUS_KEYS) + '</tr>'
+        for code in sorted(by_department))
+    dept_heads = ''.join(f'<th scope="col">{label}</th>' for _, label, _ in STATUSES)
+    ranked = work_next_rows(courses, statuses, demand)
+    major_names = {major['id']: major['title'] for major in majors}
+    major_options = ''.join(f'<option value="{escape(mid)}">{escape(title)} ({escape(mid.upper())})</option>' for mid, title in sorted(major_names.items(), key=lambda item: item[1]))
+    next_rows = ''.join(
+        f'<tr data-majors="{" ".join(majors_for)}"><td class="rank"></td><th scope="row"><a href="../courses/{course["id"]}/">{course["code"]}</a><small>{escape(course["title"])}</small></th>'
+        f'<td>{STATUS_LABEL[status]}</td><td>{need}</td><td>{escape(", ".join(missing))}</td><td>{score}</td><td class="majors-cell">{escape(" ".join(mid.upper() for mid in majors_for))}</td></tr>'
+        for score, need, majors_for, course, status, missing in ranked)
     return f'''<section class="page-intro" data-non-dev><h1>Developers only</h1><p>Archive completion is a maintainer view and is not available in the public site.</p></section>
 <div data-dev-only>
 <section class="page-intro"><h1>Archive completion</h1></section>
 <dl class="completion-summary">{cards}</dl>
 <p class="meta">Other resources include exams, quizzes, coursework, reading lists, and grade cutoffs. Syllabus totals count courses with their own PDF.</p>
+<section class="course-section completion-status" aria-labelledby="by-status">
+<h2 id="by-status">Course status</h2>
+<div class="chart-row">{donut_svg(status_counts, total)}<div>{legend_html()}
+<div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Status</th><th scope="col">Courses</th><th scope="col">Rule</th></tr></thead><tbody>{status_table}</tbody></table></div></div></div>
+</section>
 <section class="course-section completion-breakdown" aria-labelledby="by-department">
 <h2 id="by-department">By department</h2>
 <div class="table-scroll" tabindex="0"><table class="stats-table"><thead><tr><th scope="col">Department</th>{headings}</tr></thead><tbody>{rows}</tbody></table></div>
 </section>
+<section class="course-section completion-charts" aria-labelledby="charts">
+<h2 id="charts">Status by department</h2>
+{legend_html()}
+<div class="table-scroll chart-scroll" tabindex="0">{department_bars(by_department, statuses, departments)}</div>
+<details><summary>Show as a table</summary><div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Department</th>{dept_heads}</tr></thead><tbody>{dept_rows}</tbody></table></div></details>
+<h2>Every course</h2>
+<p class="meta">Each square is a course; select one to open it. Rows are departments, largest first.</p>
+<div class="table-scroll chart-scroll" tabindex="0">{course_heatmap(by_department, statuses, departments)}</div>
+</section>
+<section class="course-section work-next" aria-labelledby="work-next" id="work-next-section">
+<h2 id="work-next">Work on next</h2>
+<p class="meta">Score = degree plans that name the course × number of gaps (syllabus, resources, description, interactive exam, chapter tags). {len(ranked)} courses have open gaps.</p>
+<div class="setup-fields"><label><span>Show courses for</span><select id="work-major"><option value="">All majors</option>{major_options}</select></label><button type="button" class="button quiet" id="work-csv">Download CSV</button></div>
+<div class="table-scroll" tabindex="0"><table class="stats-table" id="work-table"><thead><tr><th scope="col">#</th><th scope="col">Course</th><th scope="col">Status</th><th scope="col">Plans</th><th scope="col">Missing</th><th scope="col">Score</th><th scope="col">Majors</th></tr></thead><tbody>{next_rows}</tbody></table></div>
+</section>
 </div>'''
 
 
-STUDY_PAGES = {'mistakes', 'my-courses', 'profile'}
+STUDY_PAGES = {'mistakes', 'my-courses', 'profile', 'completion'}
 
 
 def study_courses(courses):
@@ -1178,7 +1336,7 @@ def build(root=ROOT):
                 '<div id="mistakes-view"><p class="notice">Loading your mistakes…</p></div>')
     (output/'mistakes/index.html').write_text(shell(root,assets,'mistakes','Mistakes',mistakes,site,'../',{'courses':study},'mistakes/',desc='Review and retake the exam questions you missed.',noindex=True),encoding='utf-8')
     (output/'completion').mkdir()
-    completion = completion_page(courses, departments)
+    completion = completion_page(courses, departments, plans, majors)
     (output/'completion/index.html').write_text(
         shell(root,assets,'completion','Archive completion',completion,site,'../',canonical='completion/',
               desc='Course, syllabus, and study resource coverage by KFUPM department.',noindex=True),

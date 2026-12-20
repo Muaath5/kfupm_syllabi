@@ -215,6 +215,28 @@ const practicePage='courses/ics108/exam/index.html';
   assert.ok(totals[0]>totals[1] && totals[1]>0 && totals[2]>0);
   site.close();
 
+  site=await open('completion/index.html');
+  const workRows=()=>[...site.d.querySelectorAll('#work-table tbody tr')];
+  const allRows=workRows().length;
+  assert.ok(allRows>20);
+  assert.equal(workRows()[0].cells[0].textContent,'1');
+  change(site.w,site.d.getElementById('work-major'),'ise');
+  const iseRows=workRows().filter(row=>!row.hidden);
+  assert.ok(iseRows.length>0&&iseRows.length<allRows);
+  assert.ok(iseRows.every(row=>row.dataset.majors.split(' ').includes('ise')));
+  assert.deepEqual(iseRows.slice(0,3).map(row=>row.cells[0].textContent),['1','2','3']);
+  let csv='';
+  site.w.Blob=class{constructor(parts){csv=parts.join('')}};
+  site.w.URL.createObjectURL=()=>'blob:x';
+  site.w.URL.revokeObjectURL=()=>{};
+  site.w.HTMLAnchorElement.prototype.click=function(){site.w.downloaded=this.download};
+  site.d.getElementById('work-csv').click();
+  assert.equal(site.w.downloaded,'work-on-next-ise.csv');
+  const lines=csv.trim().split('\n');
+  assert.equal(lines[0],'"Rank","Course","Title","Status","Plans","Missing","Score","Majors"');
+  assert.equal(lines.length,iseRows.length+1);
+  site.close();
+
   // Developer mode: completion page, its nav link, and archive notes are developer-only.
   site=await open('completion/index.html');
   assert.ok(site.d.querySelector('.main-nav a[href="../completion/"][data-dev-only]'));

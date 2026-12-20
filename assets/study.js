@@ -163,5 +163,40 @@
     render();
   }
 
-  ({mistakes: mistakesPage}[page] || (() => {}))();
+  // ------------------------------------------------------------ Completion (developer view)
+  function completionPage() {
+    const table = document.getElementById('work-table');
+    if (!table) return;
+    const select = document.getElementById('work-major');
+    const rows = [...table.tBodies[0].rows];
+    function update() {
+      let rank = 0;
+      for (const row of rows) {
+        const show = !select.value || row.dataset.majors.split(' ').includes(select.value);
+        row.hidden = !show;
+        if (show) row.cells[0].textContent = String(++rank);
+      }
+    }
+    const field = value => `"${String(value).replace(/"/g, '""')}"`;
+    document.getElementById('work-csv').onclick = () => {
+      const lines = [['Rank', 'Course', 'Title', 'Status', 'Plans', 'Missing', 'Score', 'Majors'].map(field).join(',')];
+      for (const row of rows.filter(item => !item.hidden)) {
+        const [rank, course, status, plans, missing, score, majors] = [...row.cells].map(cell => cell.textContent.trim());
+        const link = row.querySelector('a');
+        lines.push([rank, link.textContent, row.querySelector('small').textContent, status, plans, missing, score, majors].map(field).join(','));
+      }
+      const blob = new Blob([lines.join('\n') + '\n'], {type: 'text/csv'});
+      const anchor = document.createElement('a');
+      anchor.href = URL.createObjectURL(blob);
+      anchor.download = `work-on-next${select.value ? '-' + select.value : ''}.csv`;
+      document.body.append(anchor);
+      anchor.click();
+      anchor.remove();
+      setTimeout(() => URL.revokeObjectURL(anchor.href), 1000);
+    };
+    select.onchange = update;
+    update();
+  }
+
+  ({mistakes: mistakesPage, completion: completionPage}[page] || (() => {}))();
 })();
