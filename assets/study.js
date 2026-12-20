@@ -163,6 +163,282 @@
     render();
   }
 
+  // ------------------------------------------------------------ Dates and calendar
+  const DAY = 86400000;
+  const parseDay = value => { const [y, m, d] = value.split('-').map(Number); return new Date(y, m - 1, d); };
+  function daysUntil(value, from = new Date()) {
+    const start = new Date(from.getFullYear(), from.getMonth(), from.getDate());
+    return Math.round((parseDay(value) - start) / DAY);
+  }
+  const compact = value => value.replaceAll('-', '');
+  const nextDay = value => { const d = parseDay(value); d.setDate(d.getDate() + 1); return store.today(d); };
+  const icsText = value => String(value).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
+  function fold(line) {
+    const parts = [];
+    while (line.length > 74) { parts.push(line.slice(0, 74)); line = ' ' + line.slice(74); }
+    parts.push(line);
+    return parts;
+  }
+  // events: {uid, summary, description, date, time?, minutes?, repeatUntil?}
+  function buildIcs(events, now = new Date()) {
+    const stamp = now.toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//KFUPM Course Archive//Study planner//EN', 'CALSCALE:GREGORIAN'];
+    for (const event of events) {
+      lines.push('BEGIN:VEVENT', `UID:${event.uid}@syllabi`, `DTSTAMP:${stamp}`, `SUMMARY:${icsText(event.summary)}`);
+      if (event.description) lines.push(`DESCRIPTION:${icsText(event.description)}`);
+      if (event.time) {
+        const start = new Date(`${event.date}T${event.time}:00`);
+        const end = new Date(start.getTime() + (event.minutes || 60) * 60000);
+        const local = date => `${compact(store.today(date))}T${String(date.getHours()).padStart(2, '0')}${String(date.getMinutes()).padStart(2, '0')}00`;
+        lines.push(`DTSTART:${local(start)}`, `DTEND:${local(end)}`);
+        if (event.repeatUntil) lines.push(`RRULE:FREQ=DAILY;UNTIL=${compact(event.repeatUntil)}T235959`);
+      } else {
+        lines.push(`DTSTART;VALUE=DATE:${compact(event.date)}`, `DTEND;VALUE=DATE:${compact(nextDay(event.date))}`);
+      }
+      lines.push('END:VEVENT');
+    }
+    lines.push('END:VCALENDAR');
+    return lines.flatMap(fold).join('\r\n') + '\r\n';
+  }
+  function download(name, text, type) {
+    const anchor = document.createElement('a');
+    anchor.href = URL.createObjectURL(new Blob([text], {type}));
+    anchor.download = name;
+    document.body.append(anchor);
+    anchor.click();
+    anchor.remove();
+    setTimeout(() => URL.revokeObjectURL(anchor.href), 1000);
+  }
+
+  // ------------------------------------------------------------ Profile
+  const nextRegular = term => term % 10 === 1 ? term + 1 : (Math.floor(term / 10) + 1) * 10 + 1;
+  // Regular semesters (terms ending 1 and 2) from the entry term up to and including the current one.
+  function suggestSemester(entry, current) {
+    if (!/^\d{2}[123]$/.test(String(entry)) || !current) return null;
+    let term = Number(entry);
+    if (term % 10 === 3) term = nextRegular(term);
+    let count = 1;
+    while (term < current && count < 20) { term = nextRegular(term); count++; }
+    return Math.min(count, 8);
+  }
+  const semesterLabel = number => `Year ${Math.ceil(number / 2)} · Semester ${number % 2 ? 1 : 2}`;
+
+  function dataPanel(onChange) {
+    const section = document.createElement('section');
+    section.className = 'course-section data-panel';
+    section.innerHTML = `<h2>Your data</h2><p class="meta">Bookmarks, mistakes, progress and this profile live only in this browser. Download a backup to move them to another device or keep them safe.</p>
+      <div class="card-actions"><button type="button" class="button primary" id="data-export">Download my data</button></div>
+      <div class="data-import"><label><span>Restore from a backup</span><input type="file" id="data-file" accept="application/json,.json"></label>
+      <fieldset><legend class="visually-hidden">How to restore</legend><label><input type="radio" name="import-mode" value="merge" checked> Merge with what is here</label><label><input type="radio" name="import-mode" value="replace"> Replace what is here</label></fieldset></div>
+      <p class="notice" id="data-message" role="status" hidden></p>`;
+    const say = text => { const message = document.getElementById('data-message'); message.textContent = text; message.hidden = false; };
+    section.querySelector('#data-export').onclick = () => {
+      download(`kfupm-archive-data-${store.today()}.json`, JSON.stringify(store.exportData(), null, 2), 'application/json');
+      say('Backup downloaded.');
+    };
+    section.querySelector('#data-file').onchange = async event => {
+      const file = event.target.files[0];
+      if (!file) return;
+      try {
+        if (file.size > 6 * 1024 * 1024) throw new Error('The file is too large to be a backup.');
+        const mode = section.querySelector('[name=import-mode]:checked').value;
+        const result = store.importData(await file.text(), mode);
+        onChange?.();
+        say(`Restored ${result.bookmarks} saved questions and ${result.mistakes} mistakes (${mode}).`);
+      } catch (error) { say(error.message); }
+      event.target.value = '';
+    };
+    return section;
+  }
+
+  function profilePage() {
+    const host = document.getElementById('profile-view');
+    const majors = data.majors;
+    const plans = data.plans;
+    const info = data.info;
+    let profile = {...store.profile()};
+    const save = patch => { profile = {...profile, ...patch}; store.setProfile(patch); };
+    const plan = () => plans[profile.plan] || plans[majors.find(major => major.id === profile.major)?.plans[0]];
+
+    function render() {
+      profile = {...store.profile()};
+      const major = majors.find(item => item.id === profile.major);
+      host.innerHTML = `<form class="course-section exam-setup" id="profile-form" novalidate>
+        <div class="setup-fields">
+          <label><span>Major</span><select id="pf-major"><option value="">Choose your major</option>${majors.map(item => `<option value="${item.id}" ${item.id === profile.major ? 'selected' : ''}>${escape(item.title)} (${item.id.toUpperCase()})</option>`).join('')}</select></label>
+          <label id="pf-plan-row" ${major && major.plans.length > 1 ? '' : 'hidden'}><span>Plan option</span><select id="pf-plan">${(major?.plans || []).map(id => `<option value="${id}" ${id === plan()?.id ? 'selected' : ''}>${escape(plans[id].option)}</option>`).join('')}</select></label>
+          <label><span>Entry term (like 251)</span><input id="pf-entry" inputmode="numeric" maxlength="3" placeholder="251" value="${escape(profile.entryTerm || '')}"></label>
+          <label><span>Current semester</span><select id="pf-semester"><option value="">Choose</option>${[1, 2, 3, 4, 5, 6, 7, 8].map(n => `<option value="${n}" ${Number(profile.semester) === n ? 'selected' : ''}>Semester ${n} · ${semesterLabel(n)}</option>`).join('')}</select></label>
+        </div>
+        <p class="meta" id="pf-hint" role="status"></p>
+      </form><div id="pf-plan-view"></div>`;
+      const form = document.getElementById('profile-form');
+      form.onsubmit = event => event.preventDefault();
+      document.getElementById('pf-major').onchange = event => { save({major: event.target.value, plan: '', passed: undefined}); render(); };
+      const planSelect = document.getElementById('pf-plan');
+      if (planSelect) planSelect.onchange = event => { save({plan: event.target.value}); render(); };
+      const entry = document.getElementById('pf-entry');
+      entry.oninput = () => {
+        const value = entry.value.trim();
+        save({entryTerm: value});
+        const guess = suggestSemester(value, data.current_term);
+        const hint = document.getElementById('pf-hint');
+        if (guess) {
+          hint.innerHTML = `From entry term ${escape(value)} to term ${data.current_term} you are probably in semester ${guess}. <button type="button" class="text-button" id="pf-use-guess">Use semester ${guess}</button>`;
+          document.getElementById('pf-use-guess').onclick = () => { save({semester: guess}); render(); };
+        } else hint.textContent = value ? 'Use a three-digit term code such as 251.' : '';
+      };
+      document.getElementById('pf-semester').onchange = event => { save({semester: event.target.value ? Number(event.target.value) : ''}); planView(); };
+      entry.oninput();
+      planView();
+      host.append(dataPanel(render));
+    }
+
+    function planView() {
+      const view = document.getElementById('pf-plan-view');
+      const current = plan();
+      const semester = Number(profile.semester);
+      if (!current || !profile.major) { view.innerHTML = '<p class="notice">Choose your major to see suggestions.</p>'; return; }
+      const names = new Set(current.semesters.flat().map(course => course.id));
+      const before = new Set(current.semesters.slice(0, Math.max(semester - 1, 0)).flat().map(course => course.id));
+      const passed = new Set(Array.isArray(profile.passed) ? profile.passed.filter(id => names.has(id)) : before);
+      const mine = new Set(store.myCourses().map(row => row.id));
+      const card = (course, extra = '') => `<li class="rec-row"><a href="${escape(url(`courses/${course.id}/`))}"><span class="mini-code">${course.code}</span><span>${escape(course.title)}</span></a><small>${course.credits} cr.${extra}</small><button type="button" class="button quiet add-course" data-course="${course.id}" aria-pressed="${mine.has(course.id)}">${mine.has(course.id) ? 'Added ✓' : 'Add to My courses'}</button></li>`;
+      const thisTerm = semester ? (current.semesters[semester - 1] || []).filter(course => !passed.has(course.id)) : [];
+      const behind = semester ? current.semesters.slice(0, semester - 1).flat().filter(course => !passed.has(course.id)) : [];
+      const groups = current.semesters.map((courses, index) => courses.length ? `<fieldset class="passed-group"><legend>${semesterLabel(index + 1)}</legend>${courses.map(course => `<label><input type="checkbox" value="${course.id}" ${passed.has(course.id) ? 'checked' : ''}> ${course.code} <small>${escape(course.title)}</small></label>`).join('')}</fieldset>` : '').join('');
+      view.innerHTML = `<p class="meta plan-note">Suggestions come from the <a href="${escape(current.source_url)}">${escape(current.option)} plan (${escape(current.revision_label)})</a>. Plans change between years, so confirm with your advisor.</p>
+        <section class="course-section" aria-labelledby="rec-heading"><div class="section-title"><h2 id="rec-heading">${semester ? `Recommended for semester ${semester}` : 'Recommended courses'}</h2>${thisTerm.length ? '<button type="button" class="button primary" id="add-all">Add all to My courses</button>' : ''}</div>
+        ${!semester ? '<p class="notice">Choose your current semester to see what the plan schedules now.</p>' : thisTerm.length ? `<ul class="compare-list rec-list">${thisTerm.map(course => card(course)).join('')}</ul>` : '<p class="meta">Nothing left in this semester of the plan.</p>'}
+        ${behind.length ? `<h3>Earlier semesters not ticked as passed</h3><ul class="compare-list rec-list">${behind.map(course => card(course)).join('')}</ul>` : ''}</section>
+        <section class="course-section" aria-labelledby="passed-heading"><div class="section-title"><h2 id="passed-heading">Courses you have passed</h2>${semester > 1 ? `<button type="button" class="button quiet" id="tick-before">Tick everything before semester ${semester}</button>` : ''}</div>${groups}</section>`;
+      view.querySelectorAll('.add-course').forEach(button => button.onclick = () => {
+        if (mine.has(button.dataset.course)) store.removeCourse(button.dataset.course); else store.addCourse(button.dataset.course);
+        planView();
+      });
+      const addAll = document.getElementById('add-all');
+      if (addAll) addAll.onclick = () => { thisTerm.forEach(course => store.addCourse(course.id)); planView(); };
+      const tick = document.getElementById('tick-before');
+      if (tick) tick.onclick = () => { save({passed: [...before]}); planView(); };
+      view.querySelectorAll('.passed-group input').forEach(box => box.onchange = () => {
+        const checked = [...view.querySelectorAll('.passed-group input:checked')].map(input => input.value);
+        save({passed: checked});
+        planView();
+      });
+    }
+    render();
+  }
+
+  // ------------------------------------------------------------ My courses
+  function ring(percent, label) {
+    const radius = 22, circumference = 2 * Math.PI * radius;
+    return `<svg class="ring" viewBox="0 0 56 56" role="img" aria-label="${escape(label)}"><circle cx="28" cy="28" r="${radius}" class="ring-track"/><circle cx="28" cy="28" r="${radius}" class="ring-value" stroke-dasharray="${(circumference * percent / 100).toFixed(1)} ${circumference.toFixed(1)}" transform="rotate(-90 28 28)"/><text x="28" y="32" text-anchor="middle">${percent}%</text></svg>`;
+  }
+  function myCoursesPage() {
+    const host = document.getElementById('my-courses-view');
+    const info = data.info;
+    const official = data.terms?.[data.current_term]?.finals || {};
+    const finalFor = id => official[id] ? {date: official[id].date, time: official[id].time, official: true} : store.read().dates[id] ? {date: store.read().dates[id], official: false} : null;
+    let reminderTime = '20:00';
+
+    function render() {
+      const rows = store.myCourses().filter(row => info[row.id]);
+      const options = Object.entries(info).filter(([id]) => !rows.some(row => row.id === id)).sort(([a], [b]) => a.localeCompare(b));
+      host.innerHTML = `<section class="course-section my-toolbar"><form id="mc-add-form" class="my-add"><label><span>Add a course</span><input id="mc-add" list="mc-options" placeholder="ICS 108" autocomplete="off"></label><datalist id="mc-options">${options.map(([id, item]) => `<option value="${item.code}">${escape(item.title)}</option>`).join('')}</datalist><button class="button quiet" type="submit">Add</button></form>
+        <p class="notice" id="mc-message" role="status" hidden></p><a class="text-link" href="${escape(url('profile/'))}">Choose courses from your degree plan</a></section>
+        <div class="my-grid" id="my-grid"></div><section class="course-section" id="materials-shelf" aria-labelledby="materials-heading"><h2 id="materials-heading">Materials</h2><div id="materials-list"></div></section>
+        <section class="course-section" id="calendar-panel"><h2>Calendar</h2><p class="meta">Download exam dates and a daily practice reminder for courses that have an exam date. Practice reminders repeat until the day before the exam.</p><div class="card-actions"><label class="inline-field"><span>Reminder time</span><input type="time" id="reminder-time" value="${reminderTime}"></label><button type="button" class="button primary" id="calendar-download">Download calendar (.ics)</button></div><p class="notice" id="calendar-message" role="status" hidden></p></section>`;
+      const grid = document.getElementById('my-grid');
+      if (!rows.length) grid.innerHTML = '<div class="course-section"><h2>No courses yet</h2><p>Add the courses you are taking this term to see practice, old exams and exam countdowns in one place.</p></div>';
+      for (const row of rows) grid.append(card(row));
+      materials(rows);
+      document.getElementById('mc-add-form').onsubmit = event => {
+        event.preventDefault();
+        const message = document.getElementById('mc-message');
+        const typed = document.getElementById('mc-add').value.toLowerCase().replace(/\s+/g, '');
+        const match = Object.entries(info).find(([id]) => id === typed);
+        if (!match) { message.textContent = 'No archive course matches that code.'; message.hidden = false; return; }
+        store.addCourse(match[0]);
+        render();
+      };
+      document.getElementById('reminder-time').onchange = event => { reminderTime = event.target.value || '20:00'; };
+      document.getElementById('calendar-download').onclick = calendar;
+    }
+
+    function card(row) {
+      const item = info[row.id];
+      const final = finalFor(row.id);
+      const days = final ? daysUntil(final.date) : null;
+      const progress = store.infiniteState(row.id);
+      const total = item.distinct;
+      const cleared = Math.min(progress.cleared, total);
+      const percent = total ? Math.round(100 * cleared / total) : 0;
+      const open = store.mistakes({course: row.id}).length;
+      const remaining = Math.max(total - cleared, 0);
+      const suggestion = days !== null && days > 0 && remaining ? Math.ceil(remaining / days) : 0;
+      const goal = row.goal || 0;
+      const today = store.answeredToday(row.id);
+      const article = document.createElement('article');
+      article.className = 'my-card course-card';
+      article.dataset.course = row.id;
+      let countdown;
+      if (final) {
+        const when = parseDay(final.date).toLocaleDateString(undefined, {weekday: 'short', day: 'numeric', month: 'short'});
+        const phrase = days > 1 ? `in ${days} days` : days === 1 ? 'tomorrow' : days === 0 ? 'today' : 'passed';
+        countdown = `<p class="countdown${days >= 0 && days <= 7 ? ' soon' : ''}"><strong>Final ${phrase}</strong> <span class="meta">${escape(when)}${final.time ? ' · ' + escape(final.time) : ''}${final.official ? ' · official' : ' · your date'}</span></p>`;
+      } else countdown = '<p class="meta countdown">No final date yet.</p>';
+      const dateField = final?.official ? '' : `<label class="inline-field"><span>Your exam date</span><input type="date" class="my-date" value="${final?.date || ''}"></label>`;
+      const practice = total ? `<a class="button primary big" href="${escape(url(`courses/${row.id}/exam/?mode=infinite`))}">Practice</a>` : '';
+      const exams = `<a class="button quiet big" href="${escape(url(`courses/${row.id}/#exams`))}">Old exams</a>`;
+      const syllabus = item.syllabus ? `<a class="button quiet big" href="${escape(url(item.syllabus))}">Syllabus${item.syllabus_term ? ` (${item.syllabus_term})` : ''}</a>` : `<a class="button quiet big" href="${escape(item.source_url)}">Bulletin</a>`;
+      const thin = !total && !item.exams;
+      const telegram = item.telegram[0] ? `<a class="button quiet" href="${escape(item.telegram[0])}">Telegram group</a>` : '';
+      article.innerHTML = `<div class="card-heading"><a class="course-code" href="${escape(url(`courses/${row.id}/`))}">${item.code}</a><span class="meta">${item.credits ?? ''}${item.credits != null ? ' credits' : ''}</span><button type="button" class="text-button remove-course" aria-label="Remove ${item.code}">Remove</button></div>
+        <h2>${escape(item.title)}</h2>${countdown}${dateField}
+        ${total ? `<div class="progress-line">${ring(percent, `${cleared} of ${total} questions cleared`)}<div><strong>${cleared} of ${total}</strong> questions cleared<br><a href="${escape(url(`mistakes/?course=${row.id}`))}">${open} open ${open === 1 ? 'mistake' : 'mistakes'}</a></div></div>` : ''}
+        <div class="my-actions">${practice}${exams}${syllabus}</div>
+        ${thin ? `<div class="card-actions thin-links">${telegram}<a class="button quiet" href="${escape(item.source_url)}">Official bulletin</a></div>` : ''}
+        ${total ? `<div class="goal-line"><label class="inline-field"><span>Daily goal</span><input type="number" class="my-goal" min="0" max="500" value="${goal || ''}" placeholder="${suggestion || 10}"></label><span class="meta">Today ${today}${goal ? ` / ${goal}` : ''}${suggestion ? ` · about ${suggestion} a day finishes everything before the final` : ''}</span></div>` : ''}`;
+      article.querySelector('.remove-course').onclick = () => { store.removeCourse(row.id); render(); };
+      const date = article.querySelector('.my-date');
+      if (date) date.onchange = () => { store.setUserDate(row.id, date.value); render(); };
+      const goalInput = article.querySelector('.my-goal');
+      if (goalInput) goalInput.onchange = () => { store.setGoal(row.id, Number(goalInput.value) || 0); render(); };
+      return article;
+    }
+
+    function materials(rows) {
+      const list = document.getElementById('materials-list');
+      const withLinks = rows.filter(row => info[row.id].links.length);
+      list.innerHTML = withLinks.length
+        ? withLinks.map(row => `<h3>${info[row.id].code}</h3><ul>${info[row.id].links.map(link => `<li><a href="${escape(link.url)}" rel="noopener">${escape(link.title)}</a></li>`).join('')}</ul>`).join('')
+        : '<p class="meta">No official links have been added for your courses yet. Only links to official publisher or university pages appear here; the archive does not host books.</p>';
+    }
+
+    function calendar() {
+      const message = document.getElementById('calendar-message');
+      const events = [];
+      const today = store.today();
+      for (const row of store.myCourses().filter(item => info[item.id])) {
+        const final = finalFor(row.id);
+        if (!final || daysUntil(final.date) < 0) continue;
+        const code = info[row.id].code;
+        events.push({uid: `final-${row.id}-${compact(final.date)}`, summary: `${code} final exam`, description: final.official ? 'Official final exam date' : 'Date entered by you', date: final.date, time: final.time, minutes: 120});
+        const start = nextDay(today);
+        if (start < final.date) {
+          events.push({uid: `practice-${row.id}-${compact(start)}`, summary: `Practice ${code}`, description: `Open the course archive and practice ${code}.`, date: start, time: reminderTime, minutes: 30, repeatUntil: store.today(new Date(parseDay(final.date).getTime() - DAY))});
+        }
+      }
+      if (!events.length) { message.textContent = 'Add an exam date to a course first.'; message.hidden = false; return; }
+      download('kfupm-study-plan.ics', buildIcs(events), 'text/calendar');
+      message.textContent = `Calendar downloaded with ${events.length} events.`;
+      message.hidden = false;
+    }
+    render();
+  }
+
+  window.KfupmStudy = {buildIcs, suggestSemester, daysUntil, semesterLabel};
+
   // ------------------------------------------------------------ Completion (developer view)
   function completionPage() {
     const table = document.getElementById('work-table');
@@ -198,5 +474,5 @@
     update();
   }
 
-  ({mistakes: mistakesPage, completion: completionPage}[page] || (() => {}))();
+  ({mistakes: mistakesPage, completion: completionPage, profile: profilePage, 'my-courses': myCoursesPage}[page] || (() => {}))();
 })();

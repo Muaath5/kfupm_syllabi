@@ -2,6 +2,7 @@
 """Build the course archive into dist/ using only the Python standard library."""
 from __future__ import annotations
 
+import datetime
 import hashlib
 import html
 import json
@@ -1025,6 +1026,69 @@ def completion_page(courses, departments, plans=(), majors=()):
 </div>'''
 
 
+def load_terms(root, courses):
+    """Validate data/terms/<term>.json files (none are required) and return {term: {course_id: {date, time, note}}}."""
+    terms = {}
+    folder = root / 'data' / 'terms'
+    for path in sorted(folder.glob('*.json')) if folder.is_dir() else []:
+        require(TERM.fullmatch(path.stem), f'{path}: file name must be a three-digit term code')
+        record = read_json(path)
+        require(isinstance(record, dict) and record.get('term') == int(path.stem), f'{path}: "term" must match the file name')
+        require(record.get('source_url') is None or web_url(record['source_url']), f'{path}: invalid source_url')
+        finals = record.get('finals', [])
+        require(isinstance(finals, list), f'{path}: finals must be an array')
+        rows = {}
+        for item in finals:
+            require(isinstance(item, dict) and item.get('course_id') in courses and item['course_id'] not in rows, f'{path}: unknown or duplicate course in finals')
+            require(isinstance(item.get('date'), str) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', item['date']), f'{path}: {item["course_id"]} needs an ISO date')
+            try:
+                datetime.date.fromisoformat(item['date'])
+            except ValueError:
+                raise CatalogError(f'{path}: {item["course_id"]} has an impossible date') from None
+            require(item.get('time') is None or re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d', str(item['time'])), f'{path}: invalid time')
+            require(item.get('note') is None or isinstance(item['note'], str), f'{path}: invalid note')
+            rows[item['course_id']] = {key: item[key] for key in ('date', 'time', 'note') if item.get(key)}
+        terms[int(path.stem)] = {'source_url': record.get('source_url'), 'finals': rows}
+    return terms
+
+
+def current_term(courses):
+    return max((item['term'] for course in courses.values() for item in course['syllabi']), default=None)
+
+
+def profile_data(courses, majors, plans):
+    """What the Profile and My courses pages need: degree plans by semester and compact course info."""
+    plan_rows = {}
+    for plan in plans:
+        semesters = [[] for _ in range(8)]
+        for course in plan['courses']:
+            match = re.fullmatch(r'Year (\d) · Semester ([12])', course['semester'])
+            if match and not course.get('special'):
+                index = (int(match[1]) - 1) * 2 + int(match[2]) - 1
+                semesters[index].append({key: course[key] for key in ('id', 'code', 'title', 'credits')})
+        plan_rows[plan['id']] = {key: plan[key] for key in ('id', 'major_id', 'option', 'revision_label', 'source_url')} | {'semesters': semesters}
+    needed = {course['id'] for plan in plan_rows.values() for semester in plan['semesters'] for course in semester}
+    needed |= {cid for cid, course in courses.items() if course['exams']}
+    info = {}
+    for cid in sorted(needed):
+        course = courses[cid]
+        lecture = sorted((item for item in course['syllabi'] if not item['lab']), key=lambda item: -item['term'])
+        mcq_keys = {key for exam in course['exams'] for key in exam['files'].get('mcq', {}).get('question_keys', [])}
+        info[cid] = {
+            'code': course['code'], 'title': course['title'], 'credits': course.get('credits'), 'source_url': course['source_url'],
+            'syllabus': course_file_url(cid, lecture[0]['file']) if lecture else None,
+            'syllabus_term': lecture[0]['term'] if lecture else None,
+            'telegram': [group['url'] for group in sorted(course.get('telegram_groups', []), key=lambda item: -item.get('term', 0))],
+            'exams': len([exam for exam in course['exams'] if any(fmt in exam['files'] for fmt in QUESTION_FORMATS)]),
+            'distinct': len(mcq_keys),
+            'links': [{'title': book['title'], 'url': book['url']} for book in course['resources'].get('books', []) if book.get('url') and not book.get('file')],
+        }
+    return {
+        'majors': [{'id': major['id'], 'title': major['title'], 'plans': list(major['plan_ids'])} for major in majors],
+        'plans': plan_rows, 'info': info,
+    }
+
+
 STUDY_PAGES = {'mistakes', 'my-courses', 'profile', 'completion'}
 
 
@@ -1260,6 +1324,7 @@ def shell(root, assets, page, title, content, site, base='', data=None, canonica
         scripts += f'<script defer src="{base}{assets["STUDY"]}"></script>'
     nav_links = (
         ('catalog', base or './', 'Courses'),
+        ('my-courses', base+'my-courses/', 'My courses'),
         ('mistakes', base+'mistakes/', 'Mistakes'),
         ('compare', base+'compare/', 'Compare Majors'),
         ('saved', base+'saved/', 'Saved'),
@@ -1331,6 +1396,17 @@ def build(root=ROOT):
              '<div id="saved-resources" role="tabpanel" aria-labelledby="tab-resources"></div>'
              '<div id="saved-questions" role="tabpanel" aria-labelledby="tab-questions" hidden></div>')
     (output/'saved/index.html').write_text(shell(root,assets,'saved','Saved',saved,site,'../',{'courses':study},canonical='saved/',noindex=True),encoding='utf-8')
+    terms = load_terms(root, courses)
+    profile = profile_data(courses, majors, plans)
+    profile.update({'courses': study, 'current_term': current_term(courses), 'terms': terms})
+    (output/'profile').mkdir()
+    profile_page = ('<section class="page-intro"><h1>Profile</h1><p>Tell the site your major and where you are in the degree plan to get course suggestions. Everything stays in this browser.</p></section>'
+                    '<div id="profile-view"><p class="notice">Loading your profile…</p></div>')
+    (output/'profile/index.html').write_text(shell(root,assets,'profile','Profile',profile_page,site,'../',profile,'profile/',desc='Choose your major and semester to get course suggestions from the degree plan.',noindex=True),encoding='utf-8')
+    (output/'my-courses').mkdir()
+    my_page = ('<section class="page-intro"><h1>My courses</h1><p>Practice, old exams and syllabi for the courses you are taking this term.</p></section>'
+               '<div id="my-courses-view"><p class="notice">Loading your courses…</p></div>')
+    (output/'my-courses/index.html').write_text(shell(root,assets,'my-courses','My courses',my_page,site,'../',profile,'my-courses/',desc='Your courses with practice, old exams, exam countdowns and daily goals.',noindex=True),encoding='utf-8')
     (output/'mistakes').mkdir()
     mistakes = ('<section class="page-intro"><h1>Mistakes</h1><p>Questions you answered wrong in old exams and Infinite Questions. They stay here until you answer them correctly twice in a row.</p></section>'
                 '<div id="mistakes-view"><p class="notice">Loading your mistakes…</p></div>')

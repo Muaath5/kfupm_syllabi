@@ -42,6 +42,50 @@ class BuildTests(unittest.TestCase):
         self.assertIn('STAT319 or STAT201', self.courses['ics381']['requirements_note'])
         self.assertEqual({p['id']:p['credits'] for p in self.plans if p['id'] in {'cs_summer_2026','swe_summer_2026','coe_summer_2026'}}, {'cs_summer_2026':129,'swe_summer_2026':129,'coe_summer_2026':128})
 
+    def test_term_data_slot_and_profile_data(self):
+        self.assertEqual(build.load_terms(ROOT, self.courses), {})
+        self.assertEqual(build.current_term(self.courses), 261)
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root/'data'/'terms').mkdir(parents=True)
+            def write(name, record):
+                (root/'data'/'terms'/name).write_text(json.dumps(record))
+            write('261.json', {'term': 261, 'source_url': 'https://example.edu/finals', 'finals': [{'course_id': 'ics108', 'date': '2026-12-20', 'time': '08:00'}, {'course_id': 'math101', 'date': '2026-12-22'}]})
+            terms = build.load_terms(root, self.courses)
+            self.assertEqual(terms[261]['finals']['ics108'], {'date': '2026-12-20', 'time': '08:00'})
+            self.assertEqual(terms[261]['finals']['math101'], {'date': '2026-12-22'})
+            bad = [
+                ('261.json', {'term': 262, 'finals': []}),
+                ('261.json', {'term': 261, 'finals': [{'course_id': 'nope999', 'date': '2026-12-20'}]}),
+                ('261.json', {'term': 261, 'finals': [{'course_id': 'ics108', 'date': '2026-02-30'}]}),
+                ('261.json', {'term': 261, 'finals': [{'course_id': 'ics108', 'date': '2026-12-20'}, {'course_id': 'ics108', 'date': '2026-12-21'}]}),
+                ('261.json', {'term': 261, 'finals': [{'course_id': 'ics108', 'date': '2026-12-20', 'time': '25:00'}]}),
+                ('abc.json', {'term': 1}),
+            ]
+            for name, record in bad:
+                for old in (root/'data'/'terms').glob('*.json'):
+                    old.unlink()
+                write(name, record)
+                with self.assertRaises(build.CatalogError, msg=f'{name} {record}'):
+                    build.load_terms(root, self.courses)
+        data = build.profile_data(self.courses, self.majors, self.plans)
+        ise = data['plans']['ise_summer_2026'] if 'ise_summer_2026' in data['plans'] else next(p for p in data['plans'].values() if p['major_id'] == 'ise')
+        self.assertEqual(len(ise['semesters']), 8)
+        self.assertTrue(all(len(part) <= 8 for part in ise['semesters']))
+        self.assertTrue(any(ise['semesters'][0]))
+        self.assertIn('ics108', data['info'])
+        info = data['info']['ics108']
+        self.assertTrue({'code', 'title', 'credits', 'source_url', 'distinct', 'links', 'exams'} <= set(info))
+        for item in data['info'].values():
+            self.assertTrue(all(link['url'].startswith('http') for link in item['links']))
+
+    def test_profile_and_my_courses_pages(self):
+        for page, marker in (('profile', 'profile-view'), ('my-courses', 'my-courses-view')):
+            text = (ROOT/'dist'/page/'index.html').read_text()
+            self.assertIn(marker, text)
+            self.assertIn('noindex', text)
+            self.assertNotIn(f'/{page}/', (ROOT/'dist'/'sitemap.xml').read_text())
+
     def test_new_programs_and_upload_paths(self):
         credits={p['major_id']:p['credits'] for p in self.plans if p['major_id']!='ae'}
         aerospace={p['option']:p['credits'] for p in self.plans if p['major_id']=='ae'}

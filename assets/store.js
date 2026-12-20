@@ -32,6 +32,10 @@
       return value ?? fallback;
     } catch { return fallback; }
   }
+  function today(date = new Date()) {
+    const pad = value => String(value).padStart(2, '0');
+    return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+  }
   const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 
   // ---------------------------------------------------------------- migrations
@@ -57,7 +61,7 @@
     },
   };
   function blank() {
-    return {version: 1, bookmarks: {}, mistakes: {}, stats: {}, history: {}, profile: {}, courses: {}, dates: {}, recent: null};
+    return {version: 1, bookmarks: {}, mistakes: {}, stats: {}, history: {}, profile: {}, courses: {}, dates: {}, activity: {}, recent: null};
   }
   function normalize(value) {
     const data = isObject(value) ? value : blank();
@@ -142,6 +146,10 @@
   function recordAnswer(meta, correct) {
     if (!meta?.key || !meta.course) return;
     update(data => {
+      const day = today();
+      const counts = data.activity[day] ||= {};
+      counts[meta.course] = (counts[meta.course] || 0) + 1;
+      for (const old of Object.keys(data.activity).sort().slice(0, -60)) delete data.activity[old];
       const chapter = meta.chapter ?? chapterOf(meta.section);
       if (chapter) {
         const stats = data.stats[meta.course] ||= {};
@@ -215,6 +223,33 @@
   }
   function chapterStats(course) { return read().stats[course] || {}; }
 
+  // ---------------------------------------------------------------- My courses
+  const COURSE_ID = /^[a-z]+\d{3}$/;
+  function myCourses() {
+    return Object.entries(read().courses).filter(([id, row]) => COURSE_ID.test(id) && row?.added).map(([id, row]) => ({id, ...row}));
+  }
+  function addCourse(id) {
+    if (COURSE_ID.test(id)) update(data => { data.courses[id] = {...data.courses[id], added: true}; });
+  }
+  function removeCourse(id) {
+    update(data => { if (data.courses[id]) data.courses[id].added = false; });
+  }
+  function setGoal(id, perDay) {
+    if (!COURSE_ID.test(id)) return;
+    update(data => { data.courses[id] = {...data.courses[id], goal: Number.isInteger(perDay) && perDay > 0 ? Math.min(perDay, 500) : 0}; });
+  }
+  function setUserDate(id, date) {
+    if (!COURSE_ID.test(id)) return;
+    update(data => {
+      if (/^\d{4}-\d{2}-\d{2}$/.test(date)) data.dates[id] = date; else delete data.dates[id];
+    });
+  }
+  const answeredToday = course => read().activity[today()]?.[course] || 0;
+  function infiniteState(course) {
+    const state = parse(rawGet(`kfupm-exams:${course}:infinite`), {});
+    return {cleared: Array.isArray(state.cleared) ? state.cleared.length : 0, seen: Array.isArray(state.seen) ? state.seen.length : 0};
+  }
+
   // ---------------------------------------------------------------- Infinite history
   function history(course) {
     const list = read().history[course];
@@ -268,7 +303,7 @@
     }
     for (const [course, list] of Object.entries(other.history)) if (!result.history[course]) result.history[course] = list;
     for (const [course, stats] of Object.entries(other.stats)) if (!result.stats[course]) result.stats[course] = stats;
-    for (const field of ['profile', 'courses', 'dates']) result[field] = {...other[field], ...result[field]};
+    for (const field of ['profile', 'courses', 'dates', 'activity']) result[field] = {...other[field], ...result[field]};
     if (!result.recent) result.recent = other.recent;
     return result;
   }
@@ -297,7 +332,8 @@
     bookmarks, hasBookmark, toggleBookmark,
     recordAnswer, mistakes, activeKeys, setMastered, removeMistake, enrich, chapterStats,
     history, pushHistory, clearHistory,
-    exportData, importData,
+    exportData, importData, today,
+    myCourses, addCourse, removeCourse, setGoal, setUserDate, answeredToday, infiniteState,
     profile: () => read().profile,
     setProfile: patch => update(data => { Object.assign(data.profile, patch); }),
     remember: recent => update(data => { data.recent = {...recent, t: Date.now()}; }),
