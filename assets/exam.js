@@ -749,6 +749,8 @@
       return;
     }
     const items=await questionsFor(key,format);
+    const canonical=document.querySelector('link[rel=canonical]');
+    if (canonical&&course.site_url) canonical.href=new URL(`courses/${course.id}/exams/${key}/`,course.site_url).href;
     const practice=query.get('practice')==='1';
     remember(exam.title+(practice?' · practice':''));
     const config={title:exam.title,format,exam,minutes:practice?null:exam.duration_minutes};

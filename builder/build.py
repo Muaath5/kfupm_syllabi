@@ -14,6 +14,10 @@ from collections import defaultdict
 from pathlib import Path, PurePosixPath
 from urllib.parse import quote, urlencode, urlsplit
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import mdlite  # noqa: E402
+import seo  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 COURSE = re.compile(r'[a-z]+\d{3}\Z')
 TERM = re.compile(r'\d{2}[123]\Z')
@@ -38,6 +42,7 @@ GROUPS = {
 }
 # Pages and course sections shown only in developer mode (cookie kfupm_dev=1; client-side only).
 DEV_ONLY_PAGES = {'completion'}
+QUESTION_FORMATS = ('mcq', 'written', 'programming')
 DEV_ONLY_SECTIONS = {'archive-notes'}
 SECTION_TITLES = {'exams':'Old exams','quizzes':'Old quizzes','coursework':'Coursework','materials':'Materials','archive-notes':'Archive notes'}
 ELECTIVE_CODE = re.compile(r'[A-Z]+(?:/[A-Z]+)? (?:[1-9]xx|xxx)\Z')
@@ -652,7 +657,7 @@ def course_page(course, courses):
     if course.get('has_recitation'):
         facts.append('Recitation')
     syllabi = course['syllabus_links']
-    parts = [f'<section class="page-intro course-intro"><a class="back-link" href="{base}">All courses</a><p class="course-code">{course["code"]}</p><h1>{escape(course["title"])}</h1><p class="meta">{" · ".join(facts)}</p><div class="card-actions">{syllabus_buttons(cid,syllabi,base,latest=True,placeholder=True)}']
+    parts = [f'<section class="page-intro course-intro"><p class="course-code">{course["code"]}</p><h1>{escape(course["title"])}</h1><p class="meta">{" · ".join(facts)}</p><div class="card-actions">{syllabus_buttons(cid,syllabi,base,latest=True,placeholder=True)}']
     for group in sorted(course.get('telegram_groups', []), key=lambda item: -item.get('term',0)):
         name = 'Telegram group' + (f' ({group["term"]})' if 'term' in group else '')
         parts.append(action(group['url'], name))
@@ -725,6 +730,8 @@ def course_page(course, courses):
                 if not has_chapters:
                     parts.append('<p class="meta chapter-note">Chapter practice becomes available when archived questions are tagged.</p>')
             parts.append(''.join(exam_row(course,base,exam) for exam in course['exams']))
+            if any(any(fmt in exam['files'] for fmt in QUESTION_FORMATS) for exam in course['exams']):
+                parts.append('<p class="meta exam-hub-link"><a href="exams/">Read every old exam question with answers</a></p>')
         for field in fields:
             if course['resources'].get(field):
                 rows = ''.join(resource_row(cid,base,field,row) for row in course['resources'][field])
@@ -742,7 +749,7 @@ def statistics_page(course, plans):
     major_count = len({plan['major_id'] for plan, _ in matches})
     major_label = 'major' if major_count == 1 else 'majors'
     parts = [
-        f'<section class="page-intro course-intro"><a class="back-link" href="../">{course["code"]}</a>',
+        '<section class="page-intro course-intro">',
         f'<h1>Course statistics</h1><p>{escape(course["title"])}</p></section>',
         '<section class="course-section"><h2>Majors that list this course</h2>',
     ]
@@ -878,17 +885,217 @@ def study_courses(courses):
     return result
 
 
-def shell(root, assets, page, title, content, site, base='', data=None, canonical='', desc=None, noindex=False):
+INDEXED_KINDS = ('course', 'statistics', 'department', 'major', 'exam-hub', 'exam-static')
+
+
+def listed_courses(courses):
+    return [course for course in courses.values() if not special_course(course['title'])]
+
+
+def interactive_count(course):
+    return sum(exam['files']['mcq']['count'] for exam in course['exams'] if 'mcq' in exam['files'])
+
+
+def course_facts(course):
+    syllabi = len({item['term'] for item in course['syllabus_links']})
+    exams = len(course['exams'])
+    parts = []
+    if syllabi:
+        parts.append(seo.plural(syllabi, 'syllabus', 'syllabi'))
+    if exams:
+        practice = interactive_count(course)
+        parts.append(seo.plural(exams, 'old exam') + (f' with {practice} interactive MCQs' if practice else ''))
+    other = sum(len(items) for field, items in course['resources'].items() if field not in ('archive_notes', 'exams'))
+    if other:
+        parts.append(seo.plural(other, 'other resource'))
+    if course.get('cutoffs'):
+        parts.append('grade cutoffs')
+    return parts
+
+
+def course_description(course):
+    facts = course_facts(course)
+    lead = f'{course["code"]} {course["title"]} at KFUPM'
+    if facts:
+        return seo.trim(f'{lead}: ' + ', '.join(facts) + '. Part of the unofficial student archive of KFUPM course materials.', 158)
+    return seo.trim(f'{lead}: course page with the official bulletin link. Syllabi and exams are added as they are archived.', 158)
+
+
+def home_description(courses):
+    listed = listed_courses(courses)
+    syllabi = sum(len({item['term'] for item in course['syllabus_links']}) for course in listed)
+    exams = sum(len(course['exams']) for course in listed)
+    practice = sum(interactive_count(course) for course in listed)
+    return seo.trim(f'Browse {len(listed)} KFUPM courses with {syllabi} syllabi and {exams} old exams, practice {practice} interactive questions, and compare degree plans.', 158)
+
+
+def exam_key(exam):
+    return f'{exam["term"]}-{exam["assessment"]}'
+
+
+def course_crumbs(course, departments, *tail, department_pages=None):
+    code = course['department']
+    trail = [('Courses', '')]
+    if department_pages is None or code in department_pages:
+        trail.append((departments[code], f'departments/{code.lower()}/'))
+    return [*trail, (course['code'], f'courses/{course["id"]}/'), *tail]
+
+
+def course_node(course, site, url):
+    node = {
+        '@type': 'Course', '@id': url + '#course', 'name': course['title'], 'courseCode': course['code'],
+        'description': course_description(course), 'url': url, 'inLanguage': 'en',
+        'provider': {'@type': 'CollegeOrUniversity', 'name': site['university_name']},
+    }
+    if course.get('credits') is not None:
+        node['numberOfCredits'] = course['credits']
+    return node
+
+
+def item_list(entries, site_url):
+    return {'@type': 'ItemList', 'numberOfItems': len(entries), 'itemListElement': [
+        {'@type': 'ListItem', 'position': index, 'name': name, 'url': site_url + path} for index, (name, path) in enumerate(entries[:100], 1)
+    ]}
+
+
+def course_list_html(courses, base):
+    rows = []
+    for course in sorted(courses, key=lambda item: (item['department'], int(item['number']))):
+        facts = ' · '.join(([f'{course["credits"]} cr.'] if course.get('credits') is not None else []) + course_facts(course))
+        rows.append(f'<li><a href="{base}courses/{course["id"]}/"><span class="mini-code">{course["code"]}</span><span>{escape(course["title"])}</span></a>{f"<small>{escape(facts)}</small>" if facts else ""}</li>')
+    return '<ul class="compare-list course-index">' + ''.join(rows) + '</ul>'
+
+
+def departments_hub(groups, departments):
+    rows = ''.join(
+        f'<li><a href="{code.lower()}/"><span class="mini-code">{code}</span><span>{escape(departments[code])}</span></a><small>{seo.plural(len(items), "course")}</small></li>'
+        for code, items in sorted(groups.items()))
+    description = f'Browse KFUPM courses by department: {len(groups)} departments, {sum(len(items) for items in groups.values())} courses with syllabi and old exams.'
+    content = f'<section class="page-intro"><h1>KFUPM departments</h1><p>{escape(description)}</p></section><section class="course-section"><ul class="compare-list course-index">{rows}</ul></section>'
+    return content, seo.trim(description, 158)
+
+
+def department_page(code, name, items, majors, base):
+    facts = []
+    syllabi = sum(len({item['term'] for item in course['syllabus_links']}) for course in items)
+    exams = sum(len(course['exams']) for course in items)
+    if syllabi:
+        facts.append(seo.plural(syllabi, 'syllabus', 'syllabi'))
+    if exams:
+        facts.append(seo.plural(exams, 'old exam'))
+    description = seo.trim(f'{name} ({code}) at KFUPM: {seo.plural(len(items), "course")}' + (' with ' + ' and '.join(facts) if facts else '') + ', plus the degree plans that use them.', 158)
+    related = [major for major in majors if major['department'] == code]
+    links = ''.join(f'<li><a href="{base}majors/{major["id"]}/"><span class="mini-code">{major["id"].upper()}</span><span>{escape(major["title"])} degree plan</span></a></li>' for major in related)
+    plans = f'<section class="course-section"><h2>Degree plans</h2><ul class="compare-list">{links}</ul></section>' if links else ''
+    content = f'<section class="page-intro"><h1>{escape(name)} courses</h1><p>{escape(description)}</p></section>{plans}<section class="course-section"><h2>Courses</h2>{course_list_html(items, base)}</section>'
+    return content, description
+
+
+def majors_hub(majors, plans):
+    rows = []
+    for major in majors:
+        count = len({course['id'] for plan in plans if plan['major_id'] == major['id'] for course in plan['courses']})
+        rows.append(f'<li><a href="{major["id"]}/"><span class="mini-code">{major["id"].upper()}</span><span>{escape(major["title"])}</span></a><small>{seo.plural(count, "course")}</small></li>')
+    description = f'Degree plans for {len(majors)} KFUPM majors, with every named course linked to its syllabi and old exams.'
+    content = f'<section class="page-intro"><h1>KFUPM majors and degree plans</h1><p>{escape(description)}</p><a class="button quiet" href="../compare/">Compare two majors</a></section><section class="course-section"><ul class="compare-list course-index">{"".join(rows)}</ul></section>'
+    return content, seo.trim(description, 158)
+
+
+def major_page(major, plans, courses, base):
+    mine = [plan for plan in plans if plan['major_id'] == major['id']]
+    named = {course['id'] for plan in mine for course in plan['courses']}
+    first = mine[0]
+    description = seo.trim(f'{major["title"]} ({major["id"].upper()}) degree plan at KFUPM: {len(named)} named courses and {first["credits"]} credit hours ({first["revision_label"]}), each linked to syllabi and old exams.', 158)
+    sections = []
+    for plan in mine:
+        semesters = {}
+        for course in plan['courses']:
+            semesters.setdefault(course['semester'], []).append(course)
+        blocks = ''.join(
+            f'<section class="semester-block"><h3>{escape(label)}</h3><ul class="compare-list">' + ''.join(
+                f'<li><a href="{base}courses/{course["id"]}/"><span class="mini-code">{course["code"]}</span><span>{escape(course["title"])}</span></a><small>{course["credits"]} cr.</small></li>'
+                for course in rows) + '</ul></section>'
+            for label, rows in semesters.items())
+        slots = [f'{slot["code"]} {slot["label"]}' for slot in plan['elective_slots']]
+        electives = f'<p class="meta">Elective slots: {escape("; ".join(slots))}.</p>' if slots else ''
+        sections.append(f'<section class="course-section"><h2>{escape(plan["option"])} · {escape(plan["revision_label"])}</h2><p class="meta">{plan["credits"]} credit hours · <a href="{escape(plan["source_url"])}">Official plan</a></p>{blocks}{electives}</section>')
+    content = f'<section class="page-intro"><h1>{escape(major["title"])} degree plan</h1><p>{escape(description)}</p><a class="button quiet" href="{base}compare/?left={mine[0]["id"]}">Compare with another major</a></section>{"".join(sections)}'
+    return content, description
+
+
+def read_question_file(root, cid, relative):
+    return read_json(archive_course_dir(root, cid) / relative)
+
+
+def exam_hub_page(course, base):
+    rows = []
+    for exam in course['exams']:
+        formats = [fmt for fmt in QUESTION_FORMATS if fmt in exam['files']]
+        if not formats:
+            continue
+        counts = ', '.join(f'{exam["files"][fmt]["count"]} {fmt if fmt != "mcq" else "MCQs"}' for fmt in formats)
+        rows.append(f'<li><a href="{exam_key(exam)}/"><span class="mini-code">{exam_key(exam)}</span><span>{escape(exam["title"])}</span></a><small>{escape(counts)}</small></li>')
+    description = seo.trim(f'{course["code"]} {course["title"]} old exam questions with answers: {seo.plural(len(rows), "exam")}, {interactive_count(course)} interactive multiple-choice questions.', 158)
+    content = (f'<section class="page-intro"><h1>{course["code"]} old exam questions</h1><p>{escape(description)}</p>'
+               f'<div class="card-actions"><a class="button primary" href="../exam/?mode=infinite">Practice interactively</a><a class="button quiet" href="../">Course page</a></div></section>'
+               f'<section class="course-section"><ul class="compare-list course-index">{"".join(rows)}</ul></section>')
+    return content, description
+
+
+def exam_static_page(root, course, exam, base):
+    """A crawlable copy of one old exam: every question, its options, the answer and any worked solution."""
+    cid = course['id']
+    key = exam_key(exam)
+    page_dir = f'courses/{cid}/exams/{key}'
+    sections = []
+    total = 0
+    for fmt in QUESTION_FORMATS:
+        entry = exam['files'].get(fmt)
+        if not entry:
+            continue
+        questions = read_question_file(root, cid, entry['file'])
+        ids = entry['question_ids']
+        resolve = mdlite.image_resolver(archive_course_dir(root, cid)/'old_exams', page_dir, f'courses/{cid}/old_exams')
+        render = lambda text: mdlite.render(text, resolve)
+        rows = []
+        for index, question in enumerate(questions):
+            body = f'<div class="markdown">{render(question["question_text"])}</div>'
+            if fmt == 'mcq':
+                options = ''.join(f'<li>{render(option)}</li>' for option in question['options'])
+                letter = chr(65 + question['correct_index']) if question['correct_index'] < 26 else str(question['correct_index'] + 1)
+                notes = ''.join(f'<div class="markdown">{render(text)}</div>' for text in question.get('explanation', []))
+                body += f'<ol type="A" class="static-options">{options}</ol><details class="solution"><summary>Show answer</summary><p><strong>Answer: {letter}.</strong></p><div class="markdown">{render(question["options"][question["correct_index"]])}</div>{notes}</details>'
+            else:
+                body += f'<details class="solution"><summary>Show solution</summary><div class="markdown">{render(question["solution"])}</div></details>'
+            section_note = f'<p class="meta">Section {escape(question["section"])}</p>' if question.get('section') else ''
+            rows.append(f'<li class="static-question" id="q-{ids[index]}">{section_note}{body}</li>')
+        total += len(questions)
+        heading = {'mcq': 'Multiple-choice questions', 'written': 'Written questions', 'programming': 'Programming questions'}[fmt]
+        sections.append(f'<section class="course-section"><h2>{heading}</h2><ol class="static-questions">{"".join(rows)}</ol></section>')
+    first = next(fmt for fmt in QUESTION_FORMATS if fmt in exam['files'])
+    pdfs = []
+    for fmt, label in [('paper', 'Exam PDF'), ('source', 'Original PDF'), ('solution', 'Solution PDF')]:
+        if fmt in exam['files']:
+            pdfs.append(f'<a class="button quiet" href="{base}{course_file_url(cid, exam["files"][fmt]["file"])}" download>{label}</a>')
+    description = seo.trim(f'{course["code"]} {exam["title"]}: {seo.plural(total, "question")} with answers from the KFUPM old exam archive. Read them here or practice interactively.', 158)
+    content = (f'<section class="page-intro"><h1>{course["code"]} {escape(exam["title"])} questions and answers</h1><p>{escape(description)}</p>'
+               f'<div class="card-actions"><a class="button primary" href="../../exam/?{escape(urlencode({"exam": key, "format": first}))}">Practice this old exam</a>{"".join(pdfs)}<a class="button quiet" href="../">All {course["code"]} exams</a></div></section>{"".join(sections)}')
+    return content, description, total
+
+
+def shell(root, assets, page, title, content, site, base='', data=None, canonical='', desc=None, noindex=False, crumbs=None, nodes=()):
     canonical = site['url'].rstrip('/') + '/' + canonical
     desc = desc or site['description']
-    metadata = {'@context':'https://schema.org','@type':'Course' if page=='course' else 'CollectionPage','name':title,'description':desc,'url':canonical}
-    if page=='course':
-        metadata['provider'] = {'@type':'CollegeOrUniversity','name':site['university_name']}
+    metadata = seo.graph(site, page=page, title=title, description=desc, url=canonical, crumbs=crumbs, nodes=nodes)
+    if crumbs and len(crumbs) > 1:
+        content = seo.crumbs_html(crumbs, base) + content
     analytics = ''
     if ga := site.get('google_analytics_id'):
         analytics = f'<script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{ga}");</script>'
     verification = f'<meta name="google-site-verification" content="{escape(site["google_site_verification"])}">' if site.get('google_site_verification') else ''
     scripts = ''
+    if page == 'exam-static':
+        scripts = f'<script src="{base}{assets["MATH_CONFIG"]}"></script><script id="mathjax-script" defer src="{base}assets/vendor/mathjax-tex-svg.js"></script>'
     if page=='exam':
         scripts = f'<script defer src="{base}assets/vendor/marked.umd.js"></script><script src="{base}{assets["MATH_CONFIG"]}"></script><script id="mathjax-script" defer src="{base}assets/vendor/mathjax-tex-svg.js"></script><script defer src="{base}{assets["REPORT"]}"></script><script defer src="{base}{assets["EXAM"]}"></script>'
     if page in STUDY_PAGES:
@@ -900,7 +1107,7 @@ def shell(root, assets, page, title, content, site, base='', data=None, canonica
         ('saved', base+'saved/', 'Saved'),
         ('completion', base+'completion/', 'Completion'),
     )
-    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics") and name=="catalog" else ""}{" data-dev-only" if name in DEV_ONLY_PAGES else ""} href="{href}">{label}</a>' for name,href,label in nav_links)
+    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics","department","major","exam-hub","exam-static") and name=="catalog" else ""}{" data-dev-only" if name in DEV_ONLY_PAGES else ""} href="{href}">{label}</a>' for name,href,label in nav_links)
     tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
     tokens.update(assets)
     template = (root/'layouts/base.html').read_text(encoding='utf-8')
@@ -941,10 +1148,22 @@ def build(root=ROOT):
     shutil.copyfile(root/'CNAME', output/'CNAME')
     shutil.copyfile(root/'SKILL.md', output/'SKILL.md')
     catalog, index = catalog_page(courses,departments,majors,plans)
-    (output/'index.html').write_text(shell(root,assets,'catalog','Courses',catalog,site,data=index),encoding='utf-8')
+    site_url = site['url'].rstrip('/') + '/'
+    dates = seo.git_lastmods(root)
+    data_date = max((date for name, date in (dates or {}).items() if name.startswith('data/')), default=None)
+    sitemap = []  # (path, lastmod) of every indexable page
+    groups = defaultdict(list)
+    for course in listed_courses(courses):
+        groups[course['department']].append(course)
+    crumbs_for = lambda course, *tail: course_crumbs(course, departments, *tail, department_pages=groups)
+    (output/'index.html').write_text(shell(root,assets,'catalog','KFUPM Syllabi, Old Exams and Practice',catalog,site,data=index,desc=home_description(courses)),encoding='utf-8')
+    sitemap.append(('', data_date))
     (output/'compare').mkdir()
     compare = '<section class="page-intro"><h1>Compare Majors</h1><p>Compare named courses and credit hours in the published degree plans.</p></section><div id="comparison"></div>'
-    (output/'compare/index.html').write_text(shell(root,assets,'compare','Compare Majors',compare,site,'../',{'plans':plans},'compare/'),encoding='utf-8')
+    (output/'compare/index.html').write_text(shell(root,assets,'compare','Compare Majors',compare,site,'../',{'plans':plans},'compare/',
+        desc=f'Compare {len(majors)} KFUPM majors across {len(plans)} published degree plans: common courses, unique courses, credit hours and electives.',
+        crumbs=[('Courses',''),('Compare Majors','compare/')]),encoding='utf-8')
+    sitemap.append(('compare/', data_date))
     (output/'saved').mkdir()
     study = study_courses(courses)
     saved = ('<section class="page-intro"><h1>Saved</h1></section>'
@@ -974,10 +1193,40 @@ def build(root=ROOT):
             path.mkdir(parents=True)
         content = course_page(course,courses)
         title = course['code']+' · '+course['title']
-        (path/'index.html').write_text(shell(root,assets,'course',title,content,site,'../../',canonical=f'courses/{cid}/',desc=course.get('description') or f'{course["code"]} syllabi, old exams and course materials.'),encoding='utf-8')
+        course_date = (seo.newest(dates, f'archive/courses/{cid[:-3]}/{cid[-3:]}/') if dates else None) or data_date
+        course_url = f'{site_url}courses/{cid}/'
+        crumbs = crumbs_for(course)
+        (path/'index.html').write_text(shell(root,assets,'course',title,content,site,'../../',canonical=f'courses/{cid}/',desc=course_description(course),
+            crumbs=crumbs,nodes=[course_node(course,site,course_url)]),encoding='utf-8')
+        sitemap.append((f'courses/{cid}/', course_date))
         (path/'statistics').mkdir()
         stats = statistics_page(course, plans)
-        (path/'statistics/index.html').write_text(shell(root,assets,'statistics',course['code']+' · Course statistics',stats,site,'../../../',canonical=f'courses/{cid}/statistics/',desc=f'Published degree plans and archived sections for {course["code"]}.'),encoding='utf-8')
+        listed_in = len({plan['major_id'] for plan in plans for item in plan['courses'] if item['id'] == cid})
+        stats_desc = seo.trim(f'{course["code"]} {course["title"]}: listed in {seo.plural(listed_in, "KFUPM major")}' + (f' and {seo.plural(len(course["sections"]), "archived section")}' if course.get('sections') else '') + ', with the scheduled term and credits from each degree plan.', 158)
+        (path/'statistics/index.html').write_text(shell(root,assets,'statistics',course['code']+' · Course statistics',stats,site,'../../../',canonical=f'courses/{cid}/statistics/',desc=stats_desc,
+            crumbs=crumbs_for(course, ('Statistics', f'courses/{cid}/statistics/'))),encoding='utf-8')
+        sitemap.append((f'courses/{cid}/statistics/', course_date))
+        if any(any(fmt in exam['files'] for fmt in QUESTION_FORMATS) for exam in course['exams']):
+            hub, hub_desc = exam_hub_page(course, '../../../')
+            (path/'exams').mkdir()
+            hub_crumbs = crumbs_for(course, ('Old exams', f'courses/{cid}/exams/'))
+            hub_url = f'{site_url}courses/{cid}/exams/'
+            (path/'exams/index.html').write_text(shell(root,assets,'exam-hub',f'{course["code"]} Old Exam Questions',hub,site,'../../../',canonical=f'courses/{cid}/exams/',desc=hub_desc,crumbs=hub_crumbs,
+                nodes=[course_node(course,site,course_url)]),encoding='utf-8')
+            sitemap.append((f'courses/{cid}/exams/', course_date))
+            for exam in course['exams']:
+                if not any(fmt in exam['files'] for fmt in QUESTION_FORMATS):
+                    continue
+                key = exam_key(exam)
+                body, body_desc, count = exam_static_page(root, course, exam, '../../../../')
+                (path/'exams'/key).mkdir()
+                page_url = f'{hub_url}{key}/'
+                resource = {'@type': 'LearningResource', '@id': page_url + '#resource', 'name': f'{course["code"]} {exam["title"]}', 'description': body_desc, 'url': page_url,
+                            'learningResourceType': 'Practice exam', 'educationalLevel': 'University', 'inLanguage': 'en',
+                            'isPartOf': {'@type': 'Course', 'name': course['title'], 'url': course_url}}
+                (path/'exams'/key/'index.html').write_text(shell(root,assets,'exam-static',f'{course["code"]} {exam["title"]} Questions and Answers',body,site,'../../../../',canonical=f'courses/{cid}/exams/{key}/',desc=body_desc,
+                    crumbs=crumbs_for(course, ('Old exams', f'courses/{cid}/exams/'), (exam['title'], f'courses/{cid}/exams/{key}/')),nodes=[resource]),encoding='utf-8')
+                sitemap.append((f'courses/{cid}/exams/{key}/', course_date))
         if any(any(fmt in exam['files'] for fmt in ('mcq','written','programming')) for exam in course['exams']):
             (path/'exam').mkdir()
             exercise = '<div id="exam-view"><p class="notice">Loading exam…</p></div><div id="print-area"></div>'
@@ -994,7 +1243,7 @@ def build(root=ROOT):
             exam_data['site_url'] = site['url'].rstrip('/') + '/'
             if 'formula_sheet' in course:
                 exam_data['formula_sheet'] = course['formula_sheet']
-            (path/'exam/index.html').write_text(shell(root,assets,'exam',course['code']+' Exam',exercise,site,'../../../',exam_data,f'courses/{cid}/exam/',noindex=True),encoding='utf-8')
+            (path/'exam/index.html').write_text(shell(root,assets,'exam',course['code']+' Exam',exercise,site,'../../../',exam_data,f'courses/{cid}/exams/',noindex=True),encoding='utf-8')
         code = course['department'].lower()+'_'+course['number']
         redirect(output,f'courses/{code}/index.html',f'../{cid}/')
     redirect(output,'compare.html','compare/')
@@ -1002,9 +1251,45 @@ def build(root=ROOT):
     redirect(output,'plans.html','compare/')
     redirect(output,'cses/index.html','https://cses.fi/',label='CSES')
     (output/'404.html').write_text(shell(root,assets,'404','Page not found','<section class="page-intro"><h1>Page not found</h1>'+action(site['url'],'Browse courses')+'</section>',site,site['url'].rstrip('/')+'/',noindex=True),encoding='utf-8')
-    urls = [site['url'].rstrip('/')+'/'+item for item in ('','compare/',*(f'courses/{cid}/' for cid in courses))]
-    sitemap = '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{escape(url)}</loc></url>' for url in urls)+'</urlset>'
-    (output/'sitemap.xml').write_text(sitemap,encoding='utf-8')
+    (output/'departments').mkdir()
+    hub, hub_desc = departments_hub(groups, departments)
+    (output/'departments/index.html').write_text(shell(root,assets,'department','KFUPM Departments and Courses',hub,site,'../',canonical='departments/',desc=hub_desc,
+        crumbs=[('Courses',''),('Departments','departments/')]),encoding='utf-8')
+    sitemap.append(('departments/', data_date))
+    for code, items in groups.items():
+        folder = output/'departments'/code.lower()
+        folder.mkdir()
+        body, body_desc = department_page(code, departments[code], items, majors, '../../')
+        entries = [(course['code'] + ' ' + course['title'], f'courses/{course["id"]}/') for course in sorted(items, key=lambda item: int(item['number']))]
+        (folder/'index.html').write_text(shell(root,assets,'department',f'{departments[code]} ({code}) Courses',body,site,'../../',canonical=f'departments/{code.lower()}/',desc=body_desc,
+            crumbs=[('Courses',''),('Departments','departments/'),(departments[code],f'departments/{code.lower()}/')],
+            nodes=[{'@type':'CollectionPage','@id':f'{site_url}departments/{code.lower()}/#page','name':f'{departments[code]} courses','url':f'{site_url}departments/{code.lower()}/','description':body_desc,
+                    'mainEntity':item_list(entries, site_url)}]),encoding='utf-8')
+        sitemap.append((f'departments/{code.lower()}/', data_date))
+    (output/'majors').mkdir()
+    hub, hub_desc = majors_hub(majors, plans)
+    (output/'majors/index.html').write_text(shell(root,assets,'major','KFUPM Majors and Degree Plans',hub,site,'../',canonical='majors/',desc=hub_desc,
+        crumbs=[('Courses',''),('Majors','majors/')]),encoding='utf-8')
+    sitemap.append(('majors/', data_date))
+    for major in majors:
+        folder = output/'majors'/major['id']
+        folder.mkdir()
+        body, body_desc = major_page(major, plans, courses, '../../')
+        named = []
+        for plan in (plan for plan in plans if plan['major_id'] == major['id']):
+            named += [(course['code'] + ' ' + course['title'], f'courses/{course["id"]}/') for course in plan['courses']]
+        named = list(dict.fromkeys(named))
+        (folder/'index.html').write_text(shell(root,assets,'major',f'{major["title"]} ({major["id"].upper()}) Degree Plan',body,site,'../../',canonical=f'majors/{major["id"]}/',desc=body_desc,
+            crumbs=[('Courses',''),('Majors','majors/'),(major['title'],f'majors/{major["id"]}/')],
+            nodes=[{'@type':'CollectionPage','@id':f'{site_url}majors/{major["id"]}/#page','name':f'{major["title"]} degree plan','url':f'{site_url}majors/{major["id"]}/','description':body_desc,
+                    'mainEntity':item_list(named, site_url)}]),encoding='utf-8')
+        sitemap.append((f'majors/{major["id"]}/', data_date))
+    entries = ''.join(f'<url><loc>{escape(site_url + path)}</loc>{f"<lastmod>{date}</lastmod>" if date else ""}</url>' for path, date in sitemap)
+    (output/'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{entries}</urlset>',encoding='utf-8')
+    headers = ['/*', '  X-Content-Type-Options: nosniff', '/assets/fonts/*', '  Cache-Control: public, max-age=2592000', '/assets/vendor/*', '  Cache-Control: public, max-age=2592000']
+    for name in assets.values():
+        headers += [f'/{name}', '  Cache-Control: public, max-age=31536000, immutable']
+    (output/'_headers').write_text('\n'.join(headers) + '\n', encoding='utf-8')
     (output/'robots.txt').write_text(f'User-agent: *\nAllow: /\nSitemap: {site["url"].rstrip("/")}/sitemap.xml\n',encoding='utf-8')
     if destination.exists():
         shutil.rmtree(destination)
