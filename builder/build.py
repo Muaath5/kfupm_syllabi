@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 COURSE = re.compile(r'[a-z]+\d{3}\Z')
 TERM = re.compile(r'\d{2}[123]\Z')
 IDENTIFIER = re.compile(r'[a-z0-9][a-z0-9_-]*\Z')
-ASSESSMENT = r'(?:midterm|final|major\d+)'
+ASSESSMENT = r'(?:midterm|final|major\d+|quiz\d+)'
 QUESTION_FILE = re.compile(rf'(\d{{3}}|undated)_({ASSESSMENT}|model[1-9]\d*)_(mcq|written|programming)\.json\Z')
 PAPER_FILE = re.compile(rf'(\d{{3}})_({ASSESSMENT})(?:_(paper|solution|source))?\.pdf\Z')
 QUESTION_IMAGE = re.compile(r'!\[[^\]]*\]\(([^)]+)\)')
@@ -131,11 +131,18 @@ def action(url, label, download: bool | str = False, primary=False, *, course_co
 
 
 def assessment_title(assessment):
-    return 'Major ' + assessment[5:] if assessment.startswith('major') else assessment.title()
+    if assessment.startswith('major'):
+        return 'Major ' + assessment[5:]
+    if assessment.startswith('quiz'):
+        return ('Quiz ' + assessment[4:]).strip()
+    return assessment.title()
 
 
 def exam_type(exam):
-    return 'midterm' if exam['term'] == 'undated' else exam['assessment']
+    """Filter group of an exam: all numbered quizzes share one group."""
+    if exam['term'] == 'undated':
+        return 'midterm'
+    return 'quiz' if exam['assessment'].startswith('quiz') else exam['assessment']
 
 
 def exam_title(term, assessment):
@@ -715,7 +722,7 @@ def course_page(course, courses):
         if key=='exams' and course['exams']:
             assessments = sorted({exam_type(exam) for exam in course['exams']},
                                  key=lambda value: (0, int(value[5:])) if value.startswith('major')
-                                 else (1, value == 'final'))
+                                 else (2, 0) if value == 'quiz' else (1, value == 'final'))
             options = ''.join(f'<option value="{value}">{assessment_title(value)}</option>' for value in assessments)
             parts.append(f'<label class="assessment-filter" hidden><span>Exam type</span><select aria-label="Exam type"><option value="all">All exam types</option>{options}</select></label>')
         parts.append('</div></div>')

@@ -502,13 +502,13 @@
   async function setupInfinite() {
     const heading='Infinite Questions';
     const exams=course.exams.filter(exam=>exam.files.mcq);
-    const typeOf=exam=>exam.term==='undated'?'midterm':exam.assessment;
+    const typeOf=exam=>exam.term==='undated'?'midterm':exam.assessment.startsWith('quiz')?'quiz':exam.assessment;
     const types=[...new Set(exams.map(typeOf))].sort();
     if (!types.length) {
       host.innerHTML=title(heading)+'<p class="notice">No multiple-choice questions are available for this course.</p>';
       return;
     }
-    const typeLabel=type=>type.startsWith('major')?`Major ${type.slice(5)}`:type==='final'?'Final':'Midterm';
+    const typeLabel=type=>type.startsWith('major')?`Major ${type.slice(5)}`:type==='final'?'Final':type==='quiz'?'Quiz':'Midterm';
     const prior=readCache(infiniteKey,{});
     let selected=Array.isArray(prior.types)?types.filter(type=>prior.types.includes(type)):types;
     const seen=new Set(Array.isArray(prior.seen)?prior.seen:[]);

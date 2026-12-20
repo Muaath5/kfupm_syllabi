@@ -100,7 +100,7 @@ For projects and lab reports, `requirements` is an array of relative filepaths. 
 
 ## Exams and chapters
 
-Store exams in a course’s `old_exams/` folder. Use `<term>_<midterm|final|major1|major2>_<mcq|written|programming>.json`. Original PDFs use the same term and assessment, optionally ending in `_paper`, `_solution` or `_source` before `.pdf`. The exam listing groups files by term and assessment. Its Term and Exam type filters can be used together. The viewer still loads the MCQ JSON internally.
+Store exams in a course’s `old_exams/` folder. Use `<term>_<midterm|final|major1|major2|quiz1|quiz2>_<mcq|written|programming>.json`. Numbered quizzes (`quiz1`, `quiz2`, ...) are listed as **Quiz N** and share one "Quiz" exam type in the filter and in Infinite Questions. Original PDFs use the same term and assessment, optionally ending in `_paper`, `_solution` or `_source` before `.pdf`. The exam listing groups files by term and assessment. Its Term and Exam type filters can be used together. The viewer still loads the MCQ JSON internally.
 
 MCQs use `question_text`, `options`, and zero-based `correct_index`, with optional `section`, `hints`, and `explanation`. Written and programming arrays use `question_text`, `solution`, and optional `section`. Text supports Markdown and LaTeX. Keep referenced diagrams in `old_exams/assets/` and use Markdown paths relative to the JSON file.
 

@@ -1,0 +1,71 @@
+[
+  {
+    "question_text": "What is the decision variant of the Bin Packing optimization problem?",
+    "options": [
+      "Given sizes $s_1,\\ldots,s_n$, a capacity $C$ and an integer $k$: can the items be packed in $k$ bins or fewer?",
+      "Given sizes $s_1,\\ldots,s_n$ and a capacity $C$: what is the smallest number of bins?",
+      "Given sizes $s_1,\\ldots,s_n$ and a capacity $C$: is $n\\le C$?",
+      "Given sizes $s_1,\\ldots,s_n$ and an integer $k$: can the items be packed in exactly one bin?",
+      "Given a bin capacity $C$ and an integer $k$: find a packing of every item."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "A decision problem has a yes/no answer. Adding the bound $k$ to the input turns \"find the minimum\" into \"is there a solution using at most $k$ bins?\"."
+    ]
+  },
+  {
+    "question_text": "In the class reduction from Satisfiability to Vertex Cover, the formula $f$ of the quiz has 4 variables and clauses of sizes $3,3,3,2$. How many vertices does the graph have?",
+    "options": [
+      "11",
+      "15",
+      "19",
+      "8",
+      "22"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "There are $2\\cdot4=8$ variable vertices and one vertex per literal occurrence, $3+3+3+2=11$, giving $19$."
+    ]
+  },
+  {
+    "question_text": "What is the value of $k$ for that graph?",
+    "options": [
+      "4",
+      "7",
+      "15",
+      "19",
+      "11"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "$k$ equals the number of variables plus, for each clause, its size minus one: $4+2+2+2+1=11$."
+    ]
+  },
+  {
+    "question_text": "Which assignment satisfies $f=(\\bar x_1\\vee\\bar x_2\\vee x_3)\\wedge(x_1\\vee\\bar x_3\\vee x_4)\\wedge(x_1\\vee x_2\\vee\\bar x_4)\\wedge(\\bar x_2\\vee x_4)$?",
+    "options": [
+      "$x_1=\\text{T},\\ x_2=\\text{T},\\ x_3=\\text{F},\\ x_4=\\text{F}$",
+      "$x_1=\\text{F},\\ x_2=\\text{T},\\ x_3=\\text{T},\\ x_4=\\text{F}$",
+      "$x_1=\\text{F},\\ x_2=\\text{F},\\ x_3=\\text{T},\\ x_4=\\text{F}$",
+      "$x_1=\\text{T},\\ x_2=\\text{T},\\ x_3=\\text{T},\\ x_4=\\text{T}$"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "With every variable true, clause 1 holds through $x_3$, clause 2 through $x_1$, clause 3 through $x_1$ and clause 4 through $x_4$. $x_1=\\text{T},\\ x_2=\\text{T},\\ x_3=\\text{F},\\ x_4=\\text{F}$ makes clause 1 false. $x_1=\\text{F},\\ x_2=\\text{T},\\ x_3=\\text{T},\\ x_4=\\text{F}$ makes clause 2 false. $x_1=\\text{F},\\ x_2=\\text{F},\\ x_3=\\text{T},\\ x_4=\\text{F}$ makes clause 2 false."
+    ]
+  },
+  {
+    "question_text": "A vertex cover of size $k=11$ exists for the graph built from $f$. What does that tell us?",
+    "options": [
+      "$f$ is unsatisfiable",
+      "Nothing, because the reduction is not polynomial",
+      "Every assignment satisfies $f$",
+      "$f$ is satisfiable",
+      "Vertex Cover is in P"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The reduction maps a formula to a graph and $k$ so that the graph has a vertex cover of size $k$ if and only if the formula is satisfiable."
+    ]
+  }
+]

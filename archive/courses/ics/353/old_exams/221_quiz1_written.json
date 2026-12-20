@@ -1,0 +1,14 @@
+[
+  {
+    "question_text": "**Question 1 [6 pts].** Fill in the following blanks with either True or False:\n\n| $f(n)$ | $g(n)$ | $f=O(g)$ | $f=\\Omega(g)$ | $f=\\Theta(g)$ | $f=o(g)$ |\n| --- | --- | --- | --- | --- | --- |\n| $n^2+45n+1$ | $\\frac{n^2}{100}+2n\\sqrt n-10$ |  |  |  |  |\n| $n\\log^2 n$ | $n\\log n$ |  |  |  |  |\n| $\\ln n$ | $\\sqrt n$ |  |  |  |  |",
+    "solution": "| $f(n)$ | $g(n)$ | $f=O(g)$ | $f=\\Omega(g)$ | $f=\\Theta(g)$ | $f=o(g)$ |\n| --- | --- | --- | --- | --- | --- |\n| $n^2+45n+1$ | $\\frac{n^2}{100}+2n\\sqrt n-10$ | True | True | True | False |\n| $n\\log^2 n$ | $n\\log n$ | False | True | False | False |\n| $\\ln n$ | $\\sqrt n$ | True | False | False | True |\n\nBoth functions in the first row are quadratic ($n^2$ against $n^2/100$ dominates $2n\\sqrt n$). In the second row $f/g=\\log n\\to\\infty$. In the third row $\\ln n/\\sqrt n\\to0$.\n\n*Key: the solved copy of the quiz supplied with the archive.*"
+  },
+  {
+    "question_text": "**Question 2 [6 pts].** Consider the INSERTION SORT algorithm applied on an array of $n$ elements.\n\na) **[3 pts]** What is the minimum number of element comparisons? When is it achieved?\n\nb) **[3 pts]** What is the maximum number of element comparisons? When is it achieved?",
+    "solution": "**a)** Minimum: $n-1$. It occurs when the elements are already sorted in non-decreasing order.\n\n**b)** Maximum: $\\frac{(n-1)n}{2}$. It occurs when the elements are sorted in decreasing order.\n\n*Key: the solved copy of the quiz supplied with the archive.*"
+  },
+  {
+    "question_text": "**Question 3 [8 pts].** Answer the following with respect to the array $2,5,3,14,4,1,7,6,11,8$. Apply the BOTTOMUP SORT algorithm on the array, showing all intermediate steps.",
+    "solution": "| Result after iteration | Array |\n| --- | --- |\n| Input | 2, 5, 3, 14, 4, 1, 7, 6, 11, 8 |\n| 1 | [2, 5] [3, 14] [1, 4] [6, 7] [8, 11] |\n| 2 | [2, 3, 5, 14] [1, 4, 6, 7] [8, 11] |\n| 3 | [1, 2, 3, 4, 5, 6, 7, 14] [8, 11] |\n| 4 | 1, 2, 3, 4, 5, 6, 7, 8, 11, 14 |\n\nEach iteration merges neighbouring sorted runs, doubling the run length: 1, 2, 4, 8, then the whole array.\n\n*Key: the solved copy of the quiz supplied with the archive.*"
+  }
+]

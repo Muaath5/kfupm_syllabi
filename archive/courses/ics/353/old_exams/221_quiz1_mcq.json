@@ -1,0 +1,100 @@
+[
+  {
+    "question_text": "For $f(n)=n^2+45n+1$ and $g(n)=\\frac{n^2}{100}+2n\\sqrt n-10$, which relations hold?",
+    "options": [
+      "$f=O(g)$, $f=\\Omega(g)$ and $f=\\Theta(g)$, but not $f=o(g)$",
+      "Only $f=O(g)$ and $f=o(g)$",
+      "Only $f=\\Omega(g)$",
+      "$f=\\Theta(g)$ and $f=o(g)$",
+      "None of them"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Both are quadratic, so each is a constant multiple of the other for large $n$. That gives $O$, $\\Omega$ and $\\Theta$ but not the strict $o$."
+    ]
+  },
+  {
+    "question_text": "For $f(n)=n\\log^2 n$ and $g(n)=n\\log n$, which relation holds?",
+    "options": [
+      "$f=O(g)$ only",
+      "$f=\\Theta(g)$",
+      "$f=\\Omega(g)$ only",
+      "$f=o(g)$",
+      "$f=O(g)$ and $f=\\Omega(g)$"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "$f/g=\\log n\\to\\infty$, so $f$ grows strictly faster: $f=\\Omega(g)$, but not $O(g)$, $\\Theta(g)$ or $o(g)$."
+    ]
+  },
+  {
+    "question_text": "For $f(n)=\\ln n$ and $g(n)=\\sqrt n$, which relations hold?",
+    "options": [
+      "$f=\\Omega(g)$ and $f=\\Theta(g)$",
+      "$f=O(g)$ only, not $o(g)$",
+      "$f=\\Theta(g)$",
+      "$f=\\Omega(g)$ only",
+      "$f=O(g)$ and $f=o(g)$"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "$\\ln n/\\sqrt n\\to0$, so $\\ln n$ grows strictly slower: $O$ and $o$ hold, $\\Omega$ and $\\Theta$ do not."
+    ]
+  },
+  {
+    "question_text": "What is the minimum number of element comparisons insertion sort makes on $n$ elements, and when does it happen?",
+    "options": [
+      "$n-1$, when the array is sorted in decreasing order",
+      "$n-1$, when the array is sorted in non-decreasing order",
+      "$\\frac{n(n-1)}{2}$, when the array is sorted in non-decreasing order",
+      "$n$, when all elements are equal",
+      "$\\log n$, when the array is sorted in non-decreasing order"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "On sorted input every element is compared once with its left neighbour and stays in place: $n-1$ comparisons."
+    ]
+  },
+  {
+    "question_text": "What is the maximum number of element comparisons insertion sort makes on $n$ elements?",
+    "options": [
+      "$n^2$, when the array is sorted in decreasing order",
+      "$\\frac{(n-1)n}{2}$, when the array is sorted in non-decreasing order",
+      "$n\\log n$, when the array is sorted in decreasing order",
+      "$\\frac{(n-1)n}{2}$, when the array is sorted in decreasing order",
+      "$n-1$, when the array is sorted in decreasing order"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Element $i$ moves past all $i-1$ earlier elements, so the total is $1+2+\\cdots+(n-1)=\\frac{(n-1)n}{2}$."
+    ]
+  },
+  {
+    "question_text": "BOTTOMUP SORT is applied on $2,5,3,14,4,1,7,6,11,8$. What is the array after iteration 2?",
+    "options": [
+      "$2,3,5,14,1,4,6,7,8,11$",
+      "$2,5,3,14,1,4,6,7,8,11$",
+      "$1,2,3,4,5,6,7,14,8,11$",
+      "$2,3,5,14,4,1,6,7,8,11$",
+      "$1,2,3,4,5,6,7,8,11,14$"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Iteration 1 sorts pairs, iteration 2 merges runs of 2 into runs of 4: $[2,3,5,14],[1,4,6,7],[8,11]$."
+    ]
+  },
+  {
+    "question_text": "How many iterations does BOTTOMUP SORT need for 10 elements?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "10",
+      "9"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The run length doubles each time ($1,2,4,8$) and one more merge finishes: $\\lceil\\log_2 10\\rceil=4$."
+    ]
+  }
+]

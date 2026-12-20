@@ -1,0 +1,72 @@
+[
+  {
+    "question_text": "What is the length of a longest common subsequence of \"zyzxyzzxz\" and \"yzzyxzyx\"?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "5",
+      "8"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The bottom-right cell of the LCS table holds $5$."
+    ]
+  },
+  {
+    "question_text": "Which string is a longest common subsequence of \"zyzxyzzxz\" and \"yzzyxzyx\"?",
+    "options": [
+      "zyzyx",
+      "zyzxz",
+      "zzzzz",
+      "zyzx",
+      "yzzyxzyx"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "\"zyzyx\" has length 5 and appears in both strings in order. The other choices are shorter, are not in both strings, or are a whole string."
+    ]
+  },
+  {
+    "question_text": "Floyd's algorithm is run on the quiz graph. What does the 1-path table change compared with the 0-path table?",
+    "options": [
+      "The entry from vertex 1 to vertex 4 changes from 10 to 6",
+      "Every entry in row 1 changes",
+      "Only the entry from vertex 4 to vertex 2 changes, from $\\infty$ to 7",
+      "Nothing changes",
+      "The entry from vertex 2 to vertex 1 changes from $\\infty$ to 4"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Allowing vertex 1 as an intermediate vertex helps only paths that enter vertex 1, which is just $4\\to1$ (4). So $4\\to1\\to2$ costs $4+3=7$."
+    ]
+  },
+  {
+    "question_text": "In the 2-path table, what is the shortest distance from vertex 1 to vertex 4?",
+    "options": [
+      "10",
+      "3",
+      "7",
+      "9",
+      "6"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "Through vertex 2: $1\\to2\\to4$ costs $3+3=6$, which beats the direct edge of weight 10."
+    ]
+  },
+  {
+    "question_text": "What is the running time of Floyd's algorithm on a graph with $n$ vertices?",
+    "options": [
+      "$\\Theta(n^2)$",
+      "$\\Theta(n^3)$",
+      "$\\Theta(n\\log n)$",
+      "$\\Theta(n^4)$",
+      "$\\Theta(2^n)$"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "It updates all $n^2$ entries once for each of the $n$ intermediate vertices."
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "question_text": "Five items have sizes $3,6,8,9,10$ and values $2,5,7,11,13$; the knapsack size is $15$. What is the maximum value that fits?",
+    "options": [
+      "15",
+      "13",
+      "18",
+      "16",
+      "20"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The table gives $16$ for all five items at capacity $15$. Items $9$ and $6$ fill the knapsack exactly ($11+5=16$); the single item of size $10$ gives only $13$."
+    ]
+  },
+  {
+    "question_text": "Which items give that maximum value?",
+    "options": [
+      "Items 2 and 4",
+      "Items 1 and 5",
+      "Items 3 and 4",
+      "Items 2 and 5",
+      "Items 1, 2 and 3"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Item 2 (size 6, value 5) and item 4 (size 9, value 11) fill the knapsack exactly with value $16$. Items 3 and 4 would need size $17$."
+    ]
+  },
+  {
+    "question_text": "Using only the first three items, what is the best value for capacity $14$?",
+    "options": [
+      "14",
+      "9",
+      "12",
+      "7",
+      "16"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Items 2 and 3 have sizes $6+8=14$ and values $5+7=12$. This is the entry in row 3, column 14 of the table."
+    ]
+  },
+  {
+    "question_text": "For the activities in the quiz, what is the largest number of non-overlapping activities?",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The greedy choice $a_4,a_7,a_8,a_6,a_{12},a_{14}$ has 6 activities, and the greedy algorithm is optimal."
+    ]
+  },
+  {
+    "question_text": "Which activity does the greedy algorithm pick first?",
+    "options": [
+      "$a_1$ (starts at 1)",
+      "$a_4$ (finishes at 2)",
+      "$a_3$ (the longest activity)",
+      "$a_{14}$ (finishes last)",
+      "$a_{11}$ (starts at 6)"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "It sorts by finishing time and takes the earliest finisher; $a_4$ ends at time $2$."
+    ]
+  },
+  {
+    "question_text": "Which rule makes the greedy activity-selection algorithm optimal?",
+    "options": [
+      "Always pick the compatible activity with the earliest starting time",
+      "Always pick the shortest compatible activity",
+      "Always pick the compatible activity that overlaps the fewest others",
+      "Always pick the compatible activity with the earliest finishing time",
+      "Always pick the longest compatible activity"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Choosing the earliest finish leaves the most room for the remaining activities. The other rules have counterexamples."
+    ]
+  }
+]

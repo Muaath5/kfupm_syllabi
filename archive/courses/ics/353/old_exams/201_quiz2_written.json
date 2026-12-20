@@ -1,0 +1,14 @@
+[
+  {
+    "question_text": "**Question 1.** Use the Master Theorem to solve the following recurrence relations:\n\na) $f(n)=4f(n/2)+n^2$ for $n\\ge2$.\n\nb) $f(n)=27f(n/3)+n^2$ for $n\\ge3$.",
+    "solution": "**a)** $a=4,\\ b=2,\\ g(n)=n^2$ and $n^{\\log_b a}=n^{\\log_2 4}=n^2$. Since $g(n)=\\Theta(n^{\\log_b a})$, case 2 applies: $f(n)=\\Theta(n^2\\log n)$.\n\n**b)** $a=27,\\ b=3,\\ g(n)=n^2$ and $n^{\\log_3 27}=n^3$. Since $g(n)=O(n^{3-\\varepsilon})$ for some $\\varepsilon>0$, case 1 applies: $f(n)=\\Theta(n^3)$.\n\n*Key: the handwritten solution supplied with the quiz.*"
+  },
+  {
+    "question_text": "**Question 2.** Let $n$ be the number of elements and $m$ the number of union and find operations.\n\na) What is the worst-case time complexity of the straightforward union-find algorithm?\n\nb) What is the worst-case time complexity of the union-find algorithm using the union-by-rank method?",
+    "solution": "**a)** $O(mn)$.\n\n**b)** $O(m\\log n)$.\n\n*Key: the handwritten solution supplied with the quiz.*"
+  },
+  {
+    "question_text": "**Question 3.** Consider the following max-heap in its array representation $\\{18,14,8,6,13,5,3,4,2,11,12,2\\}$.\n\na) Draw the max-heap as a binary tree.\n\nb) Insert the key $10$ into the max-heap of part (a).\n\nc) Delete the key $14$ from the max-heap of part (a).",
+    "solution": "**a)**\n\n```\n                 18\n         ┌────────┴────────┐\n        14                 8\n    ┌────┴────┐        ┌───┴───┐\n    6        13        5       3\n  ┌─┴─┐    ┌──┴──┐   ┌─┘\n  4   2   11    12   2\n```\n\n**b)** Put $10$ in the first free position (the new last leaf, a child of $5$). It is larger than its parent $5$, so swap; it is then larger than its parent $8$, so swap again; the root $18$ is larger, so it stops.\n\nResult: 18, 14, 10, 6, 13, 8, 3, 4, 2, 11, 12, 2, 5.\n\n**c)** Replace $14$ with the last leaf $2$ and remove that leaf, then sift the $2$ down: it swaps with its larger child $13$, then with its larger child $12$.\n\nResult: 18, 13, 8, 6, 12, 5, 3, 4, 2, 11, 2.\n\n*Key: the handwritten solution supplied with the quiz.* Parts (b) and (c) were also re-run by the transcriber and agree with the key."
+  }
+]

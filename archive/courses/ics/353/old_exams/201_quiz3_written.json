@@ -1,0 +1,10 @@
+[
+  {
+    "question_text": "**Question 1.** Apply the Quick Sort algorithm on the array $A=[3,10,4,9,2,50,17,8,21,5]$. Show the pivot and the contents of the array after each time the split procedure is done.",
+    "solution": "The key uses the first element of each sub-array as the pivot.\n\n| Pivot | Array after the split |\n| --- | --- |\n| 3 | 2, 3, 4, 9, 10, 50, 17, 8, 21, 5 |\n| 2 | unchanged (one element on the left) |\n| 4 | unchanged |\n| 9 | 2, 3, 4, 5, 8, 9, 17, 10, 21, 50 |\n| 5 | unchanged |\n| 8 | unchanged |\n| 17 | 2, 3, 4, 5, 8, 9, 10, 17, 21, 50 |\n| 10 | unchanged |\n| 21 | unchanged |\n| 50 | unchanged |\n\nFinal array: 2, 3, 4, 5, 8, 9, 10, 17, 21, 50.\n\n*The order of the elements inside a partition depends on how the split procedure scans and swaps. The key's intermediate arrays are copied as printed. Every variant puts the same elements on each side of the pivot.*\n\n*Key: the handwritten solution supplied with the quiz.*"
+  },
+  {
+    "question_text": "**Question 2.** Consider the two strings $A=\\text{arswqv}$ and $B=\\text{aswv}$.\n\na) Find the length of a longest common subsequence (write the complete table).\n\nb) Write a longest common subsequence string obtained in (a).",
+    "solution": "**a)** Columns follow $B$, rows follow $A$:\n\n|   | ∅ | a | s | w | v |\n| --- | --- | --- | --- | --- | --- |\n| ∅ | 0 | 0 | 0 | 0 | 0 |\n| a | 0 | 1 | 1 | 1 | 1 |\n| r | 0 | 1 | 1 | 1 | 1 |\n| s | 0 | 1 | 2 | 2 | 2 |\n| w | 0 | 1 | 2 | 3 | 3 |\n| q | 0 | 1 | 2 | 3 | 3 |\n| v | 0 | 1 | 2 | 3 | 4 |\n\nThe length is **4**.\n\n**b)** Trace back from the bottom-right corner: the longest common subsequence is **aswv**.\n\n*Key: the handwritten solution supplied with the quiz.*"
+  }
+]

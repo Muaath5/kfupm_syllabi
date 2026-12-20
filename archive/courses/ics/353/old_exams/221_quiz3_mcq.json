@@ -1,0 +1,103 @@
+[
+  {
+    "question_text": "RADIXSORT is applied to $213,768,521,321,602,743,123,8$. What is the sequence after the first pass (by the units digit)?",
+    "options": [
+      "213, 768, 521, 321, 602, 743, 123, 008",
+      "008, 123, 213, 321, 521, 602, 743, 768",
+      "602, 008, 213, 521, 321, 123, 743, 768",
+      "768, 008, 213, 743, 123, 521, 321, 602",
+      "521, 321, 602, 213, 743, 123, 768, 008"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "Bucket 1 holds 521 and 321, bucket 2 holds 602, bucket 3 holds 213, 743 and 123, and bucket 8 holds 768 and 008. Reading the buckets in order gives the sequence."
+    ]
+  },
+  {
+    "question_text": "What is the sequence after the second pass (by the tens digit)?",
+    "options": [
+      "521, 321, 602, 213, 743, 123, 768, 008",
+      "602, 008, 213, 521, 321, 123, 743, 768",
+      "008, 123, 213, 321, 521, 602, 743, 768",
+      "602, 008, 213, 321, 521, 123, 743, 768",
+      "008, 602, 213, 123, 321, 521, 743, 768"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Taking the first-pass order as input: tens digit 0 gives 602, 008; 1 gives 213; 2 gives 521, 321, 123; 4 gives 743; 6 gives 768. Stability keeps 521 before 321 before 123."
+    ]
+  },
+  {
+    "question_text": "Why must each pass of radix sort use a stable distribution?",
+    "options": [
+      "So that the sort runs in place",
+      "So that the buckets need no extra memory",
+      "So that the largest digit is handled first",
+      "So elements with the same current digit keep the order given by the earlier, less significant digits",
+      "So that numbers with fewer digits are skipped"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Radix sort goes from the least significant to the most significant digit. Stability preserves the work of the previous passes."
+    ]
+  },
+  {
+    "question_text": "In $C(n)=(n-1)+\\frac1n\\sum_{w=1}^{n}(C(w-1)+C(n-w))$, what does $(n-1)$ count?",
+    "options": [
+      "The comparisons made by the split algorithm",
+      "The recursive calls made on the two halves",
+      "The swaps made by the split algorithm",
+      "The number of possible pivot positions",
+      "The comparisons made when merging"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Splitting an $n$-element array around the pivot compares each of the other $n-1$ elements with the pivot."
+    ]
+  },
+  {
+    "question_text": "Why is $\\sum_{w=1}^{n}\\bigl(C(w-1)+C(n-w)\\bigr)$ equal to $2\\sum_{w=1}^{n}C(w-1)$?",
+    "options": [
+      "Because $C(w-1)=C(n-w)$ for every $w$",
+      "Because $C(n-w)=0$ for $w\\ge2$",
+      "Both $\\sum C(w-1)$ and $\\sum C(n-w)$ add $C(0),\\ldots,C(n-1)$ in opposite orders",
+      "Because the pivot is always the median",
+      "Because $C$ is a linear function"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "The terms are the same set of values listed in reverse, so the two sums are equal even though individual terms differ."
+    ]
+  },
+  {
+    "question_text": "Use Horner's rule to evaluate $p(x)=6x^7+20x^6-251x^5+10x^4-24x^3-20x-25$ at $x=5$. What is $p(5)$?",
+    "options": [
+      "5",
+      "-1",
+      "1",
+      "50",
+      "0"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The intermediate values are $6,\\ 50,\\ -1,\\ 5,\\ 1,\\ 5,\\ 5,\\ 0$. The coefficient of $x^2$ is $0$ and must not be skipped."
+    ],
+    "hints": [
+      "The polynomial has no $x^2$ term; use a zero coefficient."
+    ]
+  },
+  {
+    "question_text": "How many multiplications does Horner's rule use for a polynomial of degree $n$?",
+    "options": [
+      "$n^2$",
+      "$n$",
+      "$2n$",
+      "$\\frac{n(n+1)}{2}$",
+      "$n\\log n$"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Each step multiplies the running value by $x$ once and adds a coefficient, for $n$ multiplications and $n$ additions. For the degree-7 polynomial that is 7."
+    ]
+  }
+]

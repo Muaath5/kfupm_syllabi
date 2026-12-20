@@ -1,0 +1,14 @@
+[
+  {
+    "question_text": "**Question 1 [6 pts].** Illustrate the operation of algorithm RADIXSORT on the following sequence of numbers by filling the table below.\n\n$$213,\\ 768,\\ 521,\\ 321,\\ 602,\\ 743,\\ 123,\\ 8$$\n\n| digit | $k=1$ | $k=2$ | $k=3$ |\n| --- | --- | --- | --- |\n| 0 |  |  |  |\n| 1 |  |  |  |\n| 2 |  |  |  |\n| 3 |  |  |  |\n| 4 |  |  |  |\n| 5 |  |  |  |\n| 6 |  |  |  |\n| 7 |  |  |  |\n| 8 |  |  |  |\n| 9 |  |  |  |",
+    "solution": "The numbers are padded to three digits (8 becomes 008). Pass $k$ distributes by the $k$-th digit from the right, keeping the earlier order within a bucket.\n\n| digit | $k=1$ | $k=2$ | $k=3$ |\n| --- | --- | --- | --- |\n| 0 |  | 602, 008 | 008 |\n| 1 | 521, 321 | 213 | 123 |\n| 2 | 602 | 521, 321, 123 | 213 |\n| 3 | 213, 743, 123 |  | 321 |\n| 4 |  | 743 |  |\n| 5 |  |  | 521 |\n| 6 |  | 768 | 602 |\n| 7 |  |  | 743, 768 |\n| 8 | 768, 008 |  |  |\n| 9 |  |  |  |\n\nResult: 8, 123, 213, 321, 521, 602, 743, 768.\n\n*Key: the solved copy of the quiz supplied with the archive.*"
+  },
+  {
+    "question_text": "**Question 2 [4 pts].** In the average case analysis of QUICKSORT, the following recurrence describing the average number of element comparisons was developed:\n\n$$C(n)=(n-1)+\\frac1n\\sum_{w=1}^{n}\\bigl(C(w-1)+C(n-w)\\bigr).$$\n\na) **[2 pts]** What does the $(n-1)$ refer to?\n\nb) **[2 pts]** Why is the formula equivalent to $C(n)=(n-1)+\\frac2n\\sum_{w=1}^{n}C(w-1)$?",
+    "solution": "**a)** The number of element comparisons carried out by the split algorithm.\n\n**b)** Because $\\sum_{w=1}^{n}C(w-1)=\\sum_{w=1}^{n}C(n-w)$: both sums add $C(0),C(1),\\ldots,C(n-1)$, only in the opposite order. The two sums are equal, which gives the factor 2.\n\n*Key: the solved copy of the quiz supplied with the archive.*"
+  },
+  {
+    "question_text": "**Question 3 [10 pts].** Use Horner's rule to evaluate the following polynomial at $x=5$. A final answer without steps is worth zero points.\n\n$$p(x)=6x^7+20x^6-251x^5+10x^4-24x^3-20x-25$$",
+    "solution": "Write the coefficients with the missing $x^2$ term as $0$: $6,\\ 20,\\ -251,\\ 10,\\ -24,\\ 0,\\ -20,\\ -25$.\n\n| Step | Computation | Result |\n| --- | --- | --- |\n| 1 | $p=6$ | 6 |\n| 2 | $6\\cdot5+20$ | 50 |\n| 3 | $50\\cdot5-251$ | -1 |\n| 4 | $-1\\cdot5+10$ | 5 |\n| 5 | $5\\cdot5-24$ | 1 |\n| 6 | $1\\cdot5+0$ | 5 |\n| 7 | $5\\cdot5-20$ | 5 |\n| 8 | $5\\cdot5-25$ | 0 |\n\nSo $p(5)=0$ ($x=5$ is a root).\n\n*Key: the solved copy of the quiz supplied with the archive.*"
+  }
+]

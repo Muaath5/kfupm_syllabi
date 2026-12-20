@@ -1,0 +1,84 @@
+[
+  {
+    "question_text": "To prove SUBSET SUM $\\in NP$ you must show",
+    "options": [
+      "that a polynomial-time algorithm solves it",
+      "that every problem in NP reduces to it",
+      "that it reduces to Vertex Cover in polynomial time",
+      "a polynomial-time guessing algorithm and a polynomial-time deterministic verification algorithm",
+      "that no exponential-time algorithm solves it"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "NP is the class of decision problems whose yes-instances have certificates checkable in polynomial time."
+    ]
+  },
+  {
+    "question_text": "For SUBSET SUM, what can serve as the certificate?",
+    "options": [
+      "The subset $A$ itself (an include/exclude bit for each element)",
+      "The value $y$",
+      "The number of elements $n$",
+      "A proof that no subset exists",
+      "The sum of all elements of $S$"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Given the subset, one pass adding its elements and comparing the sum with $y$ verifies it in $\\Theta(n)$ time."
+    ]
+  },
+  {
+    "question_text": "How many vertices does the Satisfiability-to-Vertex-Cover graph have for $(\\bar x_1\\vee\\bar x_2\\vee x_3)\\wedge(\\bar x_3)\\wedge(x_1\\vee x_2)\\wedge(x_2\\vee x_3)$?",
+    "options": [
+      "6",
+      "8",
+      "14",
+      "11",
+      "16"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "There are $2\\cdot3=6$ variable vertices and one vertex per literal occurrence, $3+1+2+2=8$."
+    ]
+  },
+  {
+    "question_text": "What is the value of $k$ for that instance?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "14",
+      "7"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "$k=\\#\\text{variables}+\\sum(\\text{clause size}-1)=3+(2+0+1+1)=7$."
+    ]
+  },
+  {
+    "question_text": "Which assignment satisfies $(\\bar x_1\\vee\\bar x_2\\vee x_3)\\wedge(\\bar x_3)\\wedge(x_1\\vee x_2)\\wedge(x_2\\vee x_3)$?",
+    "options": [
+      "$x_1=\\text{T},\\ x_2=\\text{T},\\ x_3=\\text{T}$",
+      "$x_1=\\text{T},\\ x_2=\\text{F},\\ x_3=\\text{T}$",
+      "$x_1=\\text{F},\\ x_2=\\text{F},\\ x_3=\\text{F}$",
+      "$x_1=\\text{F},\\ x_2=\\text{T},\\ x_3=\\text{F}$"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The single-literal clause $(\\bar x_3)$ forces $x_3$ false. Clause 3 or 4 then forces $x_2$ true, and $x_1=\\text{F}$ satisfies clause 1. $x_1=\\text{T},\\ x_2=\\text{T},\\ x_3=\\text{T}$ makes clause 2 false. $x_1=\\text{T},\\ x_2=\\text{F},\\ x_3=\\text{T}$ makes clause 2 false. $x_1=\\text{F},\\ x_2=\\text{F},\\ x_3=\\text{F}$ makes clause 3 false."
+    ]
+  },
+  {
+    "question_text": "Which clause forces $x_3=\\text{false}$ in every satisfying assignment?",
+    "options": [
+      "$(\\bar x_1\\vee\\bar x_2\\vee x_3)$",
+      "$(\\bar x_3)$",
+      "$(x_1\\vee x_2)$",
+      "$(x_2\\vee x_3)$"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "A clause with one literal can only be satisfied by making that literal true, so $\\bar x_3$ true means $x_3=\\text{F}$."
+    ]
+  }
+]

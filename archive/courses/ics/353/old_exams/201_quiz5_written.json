@@ -1,0 +1,10 @@
+[
+  {
+    "question_text": "**Question 1.** Consider the optimization variant of the Bin Packing problem.\n\n**Input:** $n$ items with sizes $s_1,s_2,\\ldots,s_n$ and a bin capacity $C$.\n\n**Question:** Find the minimum number of bins needed to pack the items.\n\nWrite the decision variant of the problem (its INPUT and its QUESTION).",
+    "solution": "**Input:** $n$ items with sizes $s_1,s_2,\\ldots,s_n$, a bin capacity $C$, and a positive integer $k$.\n\n**Question:** Can the $n$ items be packed in $k$ bins or fewer?\n\n*Key: the handwritten solution supplied with the quiz.*"
+  },
+  {
+    "question_text": "**Question 2.** Consider the Boolean formula\n\n$$f=(\\bar x_1\\vee\\bar x_2\\vee x_3)\\wedge(x_1\\vee\\bar x_3\\vee x_4)\\wedge(x_1\\vee x_2\\vee\\bar x_4)\\wedge(\\bar x_2\\vee x_4)$$\n\na) Transform this input of the Satisfiability problem into an instance of the Vertex Cover decision problem using the polynomial transformation developed in class. (Show the graph and the value of $k$.)\n\nb) Find a vertex cover in the graph that you constructed in (a).",
+    "solution": "**a)** The graph has two kinds of vertices:\n\n- a *variable edge* $x_i\\!-\\!\\bar x_i$ for each of the 4 variables (8 vertices);\n- a *clause clique* with one vertex per literal of each clause: a triangle for each 3-literal clause and one edge for the 2-literal clause (11 vertices).\n\nEvery clause vertex is also joined to the variable vertex of the same literal. The graph therefore has $8+11=19$ vertices.\n\n$$k=\\#\\text{variables}+\\sum_{\\text{clauses}}(\\text{size}-1)=4+2+2+2+1=11.$$\n\n**b)** Choose the true literal of each variable edge, then all but one vertex of each clause clique, leaving uncovered the clause vertex whose literal is true. The key circles $x_1,x_2,x_3,x_4$ among the variable vertices plus two vertices in each triangle and one in the edge, 11 in all.\n\nThe cover corresponds to $x_1=x_2=x_3=x_4=\\text{true}$, which satisfies $f$.\n\n*The key draws the graph by hand; its figure is not reproduced here.*\n\n*Key: the handwritten solution supplied with the quiz.*"
+  }
+]

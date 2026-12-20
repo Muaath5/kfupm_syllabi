@@ -1,0 +1,10 @@
+[
+  {
+    "question_text": "**Question 1 [12 pts].** Consider the following algorithm.\n\n```\n1. count ← 0\n2. i ← n\n3. while i ≥ 1\n4.     for j ← 1 to i\n5.         count ← count + 1\n6.     end for\n7.     i ← i / 2\n8. end while\n```\n\na) **[4 pts]** Formulate the cost of the algorithm in summation form. You may assume that $n$ is a power of 2.\n\nb) **[6 pts]** Evaluate the summation in part (a).\n\nc) **[2 pts]** Express the cost of this algorithm in $\\Theta(\\cdot)$ notation.",
+    "solution": "**a)** The values of $i$ are $n,\\frac n2,\\frac n4,\\ldots,2,1$, that is $2^{\\log n},2^{\\log n-1},\\ldots,2^1,2^0$. Writing $i=2^k$:\n\n$$\\text{cost}=\\sum_{k=0}^{\\log n}\\sum_{j=1}^{2^k}1.$$\n\n**b)** $$\\sum_{k=0}^{\\log n}2^k=\\frac{2^{\\log n+1}-1}{2-1}=2n-1.$$\n\n**c)** $\\Theta(n)$.\n\n*Key: the solved copy of the quiz supplied with the archive.*"
+  },
+  {
+    "question_text": "**Question 2 [8 pts].** Use the Master Theorem to solve the following recurrence relations:\n\na) **[4 pts]** $f(n)=4f\\left(\\frac n4\\right)+\\sqrt n$\n\nb) **[4 pts]** $f(n)=f\\left(\\frac{7n}{10}\\right)+n$",
+    "solution": "**a)** $a=4,\\ b=4,\\ n^{\\log_4 4}=n$ and $g(n)=n^{1/2}$. Since $g(n)=O(n^{1-0.5})$, case 1 applies and $f(n)=\\Theta(n)$.\n\n**b)** $a=1,\\ b=\\frac{10}{7}$, so $n^{\\log_b a}=n^0=1$ and $g(n)=n=\\Omega(n^{0+1})$. For case 3 verify the regularity condition: find $c<1$ with $g\\left(\\frac{7n}{10}\\right)\\le c\\,g(n)$, i.e. $\\frac{7n}{10}\\le cn$. It holds for $c=\\frac{8}{10}$ and all $n\\ge1$. Therefore case 3 holds and $f(n)=\\Theta(n)$.\n\n*Key: the solved copy of the quiz supplied with the archive.*"
+  }
+]

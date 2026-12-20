@@ -1,0 +1,72 @@
+[
+  {
+    "question_text": "The algorithm sets `count ← 0`, then runs `i ← n; while i ≥ 1: for j ← 1 to i: count ← count+1; i ← i/2`. What is `count` at the end for $n=16$?",
+    "options": [
+      "16",
+      "32",
+      "15",
+      "64",
+      "31"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "The inner loop runs $16+8+4+2+1=31$ times, which equals $2n-1$."
+    ]
+  },
+  {
+    "question_text": "What is the running time of that algorithm in $\\Theta$ notation?",
+    "options": [
+      "$\\Theta(n\\log n)$",
+      "$\\Theta(n)$",
+      "$\\Theta(\\log n)$",
+      "$\\Theta(n^2)$",
+      "$\\Theta(2^n)$"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The cost is the geometric sum $\\sum_{k=0}^{\\log n}2^k=2n-1$, which is linear."
+    ]
+  },
+  {
+    "question_text": "Solve $f(n)=4f(n/4)+\\sqrt n$ with the Master Theorem.",
+    "options": [
+      "$\\Theta(\\sqrt n)$",
+      "$\\Theta(n\\log n)$",
+      "$\\Theta(n^2)$",
+      "$\\Theta(n)$",
+      "$\\Theta(n\\sqrt n)$"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "$n^{\\log_4 4}=n$ and $g(n)=n^{1/2}$ is polynomially smaller, so case 1: $f(n)=\\Theta(n)$."
+    ]
+  },
+  {
+    "question_text": "Solve $f(n)=f(7n/10)+n$ with the Master Theorem.",
+    "options": [
+      "$\\Theta(n)$, by case 3",
+      "$\\Theta(n\\log n)$, by case 2",
+      "$\\Theta(1)$, by case 1",
+      "$\\Theta(\\log n)$, by case 2",
+      "$\\Theta(n^2)$, by case 3"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "$a=1$, $b=10/7$ gives $n^{\\log_b a}=1$, and $g(n)=n$ is polynomially larger. Case 3 also needs regularity, which holds with $c=0.8$."
+    ]
+  },
+  {
+    "question_text": "Which extra condition must be verified before applying case 3 of the Master Theorem?",
+    "options": [
+      "$a\\ge b$",
+      "$g(n)=\\Theta(n^{\\log_b a})$",
+      "$a\\,g(n/b)\\le c\\,g(n)$ for some constant $c<1$",
+      "$a\\,g(n/b)\\ge g(n)$",
+      "$g(n)$ is a polynomial"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "This is the regularity condition. It ensures the work per level decreases geometrically so the root dominates."
+    ]
+  }
+]

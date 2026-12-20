@@ -1,0 +1,100 @@
+[
+  {
+    "question_text": "What is the running time of the parallel minimum algorithm (for $A$ of size $n$ with $n/2$ processors)?",
+    "options": [
+      "$\\Theta(\\log n)$",
+      "$\\Theta(n)$",
+      "$\\Theta(1)$",
+      "$\\Theta(n\\log n)$",
+      "$\\Theta(\\sqrt n)$"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The tree is processed one level per iteration and a level takes constant time in parallel, so there are $\\log n$ steps."
+    ]
+  },
+  {
+    "question_text": "What is the work done by that algorithm?",
+    "options": [
+      "$\\Theta(\\log n)$",
+      "$\\Theta(n\\log n)$",
+      "$\\Theta(n)$",
+      "$\\Theta(n^2)$",
+      "$\\Theta(1)$"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Level $i$ does $2^i$ comparisons. The geometric sum $\\sum_{i=0}^{\\log n-1}2^i$ equals $n-1$."
+    ]
+  },
+  {
+    "question_text": "What is the cost of that algorithm (processors × running time)?",
+    "options": [
+      "$\\Theta(n)$",
+      "$\\Theta(\\log n)$",
+      "$\\Theta(n^2)$",
+      "$\\Theta(\\frac{n}{\\log n})$",
+      "$\\Theta(n\\log n)$"
+    ],
+    "correct_index": 4,
+    "explanation": [
+      "$\\frac n2$ processors times $\\Theta(\\log n)$ time is $\\Theta(n\\log n)$. This exceeds the work because most processors idle in the later levels."
+    ]
+  },
+  {
+    "question_text": "The best sequential minimum algorithm runs in $\\Theta(n)$. What is the speed up of the parallel algorithm?",
+    "options": [
+      "$\\Theta(\\log n)$",
+      "$\\Theta\\!\\left(\\frac{n}{\\log n}\\right)$",
+      "$\\Theta(n)$",
+      "$\\Theta(\\frac{\\log n}{n})$",
+      "$\\Theta(1)$"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Speed up is sequential time divided by parallel time: $\\Theta(n)/\\Theta(\\log n)$."
+    ]
+  },
+  {
+    "question_text": "SORTINGEREW is run on $A=[30,9,12,5,22]$. What is $r$ after iteration $i=2$?",
+    "options": [
+      "$[1,0,1,0,0]$",
+      "$[3,1,1,0,2]$",
+      "$[2,1,1,1,0]$",
+      "$[2,1,1,0,1]$",
+      "$[0,1,2,0,1]$"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "In iteration 2, processor $j$ compares $A[j]$ with $A[j+2]$ (wrapping around). Adding the results to the first iteration's $[1,0,1,0,0]$ gives $[2,1,1,0,1]$."
+    ]
+  },
+  {
+    "question_text": "What are the final values of $r$ after all iterations?",
+    "options": [
+      "$[4,1,2,0,3]$",
+      "$[5,2,3,1,4]$",
+      "$[1,4,3,0,2]$",
+      "$[4,1,2,3,0]$",
+      "$[3,0,1,4,2]$"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "$r[j]$ counts how many elements are smaller than $A[j]$: 30 has 4, 9 has 1, 12 has 2, 5 has 0 and 22 has 3."
+    ]
+  },
+  {
+    "question_text": "How many iterations does SORTINGEREW need for $n=5$ elements?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2",
+      "10"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Each element must be compared with the other $n-1$ elements, one per iteration."
+    ]
+  }
+]

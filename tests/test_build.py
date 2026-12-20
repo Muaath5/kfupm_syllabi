@@ -136,6 +136,20 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(build.special_course(self.courses['ae398']['title']),'Internship')
         self.assertEqual(self.courses['ics480']['prerequisites'],['coe233','ics344'])
 
+    def test_numbered_quizzes_are_a_separate_interactive_exam_type(self):
+        self.assertEqual(build.assessment_title('quiz3'), 'Quiz 3')
+        self.assertEqual(build.exam_title(221, 'quiz2'), 'Quiz 2 (221)')
+        self.assertTrue(build.valid_exam(221, 'quiz6'))
+        self.assertFalse(build.valid_exam(221, 'quiz'))
+        self.assertEqual(build.exam_type({'term': 221, 'assessment': 'quiz4'}), 'quiz')
+        self.assertEqual(build.exam_type({'term': 181, 'assessment': 'final'}), 'final')
+        quizzes = [exam for exam in self.courses['ics353']['exams'] if exam['assessment'].startswith('quiz')]
+        self.assertEqual(sorted((exam['term'], exam['assessment']) for exam in quizzes),
+                         [(201, f'quiz{n}') for n in range(1, 6)] + [(221, f'quiz{n}') for n in range(1, 7)])
+        self.assertTrue(all({'mcq', 'written'} <= set(exam['files']) for exam in quizzes))
+        self.assertEqual([item['file'] for item in self.courses['ics202']['resources']['quizzes']],
+                         [f'quizzes/261_Quiz{n}.pdf' for n in range(1, 6)])
+
     def test_documented_durations_only(self):
         def exam(course,term,assessment):
             return next(e for e in self.courses[course]['exams'] if (e['term'],e['assessment'])==(term,assessment))

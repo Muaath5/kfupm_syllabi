@@ -1,0 +1,14 @@
+[
+  {
+    "question_text": "**Question 1.** Show that $3n^4+n^3+1=\\Theta(n^4)$.",
+    "solution": "$$\\lim_{n\\to\\infty}\\frac{3n^4+n^3+1}{n^4}=\\lim_{n\\to\\infty}\\left(3+\\frac1n+\\frac1{n^4}\\right)=3.$$\n\nThe limit is a constant with $0<3<\\infty$, so $3n^4+n^3+1=\\Theta(n^4)$.\n\n*Key: the handwritten solution supplied with the quiz.*"
+  },
+  {
+    "question_text": "**Question 2.** Show that $\\log n=O(\\sqrt n)$ and not $\\log n=\\Theta(\\sqrt n)$.",
+    "solution": "Both functions tend to infinity, so use L'Hôpital's rule with $\\log n=\\log_2 n=\\ln n/\\ln 2$:\n\n$$\\lim_{n\\to\\infty}\\frac{\\log_2 n}{n^{1/2}}=\\lim_{n\\to\\infty}\\frac{\\frac{1}{n\\ln 2}}{\\frac12 n^{-1/2}}=\\lim_{n\\to\\infty}\\frac{2}{\\ln 2\\,\\sqrt n}=0.$$\n\nA limit of $0$ means $\\log n=O(\\sqrt n)$ (in fact $o(\\sqrt n)$), but $\\log n$ is **not** $\\Omega(\\sqrt n)$, so it is not $\\Theta(\\sqrt n)$. The key reaches the same limit of $0$.\n\n*Key: the handwritten solution supplied with the quiz.*"
+  },
+  {
+    "question_text": "**Question 3.** Answer the following with respect to the array $\\{9,2,4,3,7,1,5\\}$.\n\na) Apply the Insertion Sort algorithm on the array (show the content of the array after each iteration of the outer loop).\n\nb) How many comparisons are performed by the algorithm on this array?\n\nc) What is the time complexity of insertion sort in the worst case and the best case, using big-O notation?",
+    "solution": "**a) and b)**\n\n| Outer iteration | Array afterwards | Comparisons |\n| --- | --- | --- |\n| 1 | 2, 9, 4, 3, 7, 1, 5 | 1 |\n| 2 | 2, 4, 9, 3, 7, 1, 5 | 2 |\n| 3 | 2, 3, 4, 9, 7, 1, 5 | 3 |\n| 4 | 2, 3, 4, 7, 9, 1, 5 | 2 |\n| 5 | 1, 2, 3, 4, 7, 9, 5 | 5 |\n| 6 | 1, 2, 3, 4, 5, 7, 9 | 3 |\n\n**Total comparisons: 16** (1 + 2 + 3 + 2 + 5 + 3).\n\n**c)** Worst case $O(n^2)$ (input in decreasing order). Best case $O(n)$ (input already sorted).\n\n*Key: the handwritten solution supplied with the quiz.*"
+  }
+]
