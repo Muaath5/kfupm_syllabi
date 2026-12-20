@@ -359,7 +359,7 @@ html[data-dev="1"] [data-non-dev] { display: none !important; }
 .progress-line { display: flex; align-items: center; gap: 12px; }
 .ring { width: 56px; height: 56px; flex: none; }
 .ring-track { fill: none; stroke: var(--line); stroke-width: 6; }
-.ring-value { fill: none; stroke: var(--solid); stroke-width: 6; stroke-linecap: round; }
+.ring-value { fill: none; stroke: var(--green); stroke-width: 6; stroke-linecap: round; }
 .ring text { fill: var(--text); font: 700 .8rem var(--mono); }
 .my-actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; }
 .button.big { min-height: 52px; font-size: 1.02rem; text-align: center; }
@@ -367,3 +367,14 @@ html[data-dev="1"] [data-non-dev] { display: none !important; }
 .inline-field input { width: auto; min-height: 40px; }
 .goal-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
 .goal-line input { width: 5.5rem; }
+
+/* Quick search */
+.palette { position: fixed; inset: 0; z-index: 50; display: grid; justify-items: center; align-items: start; padding: 12vh 12px 0; }
+.palette-backdrop { position: absolute; inset: 0; background: #0009; }
+.palette-box { position: relative; width: min(560px, 100%); background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px; display: grid; gap: 8px; box-shadow: 0 12px 40px #0006; }
+.palette-box input { width: 100%; min-height: 48px; padding: 0 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); font-size: 1.1rem; }
+[role=listbox] a { display: flex; gap: 12px; align-items: baseline; padding: 10px 12px; border-radius: 8px; color: var(--text); text-decoration: none; }
+[role=listbox] a strong { min-width: 5.5em; font-family: var(--mono); font-size: .95rem; }
+[role=listbox] a[aria-selected='true'], [role=listbox] a:hover { background: var(--tint); }
+.palette-hint, .palette-empty { margin: 0; padding: 0 4px; }
+#palette-open svg { width: 22px; height: 22px; }

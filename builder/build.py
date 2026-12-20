@@ -436,6 +436,7 @@ def load(root=ROOT):
     directory = root / 'data'
     site = read_json(directory / 'site.json')
     require(web_url(site.get('url')) and web_url(site.get('telegram_url')), 'Invalid site URL or Telegram contact URL')
+    require(not site.get('feedback_url') or web_url(site['feedback_url']), 'Invalid feedback_url')
     require(not site.get('google_analytics_id') or re.fullmatch(r'G-[A-Z0-9]+', site['google_analytics_id']), 'Invalid Analytics measurement ID')
     departments = read_json(directory / 'departments.json')
     courses = {}
@@ -1305,6 +1306,18 @@ def exam_static_page(root, course, exam, base):
     return content, description, total
 
 
+def feedback_link(site):
+    """Footer link to the feedback form; shown only once data/site.json has a feedback_url."""
+    link = site.get('feedback_url')
+    return f'<a href="{escape(link)}" target="_blank" rel="noopener">Send feedback</a>' if link else ''
+
+
+def service_worker(root, assets, stamp):
+    core = ['./', *assets.values(), 'assets/fonts/latin-modern-regular.woff2', 'assets/kfupm-seal.png', 'search-index.json']
+    template = (root/'assets'/'sw.template.js').read_text(encoding='utf-8')
+    return template.replace('__VERSION__', stamp).replace('__CORE__', json.dumps(core))
+
+
 def shell(root, assets, page, title, content, site, base='', data=None, canonical='', desc=None, noindex=False, crumbs=None, nodes=()):
     canonical = site['url'].rstrip('/') + '/' + canonical
     desc = desc or site['description']
@@ -1331,7 +1344,7 @@ def shell(root, assets, page, title, content, site, base='', data=None, canonica
         ('completion', base+'completion/', 'Completion'),
     )
     nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics","department","major","exam-hub","exam-static") and name=="catalog" else ""}{" data-dev-only" if name in DEV_ONLY_PAGES else ""} href="{href}">{label}</a>' for name,href,label in nav_links)
-    tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
+    tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'FEEDBACK':feedback_link(site),'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
     tokens.update(assets)
     template = (root/'layouts/base.html').read_text(encoding='utf-8')
     return re.sub(r'\{\{([A-Z_]+)\}\}', lambda match:tokens[match[1]], template)
@@ -1345,7 +1358,7 @@ def redirect(output, old, new, label='the course archive'):
 
 def fingerprint_assets(output):
     """Publish names tied to the CSS and JS bytes used by this release."""
-    names = {'STYLE':'style.css','STORE':'store.js','REPORT':'report.js','STUDY':'study.js','APP':'app.js','EXAM':'exam.js','MATH_CONFIG':'math-config.js'}
+    names = {'STYLE':'style.css','STORE':'store.js','REPORT':'report.js','STUDY':'study.js','PALETTE':'palette.js','APP':'app.js','EXAM':'exam.js','MATH_CONFIG':'math-config.js'}
     paths = {}
     for token, name in names.items():
         source = output/'assets'/name
@@ -1365,6 +1378,7 @@ def build(root=ROOT):
         shutil.rmtree(output)
     output.mkdir()
     shutil.copytree(root/'assets', output/'assets')
+    (output/'assets'/'sw.template.js').unlink()
     assets = fingerprint_assets(output)
     for item in (root/'archive'/'courses').rglob('*'):
         require(not item.is_symlink(), f'{item}: symlinks are forbidden')
@@ -1519,8 +1533,11 @@ def build(root=ROOT):
                     'mainEntity':item_list(named, site_url)}]),encoding='utf-8')
         sitemap.append((f'majors/{major["id"]}/', data_date))
     entries = ''.join(f'<url><loc>{escape(site_url + path)}</loc>{f"<lastmod>{date}</lastmod>" if date else ""}</url>' for path, date in sitemap)
+    (output/'search-index.json').write_text(json.dumps([[course['code'], course['title'], f'courses/{cid}/'] for cid, course in sorted(courses.items())], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    stamp = hashlib.sha256(''.join(sorted(assets.values())).encode()).hexdigest()[:12]
+    (output/'sw.js').write_text(service_worker(root, assets, stamp), encoding='utf-8')
     (output/'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{entries}</urlset>',encoding='utf-8')
-    headers = ['/*', '  X-Content-Type-Options: nosniff', '/assets/fonts/*', '  Cache-Control: public, max-age=2592000', '/assets/vendor/*', '  Cache-Control: public, max-age=2592000']
+    headers = ['/*', '  X-Content-Type-Options: nosniff', '/sw.js', '  Cache-Control: no-cache', '/search-index.json', '  Cache-Control: public, max-age=600', '/assets/fonts/*', '  Cache-Control: public, max-age=2592000', '/assets/vendor/*', '  Cache-Control: public, max-age=2592000']
     for name in assets.values():
         headers += [f'/{name}', '  Cache-Control: public, max-age=31536000, immutable']
     (output/'_headers').write_text('\n'.join(headers) + '\n', encoding='utf-8')

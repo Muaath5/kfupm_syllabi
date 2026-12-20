@@ -86,6 +86,21 @@ class BuildTests(unittest.TestCase):
             self.assertIn('noindex', text)
             self.assertNotIn(f'/{page}/', (ROOT/'dist'/'sitemap.xml').read_text())
 
+    def test_search_index_offline_worker_and_feedback_slot(self):
+        index = json.loads((ROOT/'dist'/'search-index.json').read_text())
+        self.assertEqual(len(index), len(self.courses))
+        self.assertIn(['ICS108', self.courses['ics108']['title'], 'courses/ics108/'], index)
+        worker = (ROOT/'dist'/'sw.js').read_text()
+        self.assertNotIn('__VERSION__', worker)
+        self.assertNotIn('__CORE__', worker)
+        self.assertFalse((ROOT/'dist'/'assets'/'sw.template.js').exists())
+        self.assertEqual(build.feedback_link({}), '')
+        self.assertEqual(build.feedback_link({'feedback_url': ''}), '')
+        link = build.feedback_link({'feedback_url': 'https://forms.example.com/a?b=1&c=2'})
+        self.assertIn('href="https://forms.example.com/a?b=1&amp;c=2"', link)
+        self.assertIn('rel="noopener"', link)
+        self.assertEqual(json.loads((ROOT/'data'/'site.json').read_text())['feedback_url'], '')
+
     def test_new_programs_and_upload_paths(self):
         credits={p['major_id']:p['credits'] for p in self.plans if p['major_id']!='ae'}
         aerospace={p['option']:p['credits'] for p in self.plans if p['major_id']=='ae'}

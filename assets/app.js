@@ -27,6 +27,10 @@
     label();
     return button;
   }
+  // Offline support: only over HTTPS (or localhost) and never in a way that blocks the page.
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    addEventListener('load', () => navigator.serviceWorker.register(url('sw.js')).catch(() => {}));
+  }
   function setTheme(theme) {
     document.documentElement.dataset.theme = theme;
     const button = document.getElementById('theme-toggle');

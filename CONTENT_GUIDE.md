@@ -148,3 +148,9 @@ Store one record per course and term. Use `out_of` for the denominator and `grad
 ```
 
 These are example values for the format. The UI prints the denominator once above the table. The table itself contains a grade and its minimum, and only the supplied grades appear.
+
+## Site settings and term data
+
+`data/site.json` has an optional `feedback_url`. Leave it empty to hide the footer feedback link; set it to your form's address (http or https) and the link appears on every page after the next build.
+
+Final exam dates live in `data/terms/<term>.json`, for example `data/terms/261.json`. See `data/terms/README.md` for the format. The build validates every date and course id. My courses shows the official date when the current term has one and otherwise lets students enter their own date.
