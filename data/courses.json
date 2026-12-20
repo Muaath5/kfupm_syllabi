@@ -1035,6 +1035,38 @@
         "file": "assignments/261_Assignment3.pdf"
       }
     ],
+    "quizzes": [
+      {
+        "term": 261,
+        "title": "Quiz 1 — Complexity analysis (V1)",
+        "instructor": "Qasim Umer",
+        "file": "quizzes/261_Quiz1.pdf"
+      },
+      {
+        "term": 261,
+        "title": "Quiz 2 — Linked lists, stacks and queues (V1)",
+        "instructor": "Qasim Umer",
+        "file": "quizzes/261_Quiz2.pdf"
+      },
+      {
+        "term": 261,
+        "title": "Quiz 3 — AVL trees and heaps (V2)",
+        "instructor": "Qasim Umer",
+        "file": "quizzes/261_Quiz3.pdf"
+      },
+      {
+        "term": 261,
+        "title": "Quiz 4 — B-trees, hashing and Huffman coding (V1; page 4 missing)",
+        "instructor": "Qasim Umer",
+        "file": "quizzes/261_Quiz4.pdf"
+      },
+      {
+        "term": 261,
+        "title": "Quiz 5 — Graph traversals and Dijkstra (V2)",
+        "instructor": "Qasim Umer",
+        "file": "quizzes/261_Quiz5.pdf"
+      }
+    ],
     "slides": [
       {
         "term": 261,
