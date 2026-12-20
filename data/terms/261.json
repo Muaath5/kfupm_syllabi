@@ -1,0 +1,946 @@
+{
+  "term": 261,
+  "source_url": "https://registrar.kfupm.edu.sa/exams-grades/final-exam-schedule/",
+  "finals": [
+    {
+      "course_id": "acct210",
+      "date": "2026-12-17",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ae211",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ae222",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ae228",
+      "date": "2026-12-23",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ae314",
+      "date": "2026-12-15",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ae325",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ae328",
+      "date": "2026-12-24",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ae333",
+      "date": "2026-12-21",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ae410",
+      "date": "2026-12-16",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ae422",
+      "date": "2026-12-17",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ae426",
+      "date": "2026-12-15",
+      "time": "12:30"
+    },
+    {
+      "course_id": "as201",
+      "date": "2026-12-22",
+      "time": "19:00"
+    },
+    {
+      "course_id": "bioe201",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "bioe303",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "bioe311",
+      "date": "2026-12-22",
+      "time": "08:00"
+    },
+    {
+      "course_id": "bioe316",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "bioe337",
+      "date": "2026-12-17",
+      "time": "19:00"
+    },
+    {
+      "course_id": "bioe440",
+      "date": "2026-12-20",
+      "time": "19:00"
+    },
+    {
+      "course_id": "bioe445",
+      "date": "2026-12-24",
+      "time": "08:00"
+    },
+    {
+      "course_id": "bioe455",
+      "date": "2026-12-14",
+      "time": "12:30"
+    },
+    {
+      "course_id": "bioe483",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ce201",
+      "date": "2026-12-22",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ce202",
+      "date": "2026-12-22",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ce318",
+      "date": "2026-12-16",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ce341",
+      "date": "2026-12-17",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ce422",
+      "date": "2026-12-15",
+      "time": "19:00"
+    },
+    {
+      "course_id": "che200",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "che204",
+      "date": "2026-12-14",
+      "time": "19:00"
+    },
+    {
+      "course_id": "che212",
+      "date": "2026-12-22",
+      "time": "08:00"
+    },
+    {
+      "course_id": "che300",
+      "date": "2026-12-22",
+      "time": "08:00"
+    },
+    {
+      "course_id": "che303",
+      "date": "2026-12-23",
+      "time": "19:00"
+    },
+    {
+      "course_id": "che304",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "che306",
+      "date": "2026-12-24",
+      "time": "08:00"
+    },
+    {
+      "course_id": "che360",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "che401",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "che402",
+      "date": "2026-12-22",
+      "time": "08:00"
+    },
+    {
+      "course_id": "che405",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "chem101",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "chem102",
+      "date": "2026-12-14",
+      "time": "19:00"
+    },
+    {
+      "course_id": "chem201",
+      "date": "2026-12-23",
+      "time": "08:00"
+    },
+    {
+      "course_id": "chem311",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "cie301",
+      "date": "2026-12-17",
+      "time": "12:30"
+    },
+    {
+      "course_id": "cie305",
+      "date": "2026-12-20",
+      "time": "08:00"
+    },
+    {
+      "course_id": "cie312",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "cie315",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "cie445",
+      "date": "2026-12-15",
+      "time": "19:00"
+    },
+    {
+      "course_id": "cie480",
+      "date": "2026-12-20",
+      "time": "12:30"
+    },
+    {
+      "course_id": "cie483",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "coe202",
+      "date": "2026-12-14",
+      "time": "12:30"
+    },
+    {
+      "course_id": "coe233",
+      "date": "2026-12-14",
+      "time": "12:30"
+    },
+    {
+      "course_id": "coe241",
+      "date": "2026-12-23",
+      "time": "08:00"
+    },
+    {
+      "course_id": "coe292",
+      "date": "2026-12-15",
+      "time": "08:00"
+    },
+    {
+      "course_id": "coe301",
+      "date": "2026-12-14",
+      "time": "12:30"
+    },
+    {
+      "course_id": "coe302",
+      "date": "2026-12-22",
+      "time": "08:00"
+    },
+    {
+      "course_id": "coe306",
+      "date": "2026-12-24",
+      "time": "19:00"
+    },
+    {
+      "course_id": "coe344",
+      "date": "2026-12-19",
+      "time": "19:00"
+    },
+    {
+      "course_id": "coe346",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "coe384",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "coe407",
+      "date": "2026-12-23",
+      "time": "19:00"
+    },
+    {
+      "course_id": "coe426",
+      "date": "2026-12-13",
+      "time": "19:00"
+    },
+    {
+      "course_id": "coe427",
+      "date": "2026-12-24",
+      "time": "12:30"
+    },
+    {
+      "course_id": "coe444",
+      "date": "2026-12-16",
+      "time": "19:00"
+    },
+    {
+      "course_id": "coe446",
+      "date": "2026-12-15",
+      "time": "12:30"
+    },
+    {
+      "course_id": "coe450",
+      "date": "2026-12-13",
+      "time": "12:30"
+    },
+    {
+      "course_id": "coe452",
+      "date": "2026-12-19",
+      "time": "19:00"
+    },
+    {
+      "course_id": "coe461",
+      "date": "2026-12-17",
+      "time": "19:00"
+    },
+    {
+      "course_id": "data201",
+      "date": "2026-12-20",
+      "time": "19:00"
+    },
+    {
+      "course_id": "data211",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "econ101",
+      "date": "2026-12-22",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ee201",
+      "date": "2026-12-22",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ee203",
+      "date": "2026-12-21",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ee207",
+      "date": "2026-12-23",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ee236",
+      "date": "2026-12-16",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ee303",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ee315",
+      "date": "2026-12-17",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ee340",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ee360",
+      "date": "2026-12-20",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ee370",
+      "date": "2026-12-23",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ee380",
+      "date": "2026-12-24",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ee390",
+      "date": "2026-12-15",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ee400",
+      "date": "2026-12-17",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ee406",
+      "date": "2026-12-15",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ee407",
+      "date": "2026-12-16",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ee417",
+      "date": "2026-12-14",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ee420",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ee427",
+      "date": "2026-12-13",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ee458",
+      "date": "2026-12-17",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ee459",
+      "date": "2026-12-17",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ee460",
+      "date": "2026-12-24",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ee466",
+      "date": "2026-12-21",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ee490",
+      "date": "2026-12-13",
+      "time": "08:00"
+    },
+    {
+      "course_id": "engl101",
+      "date": "2026-12-13",
+      "time": "12:30"
+    },
+    {
+      "course_id": "engl102",
+      "date": "2026-12-13",
+      "time": "09:30"
+    },
+    {
+      "course_id": "engl214",
+      "date": "2026-12-13",
+      "time": "08:00"
+    },
+    {
+      "course_id": "gs318",
+      "date": "2026-12-14",
+      "time": "12:30"
+    },
+    {
+      "course_id": "gs321",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "gs342",
+      "date": "2026-12-24",
+      "time": "12:30"
+    },
+    {
+      "course_id": "gs424",
+      "date": "2026-12-13",
+      "time": "08:00"
+    },
+    {
+      "course_id": "gs447",
+      "date": "2026-12-13",
+      "time": "08:00"
+    },
+    {
+      "course_id": "hrm301",
+      "date": "2026-12-23",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ias111",
+      "date": "2026-12-19",
+      "time": "11:00"
+    },
+    {
+      "course_id": "ias121",
+      "date": "2026-12-19",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ias212",
+      "date": "2026-12-19",
+      "time": "09:30"
+    },
+    {
+      "course_id": "ics104",
+      "date": "2026-12-20",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ics108",
+      "date": "2026-12-22",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ics202",
+      "date": "2026-12-21",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ics253",
+      "date": "2026-12-13",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ics321",
+      "date": "2026-12-24",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ics343",
+      "date": "2026-12-22",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ics344",
+      "date": "2026-12-17",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ics353",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ics381",
+      "date": "2026-12-20",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ics410",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ics433",
+      "date": "2026-12-20",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ics440",
+      "date": "2026-12-16",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ics471",
+      "date": "2026-12-15",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ics474",
+      "date": "2026-12-15",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ics480",
+      "date": "2026-12-13",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ics485",
+      "date": "2026-12-22",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ics487",
+      "date": "2026-12-16",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ise205",
+      "date": "2026-12-23",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ise291",
+      "date": "2026-12-15",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ise303",
+      "date": "2026-12-22",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ise307",
+      "date": "2026-12-21",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ise315",
+      "date": "2026-12-20",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ise320",
+      "date": "2026-12-24",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ise321",
+      "date": "2026-12-19",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ise324",
+      "date": "2026-12-23",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ise391",
+      "date": "2026-12-13",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ise402",
+      "date": "2026-12-14",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ise405",
+      "date": "2026-12-17",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ise422",
+      "date": "2026-12-15",
+      "time": "08:00"
+    },
+    {
+      "course_id": "math101",
+      "date": "2026-12-24",
+      "time": "08:00"
+    },
+    {
+      "course_id": "math102",
+      "date": "2026-12-24",
+      "time": "19:00"
+    },
+    {
+      "course_id": "math201",
+      "date": "2026-12-17",
+      "time": "12:30"
+    },
+    {
+      "course_id": "math208",
+      "date": "2026-12-24",
+      "time": "08:00"
+    },
+    {
+      "course_id": "math225",
+      "date": "2026-12-23",
+      "time": "08:00"
+    },
+    {
+      "course_id": "math341",
+      "date": "2026-12-17",
+      "time": "12:30"
+    },
+    {
+      "course_id": "math371",
+      "date": "2026-12-22",
+      "time": "08:00"
+    },
+    {
+      "course_id": "math405",
+      "date": "2026-12-14",
+      "time": "19:00"
+    },
+    {
+      "course_id": "math434",
+      "date": "2026-12-13",
+      "time": "12:30"
+    },
+    {
+      "course_id": "me201",
+      "date": "2026-12-20",
+      "time": "19:00"
+    },
+    {
+      "course_id": "me203",
+      "date": "2026-12-14",
+      "time": "12:30"
+    },
+    {
+      "course_id": "me204",
+      "date": "2026-12-22",
+      "time": "12:30"
+    },
+    {
+      "course_id": "me210",
+      "date": "2026-12-23",
+      "time": "12:30"
+    },
+    {
+      "course_id": "me301",
+      "date": "2026-12-23",
+      "time": "19:00"
+    },
+    {
+      "course_id": "me302",
+      "date": "2026-12-23",
+      "time": "08:00"
+    },
+    {
+      "course_id": "me311",
+      "date": "2026-12-17",
+      "time": "12:30"
+    },
+    {
+      "course_id": "me315",
+      "date": "2026-12-17",
+      "time": "12:30"
+    },
+    {
+      "course_id": "me322",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "me401",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "me402",
+      "date": "2026-12-24",
+      "time": "08:00"
+    },
+    {
+      "course_id": "mgt210",
+      "date": "2026-12-24",
+      "time": "12:30"
+    },
+    {
+      "course_id": "mgt301",
+      "date": "2026-12-13",
+      "time": "08:00"
+    },
+    {
+      "course_id": "mgt310",
+      "date": "2026-12-23",
+      "time": "19:00"
+    },
+    {
+      "course_id": "mis250",
+      "date": "2026-12-17",
+      "time": "08:00"
+    },
+    {
+      "course_id": "mis302",
+      "date": "2026-12-21",
+      "time": "19:00"
+    },
+    {
+      "course_id": "mkt250",
+      "date": "2026-12-22",
+      "time": "12:30"
+    },
+    {
+      "course_id": "mse201",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "mse207",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "pete313",
+      "date": "2026-12-22",
+      "time": "08:00"
+    },
+    {
+      "course_id": "phys101",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "phys102",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "phys204",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "phys215",
+      "date": "2026-12-20",
+      "time": "08:00"
+    },
+    {
+      "course_id": "phys301",
+      "date": "2026-12-13",
+      "time": "12:30"
+    },
+    {
+      "course_id": "phys305",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "phys311",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "phys336",
+      "date": "2026-12-20",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ssc200",
+      "date": "2026-12-21",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ssc201",
+      "date": "2026-12-22",
+      "time": "12:30"
+    },
+    {
+      "course_id": "ssc211",
+      "date": "2026-12-14",
+      "time": "08:00"
+    },
+    {
+      "course_id": "ssc313",
+      "date": "2026-12-16",
+      "time": "13:00"
+    },
+    {
+      "course_id": "ssc331",
+      "date": "2026-12-17",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ssc426",
+      "date": "2026-12-21",
+      "time": "19:00"
+    },
+    {
+      "course_id": "ssc471",
+      "date": "2026-12-13",
+      "time": "19:00"
+    },
+    {
+      "course_id": "stat201",
+      "date": "2026-12-20",
+      "time": "12:30"
+    },
+    {
+      "course_id": "stat310",
+      "date": "2026-12-24",
+      "time": "12:30"
+    },
+    {
+      "course_id": "stat460",
+      "date": "2026-12-22",
+      "time": "12:30"
+    },
+    {
+      "course_id": "swe206",
+      "date": "2026-12-23",
+      "time": "08:00"
+    },
+    {
+      "course_id": "swe216",
+      "date": "2026-12-23",
+      "time": "08:00"
+    },
+    {
+      "course_id": "swe316",
+      "date": "2026-12-15",
+      "time": "19:00"
+    },
+    {
+      "course_id": "swe326",
+      "date": "2026-12-21",
+      "time": "12:30"
+    },
+    {
+      "course_id": "swe363",
+      "date": "2026-12-17",
+      "time": "19:00"
+    },
+    {
+      "course_id": "swe387",
+      "date": "2026-12-16",
+      "time": "08:00"
+    },
+    {
+      "course_id": "swe422",
+      "date": "2026-12-24",
+      "time": "08:00"
+    },
+    {
+      "course_id": "swe439",
+      "date": "2026-12-23",
+      "time": "12:30"
+    },
+    {
+      "course_id": "swe463",
+      "date": "2026-12-17",
+      "time": "19:00"
+    }
+  ]
+}
