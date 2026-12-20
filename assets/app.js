@@ -119,6 +119,55 @@
   function saved() {
     const host = document.getElementById('saved-resources');
     const bookmarks = prefs.bookmarks ||= {};
+    const questionHost = document.getElementById('saved-questions');
+    const store = window.KfupmStore;
+    const tabs = [...document.querySelectorAll('.tabs [role=tab]')];
+    function showTab(name, focus = false) {
+      for (const tab of tabs) {
+        const on = tab.id === `tab-${name}`;
+        tab.setAttribute('aria-selected', String(on));
+        tab.tabIndex = on ? 0 : -1;
+        document.getElementById(tab.getAttribute('aria-controls')).hidden = !on;
+        if (on && focus) tab.focus();
+      }
+      history.replaceState(null, '', name === 'questions' ? '#questions' : location.pathname + location.search);
+    }
+    tabs.forEach((tab, i) => {
+      tab.onclick = () => showTab(tab.id.slice(4));
+      tab.onkeydown = event => {
+        const move = {ArrowRight: 1, ArrowLeft: -1}[event.key];
+        if (move) { event.preventDefault(); showTab(tabs[(i + move + tabs.length) % tabs.length].id.slice(4), true); }
+      };
+    });
+    function renderQuestions() {
+      const rows = store.bookmarks().filter(row => data.courses?.[row.course]);
+      document.getElementById('saved-question-count').textContent = rows.length ? `(${rows.length})` : '';
+      questionHost.replaceChildren();
+      if (!rows.length) {
+        questionHost.innerHTML = '<p class="notice">Use the bookmark icon on any exam question to save it here.</p>';
+        return;
+      }
+      const grouped = new Map();
+      for (const row of rows) grouped.set(row.course, [...(grouped.get(row.course) || []), row]);
+      for (const [id, list] of grouped) {
+        const course = data.courses[id];
+        const practice = list.filter(row => row.format === 'mcq').length;
+        const section = document.createElement('section');
+        section.className = 'course-section';
+        section.setAttribute('aria-label', `${course.code} saved questions`);
+        section.innerHTML = `<div class="section-title"><h2><a href="${escape(url(`courses/${id}/`))}">${escape(course.code)}</a> <small>${list.length} saved</small></h2>${practice ? `<a class="button primary" href="${escape(url(`courses/${id}/exam/?mode=saved`))}">Practice these (${practice})</a>` : ''}</div>`;
+        for (const row of list) {
+          const exam = course.exams.find(item => item.key === row.exam);
+          const link = url(`courses/${id}/exam/?${new URLSearchParams({exam: row.exam, format: row.format, practice: '1', q: row.id})}`);
+          const article = document.createElement('article');
+          article.className = 'file-row';
+          article.innerHTML = `<div><span class="mini-code">${escape(exam?.title || row.exam)} · ${row.format.toUpperCase()}</span><p class="mistake-text"><a href="${escape(link)}">${escape(row.text || 'Open question')}</a></p></div>`;
+          article.append(bookmarkButton(`${course.code} question`, () => true, () => { store.toggleBookmark(row); renderQuestions(); }));
+          section.append(article);
+        }
+        questionHost.append(section);
+      }
+    }
     function render() {
       host.replaceChildren();
       const entries = Object.entries(bookmarks).filter(([path,title])=>/^courses\/[a-z]+\d{3}\/#[-\w]+$/.test(path)&&typeof title==='string');
@@ -140,6 +189,8 @@
       host.append(section);
     }
     render();
+    renderQuestions();
+    showTab(location.hash === '#questions' ? 'questions' : 'resources');
   }
 
   function course() {

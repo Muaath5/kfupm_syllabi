@@ -4,7 +4,7 @@
   "private": true,
   "description": "Optional quality checks for the static archive; Python builds the website.",
   "scripts": {
-    "test": "node tests/site.test.cjs && node tests/store.test.cjs"
+    "test": "node tests/site.test.cjs && node tests/store.test.cjs && node tests/study.test.cjs"
   },
   "devDependencies": {
     "jsdom": "26.1.0"

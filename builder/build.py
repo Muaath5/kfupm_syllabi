@@ -860,6 +860,24 @@ def completion_page(courses, departments):
 </div>'''
 
 
+STUDY_PAGES = {'mistakes', 'my-courses', 'profile'}
+
+
+def study_courses(courses):
+    """Courses with archived exams, in the shape the study pages need (mistakes, saved questions, My courses)."""
+    result = {}
+    for cid, course in courses.items():
+        exams = [
+            {'key': f'{exam["term"]}-{exam["assessment"]}', 'title': exam['title'], 'chapter_set': exam.get('chapter_set', ''),
+             'mcq': 'mcq' in exam['files'], 'files': sorted(fmt for fmt in exam['files'] if fmt in ('mcq', 'written', 'programming'))}
+            for exam in course['exams'] if any(fmt in exam['files'] for fmt in ('mcq', 'written', 'programming'))
+        ]
+        if exams:
+            chapter_sets = {key: {'title': value['title'], 'chapters': value.get('chapters', {})} for key, value in course.get('chapter_sets', {}).items()}
+            result[cid] = {'code': course['code'], 'title': course['title'], 'exams': exams, 'chapter_sets': chapter_sets}
+    return result
+
+
 def shell(root, assets, page, title, content, site, base='', data=None, canonical='', desc=None, noindex=False):
     canonical = site['url'].rstrip('/') + '/' + canonical
     desc = desc or site['description']
@@ -872,9 +890,12 @@ def shell(root, assets, page, title, content, site, base='', data=None, canonica
     verification = f'<meta name="google-site-verification" content="{escape(site["google_site_verification"])}">' if site.get('google_site_verification') else ''
     scripts = ''
     if page=='exam':
-        scripts = f'<script defer src="{base}assets/vendor/marked.umd.js"></script><script src="{base}{assets["MATH_CONFIG"]}"></script><script id="mathjax-script" defer src="{base}assets/vendor/mathjax-tex-svg.js"></script><script defer src="{base}{assets["EXAM"]}"></script>'
+        scripts = f'<script defer src="{base}assets/vendor/marked.umd.js"></script><script src="{base}{assets["MATH_CONFIG"]}"></script><script id="mathjax-script" defer src="{base}assets/vendor/mathjax-tex-svg.js"></script><script defer src="{base}{assets["REPORT"]}"></script><script defer src="{base}{assets["EXAM"]}"></script>'
+    if page in STUDY_PAGES:
+        scripts += f'<script defer src="{base}{assets["STUDY"]}"></script>'
     nav_links = (
         ('catalog', base or './', 'Courses'),
+        ('mistakes', base+'mistakes/', 'Mistakes'),
         ('compare', base+'compare/', 'Compare Majors'),
         ('saved', base+'saved/', 'Saved'),
         ('completion', base+'completion/', 'Completion'),
@@ -894,7 +915,7 @@ def redirect(output, old, new, label='the course archive'):
 
 def fingerprint_assets(output):
     """Publish names tied to the CSS and JS bytes used by this release."""
-    names = {'STYLE':'style.css','STORE':'store.js','APP':'app.js','EXAM':'exam.js','MATH_CONFIG':'math-config.js'}
+    names = {'STYLE':'style.css','STORE':'store.js','REPORT':'report.js','STUDY':'study.js','APP':'app.js','EXAM':'exam.js','MATH_CONFIG':'math-config.js'}
     paths = {}
     for token, name in names.items():
         source = output/'assets'/name
@@ -925,8 +946,18 @@ def build(root=ROOT):
     compare = '<section class="page-intro"><h1>Compare Majors</h1><p>Compare named courses and credit hours in the published degree plans.</p></section><div id="comparison"></div>'
     (output/'compare/index.html').write_text(shell(root,assets,'compare','Compare Majors',compare,site,'../',{'plans':plans},'compare/'),encoding='utf-8')
     (output/'saved').mkdir()
-    saved = '<section class="page-intro"><h1>Saved</h1></section><div id="saved-resources"></div>'
-    (output/'saved/index.html').write_text(shell(root,assets,'saved','Saved',saved,site,'../',canonical='saved/',noindex=True),encoding='utf-8')
+    study = study_courses(courses)
+    saved = ('<section class="page-intro"><h1>Saved</h1></section>'
+             '<div class="tabs" role="tablist" aria-label="Saved items">'
+             '<button type="button" role="tab" id="tab-resources" aria-controls="saved-resources" aria-selected="true">Resources</button>'
+             '<button type="button" role="tab" id="tab-questions" aria-controls="saved-questions" aria-selected="false" tabindex="-1">Questions <span id="saved-question-count" class="count"></span></button></div>'
+             '<div id="saved-resources" role="tabpanel" aria-labelledby="tab-resources"></div>'
+             '<div id="saved-questions" role="tabpanel" aria-labelledby="tab-questions" hidden></div>')
+    (output/'saved/index.html').write_text(shell(root,assets,'saved','Saved',saved,site,'../',{'courses':study},canonical='saved/',noindex=True),encoding='utf-8')
+    (output/'mistakes').mkdir()
+    mistakes = ('<section class="page-intro"><h1>Mistakes</h1><p>Questions you answered wrong in old exams and Infinite Questions. They stay here until you answer them correctly twice in a row.</p></section>'
+                '<div id="mistakes-view"><p class="notice">Loading your mistakes…</p></div>')
+    (output/'mistakes/index.html').write_text(shell(root,assets,'mistakes','Mistakes',mistakes,site,'../',{'courses':study},'mistakes/',desc='Review and retake the exam questions you missed.',noindex=True),encoding='utf-8')
     (output/'completion').mkdir()
     completion = completion_page(courses, departments)
     (output/'completion/index.html').write_text(
@@ -957,6 +988,10 @@ def build(root=ROOT):
             ]
             exam_data['books'] = course['resources'].get('books', [])
             exam_data['chapter_sets'] = course.get('chapter_sets', {})
+            exam_data['archive_path'] = f'archive/courses/{cid[:-3]}/{cid[-3:]}'
+            exam_data['version'] = assets['EXAM'].split('.')[1][:8]
+            exam_data['contact'] = site['telegram_url']
+            exam_data['site_url'] = site['url'].rstrip('/') + '/'
             if 'formula_sheet' in course:
                 exam_data['formula_sheet'] = course['formula_sheet']
             (path/'exam/index.html').write_text(shell(root,assets,'exam',course['code']+' Exam',exercise,site,'../../../',exam_data,f'courses/{cid}/exam/',noindex=True),encoding='utf-8')

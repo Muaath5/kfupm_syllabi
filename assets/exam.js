@@ -33,6 +33,74 @@
       store.recordAnswer(itemMeta(item),answers[i]===item.question.correct_index);
     });
   }
+  const saveIcon='<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" focusable="false"><path d="M6 3h12v18l-6-4-6 4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
+  function deepLink(item) {
+    const address=new URL(`courses/${course.id}/exam/`,course.site_url||root);
+    address.search=new URLSearchParams({exam:examKey(item.exam),format:item.format,practice:'1',q:item.id}).toString();
+    return address.href;
+  }
+  function reportContext(item, number, chosen) {
+    return {
+      courseCode:course.code,examKey:examKey(item.exam),examTitle:item.exam.title,format:item.format,number,id:item.id,
+      filePath:`${course.archive_path||`courses/${course.id}`}/${item.file.file}`,index:item.index,
+      questionText:item.question.question_text,options:item.question.options||[],correctIndex:item.question.correct_index,
+      chosen:Number.isInteger(chosen)?chosen:null,link:deepLink(item),version:course.version||'dev',contact:course.contact||'',
+    };
+  }
+  // Fills every .question-tools slot with Save and Report (and Mastered when reviewing mistakes).
+  function mountTools(scope, lookup) {
+    for (const slot of scope.querySelectorAll('.question-tools[data-tool]')) {
+      const info=lookup(Number(slot.dataset.tool));
+      const item=info?.item;
+      if (!item?.id) continue;
+      const meta=itemMeta(item);
+      const save=document.createElement('button');
+      save.type='button'; save.className='icon-button resource-save question-save'; save.innerHTML=saveIcon;
+      const paint=()=>{
+        const on=store.hasBookmark(item.id);
+        const name=on?'Remove from saved questions':'Save question';
+        save.setAttribute('aria-label',name); save.title=name; save.setAttribute('aria-pressed',String(on));
+      };
+      save.onclick=()=>{ store.toggleBookmark(meta); paint(); };
+      paint();
+      const report=document.createElement('button');
+      report.type='button'; report.className='button quiet report-open'; report.textContent='Report';
+      report.setAttribute('aria-label',info.number?`Report question ${info.number}`:'Report this question');
+      report.onclick=()=>window.KfupmReport.open(slot.closest('.exam-question'),reportContext(item,info.number,info.chosen?.()));
+      slot.append(save,report);
+      if (info.review) {
+        const master=document.createElement('button');
+        master.type='button'; master.className='button quiet mastered-toggle';
+        const paintMastered=()=>{
+          const on=Boolean(store.read().mistakes[item.key]?.mastered);
+          master.textContent=on?'Mastered · undo':'Mark mastered';
+          master.setAttribute('aria-pressed',String(on));
+        };
+        master.onclick=()=>{ store.setMastered(item.key,!store.read().mistakes[item.key]?.mastered); paintMastered(); };
+        paintMastered();
+        slot.append(master);
+      }
+    }
+  }
+  function questionHead(inner, index) {
+    return `<header class="question-head">${inner}<div class="question-tools" data-tool="${index}"></div></header>`;
+  }
+  function remember(label) {
+    const here=location.pathname.slice(root.pathname.length)+location.search;
+    store.remember({href:here,title:`${course.code} · ${label}`,course:course.id});
+  }
+  let linkedDone=false;
+  function focusLinked(items) {
+    const id=query.get('q');
+    if (!id||linkedDone) return;
+    const index=items.findIndex(item=>item.id===id);
+    if (index<0) return;
+    linkedDone=true;
+    const target=document.getElementById(`question-${index+1}`);
+    if (!target) return;
+    target.classList.add('linked-question');
+    target.scrollIntoView({block:'start'});
+  }
   function uniqueQuestions(items) {
     const byKey=new Map();
     for (const item of items) {
@@ -229,6 +297,7 @@
     radio.focus({preventScroll:true}); radio.click();
   }
   function scoreReview(items, answers) {
+    const exams=new Set(items.map(item=>examKey(item.exam)));
     const counts={correct:0,incorrect:0,unanswered:0};
     const links=[];
     items.forEach(({question},index)=>{
@@ -236,7 +305,9 @@
       counts[status]+=1;
       if (status==='incorrect') links.push(`<a href="#question-${index+1}" aria-label="Review question ${index+1}">${index+1}</a>`);
     });
-    const review=links.length?`<nav class="wrong-review" aria-label="Review incorrect questions"><h3>Review incorrect questions</h3><div>${links.join('')}</div></nav>`:'';
+    const filter=exams.size===1?`&exam=${encodeURIComponent([...exams][0])}`:'';
+    const mistakes=links.length?`<div class="card-actions"><a class="button primary review-mistakes" href="?mode=mistakes${filter}">Review mistakes</a></div>`:'';
+    const review=links.length?`<nav class="wrong-review" aria-label="Review incorrect questions"><h3>Review incorrect questions</h3><div>${links.join('')}</div></nav>${mistakes}`:'';
     return `<section class="score-summary" id="score" tabindex="-1"><h2>Score · ${counts.correct} / ${items.length}</h2><p>${Math.round(counts.correct/items.length*100)}% · <span class="result-correct">${counts.correct} correct</span> · <span class="result-incorrect">${counts.incorrect} incorrect</span> · ${counts.unanswered} unanswered</p>${review}</section>`;
   }
   function showMCQ(config,items,attempt,storeId) {
@@ -255,12 +326,14 @@
       if (attempt.deadline&&Date.now()>=attempt.deadline) finish();
       const answered=()=>attempt.answers.filter(value=>value!==null).length;
       const total=items.length;
-      const timing=config.minutes ? `${config.minutes} min` : 'Untimed';
+      const timing=config.review ? 'Review' : config.minutes ? `${config.minutes} min` : 'Untimed';
+      const retakeQuery=new URLSearchParams(query); retakeQuery.set('retake','1');
+      const retakeAction=config.review?buttonLink(`?${retakeQuery}`,'Retake quiz',true):attempt.submitted?'<button id="retake" class="button quiet">Retake</button>':'<button id="submit-exam" class="button primary">Submit exam</button>';
       const sheetControls=formulaSheet ? `<button type="button" class="button quiet formula-toggle" aria-expanded="${showSheet}" aria-controls="formula-panel">Formula sheet</button><a class="button quiet formula-mobile" href="${formulaSheet}" target="_blank" rel="noopener">Formula sheet</a>` : '';
       host.innerHTML=title(config.title,`${total} MCQs · ${timing}`)+
         (config.exam?references(config.exam):'')+
-        `<div class="exam-bar"><div><span class="exam-clock" id="exam-clock" role="timer">${attempt.submitted?'Submitted':attempt.deadline?'':'Untimed'}</span><span id="exam-progress" class="meta">${answered()} / ${total} answered</span></div><div class="exam-bar-actions">${sheetControls}${attempt.submitted?'<button id="retake" class="button quiet">Retake</button>':'<button id="submit-exam" class="button primary">Submit exam</button>'}</div></div>
-        ${attempt.submitted?scoreReview(items,attempt.answers):''}
+        `<div class="exam-bar"><div><span class="exam-clock" id="exam-clock" role="timer">${config.review?'Review':attempt.submitted?'Submitted':attempt.deadline?'':'Untimed'}</span><span id="exam-progress" class="meta">${config.review?`${total} to review`:`${answered()} / ${total} answered`}</span></div><div class="exam-bar-actions">${sheetControls}${retakeAction}</div></div>
+        ${attempt.submitted&&!config.review?scoreReview(items,attempt.answers):''}
         <div class="exam-workspace"><form class="question-paper" id="question-paper">${items.map((item,index)=>{
           const {question,base}=item;
           const order=attempt.orders[index];
@@ -269,8 +342,8 @@
           const status=attempt.submitted?answerStatus(question,chosen):'';
           const explanation=(question.explanation||[]).map(text=>markdown(text,base)).join('');
           const hints=(question.hints||[]).map(text=>markdown(text,base)).join('');
-          return `<section class="exam-question${status?` result-${status}`:''}" id="question-${index+1}" tabindex="-1"><h2>Question ${index+1}${question.section?` <small>· Section ${escape(question.section)}</small>`:''}</h2><div class="markdown exam-prompt" dir="auto" id="prompt-${index}">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="prompt-${index}">${options}</fieldset>
-            ${attempt.submitted?`<p class="answer-feedback">${status}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}`:attempt.deadline?'':`<details class="solution"><summary>Reveal answer</summary><div class="markdown revealed-answer" dir="auto">${markdown(question.options[question.correct_index],base)}</div>${explanation?`<div class="markdown" dir="auto">${explanation}</div>`:''}</details>${hints?`<details class="solution"><summary>Hints</summary><div class="markdown" dir="auto">${hints}</div></details>`:''}`}</section>`;
+          return `<section class="exam-question${status?` result-${status}`:''}" id="question-${index+1}" tabindex="-1">${questionHead(`<h2>Question ${index+1}${question.section?` <small>· Section ${escape(question.section)}</small>`:''}</h2>`,index)}<div class="markdown exam-prompt" dir="auto" id="prompt-${index}">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="prompt-${index}">${options}</fieldset>
+            ${config.review?`<p class="answer-feedback">${reviewNote(item)}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}`:attempt.submitted?`<p class="answer-feedback">${status}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}`:attempt.deadline?'':`<details class="solution"><summary>Reveal answer</summary><div class="markdown revealed-answer" dir="auto">${markdown(question.options[question.correct_index],base)}</div>${explanation?`<div class="markdown" dir="auto">${explanation}</div>`:''}</details>${hints?`<details class="solution"><summary>Hints</summary><div class="markdown" dir="auto">${hints}</div></details>`:''}`}</section>`;
         }).join('')}</form>${formulaSheet?`<aside class="formula-panel course-section" id="formula-panel" aria-label="Formula sheet" ${showSheet?'':'hidden'}><h2>Formula sheet</h2>${sheetLink}<a href="${formulaSheet}" target="_blank" rel="noopener"><img loading="lazy" src="${formulaPreview}" alt="${course.code} formula sheet"></a></aside>`:''}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button>${attempt.submitted||!attempt.deadline?'<button id="print-solution" class="button quiet">Print model solution</button>':''}</div>`;
       const sheetToggle=host.querySelector('.formula-toggle');
       if (sheetToggle) {
@@ -316,15 +389,27 @@
         };
         timer=setInterval(tick,250); tick();
       }
+      mountTools(host,i=>({item:items[i],number:i+1,chosen:()=>attempt.answers[i],review:config.review}));
+      focusLinked(items);
       typeset(host).catch(console.error);
     }
     render();
   }
+  function reviewNote(item) {
+    const record=store.read().mistakes[item.key];
+    if (!record) return 'Not in your mistakes';
+    const parts=[`Missed ${record.wrong} ${record.wrong===1?'time':'times'}`];
+    if (record.mastered) parts.push('mastered');
+    else if (record.streak) parts.push(`${record.streak} correct in a row`);
+    return parts.join(' · ');
+  }
   function showWritten(config, items) {
     host.innerHTML=title(config.title,`${items.length} ${items.length===1?'question':'questions'} · ${config.format==='programming'?'Programming':'Written'}`)+(config.exam?references(config.exam):'')+
-      `<div class="question-paper">${items.map(({question,base},i)=>`<section class="exam-question"><h2>Question ${i+1}</h2><div class="markdown" dir="auto">${markdown(question.question_text,base)}</div><details class="solution"><summary>Show solution</summary><div class="markdown" dir="auto">${markdown(question.solution,base)}</div></details></section>`).join('')}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button><button id="print-solution" class="button quiet">Print model solution</button></div>`;
+      `<div class="question-paper">${items.map(({question,base},i)=>`<section class="exam-question" id="question-${i+1}">${questionHead(`<h2>Question ${i+1}</h2>`,i)}<div class="markdown" dir="auto">${markdown(question.question_text,base)}</div><details class="solution"><summary>Show solution</summary><div class="markdown" dir="auto">${markdown(question.solution,base)}</div></details></section>`).join('')}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button><button id="print-solution" class="button quiet">Print model solution</button></div>`;
     document.getElementById('print-exam').onclick=()=>print(config,items,[],false);
     document.getElementById('print-solution').onclick=()=>print(config,items,[],true);
+    mountTools(host,i=>({item:items[i],number:i+1,chosen:()=>null}));
+    focusLinked(items);
     typeset(host).catch(console.error);
   }
   function chapterPools(exams) {
@@ -436,6 +521,8 @@
     let current=prior.current;
     let pool=new Map();
     let request=0;
+    let viewing=null;
+    let everything=null;
     const stats=[['total','Distinct'],['correct','Correct'],['wrong','Wrong'],['completion','Completion'],['streak','Streak'],['best','Best streak']];
     host.innerHTML=title(heading)+`<section class="course-section infinite-overview">
       <dl class="infinite-stats" aria-label="Practice statistics">${stats.map(([key,label])=>`<div class="infinite-stat-${key}"><dt>${label}</dt><dd id="infinite-stat-${key}">–</dd></div>`).join('')}</dl>
@@ -468,10 +555,26 @@
       reset.disabled=loading;
     }
 
+    const previousButton=()=>{
+      const earlier=(viewing===null?store.history(course.id).length:viewing)>0;
+      return earlier?'<button type="button" class="button quiet" id="infinite-previous">Previous question</button>':'';
+    };
+    function renderPrevious() {
+      const entry=store.history(course.id)[viewing];
+      const item=everything?.get(entry?.key);
+      if (!item) { viewing=null; render(); return; }
+      const {question,base}=item;
+      const status=answerStatus(question,entry.answer);
+      const explanation=(question.explanation||[]).map(text=>markdown(text,base)).join('');
+      round.innerHTML=`<section class="exam-question previous-question result-${status}" id="infinite-question"><p class="meta previous-banner">Previous question · read-only</p>${questionHead(`<h2 tabindex="-1">Question <small>· ${escape(item.exam.title)}</small></h2>`,0)}<div class="markdown exam-prompt" dir="auto" id="infinite-prompt">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="infinite-prompt">${answerChoices(item,0,entry.order,entry.answer,true)}</fieldset><p class="answer-feedback" id="infinite-feedback">${status}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}<div class="card-actions">${previousButton()}<button type="button" class="button primary" id="infinite-return">Next question</button></div></section>`;
+      mountTools(round,()=>({item,chosen:()=>entry.answer}));
+      typeset(round).catch(console.error);
+    }
     function render() {
       clearTimeout(advanceTimer);
       updateStats();
       window.MathJax?.typesetClear?.([round]);
+      if (viewing!==null) { renderPrevious(); return; }
       const item=pool.get(current?.key);
       if (!item) {
         round.innerHTML=pool.size
@@ -483,7 +586,8 @@
       const graded=current.answer!==null;
       const status=graded?answerStatus(question,current.answer):'';
       const explanation=graded?(question.explanation||[]).map(text=>markdown(text,base)).join(''):'';
-      round.innerHTML=`<section class="exam-question${status?` result-${status}`:''}" id="infinite-question"><h2 tabindex="-1">Question <small>· ${escape(item.exam.title)}</small></h2><div class="markdown exam-prompt" dir="auto" id="infinite-prompt">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="infinite-prompt">${answerChoices(item,0,current.order,current.answer,graded)}</fieldset>${graded?`<p class="answer-feedback" id="infinite-feedback" tabindex="-1">${status}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}<div class="card-actions"><button type="button" class="button primary" id="infinite-next">Next question</button></div>`:''}</section>`;
+      round.innerHTML=`<section class="exam-question${status?` result-${status}`:''}" id="infinite-question">${questionHead(`<h2 tabindex="-1">Question <small>· ${escape(item.exam.title)}</small></h2>`,0)}<div class="markdown exam-prompt" dir="auto" id="infinite-prompt">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="infinite-prompt">${answerChoices(item,0,current.order,current.answer,graded)}</fieldset>${graded?`<p class="answer-feedback" id="infinite-feedback" tabindex="-1">${status}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}`:''}<div class="card-actions">${previousButton()}${graded?'<button type="button" class="button primary" id="infinite-next">Next question</button>':''}</div></section>`;
+      mountTools(round,()=>({item,chosen:()=>current.answer}));
       typeset(round).catch(console.error);
       if (status==='correct'&&autoAdvance) advanceTimer=setTimeout(advance,750);
     }
@@ -494,6 +598,8 @@
       const retries=candidates.filter(item=>seen.has(item.key)&&!cleared.has(item.key));
       const next=fresh.find(item=>missed.has(item.key))||fresh[0]||
         retries.find(item=>item.key!==current?.key)||retries[0];
+      if (current&&current.answer!==null) store.pushHistory(course.id,{key:current.key,order:current.order,answer:current.answer,t:Date.now()});
+      viewing=null;
       current=next?{key:next.key,source:JSON.stringify(ref(next)),order:optionOrder(next.question),answer:null}:null;
       save();
       render();
@@ -541,6 +647,7 @@
     };
     reset.onclick=()=>{
       current=null;
+      viewing=null;
       seen.clear();
       cleared.clear();
       streak=0;
@@ -564,16 +671,76 @@
       render();
       document.getElementById('infinite-feedback').focus({preventScroll:true});
     };
+    async function showPrevious() {
+      if (!everything) {
+        const banks=await Promise.all(exams.map(exam=>questionsFor(examKey(exam),'mcq')));
+        everything=uniqueQuestions(banks.flat());
+      }
+      const list=store.history(course.id);
+      let target=(viewing===null?list.length:viewing)-1;
+      while (target>=0&&!everything.has(list[target].key)) target--;
+      if (target<0) return;
+      viewing=target;
+      render();
+      round.querySelector('h2')?.focus();
+    }
     round.onclick=event=>{
       if (event.target.closest('#infinite-next')) advance();
+      else if (event.target.closest('#infinite-previous')) showPrevious().catch(error=>{round.innerHTML=`<p class="notice" role="status">${escape(error.message)}</p>`;});
+      else if (event.target.closest('#infinite-return')) { viewing=null; render(); round.querySelector('h2')?.focus(); }
       else clickChoice(event);
     };
     await loadSelection();
   }
+  async function allMcq() {
+    const banks=await Promise.all(course.exams.filter(exam=>exam.files.mcq).map(exam=>questionsFor(examKey(exam),'mcq')));
+    return banks.flat();
+  }
+  function emptyNotice(heading, text) {
+    host.innerHTML=title(heading)+`<p class="notice">${escape(text)}</p>`+buttonLink(courseRoot.href+'#exams','Back to old exams');
+  }
+  // Mistakes: review (read-only, answers shown) or, with retake=1, a fresh untimed quiz of the same questions.
+  async function mistakesMode() {
+    const exam=query.get('exam')||'';
+    const chapter=query.get('chapter')||'';
+    const split=chapter.lastIndexOf(':');
+    const byKey=uniqueQuestions(await allMcq());
+    const records=store.mistakes({course:course.id,exam:exam||undefined,chapterSet:split>=0?chapter.slice(0,split):undefined,chapter:split>=0?chapter.slice(split+1):''});
+    const retake=query.get('retake')==='1';
+    const heading=retake?'Retake mistakes':'Mistakes review';
+    if (!records.length) { emptyNotice(heading,'No open mistakes here. Questions you answer wrong in exams or Infinite Questions are collected for review.'); return; }
+    const items=records.map(record=>byKey.get(record.key)).filter(Boolean);
+    if (!items.length) { emptyNotice(heading,'The saved mistakes no longer match the archived questions.'); return; }
+    remember(heading);
+    if (retake) {
+      const config={title:heading,minutes:0};
+      const attempt=createAttempt(shuffle(items),0);
+      const ordered=attempt.refs.map(reference=>findRef(reference));
+      saveAttempt('builder:mistakes',config,attempt);
+      showMCQ(config,ordered,attempt,'builder:mistakes');
+      return;
+    }
+    const attempt=createAttempt(items,0);
+    attempt.submitted=true;
+    showMCQ({title:heading,minutes:0,review:true},items,attempt,null);
+  }
+  async function savedMode() {
+    const wanted=new Set(store.bookmarks().filter(row=>row.course===course.id&&row.format==='mcq').map(row=>row.id));
+    const items=(await allMcq()).filter(item=>wanted.has(item.id));
+    if (!items.length) { emptyNotice('Saved questions','You have not saved any multiple-choice questions from this course yet.'); return; }
+    remember('Saved questions');
+    const config={title:'Saved questions',minutes:0};
+    const attempt=createAttempt(shuffle(items),0);
+    const ordered=attempt.refs.map(reference=>findRef(reference));
+    saveAttempt('builder:saved',config,attempt);
+    showMCQ(config,ordered,attempt,'builder:saved');
+  }
   async function init() {
     const mode=query.get('mode');
-    if (mode==='infinite') { await setupInfinite(); return; }
-    if (mode==='chapter'||mode==='custom') { await setup(mode); return; }
+    if (mode==='infinite') { remember('Infinite Questions'); await setupInfinite(); return; }
+    if (mode==='mistakes') { await mistakesMode(); return; }
+    if (mode==='saved') { await savedMode(); return; }
+    if (mode==='chapter'||mode==='custom') { remember(mode==='chapter'?'Exam by Chapter':'Custom Exam'); await setup(mode); return; }
     const key=query.get('exam');
     const format=query.get('format')||'mcq';
     const exam=examByKey.get(key);
@@ -583,6 +750,7 @@
     }
     const items=await questionsFor(key,format);
     const practice=query.get('practice')==='1';
+    remember(exam.title+(practice?' · practice':''));
     const config={title:exam.title,format,exam,minutes:practice?null:exam.duration_minutes};
     if (format!=='mcq') { showWritten(config,items); return; }
     const id=`old:${key}:${practice?'practice':'exam'}`;
