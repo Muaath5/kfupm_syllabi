@@ -62,8 +62,9 @@ async function serviceWorker() {
 }
 
 (async()=>{
-  // Search palette.
-  let site=await open('index.html');
+  // Search palette (profile skipped so the first-visit window is not in the way).
+  const skipped=JSON.stringify({version:2,bookmarks:{},mistakes:{},stats:{},history:{},profile:{skipped:true},courses:{},dates:{},activity:{},recent:null});
+  let site=await open('index.html',{storage:{'kfupm-user-data':skipped}});
   assert.ok(site.d.getElementById('palette-open'));
   assert.equal(site.d.querySelector('.palette'),null,'closed until used');
   key(site.w,{key:'k',ctrlKey:true});
@@ -107,7 +108,7 @@ async function serviceWorker() {
   site.close();
 
   // Feedback link stays hidden until configured, and the offline files are generated.
-  site=await open('index.html');
+  site=await open('index.html',{storage:{'kfupm-user-data':skipped}});
   assert.equal(site.d.querySelector('footer a[href*="forms"]'),null);
   assert.ok(!/Send feedback/.test(site.d.querySelector('footer').textContent));
   site.close();

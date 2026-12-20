@@ -224,14 +224,14 @@
   const semesterLabel = number => `Year ${Math.ceil(number / 2)} · Semester ${number % 2 ? 1 : 2}`;
 
   function dataPanel(onChange) {
-    const section = document.createElement('section');
-    section.className = 'course-section data-panel';
-    section.innerHTML = `<h2>Your data</h2><p class="meta">Bookmarks, mistakes, progress and this profile live only in this browser. Download a backup to move them to another device or keep them safe.</p>
-      <div class="card-actions"><button type="button" class="button primary" id="data-export">Download my data</button></div>
+    const section = document.createElement('details');
+    section.className = 'pf-more data-panel';
+    section.innerHTML = `<summary>Your data</summary><p class="meta">Bookmarks, mistakes, progress and this profile live only in this browser. Download a backup to move them to another device.</p>
+      <div class="card-actions"><button type="button" class="button quiet" id="data-export">Download my data</button></div>
       <div class="data-import"><label><span>Restore from a backup</span><input type="file" id="data-file" accept="application/json,.json"></label>
       <fieldset><legend class="visually-hidden">How to restore</legend><label><input type="radio" name="import-mode" value="merge" checked> Merge with what is here</label><label><input type="radio" name="import-mode" value="replace"> Replace what is here</label></fieldset></div>
       <p class="notice" id="data-message" role="status" hidden></p>`;
-    const say = text => { const message = document.getElementById('data-message'); message.textContent = text; message.hidden = false; };
+    const say = text => { section.open = true; const message = document.getElementById('data-message'); message.textContent = text; message.hidden = false; };
     section.querySelector('#data-export').onclick = () => {
       download(`kfupm-archive-data-${store.today()}.json`, JSON.stringify(store.exportData(), null, 2), 'application/json');
       say('Backup downloaded.');
@@ -255,25 +255,26 @@
     const host = document.getElementById('profile-view');
     const majors = data.majors;
     const plans = data.plans;
-    const info = data.info;
     let profile = {...store.profile()};
+    const open = {behind: false, passed: false};
     const save = patch => { profile = {...profile, ...patch}; store.setProfile(patch); };
     const plan = () => plans[profile.plan] || plans[majors.find(major => major.id === profile.major)?.plans[0]];
 
     function render() {
       profile = {...store.profile()};
       const major = majors.find(item => item.id === profile.major);
-      host.innerHTML = `<form class="course-section exam-setup" id="profile-form" novalidate>
-        <div class="setup-fields">
-          <label><span>Major</span><select id="pf-major"><option value="">Choose your major</option>${majors.map(item => `<option value="${item.id}" ${item.id === profile.major ? 'selected' : ''}>${escape(item.title)} (${item.id.toUpperCase()})</option>`).join('')}</select></label>
-          <label id="pf-plan-row" ${major && major.plans.length > 1 ? '' : 'hidden'}><span>Plan option</span><select id="pf-plan">${(major?.plans || []).map(id => `<option value="${id}" ${id === plan()?.id ? 'selected' : ''}>${escape(plans[id].option)}</option>`).join('')}</select></label>
-          <label><span>Entry term (like 251)</span><input id="pf-entry" inputmode="numeric" maxlength="3" placeholder="251" value="${escape(profile.entryTerm || '')}"></label>
-          <label><span>Current semester</span><select id="pf-semester"><option value="">Choose</option>${[1, 2, 3, 4, 5, 6, 7, 8].map(n => `<option value="${n}" ${Number(profile.semester) === n ? 'selected' : ''}>Semester ${n} · ${semesterLabel(n)}</option>`).join('')}</select></label>
+      host.innerHTML = `<form class="pf-card" id="profile-form" novalidate>
+        <div class="pf-grid">
+          <label><span>Name</span><input id="pf-name" maxlength="40" autocomplete="given-name" value="${escape(profile.name || '')}"></label>
+          <label><span>Batch</span><input id="pf-entry" inputmode="numeric" maxlength="3" placeholder="251" value="${escape(profile.entryTerm || '')}"></label>
+          <label><span>Major</span><select id="pf-major"><option value="">Choose</option>${majors.map(item => `<option value="${item.id}" ${item.id === profile.major ? 'selected' : ''}>${escape(item.title)}</option>`).join('')}</select></label>
+          <label id="pf-plan-row" ${major && major.plans.length > 1 ? '' : 'hidden'}><span>Plan</span><select id="pf-plan">${(major?.plans || []).map(id => `<option value="${id}" ${id === plan()?.id ? 'selected' : ''}>${escape(plans[id].option)}</option>`).join('')}</select></label>
+          <label><span>Semester</span><select id="pf-semester"><option value="">Choose</option>${[1, 2, 3, 4, 5, 6, 7, 8].map(n => `<option value="${n}" ${Number(profile.semester) === n ? 'selected' : ''}>${n} · ${semesterLabel(n)}</option>`).join('')}</select></label>
         </div>
-        <p class="meta" id="pf-hint" role="status"></p>
+        <p class="meta pf-hint" id="pf-hint" role="status"></p>
       </form><div id="pf-plan-view"></div>`;
-      const form = document.getElementById('profile-form');
-      form.onsubmit = event => event.preventDefault();
+      document.getElementById('profile-form').onsubmit = event => event.preventDefault();
+      document.getElementById('pf-name').onchange = event => save({name: event.target.value.trim()});
       document.getElementById('pf-major').onchange = event => { save({major: event.target.value, plan: '', passed: undefined}); render(); };
       const planSelect = document.getElementById('pf-plan');
       if (planSelect) planSelect.onchange = event => { save({plan: event.target.value}); render(); };
@@ -283,46 +284,55 @@
         save({entryTerm: value});
         const guess = suggestSemester(value, data.current_term);
         const hint = document.getElementById('pf-hint');
-        if (guess) {
-          hint.innerHTML = `From entry term ${escape(value)} to term ${data.current_term} you are probably in semester ${guess}. <button type="button" class="text-button" id="pf-use-guess">Use semester ${guess}</button>`;
+        if (guess && guess !== Number(profile.semester)) {
+          hint.innerHTML = `Probably semester ${guess}. <button type="button" class="text-button" id="pf-use-guess">Use it</button>`;
           document.getElementById('pf-use-guess').onclick = () => { save({semester: guess}); render(); };
-        } else hint.textContent = value ? 'Use a three-digit term code such as 251.' : '';
+        } else hint.textContent = value && !guess ? 'Use a three-digit term code such as 251.' : '';
       };
       document.getElementById('pf-semester').onchange = event => { save({semester: event.target.value ? Number(event.target.value) : ''}); planView(); };
       entry.oninput();
       planView();
       host.append(dataPanel(render));
+      const out = document.createElement('p');
+      out.className = 'pf-logout';
+      out.innerHTML = '<button type="button" class="text-button" id="pf-logout">Log out</button> <span class="meta">Removes this profile from the device. Your practice progress stays.</span>';
+      out.querySelector('button').onclick = () => { store.logout(); location.href = url('./'); };
+      host.append(out);
     }
 
     function planView() {
       const view = document.getElementById('pf-plan-view');
       const current = plan();
       const semester = Number(profile.semester);
-      if (!current || !profile.major) { view.innerHTML = '<p class="notice">Choose your major to see suggestions.</p>'; return; }
+      if (!current || !profile.major) { view.innerHTML = '<p class="meta">Choose your major to see suggestions.</p>'; return; }
       const names = new Set(current.semesters.flat().map(course => course.id));
       const before = new Set(current.semesters.slice(0, Math.max(semester - 1, 0)).flat().map(course => course.id));
       const passed = new Set(Array.isArray(profile.passed) ? profile.passed.filter(id => names.has(id)) : before);
       const mine = new Set(store.myCourses().map(row => row.id));
-      const card = (course, extra = '') => `<li class="rec-row"><a href="${escape(url(`courses/${course.id}/`))}"><span class="mini-code">${course.code}</span><span>${escape(course.title)}</span></a><small>${course.credits} cr.${extra}</small><button type="button" class="button quiet add-course" data-course="${course.id}" aria-pressed="${mine.has(course.id)}">${mine.has(course.id) ? 'Added ✓' : 'Add to My courses'}</button></li>`;
+      const row = course => `<li class="rec-row"><a href="${escape(url(`courses/${course.id}/`))}"><span class="mini-code">${course.code}</span><span>${escape(course.title)}</span></a><small>${course.credits} cr.</small><button type="button" class="button quiet add-course" data-course="${course.id}" aria-pressed="${mine.has(course.id)}">${mine.has(course.id) ? 'Added ✓' : 'Add'}</button></li>`;
       const thisTerm = semester ? (current.semesters[semester - 1] || []).filter(course => !passed.has(course.id)) : [];
       const behind = semester ? current.semesters.slice(0, semester - 1).flat().filter(course => !passed.has(course.id)) : [];
       const groups = current.semesters.map((courses, index) => courses.length ? `<fieldset class="passed-group"><legend>${semesterLabel(index + 1)}</legend>${courses.map(course => `<label><input type="checkbox" value="${course.id}" ${passed.has(course.id) ? 'checked' : ''}> ${course.code} <small>${escape(course.title)}</small></label>`).join('')}</fieldset>` : '').join('');
-      view.innerHTML = `<p class="meta plan-note">Suggestions come from the <a href="${escape(current.source_url)}">${escape(current.option)} plan (${escape(current.revision_label)})</a>. Plans change between years, so confirm with your advisor.</p>
-        <section class="course-section" aria-labelledby="rec-heading"><div class="section-title"><h2 id="rec-heading">${semester ? `Recommended for semester ${semester}` : 'Recommended courses'}</h2>${thisTerm.length ? '<button type="button" class="button primary" id="add-all">Add all to My courses</button>' : ''}</div>
-        ${!semester ? '<p class="notice">Choose your current semester to see what the plan schedules now.</p>' : thisTerm.length ? `<ul class="compare-list rec-list">${thisTerm.map(course => card(course)).join('')}</ul>` : '<p class="meta">Nothing left in this semester of the plan.</p>'}
-        ${behind.length ? `<h3>Earlier semesters not ticked as passed</h3><ul class="compare-list rec-list">${behind.map(course => card(course)).join('')}</ul>` : ''}</section>
-        <section class="course-section" aria-labelledby="passed-heading"><div class="section-title"><h2 id="passed-heading">Courses you have passed</h2>${semester > 1 ? `<button type="button" class="button quiet" id="tick-before">Tick everything before semester ${semester}</button>` : ''}</div>${groups}</section>`;
+      view.innerHTML = `<section class="pf-section" aria-labelledby="rec-heading"><div class="pf-head"><h2 id="rec-heading">${semester ? `Semester ${semester}` : 'Recommended courses'}</h2>${thisTerm.length ? '<button type="button" class="button quiet" id="add-all">Add all</button>' : ''}</div>
+        ${!semester ? '<p class="meta">Choose your semester to see what the plan schedules now.</p>' : thisTerm.length ? `<ul class="rec-list">${thisTerm.map(row).join('')}</ul>` : '<p class="meta">Nothing left in this semester.</p>'}</section>
+        ${behind.length ? `<details class="pf-more" id="pf-behind" ${open.behind ? 'open' : ''}><summary>Earlier courses not ticked as passed (${behind.length})</summary><ul class="rec-list">${behind.map(row).join('')}</ul></details>` : ''}
+        <details class="pf-more" id="pf-passed" ${open.passed ? 'open' : ''}><summary>Courses you have passed (${passed.size})</summary>${semester > 1 ? `<button type="button" class="text-button" id="tick-before">Tick everything before semester ${semester}</button>` : ''}${groups}</details>
+        <p class="meta plan-note">From the <a href="${escape(current.source_url)}">${escape(current.option)} plan (${escape(current.revision_label)})</a>. Plans change between years, so confirm with your advisor.</p>`;
       view.querySelectorAll('.add-course').forEach(button => button.onclick = () => {
         if (mine.has(button.dataset.course)) store.removeCourse(button.dataset.course); else store.addCourse(button.dataset.course);
         planView();
       });
+      for (const [name, id] of [['behind', 'pf-behind'], ['passed', 'pf-passed']]) {
+        const details = document.getElementById(id);
+        if (details) details.ontoggle = () => { open[name] = details.open; };
+      }
       const addAll = document.getElementById('add-all');
       if (addAll) addAll.onclick = () => { thisTerm.forEach(course => store.addCourse(course.id)); planView(); };
       const tick = document.getElementById('tick-before');
       if (tick) tick.onclick = () => { save({passed: [...before]}); planView(); };
       view.querySelectorAll('.passed-group input').forEach(box => box.onchange = () => {
-        const checked = [...view.querySelectorAll('.passed-group input:checked')].map(input => input.value);
-        save({passed: checked});
+        open.passed = true;
+        save({passed: [...view.querySelectorAll('.passed-group input:checked')].map(input => input.value)});
         planView();
       });
     }
@@ -344,25 +354,35 @@
     function render() {
       const rows = store.myCourses().filter(row => info[row.id]);
       const options = Object.entries(info).filter(([id]) => !rows.some(row => row.id === id)).sort(([a], [b]) => a.localeCompare(b));
-      host.innerHTML = `<section class="course-section my-toolbar"><form id="mc-add-form" class="my-add"><label><span>Add a course</span><input id="mc-add" list="mc-options" placeholder="ICS 108" autocomplete="off"></label><datalist id="mc-options">${options.map(([id, item]) => `<option value="${item.code}">${escape(item.title)}</option>`).join('')}</datalist><button class="button quiet" type="submit">Add</button></form>
-        <p class="notice" id="mc-message" role="status" hidden></p><a class="text-link" href="${escape(url('profile/'))}">Choose courses from your degree plan</a></section>
+      host.innerHTML = `<div class="my-toolbar"><button type="button" class="button primary" id="mc-add-open">+ Add course</button><a class="text-link" href="${escape(url('profile/'))}">Choose from my degree plan</a></div>
         <div class="my-grid" id="my-grid"></div><section class="course-section" id="materials-shelf" aria-labelledby="materials-heading"><h2 id="materials-heading">Materials</h2><div id="materials-list"></div></section>
         <section class="course-section" id="calendar-panel"><h2>Calendar</h2><p class="meta">Download exam dates and a daily practice reminder for courses that have an exam date. Practice reminders repeat until the day before the exam.</p><div class="card-actions"><label class="inline-field"><span>Reminder time</span><input type="time" id="reminder-time" value="${reminderTime}"></label><button type="button" class="button primary" id="calendar-download">Download calendar (.ics)</button></div><p class="notice" id="calendar-message" role="status" hidden></p></section>`;
       const grid = document.getElementById('my-grid');
       if (!rows.length) grid.innerHTML = '<div class="course-section"><h2>No courses yet</h2><p>Add the courses you are taking this term to see practice, old exams and exam countdowns in one place.</p></div>';
       for (const row of rows) grid.append(card(row));
       materials(rows);
-      document.getElementById('mc-add-form').onsubmit = event => {
-        event.preventDefault();
-        const message = document.getElementById('mc-message');
-        const typed = document.getElementById('mc-add').value.toLowerCase().replace(/\s+/g, '');
-        const match = Object.entries(info).find(([id]) => id === typed);
-        if (!match) { message.textContent = 'No archive course matches that code.'; message.hidden = false; return; }
-        store.addCourse(match[0]);
-        render();
-      };
+      document.getElementById('mc-add-open').onclick = () => addDialog(options);
       document.getElementById('reminder-time').onchange = event => { reminderTime = event.target.value || '20:00'; };
       document.getElementById('calendar-download').onclick = calendar;
+    }
+
+    function addDialog(options) {
+      const form = document.createElement('form');
+      form.id = 'mc-add-form';
+      form.className = 'login-form';
+      form.noValidate = true;
+      form.innerHTML = `<label><span>Course code</span><input id="mc-add" list="mc-options" placeholder="ICS 108" autocomplete="off" autofocus></label><datalist id="mc-options">${options.map(([id, item]) => `<option value="${item.code}">${escape(item.title)}</option>`).join('')}</datalist>
+        <p class="notice" id="mc-message" role="alert" hidden></p><div class="card-actions"><button class="button primary" type="submit">Add</button><button type="button" class="button quiet" data-cancel>Cancel</button></div>`;
+      const dialog = window.KfupmUI.modal({title: 'Add a course', body: form});
+      form.querySelector('[data-cancel]').onclick = dialog.close;
+      form.onsubmit = event => {
+        event.preventDefault();
+        const typed = form.querySelector('#mc-add').value.toLowerCase().replace(/\s+/g, '');
+        if (!info[typed]) { const message = form.querySelector('#mc-message'); message.textContent = 'No archive course matches that code.'; message.hidden = false; return; }
+        store.addCourse(typed);
+        dialog.close();
+        render();
+      };
     }
 
     function card(row) {

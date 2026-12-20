@@ -1068,8 +1068,7 @@ def profile_data(courses, majors, plans):
                 index = (int(match[1]) - 1) * 2 + int(match[2]) - 1
                 semesters[index].append({key: course[key] for key in ('id', 'code', 'title', 'credits')})
         plan_rows[plan['id']] = {key: plan[key] for key in ('id', 'major_id', 'option', 'revision_label', 'source_url')} | {'semesters': semesters}
-    needed = {course['id'] for plan in plan_rows.values() for semester in plan['semesters'] for course in semester}
-    needed |= {cid for cid, course in courses.items() if course['exams']}
+    needed = set(courses)  # any archived course can be added to My courses
     info = {}
     for cid in sorted(needed):
         course = courses[cid]
@@ -1313,7 +1312,7 @@ def feedback_link(site):
 
 
 def service_worker(root, assets, stamp):
-    core = ['./', *assets.values(), 'assets/fonts/latin-modern-regular.woff2', 'assets/kfupm-seal.png', 'search-index.json']
+    core = ['./', *assets.values(), 'assets/fonts/latin-modern-regular.woff2', 'assets/kfupm-seal.png', 'search-index.json', 'majors.json']
     template = (root/'assets'/'sw.template.js').read_text(encoding='utf-8')
     return template.replace('__VERSION__', stamp).replace('__CORE__', json.dumps(core))
 
@@ -1343,7 +1342,7 @@ def shell(root, assets, page, title, content, site, base='', data=None, canonica
         ('saved', base+'saved/', 'Saved'),
         ('completion', base+'completion/', 'Completion'),
     )
-    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics","department","major","exam-hub","exam-static") and name=="catalog" else ""}{" data-dev-only" if name in DEV_ONLY_PAGES else ""} href="{href}">{label}</a>' for name,href,label in nav_links)
+    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics","department","major","exam-hub","exam-static") and name=="catalog" else ""}{" data-dev-only" if name in DEV_ONLY_PAGES else ""}{" hidden data-needs-mistakes" if name=="mistakes" else ""} href="{href}">{label}</a>' for name,href,label in nav_links)
     tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'FEEDBACK':feedback_link(site),'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
     tokens.update(assets)
     template = (root/'layouts/base.html').read_text(encoding='utf-8')
@@ -1358,7 +1357,7 @@ def redirect(output, old, new, label='the course archive'):
 
 def fingerprint_assets(output):
     """Publish names tied to the CSS and JS bytes used by this release."""
-    names = {'STYLE':'style.css','STORE':'store.js','REPORT':'report.js','STUDY':'study.js','PALETTE':'palette.js','APP':'app.js','EXAM':'exam.js','MATH_CONFIG':'math-config.js'}
+    names = {'STYLE':'style.css','STORE':'store.js','REPORT':'report.js','STUDY':'study.js','PALETTE':'palette.js','LOGIN':'login.js','APP':'app.js','EXAM':'exam.js','MATH_CONFIG':'math-config.js'}
     paths = {}
     for token, name in names.items():
         source = output/'assets'/name
@@ -1414,7 +1413,7 @@ def build(root=ROOT):
     profile = profile_data(courses, majors, plans)
     profile.update({'courses': study, 'current_term': current_term(courses), 'terms': terms})
     (output/'profile').mkdir()
-    profile_page = ('<section class="page-intro"><h1>Profile</h1><p>Tell the site your major and where you are in the degree plan to get course suggestions. Everything stays in this browser.</p></section>'
+    profile_page = ('<section class="page-intro compact-intro"><h1>Profile</h1><p>Saved in this browser only.</p></section>'
                     '<div id="profile-view"><p class="notice">Loading your profile…</p></div>')
     (output/'profile/index.html').write_text(shell(root,assets,'profile','Profile',profile_page,site,'../',profile,'profile/',desc='Choose your major and semester to get course suggestions from the degree plan.',noindex=True),encoding='utf-8')
     (output/'my-courses').mkdir()
@@ -1534,6 +1533,8 @@ def build(root=ROOT):
         sitemap.append((f'majors/{major["id"]}/', data_date))
     entries = ''.join(f'<url><loc>{escape(site_url + path)}</loc>{f"<lastmod>{date}</lastmod>" if date else ""}</url>' for path, date in sitemap)
     (output/'search-index.json').write_text(json.dumps([[course['code'], course['title'], f'courses/{cid}/'] for cid, course in sorted(courses.items())], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (output/'majors.json').write_text(json.dumps({'current_term': current_term(courses), 'majors': [{'id': major['id'], 'title': major['title']} for major in majors]}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    shutil.copyfile(output/'assets'/'favicon.ico', output/'favicon.ico')
     stamp = hashlib.sha256(''.join(sorted(assets.values())).encode()).hexdigest()[:12]
     (output/'sw.js').write_text(service_worker(root, assets, stamp), encoding='utf-8')
     (output/'sitemap.xml').write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{entries}</urlset>',encoding='utf-8')

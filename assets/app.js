@@ -121,10 +121,9 @@
     profileBanner();
   }
 
-  // First visit: offer the profile once. Skipping is remembered; nothing is required.
+  // The first-visit login window lives in login.js; this only adds the continue strip.
   function profileBanner() {
     const store = window.KfupmStore;
-    const mine = store.profile();
     const recent = store.recent();
     const hero = document.querySelector('.page-intro');
     if (recent && /^courses\/[a-z]+\d{3}\/[\w\-./?=&%#:]*$/.test(recent.href) && typeof recent.title === 'string') {
@@ -134,12 +133,6 @@
       strip.innerHTML = `<span class="meta">Continue where you left off</span><a class="button primary" href="${escape(url(recent.href))}">${escape(recent.title)}</a>`;
       hero.after(strip);
     }
-    if (mine.major || mine.skipped) return;
-    const banner = document.createElement('aside');
-    banner.className = 'profile-banner course-section';
-    banner.innerHTML = `<div><strong>Set up your profile</strong><p class="meta">Pick your major and entry term to get course suggestions. It takes a few seconds and stays in this browser.</p></div><div class="card-actions"><a class="button primary" href="${escape(url('profile/'))}">Set up profile</a><button type="button" class="button quiet" id="skip-profile">Skip</button></div>`;
-    (document.querySelector('.continue-strip') || hero).after(banner);
-    banner.querySelector('#skip-profile').onclick = () => { store.setProfile({skipped: true}); banner.remove(); };
   }
 
   function saved() {

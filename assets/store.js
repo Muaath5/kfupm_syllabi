@@ -336,6 +336,9 @@
     myCourses, addCourse, removeCourse, setGoal, setUserDate, answeredToday, infiniteState,
     profile: () => read().profile,
     setProfile: patch => update(data => { Object.assign(data.profile, patch); }),
+    // "Logged in" only means a profile exists on this device; there is no server account.
+    loggedIn: () => Boolean(read().profile.major),
+    logout: () => update(data => { data.profile = {skipped: true}; }),
     remember: recent => update(data => { data.recent = {...recent, t: Date.now()}; }),
     recent: () => read().recent,
   };

@@ -43,7 +43,14 @@ class BuildTests(unittest.TestCase):
         self.assertEqual({p['id']:p['credits'] for p in self.plans if p['id'] in {'cs_summer_2026','swe_summer_2026','coe_summer_2026'}}, {'cs_summer_2026':129,'swe_summer_2026':129,'coe_summer_2026':128})
 
     def test_term_data_slot_and_profile_data(self):
-        self.assertEqual(build.load_terms(ROOT, self.courses), {})
+        shipped = build.load_terms(ROOT, self.courses)
+        self.assertEqual(set(shipped), {261})
+        finals = shipped[261]['finals']
+        self.assertGreater(len(finals), 150)
+        self.assertEqual(finals['ics202'], {'date': '2026-12-21', 'time': '19:00'})
+        self.assertEqual(finals['math102'], {'date': '2026-12-24', 'time': '19:00'})
+        self.assertTrue(all('2026-12-13' <= row['date'] <= '2026-12-24' for row in finals.values()))
+        self.assertEqual(shipped[261]['source_url'], 'https://registrar.kfupm.edu.sa/exams-grades/final-exam-schedule/')
         self.assertEqual(build.current_term(self.courses), 261)
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

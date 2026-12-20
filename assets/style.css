@@ -337,10 +337,8 @@ html[data-dev="1"] [data-non-dev] { display: none !important; }
 .majors-cell { font: .8rem var(--mono); }
 
 /* Profile, My courses and the home strip */
-.profile-banner, .continue-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 14px 18px; margin-bottom: 14px; }
+.continue-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 14px 18px; margin-bottom: 14px; }
 .continue-strip { border: 1px solid var(--line); border-radius: 12px; background: var(--tint); }
-.profile-banner p { margin: 2px 0 0; }
-.rec-list li { align-items: center; }
 .rec-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
 .passed-group { border: 0; border-top: 1px solid var(--line); padding: 8px 0; margin: 0; min-inline-size: 0; }
 .passed-group legend { font-weight: 700; padding: 0 8px 0 0; }
@@ -348,8 +346,6 @@ html[data-dev="1"] [data-non-dev] { display: none !important; }
 .data-import { display: grid; gap: 8px; margin-top: 14px; }
 .data-import fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .data-import label { display: flex; gap: 8px; align-items: center; }
-.my-add { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
-.my-add label { display: grid; gap: 4px; }
 .my-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-bottom: 14px; }
 .my-card { display: grid; gap: 10px; align-content: start; padding: 16px 18px; }
 .my-card h2 { margin: 0; font-size: 1.15rem; }
@@ -378,3 +374,51 @@ html[data-dev="1"] [data-non-dev] { display: none !important; }
 [role=listbox] a[aria-selected='true'], [role=listbox] a:hover { background: var(--tint); }
 .palette-hint, .palette-empty { margin: 0; padding: 0 4px; }
 #palette-open svg { width: 22px; height: 22px; }
+
+/* Header account, dialogs, compact profile */
+.site-header { justify-content: flex-start; }
+.account-slot { margin-inline-start: auto; display: flex; align-items: center; }
+.login-button { min-height: 40px; padding: 0 16px; }
+.account-chip { display: inline-flex; align-items: center; gap: 6px; max-width: 12rem; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 20px; color: var(--text); text-decoration: none; font-size: .95rem; }
+.account-chip svg { width: 18px; height: 18px; flex: none; }
+.account-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.account-chip:hover { background: var(--tint); }
+.modal { position: fixed; inset: 0; z-index: 60; display: grid; justify-items: center; align-items: start; padding: 10vh 12px 0; }
+.modal-backdrop { position: absolute; inset: 0; background: #0009; }
+.modal-box { position: relative; width: min(380px, 100%); background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px 16px; box-shadow: 0 12px 40px #0006; }
+.modal-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+.modal-head h2 { margin: 0; font-size: 1.1rem; }
+.modal-close { width: 36px; min-width: 36px; min-height: 36px; font-size: 1.4rem; line-height: 1; }
+.login-form { display: grid; gap: 10px; }
+.login-form p { margin: 0; }
+.login-form label { display: grid; gap: 2px; }
+.login-form label > span:first-child { margin: 0; }
+.login-form input, .login-form select { width: 100%; min-height: 40px; }
+.login-form small { color: var(--muted); font-size: .8rem; }
+.my-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 14px; }
+.pf-card { max-width: 720px; margin-bottom: 10px; }
+.pf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; }
+.pf-grid label { display: grid; gap: 1px; font-size: .85rem; }
+.pf-grid label > span:first-child { margin: 0; }
+.pf-grid input, .pf-grid select { min-height: 34px; width: 100%; padding: 0 8px; font-size: .92rem; }
+.pf-hint { min-height: 1.3em; margin: 4px 0 0; font-size: .85rem; }
+.pf-hint .text-button { font-size: inherit; }
+#profile-view { max-width: 720px; font-size: .95rem; }
+#profile-view .pf-section { margin-bottom: 8px; }
+.pf-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pf-head h2 { font-size: 1.05rem; margin: 0; }
+.pf-head .button, .rec-row .button { min-height: 30px; padding: 0 12px; font-size: .85rem; }
+.rec-list { list-style: none; margin: 6px 0; padding: 0; display: grid; gap: 2px; }
+.rec-row { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 4px 10px; padding: 3px 0; border-bottom: 1px solid var(--line); }
+.rec-row a { display: flex; gap: 8px; align-items: baseline; color: var(--text); text-decoration: none; min-width: 0; }
+.rec-row a span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mini-code { font-family: var(--mono); font-size: .85rem; min-width: 5.2em; color: var(--green); }
+.pf-more { border-top: 1px solid var(--line); padding: 6px 0; }
+.pf-more > summary { cursor: pointer; font-weight: 700; font-size: .95rem; }
+.plan-note, .pf-logout { font-size: .8rem; margin: 8px 0; }
+.passed-group { font-size: .88rem; }
+.passed-group label { min-height: 28px; }
+@media (max-width: 560px) { .account-chip { max-width: 7rem; } .login-button { padding: 0 12px; } }
+.compact-intro { margin-bottom: 8px; padding-block: 8px; }
+.compact-intro h1 { font-size: 1.5rem; margin: 0 0 2px; }
+.compact-intro p { margin: 0; font-size: .9rem; }
