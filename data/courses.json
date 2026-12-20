@@ -1038,31 +1038,31 @@
     "quizzes": [
       {
         "term": 261,
-        "title": "Quiz 1 — Complexity analysis (V1)",
+        "title": "Quiz 1 — Complexity analysis",
         "instructor": "Qasim Umer",
         "file": "quizzes/261_Quiz1.pdf"
       },
       {
         "term": 261,
-        "title": "Quiz 2 — Linked lists, stacks and queues (V1)",
+        "title": "Quiz 2 — Linked lists, stacks and queues",
         "instructor": "Qasim Umer",
         "file": "quizzes/261_Quiz2.pdf"
       },
       {
         "term": 261,
-        "title": "Quiz 3 — AVL trees and heaps (V2)",
+        "title": "Quiz 3 — AVL trees and heaps",
         "instructor": "Qasim Umer",
         "file": "quizzes/261_Quiz3.pdf"
       },
       {
         "term": 261,
-        "title": "Quiz 4 — B-trees, hashing and Huffman coding (V1; page 4 missing)",
+        "title": "Quiz 4 — B-trees, hashing and compression",
         "instructor": "Qasim Umer",
         "file": "quizzes/261_Quiz4.pdf"
       },
       {
         "term": 261,
-        "title": "Quiz 5 — Graph traversals and Dijkstra (V2)",
+        "title": "Quiz 5 — Graph traversals and Dijkstra",
         "instructor": "Qasim Umer",
         "file": "quizzes/261_Quiz5.pdf"
       }
@@ -1316,6 +1316,13 @@
         "id": "ics343-exam-review",
         "title": "ICS343 exam coverage and source notes",
         "file": "archive_notes/exam-review.md"
+      }
+    ],
+    "slides": [
+      {
+        "term": 261,
+        "title": "Lecture slides (Telegram channel)",
+        "url": "https://t.me/ICS343_KFUPM/12545"
       }
     ]
   },
