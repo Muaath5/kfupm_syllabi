@@ -1,0 +1,602 @@
+[
+  {
+    "question_text": "Which one of the following molecules will have both dispersion forces and dipole-dipole intermolecular forces?",
+    "options": [
+      "HCl",
+      "BCl₃",
+      "Br₂",
+      "H₂",
+      "CO₂"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "HCl is a polar molecule, so it has dipole-dipole forces as well as dispersion forces. BCl₃, Br₂, H₂ and CO₂ are nonpolar and have only dispersion forces."
+    ]
+  },
+  {
+    "question_text": "Find the molality (m) of a 1.37 M citric acid (C₆H₈O₇) solution in water. The density of the solution is 1.12 g/cm³.",
+    "options": [
+      "1.60 m",
+      "1.22 m",
+      "1.17 m",
+      "1.72 m",
+      "1.90 m"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Take 1 L of solution: it contains 1.37 mol × 192.1 g/mol = 263.2 g of citric acid and has a mass of 1120 g. The water is 1120 − 263.2 = 856.8 g = 0.8568 kg. m = 1.37 ÷ 0.8568 = 1.60 mol/kg."
+    ]
+  },
+  {
+    "question_text": "The solubility of CO₂ gas in water at 25 °C and 0.96 atm is 0.034 mol/L. What is its solubility under atmospheric conditions? Assume that CO₂ gas obeys Henry’s law. (The partial pressure of CO₂ in air is 0.00030 atm.)",
+    "options": [
+      "1.1 × 10⁻⁵ mol/L",
+      "3.3 × 10⁻⁴ mol/L",
+      "4.0 × 10⁻⁴ mol/L",
+      "5.7 × 10⁻⁴ mol/L",
+      "2.2 × 10⁻⁵ mol/L"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Henry's law: S₁/P₁ = S₂/P₂. S₂ = 0.034 mol/L × 0.00030 atm ÷ 0.96 atm = 1.1 × 10⁻⁵ mol/L."
+    ]
+  },
+  {
+    "question_text": "A solution is prepared by dissolving 396 g of sucrose (C₁₂H₂₂O₁₁) in 624 g of water. What is the vapor pressure of this solution at 30.0 °C? (The vapor pressure of water at 30.0 °C is 31.8 mmHg.)",
+    "options": [
+      "30.8 mmHg",
+      "28.5 mmHg",
+      "96.8 mmHg",
+      "11.6 mmHg",
+      "25.5 mmHg"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Sucrose, 396 g ÷ 342.3 = 1.157 mol. Water, 624 g ÷ 18.02 = 34.63 mol. The mole fraction of water is 34.63 ÷ 35.79 = 0.9677. P = 0.9677 × 31.8 mmHg = 30.8 mmHg."
+    ]
+  },
+  {
+    "question_text": "A solution contains 55.0 g of an unknown molecular compound in 250 g of water and freezes at −2.34 °C. Calculate the approximate molar mass of the unknown compound. (Kf of water = 1.86 °C/m)",
+    "options": [
+      "175 g/mol",
+      "1.26 g/mol",
+      "277 g/mol",
+      "10.9 g/mol",
+      "43.6 g/mol"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "ΔTf = 2.34 °C, so m = 2.34 ÷ 1.86 = 1.258 mol/kg. Moles of solute = 1.258 × 0.250 kg = 0.3145 mol. M = 55.0 g ÷ 0.3145 mol = 175 g/mol."
+    ]
+  },
+  {
+    "question_text": "Calculate the osmotic pressure of a 0.0500 M MgSO₄ solution at 20.5 °C. Assume there is no ion pairing.",
+    "options": [
+      "2.41 atm",
+      "1.23 atm",
+      "3.69 atm",
+      "0.410 atm",
+      "0.615 atm"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "MgSO₄ gives 2 ions (i = 2). π = iMRT = 2 × 0.0500 × 0.08206 × 293.65 = 2.41 atm."
+    ]
+  },
+  {
+    "question_text": "Which substance among the following shows the strongest intermolecular interactions?",
+    "options": [
+      "(CH₃)₃C–OH (tert-butanol)",
+      "CH₃–O–CH₂–CH₃ (ethyl methyl ether)",
+      "CH₃–N=N–SH",
+      "CH₃–C(=O)–O–CH₃ (methyl acetate)",
+      "CH₃–CF₃"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Only A (tert-butanol) has an O–H bond, so it can hydrogen bond. B is an ether, C has an N=N–S–H group with a weakly polar S–H, D is an ester, and E has only polar C–F bonds. Hydrogen bonding gives the strongest interactions."
+    ]
+  },
+  {
+    "question_text": "An unknown compound exhibits a vapor pressure of 255 mmHg at 25.5 °C. Using the Clausius–Clapeyron equation, determine the temperature at which its vapor pressure increases to 434 mmHg. The heat of vaporization (ΔHvap) of the unknown compound is 18.2 kJ/mol.",
+    "options": [
+      "48.8 °C",
+      "42.8 °C",
+      "46.8 °C",
+      "50.8 °C",
+      "44.8 °C"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "ln(P₂/P₁) = (ΔHvap/R)(1/T₁ − 1/T₂). ln(434/255) = 0.5318 = (18200/8.314)(1/298.65 − 1/T₂). 1/T₂ = 0.0033484 − 0.0002429 = 0.0031055, so T₂ = 322.0 K = 48.9 °C, which is the closest choice (48.8 °C)."
+    ]
+  },
+  {
+    "question_text": "Palladium (Pd) crystallizes in face-centered cubic (FCC) cells. The unit cell length is found to be 3.890 Å. Determine the density of the Pd crystal.",
+    "options": [
+      "12.0 g/cm³",
+      "16.6 g/cm³",
+      "4.64 g/cm³",
+      "6.64 g/cm³",
+      "10.6 g/cm³"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "FCC has 4 atoms per unit cell. Mass = 4 × 106.42 ÷ 6.022 × 10²³ = 7.07 × 10⁻²² g. Volume = (3.890 × 10⁻⁸ cm)³ = 5.886 × 10⁻²³ cm³. Density = 12.0 g/cm³."
+    ]
+  },
+  {
+    "question_text": "Which of the following crystals is held together by dispersion forces only?",
+    "options": [
+      "Iodine (I₂)",
+      "Sodium chloride (NaCl)",
+      "Diamond",
+      "Copper (Cu)",
+      "Ice"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Solid iodine is a molecular crystal of nonpolar I₂ molecules held by dispersion forces. NaCl is ionic, diamond is covalent network, Cu is metallic, and ice has hydrogen bonds."
+    ]
+  },
+  {
+    "question_text": "How much heat (kJ) is needed to convert 866 g of ice at −15 °C to steam at 146 °C? The specific heats of ice and steam are 2.03 and 1.99 J/g·°C, respectively. For H₂O, ΔHfus = 6.01 kJ/mol and ΔHvap = 40.7 kJ/mol.",
+    "options": [
+      "2.72 × 10³ kJ",
+      "3.72 × 10³ kJ",
+      "4.72 × 10³ kJ",
+      "5.72 × 10³ kJ",
+      "6.72 × 10³ kJ"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "866 g is 48.07 mol. Ice −15 to 0 °C: 866 × 2.03 × 15 = 26.4 kJ. Melting: 48.07 × 6.01 = 288.9 kJ. Water 0 to 100 °C: 866 × 4.184 × 100 = 362.3 kJ. Vaporizing: 48.07 × 40.7 = 1956.5 kJ. Steam 100 to 146 °C: 866 × 1.99 × 46 = 79.3 kJ. Total 2.72 × 10³ kJ."
+    ]
+  },
+  {
+    "question_text": "Heat of sublimation can approximately be determined by adding together:",
+    "options": [
+      "heat of fusion and heat of vaporization",
+      "heat of fusion and heat of condensation",
+      "heat of freezing and heat of condensation",
+      "heat of freezing and heat of vaporization",
+      "heat of deposition and heat of vaporization"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Sublimation is solid to gas, which is melting followed by vaporization. ΔHsub ≈ ΔHfus + ΔHvap."
+    ]
+  },
+  {
+    "question_text": "According to the VSEPR model, which one of the following is the correct molecular geometry of the IBr₅ molecule?",
+    "options": [
+      "square pyramidal",
+      "trigonal pyramidal",
+      "trigonal bipyramidal",
+      "square planar",
+      "seesaw"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "IBr₅ has 5 bonding pairs and 1 lone pair on I, an octahedral arrangement of 6 domains. The shape is square pyramidal."
+    ]
+  },
+  {
+    "question_text": "Which of the following molecules has polar bonds but overall molecule is nonpolar?",
+    "options": [
+      "XeF₄",
+      "SF₄",
+      "IBr₅",
+      "CO",
+      "CHF₃"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "XeF₄ is square planar with 2 lone pairs opposite each other. The Xe–F bond dipoles cancel and the molecule is nonpolar. SF₄, IBr₅ and CHF₃ are polar, and CO is a polar diatomic."
+    ]
+  },
+  {
+    "question_text": "How many unbonded pairs of electrons are present in the following molecular structure, which obeys the octet rule?\n\n![Structural formula H–N=N–C(=O)–C≡C–H.](assets/251_final/q15.webp)",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1",
+      "0"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Lone pairs: the oxygen has 2, and each of the two nitrogens has 1. There are 4 lone pairs, and the carbons and hydrogens have none."
+    ]
+  },
+  {
+    "question_text": "Give the correct hybridization of the numbered atoms in the structure.\n\n![A six-membered ring containing C, C, N, C and O, with a triple bond from the top carbon (atom 1) to its neighbor, a C=N double bond in the ring (atom 2 is the nitrogen), and the ring oxygen labeled 3. Hydrogens are on the other ring carbons.](assets/251_final/q16.webp)",
+    "options": [
+      "1. sp, 2. sp², 3. sp³",
+      "1. sp², 2. sp², 3. sp³",
+      "1. sp, 2. sp², 3. sp²",
+      "1. sp², 2. sp, 3. sp³",
+      "1. sp, 2. sp, 3. sp³"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "Atom 1 is a carbon in a triple bond, so sp. Atom 2 is a nitrogen in a C=N double bond, so sp². Atom 3 is an oxygen with two single bonds and two lone pairs, so sp³."
+    ]
+  },
+  {
+    "question_text": "The VSEPR theory mainly based on one of the following interactions:",
+    "options": [
+      "repulsion of bonded and unbonded electrons",
+      "attractions of bonded and unbonded electrons",
+      "mixing of orbitals",
+      "molecular geometry of the molecules",
+      "magnetic properties of the molecules"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "VSEPR theory is based on the repulsion between electron domains (both bonding and lone pairs), which arrange themselves as far apart as possible."
+    ]
+  },
+  {
+    "question_text": "According to molecular orbital theory, which of the following represents the properties of the FO⁺ ion?",
+    "options": [
+      "paramagnetic with bond order of 2",
+      "diamagnetic with bond order of 2",
+      "paramagnetic with bond order of 1.5",
+      "diamagnetic with bond order of 1.5",
+      "paramagnetic with bond order of 2.5"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "FO⁺ has 7 + 6 − 1 = 12 valence electrons, like O₂. It has two unpaired electrons in π* orbitals, so it is paramagnetic. Bond order = (8 − 4)/2 = 2."
+    ]
+  },
+  {
+    "question_text": "Use the Born–Haber cycle to calculate the lattice energy of NaBr(s) from the following data:\n\n- ΔH°f of Na(g) = 177.8 kJ/mol\n- IE₁ of Na(g) = 495.9 kJ/mol\n- ΔH°f of Br(g) = 96.3 kJ/mol\n- EA of Br(g) = 325 kJ/mol\n- ΔH°f of NaBr(s) = −361.1 kJ/mol",
+    "options": [
+      "806 kJ/mol",
+      "445 kJ/mol",
+      "902 kJ/mol",
+      "481 kJ/mol",
+      "202 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "ΔHf(NaBr) = ΔHsub(Na) + IE₁(Na) + ΔHf(Br) − EA − U. −361.1 = 177.8 + 495.9 + 96.3 − 325 − U. U = 806 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Based on the electronegativity difference, which one of the following molecules has the most polar bonds?",
+    "options": [
+      "H₂O",
+      "H₂S",
+      "H₂Se",
+      "H₂Te",
+      "H₂Po"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Oxygen is the most electronegative of these group 6A elements, so the O–H bond has the largest electronegativity difference and is the most polar."
+    ]
+  },
+  {
+    "question_text": "What is the formal charge on the central selenium atom (Se) in the Lewis structure of selenium trioxide (SeO₃) that obeys the octet rule?",
+    "options": [
+      "+2",
+      "+1",
+      "0",
+      "−1",
+      "−2"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "The octet structure of SeO₃ has one Se=O and two Se–O single bonds, with Se having no lone pairs. The formal charge on Se = 6 − 0 − 4 = +2."
+    ]
+  },
+  {
+    "question_text": "Which of the following will show the resonance structure?",
+    "options": [
+      "NO₂⁻",
+      "NO⁻",
+      "XeF₄",
+      "SF₄",
+      "H₂O₂"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "NO₂⁻ has two equivalent resonance structures (N=O and N–O⁻ swap). NO⁻, XeF₄, SF₄ and H₂O₂ each have a single Lewis structure."
+    ]
+  },
+  {
+    "question_text": "In which of the following species does the central atom not obey the octet rule?\n\n- i. IF₃\n- ii. PH₃\n- iii. SBr₄",
+    "options": [
+      "i and iii only",
+      "ii and iii only",
+      "i and ii only",
+      "ii only",
+      "i only"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "IF₃ (10 electrons around I) and SBr₄ (10 around S) have expanded octets. PH₃ obeys the octet rule."
+    ]
+  },
+  {
+    "question_text": "Use the bond energies to calculate the enthalpy of reaction (ΔH°rxn) for the following reaction.\n\nCH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)\n\n| Bond | C–H | C=O | O=O | H–O |\n| --- | ---: | ---: | ---: | ---: |\n| ΔH (kJ/mol) | 414 | 799 | 498.7 | 460 |",
+    "options": [
+      "−785 kJ/mol",
+      "−839 kJ/mol",
+      "+785 kJ/mol",
+      "+85 kJ/mol",
+      "−85 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Bonds broken: 4(C–H) + 2(O=O) = 4(414) + 2(498.7) = 2653.4 kJ. Bonds formed: 2(C=O) + 4(O–H) = 2(799) + 4(460) = 3438 kJ. ΔH = 2653.4 − 3438 = −785 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Which of the following represents the ground state electron configuration of Cr in CrO₃?",
+    "options": [
+      "[Ar]3d⁰",
+      "[Ar]4s¹3d¹",
+      "[Ar]3d⁵",
+      "[Ar]4s²3d¹",
+      "[Ar]4s¹3d²"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "In CrO₃ chromium is Cr⁶⁺. Cr is [Ar]4s¹3d⁵, and losing six electrons empties both subshells: [Ar]3d⁰, which is the argon core."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is correct about metals?",
+    "options": [
+      "mostly forms cation",
+      "mostly forms anion",
+      "have a relatively large first ionization energy",
+      "have a relatively large electron affinity",
+      "effective nuclear charge of the metals increases going down in a group"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Metals mostly lose electrons to form cations. They have low ionization energies and low electron affinities."
+    ]
+  },
+  {
+    "question_text": "Calculate the wavelength associated with a ²⁰Ne⁺ ion moving at a velocity of 2.2 × 10⁵ m/s. (1 amu = 1.67 × 10⁻²⁴ g)",
+    "options": [
+      "9.1 × 10⁻¹⁴ m",
+      "9.0 × 10⁻¹⁶ m",
+      "9.0 × 10⁻¹⁸ m",
+      "9.7 × 10¹² m",
+      "8.6 × 10⁻¹³ m"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "λ = h/(mv). m = 20 amu × 1.67 × 10⁻²⁷ kg = 3.34 × 10⁻²⁶ kg. λ = 6.626 × 10⁻³⁴ ÷ (3.34 × 10⁻²⁶ × 2.2 × 10⁵) = 9.0 × 10⁻¹⁴ m."
+    ]
+  },
+  {
+    "question_text": "Which one of the following sets of quantum numbers represents the last electron of Ni in Ni(OH)₃?",
+    "options": [
+      "n = 3; ℓ = 2; mℓ = −1; ms = −½",
+      "n = 4; ℓ = 2; mℓ = −1; ms = −½",
+      "n = 3; ℓ = 1; mℓ = −1; ms = −½",
+      "n = 3; ℓ = 2; mℓ = 1; ms = +½",
+      "n = 4; ℓ = 3; mℓ = −1; ms = −½"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "In Ni(OH)₃ nickel is Ni³⁺, with the configuration [Ar]3d⁷. The last electron is a 3d electron (n = 3, ℓ = 2). The first five fill mℓ = −2 to +2 with spin up, and the sixth and seventh go into mℓ = −2 and −1 with spin down. So mℓ = −1 and ms = −½."
+    ]
+  },
+  {
+    "question_text": "A common laboratory reaction is the neutralization of an acid with a base. 50.0 mL of 0.500 M HCl at 25.0 °C is added to 50.0 mL of 0.500 M NaOH at 25.0 °C in a coffee-cup calorimeter. Determine the final temperature of the mixture. Assume that the mixture has a specific heat capacity of 4.18 J/g·°C and that the densities of the reactant solutions are both 1.00 g/mL. The heat of neutralization is H⁺(aq) + OH⁻(aq) → H₂O(l)  ΔH = −56.2 kJ/mol.",
+    "options": [
+      "28.5 °C",
+      "21.6 °C",
+      "43.3 °C",
+      "34.5 °C",
+      "38.5 °C"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Both solutions are 25.0 mmol, so 0.0250 mol of H₂O forms. q = 0.0250 × 56.2 = 1.405 kJ. For 100 g, ΔT = 1405 J ÷ (100 × 4.18) = 3.4 °C, so T ≈ 28.4 °C, which is the closest choice (28.5 °C)."
+    ]
+  },
+  {
+    "question_text": "Use Hess's law to calculate the enthalpy change for the reaction\n\nC₆H₆(l) + 15/2 O₂(g) → 6CO₂(g) + 3H₂O(l)\n\nGiven:\n\n- 6C(graphite) + 3H₂(g) → C₆H₆(l)  ΔH = +49.00 kJ/mol\n- C(graphite) + O₂(g) → CO₂(g)  ΔH = −393.5 kJ/mol\n- H₂(g) + ½O₂(g) → H₂O(l)  ΔH = −285.8 kJ/mol",
+    "options": [
+      "−3267 kJ/mol",
+      "−630.3 kJ/mol",
+      "−2598 kJ/mol",
+      "−3169 kJ/mol",
+      "−917.9 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "ΔH = −[49.00] + 6(−393.5) + 3(−285.8) = −49.00 − 2361 − 857.4 = −3267 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "A sample of propane, a component of liquefied petroleum gas (LPG), has a volume of 35.3 L at 42 °C and 922 torr. What is its volume at STP?",
+    "options": [
+      "37.1 L",
+      "30.6 L",
+      "33.6 L",
+      "25.2 L",
+      "49.2 L"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "V₂ = V₁(P₁/P₂)(T₂/T₁) = 35.3 L × (922/760) × (273.15/315.15) = 37.1 L."
+    ]
+  },
+  {
+    "question_text": "Nitrogen gas will behave most like an ideal gas",
+    "options": [
+      "at high temperature and low pressure",
+      "at high temperature and high pressure",
+      "at low temperature and high pressure",
+      "at low temperature and low pressure",
+      "at intermediate (moderate) temperature and pressure."
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Gases behave most ideally at high temperature, where particles move fast, and low pressure, where they are far apart."
+    ]
+  },
+  {
+    "question_text": "Using the Activity Series, which one of the following statements is correct?",
+    "options": [
+      "Cr can be oxidized by Ni ion",
+      "Fe can be oxidized by Al ion",
+      "Co can be oxidized by Zn ion",
+      "Mn can be oxidized by Mg ion",
+      "Na can be oxidized by K ion"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "In the activity series Cr lies above Ni, so Cr metal reduces Ni²⁺ ions and is oxidized itself. In the other options a less active metal ion cannot oxidize a more active metal."
+    ]
+  },
+  {
+    "question_text": "Find the oxidation state of bromine (Br) in Ca(BrO₄)₂.",
+    "options": [
+      "+7",
+      "+5",
+      "+9",
+      "+6",
+      "+8"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "In Ca(BrO₄)₂, Ca is +2 and the perchlorate-type ion BrO₄⁻ has charge −1. Br + 4(−2) = −1, so Br = +7."
+    ]
+  },
+  {
+    "question_text": "What is the sum of the coefficients when the following equation is balanced with the lowest whole numbers?\n\nCo + H₃PO₄ → Co₃(PO₄)₂ + H₂",
+    "options": [
+      "9",
+      "18",
+      "12",
+      "15",
+      "6"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "The balanced equation is 3Co + 2H₃PO₄ → Co₃(PO₄)₂ + 3H₂. The coefficients sum to 3 + 2 + 1 + 3 = 9."
+    ]
+  },
+  {
+    "question_text": "A compound containing C, H and O has 40.93 % carbon and 54.50 % oxygen. Calculate the molecular formula of the compound, which has an approximate molar mass of 176 g/mol.",
+    "options": [
+      "C₆H₈O₆",
+      "C₃H₄O₃",
+      "C₅H₈O₆",
+      "C₆H₆O₃",
+      "C₄H₄O₃"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The hydrogen is 100 − 40.93 − 54.50 = 4.57 %. Per 100 g: C 3.408 mol, H 4.534 mol, O 3.406 mol. The ratio is 1 : 1.33 : 1, so the empirical formula is C₃H₄O₃ (88.06 g/mol). 176 ÷ 88 = 2, so the molecular formula is C₆H₈O₆."
+    ]
+  },
+  {
+    "question_text": "Find the number of electrons, protons and neutrons in the following ion: $^{115}_{50}\\text{Sn}^{2+}$",
+    "options": [
+      "48 electrons, 50 protons and 65 neutrons",
+      "50 electrons, 48 protons and 65 neutrons",
+      "50 electrons, 50 protons and 63 neutrons",
+      "48 electrons, 48 protons and 65 neutrons",
+      "48 electrons, 50 protons and 115 neutrons"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Tin has 50 protons. The 2+ ion has 50 − 2 = 48 electrons. The neutron number is 115 − 50 = 65."
+    ]
+  },
+  {
+    "question_text": "What is the correct chemical formula for the compound iron(III) chlorite?",
+    "options": [
+      "Fe(ClO₂)₃",
+      "Fe(ClO₂)₂",
+      "Fe(ClO₃)₃",
+      "Fe(ClO₃)₂",
+      "FeCl₃"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Chlorite is ClO₂⁻. Iron(III) is Fe³⁺, so three chlorite ions are needed: Fe(ClO₂)₃."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements correctly describes a homogeneous mixture?",
+    "options": [
+      "it can be separated by physical means",
+      "its components react chemically",
+      "its components are distributed non-uniformly throughout",
+      "it produces new products on dissolving in water",
+      "It’s applicable to solid and liquid solutions only"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "A homogeneous mixture has uniform composition, but its components are not chemically bonded, so they can be separated by physical means such as distillation."
+    ]
+  },
+  {
+    "question_text": "What is the correct answer to the following computation?\n\n$$\\left[\\frac{(217-167.6)\\times3.51}{(29.78\\times29.9)+42}\\right]\\times2.55$$",
+    "options": [
+      "0.47",
+      "0.474",
+      "0.4742",
+      "0.47420",
+      "0.474201"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "217 − 167.6 = 49 (units place, 2 s.f.). × 3.51 gives 1.7 × 10². The denominator is 29.78 × 29.9 + 42 = 932. The quotient is 0.18, and × 2.55 gives 0.47 (2 significant figures)."
+    ]
+  }
+]

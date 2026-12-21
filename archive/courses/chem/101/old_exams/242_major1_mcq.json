@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "One of the following is not correct about the basic process of the Scientific Method.",
+    "options": [
+      "Law can be changed with time.",
+      "Theory can be changed with time.",
+      "Hypothesis can be revised.",
+      "Experiment is needed to test hypothesis.",
+      "A set of hypotheses can evolve into a theory."
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "A law is a summary of observed behavior that has held up in repeated experiments, so it does not change with time. Hypotheses can be revised, a theory can be refined, and a set of tested hypotheses can grow into a theory."
+    ]
+  },
+  {
+    "question_text": "The boiling point for liquid oxygen is 90.0 K. What is the boiling point in Fahrenheit?",
+    "options": [
+      "−297.7 °F",
+      "−361.4 °F",
+      "−329.4 °F",
+      "−183.0 °F",
+      "−151.0 °F"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "°C = 90.0 − 273.15 = −183.15 °C, and °F = 1.8(−183.15) + 32 = −297.7 °F."
+    ]
+  },
+  {
+    "question_text": "Which of the following is an extensive property?",
+    "options": [
+      "Volume",
+      "Density",
+      "Temperature",
+      "Pressure",
+      "Color"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "An extensive property depends on the amount of matter. Volume does, while density, temperature, pressure and colour do not."
+    ]
+  },
+  {
+    "question_text": "Calculate the value of X to the correct number of significant figures.\n\n$$X=\\left[\\frac{4.6\\times10^{-7}+3.16\\times10^{-6}}{0.834\\times10^{-5}-5.41\\times10^{-6}}\\right]+217$$",
+    "options": [
+      "218",
+      "218.2",
+      "218.24",
+      "218.235",
+      "2.2 × 10²"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Each step follows the significant-figure rules. The numerator 4.6 × 10⁻⁷ + 3.16 × 10⁻⁶ is good to 10⁻⁷, so it is 3.6 × 10⁻⁶. The denominator 0.834 × 10⁻⁵ − 5.41 × 10⁻⁶ is 2.93 × 10⁻⁶. The quotient has 2 significant figures, 1.2. Adding 217, which is known only to the units place, gives 218."
+    ]
+  },
+  {
+    "question_text": "The speed of sound in air is about 343 meter/second at room temperature. Calculate this speed in feet (ft) per hour. [1 inch = 2.54 cm; 1 feet = 12 inch].",
+    "options": [
+      "4.05 × 10⁶ ft/h",
+      "1.35 × 10⁶ ft/h",
+      "5.50 × 10⁵ ft/h",
+      "6.77 × 10⁵ ft/h",
+      "2.78 × 10⁶ ft/h"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "343 m/s × 3600 s/h ÷ 0.3048 m/ft = 4.05 × 10⁶ ft/h."
+    ]
+  },
+  {
+    "question_text": "Phosphorus (P) and chlorine (Cl) were combined to form two different compounds (PClx). The compound A contains 0.1747 g of P per gram of Cl, while the compound B contains 0.2912 g of P per gram of Cl. These compounds follow a law that expresses the relative ratio of element P in compounds A and B as:",
+    "options": [
+      "law of multiple proportions and 3:5",
+      "law of multiple proportions and 1:3",
+      "law of multiple proportions and 5:3",
+      "law of definite proportions and 3:5",
+      "law of definite proportions and 1:5"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "The mass of P per gram of Cl is 0.1747 in A and 0.2912 in B. The ratio is 0.1747 : 0.2912 = 3 : 5, a ratio of small whole numbers. Two compounds of the same elements with such a ratio illustrate the law of multiple proportions."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is correct about the rays produced by a radioactive substance?",
+    "options": [
+      "Alpha (α) rays are positively charged particles.",
+      "Alpha (α) rays are negatively charged particles.",
+      "Beta (β) rays are positively charged particles.",
+      "Beta (β) rays are neutral particles.",
+      "Gamma (γ) rays are negatively charged particles."
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Alpha rays are helium nuclei, which carry a positive charge. Beta rays are electrons (negative) and gamma rays are neutral."
+    ]
+  },
+  {
+    "question_text": "Which of the following are isotopes of a hypothetical element A?\n\n- I: $^{532}_{191}\\text{A}$\n- II: $^{532}_{193}\\text{A}$\n- III: $^{535}_{192}\\text{A}$\n- IV: $^{536}_{191}\\text{A}$\n- V: $^{535}_{190}\\text{A}$",
+    "options": [
+      "I and IV only",
+      "I, II, III and V only",
+      "III and IV only",
+      "III and V only",
+      "I and II only"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Isotopes have the same atomic number (bottom number) and different mass numbers. I and IV both have atomic number 191, and no other pair shares one."
+    ]
+  },
+  {
+    "question_text": "What is the correct chemical formula of copper(I) chromate?",
+    "options": [
+      "Cu₂CrO₄",
+      "CuCrO₄",
+      "Cu₂Cr₂O₇",
+      "Cu₂CrO",
+      "CuCrO"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Copper(I) is Cu⁺ and chromate is CrO₄²⁻. Two Cu⁺ balance one chromate, giving Cu₂CrO₄."
+    ]
+  },
+  {
+    "question_text": "Which is the correct name of the chemical formula, ClO₂?",
+    "options": [
+      "Chlorine dioxide",
+      "Chlorite ion",
+      "Monochloro dioxide",
+      "Chlorine oxide",
+      "Chlorate ion"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "ClO₂ is a molecular compound of two nonmetals, so it uses prefixes: chlorine dioxide."
+    ]
+  },
+  {
+    "question_text": "Calculate the percent composition by mass of oxygen in Ba₃(C₆H₅O₇)₂ compound.",
+    "options": [
+      "28.3 %",
+      "9.4 %",
+      "18.9 %",
+      "24.1 %",
+      "12.1 %"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The molar mass of Ba₃(C₆H₅O₇)₂ is 790.2 g/mol and it has 14 O atoms. The mass percent of oxygen is 14(16.00) ÷ 790.2 × 100 = 28.3 %."
+    ]
+  },
+  {
+    "question_text": "Balance the following equation with the smallest whole numbers and find the balancing coefficient of Ca(H₂PO₄)₂(aq).\n\nCa₅(PO₄)₃F(s) + H₂SO₄(aq) → Ca(H₂PO₄)₂(aq) + CaSO₄(aq) + HF(g)",
+    "options": [
+      "3",
+      "2",
+      "7",
+      "5",
+      "4"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The balanced equation is 2Ca₅(PO₄)₃F + 7H₂SO₄ → 3Ca(H₂PO₄)₂ + 7CaSO₄ + 2HF, so the coefficient of Ca(H₂PO₄)₂ is 3."
+    ]
+  },
+  {
+    "question_text": "How many nitrogen atoms are present in 341 g of C₃H₅N₃O₉?",
+    "options": [
+      "2.71 × 10²⁴",
+      "9.03 × 10²²",
+      "4.52 × 10²³",
+      "1.81 × 10²³",
+      "8.10 × 10²⁴"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The molar mass of C₃H₅N₃O₉ is 227.1 g/mol. 341 g is 1.50 mol. Each molecule has 3 N atoms, so the number of N atoms is 1.50 × 3 × 6.022 × 10²³ = 2.71 × 10²⁴."
+    ]
+  },
+  {
+    "question_text": "Combustion of 1.031 g of a compound, containing only carbon, hydrogen, and oxygen elements, produced 2.265 g of CO₂ and 1.236 g of H₂O. Calculate the empirical formula of the compound.",
+    "options": [
+      "C₃H₈O",
+      "C₆H₁₆O₂",
+      "C₉H₂₄O₃",
+      "C₅H₉O₂",
+      "C₂H₇O"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "From 2.265 g CO₂ there are 0.05147 mol C. From 1.236 g H₂O there are 0.1372 mol H. The remaining mass is oxygen, 1.031 − 0.618 − 0.138 = 0.275 g, or 0.01716 mol. Dividing by the smallest gives C : H : O = 3 : 8 : 1, so the empirical formula is C₃H₈O."
+    ]
+  },
+  {
+    "question_text": "A 316.0 g sample of aluminum sulfide (Al₂S₃) reacts with 493.0 g of water to produce aluminum hydroxide [Al(OH)₃] according to the reaction below. Calculate the mass of the excess reactant that remains.\n\nAl₂S₃(s) + 6H₂O(l) → 2Al(OH)₃(aq) + 3H₂S(g)",
+    "options": [
+      "265.6 g H₂O",
+      "227.4 g H₂O",
+      "164.1 g Al₂S₃",
+      "151.8 g Al₂S₃",
+      "No excess reagent found."
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "316.0 g Al₂S₃ is 2.105 mol, which needs 6 × 2.105 = 12.63 mol H₂O (227.5 g). The 493.0 g (27.36 mol) of water is in excess. Left over is 493.0 − 227.5 = 265.6 g H₂O."
+    ]
+  },
+  {
+    "question_text": "Which is a good example of weak electrolyte in the following compounds?",
+    "options": [
+      "NH₂OH(aq)",
+      "CH₃CH₂OH(aq)",
+      "HClO₃(aq)",
+      "HI(aq)",
+      "CsOH(aq)"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Hydroxylamine, NH₂OH, is a weak base and so a weak electrolyte. CH₃CH₂OH is a nonelectrolyte, and HClO₃, HI and CsOH are strong electrolytes."
+    ]
+  },
+  {
+    "question_text": "Which of the following pairs of compounds will give a precipitate when their aqueous solutions are mixed?",
+    "options": [
+      "CuBr₂ and K₂CO₃",
+      "Na₂CO₃ and H₂SO₄",
+      "BaCl₂ and KClO₃",
+      "HNO₃ and NH₄I",
+      "KCl and KNO₃"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "CuBr₂ + K₂CO₃ forms CuCO₃, which is insoluble because most carbonates are. The other pairs give only soluble salts, or gas or water."
+    ]
+  },
+  {
+    "question_text": "Identify the reducing agent in the following balanced redox reaction.\n\n5SO₃²⁻ + 2MnO₄⁻ + 6H⁺ → 5SO₄²⁻ + 2Mn²⁺ + 3H₂O",
+    "options": [
+      "SO₃²⁻",
+      "MnO₄⁻",
+      "H⁺",
+      "SO₄²⁻",
+      "Mn²⁺"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "The reducing agent is the species that is oxidized. In SO₃²⁻ → SO₄²⁻, sulfur goes from +4 to +6, so SO₃²⁻ is the reducing agent."
+    ]
+  },
+  {
+    "question_text": "A 500. mL solution of 1.60 M solution of NaNO₃ was prepared. A 250. mL of this solution was diluted to 350. mL. A 150. mL of this diluted solution was further diluted to final 285 mL solution. Find the molar concentration of the final solution.",
+    "options": [
+      "0.602 M",
+      "1.20 M",
+      "0.900 M",
+      "0.200 M",
+      "0.160 M"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "The first dilution gives 1.60 M × 250 mL ÷ 350 mL = 1.143 M. The second gives 1.143 M × 150 mL ÷ 285 mL = 0.602 M."
+    ]
+  },
+  {
+    "question_text": "What volume (in mL) of a 0.110 M NaOH(aq) base solution is needed to completely neutralize a 13.8 mL of 0.176 M H₃PO₄(aq) acid solution.",
+    "options": [
+      "66.3 ml",
+      "199 ml",
+      "22.1 ml",
+      "20.9 ml",
+      "7.3 ml"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "H₃PO₄ supplies 3 H⁺. Moles of base needed = 3 × 0.176 M × 13.8 mL = 7.29 mmol. The volume of 0.110 M NaOH is 7.29 ÷ 0.110 = 66.3 mL."
+    ]
+  }
+]

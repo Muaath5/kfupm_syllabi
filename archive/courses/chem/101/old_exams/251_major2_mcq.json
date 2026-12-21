@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "In a Torricelli barometer, a pressure of one atmosphere supports a mercury column 76 cm high (cm Hg) at 0 °C at sea level. If the diameter of the barometer tube is reduced to half, what will be the height of the mercury column at one atmosphere pressure at the same temperature?",
+    "options": [
+      "76 cm",
+      "38 cm",
+      "152 cm",
+      "114 cm",
+      "19 cm"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "The height of a mercury column depends on the pressure and the density of mercury, not on the width of the tube. It stays at 76 cm."
+    ]
+  },
+  {
+    "question_text": "A sample of 8.93 g of a gas occupies a volume of 5.40 L at 741 torr and 44 °C. Identify the most probable gas.",
+    "options": [
+      "CO₂",
+      "CO",
+      "C₂H₂O",
+      "HCl",
+      "NO₂"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "n = PV/RT = (741/760 atm)(5.40 L) ÷ (0.08206 × 317.15 K) = 0.2023 mol. M = 8.93 g ÷ 0.2023 mol = 44.1 g/mol, which matches CO₂."
+    ]
+  },
+  {
+    "question_text": "Ethanol (C₂H₅OH) burns according to the following chemical equation:\n\nC₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l)\n\nDetermine the volume, in liters, of oxygen gas needed to burn 185 g of ethanol at 45.0 °C and 793 mmHg.",
+    "options": [
+      "302 L",
+      "101 L",
+      "33.6 L",
+      "42.7 L",
+      "14.2 L"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "185 g C₂H₅OH ÷ 46.07 g/mol = 4.016 mol, which needs 3 × 4.016 = 12.05 mol O₂. V = nRT/P = (12.05)(0.08206)(318.15) ÷ (793/760) = 302 L."
+    ]
+  },
+  {
+    "question_text": "In the following apparatus, He gas occupies 2.1 L at 0.63 atm and Ne gas occupies 4.4 L at 2.8 atm, at a constant temperature of 16 °C. Calculate the total pressure of the mixture of He and Ne gases in the apparatus after the stopcock is opened.",
+    "options": [
+      "2.10 atm",
+      "0.203 atm",
+      "1.90 atm",
+      "3.43 atm",
+      "2.53 atm"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "The total volume is 2.1 + 4.4 = 6.5 L. P(He) = 0.63 × 2.1 ÷ 6.5 = 0.203 atm and P(Ne) = 2.8 × 4.4 ÷ 6.5 = 1.895 atm. The total is 2.10 atm."
+    ]
+  },
+  {
+    "question_text": "If an unknown gas effuses 4.25 times faster than iodine gas (I₂), the approximate molar mass of the unknown gas will be:",
+    "options": [
+      "14.1 g/mol",
+      "163 g/mol",
+      "123 g/mol",
+      "59.7 g/mol",
+      "44.0 g/mol"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Graham's law: rate₁/rate₂ = √(M₂/M₁), so 4.25 = √(253.8/M). M = 253.8 ÷ 4.25² = 14.1 g/mol."
+    ]
+  },
+  {
+    "question_text": "Energy stored in fuel is an example of which type of energy?",
+    "options": [
+      "Chemical energy",
+      "Kinetic energy",
+      "Electrostatic energy",
+      "Electrical energy",
+      "Nuclear energy"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Energy stored in the bonds of a fuel is chemical energy, a form of potential energy."
+    ]
+  },
+  {
+    "question_text": "A system initially has an internal energy (U) of 504 J. It undergoes a process during which it releases 112 J of heat and does 221 J of work. What is the final internal energy of the system, in joules?",
+    "options": [
+      "171 J",
+      "392 J",
+      "613 J",
+      "837 J",
+      "85.5 J"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "The system releases heat, so q = −112 J. It does work, so w = −221 J. ΔU = −112 − 221 = −333 J and Uf = 504 − 333 = 171 J."
+    ]
+  },
+  {
+    "question_text": "Consider the following reaction at a certain temperature:\n\n2H₂O(g) → 2H₂(g) + O₂(g)  ΔH = +483.6 kJ/mol\n\nIf the increase in volume is 58.7 L against an external pressure of 0.991 atm, calculate the change in internal energy (ΔU) for this reaction. (1 L·atm = 101.3 J)",
+    "options": [
+      "+478 kJ",
+      "+489 kJ",
+      "+245 kJ",
+      "+239 kJ",
+      "+956 kJ"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "ΔU = ΔH − PΔV. PΔV = 0.991 atm × 58.7 L = 58.2 L·atm = 5.89 kJ. ΔU = 483.6 − 5.9 = +478 kJ."
+    ]
+  },
+  {
+    "question_text": "In a constant-pressure calorimeter, 25.95 g of methanol (CH₃OH) at 35.6 °C is mixed with 38.65 g of ethanol (C₂H₅OH) at 24.7 °C, resulting in a final temperature of 28.5 °C. Given that the specific heat of ethanol is 2.46 J/g·°C and the heat capacity of the calorimeter is 19.3 J/°C, determine the specific heat of methanol.",
+    "options": [
+      "2.36 J/g·°C",
+      "2.50 J/g·°C",
+      "1.85 J/g·°C",
+      "2.10 J/g·°C",
+      "3.20 J/g·°C"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Heat lost by methanol = heat gained by ethanol + calorimeter. Ethanol: 38.65 × 2.46 × (28.5 − 24.7) = 361 J. Calorimeter: 19.3 × 3.8 = 73 J. Total 434.6 J. For methanol, 25.95 × c × (35.6 − 28.5) = 434.6, so c = 2.36 J/g·°C."
+    ]
+  },
+  {
+    "question_text": "Use Hess's law to calculate the enthalpy change for the reaction\n\n2Al(s) + 3Cl₂(g) → 2AlCl₃(s)\n\nGiven:\n\n- (i) 2Al(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂(g)  ΔH° = −1049 kJ/mol\n- (ii) HCl(g) → HCl(aq)  ΔH° = −74.8 kJ/mol\n- (iii) H₂(g) + Cl₂(g) → 2HCl(g)  ΔH° = −185 kJ/mol\n- (iv) AlCl₃(s) → AlCl₃(aq)  ΔH° = −323 kJ/mol",
+    "options": [
+      "−1407 kJ/mol",
+      "−2053 kJ/mol",
+      "−1498 kJ/mol",
+      "−761.0 kJ/mol",
+      "−1182 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Use 3 × (iii), 6 × (ii) and (i), plus 2 × the reverse of (iv): 3(−185) + 6(−74.8) + (−1049) + 2(+323) = −555 − 448.8 − 1049 + 646 = −1407 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Calculate the binding energy of an electron ejected from a metal surface by a photon with a wavelength of 5.00 × 10⁴ nm, if the electron has a kinetic energy of 4.5 × 10⁻²² J. (1 eV = 1.602 × 10⁻¹⁹ J)",
+    "options": [
+      "3.5 × 10⁻²¹ J",
+      "4.2 × 10⁻²¹ J",
+      "3.0 × 10⁻²² J",
+      "4.1 × 10⁻²¹ J",
+      "2.9 × 10⁻²¹ J"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "The photon energy is E = hc/λ = (6.626 × 10⁻³⁴)(2.998 × 10⁸) ÷ (5.00 × 10⁻⁵ m) = 3.97 × 10⁻²¹ J. The binding energy is E − KE = 3.97 × 10⁻²¹ − 4.5 × 10⁻²² = 3.5 × 10⁻²¹ J."
+    ]
+  },
+  {
+    "question_text": "In the hydrogen atom emission spectrum, calculate the wavelength of the photon emitted when the electron jumps from n = 6 to n = 2. (Rydberg constant: 1.0973 × 10⁷ m⁻¹)",
+    "options": [
+      "410 nm",
+      "388 nm",
+      "4.00 × 10⁻⁷ nm",
+      "3.73 × 10⁻⁷ nm",
+      "352 nm"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "1/λ = R(1/2² − 1/6²) = 1.0973 × 10⁷ × (0.25 − 0.02778) = 2.438 × 10⁶ m⁻¹. λ = 4.10 × 10⁻⁷ m = 410 nm."
+    ]
+  },
+  {
+    "question_text": "Using the de Broglie equation, calculate the velocity, in m/s, of a neutron moving with a wavelength of 0.599 nm. (Mass of a neutron = 1.675 × 10⁻²⁷ kg)",
+    "options": [
+      "6.61 × 10² m/s",
+      "6.00 × 10 m/s",
+      "7.00 × 10⁻⁸ m/s",
+      "5.22 × 10² m/s",
+      "6.88 × 10 m/s"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "v = h/(mλ) = 6.626 × 10⁻³⁴ ÷ (1.675 × 10⁻²⁷ kg × 0.599 × 10⁻⁹ m) = 6.61 × 10² m/s."
+    ]
+  },
+  {
+    "question_text": "Which of the following sets of quantum numbers represents the outermost electron of Mn in MnO₂?",
+    "options": [
+      "n = 3, ℓ = 2, mℓ = 0, ms = +½",
+      "n = 4, ℓ = 2, mℓ = 0, ms = +½",
+      "n = 4, ℓ = 0, mℓ = −2, ms = +½",
+      "n = 3, ℓ = 1, mℓ = 0, ms = +½",
+      "n = 3, ℓ = 0, mℓ = −2, ms = +½"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "In MnO₂ manganese is Mn⁴⁺, with the configuration [Ar]3d³. The outermost electron is the last 3d electron, so n = 3 and ℓ = 2. Filling mℓ = −2, −1, 0 with spin +½, the third electron has mℓ = 0 and ms = +½."
+    ]
+  },
+  {
+    "question_text": "Which element is represented by the electron configuration [Xe]6s²4f¹⁴5d¹⁰6p⁴?",
+    "options": [
+      "Po",
+      "At",
+      "Bi",
+      "Te",
+      "I"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Counting the electrons of [Xe]6s²4f¹⁴5d¹⁰6p⁴ gives 54 + 2 + 14 + 10 + 4 = 84, which is polonium."
+    ]
+  },
+  {
+    "question_text": "For which one of the following elements are the nuclear charge and the effective nuclear charge the same?",
+    "options": [
+      "H",
+      "He",
+      "Ne",
+      "N",
+      "Cs"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Hydrogen has a single electron, so there are no other electrons to shield it and Zeff equals the nuclear charge."
+    ]
+  },
+  {
+    "question_text": "From the trends of the first electron affinity of the elements Al, Si and P, which one of the following statements is correct?",
+    "options": [
+      "Si will have higher EA than Al and P",
+      "Si will have higher EA than Al but lower than P",
+      "P will have higher EA than Si and Al",
+      "Al will have higher EA than Si and P",
+      "P will have lower EA than Al but higher than Si."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "The first electron affinities are about 42 kJ/mol for Al, 134 for Si and 72 for P. Si is the highest. P has a half-filled 3p subshell, which makes adding an electron less favorable."
+    ]
+  },
+  {
+    "question_text": "Identify the element using the following ionization energies (IE) in kJ/mol:\n\nIE₁ = 787; IE₂ = 1577; IE₃ = 3232; IE₄ = 4356; IE₅ = 16091; IE₆ = 19805; IE₇ = 23780; IE₈ = 29287",
+    "options": [
+      "Si",
+      "S",
+      "Br",
+      "P",
+      "Ar"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "The large jump between IE₄ (4356) and IE₅ (16091) shows 4 valence electrons. With IE₁ = 787 kJ/mol the element is silicon."
+    ]
+  },
+  {
+    "question_text": "Select the correct ground-state electron configuration of the Ti ion in the compound TiCl.",
+    "options": [
+      "[Ar]4s¹3d²",
+      "[Ar]4s²3d¹",
+      "[Ar]4s¹3d¹",
+      "[Ar]3d²",
+      "[Ar]4s²3d²"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "In TiCl the titanium ion is Ti⁺. Ti is [Ar]4s²3d², and the cation loses a 4s electron first, giving [Ar]4s¹3d²."
+    ]
+  },
+  {
+    "question_text": "Which of the following are arranged correctly in order of increasing radius?",
+    "options": [
+      "F⁻ < O²⁻ < N³⁻ < P³⁻",
+      "O²⁻ < F⁻ < Na⁺ < Mg²⁺",
+      "Ca²⁺ < K⁺ < S²⁻ < Cl⁻",
+      "Rb⁺ < K⁺ < Na⁺ < Li⁺",
+      "Sr²⁺ < Ca²⁺ < Mg²⁺ < Be²⁺"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "For isoelectronic ions the radius increases as the nuclear charge decreases: F⁻ < O²⁻ < N³⁻, and P³⁻ is larger with its third shell. The other series are not in the correct order."
+    ]
+  }
+]

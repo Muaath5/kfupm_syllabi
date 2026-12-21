@@ -1,0 +1,452 @@
+[
+  {
+    "question_text": "Which one of the following compounds will be most soluble in water?",
+    "options": [
+      "HO–CH₂–CH₂–CH₂–CH₂–OH",
+      "CH₃–CH₂–CH₂–CH₂–CH₂–OH",
+      "CH₃–O–CH₂–CH₂–CH₂–OH",
+      "CH₃–O–CH₂–CH₂–O–CH₂–CH₃",
+      "HO–CH₂–CH₂–CH₂–CH₂–CH₂–CH₂–OH"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Water dissolves molecules that can hydrogen bond with it. Butane-1,4-diol (A) has two OH groups on a short four-carbon chain, so it is most soluble. The hexane-1,6-diol (E) has a longer nonpolar chain, and the others have fewer polar groups."
+    ]
+  },
+  {
+    "question_text": "Calculate the mole fraction of sodium chloride (NaCl) in a solution that has 13.0 % sodium chloride by mass and a density of 1.10 g/mL.",
+    "options": [
+      "0.0442",
+      "0.0264",
+      "0.223",
+      "0.483",
+      "0.505"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Take 100 g of solution. NaCl: 13.0 g ÷ 58.44 = 0.2224 mol. Water: 87.0 g ÷ 18.02 = 4.828 mol. X(NaCl) = 0.2224 ÷ 5.051 = 0.0440, which is the closest choice (0.0442)."
+    ]
+  },
+  {
+    "question_text": "What is the molality (m) of a 2.45 M methanol solution which has a density of 0.976 g/mL?",
+    "options": [
+      "2.73 m",
+      "2.45 m",
+      "2.51 m",
+      "2.39 m",
+      "3.12 m"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "1 L of solution has 2.45 mol × 32.04 g/mol = 78.5 g methanol and a mass of 976 g. The water is 976 − 78.5 = 897.5 g. m = 2.45 ÷ 0.8975 = 2.73 mol/kg."
+    ]
+  },
+  {
+    "question_text": "What is the freezing point (°C) of a solution prepared by dissolving 11.3 g of Ca(NO₃)₂ in 115 g of water? The molal freezing point depression constant for water is 1.86 °C/m. (Formula weight of Ca(NO₃)₂ = 164 g/mol)",
+    "options": [
+      "−3.34 °C",
+      "−1.11 °C",
+      "3.34 °C",
+      "1.11 °C",
+      "0.00 °C"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Ca(NO₃)₂ = 11.3 g ÷ 164 = 0.0689 mol, so m = 0.0689 ÷ 0.115 kg = 0.599 mol/kg. With i = 3, ΔTf = 3 × 1.86 × 0.599 = 3.34 °C, so the freezing point is −3.34 °C."
+    ]
+  },
+  {
+    "question_text": "A solution was prepared by dissolving 35.0 g of hemoglobin (Hb) in enough water to make 1 L. If the osmotic pressure of the solution was 10.0 mmHg at 25 °C, calculate the molar mass (MM) of Hb.",
+    "options": [
+      "6.51 × 10⁴ g/mol",
+      "5.38 × 10⁻⁴ g/mol",
+      "1.88 × 10⁶ g/mol",
+      "4.51 × 10⁴ g/mol",
+      "1.88 × 10⁻⁶ g/mol"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "π = MRT gives M = (10.0/760) ÷ (0.08206 × 298.15) = 5.38 × 10⁻⁴ mol/L. The molar mass is 35.0 g ÷ 5.38 × 10⁻⁴ mol = 6.51 × 10⁴ g/mol."
+    ]
+  },
+  {
+    "question_text": "Consider a liquid whose adhesive forces with the walls of a capillary tube are stronger than the cohesive forces within the liquid. What happens?",
+    "options": [
+      "The liquid rises along the capillary tube walls above the concave meniscus.",
+      "The liquid rises along the capillary tube walls above the convex meniscus.",
+      "The liquid drops along the capillary tube walls below the concave meniscus.",
+      "The liquid drops along the capillary tube walls below the convex meniscus.",
+      "The liquid level remains uniform across the capillary tube."
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "When adhesion to the glass is stronger than cohesion in the liquid, the liquid is drawn up the walls. It forms a concave meniscus and rises in the tube (capillary action)."
+    ]
+  },
+  {
+    "question_text": "The normal boiling point of hydroquinone is 310 °C. Use the Clausius–Clapeyron equation to calculate the pressure (mmHg) at which hydroquinone will boil at 200 °C. Its ΔHvap is 73.38 kJ/mol.",
+    "options": [
+      "22.52 mmHg",
+      "1.351 mmHg",
+      "1.211 × 10⁻⁴ mmHg",
+      "7.570 × 10² mmHg",
+      "4.900 × 10² mmHg"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "ln(P₂/P₁) = −(ΔHvap/R)(1/T₂ − 1/T₁), with P₁ = 760 mmHg at 583.15 K and T₂ = 473.15 K. ln(P₂/760) = −(73380 ÷ 8.314)(1/473.15 − 1/583.15) = −8826 × 3.987 × 10⁻⁴ = −3.519. P₂ = 760 × e^(−3.519) = 22.5 mmHg."
+    ]
+  },
+  {
+    "question_text": "A metal crystallizes in a body-centered cubic lattice. The unit cell edge length is 287 pm and the density of the metal is 7.92 g/cm³. Calculate the atomic mass (in amu) of the metal.",
+    "options": [
+      "56.4 amu",
+      "45.0 amu",
+      "48.2 amu",
+      "63.5 amu",
+      "29.2 amu"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "BCC has 2 atoms per cell. The cell volume is (2.87 × 10⁻⁸ cm)³ = 2.364 × 10⁻²³ cm³, and the mass of the cell is 7.92 × 2.364 × 10⁻²³ = 1.872 × 10⁻²² g. The molar mass is (1.872 × 10⁻²² ÷ 2) × 6.022 × 10²³ = 56.4 g/mol."
+    ]
+  },
+  {
+    "question_text": "How much energy (in kJ) is required to convert 52.0 g of ice at −10.0 °C to steam at 100.0 °C?\n\n| Specific heat of water | 4.18 J/g·°C | ΔHfus | 6.01 kJ/mol |\n| --- | --- | --- | --- |\n| Specific heat of ice | 2.09 J/g·°C | ΔHvap | 40.7 kJ/mol |",
+    "options": [
+      "157.8 kJ",
+      "2570 kJ",
+      "1086 kJ",
+      "40.21 kJ",
+      "22957 kJ"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "52.0 g is 2.886 mol. Ice −10 to 0 °C: 52.0 × 2.09 × 10.0 = 1.09 kJ. Fusion: 2.886 × 6.01 = 17.3 kJ. Water 0 to 100 °C: 52.0 × 4.18 × 100 = 21.7 kJ. Vaporization: 2.886 × 40.7 = 117.5 kJ. Total ≈ 157.6 kJ, matching the first choice (157.8 kJ) within rounding."
+    ]
+  },
+  {
+    "question_text": "Consider the phase diagram below. If the dashed line at 1 atm of pressure is followed from 100 to 500 °C, what phase changes will occur (in order of increasing temperature)?\n\n![Pressure–temperature phase diagram with pressure not to scale. Points at 114 °C and 0.118 atm (the triple point) and 184 °C and 1 atm are marked, with a critical point at 535 °C. The solid region is at upper left. The dashed 1 atm line crosses the solid–liquid boundary at 114 °C and the liquid–vapor boundary at 184 °C.](assets/261_final/q10.webp)",
+    "options": [
+      "fusion, followed by vaporization",
+      "condensation, followed by vaporization",
+      "sublimation, followed by deposition",
+      "vaporization, followed by deposition",
+      "no phase change will occur under the specified conditions"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "At 1 atm the dashed line meets the solid–liquid boundary near 114 °C, where the solid melts (fusion). It then meets the liquid–gas boundary at 184 °C, where the liquid vaporizes. There is no further change up to 500 °C."
+    ]
+  },
+  {
+    "question_text": "What are the electron domain geometry and the molecular geometry, respectively, of the IBr₅ molecule as predicted by the VSEPR model?",
+    "options": [
+      "Octahedral and Square pyramidal",
+      "Trigonal bipyramidal and Square pyramidal",
+      "Octahedral and Seesaw",
+      "Trigonal bipyramidal and Square planar",
+      "Trigonal bipyramidal and Trigonal pyramidal"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "IBr₅ has 5 bonding pairs and 1 lone pair, 6 electron domains. The electron domain geometry is octahedral and the molecular geometry is square pyramidal."
+    ]
+  },
+  {
+    "question_text": "Which one of the following species has polar bonds but is nonpolar?",
+    "options": [
+      "SeF₄²⁻",
+      "PCl₃",
+      "BrF₅",
+      "SF₄",
+      "ClF₃"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "SeF₄²⁻ has 4 bonds and 2 lone pairs, so it is square planar. The lone pairs sit opposite each other and the polar Se–F dipoles cancel. PCl₃, BrF₅, SF₄ and ClF₃ are polar."
+    ]
+  },
+  {
+    "question_text": "In the following structure, all atoms obey the octet rule. Identify the hybridization of the carbon atoms labeled 1, 2 and 3, respectively.\n\n![Structural formula N≡C–O–C(=O)–C₆H₅ with carbon 1 in the nitrile group, carbon 2 the carbonyl carbon, and carbon 3 the ring carbon attached to the carbonyl group.](assets/261_final/q13.webp)",
+    "options": [
+      "sp, sp², sp²",
+      "sp², sp², sp",
+      "sp², sp, sp²",
+      "sp², sp², sp²",
+      "sp, sp, sp²"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "C1 is in a triple bond (N≡C), so it is sp. C2 is in the carbonyl group (C=O) with three electron domains, so it is sp². C3 is a benzene ring carbon with three electron domains, so it is sp²."
+    ]
+  },
+  {
+    "question_text": "Which of the following pairs of atomic orbitals on adjacent nuclei can overlap to form a pi (π) bond?",
+    "options": [
+      "2pᵧ and 2pᵧ",
+      "2pᵧ and 2p_z",
+      "2pₓ and 2pᵧ",
+      "2pₓ and 3pₓ",
+      "2pₓ and 2p_z"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "A π bond forms from sideways overlap of parallel p orbitals on adjacent atoms. 2pᵧ and 2pᵧ are parallel and overlap that way (with the bond axis along z). The other pairs are perpendicular or have different sizes."
+    ]
+  },
+  {
+    "question_text": "What is the bond order and type of magnetic property for the diatomic Ne₂⁺ ion?",
+    "options": [
+      "paramagnetic with bond order of 0.5",
+      "diamagnetic with bond order of 0.5",
+      "paramagnetic with bond order of 1.5",
+      "diamagnetic with bond order of 1.5",
+      "no magnetic property with bond order of 0.0"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "Ne₂⁺ has 15 valence electrons. Its MO configuration is σ2s² σ*2s² σ2p² π2p⁴ π*2p⁴ σ*2p¹. The bond order is (8 − 7)/2 = 0.5, and the one unpaired electron makes it paramagnetic."
+    ]
+  },
+  {
+    "question_text": "Use the following thermochemical data in the Born–Haber cycle to calculate the standard heat of formation (ΔH°f) of MgCl₂(s).\n\n| Step | ΔH (kJ/mol) |\n| --- | ---: |\n| Mg(s) → Mg(g) | +148 |\n| Mg(g) → Mg⁺(g) + e⁻ | +738 |\n| Mg⁺(g) → Mg²⁺(g) + e⁻ | +1451 |\n| ½Cl₂(g) → Cl(g) | +121.5 |\n| Cl(g) + e⁻ → Cl⁻(g) | −349 |\n| MgCl₂(s) → Mg²⁺(g) + 2Cl⁻(g) | +2526 |\n| Mg(s) + Cl₂(g) → MgCl₂(s) | ΔH°f = ? |",
+    "options": [
+      "−644 kJ/mol",
+      "−401 kJ/mol",
+      "+1342 kJ/mol",
+      "−395 kJ/mol",
+      "−1342 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "ΔHf = ΔHsub(Mg) + IE₁ + IE₂ + 2ΔHf(Cl) + 2EA − U, with lattice energy 2526 kJ/mol. ΔHf = 148 + 738 + 1451 + 2(121.5) + 2(−349) − 2526 = −644 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Arrange the following bonds in order of increasing polarity: Be–F, B–O, P–Cl",
+    "options": [
+      "P–Cl, B–O, Be–F",
+      "P–Cl, Be–F, B–O",
+      "Be–F, B–O, P–Cl",
+      "B–O, Be–F, P–Cl",
+      "Be–F, P–Cl, B–O"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Polarity increases with the electronegativity difference: P–Cl (3.0 − 2.1 = 0.9), B–O (3.5 − 2.0 = 1.5), Be–F (4.0 − 1.5 = 2.5)."
+    ]
+  },
+  {
+    "question_text": "What is the formal charge on the central S atom in the Lewis structure of SO₂ that obeys the octet rule?",
+    "options": [
+      "+1",
+      "+2",
+      "+3",
+      "+4",
+      "0"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "The octet structure of SO₂ has one S=O, one S–O⁻ and one lone pair on S. S has 3 bonds and 1 lone pair, so FC = 6 − 2 − 3 = +1."
+    ]
+  },
+  {
+    "question_text": "Which of the following species will not obey the octet rule?",
+    "options": [
+      "NO₂",
+      "N₂O",
+      "NO⁺",
+      "NF₃",
+      "NH₄⁺"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "NO₂ has 17 valence electrons, so the nitrogen has an unpaired electron and cannot complete the octet. The other species obey it."
+    ]
+  },
+  {
+    "question_text": "Calculate the enthalpy of the following chemical reaction using the given bond energies.\n\nCH₃CN(g) + 2H₂(g) → CH₃CH₂NH₂(g)\n\n| Bond | Bond energy (kJ/mol) |\n| --- | ---: |\n| C–H | 414 |\n| C–C | 348 |\n| C–N | 305 |\n| C=N | 615 |\n| C≡N | 891 |\n| N–H | 393 |\n| H–H | 436 |",
+    "options": [
+      "−156 kJ/mol",
+      "−198 kJ/mol",
+      "+258 kJ/mol",
+      "−237 kJ/mol",
+      "+124 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Bonds broken: C≡N (891) + 2 H–H (872) = 1763 kJ. Bonds formed: C–N (305) + 2 C–H (828) + 2 N–H (786) = 1919 kJ. ΔH = 1763 − 1919 = −156 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Which of the following is not isoelectronic with a noble gas?",
+    "options": [
+      "Sc⁴⁺",
+      "Cs⁺",
+      "O²⁻",
+      "V⁵⁺",
+      "Po²⁻"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Sc³⁺ is isoelectronic with argon, but Sc⁴⁺ would have lost a core electron and is not a stable noble-gas-like ion. Cs⁺ (Xe), O²⁻ (Ne), V⁵⁺ (Ar) and Po²⁻ (Rn) are all isoelectronic with noble gases."
+    ]
+  },
+  {
+    "question_text": "What is the electron configuration of manganese (Mn) in the manganate ion (MnO₄²⁻)?",
+    "options": [
+      "[Ar]3d¹",
+      "[Ar]3d²",
+      "[Ar]3d³",
+      "[Ar]",
+      "[Ar]3d⁵"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "In MnO₄²⁻ the oxidation state of Mn is +6, since Mn + 4(−2) = −2. Mn is [Ar]4s²3d⁵, and losing 6 electrons gives [Ar]3d¹."
+    ]
+  },
+  {
+    "question_text": "Which of the following quantum numbers is associated with the shape of an atomic orbital?",
+    "options": [
+      "The angular momentum quantum number (ℓ).",
+      "The principal quantum number (n).",
+      "The magnetic quantum number (mℓ).",
+      "The spin quantum number (ms).",
+      "Any combination of two quantum numbers."
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "The angular momentum quantum number ℓ determines the shape of an orbital: s, p, d or f."
+    ]
+  },
+  {
+    "question_text": "Use Hess's law to calculate the value of ΔH° for the following reaction:\n\n2Al(s) + 3Cl₂(g) → 2AlCl₃(s)\n\nGiven:\n\n- 2Al(s) + 6HCl(aq) → 2AlCl₃(aq) + 3H₂(g)  ΔH° = −1049 kJ/mol\n- HCl(g) → HCl(aq)  ΔH° = −74.80 kJ/mol\n- H₂(g) + Cl₂(g) → 2HCl(g)  ΔH° = −185.0 kJ/mol\n- AlCl₃(s) → AlCl₃(aq)  ΔH° = −323.0 kJ/mol",
+    "options": [
+      "−1407 kJ/mol",
+      "−705.6 kJ/mol",
+      "−2053 kJ/mol",
+      "−1352 kJ/mol",
+      "−302.8 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Use (iii) × 3: −555 kJ; (ii) × 6: −448.8 kJ; (i): −1049 kJ; and 2 × the reverse of (iv): +646 kJ. The sum is −555 − 448.8 − 1049 + 646 = −1407 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "When measuring atmospheric pressure, predict the height of the mercury column in the right-hand tube when its volume is increased to three times that of the left-hand tube.\n\n![Two mercury barometers standing in dishes of mercury. The left tube shows a column 760 mm high above a vacuum. The right tube is three times larger in volume, with levels labeled I to V from top to bottom and marks at 570 mm and 380 mm.](assets/261_final/q25.webp)",
+    "options": [
+      "II",
+      "I",
+      "III",
+      "IV",
+      "V"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Atmospheric pressure supports the same height of mercury regardless of the tube's volume or width. The column stays at 760 mm, level II."
+    ]
+  },
+  {
+    "question_text": "A mixture of 14.0 g of hydrogen, 84.0 g of nitrogen and 2.00 mol of oxygen is placed in a flask. When the partial pressure of the oxygen is 78.0 mmHg, what is the total pressure in the flask?",
+    "options": [
+      "468 mmHg",
+      "542 mmHg",
+      "117 mmHg",
+      "659 mmHg",
+      "719 mmHg"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "H₂: 14.0 g ÷ 2.016 = 6.94 mol. N₂: 84.0 g ÷ 28.01 = 3.00 mol. O₂ is 2.00 mol, for a total of 11.94 mol. P(total) = 78.0 mmHg × 11.94/2.00 = 466 mmHg, the closest choice (468 mmHg)."
+    ]
+  },
+  {
+    "question_text": "A 50.0 mL solution of 0.200 M AgNO₃ is mixed with 50.0 mL of 0.300 M NaCl. Find the molar concentration of Cl⁻ ions in the final mixed solution.",
+    "options": [
+      "0.050 M",
+      "0.020 M",
+      "0.100 M",
+      "0.150 M",
+      "0.200 M"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Ag⁺ = 50.0 mL × 0.200 M = 10.0 mmol. Cl⁻ = 50.0 × 0.300 = 15.0 mmol. AgCl precipitates 10.0 mmol of Cl⁻, leaving 5.0 mmol in 100.0 mL, or 0.050 M."
+    ]
+  },
+  {
+    "question_text": "Sulfur dioxide, SO₂, reacts with chlorine, Cl₂, to produce thionyl chloride, SOCl₂ (used as a drying agent), and dichlorine oxide, Cl₂O (used as a bleach).\n\nSO₂(g) + 2Cl₂(g) → SOCl₂(g) + Cl₂O(g)\n\nCalculate the percent yield when 28.36 g of Cl₂ reacts with 20.0 g of SO₂ and produces 11.3 g of Cl₂O.",
+    "options": [
+      "65.0%",
+      "35.0%",
+      "69.6%",
+      "87.4%",
+      "43.5%"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "SO₂: 20.0 g ÷ 64.07 = 0.312 mol. Cl₂: 28.36 g ÷ 70.90 = 0.400 mol. Cl₂ limits, because 0.400/2 = 0.200 mol. Cl₂O = 0.200 mol × 86.90 = 17.4 g. Percent yield = 11.3 ÷ 17.4 × 100 = 65.0 %."
+    ]
+  },
+  {
+    "question_text": "What is the systematic name of Ca(BrO₃)₂?",
+    "options": [
+      "Calcium bromate",
+      "Calcium bromite",
+      "Calcium (II) bromate",
+      "Calcium (II) bromite",
+      "Calcium dibromide trioxide"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "BrO₃⁻ is bromate. Calcium forms only Ca²⁺, so no Roman numeral is needed. The name is calcium bromate."
+    ]
+  },
+  {
+    "question_text": "The density of a liquid is 62.5 lb/ft³. Calculate the volume, in liters (L), occupied by 2.5 kg of the liquid. [1 lb = 453.6 g; 1 ft = 12 in; 1 in = 2.54 cm]",
+    "options": [
+      "2.5 L",
+      "1.5 L",
+      "8.8 L",
+      "5.0 L",
+      "3.5 L"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "62.5 lb/ft³ = 62.5 × 453.6 g ÷ (30.48 cm)³ = 1.001 g/mL. 2.5 kg = 2500 g ÷ 1.001 g/mL = 2.5 × 10³ mL = 2.5 L."
+    ]
+  }
+]

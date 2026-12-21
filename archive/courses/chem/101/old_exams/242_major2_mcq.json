@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "Calculate the height of a column of ethylene glycol that would be supported by a pressure of 1.25 atm. The density of ethylene glycol is 1.12 g/cm³. (1 atm = 101325 Pa, 1 Pa = kg/(m·s²), g = 9.80665 m/s²)",
+    "options": [
+      "11.5 m",
+      "13.1 m",
+      "23.9 m",
+      "9.23 m",
+      "32.9 m"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "P = ρgh, so h = P ÷ (ρg) = (1.25 × 101325 Pa) ÷ (1120 kg/m³ × 9.80665 m/s²) = 11.5 m."
+    ]
+  },
+  {
+    "question_text": "Identify a most probable gas which has a density of 1.96 g/L at STP.",
+    "options": [
+      "N₂O",
+      "CO",
+      "C₂H₂O",
+      "HCl",
+      "O₃"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "At STP the molar mass is M = dRT/P = 1.96 g/L × 22.414 L/mol = 43.9 g/mol, which matches N₂O (44.0 g/mol)."
+    ]
+  },
+  {
+    "question_text": "A piece of sodium metal reacts completely with water as follows:\n\n2Na(s) + 2H₂O(l) → 2NaOH(aq) + H₂(g)\n\nThe hydrogen gas produced is collected over water at 25.0 °C. The volume of the hydrogen gas is 246 mL, measured at 1.12 atm. Calculate the mass of sodium used in the reaction. (Vapor pressure of water at 25 °C = 0.151 atm.)",
+    "options": [
+      "0.45 g",
+      "0.22 g",
+      "0.32 g",
+      "0.54 g",
+      "0.90 g"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "The pressure of dry H₂ is 1.12 − 0.151 = 0.969 atm. n = PV/RT = (0.969)(0.246) ÷ (0.08206 × 298.15) = 9.74 × 10⁻³ mol. Na is twice this, 0.0195 mol × 22.99 g/mol = 0.45 g."
+    ]
+  },
+  {
+    "question_text": "An unknown gas effuses at a rate that is 0.462 times the rate of nitrogen gas. Identify the unknown gas.",
+    "options": [
+      "Xe",
+      "Cl₂",
+      "NH₃",
+      "Kr",
+      "CO₂"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Graham's law gives rate₁/rate₂ = √(M₂/M₁), so 0.462 = √(28.01/M). M = 28.01 ÷ 0.462² = 131 g/mol, which is xenon."
+    ]
+  },
+  {
+    "question_text": "A real gas differs from an ideal gas at high pressure and low temperature because the:",
+    "options": [
+      "gas particles have significant attractive forces and occupy a measurable volume",
+      "gas particles have no attractive forces and occupy a measurable volume",
+      "gas particles have significant attractive forces and do not occupy a measurable volume",
+      "gas particles have neither attractive forces nor occupy a measurable volume",
+      "gas particles have significant repulsive forces only and occupy a measurable volume"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "At high pressure and low temperature the particles are close together and move slowly. Their attractions and their own volume can no longer be ignored."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements is correct?",
+    "options": [
+      "Heat is the transfer of thermal energy between two bodies at different temperatures",
+      "Energy is defined as the capacity to produce bright colors",
+      "Kinetic and potential energies cannot be converted to one another",
+      "Chemical energy is one of the forms of the kinetic energy",
+      "Electrostatic energy is directly proportional to the distance between charged particles"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Heat is energy transferred between two bodies at different temperatures. The other statements are false: energy is the capacity to do work or transfer heat, kinetic and potential energy interconvert, chemical energy is potential energy, and electrostatic energy depends on charge and inversely on distance."
+    ]
+  },
+  {
+    "question_text": "Calculate w, and determine whether work is done by the system or on the system when 717 J of heat is released and ∆U = −1.47 × 10³ J.",
+    "options": [
+      "w = −7.53 × 10² J, done by the system",
+      "w = 7.53 × 10² J, done on the system",
+      "w = −7.53 × 10² J, done on the system",
+      "w = 7.53 × 10² J, done by the system",
+      "w = 7.53 × 10³ J, done on the system"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Heat released means q = −717 J. ΔU = q + w, so w = −1470 − (−717) = −753 J. A negative w means the system does work on its surroundings."
+    ]
+  },
+  {
+    "question_text": "Calculate the heat evolved per gram (kJ/g) of ZnS in the following roasting reaction.\n\n2ZnS(s) + 3O₂(g) → 2ZnO(s) + 2SO₂(g)  ΔH = −879 kJ/mol",
+    "options": [
+      "4.51 kJ/g",
+      "9.01 kJ/g",
+      "8.57 × 10⁴ kJ/g",
+      "1.96 kJ/g",
+      "4.28 × 10³ kJ/g"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "The reaction heat, −879 kJ, is for 2 mol ZnS (2 × 97.45 g). Heat per gram is 879 ÷ 194.9 = 4.51 kJ/g."
+    ]
+  },
+  {
+    "question_text": "75.0 mL of 1.75 M HCl and 125 mL of 1.25 M Ba(OH)₂ are combined in a constant-pressure calorimeter. Both solutions are initially at 21.9 °C. Calculate the final temperature of the combined solutions. Assume the specific heat and the density of the solution are the same as for pure water.\n\nFor the neutralization process: H⁺(aq) + OH⁻(aq) → H₂O(l)  ΔH = −56.2 kJ/mol",
+    "options": [
+      "30.7°C",
+      "32.7°C",
+      "25.1°C",
+      "23.9°C",
+      "29.4°C"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "H⁺ is limiting at 131.25 mmol, against 312.5 mmol OH⁻. q = 0.13125 mol × 56.2 kJ/mol = 7.38 kJ. With 200 g of solution, ΔT = 7376 J ÷ (200 g × 4.184 J/g·°C) = 8.8 °C, so Tfinal = 21.9 + 8.8 = 30.7 °C."
+    ]
+  },
+  {
+    "question_text": "Use Hess's law to calculate the enthalpy change for the reaction\n\nC(s, graphite) + O₂(g) → CO₂(g)\n\nGiven:\n\n- SrO(s) + CO₂(g) → SrCO₃(s)  ΔH = −234 kJ/mol\n- 2SrO(s) → 2Sr(s) + O₂(g)  ΔH = +1184 kJ/mol\n- 2SrCO₃(s) → 2Sr(s) + 2C(s, graphite) + 3O₂(g)  ΔH = +2440 kJ/mol",
+    "options": [
+      "−394 kJ/mol",
+      "−862 kJ/mol",
+      "−628 kJ/mol",
+      "−568 kJ/mol",
+      "−982 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Reverse the first equation (+234 kJ), take the reverse of half of the second (−592 kJ), and reverse half of the third (−1220 kJ). The sum is C + O₂ → CO₂ with ΔH = 234 − 592 − 1220 = −394 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Calculate the energy of a photon that has a wavelength of 5.356 × 10² nm.",
+    "options": [
+      "3.71 × 10⁻¹⁹ J",
+      "2.28 × 10⁻¹⁹ J",
+      "3.57 × 10⁻¹⁹ J",
+      "1.97 × 10⁻¹⁹ J",
+      "5.63 × 10⁻²⁰ J"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "E = hc/λ = (6.626 × 10⁻³⁴ J·s)(2.998 × 10⁸ m/s) ÷ (535.6 × 10⁻⁹ m) = 3.71 × 10⁻¹⁹ J."
+    ]
+  },
+  {
+    "question_text": "Calculate the wavelength of the spectral line in the hydrogen atom corresponding to the transition from n = 3 to n = 4.",
+    "options": [
+      "1.88 × 10⁻⁶ m",
+      "5.70 × 10⁻⁹ m",
+      "1.00 × 10⁻⁸ m",
+      "5.25 × 10⁻⁷ m",
+      "2.33 × 10⁻⁵ m"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "1/λ = R(1/3² − 1/4²) = 1.097 × 10⁷ m⁻¹ × 0.04861 = 5.33 × 10⁵ m⁻¹, so λ = 1.88 × 10⁻⁶ m."
+    ]
+  },
+  {
+    "question_text": "What is the total number of orbitals in the shell and subshell designated by n = 5, ℓ = 3, respectively?",
+    "options": [
+      "7",
+      "5",
+      "10",
+      "14",
+      "25"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "A subshell with ℓ = 3 is an f subshell, which has 2ℓ + 1 = 7 orbitals. (The whole n = 5 shell would hold n² = 25.)"
+    ]
+  },
+  {
+    "question_text": "A set of quantum numbers, n = 4, ℓ = 1, mℓ = −1, mₛ = −½, most likely represents the last electron of:",
+    "options": [
+      "Se",
+      "Ga⁺",
+      "S",
+      "Fe",
+      "As³⁺"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "n = 4, ℓ = 1 is a 4p electron. With mℓ = −1 and ms = −½ it is the first electron that pairs up, so the configuration ends in 4p⁴. That is Se."
+    ]
+  },
+  {
+    "question_text": "The electronic configuration for germanium (Ge) is:",
+    "options": [
+      "[Ar]4s²3d¹⁰4p²",
+      "[Kr]4s²5d¹⁰",
+      "[Ne]3s²3d¹⁰3p²",
+      "[Ar]4s²3d⁵3p²",
+      "[Ar]4s²3d¹⁰4p⁴"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Germanium has 32 electrons: [Ar] 4s² 3d¹⁰ 4p²."
+    ]
+  },
+  {
+    "question_text": "In which of the following element or ions, will the valence electrons experience the maximum effective nuclear charge?",
+    "options": [
+      "Al³⁺",
+      "Mg²⁺",
+      "Si",
+      "P³⁻",
+      "S²⁻"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "The valence electrons of Al³⁺ are the 2s²2p⁶ electrons of a neon-like core, held by 13 protons and with little shielding. Mg²⁺ has the same core with 12 protons. Si, P³⁻ and S²⁻ have valence electrons in shell 3 and are shielded by the inner shells."
+    ]
+  },
+  {
+    "question_text": "The first electron affinity of nitrogen (N) is equal in magnitude to:",
+    "options": [
+      "the ionization energy of N⁻",
+      "the ionization energy of N²⁻",
+      "the second ionization energy of N",
+      "twice the electron affinity of N⁺",
+      "the ionization energy of N³⁻"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Electron affinity is the energy released when N gains an electron to form N⁻. Removing that electron again from N⁻ is the ionization energy of N⁻, which has the same magnitude."
+    ]
+  },
+  {
+    "question_text": "Identify the element using the following ionization energies (IE) given in kJ/mol:\n\nIE₁ = 1402; IE₂ = 2856; IE₃ = 4578; IE₄ = 7475; IE₅ = 9445; IE₆ = 53267; IE₇ = 64360",
+    "options": [
+      "N",
+      "S",
+      "C",
+      "Cl",
+      "Al"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "The large jump between IE₅ (9445) and IE₆ (53267) shows five valence electrons. IE₁ = 1402 kJ/mol fits nitrogen."
+    ]
+  },
+  {
+    "question_text": "How many unpaired electrons are present in the copper ion in the compound Cu₂O?",
+    "options": [
+      "0",
+      "3",
+      "1",
+      "2",
+      "4"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "In Cu₂O copper is Cu⁺, with configuration [Ar]3d¹⁰. All electrons are paired, so there are 0 unpaired electrons."
+    ]
+  },
+  {
+    "question_text": "Which of the following represents an isoelectronic series?",
+    "options": [
+      "Ca²⁺, K⁺, S²⁻, P³⁻",
+      "Mg²⁺, K⁺, S²⁻, P³⁻",
+      "Ca²⁺, Na⁺, S²⁻, P³⁻",
+      "Ca²⁺, K⁺, O²⁻, P³⁻",
+      "Ca²⁺, K⁺, S²⁻, N³⁻"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Ca²⁺, K⁺, S²⁻ and P³⁻ all have 18 electrons, so they are isoelectronic. The other lists mix species with different electron counts."
+    ]
+  }
+]

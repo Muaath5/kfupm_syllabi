@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "What principle explains the data accumulated from experimental observations?",
+    "options": [
+      "Theory",
+      "Law",
+      "Hypothesis",
+      "Experiment",
+      "Observation"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "A theory explains why the observations and laws hold. A law only summarizes what is observed, and a hypothesis is a tentative explanation that is still to be tested."
+    ]
+  },
+  {
+    "question_text": "The boiling point of liquid nitrogen is −320.8 °F. What is its boiling point in Kelvin?",
+    "options": [
+      "77.2 K",
+      "−77.2 K",
+      "−196.1 K",
+      "196.1 K",
+      "177.1 K"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "°C = (−320.8 − 32)/1.8 = −196.0 °C, and K = −196.0 + 273.15 = 77.2 K."
+    ]
+  },
+  {
+    "question_text": "Which of the following is not an intensive property?",
+    "options": [
+      "Volume",
+      "Density",
+      "Temperature",
+      "Pressure",
+      "Color"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Volume depends on the amount of matter, so it is extensive. Density, temperature, pressure and colour are intensive."
+    ]
+  },
+  {
+    "question_text": "Calculate the value of X to the correct number of significant figures.\n\n$$X=\\frac{9.875\\times10^{2}-9.795\\times10^{2}}{9.875\\times10^{2}}\\times105$$",
+    "options": [
+      "8.5 × 10⁻¹",
+      "8.52 × 10⁻¹",
+      "9 × 10⁻¹",
+      "8.100 × 10⁻³",
+      "8.576 × 10⁻²"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The numerator is 9.875 × 10² − 9.795 × 10² = 0.080 × 10², which has 2 significant figures (8.0). Divided by 987.5, the quotient has 2 significant figures, 0.0081. The factor 105 is multiplied in, so X = 0.0081013 × 105 = 0.85, or 8.5 × 10⁻¹."
+    ]
+  },
+  {
+    "question_text": "Iron has a density of 7.87 g/cm³. What mass of iron would be required to cover a football playing surface of 120 yd × 60. yd to a depth of 1.0 mm? (1 yd = 0.9144 m)",
+    "options": [
+      "4.7 × 10⁷ g",
+      "6.4 × 10⁴ g",
+      "1.0 × 10⁵ g",
+      "3.7 × 10⁶ g",
+      "6.8 × 10³ g"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Area = (120 × 0.9144 m)(60. × 0.9144 m) = 6.02 × 10³ m². Volume at 1.0 mm depth = 6.02 m³ = 6.02 × 10⁶ cm³. Mass = 7.87 g/cm³ × 6.02 × 10⁶ cm³ = 4.7 × 10⁷ g."
+    ]
+  },
+  {
+    "question_text": "A fixed mass of carbon reacts with 128g of oxygen to form carbon monoxide. According to the law of multiple proportions, how many grams of oxygen would react with the same mass of carbon to form carbon dioxide?",
+    "options": [
+      "256",
+      "64.0",
+      "128",
+      "1280",
+      "25.6"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "CO and CO₂ combine the same mass of carbon with oxygen in a ratio of 1 : 2. If 128 g of O gives CO, the same carbon gives CO₂ with twice the oxygen, 256 g."
+    ]
+  },
+  {
+    "question_text": "In the absence of magnetic or electric fields, cathode rays ________.",
+    "options": [
+      "Travel in straight lines",
+      "Do not exist",
+      "Cannot be detected",
+      "Become positively charged",
+      "Bend toward a light source"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Cathode rays are streams of electrons. They travel in straight lines unless an electric or magnetic field deflects them."
+    ]
+  },
+  {
+    "question_text": "Select the species that has 54 electrons.",
+    "options": [
+      "Te²⁻",
+      "Xe⁺",
+      "Sn²⁺",
+      "Cd",
+      "Xe²⁺"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Te has 52 electrons, so Te²⁻ has 54. Xe has 54, so Xe⁺ has 53 and Xe²⁺ has 52. Sn²⁺ has 48 and Cd has 48."
+    ]
+  },
+  {
+    "question_text": "Select the formula/name pair that is incorrect.",
+    "options": [
+      "Fe₂(SO₄)₃ iron(III) sulfide",
+      "Fe₂(SO₃)₃ iron(III) sulfite",
+      "FeS iron(II) sulfide",
+      "FeSO₃ iron(II) sulfite",
+      "FeSO₄ iron(II) sulfate"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Fe₂(SO₄)₃ contains sulfate, so the name is iron(III) sulfate, not sulfide. The other pairs are correct."
+    ]
+  },
+  {
+    "question_text": "Which is the correct name of the chemical formula C₂O₄²⁻?",
+    "options": [
+      "Oxalate",
+      "Carbonate",
+      "Bicarbonate",
+      "Thiocyanate",
+      "Acetate"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "C₂O₄²⁻ is the oxalate ion."
+    ]
+  },
+  {
+    "question_text": "Which potassium salt contains 28.9% chlorine by mass?",
+    "options": [
+      "KClO₃",
+      "KCl",
+      "KClO",
+      "KClO₂",
+      "KClO₄"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "For KClO₃, M = 122.55 g/mol and Cl = 35.45, so %Cl = 28.9 %. KCl is 47.6 %, KClO 38.5 %, KClO₂ 33.2 % and KClO₄ 25.6 %."
+    ]
+  },
+  {
+    "question_text": "Methyl-t-butyl ether (C₅H₁₂O) is added to gasoline to promote cleaner burning. How many moles of oxygen gas (O₂) are required to burn completely 1.0 mole of this compound to form carbon dioxide and water?",
+    "options": [
+      "7.5 mol",
+      "6.0 mol",
+      "4.5 mol",
+      "8.0 mol",
+      "9.5 mol"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The balanced equation is C₅H₁₂O + 7.5O₂ → 5CO₂ + 6H₂O. Oxygen needed: 10 + 6 = 16 atoms, minus the 1 in the ether, leaves 15 O atoms, which is 7.5 mol O₂ per mole of ether."
+    ]
+  },
+  {
+    "question_text": "How many sulfur atoms are in 3.00 g of iron pyrite, FeS₂?",
+    "options": [
+      "3.01 × 10²² atoms",
+      "7.53 × 10²¹ atoms",
+      "6.02 × 10²² atoms",
+      "1.51 × 10²² atoms",
+      "8.10 × 10²² atoms"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "3.00 g FeS₂ ÷ 119.98 g/mol = 0.0250 mol. Each formula unit has 2 S atoms, so there are 0.0500 mol × 6.022 × 10²³ = 3.01 × 10²² S atoms."
+    ]
+  },
+  {
+    "question_text": "An organic compound contains only carbon, hydrogen, nitrogen, and oxygen. It is 61.71% C, 4.03% H, and 16.00% N by mass. What is its empirical formula?",
+    "options": [
+      "C₉H₇N₂O₂",
+      "C₅H₄NO",
+      "C₁₀H₈N₂O",
+      "C₁₁H₈NO₂",
+      "C₁₂H₁₀NO₃"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "Oxygen is the rest: 100 − 61.71 − 4.03 − 16.00 = 18.26 %. Moles per 100 g are C 5.138, H 3.998, N 1.142, O 1.141. Dividing by 1.141 gives C 4.5 : H 3.5 : N 1 : O 1. Doubling gives C₉H₇N₂O₂."
+    ]
+  },
+  {
+    "question_text": "How much CH₄ remains after 10.0 g of CH₄ reacts with 15.0 g of O₂ according to the following equation: CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(g)",
+    "options": [
+      "6.24 g",
+      "0.00 g",
+      "2.50 g",
+      "5.00 g",
+      "1.02 g"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "10.0 g CH₄ is 0.623 mol and 15.0 g O₂ is 0.469 mol. O₂ is limiting. It reacts with 0.469 ÷ 2 = 0.234 mol CH₄, leaving 0.389 mol = 6.24 g CH₄."
+    ]
+  },
+  {
+    "question_text": "Which of the following combination contains only weak electrolytes?",
+    "options": [
+      "HF, NH₃",
+      "HNO₃, HF, NH₃, LiBr",
+      "HF, LiBr",
+      "HNO₃, LiBr",
+      "HNO₃, NH₃, LiBr"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "HF and NH₃ are both weak electrolytes, since they ionize only partially. HNO₃ is a strong acid and LiBr is a soluble ionic salt."
+    ]
+  },
+  {
+    "question_text": "When aqueous solutions of ________ are mixed, a precipitate is formed.",
+    "options": [
+      "NiBr₂ and AgNO₃",
+      "NaI and KBr",
+      "K₂SO₄ and CrCl₃",
+      "KOH and Ba(NO₃)₂",
+      "Li₂CO₃ and CsI"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "NiBr₂ + 2AgNO₃ → 2AgBr(s) + Ni(NO₃)₂. Silver bromide is insoluble. The other pairs give only soluble salts."
+    ]
+  },
+  {
+    "question_text": "In which reaction does the oxidation number of oxygen increase?",
+    "options": [
+      "2H₂O(l) → 2H₂(g) + O₂(g)",
+      "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O(l)",
+      "MgO(s) + H₂O(l) → Mg(OH)₂(s)",
+      "2SO₂(g) + O₂(g) → 2SO₃(g)",
+      "Ba(NO₃)₂(aq) + K₂SO₄(aq) → BaSO₄(s) + 2KNO₃(aq)"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Oxygen goes from −2 in H₂O to 0 in O₂ when water is decomposed. This is the only reaction where the oxidation number of oxygen changes, and it increases."
+    ]
+  },
+  {
+    "question_text": "A solution is prepared by adding 1.50 g of solid AgNO₃ to 50.0 mL of 0.100 M CaCl₂. What is the molarity of chloride ion in the final solution? Assume that the volume of the final solution is 50.0 mL.",
+    "options": [
+      "0.023 M",
+      "0.011 M",
+      "0.032 M",
+      "0.025 M",
+      "0.017 M"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "AgNO₃ gives 1.50 ÷ 169.9 = 8.83 mmol Ag⁺. CaCl₂ gives 0.0500 L × 0.100 M × 2 = 10.0 mmol Cl⁻. The Ag⁺ precipitates 8.83 mmol Cl⁻ as AgCl, leaving 1.17 mmol in 50.0 mL, or 0.023 M."
+    ]
+  },
+  {
+    "question_text": "A 11.5 mL aliquot of 0.162 M H₃PO₄ (aq) is to be titrated with 0.229 M NaOH (aq). What volume (mL) of base will it take to reach the equivalence point?",
+    "options": [
+      "24.4",
+      "1.28",
+      "8.14",
+      "2.71",
+      "103"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "H₃PO₄ is triprotic. Base needed: 3 × 0.162 M × 11.5 mL ÷ 0.229 M = 24.4 mL."
+    ]
+  }
+]

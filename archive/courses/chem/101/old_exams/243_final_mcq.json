@@ -1,0 +1,602 @@
+[
+  {
+    "question_text": "In ionic bond formation, the lattice energy of ions ________ as the magnitude of the ion charges _______ and the ionic radii ________.",
+    "options": [
+      "increases, increases, decreases",
+      "increases, increases, increases",
+      "decreases, increases, increases",
+      "increases, decreases, increases",
+      "increases, decreases, decreases"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Lattice energy is proportional to Q₊Q₋/r. It increases as the ion charges increase and as the ionic radii decrease."
+    ]
+  },
+  {
+    "question_text": "The bond length in an HBr molecule is 1.41 Å, and the measured dipole moment is 0.82 D. Calculate the percent ionic character. (1 e = 1.6022 × 10⁻¹⁹ C, 1 D = 3.336 × 10⁻³⁰ C·m)",
+    "options": [
+      "12%",
+      "14%",
+      "16%",
+      "18%",
+      "20%"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "The fully ionic dipole would be μ = e·d = (1.6022 × 10⁻¹⁹ C)(1.41 × 10⁻¹⁰ m) = 2.26 × 10⁻²⁹ C·m. The measured value is 0.82 × 3.336 × 10⁻³⁰ = 2.74 × 10⁻³⁰ C·m. Percent ionic character = 2.74 × 10⁻³⁰ ÷ 2.26 × 10⁻²⁹ × 100 = 12 %."
+    ]
+  },
+  {
+    "question_text": "Choose the molecule or polyatomic ion that cannot be drawn without violating the octet rule.",
+    "options": [
+      "IF₃",
+      "NF₃",
+      "PBr₃",
+      "SbCl₃",
+      "SO₃²⁻"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Iodine in IF₃ has 3 bonds and 2 lone pairs, so 10 electrons. That is an expanded octet, which requires a period 3 or higher central atom. NF₃, PBr₃, SbCl₃ and SO₃²⁻ can each be drawn with a complete octet (SO₃²⁻ can have 8 around S)."
+    ]
+  },
+  {
+    "question_text": "The formal charge on the P atom in the phosphate ion (PO₄³⁻) Lewis structure that obeys the octet rule is ________.",
+    "options": [
+      "+1",
+      "0",
+      "−1",
+      "+3",
+      "−3"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "In the octet structure of PO₄³⁻ phosphorus has 4 single bonds and no lone pairs. Formal charge = 5 − 0 − 4 = +1, and the single-bonded oxygens carry −1 each."
+    ]
+  },
+  {
+    "question_text": "Use the Born–Haber cycle to calculate the lattice energy of MgO(s) given the following data:\n\n- ΔH°f of Mg(g) = +150 kJ/mol\n- First ionization energy of Mg(g) = +738 kJ/mol\n- Second ionization energy of Mg(g) = +1451 kJ/mol\n- ΔH°f of O(g) = +249 kJ/mol\n- First electron affinity of O(g) = −141 kJ/mol\n- Second electron affinity of O(g) = +844 kJ/mol\n- ΔH°f of MgO(s) = −602 kJ/mol",
+    "options": [
+      "+3893.0 kJ/mol",
+      "−3893.0 kJ/mol",
+      "−1946.5 kJ/mol",
+      "+1946.5 kJ/mol",
+      "+1421.0 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "ΔHf(MgO) = ΔHsub + IE₁ + IE₂ + ΔHf(O) + EA₁ + EA₂ + (−U). −602 = 150 + 738 + 1451 + 249 − 141 + 844 − U = 3291 − U. The lattice energy is U = +3893 kJ/mol, the energy needed to separate the solid into gaseous ions."
+    ]
+  },
+  {
+    "question_text": "Estimate the enthalpy change for the reaction\n\n2CO + O₂ → 2CO₂\n\ngiven the following bond energies: BE(C≡O) = 1074 kJ/mol, BE(O=O) = 499 kJ/mol, BE(C=O) = 802 kJ/mol.",
+    "options": [
+      "−561 kJ/mol",
+      "+1949 kJ/mol",
+      "+744 kJ/mol",
+      "−744 kJ/mol",
+      "+2380 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "ΔH = Σ(bonds broken) − Σ(bonds formed) = [2(1074) + 499] − [4(802)] = 2647 − 3208 = −561 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "What is the total number of electron domains in a molecule with a square pyramidal molecular geometry, such as ClF₅?",
+    "options": [
+      "6",
+      "5",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "A square pyramidal molecule has 5 bonding pairs and 1 lone pair on the central atom. That is 6 electron domains, an octahedral arrangement."
+    ]
+  },
+  {
+    "question_text": "What is the molecular shape of N₂O as predicted by VSEPR theory? (Consider N as the central atom.)",
+    "options": [
+      "linear",
+      "trigonal planar",
+      "bent",
+      "tetrahedral",
+      "trigonal pyramidal"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "N₂O is N≡N–O (or N=N=O) with central N having 2 electron domains, which gives a linear shape."
+    ]
+  },
+  {
+    "question_text": "Which one of the following molecules has a zero dipole moment?",
+    "options": [
+      "SO₃",
+      "CH₂Cl₂",
+      "SO₂",
+      "CO",
+      "NH₃"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "SO₃ is trigonal planar and symmetric, so the bond dipoles cancel. CH₂Cl₂, SO₂ (bent) and NH₃ (pyramidal) are polar, and CO has a dipole."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements about orbital hybridization is correct?",
+    "options": [
+      "The phosphorus atom in POCl₃ is sp³ hybridized.",
+      "The carbon atom in CH₄ is sp² hybridized.",
+      "The carbon atom in CO₂ is sp² hybridized.",
+      "sp² hybrid orbitals lie at 180° to each other.",
+      "sp hybrid orbitals lie at 120° to each other."
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "P in POCl₃ has four electron domains (one P=O or P–O and three P–Cl), so it is sp³. CH₄ carbon is sp³, CO₂ carbon is sp, sp² orbitals are 120° apart and sp orbitals are 180° apart."
+    ]
+  },
+  {
+    "question_text": "The number of sigma (σ) and pi (π) bonds in the molecule below is\n\n![Structural formula of H₃C–CH=CH–C(=O)–C≡C–H, showing hydrogens on the first three carbons and a carbonyl oxygen on the fourth carbon.](assets/243_final/q11.webp)",
+    "options": [
+      "12 σ bonds and 4 π bonds",
+      "13 σ bonds and 3 π bonds",
+      "14 σ bonds and 2 π bonds",
+      "12 σ bonds and 5 π bonds",
+      "13 σ bonds and 5 π bonds"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "The molecule is H₃C–CH=CH–C(=O)–C≡CH. Count σ bonds: 3 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 = 12. Count π bonds: C=C 1, C=O 1, C≡C 2, for a total of 4."
+    ]
+  },
+  {
+    "question_text": "According to molecular orbital theory the nitrosonium ion, NO⁺, has ______",
+    "options": [
+      "a bond order of 3 and is diamagnetic.",
+      "a bond order of 2 and is paramagnetic.",
+      "a bond order of 2 and is diamagnetic.",
+      "a bond order of 3 and is paramagnetic.",
+      "None of these statements is correct."
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "NO⁺ has 10 valence electrons, isoelectronic with N₂ and CO. Bond order = (8 − 2)/2 = 3, and all electrons are paired, so it is diamagnetic."
+    ]
+  },
+  {
+    "question_text": "Sodium has a body-centered cubic (BCC) structure with an atomic radius of 186 pm. What is its density in g/cm³? (1 amu = 1.661 × 10⁻²⁴ g; edge length a = 4r/√3)",
+    "options": [
+      "0.968 g/cm³",
+      "1.012 g/cm³",
+      "1.244 g/cm³",
+      "1.504 g/cm³",
+      "1.104 g/cm³"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "For BCC, a = 4r/√3 = 4(186)/1.732 = 430 pm = 4.30 × 10⁻⁸ cm. Volume = 7.9 × 10⁻²³ cm³. There are 2 atoms per cell: 2 × 22.99 × 1.661 × 10⁻²⁴ = 7.64 × 10⁻²³ g. Density ≈ 0.96–0.97 g/cm³, and the closest choice is 0.968 g/cm³."
+    ]
+  },
+  {
+    "question_text": "An X-ray beam of wavelength λ = 0.154 nm is reflected at an angle θ = 19.3°. Assuming n = 1, calculate the spacing between the planes of Al atoms that is responsible for this angle of reflection.",
+    "options": [
+      "233 pm",
+      "466 pm",
+      "154 pm",
+      "132 pm",
+      "380 pm"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Bragg's equation nλ = 2d sinθ gives d = λ/(2 sinθ) = 0.154 nm ÷ (2 × sin 19.3°) = 0.154 ÷ 0.661 = 0.233 nm = 233 pm."
+    ]
+  },
+  {
+    "question_text": "Consider the following apparatus. Calculate the partial pressure of helium after the stopcock is opened. The temperature remains constant at 16 °C.\n\n![Two flasks joined by a stopcock. The left flask holds helium, 1.2 L at 0.63 atm. The right flask holds neon, 3.4 L at 2.8 atm.](assets/243_final/q15.webp)",
+    "options": [
+      "0.16 atm",
+      "2.0 atm",
+      "2.2 atm",
+      "3.7 atm",
+      "0.40 atm"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Helium goes from 1.2 L to the combined volume 1.2 + 3.4 = 4.6 L. By Boyle's law P₂ = 0.63 atm × 1.2 L ÷ 4.6 L = 0.16 atm."
+    ]
+  },
+  {
+    "question_text": "Octane (C₈H₁₈) is a component of fuel used in internal combustion engines. The dominant intermolecular forces in octane are",
+    "options": [
+      "London dispersion forces.",
+      "dipole–dipole forces.",
+      "covalent bonds.",
+      "carbon–hydrogen bonds.",
+      "hydrogen bonding."
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Octane is a nonpolar hydrocarbon, so the only intermolecular forces are London dispersion forces. Covalent and C–H bonds are intramolecular."
+    ]
+  },
+  {
+    "question_text": "Liquid ammonia (boiling point = −33.4 °C) can be used as a refrigerant and heat transfer fluid. How much energy is needed to heat 25.0 g of NH₃(l) from −65.0 °C to −12.0 °C?\n\n- specific heat, NH₃(l) = 4.7 J/g·K\n- specific heat, NH₃(g) = 2.2 J/g·K\n- ΔHvap = 23.5 kJ/mol",
+    "options": [
+      "39.4 kJ",
+      "6.33 kJ",
+      "5.57 kJ",
+      "340 kJ",
+      "590 kJ"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Three steps. Liquid NH₃ from −65.0 to −33.4 °C: 25.0 g × 4.7 J/g·K × 31.6 K = 3.7 kJ. Vaporization: (25.0 ÷ 17.03) mol × 23.5 kJ/mol = 34.5 kJ. Gas from −33.4 to −12.0 °C: 25.0 × 2.2 × 21.4 = 1.2 kJ. Total 39.4 kJ."
+    ]
+  },
+  {
+    "question_text": "Consider the following phase diagram and identify the process occurring as one goes from point C to point D.\n\n![Pressure–temperature phase diagram with a dashed line at 760 torr. A is the triple point and B lies beyond the end of the liquid–vapor curve. C is at low pressure, left of A on the solid side. D is at the same pressure, right of A, on the vapor side. A dashed line joins C to D.](assets/243_final/q18.webp)",
+    "options": [
+      "increasing temperature with a phase change from solid to vapor",
+      "increasing temperature with a phase change from solid to liquid",
+      "increasing temperature with a phase change from liquid to vapor",
+      "increasing temperature with no phase change",
+      "increasing temperature beyond the critical point"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Moving from C to D at constant pressure below the triple point's pressure, the substance passes from the solid region to the vapor region. This is sublimation as temperature increases."
+    ]
+  },
+  {
+    "question_text": "Pressure has an appreciable effect on the solubility of ________ in liquids.",
+    "options": [
+      "gases",
+      "solids",
+      "liquids",
+      "salts",
+      "both solids and liquids"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Pressure strongly affects the solubility of gases (Henry's law). Liquids and solids barely change."
+    ]
+  },
+  {
+    "question_text": "What is the name given to the process when solvent molecules surround the solute molecules?",
+    "options": [
+      "solvation",
+      "unsaturated",
+      "solution",
+      "oversaturated",
+      "saturated"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "The process in which solvent molecules surround solute particles is called solvation (hydration for water)."
+    ]
+  },
+  {
+    "question_text": "What are the ideal van't Hoff factors for the following compounds? Ba(OH)₂, C₆H₁₂O₆, K₃PO₄, HNO₃",
+    "options": [
+      "3, 1, 4, 2",
+      "2, 1, 2, 2",
+      "3, 6, 4, 3",
+      "6, 3, 5, 5",
+      "3, 1, 2, 4"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Ba(OH)₂ gives 3 ions (i = 3), glucose does not ionize (1), K₃PO₄ gives 4 ions (4), and HNO₃ is a strong acid giving 2 ions (2)."
+    ]
+  },
+  {
+    "question_text": "A solution made by dissolving 9.81 g of a nonvolatile nonelectrolyte in 90.0 g of water boiled at 100.37 °C at 760 mmHg. What is the approximate molecular weight of the substance? (For water, Kb = 0.51 °C/m)",
+    "options": [
+      "150 g/mol",
+      "240 g/mol",
+      "79 g/mol",
+      "61 g/mol",
+      "34 g/mol"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "ΔTb = 100.37 − 100.00 = 0.37 °C, so m = 0.37 ÷ 0.51 = 0.725 mol/kg. Moles of solute = 0.725 × 0.0900 kg = 0.0653 mol. M = 9.81 g ÷ 0.0653 mol = 150 g/mol."
+    ]
+  },
+  {
+    "question_text": "Which observation(s) reflect(s) colligative properties?\n\n- (I) A 0.5 m NaBr solution has a higher vapor pressure than a 0.5 m BaCl₂ solution.\n- (II) A 0.5 m NaOH solution freezes at a lower temperature than pure water.\n- (III) Pure water freezes at a higher temperature than pure methanol.",
+    "options": [
+      "I and II",
+      "II only",
+      "III only",
+      "I only",
+      "I and III"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Colligative properties depend on the number of solute particles. Statement I (vapor pressure lowering) and II (freezing point depression) are colligative. III compares two different pure liquids and does not involve a solute."
+    ]
+  },
+  {
+    "question_text": "The vapor pressure of a solution containing a nonvolatile solute is directly proportional to the________________.",
+    "options": [
+      "mole fraction of solvent.",
+      "osmotic pressure of the solute.",
+      "molarity of the solvent.",
+      "molality of the solvent.",
+      "mole fraction of solute."
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Raoult's law: P_solution = X_solvent · P°_solvent, so the vapor pressure is proportional to the mole fraction of the solvent."
+    ]
+  },
+  {
+    "question_text": "Determine the correct answer to the following equation with the correct significant figures.\n\n$$\\frac{13.2135+10.35}{2.58-1.5}$$",
+    "options": [
+      "22",
+      "21.8",
+      "21.81",
+      "21.818",
+      "21.81805"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Carry the digits through and round at the end. Numerator 13.2135 + 10.35 = 23.5635. Denominator 2.58 − 1.5 = 1.08, with 2 significant figures. 23.5635 ÷ 1.08 = 21.8, which rounds to 22."
+    ]
+  },
+  {
+    "question_text": "The density of air is 1.19 g/L. Find the mass, in pounds (lb), of the air that has a volume of 1167 ft³. (1 lb = 454 g; 1 ft = 12 in; 1 L = 61.02 in³)",
+    "options": [
+      "86.6 lb",
+      "52.6 lb",
+      "39.4 lb",
+      "24.9 lb",
+      "79.8 lb"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "1167 ft³ × (12 in/ft)³ = 2.017 × 10⁶ in³. ÷ 61.02 in³/L = 3.305 × 10⁴ L. × 1.19 g/L = 3.93 × 10⁴ g. ÷ 454 g/lb = 86.6 lb."
+    ]
+  },
+  {
+    "question_text": "How many Hertz is 600.11 MHz?",
+    "options": [
+      "6.0011 × 10⁸ Hz",
+      "6.0011 × 10⁻⁸ Hz",
+      "6.0011 × 10⁻² Hz",
+      "60.011 Hz",
+      "6.0011 × 10⁶ Hz"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Mega means 10⁶, so 600.11 MHz = 600.11 × 10⁶ Hz = 6.0011 × 10⁸ Hz."
+    ]
+  },
+  {
+    "question_text": "In the hydrogen atom, if an electron drops from the 2nd to the 1st level, the energy of a mole of the photons emitted would be:",
+    "options": [
+      "985 kJ/mol.",
+      "131 kJ/mol.",
+      "416 kJ/mol.",
+      "725 kJ/mol.",
+      "328 kJ/mol."
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "ΔE = 2.18 × 10⁻¹⁸ J × (1/1² − 1/2²) = 1.635 × 10⁻¹⁸ J per photon. × 6.022 × 10²³ = 985 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "If the following set of quantum numbers represents the \"last\" electron added to complete the ground-state electron configuration of an element according to the Aufbau principle, which one of the following could be the symbol for the element?\n\nn = 3, ℓ = 1, mℓ = 0, ms = +½",
+    "options": [
+      "Si",
+      "Na",
+      "Zn",
+      "V",
+      "Ca"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "n = 3, ℓ = 1 is a 3p electron. ml = 0 with ms = +½ is the second 3p electron, so the configuration ends in 3p². That is silicon."
+    ]
+  },
+  {
+    "question_text": "Select the precipitate that forms when the following reactants are mixed.\n\nMg(CH₃COO)₂(aq) + LiOH(aq) →",
+    "options": [
+      "Mg(OH)₂",
+      "LiCH₃COO",
+      "Li(CH₃COO)₂",
+      "MgOH",
+      "CH₃OH"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Mg(OH)₂ is insoluble, so it precipitates. LiCH₃COO and Li(CH₃COO)₂ are soluble (lithium and acetate salts)."
+    ]
+  },
+  {
+    "question_text": "Select the net ionic equation for the reaction between lithium hydroxide and hydrobromic acid. LiOH(aq) + HBr(aq) → H₂O(l) + LiBr(aq)",
+    "options": [
+      "H⁺(aq) + OH⁻(aq) → H₂O(l)",
+      "LiOH(aq) → Li⁺(aq) + OH⁻(aq)",
+      "HBr(aq) → H⁺(aq) + Br⁻(aq)",
+      "Li⁺(aq) + Br⁻(aq) → LiBr(aq)",
+      "Li⁺(aq) + OH⁻(aq) + H⁺(aq) + Br⁻(aq) → H₂O(l) + LiBr(aq)"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "LiOH and HBr are strong electrolytes. Cancelling the spectator ions Li⁺ and Br⁻ leaves H⁺ + OH⁻ → H₂O."
+    ]
+  },
+  {
+    "question_text": "Formulas that show how atoms are attached in a molecule are called ________.",
+    "options": [
+      "Structural formulas",
+      "Ionic formulas",
+      "Empirical formulas",
+      "Diatomic formulas",
+      "Molecular formulas"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "A structural formula shows how the atoms are connected. A molecular formula only gives the atom counts."
+    ]
+  },
+  {
+    "question_text": "Identify the atom with the smallest number of neutrons from the options below.",
+    "options": [
+      "nitrogen-14",
+      "carbon-14",
+      "oxygen-16",
+      "fluorine-19",
+      "neon-20"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Neutrons = mass number − atomic number. N-14: 7. C-14: 8. O-16: 8. F-19: 10. Ne-20: 10. The smallest is nitrogen-14."
+    ]
+  },
+  {
+    "question_text": "If the radius of atom X is greater than the radius of atom Y, then it is also likely that",
+    "options": [
+      "X has greater metallic character than Y does.",
+      "X has a larger electron affinity than Y does.",
+      "X has a larger effective nuclear charge than Y does.",
+      "X has a larger first ionization energy than Y does.",
+      "X is a poorer conductor of electricity than Y when in the solid state."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "A larger atomic radius goes with lower effective nuclear charge, lower ionization energy and a greater tendency to lose electrons, which is more metallic character."
+    ]
+  },
+  {
+    "question_text": "Which pair of ions exhibits the greatest attractive force between them?",
+    "options": [
+      "Mg²⁺ and O²⁻",
+      "Na⁺ and Cl⁻",
+      "Ca²⁺ and Cl⁻",
+      "Na⁺ and S²⁻",
+      "Al³⁺ and Mg²⁺"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Coulombic attraction grows with the charges and shrinks with the distance. Mg²⁺ and O²⁻ have the largest charges (2+, 2−) and are small. Al³⁺ and Mg²⁺ repel each other."
+    ]
+  },
+  {
+    "question_text": "How many molecules of N₂ gas are present in a 2.5 L flask at 50 °C and 650 mmHg? (1 atm = 760 mmHg)",
+    "options": [
+      "4.9 × 10²² molecules",
+      "2.1 × 10⁻²³ molecules",
+      "3.1 × 10²³ molecules",
+      "3.6 × 10²⁵ molecules",
+      "0.081 molecules"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "n = PV/RT = (650/760 atm)(2.5 L) ÷ (0.08206 × 323.15 K) = 0.0806 mol. N = 0.0806 × 6.022 × 10²³ = 4.9 × 10²² molecules."
+    ]
+  },
+  {
+    "question_text": "The heat capacity is",
+    "options": [
+      "The amount of energy needed to heat a substance by 1°C.",
+      "The amount of energy required to heat 1 g of a substance by 1°C.",
+      "The amount of energy needed to melt 1 g of a substance.",
+      "The amount of substance that is heated by 1°C.",
+      "The temperature increase, in K, associated with heating 1 g of a substance for 1 minute."
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Heat capacity is the energy needed to raise the temperature of a given sample of a substance by 1 °C. The amount per gram is the specific heat."
+    ]
+  },
+  {
+    "question_text": "Glycine, C₂H₅O₂N, is crucial for biological energy production. The following thermochemical equation describes the combustion of glycine.\n\n4C₂H₅O₂N(s) + 9O₂(g) → 8CO₂(g) + 10H₂O(l) + 2N₂(g)  ΔH°rxn = −3896 kJ/mol\n\nWhat is the standard enthalpy of formation of solid glycine? (ΔH°f[CO₂] = −393.5 kJ/mol, ΔH°f[H₂O(l)] = −285.8 kJ/mol)",
+    "options": [
+      "−527.5 kJ/mol",
+      "−51.90 kJ/mol",
+      "−974.0 kJ/mol",
+      "−1502 kJ/mol",
+      "−2476 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "ΔH°rxn = Σ n ΔHf(products) − Σ n ΔHf(reactants). −3896 = [8(−393.5) + 10(−285.8)] − 4ΔHf(glycine) = −6006 − 4ΔHf. So ΔHf = −527.5 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "Once the following equation is balanced with the smallest set of whole-number coefficients, what is the sum of the coefficients?\n\n__ CH₄ + __ Cl₂ → __ CCl₄ + __ HCl",
+    "options": [
+      "10",
+      "4",
+      "6",
+      "8",
+      "12"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The balanced equation is CH₄ + 4Cl₂ → CCl₄ + 4HCl. The coefficients sum to 1 + 4 + 1 + 4 = 10."
+    ]
+  },
+  {
+    "question_text": "What is the empirical formula of a compound of uranium and fluorine that is composed of 67.6 % uranium and 32.4 % fluorine by mass?",
+    "options": [
+      "UF₆",
+      "U₂F",
+      "U₃F₄",
+      "UF₄",
+      "UF₈"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "Per 100 g: U 67.6 ÷ 238.0 = 0.284 mol and F 32.4 ÷ 19.00 = 1.705 mol. F/U = 6.0, so the empirical formula is UF₆."
+    ]
+  }
+]

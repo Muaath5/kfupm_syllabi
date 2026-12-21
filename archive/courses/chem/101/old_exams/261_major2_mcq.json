@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "The city of Taif is located at a higher altitude than Makkah. Consequently, Taif experiences lower atmospheric pressure. The most likely reason for this difference is:",
+    "options": [
+      "the column of air above Taif is shorter than that in Makkah.",
+      "the density of air in Taif is higher than that in Makkah.",
+      "the average molecular mass of air in Taif is lower than that in Makkah.",
+      "the column of air above Taif is longer than that in Makkah.",
+      "the air in Taif contains a higher proportion of lighter gases than that in Makkah."
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Atmospheric pressure comes from the weight of the column of air above. At higher altitude the column is shorter, so there is less air weighing down and the pressure is lower."
+    ]
+  },
+  {
+    "question_text": "A 7.10 g sample of an unknown gas occupies a volume of 5.40 L at a pressure of 710.7 torr and 44.0 °C. Assuming ideal gas behavior, identify the gas. (1 atm = 760 torr)",
+    "options": [
+      "HCl",
+      "H₂S",
+      "PH₃",
+      "O₂",
+      "F₂"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "n = PV/RT = (710.7/760 atm)(5.40 L) ÷ (0.08206 × 317.15 K) = 0.1940 mol. M = 7.10 g ÷ 0.1940 mol = 36.6 g/mol, which is HCl."
+    ]
+  },
+  {
+    "question_text": "A car driver’s air bag requires 40.0 L of nitrogen (N₂) gas to fill completely. What mass of sodium azide (NaN₃) is needed to produce this volume of nitrogen gas at 35.0 °C and 1.00 atm, according to the following equation?\n\n2NaN₃(s) → 2Na(s) + 3N₂(g)",
+    "options": [
+      "68.5 g",
+      "73.4 g",
+      "23.7 g",
+      "53.1 g",
+      "20.5 g"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "n(N₂) = PV/RT = (1.00)(40.0) ÷ (0.08206 × 308.15) = 1.582 mol. NaN₃ = 1.582 × 2/3 = 1.055 mol × 65.01 g/mol = 68.6 g."
+    ]
+  },
+  {
+    "question_text": "A solid sample of potassium chlorate (KClO₃) was heated in a test tube and decomposed according to the following equation:\n\n2KClO₃(s) → 2KCl(s) + 3O₂(g)\n\nThe oxygen produced was collected by displacement of water at 22.0 °C and a total pressure of 754 torr. The volume of gas collected was 0.650 L. Calculate the mass of KClO₃ that decomposed. (Vapor pressure of H₂O at 22.0 °C is 21.0 torr.)",
+    "options": [
+      "2.11g",
+      "3.50 g",
+      "4.56 g",
+      "1.05 g",
+      "6.05 g"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "The O₂ pressure is 754 − 21.0 = 733 torr = 0.9645 atm. n = PV/RT = (0.9645)(0.650) ÷ (0.08206 × 295.15) = 0.02589 mol O₂. KClO₃ = 0.02589 × 2/3 = 0.01726 mol × 122.55 g/mol = 2.11 g."
+    ]
+  },
+  {
+    "question_text": "An unknown gas effuses through a porous barrier in 15.0 min. Under the same conditions of temperature and pressure, an equal volume of N₂ gas takes 12.0 min to effuse through the same barrier. Identify the most probable unknown gas.",
+    "options": [
+      "CO₂",
+      "SF₄",
+      "SO₃",
+      "O₃",
+      "NH₃"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "Rate ∝ 1/time, so t_X/t_N₂ = √(M_X/M_N₂). 15.0/12.0 = 1.25 = √(M/28.02), so M = 28.02 × 1.5625 = 43.8 g/mol, which is CO₂."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is not correct about an endothermic reaction?",
+    "options": [
+      "The enthalpy of the system decreases.",
+      "ΔH is positive.",
+      "Heat is transferred to the system.",
+      "The temperature of the surroundings decreases.",
+      "The internal energy of the products is more than that of the reactants."
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "In an endothermic reaction the system absorbs heat, so its enthalpy increases and ΔH is positive. The statement that the enthalpy of the system decreases is wrong."
+    ]
+  },
+  {
+    "question_text": "A system releases 45 J of heat while its internal energy increases by 313 J. Calculate the work (in Joules), and determine whether work is done by the system or on the system.",
+    "options": [
+      "+358 J, work done on the system",
+      "+268 J, work done on the system",
+      "+358 J, work done by the system",
+      "+268 J, work done by the system",
+      "−268 J, work done by the system"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Heat released means q = −45 J. ΔU = q + w, so w = 313 − (−45) = +358 J. Positive work means work is done on the system."
+    ]
+  },
+  {
+    "question_text": "A 85.0 mL sample of 0.600 M HCl is mixed with 85.0 mL of 0.600 M KOH in a constant-pressure metal calorimeter. Both solutions have an initial temperature of 17.35 °C, and the final temperature of the mixed solution is 19.02 °C. Calculate the heat capacity of the calorimeter (J/°C).\n\nAssume that the density and the specific heat of the solutions are the same as those of water (4.184 J/g·°C). The molar heat of the neutralization reaction H⁺ + OH⁻ → H₂O is −56.2 kJ/mol.",
+    "options": [
+      "1.04 × 10³ J/°C",
+      "2.50 × 10³ J/°C",
+      "5.75 × 10³ J/°C",
+      "1.68 × 10³ J/°C",
+      "2.87 × 10³ J/°C"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Moles of water formed = 0.0850 L × 0.600 M = 0.0510 mol, so the heat released is 0.0510 × 56.2 = 2.866 kJ. ΔT = 19.02 − 17.35 = 1.67 °C. The solution (170 g) absorbs 170 × 4.184 × 1.67 = 1188 J. The calorimeter absorbs the remaining 2866 − 1188 = 1678 J, which gives C ≈ 1.0 × 10³ J/°C. The choice 1.04 × 10³ is the closest."
+    ]
+  },
+  {
+    "question_text": "Given the following reactions:\n\n- C₆H₄(OH)₂(aq) → C₆H₄O₂(aq) + H₂(g)  ΔH = +177.4 kJ\n- 2H₂O(l) + O₂(g) → 2H₂O₂(aq)  ΔH = +189.1 kJ\n- H₂O(l) → H₂(g) + ½O₂(g)  ΔH = +285.8 kJ\n\nUse Hess's law to calculate ΔH for the reaction\n\nC₆H₄(OH)₂(aq) + H₂O₂(aq) → C₆H₄O₂(aq) + 2H₂O(l)",
+    "options": [
+      "−203.0 kJ",
+      "−558.0 kJ",
+      "−13.60 kJ",
+      "−583.3 kJ",
+      "+274.0 kJ"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Use reaction 1 as written (+177.4), the reverse of half of reaction 2 (−94.55) and the reverse of reaction 3 (−285.8). The sum is C₆H₄(OH)₂ + H₂O₂ → C₆H₄O₂ + 2H₂O, with ΔH = 177.4 − 94.55 − 285.8 = −203.0 kJ."
+    ]
+  },
+  {
+    "question_text": "What is ΔH°rxn in kJ/mol for the following reaction?\n\n4NH₃(g) + 5O₂(g) → 4NO(g) + 6H₂O(g)\n\n| Substance | ΔH°f (kJ/mol) |\n| --- | ---: |\n| NH₃(g) | −46.3 |\n| NO(g) | 90.3 |\n| H₂O(g) | −241.8 |",
+    "options": [
+      "−904.4",
+      "−1274.8",
+      "−240.2",
+      "−197.8",
+      "+197.8"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "ΔH°rxn = Σ n ΔH°f(products) − Σ n ΔH°f(reactants) = [4(90.3) + 6(−241.8)] − [4(−46.3) + 0] = [361.2 − 1450.8] + 185.2 = −904.4 kJ."
+    ]
+  },
+  {
+    "question_text": "Of the waves pictured below, identify the wave which has the greatest frequency ______, the greatest wavelength ______, and the greatest amplitude ______.\n\n![Three waves labeled i, ii and iii drawn one above the other over the same distance. Wave i has about three and a half cycles, wave ii has about six cycles with the tallest peaks, and wave iii has about three cycles with lower peaks.](assets/261_major2/q11.webp)",
+    "options": [
+      "ii, i, ii",
+      "i, iii, ii",
+      "i, ii, iii",
+      "ii, i, iii",
+      "ii, iii, ii"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "Wave ii has the most cycles in the same distance, so it has the greatest frequency. Wave i has the longest wavelength (fewest cycles per distance) and wave ii has the tallest peaks, so the greatest amplitude is ii."
+    ]
+  },
+  {
+    "question_text": "A metal surface is exposed to electromagnetic radiation with a wavelength of 80.0 nm. If the binding energy of the ejected electron is 4.50 eV, what is the maximum kinetic energy (in joules) of an electron ejected from the metal surface?\n\nGiven: h = 6.626 × 10⁻³⁴ J·s, c = 3.00 × 10⁸ m/s, 1 eV = 1.602 × 10⁻¹⁹ J.",
+    "options": [
+      "1.76 × 10⁻¹⁸ J",
+      "2.48 × 10⁻¹⁸ J",
+      "7.21 × 10⁻¹⁹ J",
+      "3.20 × 10⁻¹⁸ J",
+      "1.24 × 10⁻¹⁸ J"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "The photon energy is E = hc/λ = (6.626 × 10⁻³⁴)(3.00 × 10⁸) ÷ (80.0 × 10⁻⁹) = 2.48 × 10⁻¹⁸ J. The binding energy is 4.50 × 1.602 × 10⁻¹⁹ = 7.21 × 10⁻¹⁹ J. KE = 2.48 × 10⁻¹⁸ − 7.21 × 10⁻¹⁹ = 1.76 × 10⁻¹⁸ J."
+    ]
+  },
+  {
+    "question_text": "Calculate the wavelength (in nm) of a photon emitted by a hydrogen atom when its electron drops from the n = 7 state to the n = 3 state.",
+    "options": [
+      "1005 nm",
+      "486 nm",
+      "656 nm",
+      "397 nm",
+      "1875 nm"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "1/λ = R(1/3² − 1/7²) = 1.097 × 10⁷ × (0.1111 − 0.0204) = 9.95 × 10⁵ m⁻¹. λ = 1.005 × 10⁻⁶ m = 1005 nm."
+    ]
+  },
+  {
+    "question_text": "Which one of the following sets of quantum numbers correctly represents the last electron of titanium (Ti)?\n\n| | i. | ii. | iii. | iv. | v. |\n| --- | --- | --- | --- | --- | --- |\n| n | 3 | 4 | 3 | 3 | 4 |\n| ℓ | 3 | 3 | 2 | 1 | 3 |\n| mℓ | 2 | −2 | −1 | −1 | 1 |\n| ms | +½ | −½ | +½ | +½ | −½ |",
+    "options": [
+      "iii.",
+      "i.",
+      "ii.",
+      "iv.",
+      "v."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Ti is [Ar]4s²3d². The last electron is the second 3d electron: n = 3, ℓ = 2. With the electrons filling mℓ = −2 and then −1 with parallel spins, the second has mℓ = −1 and ms = +½."
+    ]
+  },
+  {
+    "question_text": "Which of the following is the ground-state electron configuration of molybdenum (Mo)?",
+    "options": [
+      "[Kr]5s¹4d⁵",
+      "[Ar]4s¹3d⁵",
+      "[Ar]4s²3d⁴",
+      "[Xe]4s²3d⁴",
+      "[Kr]5s²4d⁴"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Chromium and molybdenum are exceptions: Mo is [Kr]5s¹4d⁵ rather than 5s²4d⁴, because a half-filled d subshell is extra stable."
+    ]
+  },
+  {
+    "question_text": "Which statement correctly describes the modern periodic law?",
+    "options": [
+      "The properties of elements are periodic functions of their atomic numbers.",
+      "All elements in the same period have identical chemical properties.",
+      "The properties of elements are periodic functions of their atomic masses.",
+      "Elements are arranged according to increasing numbers of neutrons.",
+      "Elements with similar atomic masses always belong to the same group."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "The modern periodic law says the properties of the elements are periodic functions of their atomic numbers."
+    ]
+  },
+  {
+    "question_text": "It is easier to remove the first electron from a potassium (K) atom than the second electron because:",
+    "options": [
+      "the outermost electron in K is strongly shielded from the nuclear charge by the inner electrons.",
+      "the second electron has a higher principal quantum number than the first electron.",
+      "the nuclear charge increases after the first electron is removed.",
+      "the second electron experiences greater shielding than the first electron.",
+      "the outermost electron is in a d orbital."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "The outermost 4s electron of K is strongly shielded by the 18 inner electrons, so it is held loosely and is easy to remove. The second electron must come from the 3p core, which is much closer to the nucleus and shielded far less, so removing it takes much more energy."
+    ]
+  },
+  {
+    "question_text": "Order the following atoms according to the increase in their first ionization energies (lowest first): Na, N, P, S",
+    "options": [
+      "Na < S < P < N",
+      "Na < P < S < N",
+      "N < Na < P < S",
+      "S < P < Na < N",
+      "Na < P < N < S"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "First ionization energy generally increases across a period and decreases down a group. Na (496 kJ/mol) is lowest. Then S (1000) is lower than P (1012) because of electron-pair repulsion in sulfur's 3p⁴, and N (1402) is highest."
+    ]
+  },
+  {
+    "question_text": "Why does the atomic radius generally decrease from left to right across a period in the periodic table?",
+    "options": [
+      "The effective nuclear charge increases with increasing atomic numbers.",
+      "The shielding effect decreases significantly.",
+      "The number of occupied electron shells decreases.",
+      "The number of neutrons decreases.",
+      "The nuclear charge decreases significantly."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Across a period the nuclear charge increases while electrons are added to the same shell, so the effective nuclear charge grows and pulls the electrons in. The atomic radius decreases."
+    ]
+  },
+  {
+    "question_text": "Why is the first electron affinity of the nitrogen atom lower than that of the carbon atom?",
+    "options": [
+      "Nitrogen has a stable half-filled 2p subshell.",
+      "Nitrogen has a lower nuclear charge than carbon.",
+      "Nitrogen has fewer valence electrons than carbon.",
+      "Nitrogen has a larger atomic radius than carbon.",
+      "Nitrogen has a lesser shielding effect than carbon."
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Adding an electron to N forces it into a 2p orbital that already holds one electron. The half-filled 2p³ subshell of N is especially stable, so the first electron affinity of N is lower than that of C."
+    ]
+  }
+]

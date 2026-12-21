@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "In the scientific method, what provides a tentative explanation for an observation?",
+    "options": [
+      "Theory",
+      "Law",
+      "Hypothesis",
+      "Experiment",
+      "Observation"
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "A hypothesis is a tentative explanation for observations that can be tested. A theory is a well-tested explanation, and a law summarizes observed behavior."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements is correct?",
+    "options": [
+      "The procedure to test a hypothesis is called a theory.",
+      "Density of a liquid is an extensive property.",
+      "O₂(g) and CO₂(g) are elements.",
+      "Water and oil form a heterogeneous mixture.",
+      "How close a measurement is to the true value is called precision."
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "Water and oil do not mix and form separate layers, so they form a heterogeneous mixture. Procedure to test a hypothesis is an experiment, density is intensive, O₂ is an element but CO₂ is a compound, and closeness to the true value is accuracy."
+    ]
+  },
+  {
+    "question_text": "The sublimation point of dry ice (solid carbon dioxide) is −109.3 °F at a pressure of 1.0 atm. What is its sublimation point in kelvins?",
+    "options": [
+      "18.8 K",
+      "194.7 K",
+      "230.2 K",
+      "−141.3 K",
+      "−78.5 K"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "°C = (−109.3 − 32)/1.8 = −78.5 °C, and K = −78.5 + 273.15 = 194.7 K."
+    ]
+  },
+  {
+    "question_text": "Calculate the value of X to the correct number of significant figures.\n\n$$X=\\frac{2.243\\times10^{6}+1.231\\times10^{8}}{9.8753\\times10^{6}}$$",
+    "options": [
+      "12.7",
+      "12.692",
+      "12.69",
+      "12",
+      "12.6923"
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "In the numerator, 1.231 × 10⁸ + 2.243 × 10⁶ = 1.253 × 10⁸, which is known to the 10⁵ place (4 s.f.). Dividing by 9.8753 × 10⁶ gives 12.69, with 4 significant figures."
+    ]
+  },
+  {
+    "question_text": "How many picoseconds (ps) are there in one hour?",
+    "options": [
+      "3.6 × 10¹² ps",
+      "3.6 × 10¹⁵ ps",
+      "3.6 × 10⁹ ps",
+      "3.6 × 10⁶ ps",
+      "3.6 × 10³ ps"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "1 h = 3600 s, and 1 s = 10¹² ps, so 1 h = 3.6 × 10³ × 10¹² = 3.6 × 10¹⁵ ps."
+    ]
+  },
+  {
+    "question_text": "Sulfur reacts with fluorine to form three different compounds. The mass ratio of fluorine (F) to sulfur (S) for each compound is given in the table below.\n\n| Compound | Mass F : mass S |\n| --- | --- |\n| S₂F₁₀ | 2.962 : 1 |\n| SF₄ | 2.370 : 1 |\n| SF₆ | 3.555 : 1 |\n\nWhich of the following F : S ratios confirms that these data are consistent with the law of multiple proportions?",
+    "options": [
+      "6 : 5 : 1",
+      "1 : 2 : 1",
+      "2 : 1 : 1",
+      "6 : 1 : 2",
+      "6 : 5 : 4"
+    ],
+    "correct_index": 4,
+    "section": "2",
+    "explanation": [
+      "Fixed mass of sulfur: the fluorine masses per gram of S are 2.962, 2.370 and 3.555. Their ratio is 3.555 : 2.962 : 2.370 = 6 : 5 : 4, a small whole-number ratio, as the law of multiple proportions requires."
+    ]
+  },
+  {
+    "question_text": "Which of the following is a type of radioactive radiation that has no charge and is unaffected by external electric or magnetic fields?",
+    "options": [
+      "β rays",
+      "α rays",
+      "γ rays",
+      "ε rays",
+      "δ rays"
+    ],
+    "correct_index": 2,
+    "section": "2",
+    "explanation": [
+      "Gamma rays are high-energy electromagnetic radiation. They carry no charge and are not deflected by electric or magnetic fields. Alpha and beta rays are charged."
+    ]
+  },
+  {
+    "question_text": "The number of neutrons in tritium equals ______.",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2",
+      "4"
+    ],
+    "correct_index": 3,
+    "section": "2",
+    "explanation": [
+      "Tritium is hydrogen-3. It has 1 proton, so 3 − 1 = 2 neutrons."
+    ]
+  },
+  {
+    "question_text": "Silver consists of two isotopes and has an average atomic mass of 107.868 amu. The abundance of the isotope ¹⁰⁹Ag (108.905 amu) is 48.161 %. What is the atomic mass of the other isotope?",
+    "options": [
+      "106.909 amu",
+      "106.918 amu",
+      "106.905 amu",
+      "106.913 amu",
+      "106.911 amu"
+    ],
+    "correct_index": 2,
+    "section": "2",
+    "explanation": [
+      "Average mass = Σ(fraction × mass). 107.868 = 0.48161(108.905) + 0.51839(m). 107.868 − 52.450 = 55.418, so m = 55.418 ÷ 0.51839 = 106.905 amu."
+    ]
+  },
+  {
+    "question_text": "The chemical name of HCl(g) is ______.",
+    "options": [
+      "Hydrochloric acid",
+      "Chloric acid",
+      "Chlorous acid",
+      "Hydrogen chloride",
+      "Perchloric acid"
+    ],
+    "correct_index": 3,
+    "section": "2",
+    "explanation": [
+      "HCl(g) is a molecular binary compound of hydrogen and chlorine, so it is named hydrogen chloride. Hydrochloric acid is the name used for its aqueous solution."
+    ]
+  },
+  {
+    "question_text": "How many oxygen atoms are in 1.00 gram of the mineral copper(II) sulfate pentahydrate, CuSO₄·5H₂O (molar mass = 249.7 g/mol)?",
+    "options": [
+      "2.17 × 10²²",
+      "6.47 × 10²¹",
+      "1.20 × 10²²",
+      "3.01 × 10²²",
+      "4.32 × 10²²"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "1.00 g ÷ 249.7 g/mol = 4.005 × 10⁻³ mol. Each formula unit has 4 + 5 = 9 O atoms. 4.005 × 10⁻³ × 9 × 6.022 × 10²³ = 2.17 × 10²² atoms."
+    ]
+  },
+  {
+    "question_text": "Determine the empirical formula of a compound that has the following mass percent composition: 48.6 % C, 8.2 % H and 43.2 % O.",
+    "options": [
+      "C₃H₆O₂",
+      "C₃H₈O",
+      "C₃H₆O",
+      "C₂H₅O₂",
+      "C₂H₆O"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "Per 100 g: C 48.6 g ÷ 12.01 = 4.05 mol, H 8.2 ÷ 1.008 = 8.13 mol, O 43.2 ÷ 16.00 = 2.70 mol. Dividing by 2.70 gives 1.5 : 3 : 1, and doubling gives C₃H₆O₂."
+    ]
+  },
+  {
+    "question_text": "A 1.0 g sample of a transition-metal carbonate, MCO₃, is heated to produce the corresponding metal oxide and 0.383 g of carbon dioxide (molar mass = 44.01 g/mol). What is the identity of the metal M?",
+    "options": [
+      "Cu",
+      "Ni",
+      "Mn",
+      "Zn",
+      "Fe"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "MCO₃ → MO + CO₂. 0.383 g CO₂ is 0.00870 mol, so 1.0 g MCO₃ is 0.00870 mol and its molar mass is 114.9 g/mol. M = 114.9 − 60.01 = 54.9 g/mol, which is manganese."
+    ]
+  },
+  {
+    "question_text": "How much C₂H₄ remains after 10.0 g of C₂H₄ reacts with 15.0 g of O₂ according to the following equation?\n\nC₂H₄(g) + 3O₂(g) → 2CO₂(g) + 2H₂O(g)",
+    "options": [
+      "4.52 g",
+      "0.00 g",
+      "5.62 g",
+      "3.30 g",
+      "1.02 g"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "C₂H₄: 10.0 g ÷ 28.05 = 0.3565 mol. O₂: 15.0 g ÷ 32.00 = 0.4688 mol. O₂ is limiting because 3 mol are needed per mole of C₂H₄. C₂H₄ used = 0.4688 ÷ 3 = 0.1563 mol = 4.38 g. Left over = 10.0 − 4.38 = 5.62 g."
+    ]
+  },
+  {
+    "question_text": "Calcium carbide (CaC₂) reacts with water to produce acetylene (C₂H₂):\n\nCaC₂(s) + 2H₂O(g) → Ca(OH)₂(s) + C₂H₂(g)\n\nWhen 35.8 g of CaC₂ reacts with 28.6 g of H₂O, 6.20 g of C₂H₂ is produced. Identify the reactant in excess and calculate the percent yield of the reaction.",
+    "options": [
+      "H₂O excess, 42.6 %",
+      "CaC₂ excess, 57.4 %",
+      "CaC₂ excess, 42.6 %",
+      "H₂O excess, 57.4 %",
+      "both equal amounts, 50.0 %"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "CaC₂: 35.8 g ÷ 64.10 = 0.558 mol. H₂O: 28.6 g ÷ 18.02 = 1.587 mol. CaC₂ is limiting because 1.117 mol H₂O is needed. H₂O is in excess. Theoretical C₂H₂ = 0.558 × 26.04 = 14.5 g. Percent yield = 6.20 ÷ 14.5 = 42.6 %."
+    ]
+  },
+  {
+    "question_text": "Identify the net ionic equation for the following reaction:\n\n2NaCl(aq) + Hg₂(NO₃)₂(aq) → 2NaNO₃(aq) + Hg₂Cl₂(s)",
+    "options": [
+      "Hg₂²⁺(aq) + 2Cl⁻(aq) → Hg₂Cl₂(s)",
+      "Na⁺(aq) + NO₃⁻(aq) + Hg₂²⁺(aq) + 2Cl⁻(aq) → NaNO₃(aq) + Hg₂²⁺(s) + Cl₂(s)",
+      "2Na⁺(aq) + Hg₂²⁺(aq) + 2Cl⁻(aq) + 2NO₃⁻(aq) → Hg₂Cl₂(s) + 2NO₃⁻(aq) + 2Na⁺(aq)",
+      "Hg₂(NO₃)₂(aq) → Hg₂²⁺(aq) + 2NO₃⁻(aq)",
+      "Na⁺(aq) + NO₃⁻(aq) → NaNO₃(aq)"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "The Hg₂Cl₂ precipitate forms from Hg₂²⁺ and Cl⁻. Na⁺ and NO₃⁻ are spectator ions, so the net ionic equation is Hg₂²⁺(aq) + 2Cl⁻(aq) → Hg₂Cl₂(s)."
+    ]
+  },
+  {
+    "question_text": "Identify a weak base in the following.",
+    "options": [
+      "(CH₃CH₂)₂NH",
+      "Ca(OH)₂",
+      "Ba(OH)₂",
+      "NaOH",
+      "CH₃COOH"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "(CH₃CH₂)₂NH is an amine, a weak base. Ca(OH)₂, Ba(OH)₂ and NaOH are strong bases. CH₃COOH is a weak acid."
+    ]
+  },
+  {
+    "question_text": "Balance the following oxidation–reduction reaction using the oxidation number method:\n\nFe³⁺ + I⁻ → Fe²⁺ + I₂\n\nIn the balanced equation, the coefficient of Fe²⁺ is ______.",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "2",
+      "none of these"
+    ],
+    "correct_index": 3,
+    "section": "4",
+    "explanation": [
+      "Fe³⁺ + e⁻ → Fe²⁺ and 2I⁻ → I₂ + 2e⁻. Two Fe³⁺ gain the 2 electrons lost by 2I⁻. The balanced equation is 2Fe³⁺ + 2I⁻ → 2Fe²⁺ + I₂, so the coefficient of Fe²⁺ is 2."
+    ]
+  },
+  {
+    "question_text": "Starting with a 2.70 M HCl stock solution, five standard solutions are prepared by sequentially diluting 2.50 mL of each solution to 100.0 mL. What is the concentration of the final solution?",
+    "options": [
+      "2.64 × 10⁻⁸ M",
+      "4.22 × 10⁻⁶ M",
+      "6.25 × 10⁻² M",
+      "3.38 × 10⁻³ M",
+      "1.05 × 10⁻⁶ M"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Five 2.50 → 100.0 mL dilutions each divide the concentration by 40. 2.70 M ÷ 40⁵ = 2.70 × (0.025)⁵ = 2.64 × 10⁻⁸ M."
+    ]
+  },
+  {
+    "question_text": "A 175 mL sample of 0.0425 M HCl is partially neutralized by the addition of 75.0 mL of 0.0325 M NaOH. Find the concentration of hydrochloric acid in the resulting solution.",
+    "options": [
+      "0.0364 M",
+      "0.0200 M",
+      "0.0383 M",
+      "0.00700 M",
+      "0.00500 M"
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "HCl = 175 mL × 0.0425 M = 7.44 mmol. NaOH = 75.0 × 0.0325 = 2.44 mmol. Remaining HCl = 5.00 mmol in 250 mL = 0.0200 M."
+    ]
+  }
+]

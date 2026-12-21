@@ -1,0 +1,452 @@
+[
+  {
+    "question_text": "Which of these ionic solids would have the largest lattice energy?",
+    "options": [
+      "BeO",
+      "NaF",
+      "CaBr₂",
+      "CsI",
+      "MgO"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Lattice energy increases with the ion charges and decreases with the distance between the ions. Be²⁺ and O²⁻ are doubly charged and Be²⁺ is the smallest cation, so BeO has the largest lattice energy. MgO is also 2+/2− but larger."
+    ]
+  },
+  {
+    "question_text": "Calculate the second ionization energy (IE₂) of Ca in CaCl₂(s) using the following data.\n\n- IE₁(Ca) = 590 kJ/mol\n- ΔH°f[Ca(g)] = 179.3 kJ/mol\n- ΔH°f[Cl(g)] = 121.7 kJ/mol\n- ΔH°f[CaCl₂(s)] = −794.6 kJ/mol\n- EA(Cl) = 349 kJ/mol\n- Lattice energy = 2254 kJ/mol",
+    "options": [
+      "1145 kJ/mol",
+      "2734 kJ/mol",
+      "917 kJ/mol",
+      "2154 kJ/mol",
+      "796 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "ΔHf(CaCl₂) = ΔHsub(Ca) + IE₁ + IE₂ + 2ΔHf(Cl) + 2EA(Cl) − U. −794.6 = 179.3 + 590 + IE₂ + 2(121.7) − 2(349) − 2254. So IE₂ = 1145 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "How many lone pairs of electrons must be added to complete the octet Lewis structure for the molecule below?\n\nNH₂–CH₂–CH(Cl)–COOH",
+    "options": [
+      "8",
+      "5",
+      "6",
+      "1",
+      "16"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "In H₂N–CH₂–CH(Cl)–COOH, the nitrogen has 1 lone pair, the chlorine 3, the C=O oxygen 2 and the O–H oxygen 2. The total is 8 lone pairs."
+    ]
+  },
+  {
+    "question_text": "What is the formal charge on phosphorus in a Lewis structure for the hydrogen phosphate ion that satisfies the octet rule?",
+    "options": [
+      "+1",
+      "−1",
+      "0",
+      "+2",
+      "−2"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "In the octet structure of HPO₄²⁻, P has four single bonds and no lone pair. The formal charge is 5 − 0 − 4 = +1."
+    ]
+  },
+  {
+    "question_text": "Use the given bond enthalpies to estimate the enthalpy of reaction for the combustion of one mole of butane (C₄H₁₀).\n\n| Bond | C–H | C–C | C=C | C=O | O–H | C–O | O=O |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n| Bond enthalpy (kJ/mol) | 414 | 347 | 620 | 799 | 460 | 351 | 498.7 |",
+    "options": [
+      "−2569.45 kJ/mol",
+      "−626.55 kJ/mol",
+      "−5138.90 kJ/mol",
+      "+672.10 kJ/mol",
+      "−896.00 kJ/mol"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "C₄H₁₀ + 13/2 O₂ → 4CO₂ + 5H₂O. Bonds broken: 3 C–C + 10 C–H + 6.5 O=O = 1041 + 4140 + 3241.55 = 8422.55 kJ. Bonds formed: 8 C=O + 10 O–H = 6392 + 4600 = 10992 kJ. ΔH = 8422.55 − 10992 = −2569.45 kJ/mol."
+    ]
+  },
+  {
+    "question_text": "What are the electron domain geometry and molecular geometry of XeF₂, respectively, as predicted by the VSEPR model?",
+    "options": [
+      "trigonal bipyramidal and linear",
+      "trigonal bipyramidal and seesaw",
+      "square pyramidal and linear",
+      "octahedral and square pyramidal",
+      "linear and trigonal bipyramidal"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "XeF₂ has 5 electron domains: 2 bonds and 3 lone pairs. The electron domain geometry is trigonal bipyramidal, with the lone pairs in the equatorial plane, so the molecular geometry is linear."
+    ]
+  },
+  {
+    "question_text": "Which of the following species is polar?",
+    "options": [
+      "ClF₃",
+      "CF₄",
+      "PF₅",
+      "CH₄",
+      "XeF₂"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "ClF₃ is T-shaped with 2 lone pairs, so the bond dipoles do not cancel. CF₄, PF₅, CH₄ and XeF₂ are symmetrical and nonpolar."
+    ]
+  },
+  {
+    "question_text": "The central atom in dinitrogen monoxide (N₂O) is a nitrogen atom. What is the hybridization of this central nitrogen atom?",
+    "options": [
+      "sp",
+      "sp²",
+      "sp³",
+      "sp³d",
+      "sp³d²"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "N₂O is N≡N–O or N=N=O. The central nitrogen has 2 electron domains, so it is sp hybridized."
+    ]
+  },
+  {
+    "question_text": "Which orbitals contribute to the π bonding in ethylene?",
+    "options": [
+      "p",
+      "sp",
+      "sp²",
+      "sp³",
+      "s"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "The π bond in ethylene (CH₂=CH₂) forms from the sideways overlap of the unhybridized p orbitals on each carbon. The carbons are sp² hybridized for the σ framework."
+    ]
+  },
+  {
+    "question_text": "Which of these species (NO, N₂ and N₂⁺) are paramagnetic with a bond order of 2.5?",
+    "options": [
+      "NO and N₂⁺ only",
+      "N₂ and NO only",
+      "N₂ and N₂⁺ only",
+      "NO only",
+      "N₂⁺ only"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "NO has 11 valence electrons, with bond order (8 − 3)/2 = 2.5, and one unpaired electron. N₂⁺ has 9 valence electrons, with bond order 2.5 and one unpaired electron. N₂ has bond order 3 and is diamagnetic."
+    ]
+  },
+  {
+    "question_text": "Copper (Cu) crystallizes in a face-centered cubic (FCC) structure with a density of 8.96 g/cm³. What is the atomic radius of copper in picometers (pm)?",
+    "options": [
+      "128 pm",
+      "117 pm",
+      "142 pm",
+      "156 pm",
+      "256 pm"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "FCC has 4 atoms per cell. a³ = 4 × 63.55 ÷ (6.022 × 10²³ × 8.96) = 4.71 × 10⁻²³ cm³, so a = 3.61 × 10⁻⁸ cm = 361 pm. In FCC, a = 2√2·r, so r = 361 ÷ 2.828 = 128 pm."
+    ]
+  },
+  {
+    "question_text": "A metal crystallizes in a body-centered cubic unit cell with an edge length of 5.32 Å. Given that the approximate density of the metal is 0.862 g/cm³, identify this metal.",
+    "options": [
+      "K",
+      "Cr",
+      "Na",
+      "Li",
+      "V"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "BCC has 2 atoms per cell. The cell volume is (5.32 × 10⁻⁸ cm)³ = 1.506 × 10⁻²² cm³, and its mass is 0.862 × 1.506 × 10⁻²² = 1.298 × 10⁻²² g. The molar mass is (1.298 × 10⁻²² ÷ 2) × 6.022 × 10²³ = 39.1 g/mol, which is potassium."
+    ]
+  },
+  {
+    "question_text": "At what Bragg angle would you expect X-rays of wavelength 0.154 nm to be reflected from a crystal in which the distance between layers is 312 pm? (Assume n = 1.)",
+    "options": [
+      "14.3°",
+      "1.6°",
+      "0.25°",
+      "29.6°",
+      "6.8°"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Bragg's law gives sin θ = nλ/(2d) = 154 ÷ (2 × 312) = 0.2468, so θ = 14.3°."
+    ]
+  },
+  {
+    "question_text": "How much energy (in kJ) is required to heat 75.0 g of water from 20 °C to steam at 120 °C? (Specific heat capacity of water = 4.18 J/g·°C, heat of vaporization = 2260 J/g, specific heat capacity of steam = 2.00 J/g·°C, boiling point = 100 °C)",
+    "options": [
+      "197.6 kJ",
+      "175.4 kJ",
+      "205.6 kJ",
+      "220.8 kJ",
+      "165.4 kJ"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "Water 20 to 100 °C: 75.0 × 4.18 × 80 = 25.1 kJ. Vaporization: 75.0 × 2260 = 169.5 kJ. Steam 100 to 120 °C: 75.0 × 2.00 × 20 = 3.0 kJ. Total 197.6 kJ."
+    ]
+  },
+  {
+    "question_text": "Consider the following phase diagram and identify the process occurring as one goes from point C to point D at constant pressure.\n\n![Pressure–temperature phase diagram with a dashed line at 760 torr. A is the triple point and B lies beyond the end of the liquid–vapor curve. C is at low pressure, left of A on the solid side. D is at the same pressure, right of A, on the vapor side. A dashed line joins C to D.](assets/253_final/q15.webp)",
+    "options": [
+      "sublimation",
+      "condensation",
+      "vaporization",
+      "deposition",
+      "fluid formation"
+    ],
+    "correct_index": 0,
+    "section": "11",
+    "explanation": [
+      "At constant pressure below the triple point's pressure, going from C (solid region) to D (vapor region) is the direct change of a solid to a gas, which is sublimation."
+    ]
+  },
+  {
+    "question_text": "Which of the following factors influence the dissolution process?",
+    "options": [
+      "enthalpy change and entropy change",
+      "enthalpy change only",
+      "entropy change only",
+      "surface tension",
+      "none of the answers"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Dissolution depends on both the enthalpy change (energy of solute-solute, solvent-solvent and solute-solvent interactions) and the entropy change (increase in disorder)."
+    ]
+  },
+  {
+    "question_text": "Which of the following compounds is most soluble in CCl₄?",
+    "options": [
+      "C₈H₁₈",
+      "H₂O",
+      "NaOH",
+      "NaCl",
+      "CH₃OH"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "CCl₄ is nonpolar. By 'like dissolves like', nonpolar octane (C₈H₁₈) dissolves best. Water, NaOH, NaCl and methanol are polar or ionic."
+    ]
+  },
+  {
+    "question_text": "Calculate the molality of a 15.0 % by mass ammonium sulfite solution. The density of the solution is 1.117 g/mL.",
+    "options": [
+      "1.52 m",
+      "8.61 m",
+      "4.08 m",
+      "2.61 m",
+      "1.34 m"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Take 100 g of solution: 15.0 g (NH₄)₂SO₃ (116.1 g/mol) = 0.1292 mol in 85.0 g = 0.0850 kg water. m = 0.1292 ÷ 0.0850 = 1.52 mol/kg."
+    ]
+  },
+  {
+    "question_text": "A nonelectrolyte solution that contains 70.0 g of an unknown solute in 425 g of water freezes at −1.74 °C. Calculate the molar mass of the solute (in g/mol). (For water, Kf = 1.86 °C/m)",
+    "options": [
+      "176 g/mol",
+      "10.9 g/mol",
+      "151 g/mol",
+      "155 g/mol",
+      "277 g/mol"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "m = ΔTf/Kf = 1.74 ÷ 1.86 = 0.935 mol/kg. Moles = 0.935 × 0.425 kg = 0.3976 mol. M = 70.0 g ÷ 0.3976 mol = 176 g/mol."
+    ]
+  },
+  {
+    "question_text": "Which one of the following is not a colligative property of the solutions?",
+    "options": [
+      "Viscosity",
+      "Osmotic pressure",
+      "Vapor pressure lowering",
+      "Freezing point depression",
+      "Boiling point elevation"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "Colligative properties depend only on the number of solute particles: vapor-pressure lowering, boiling-point elevation, freezing-point depression and osmotic pressure. Viscosity depends on the identity of the solute."
+    ]
+  },
+  {
+    "question_text": "A 2.0 m³ sample of seawater contains 3.1 % sodium chloride by mass, and its density is 1.03 g/mL. Calculate the total mass of sodium chloride in kilograms.",
+    "options": [
+      "64 kg",
+      "32 kg",
+      "6.4 kg",
+      "103 kg",
+      "2060 kg"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "2.0 m³ = 2.0 × 10⁶ mL. Mass of seawater = 2.0 × 10⁶ × 1.03 = 2.06 × 10⁶ g. NaCl = 3.1 % of this = 6.4 × 10⁴ g = 64 kg."
+    ]
+  },
+  {
+    "question_text": "Which is the correct formula for iron(III) chlorite?",
+    "options": [
+      "Fe(ClO₂)₃",
+      "Fe₂(ClO₃)₃",
+      "Fe₂ClO₃",
+      "Fe(ClO₃)₃",
+      "FeCl₃"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Chlorite is ClO₂⁻ and iron(III) is Fe³⁺, so the formula is Fe(ClO₂)₃."
+    ]
+  },
+  {
+    "question_text": "When the following equation is balanced using the smallest set of whole numbers, the sum of the coefficients becomes\n\nSF₄ + H₂O → H₂SO₃ + HF",
+    "options": [
+      "9",
+      "6",
+      "7",
+      "4",
+      "5"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "SF₄ + 3H₂O → H₂SO₃ + 4HF. The coefficients sum to 1 + 3 + 1 + 4 = 9."
+    ]
+  },
+  {
+    "question_text": "Determine the percent yield when 27.9 g of KO₂ reacts with 29.0 L of CO₂ (at STP) to produce 21.8 g of K₂CO₃ according to the following chemical equation.\n\n4KO₂(s) + 2CO₂(g) → 2K₂CO₃(s) + 3O₂(g)",
+    "options": [
+      "80.4 %",
+      "12.2 %",
+      "23.8 %",
+      "10.6 %",
+      "35.7 %"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "KO₂: 27.9 g ÷ 71.10 g/mol = 0.392 mol. CO₂: 29.0 L ÷ 22.41 L/mol = 1.29 mol. KO₂ needs half as much CO₂ (0.196 mol), so it is limiting. K₂CO₃ = 0.392 × 2/4 = 0.196 mol = 27.1 g. Percent yield = 21.8 ÷ 27.1 × 100 = 80.4 %."
+    ]
+  },
+  {
+    "question_text": "Which of the following pairs of aqueous solutions will form a precipitate when mixed?",
+    "options": [
+      "Hg₂(NO₃)₂ and LiI",
+      "NH₄NO₃ and Li₂CO₃",
+      "NaCl and Li₃PO₄",
+      "HClO₃ and Ca(OH)₂",
+      "H₂SO₄ and NaOH"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Hg₂(NO₃)₂ + 2LiI → Hg₂I₂(s) + 2LiNO₃. Mercury(I) iodide is insoluble. The other pairs give only soluble salts, water or gas."
+    ]
+  },
+  {
+    "question_text": "What volume (in mL) of a 0.203 M NaOH solution is needed to completely neutralize 25.0 mL of a 0.188 M NaH₂PO₄ solution?",
+    "options": [
+      "46.3 mL",
+      "69.5 mL",
+      "23.2 mL",
+      "22.3 mL",
+      "25.0 mL"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "H₂PO₄⁻ is neutralized by 2 OH⁻ (to PO₄³⁻). Moles of H₂PO₄⁻ = 0.0250 × 0.188 = 4.70 mmol, so OH⁻ needed = 9.40 mmol. Volume = 9.40 ÷ 0.203 = 46.3 mL."
+    ]
+  },
+  {
+    "question_text": "Light with a wavelength of 300 nm is incident on a potassium surface and ejects electrons with a kinetic energy of 3.00 × 10⁻¹⁹ J. Calculate the binding energy of an electron in potassium. (1.0 eV = 1.602 × 10⁻¹⁹ J)",
+    "options": [
+      "2.26 eV",
+      "6.00 eV",
+      "1.23 eV",
+      "5.11 eV",
+      "3.61 eV"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "The photon energy is E = hc/λ = 6.626 × 10⁻¹⁹ J. The binding energy is E − KE = 6.626 × 10⁻¹⁹ − 3.00 × 10⁻¹⁹ = 3.626 × 10⁻¹⁹ J = 2.26 eV."
+    ]
+  },
+  {
+    "question_text": "How many unpaired electrons are present in the Fe ion in the compound Fe₂O₃?",
+    "options": [
+      "5",
+      "3",
+      "6",
+      "4",
+      "2"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "In Fe₂O₃ iron is Fe³⁺, which is [Ar]3d⁵. All five 3d electrons are unpaired."
+    ]
+  },
+  {
+    "question_text": "Which of the following molecule(s) will have resonance structures?\n\n- (I) O₃\n- (II) C₆H₆ (benzene)\n- (III) CO₂",
+    "options": [
+      "I and II only",
+      "I only",
+      "II only",
+      "I, II and III",
+      "III only"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Ozone (O₃) and benzene both have resonance structures. CO₂ has a single Lewis structure with two C=O bonds."
+    ]
+  },
+  {
+    "question_text": "The empirical formula of a compound is CH. At 200 °C, 0.145 g of this compound occupies 97.2 mL at a pressure of 0.74 atm. What is the molecular formula of this compound?",
+    "options": [
+      "C₆H₆",
+      "C₂H₄",
+      "C₂H₂",
+      "C₈H₁₂",
+      "C₅H₇"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "n = PV/RT = (0.74)(0.0972) ÷ (0.08206 × 473.15) = 1.85 × 10⁻³ mol. M = 0.145 g ÷ 1.85 × 10⁻³ mol = 78 g/mol. CH has 13.02 g/mol, so n = 6 and the formula is C₆H₆."
+    ]
+  }
+]

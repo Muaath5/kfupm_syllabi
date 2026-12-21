@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "What is the primary purpose of an experiment in the scientific method?",
+    "options": [
+      "To test a hypothesis under controlled conditions",
+      "To provide a tentative explanation for observations",
+      "To develop a tentative explanation for a theory",
+      "To establish a universally accepted scientific law",
+      "To obtain information by examining data"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "An experiment tests a hypothesis under controlled conditions. A tentative explanation of observations is the hypothesis, not the experiment."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is not correct?",
+    "options": [
+      "A mixture always produces a new product.",
+      "The components of a mixture can be separated by physical means.",
+      "The components of a mixture retain their individual identities.",
+      "The components of a mixture retain their properties after separation.",
+      "A mixture could be heterogeneous before separation and homogeneous after separation."
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Mixing substances does not create a new product. Each component keeps its own identity and properties, which is why mixtures can be separated by physical means."
+    ]
+  },
+  {
+    "question_text": "The coldest temperature ever recorded on Earth was −128.6 °F. Express this temperature in kelvins.",
+    "options": [
+      "183.9 K",
+      "−89.2 K",
+      "−15.9 K",
+      "99.3 K",
+      "266.2 K"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "°C = (−128.6 − 32)/1.8 = −89.2 °C, and K = −89.2 + 273.15 = 183.9 K."
+    ]
+  },
+  {
+    "question_text": "Calculate the following to the correct number of significant figures.\n\n$$\\left[3.115+0.2281+712.5+55\\right]+\\left(\\frac{6.2418}{2.579}\\right)$$",
+    "options": [
+      "773",
+      "773.3",
+      "773.26",
+      "773.263",
+      "77 × 10¹"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The sum 3.115 + 0.2281 + 712.5 + 55 = 770.8431 is limited by 55, known to the units place, so it is 771. The quotient 6.2418 ÷ 2.579 = 2.420 has 4 significant figures. 771 + 2.420 = 773.42, which is rounded to the units place."
+    ]
+  },
+  {
+    "question_text": "A cylindrical glass tube 5.00 inches in height is filled with mercury (Hg), which has a density of 13.6 g/mL. The mass of mercury needed to fill the tube is 105.5 g. Calculate the inner diameter of the tube. [Volume of a cylinder V = πr²h; 1 inch = 2.54 cm; π = 3.14]",
+    "options": [
+      "0.882 cm",
+      "0.441 cm",
+      "0.220 cm",
+      "1.76 cm",
+      "1.32 cm"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The volume is 105.5 g ÷ 13.6 g/mL = 7.757 mL. The height is 5.00 in × 2.54 = 12.7 cm. r² = V/(πh) = 7.757 ÷ (3.14 × 12.7) = 0.1945 cm², so r = 0.441 cm and d = 0.882 cm."
+    ]
+  },
+  {
+    "question_text": "According to Dalton’s atomic theory, “all atoms of a given element are identical, having the same size, mass and chemical properties.” Which of these properties was later proven to be incorrect?",
+    "options": [
+      "mass",
+      "size",
+      "chemical properties",
+      "shape",
+      "color"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Isotopes of an element have the same chemical properties but different masses, so Dalton's claim of identical mass was wrong."
+    ]
+  },
+  {
+    "question_text": "The mass of an electron was determined from experiments conducted by:",
+    "options": [
+      "Thomson and Millikan",
+      "Rutherford and Millikan",
+      "Thomson and Rutherford",
+      "Rutherford and Dalton",
+      "Dalton and Thomson"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Thomson measured the charge-to-mass ratio of the electron and Millikan measured its charge. Together they gave the electron mass."
+    ]
+  },
+  {
+    "question_text": "A cation of element X forms an ionic compound with chlorine, having the formula XCl₃. If the ion of element X has a mass number of 230 and 90 electrons, how many neutrons does the element X have?",
+    "options": [
+      "137",
+      "93",
+      "123",
+      "228",
+      "140"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "XCl₃ means the ion is X³⁺. It has 90 electrons, so the atom has 93 protons. Neutrons = 230 − 93 = 137."
+    ]
+  },
+  {
+    "question_text": "What is the correct name of the compound Hg₂CrO₄?",
+    "options": [
+      "Mercury(I) chromate",
+      "Mercury(II) chromate",
+      "Mercury dichromate",
+      "Dimercury chromate",
+      "Mercury chromate"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Hg₂²⁺ is the mercury(I) ion, a diatomic ion. CrO₄²⁻ is chromate, so Hg₂CrO₄ is mercury(I) chromate."
+    ]
+  },
+  {
+    "question_text": "What is the chemical formula of sodium peroxide?",
+    "options": [
+      "Na₂O₂",
+      "Na₂O",
+      "NaO₂",
+      "NaO",
+      "Na₃O₂"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Peroxide is O₂²⁻, so two Na⁺ are needed: Na₂O₂."
+    ]
+  },
+  {
+    "question_text": "Household sugar, sucrose, has the molecular formula C₁₂H₂₂O₁₁. What is the percent of carbon in sucrose by mass?",
+    "options": [
+      "42.1%",
+      "33.3%",
+      "41.4%",
+      "26.7%",
+      "51.4%"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "Sucrose has molar mass 342.3 g/mol and 12 C atoms (144.1 g). %C = 144.1 ÷ 342.3 × 100 = 42.1 %."
+    ]
+  },
+  {
+    "question_text": "What is the total sum of all coefficients when the following equation is balanced with the smallest whole numbers?\n\nMg₃N₂ + H₂O → Mg(OH)₂ + NH₃",
+    "options": [
+      "12",
+      "11",
+      "10",
+      "13",
+      "14"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The balanced equation is Mg₃N₂ + 6H₂O → 3Mg(OH)₂ + 2NH₃. The coefficients sum to 1 + 6 + 3 + 2 = 12."
+    ]
+  },
+  {
+    "question_text": "A compound made up of C, H and Cl contains 55 % Cl by mass. If 9.00 g of the compound contains 4.19 × 10²³ H atoms, what is the empirical formula of the compound?",
+    "options": [
+      "C₂H₅Cl",
+      "C₂H₄Cl",
+      "C₃H₄Cl",
+      "C₃H₆Cl",
+      "C₃H₅Cl"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "4.19 × 10²³ H atoms = 0.696 mol = 0.701 g H. Cl is 55 % of 9.00 g = 4.95 g = 0.1396 mol. C = 9.00 − 0.701 − 4.95 = 3.35 g = 0.279 mol. The ratio C : H : Cl = 0.279 : 0.696 : 0.1396 = 2 : 5 : 1, so the formula is C₂H₅Cl."
+    ]
+  },
+  {
+    "question_text": "A 0.4647 g sample of a compound known to contain carbon, hydrogen and oxygen was burned in the presence of oxygen to yield 0.8635 g of CO₂ and 0.1767 g of H₂O. What is the empirical formula of the compound?",
+    "options": [
+      "C₃H₃O₂",
+      "C₂H₂O",
+      "CHO",
+      "C₆H₃O₂",
+      "C₃H₆O₂"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "C: 0.8635 g CO₂ gives 0.01962 mol. H: 0.1767 g H₂O gives 0.01962 mol. Mass of C = 0.2357 g, of H = 0.0198 g, so oxygen = 0.4647 − 0.2555 = 0.2092 g = 0.01307 mol. The ratio is 1.5 : 1.5 : 1, which doubles to 3 : 3 : 2, so the formula is C₃H₃O₂."
+    ]
+  },
+  {
+    "question_text": "The compound aluminum chloride is widely used to control chemical reactions in industry. It is made by the following reaction:\n\nAl₂O₃(s) + 3C(s) + 3Cl₂(g) → 2AlCl₃(s) + 3CO(g)\n\nCalculate the percent yield of CO when 161 g of Al₂O₃ is added to 101 g of Cl₂ and 40.0 g of C and 16.2 g of CO is produced.",
+    "options": [
+      "40.6%",
+      "59.4%",
+      "17.5%",
+      "72.3%",
+      "83.8%"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "Al₂O₃: 161 g ÷ 101.96 = 1.579 mol. Cl₂: 101 g ÷ 70.90 = 1.425 mol. C: 40.0 g ÷ 12.01 = 3.33 mol. Cl₂ limits (1.425 ÷ 3 = 0.475 versus 1.579 and 1.11). It produces 1.425 mol CO = 39.9 g. The percent yield is 16.2 ÷ 39.9 × 100 = 40.6 %."
+    ]
+  },
+  {
+    "question_text": "Which of the following reactions will not produce a precipitate?",
+    "options": [
+      "Mg(NO₃)₂(aq) + 2NaC₂H₃O₂(aq) →",
+      "2AgNO₃(aq) + Na₂SO₄(aq) →",
+      "BaCl₂(aq) + ZnSO₄(aq) →",
+      "(NH₄)₂CO₃(aq) + CaCl₂(aq) →",
+      "K₃PO₄(aq) + 3Sr(NO₃)₂(aq) →"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Mg(NO₃)₂ + 2NaC₂H₃O₂ gives Mg(C₂H₃O₂)₂ and NaNO₃, which are both soluble, so there is no precipitate. The others give the insoluble salts Ag₂SO₄, BaSO₄, CaCO₃ and Sr₃(PO₄)₂."
+    ]
+  },
+  {
+    "question_text": "Which species acts as the Brønsted–Lowry base in the following reaction?\n\nNH₃(aq) + H₂O(l) ⇌ NH₄⁺(aq) + OH⁻(aq)",
+    "options": [
+      "NH₃(aq)",
+      "NH₄⁺(aq)",
+      "H₂O(l)",
+      "OH⁻(aq)",
+      "H⁺(aq)"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "A Brønsted–Lowry base accepts a proton. NH₃ accepts H⁺ from water to form NH₄⁺."
+    ]
+  },
+  {
+    "question_text": "Identify the oxidizing agent in the following redox reaction.\n\n2Cu(s) + O₂(g) + 2H₂SO₄(aq) → 2CuSO₄(aq) + 2H₂O(l)",
+    "options": [
+      "O₂",
+      "Cu",
+      "H₂SO₄",
+      "CuSO₄",
+      "H₂O"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Oxygen goes from 0 in O₂ to −2 in H₂O, so it is reduced and acts as the oxidizing agent. Cu is oxidized from 0 to +2."
+    ]
+  },
+  {
+    "question_text": "A 50.0 mL sample of 0.200 M NaOH solution is prepared. A 25.0 mL portion of this solution is diluted to a volume of 150. mL. Finally, 45.0 mL of this diluted solution is further diluted to a volume of 75.0 mL. What is the concentration of NaOH in the final solution?",
+    "options": [
+      "0.0200 M",
+      "0.0100 M",
+      "0.0333 M",
+      "0.0120 M",
+      "0.0500 M"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "The first dilution gives 0.200 M × 25.0 ÷ 150. = 0.03333 M. The second gives 0.03333 × 45.0 ÷ 75.0 = 0.0200 M."
+    ]
+  },
+  {
+    "question_text": "A 0.8560 g unknown sample containing H₂SO₄ requires 41.25 mL of 0.2150 M NaOH for complete neutralization. Find the percent by mass of H₂SO₄ in the unknown sample.",
+    "options": [
+      "50.8 %",
+      "49.2 %",
+      "63.4 %",
+      "38.9 %",
+      "26.7 %"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "NaOH = 41.25 mL × 0.2150 M = 8.869 mmol. H₂SO₄ is diprotic, so 4.434 mmol = 0.4349 g (98.08 g/mol). %H₂SO₄ = 0.4349 ÷ 0.8560 × 100 = 50.8 %."
+    ]
+  }
+]

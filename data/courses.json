@@ -74,6 +74,31 @@
     },
     "exams": [
       {
+        "term": 261,
+        "assessment": "major2",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 261,
+        "assessment": "major1",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 261,
+        "assessment": "final",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 253,
+        "assessment": "final",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 253,
+        "assessment": "major1",
+        "chapter_set": "burdge-4e"
+      },
+      {
         "term": 252,
         "assessment": "major2",
         "chapter_set": "burdge-4e"
@@ -85,6 +110,51 @@
       },
       {
         "term": 252,
+        "assessment": "final",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 251,
+        "assessment": "major2",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 251,
+        "assessment": "major1",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 251,
+        "assessment": "final",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 243,
+        "assessment": "major2",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 243,
+        "assessment": "major1",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 243,
+        "assessment": "final",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 242,
+        "assessment": "major2",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 242,
+        "assessment": "major1",
+        "chapter_set": "burdge-4e"
+      },
+      {
+        "term": 242,
         "assessment": "final",
         "chapter_set": "burdge-4e"
       },

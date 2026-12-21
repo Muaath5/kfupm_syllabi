@@ -1,0 +1,302 @@
+[
+  {
+    "question_text": "Sugar dissolves faster in hot water, possibly because heat increases molecular motion. How can the statement be described within the framework of scientific method?",
+    "options": [
+      "Hypothesis",
+      "Observation",
+      "Experiment",
+      "Theory",
+      "Law"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "The statement is a tentative explanation for an observation that can be tested by experiment, so it is a hypothesis."
+    ]
+  },
+  {
+    "question_text": "A student prepares a mixture of sugar, sand and salt in water and filters it. Which statement best describes the solutions?",
+    "options": [
+      "Heterogeneous before filtration, homogeneous after filtration",
+      "Homogeneous before filtration, heterogeneous after filtration",
+      "Both homogeneous before and after filtration",
+      "Both heterogeneous before and after filtration",
+      "Homogeneous after evaporating the water"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Before filtration, sand is suspended in the water, so the mixture is heterogeneous. Filtration removes the sand and leaves dissolved sugar and salt in water, a homogeneous solution."
+    ]
+  },
+  {
+    "question_text": "A sample of water is heated from room temperature to just below the boiling point. The overall change in temperature is 72 °C. Express this temperature change in kelvins.",
+    "options": [
+      "72 K",
+      "201 K",
+      "365 K",
+      "273 K",
+      "0 K"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "A change of 1 °C equals a change of 1 K, so a 72 °C change is 72 K. The 273.15 offset applies only to temperatures, not to changes."
+    ]
+  },
+  {
+    "question_text": "Calculate the value of X to the correct number of significant figures.\n\n$$X=\\left[\\frac{161-104.16}{1.394\\times6.32}\\right]$$",
+    "options": [
+      "6.5",
+      "6.45",
+      "6.452",
+      "6.4518",
+      "6.45176"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "Numerator: 161 − 104.16 = 57, limited by 161 (units place). Denominator: 1.394 × 6.32 = 8.81 (3 s.f.). 57 ÷ 8.81 = 6.5 (the 2-significant-figure numerator limits the result)."
+    ]
+  },
+  {
+    "question_text": "The average speed of helium is 125400 cm/s at room temperature. Calculate this speed into miles per hour (mph). [1 mile = 1609 m].",
+    "options": [
+      "2806 mph",
+      "7.794 × 10⁻⁴ mph",
+      "2018 mph",
+      "7.264 × 10⁶ mph",
+      "5.605 × 10⁻⁶ mph"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "125400 cm/s = 1254 m/s. × 3600 s/h ÷ 1609 m/mile = 2806 mph."
+    ]
+  },
+  {
+    "question_text": "A sample of ammonia contains 14 g of nitrogen and 3 g of hydrogen. Another sample of ammonia contains 21 g of nitrogen. According to the Law of Definite Proportions, find the mass of hydrogen in the second sample of ammonia.",
+    "options": [
+      "4.5 g",
+      "6 g",
+      "9 g",
+      "18 g",
+      "24 g"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "The nitrogen to hydrogen mass ratio is fixed in ammonia: 14 : 3. For 21 g N the mass of H is 21 × 3/14 = 4.5 g."
+    ]
+  },
+  {
+    "question_text": "A beam of cathode rays, after striking a glass or metal surface, produces:",
+    "options": [
+      "X-rays",
+      "Alpha (α) rays",
+      "Beta (β) rays",
+      "Gamma (γ) rays",
+      "Neutron particles"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "When cathode rays (electrons) hit a glass or metal target, they produce X-rays."
+    ]
+  },
+  {
+    "question_text": "How many electrons, protons and neutrons are present in the Sn ion of the compound SnO₂?",
+    "options": [
+      "46 electrons, 50 protons, and 69 neutrons",
+      "48 electrons, 50 protons, and 67 neutrons",
+      "50 electrons, 46 protons, and 69 neutrons",
+      "46 electrons, 46 protons, and 65 neutrons",
+      "50 electrons, 50 protons, and 69 neutrons"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Sn in SnO₂ is Sn⁴⁺. It has 50 protons and 50 − 4 = 46 electrons. The most abundant tin isotope used in this question gives 69 neutrons (mass number 119)."
+    ]
+  },
+  {
+    "question_text": "An element exists as two isotopes with masses 10.125 amu and 11.325 amu. The percent abundance of the second isotope (11.325 amu) is found to be 57.1%. The element is most likely to be:",
+    "options": [
+      "B",
+      "Li",
+      "Be",
+      "C",
+      "N"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "The average atomic mass is 0.429(10.125) + 0.571(11.325) = 4.344 + 6.467 = 10.81 amu, which is boron."
+    ]
+  },
+  {
+    "question_text": "Which is the correct name of the chemical formula, Hg(SCN)₂?",
+    "options": [
+      "Mercury(II) thiocyanate",
+      "Mercury(I) thiocyanate",
+      "Mercury(IV) thiocyanate",
+      "Mercury(VI) thiocyanate",
+      "Mercury thiocyanate"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "SCN⁻ is thiocyanate with a 1− charge. Two of them need Hg²⁺, so the compound is mercury(II) thiocyanate."
+    ]
+  },
+  {
+    "question_text": "Calculate the percent composition by mass of phosphorous (P) in aluminum dihydrogen phosphate, Al(H₂PO₄)₃, compound.",
+    "options": [
+      "29.2 %",
+      "19.5 %",
+      "38.9 %",
+      "24.1 %",
+      "32.1 %"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The molar mass of Al(H₂PO₄)₃ is 26.98 + 3 × 96.99 = 317.9 g/mol, and it has 3 P at 30.97 g/mol. %P = 92.92 ÷ 317.9 × 100 = 29.2 %."
+    ]
+  },
+  {
+    "question_text": "Balance the following equation with the smallest whole numbers and find the balancing coefficient of Al₂S₃(s).\n\nAl(NO₃)₃(aq) + Na₂S(aq) → Al₂S₃(s) + NaNO₃(aq)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6",
+      "4"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The balanced equation is 2Al(NO₃)₃ + 3Na₂S → Al₂S₃ + 6NaNO₃, so the coefficient of Al₂S₃ is 1."
+    ]
+  },
+  {
+    "question_text": "How many nitrogen atoms are present in 10.0 g of NH₄NO₃?",
+    "options": [
+      "1.50 × 10²³",
+      "7.52 × 10²²",
+      "5.21 × 10²³",
+      "3.00 × 10²²",
+      "4.80 × 10²⁴"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "10.0 g NH₄NO₃ ÷ 80.04 g/mol = 0.125 mol. Each formula unit has 2 N, so there are 0.250 mol N × 6.022 × 10²³ = 1.50 × 10²³ atoms."
+    ]
+  },
+  {
+    "question_text": "Combustion of 2.460 g of a compound containing only carbon, hydrogen and oxygen produced 4.860 g of CO₂ and 2.238 g of H₂O. Find the empirical formula of the compound.",
+    "options": [
+      "C₄H₉O₂",
+      "C₂H₅O",
+      "C₃H₄O",
+      "C₅H₉O₂",
+      "C₂H₇O"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "From 4.860 g CO₂: 0.1104 mol C (1.326 g). From 2.238 g H₂O: 0.2485 mol H (0.250 g). Oxygen by difference: 2.460 − 1.576 = 0.883 g = 0.0552 mol. The ratio C : H : O = 2.0 : 4.5 : 1, which doubles to 4 : 9 : 2, so the formula is C₄H₉O₂."
+    ]
+  },
+  {
+    "question_text": "A 23.1 g sample of ammonia (NH₃) reacts with 47.4 g of oxygen according to the following balanced equation. Calculate the percent yield of NO₂ if the actual yield is 33.3 g.\n\n4NH₃(g) + 7O₂(g) → 4NO₂(g) + 6H₂O(g)",
+    "options": [
+      "85.5%",
+      "14.5%",
+      "66.7%",
+      "33.3%",
+      "78.2%"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "NH₃: 23.1 g is 1.357 mol, and O₂: 47.4 g is 1.481 mol. O₂ is limiting because the reaction needs 1.75 mol O₂ per mol NH₃. Theoretical NO₂ = 1.481 × 4/7 = 0.846 mol = 38.9 g. Percent yield = 33.3 ÷ 38.9 × 100 = 85.5 %."
+    ]
+  },
+  {
+    "question_text": "Which one of the following compounds is considered as non-electrolyte in aqueous solution?",
+    "options": [
+      "C₂H₅OH(aq)",
+      "HClO₃(aq)",
+      "NH₃(aq)",
+      "H₃PO₃ (aq)",
+      "Ba(OH)₂(aq)"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Ethanol dissolves in water but does not form ions, so it is a non-electrolyte. HClO₃ and Ba(OH)₂ are strong electrolytes and NH₃ and H₃PO₃ are weak ones."
+    ]
+  },
+  {
+    "question_text": "Identify the species that acts as both a reducing and an oxidizing agent in the following balanced redox reaction.\n\nCl₂(g) + 2OH⁻(aq) → Cl⁻(aq) + ClO⁻(aq) + H₂O(l)",
+    "options": [
+      "Cl₂(g)",
+      "OH⁻(aq)",
+      "Cl⁻(aq)",
+      "ClO⁻(aq)",
+      "H₂O(l)"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Chlorine goes from 0 in Cl₂ to −1 in Cl⁻ (reduced) and to +1 in ClO⁻ (oxidized). Cl₂ is therefore both oxidizing and reducing agent."
+    ]
+  },
+  {
+    "question_text": "A 475 mL solution of 1.25 M KCl was prepared. A 155 mL of this solution was diluted to 275 mL. 155 mL of this diluted solution was further diluted to a final volume of 305 mL. Find the molar concentration of the final solution.",
+    "options": [
+      "0.358 M",
+      "0.705 M",
+      "0.537 M",
+      "0.425 M",
+      "0.179 M"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "1.25 M × 155 mL ÷ 275 mL = 0.7045 M. Then 0.7045 M × 155 mL ÷ 305 mL = 0.358 M."
+    ]
+  },
+  {
+    "question_text": "When 30.0 mL solution of 0.150 M CaCl₂ is added to 15.0 mL solution of 0.100 M AgNO₃, find the mass, in grams, of the precipitate.",
+    "options": [
+      "0.215 g",
+      "0.108 g",
+      "0.645 g",
+      "1.30 g",
+      "1.89 g"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Cl⁻ = 30.0 mL × 0.150 M × 2 = 9.00 mmol. Ag⁺ = 15.0 × 0.100 = 1.50 mmol, which is limiting. AgCl = 1.50 mmol × 143.3 g/mol = 0.215 g."
+    ]
+  },
+  {
+    "question_text": "What volume (in mL) of a 0.127 M H₂SO₄(aq) solution is required to completely neutralize 17.5 mL solution of 0.158 M KOH(aq)?",
+    "options": [
+      "10.9 ml",
+      "21.8 ml",
+      "5.45 ml",
+      "13.8 ml",
+      "17.3 ml"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "OH⁻ = 17.5 mL × 0.158 M = 2.765 mmol. H₂SO₄ supplies 2 H⁺, so 1.3825 mmol are needed. Volume = 1.3825 ÷ 0.127 = 10.9 mL."
+    ]
+  }
+]
