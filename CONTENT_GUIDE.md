@@ -102,7 +102,7 @@ For projects and lab reports, `requirements` is an array of relative filepaths. 
 
 Store exams in a course’s `old_exams/` folder. Use `<term>_<midterm|final|major1|major2|quiz1|quiz2>_<mcq|written|programming>.json`. Numbered quizzes (`quiz1`, `quiz2`, ...) are listed as **Quiz N** and share one "Quiz" exam type in the filter and in Infinite Questions. Original PDFs use the same term and assessment, optionally ending in `_paper`, `_solution` or `_source` before `.pdf`. The exam listing groups files by term and assessment. Its Term and Exam type filters can be used together. The viewer still loads the MCQ JSON internally.
 
-MCQs use `question_text`, `options`, and zero-based `correct_index`, with optional `section`, `hints`, and `explanation`. Written and programming arrays use `question_text`, `solution`, and optional `section`. Text supports Markdown and LaTeX. Keep referenced diagrams in `old_exams/assets/` and use Markdown paths relative to the JSON file.
+MCQs use `question_text`, `options`, and zero-based `correct_index`, with optional `section`, `hints`, `explanation`, and `no_shuffle`. Set `"no_shuffle": true` on any question whose options point at each other by letter ("(a) and (e)", "Both (b) and (d) are correct"). Such questions keep the printed order, and the site also detects them on its own. Options such as "None of the given answers is correct" are shuffled with the rest but always stay last. Written and programming arrays use `question_text`, `solution`, and optional `section`. Text supports Markdown and LaTeX. Keep referenced diagrams in `old_exams/assets/` and use Markdown paths relative to the JSON file.
 
 The course `exams` array records optional duration and chapter information. Use the printed duration as `duration_minutes` and cite the paper with `duration_source`. A source exam with no documented duration opens untimed. The custom and chapter exam builders accept an optional duration set by the student. Written and programming questions offer solution review and printing.
 
@@ -129,6 +129,10 @@ The course `exams` array records optional duration and chapter information. Use 
 The leading numeric component of a `section` such as `7.8` identifies chapter `7`. Exams can share a chapter set when their chapter numbering comes from the same curriculum. Otherwise chapter practice separates them by exam. Exam by Chapter offers a graded MCQ exam and a separate written practice session when those formats have questions in the selected chapter. Full and custom exams also include untagged questions. ICS108 ships with chapter practice sourced to the term 252 syllabus.
 
 The timed viewer saves an absolute deadline, answer choices, and option order in the same browser. It grades on submission or expiry. Model-solution printing puts the correct answer first. Position-dependent options retain their source labels in print and their source order during the exam. This keeps answers such as “Both A and C” tied to the original labels.
+
+## Slides and ZIP downloads
+
+Store slides in the course folder, for example `slides/261/`, and list each file as a `slides` entry with `term`, `title` and `file`. To offer the whole folder as one download, add an entry with `"zip_of": "slides/261"` and a `"file"` that ends in `.zip` (for example `slides/261_ICS202_slides.zip`). The builder creates that ZIP in the published site from the files in the folder. Do not commit the ZIP itself. Prefix titles with the lecture number (`01 — Review`) so they sort in order.
 
 ## Student-collected grade cutoffs
 

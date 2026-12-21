@@ -150,6 +150,31 @@ class BuildTests(unittest.TestCase):
         self.assertEqual([item['file'] for item in self.courses['ics202']['resources']['quizzes']],
                          [f'quizzes/261_Quiz{n}.pdf' for n in range(1, 6)])
 
+    def test_ics202_slides_zip_is_built_from_archived_pdfs(self):
+        import zipfile
+        slides = self.courses['ics202']['resources']['slides']
+        self.assertEqual(slides[0]['zip_of'], 'slides/261')
+        self.assertEqual(len(slides), 15)
+        folder = ROOT / 'archive' / 'courses' / 'ics' / '202' / 'slides' / '261'
+        self.assertFalse((ROOT / 'archive' / 'courses' / 'ics' / '202' / slides[0]['file']).exists())
+        target = Path(tempfile.mkdtemp()) / 'out.zip'
+        build.write_zip(folder, target)
+        first = target.read_bytes()
+        build.write_zip(folder, target)
+        self.assertEqual(first, target.read_bytes(), 'the ZIP is deterministic')
+        with zipfile.ZipFile(target) as archive:
+            self.assertEqual(sorted(archive.namelist()), sorted(path.name for path in folder.iterdir()))
+            self.assertEqual(archive.testzip(), None)
+
+    def test_letter_referencing_options_are_marked_no_shuffle(self):
+        import json, re
+        letters = re.compile(r'^\W*(?:both\s+)?\(?[a-e]\)?\s*(?:and|or|,)\s*\(?[a-e]\)?', re.I)
+        for name, numbers in (('232_final', [6, 12, 23]), ('232_midterm', [10, 11]), ('231_final', [3, 4])):
+            questions = json.loads((ROOT / 'archive/courses/ics/202/old_exams' / f'{name}_mcq.json').read_text(encoding='utf-8'))
+            for number in numbers:
+                self.assertIs(questions[number - 1].get('no_shuffle'), True, f'{name} question {number}')
+                self.assertTrue(any(letters.match(option) for option in questions[number - 1]['options']))
+
     def test_documented_durations_only(self):
         def exam(course,term,assessment):
             return next(e for e in self.courses[course]['exams'] if (e['term'],e['assessment'])==(term,assessment))

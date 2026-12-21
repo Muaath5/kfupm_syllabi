@@ -131,7 +131,8 @@
     "correct_index": 0,
     "explanation": [
       "The source key circles D, but only A fails to compile. NetworkDevice does not declare shutdown(). Router declares it, and Firewall inherits it, so both casts in B and C allow the call."
-    ]
+    ],
+    "no_shuffle": true
   },
   {
     "question_text": "Which statement causes a compilation error if added to the Firewall class below?\n\n```java\nclass NetworkDevice {\n    private String name;\n    public NetworkDevice(String name) {\n        this.name = name;\n    }\n    public String getName() {\n        return name;\n    }\n    public static void describe() {\n        System.out.print(\"Device is on. \");\n    }\n    public final void configure() {\n        System.out.println(getName() + \" is being configured.\");\n    }\n    public String toString() {\n        return \"This is a \" + name;\n    }\n}\nclass Router extends NetworkDevice {\n    public Router(String name) {\n        super(name);\n    }\n    public static void describe() {\n        System.out.print(\"Router is on. \");\n    }\n    public void shutdown() {\n        System.out.println(getName() + \" is being turned off.\");\n    }\n}\nclass Firewall extends Router {\n    public Firewall(String name) {\n        super(name);\n    }\n    public static void describe() {\n        System.out.print(\"Firewall is on. \");\n    }\n}\n```",
@@ -141,7 +142,8 @@
       "`public int shutdown(){return 1;}`",
       "Both A and C"
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "no_shuffle": true
   },
   {
     "question_text": "Which of the following code samples can be compiled successfully? Assume the Java rules used in the exam: an explicit superclass constructor call must be the first statement in the constructor.\n\n**Sample1**\n\n```java\nclass AA {\n    public AA(int i) {\n        System.out.print(\"AA\");\n    }\n}\nclass BB extends AA {\n    public BB(int i) {\n        System.out.print(\"BB\");\n    }\n}\n```\n\n**Sample2**\n\n```java\nclass AA {\n    public AA(int i) {\n        System.out.print(\"AA\");\n    }\n}\nclass BB extends AA {\n    public BB(int i) {\n        super(i);\n        System.out.print(\"BB\");\n    }\n}\n```\n\n**Sample3**\n\n```java\nclass AA {\n    public AA(int i) {\n        System.out.print(\"AA\");\n    }\n}\nclass BB extends AA {\n    public BB(int i) {\n        System.out.print(\"BB\");\n        super(i);\n    }\n}\n```",

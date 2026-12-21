@@ -42,7 +42,8 @@
     "section": "1",
     "explanation": [
       "Push the negation through the outer universal, the conjunction, and the two inner quantifier pairs. Rename the bound variables in the first disjunct to compare it with the options."
-    ]
+    ],
+    "no_shuffle": true
   },
   {
     "question_text": "On any day I take off, it rains or snows. I took Tuesday or Thursday off. Tuesday was sunny, with neither rain nor snow. It did not snow on Thursday. Which option lists both conclusions?",
@@ -57,7 +58,8 @@
     "section": "1",
     "explanation": [
       "Tuesday's weather rules out taking Tuesday off. Therefore Thursday was taken off, and it had to rain because it did not snow."
-    ]
+    ],
+    "no_shuffle": true
   },
   {
     "question_text": "For arbitrary sets $A,B,C$, which statement always holds?",
@@ -87,7 +89,8 @@
     "section": "8",
     "explanation": [
       "The characteristic polynomial is $(r-4)^2$. Its solutions have the form $(c_1+c_2 n)4^n$."
-    ]
+    ],
+    "no_shuffle": true
   },
   {
     "question_text": "Evaluate $\\displaystyle\\bigcap_{i=1}^{\\infty}[1/i,1+1/i]$.",
@@ -147,6 +150,7 @@
     "section": "8",
     "explanation": [
       "Only the first has constant coefficients and no separate forcing term. The term $na_{n-3}$ has a variable coefficient, and the standalone $3$ makes the other two nonhomogeneous."
-    ]
+    ],
+    "no_shuffle": true
   }
 ]

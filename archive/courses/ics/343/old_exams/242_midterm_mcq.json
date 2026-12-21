@@ -348,7 +348,8 @@
     "correct_index": 1,
     "explanation": [
       "That is the definition of a point-to-point connection."
-    ]
+    ],
+    "no_shuffle": true
   },
   {
     "question_text": "When a host on network A sends a message to a host on network B, which address does the router look at?",

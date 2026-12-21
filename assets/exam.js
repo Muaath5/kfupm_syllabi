@@ -131,13 +131,24 @@
     }
     return items;
   }
-  function dependentOptions(question) {
-    return question.options.some(option=>option.includes('(paper-crops/') ||
+  const LETTER='\\(?\\b[A-Ea-e]\\)?';
+  const letterReference=new RegExp('^[\\s`*_.]*(?:both|either|neither|only)?\\s*(?:choices?|answers?|options?)?\\s*'+LETTER+'(?:\\s*(?:,\\s*(?:and|or)?|and|&|or|/)\\s*'+LETTER+')+[\\s`*_.,]*(?:(?:are|is)\\s+)?(?:both\\s+)?(?:correct|true|false|wrong|incorrect|only|right)?[\\s`*_.]*$','i');
+  const givenAnswers=/\b(?:none|all|more than one|neither|both|each)\b[^.]{0,30}\b(?:given|above|other|previous)\b[^.]{0,25}\b(?:answers?|choices?|options?|statements?|values?|methods?)\b|\b(?:given|other)\s+(?:answers?|choices?|options?)\b.{0,20}\b(?:correct|true|false|wrong|incorrect)\b|\b(?:answers?|choices?|options?)\s+given\b/i;
+  // Options that point at other options by letter ("(a) and (e)") only make sense in the printed order.
+  function fixedOrder(question) {
+    return question.no_shuffle===true || question.options.some(option=>option.includes('(paper-crops/') || letterReference.test(option) ||
       /\b(?:all|none)\s+(?:of\s+)?the above\b|\b(?:both|either)\s+[A-Z]\s+(?:and|or)\s+[A-Z]\b|\b[A-D]\s+and\s+[A-D]\s+(?:only|are)\b/i.test(option));
+  }
+  // "None of the given answers" style options are shuffled with the rest but stay last.
+  const pinnedOption=option=>givenAnswers.test(option);
+  function dependentOptions(question) {
+    return fixedOrder(question) || question.options.some(pinnedOption);
   }
   function optionOrder(question) {
     const order=question.options.map((_,i)=>i);
-    return dependentOptions(question)?order:shuffle(order);
+    if (fixedOrder(question)) return order;
+    const pinned=order.filter(i=>pinnedOption(question.options[i]));
+    return [...shuffle(order.filter(i=>!pinned.includes(i))),...pinned];
   }
   function secureUrl(value, base) {
     if (!value) return null;

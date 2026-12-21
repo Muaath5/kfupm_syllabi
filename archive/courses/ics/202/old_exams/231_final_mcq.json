@@ -30,7 +30,8 @@
       "A and B are correct.",
       "None of the answers is correct."
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "no_shuffle": true
   },
   {
     "question_text": "Which of the following is an application of topological sort?",
@@ -41,7 +42,8 @@
       "Identifying strongly connected components",
       "A and B"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "no_shuffle": true
   },
   {
     "question_text": "If we insert the numbers 100, 99, 98, ..., 1 into a binary search tree in the given order, then",

@@ -107,7 +107,8 @@
       "Iteration is always simpler than recursion.",
       "Both (b) and (d) are correct."
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "no_shuffle": true
   },
   {
     "question_text": "Which of the following about countChar method is true?\n\n```java\npublic static int countChar(String s, char ch, int count) {\n    if (s.length() == 0) return count;\n    if (s.charAt(0) == ch)\n        return countChar(s.substring(1), ch, count + 1);\n    return countChar(s.substring(1), ch, count);\n}\n```",
@@ -118,7 +119,8 @@
       "Both (a) and (c) are correct.",
       "Both (b) and (c) are correct."
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "no_shuffle": true
   },
   {
     "question_text": "Given an initially empty circular array-based queue Q capable of holding 7 elements, using the course convention front = rear = -1 when empty (front is the first occupied cell and rear is the last occupied cell). What are the values of front and rear after the following code is executed:\n\n```java\nfor (int k = 1; k <= 7; k++) Q.enqueue(k);\nfor (int k = 1; k <= 4; k++) {\n    Q.enqueue(Q.dequeue());\n    Q.dequeue();\n}\n```",

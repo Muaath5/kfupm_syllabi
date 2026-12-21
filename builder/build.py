@@ -93,7 +93,7 @@ def web_url(value):
         return False
 
 
-def file_path(folder, value):
+def file_path(folder, value, directory=False):
     require(isinstance(value, str) and '\\' not in value, f'{folder}: invalid file path {value!r}')
     relative = PurePosixPath(value)
     require(not relative.is_absolute() and relative.parts and '..' not in relative.parts,
@@ -102,6 +102,9 @@ def file_path(folder, value):
     for part in relative.parts:
         target = target / part
         require(not target.is_symlink(), f'{target}: symlinks are forbidden')
+    if directory:
+        require(target.is_dir(), f'{target}: missing folder')
+        return target
     require(target.is_file(), f'{target}: missing file')
     if target.suffix.lower() == '.pdf':
         with target.open('rb') as stream:
@@ -111,6 +114,18 @@ def file_path(folder, value):
 
 def slug(value):
     return re.sub(r'[^a-z0-9]+', '-', value.lower()).strip('-')
+
+
+def write_zip(folder, target):
+    """Deterministic ZIP of the files directly inside folder (PDFs are already compressed)."""
+    import zipfile
+    target.parent.mkdir(parents=True, exist_ok=True)
+    with zipfile.ZipFile(target, 'w', zipfile.ZIP_STORED) as archive:
+        for member in sorted(path for path in folder.iterdir() if path.is_file() and not path.name.startswith('.')):
+            info = zipfile.ZipInfo(member.name, date_time=(2026, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_STORED
+            info.external_attr = 0o644 << 16
+            archive.writestr(info, member.read_bytes())
 
 
 def course_file_url(cid, path):
@@ -176,7 +191,7 @@ def valid_exam(term, assessment):
 
 def validate_questions(questions, fmt, label, folder):
     require(isinstance(questions, list) and questions, f'{label}: expected a nonempty question array')
-    allowed = {'question_text', 'options', 'correct_index', 'section', 'hints', 'explanation'} if fmt == 'mcq' else {'question_text', 'solution', 'section'}
+    allowed = {'question_text', 'options', 'correct_index', 'section', 'hints', 'explanation', 'no_shuffle'} if fmt == 'mcq' else {'question_text', 'solution', 'section'}
     for number, question in enumerate(questions, 1):
         context = f'{label} question {number}'
         require(isinstance(question, dict) and not set(question) - allowed, f'{context}: invalid fields')
@@ -187,6 +202,7 @@ def validate_questions(questions, fmt, label, folder):
             key = question.get('correct_index')
             require(isinstance(options, list) and len(options) >= 2 and all(isinstance(x, str) and x.strip() for x in options), f'{context}: invalid options')
             require(type(key) is int and 0 <= key < len(options), f'{context}: invalid zero-based answer')
+            require(type(question.get('no_shuffle', True)) is bool, f'{context}: no_shuffle must be true or false')
             for field in ('hints', 'explanation'):
                 if field in question:
                     require(isinstance(question[field], list) and all(isinstance(x, str) for x in question[field]), f'{context}: invalid {field}')
@@ -324,6 +340,14 @@ def discover_course(root, cid, course):
 
 
 def check_link(folder, record, label, optional=False):
+    if 'zip_of' in record:
+        # A ZIP built from a folder of archived files; it is created in dist at build time.
+        require(isinstance(record.get('file'), str) and record['file'].endswith('.zip') and not record['file'].startswith('/'),
+                f'{label}: zip_of needs a "file" ending in .zip')
+        members = sorted(path for path in file_path(folder, record['zip_of'], directory=True).iterdir() if path.is_file())
+        require(members, f'{label}: zip_of folder {record["zip_of"]!r} has no files')
+        require(not (folder/record['file']).exists(), f'{label}: {record["file"]} is generated; remove the stored copy')
+        return
     if 'file' in record:
         file_path(folder, record['file'])
     if 'url' in record:
@@ -380,7 +404,7 @@ def course_resources(root, cid, course):
             seen.add(row['anchor'])
             normalized.append(row)
         if normalized:
-            output[key] = sorted(normalized, key=lambda row: (-max(row.get('terms', []) or [row.get('term', 0)]), row['title'].casefold()))
+            output[key] = sorted(normalized, key=lambda row: (-max(row.get('terms', []) or [row.get('term', 0)]), 'zip_of' not in row, row['title'].casefold()))
     terms = set()
     for cutoff in course.get('cutoffs', []):
         term, maximum, grades = cutoff.get('term'), cutoff.get('out_of'), cutoff.get('grades', {})
@@ -1445,6 +1469,10 @@ def build(root=ROOT):
             shutil.copytree(source, path, ignore=shutil.ignore_patterns('.*','__pycache__'))
         else:
             path.mkdir(parents=True)
+        for rows in course['resources'].values():
+            for row in rows:
+                if 'zip_of' in row:
+                    write_zip(source/row['zip_of'], path/row['file'])
         content = course_page(course,courses)
         title = course['code']+' · '+course['title']
         course_date = (seo.newest(dates, f'archive/courses/{cid[:-3]}/{cid[-3:]}/') if dates else None) or data_date

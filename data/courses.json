@@ -1070,8 +1070,79 @@
     "slides": [
       {
         "term": 261,
-        "title": "Lecture slides (Google Drive folder)",
-        "url": "https://drive.google.com/drive/folders/19zy8kymBcKMGsnzoImPbaORJzieOZeJT"
+        "title": "All lecture slides (ZIP)",
+        "zip_of": "slides/261",
+        "file": "slides/261_ICS202_slides.zip"
+      },
+      {
+        "term": 261,
+        "title": "01 — Review",
+        "file": "slides/261/261_ICS202_01_Review.pdf"
+      },
+      {
+        "term": 261,
+        "title": "02 — Complexity Analysis",
+        "file": "slides/261/261_ICS202_02_ComplexityAnalysis.pdf"
+      },
+      {
+        "term": 261,
+        "title": "03 — Linked Lists",
+        "file": "slides/261/261_ICS202_03_LinkedLists.pdf"
+      },
+      {
+        "term": 261,
+        "title": "04 — Stacks and Queues",
+        "file": "slides/261/261_ICS202_04_StacksAndQueues.pdf"
+      },
+      {
+        "term": 261,
+        "title": "05 — Recursion",
+        "file": "slides/261/261_ICS202_05_Recursion.pdf"
+      },
+      {
+        "term": 261,
+        "title": "06 — Analysis of Recursive Algorithms",
+        "file": "slides/261/261_ICS202_06_AnalysisOfRecursiveAlgorithms.pdf"
+      },
+      {
+        "term": 261,
+        "title": "07 — Binary Trees",
+        "file": "slides/261/261_ICS202_07_BinaryTrees.pdf"
+      },
+      {
+        "term": 261,
+        "title": "08 — AVL Trees",
+        "file": "slides/261/261_ICS202_08_AVLTrees.pdf"
+      },
+      {
+        "term": 261,
+        "title": "09 — Heaps",
+        "file": "slides/261/261_ICS202_09_Heaps.pdf"
+      },
+      {
+        "term": 261,
+        "title": "10 — B-Trees",
+        "file": "slides/261/261_ICS202_10_BTrees.pdf"
+      },
+      {
+        "term": 261,
+        "title": "11 — Hashing",
+        "file": "slides/261/261_ICS202_11_Hashing.pdf"
+      },
+      {
+        "term": 261,
+        "title": "12 — Data Compression",
+        "file": "slides/261/261_ICS202_12_DataCompression.pdf"
+      },
+      {
+        "term": 261,
+        "title": "13 — Graphs",
+        "file": "slides/261/261_ICS202_13_Graphs.pdf"
+      },
+      {
+        "term": 261,
+        "title": "14 — String Matching",
+        "file": "slides/261/261_ICS202_14_StringMatching.pdf"
       }
     ]
   },

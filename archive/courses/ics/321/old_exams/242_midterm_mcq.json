@@ -114,7 +114,8 @@
     "correct_index": 2,
     "explanation": [
       "Document stores and graph databases are both NoSQL systems."
-    ]
+    ],
+    "no_shuffle": true
   },
   {
     "question_text": "Which of the following statements are FALSE?\n\nI. Data Manipulation Language is used by the DBA and database designers to specify the conceptual schema of a database.\n\nII. Data stored by the DBMS in the form of a database catalog is user data.\n\nIII. In a relational model, a rule that ensures that every record in a relation is unique is called the referential integrity constraint.",

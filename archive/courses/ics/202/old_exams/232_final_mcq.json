@@ -63,7 +63,8 @@
       "(e) and (a)",
       "A full Binary Search Tree"
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "no_shuffle": true
   },
   {
     "question_text": "Consider this open-addressing hash table. `O` means occupied, `D` deleted, and `E` empty. Which action is most appropriate to improve searching efficiency?\n\n| Index | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Status | O | O | D | D | E | D | E | D | O | D | D | E | D | D | O | D | D |",
@@ -129,7 +130,8 @@
       "do nothing",
       "percolate up"
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "no_shuffle": true
   },
   {
     "question_text": "Which of the following is correct about Prim's and Kruskal's Algorithms for finding the minimum spanning tree (MST)?",
@@ -249,7 +251,8 @@
       "the Bottom-up algorithm only",
       "(c) and (a)"
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "no_shuffle": true
   },
   {
     "question_text": "In a perfect binary tree of height 3, the number of nodes is",

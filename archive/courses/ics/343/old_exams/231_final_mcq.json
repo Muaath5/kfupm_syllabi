@@ -339,7 +339,8 @@
     "correct_index": 1,
     "explanation": [
       "Stop-and-Wait ARQ is a protocol for noisy channels."
-    ]
+    ],
+    "no_shuffle": true
   },
   {
     "question_text": "If the codeword 01011 is sent and 01101 is received. What is the hamming distance?",
@@ -538,7 +539,8 @@
     "correct_index": 1,
     "explanation": [
       "Replaying and masquerading threaten integrity (and authentication). The key marks integrity."
-    ]
+    ],
+    "no_shuffle": true
   },
   {
     "question_text": "Which of the following does not provide a non-repudiation service?",
