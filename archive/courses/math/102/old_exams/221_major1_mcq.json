@@ -1,0 +1,326 @@
+[
+  {
+    "question_text": "$$\\int_0^{3\\pi/2}|\\sin x|\\,dx=$$",
+    "options": [
+      "$3$",
+      "$1$",
+      "$2$",
+      "$-1$",
+      "$-2$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "hints": [
+      "Split the integral at $x=\\pi$, where $\\sin x$ changes sign."
+    ],
+    "explanation": [
+      "$|\\sin x|=\\sin x$ on $[0,\\pi]$ and $-\\sin x$ on $[\\pi,\\frac{3\\pi}2]$. So the integral is $[-\\cos x]_0^{\\pi}+[\\cos x]_{\\pi}^{3\\pi/2}=2+1=3$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_1^2\\frac{(x-1)^3}{x^2}\\,dx=$$",
+    "options": [
+      "$-2+3\\ln2$",
+      "$\\ln9$",
+      "$\\displaystyle \\frac32+\\ln2$",
+      "$2\\ln3-\\sqrt2$",
+      "$1-2\\ln2$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "hints": [
+      "Expand the numerator and divide each term by $x^2$."
+    ],
+    "explanation": [
+      "The integrand is $x-3+\\frac3x-\\frac1{x^2}$, so the integral is $\\left[\\frac{x^2}2-3x+3\\ln x+\\frac1x\\right]_1^2$ $=\\left(-\\frac72+3\\ln2\\right)-\\left(-\\frac32\\right)$ $=-2+3\\ln2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{\\cos\\left(\\frac{\\pi}{x}\\right)}{x^2}\\,dx=$$",
+    "options": [
+      "$\\displaystyle -\\frac1\\pi\\sin\\left(\\frac{\\pi}{x}\\right)+c$",
+      "$\\displaystyle \\sin\\left(\\frac{\\pi}{x}\\right)+c$",
+      "$\\displaystyle -\\frac1x\\sin(\\pi x)+c$",
+      "$\\displaystyle -\\frac1\\pi\\sin(\\pi x)+c$",
+      "$\\displaystyle -\\frac x\\pi\\sin\\left(\\frac{\\pi}{x}\\right)+c$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "hints": [
+      "Substitute $u=\\pi/x$."
+    ],
+    "explanation": [
+      "With $u=\\frac\\pi x$, $du=-\\frac{\\pi}{x^2}dx$. The integral becomes $-\\frac1\\pi\\int\\cos u\\,du=-\\frac1\\pi\\sin\\frac\\pi x+c$."
+    ]
+  },
+  {
+    "question_text": "If $\\displaystyle\\int_0^4e^{(x-2)^4}\\,dx=k$, then the value of $\\displaystyle\\int_0^4xe^{(x-2)^4}\\,dx=$",
+    "options": [
+      "$2k$",
+      "$k$",
+      "$k^4$",
+      "$k^2$",
+      "$4k^2$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "hints": [
+      "Substitute $u=x-2$ and use the symmetry of the new interval."
+    ],
+    "explanation": [
+      "With $u=x-2$ the integral is $\\int_{-2}^2(u+2)e^{u^4}du$. The part $ue^{u^4}$ is odd and integrates to $0$. The rest is $2\\int_{-2}^2e^{u^4}du=2k$."
+    ]
+  },
+  {
+    "question_text": "If $x\\sin(\\pi x)=\\displaystyle\\int_0^{x^2}f(t)\\,dt$, where $f$ is a continuous function, then $f(4)=$",
+    "options": [
+      "$\\displaystyle \\frac\\pi2$",
+      "$2$",
+      "$\\displaystyle \\frac23\\pi$",
+      "$2\\pi$",
+      "$\\displaystyle \\frac32\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "hints": [
+      "Differentiate both sides with the Fundamental Theorem and the chain rule, then set $x=2$."
+    ],
+    "explanation": [
+      "Differentiating gives $\\sin(\\pi x)+\\pi x\\cos(\\pi x)=2xf(x^2)$. At $x=2$: $0+2\\pi=4f(4)$, so $f(4)=\\frac\\pi2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_1^5\\frac{x\\,dx}{\\sqrt{2x-1}}=$$",
+    "options": [
+      "$\\displaystyle \\frac{16}3$",
+      "$\\displaystyle \\frac83$",
+      "$\\displaystyle \\frac{13}3$",
+      "$\\displaystyle \\frac{14}3$",
+      "$\\displaystyle \\frac{11}3$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "hints": [
+      "Let $u=\\sqrt{2x-1}$, so $x=\\frac{u^2+1}2$."
+    ],
+    "explanation": [
+      "With $u=\\sqrt{2x-1}$, $dx=u\\,du$ and $u$ runs from $1$ to $3$. The integral is $\\frac12\\int_1^3(u^2+1)\\,du$ $=\\frac12\\left[\\frac{u^3}3+u\\right]_1^3$ $=\\frac12\\left(12-\\frac43\\right)$ $=\\frac{16}3$."
+    ]
+  },
+  {
+    "question_text": "The curve $y=\\displaystyle\\int_1^x\\frac{t^2+1}{\\sqrt t}\\,dt$ is concave up on the interval:",
+    "options": [
+      "$(1,\\infty)$",
+      "$\\displaystyle \\left(\\frac12,\\infty\\right)$",
+      "$(0,\\sqrt3)$",
+      "$(-\\infty,\\sqrt3)$",
+      "$(0,1)$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "hints": [
+      "Find $y''$ and check which listed interval has $y''>0$ throughout."
+    ],
+    "explanation": [
+      "$y'=x^{3/2}+x^{-1/2}$, so $y''=\\frac{3x^2-1}{2x^{3/2}}$, which is positive for $x>\\frac1{\\sqrt3}\\approx0.577$. Of the listed intervals only $(1,\\infty)$ lies entirely in this set."
+    ]
+  },
+  {
+    "question_text": "$$\\frac{d}{dx}\\left[\\int_{1-3x}^1\\frac{u^3}{1+u^2}\\,du\\right]=$$",
+    "options": [
+      "$\\displaystyle \\frac{3(1-3x)^3}{1+(1-3x)^2}$",
+      "$\\displaystyle \\frac{3x^3}{1+x^2}$",
+      "$\\displaystyle \\frac{-3(1-3x)^3}{1+(1-3x)^2}$",
+      "$\\displaystyle \\frac{(1-3x)^3}{1+(1-3x)^2}$",
+      "$\\displaystyle \\frac12$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "hints": [
+      "The variable is in the lower limit, so there is a minus sign, and the chain rule applies."
+    ],
+    "explanation": [
+      "The derivative is $-\\frac{(1-3x)^3}{1+(1-3x)^2}\\cdot(-3)$ $=\\frac{3(1-3x)^3}{1+(1-3x)^2}$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{n\\to\\infty}\\frac3n\\sum_{i=1}^n\\left[\\left(\\frac{3i}n\\right)^3-6\\left(\\frac{3i}n\\right)\\right]=$$",
+    "options": [
+      "$\\displaystyle -\\frac{27}4$",
+      "$\\displaystyle \\frac{27}4$",
+      "$\\displaystyle \\frac{29}4$",
+      "$\\displaystyle -\\frac{29}4$",
+      "$\\displaystyle -\\frac{26}4$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "hints": [
+      "Recognize a right-endpoint Riemann sum on $[0,3]$."
+    ],
+    "explanation": [
+      "With $\\Delta x=\\frac3n$ and $x_i=\\frac{3i}n$ the limit is $\\int_0^3(x^3-6x)\\,dx$ $=\\left[\\frac{x^4}4-3x^2\\right]_0^3$ $=\\frac{81}4-27$ $=-\\frac{27}4$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^5\\left(x-\\sqrt{25-x^2}\\right)dx=$$",
+    "options": [
+      "$\\displaystyle \\frac{50-25\\pi}4$",
+      "$\\displaystyle \\frac{40-25\\pi}4$",
+      "$\\displaystyle \\frac{25-25\\pi}2$",
+      "$\\displaystyle \\frac{25-50\\pi}2$",
+      "$\\displaystyle \\frac{50+\\pi}4$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "hints": [
+      "Interpret each term as the area of a familiar shape."
+    ],
+    "explanation": [
+      "$\\int_0^5x\\,dx$ is a triangle of area $\\frac{25}2$. $\\int_0^5\\sqrt{25-x^2}\\,dx$ is a quarter circle of radius $5$ with area $\\frac{25\\pi}4$. The difference is $\\frac{50-25\\pi}4$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_1^3\\sqrt{4+x^2}\\,dx=$$",
+    "options": [
+      "$\\displaystyle \\lim_{n\\to\\infty}\\sum_{i=1}^n\\left(\\sqrt{4+\\left(1+\\frac{2i}n\\right)^2}\\right)\\frac2n$",
+      "$\\displaystyle \\lim_{n\\to\\infty}\\sum_{i=1}^n\\left(\\sqrt{4+\\frac{4i^2}{n^2}}\\right)\\frac2n$",
+      "$\\displaystyle \\lim_{n\\to\\infty}\\sum_{i=1}^n\\left(\\sqrt{4+\\left(1+\\frac in\\right)^2}\\right)\\frac1n$",
+      "$\\displaystyle \\lim_{n\\to\\infty}\\sum_{i=1}^n\\left(\\sqrt{4+\\left(1-\\frac{2i}n\\right)^2}\\right)\\frac2n$",
+      "$\\displaystyle \\lim_{n\\to\\infty}\\sum_{i=1}^n\\left(\\sqrt{4+\\left(1+\\frac{2i}n\\right)}\\right)\\frac2n$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "hints": [
+      "Find $\\Delta x$ and the right endpoint $x_i$ for $[1,3]$."
+    ],
+    "explanation": [
+      "$\\Delta x=\\frac{3-1}n=\\frac2n$ and $x_i=1+\\frac{2i}n$, so the sum is $\\sum\\sqrt{4+x_i^2}\\,\\Delta x$ with these values."
+    ]
+  },
+  {
+    "question_text": "If $U$ and $L$ are the upper and lower sums for $f(x)=x^2$, $0\\le x\\le2$, with $n=4$, then $\\dfrac{U+L}2=$",
+    "options": [
+      "$\\displaystyle \\frac{11}4$",
+      "$\\displaystyle \\frac{15}4$",
+      "$\\displaystyle \\frac74$",
+      "$\\displaystyle \\frac{13}4$",
+      "$3$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "hints": [
+      "$f$ is increasing, so $L$ uses left endpoints and $U$ uses right endpoints."
+    ],
+    "explanation": [
+      "$\\Delta x=\\frac12$. $L=\\frac12\\left(0+\\frac14+1+\\frac94\\right)=\\frac74$ and $U=\\frac12\\left(\\frac14+1+\\frac94+4\\right)=\\frac{15}4$. The average is $\\frac{11}4$."
+    ]
+  },
+  {
+    "question_text": "Find the number $b$ such that the line $y=b$ divides the region bounded by the curves $y=x^2$ and $y=4$ into two equal halves.",
+    "options": [
+      "$2\\sqrt[3]2$",
+      "$2$",
+      "$2\\sqrt[3]4$",
+      "$4$",
+      "$8$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "hints": [
+      "Integrate with respect to $y$ using the width $2\\sqrt y$."
+    ],
+    "explanation": [
+      "The area below $y=b$ is $\\int_0^b2\\sqrt y\\,dy=\\frac43b^{3/2}$, and the whole area is $\\frac43\\cdot8$. So $b^{3/2}=4$ and $b=4^{2/3}=2\\sqrt[3]2$."
+    ]
+  },
+  {
+    "question_text": "Find the area of the region enclosed by the curves $y=x^2$ and $y=2-|x|$.",
+    "options": [
+      "$\\displaystyle \\frac73$",
+      "$\\displaystyle \\frac{13}3$",
+      "$\\displaystyle \\frac53$",
+      "$\\displaystyle \\frac76$",
+      "$\\displaystyle \\frac56$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "hints": [
+      "Both graphs are symmetric about the $y$-axis. Double the area on $[0,1]$."
+    ],
+    "explanation": [
+      "For $x\\ge0$ the curves meet where $x^2=2-x$, at $x=1$. The area is $2\\int_0^1(2-x-x^2)\\,dx$ $=2\\left(2-\\frac12-\\frac13\\right)$ $=\\frac73$."
+    ]
+  },
+  {
+    "question_text": "Find the volume of the solid obtained by rotating the region bounded by the curves $y=x^2$ and $x=y^2$ about the line $y=1$.",
+    "options": [
+      "$\\displaystyle \\frac{11}{30}\\pi$",
+      "$\\displaystyle \\frac\\pi3$",
+      "$\\displaystyle \\frac\\pi6$",
+      "$\\displaystyle \\frac{13}{30}\\pi$",
+      "$\\displaystyle \\frac\\pi2$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "hints": [
+      "Use washers. The curve farther from $y=1$ gives the outer radius."
+    ],
+    "explanation": [
+      "On $[0,1]$ the outer radius is $1-x^2$ and the inner radius is $1-\\sqrt x$. $V=\\pi\\int_0^1\\left[(1-x^2)^2-(1-\\sqrt x)^2\\right]dx$ $=\\pi\\int_0^1(x^4-2x^2-x+2\\sqrt x)\\,dx$ $=\\pi\\left(\\frac15-\\frac23-\\frac12+\\frac43\\right)$ $=\\frac{11\\pi}{30}$."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid obtained by rotating the region bounded by the curves $y=\\ln x$, $y=-1$, $y=1$ and $x=0$ about $x=-1$ is given by",
+    "options": [
+      "$\\displaystyle \\pi\\int_{-1}^1(e^{2y}+2e^y)\\,dy$",
+      "$\\displaystyle \\pi\\int_{-1}^1\\left[(1+e^y)^2-e^{2y}\\right]dy$",
+      "$\\displaystyle 2\\pi\\int_0^1(e^{2y}+2e^y)\\,dy$",
+      "$\\displaystyle 2\\pi\\int_0^1\\left[(1+\\ln x)^2-1\\right]dx$",
+      "$\\displaystyle \\pi\\int_{-1}^1\\left[(1+\\ln x)^2-e^x\\right]dx$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "hints": [
+      "Write the curve as $x=e^y$ and use washers in $y$."
+    ],
+    "explanation": [
+      "The outer radius is $e^y+1$ and the inner radius, to the $y$-axis, is $1$. $V=\\pi\\int_{-1}^1\\left[(1+e^y)^2-1\\right]dy$ $=\\pi\\int_{-1}^1(e^{2y}+2e^y)\\,dy$."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid obtained by rotating the region bounded by the curves $y=6-x^2$ and $y=2$ about $y=2$ is",
+    "options": [
+      "$\\displaystyle 2\\pi\\int_0^2(4-x^2)^2\\,dx$",
+      "$\\displaystyle \\pi\\int_{-2}^2\\left[(6-x^2)^2-4\\right]dx$",
+      "$\\displaystyle 2\\pi\\int_0^2\\left[(4-x^2)^2-4\\right]dx$",
+      "$\\displaystyle 2\\pi\\int_0^2(x^2+4)^2\\,dx$",
+      "$\\displaystyle \\pi\\int_{-2}^2(x^2-4)\\,dx$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "hints": [
+      "The axis is an edge of the region, so use disks."
+    ],
+    "explanation": [
+      "The curves meet at $x=\\pm2$ and the disk radius is $(6-x^2)-2=4-x^2$. $V=\\pi\\int_{-2}^2(4-x^2)^2dx=2\\pi\\int_0^2(4-x^2)^2dx$ by symmetry."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid obtained by rotating the region bounded by the curves $x=\\sqrt y$, $x=0$ and $y=1$ about $y=1$ is",
+    "options": [
+      "$\\displaystyle \\frac{8\\pi}{15}$",
+      "$\\displaystyle \\frac{11\\pi}{15}$",
+      "$\\displaystyle \\frac{13\\pi}{15}$",
+      "$\\displaystyle \\frac7{13}\\pi$",
+      "$\\displaystyle \\frac35\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "hints": [
+      "Use disks with radius $1-x^2$ on $[0,1]$."
+    ],
+    "explanation": [
+      "$V=\\pi\\int_0^1(1-x^2)^2dx$ $=\\pi\\left(1-\\frac23+\\frac15\\right)$ $=\\frac{8\\pi}{15}$."
+    ]
+  }
+]

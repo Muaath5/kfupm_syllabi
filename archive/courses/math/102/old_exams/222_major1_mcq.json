@@ -1,0 +1,326 @@
+[
+  {
+    "question_text": "If $\\displaystyle\\int_{-1}^1f(x)\\,dx=-3$ and $\\displaystyle\\int_0^1f(x)\\,dx=5$, then $\\displaystyle\\int_{-1}^0f(x)\\,dx=$",
+    "options": [
+      "$-8$",
+      "$\\displaystyle -\\frac32$",
+      "$5$",
+      "$2$",
+      "$8$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "hints": [
+      "Split the interval $[-1,1]$ at $0$."
+    ],
+    "explanation": [
+      "$\\int_{-1}^1f=\\int_{-1}^0f+\\int_0^1f$, so $\\int_{-1}^0f=-3-5=-8$."
+    ]
+  },
+  {
+    "question_text": "$$\\sum_{i=1}^n\\frac{8i+3}{n^2}=$$",
+    "options": [
+      "$\\displaystyle 4+\\frac7n$",
+      "$\\displaystyle 4+\\frac4n$",
+      "$\\displaystyle 4+\\frac2n+\\frac3{n^2}$",
+      "$\\displaystyle 4+\\frac3{n^2}$",
+      "$\\displaystyle 4+\\frac3n$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "hints": [
+      "Use $\\sum i=\\frac{n(n+1)}2$ and $\\sum1=n$."
+    ],
+    "explanation": [
+      "$\\frac1{n^2}\\left[8\\cdot\\frac{n(n+1)}2+3n\\right]$ $=\\frac{4n^2+7n}{n^2}$ $=4+\\frac7n$."
+    ]
+  },
+  {
+    "question_text": "Using the **Midpoint Rule** with $n=3$, the **area** of the region bounded by the graph of $f(x)=\\sin^2x$ and the $x$-axis over the interval $[0,\\pi]$ is approximately equal to",
+    "options": [
+      "$\\displaystyle \\frac\\pi2$",
+      "$\\displaystyle \\frac{2\\pi}3$",
+      "$\\displaystyle \\frac\\pi3$",
+      "$\\displaystyle \\frac\\pi{\\sqrt3}$",
+      "$\\displaystyle \\frac\\pi4$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "hints": [
+      "The midpoints are $\\frac\\pi6,\\frac\\pi2,\\frac{5\\pi}6$."
+    ],
+    "explanation": [
+      "$\\Delta x=\\frac\\pi3$, so the sum is $\\frac\\pi3\\left[\\left(\\frac12\\right)^2+1^2+\\left(\\frac12\\right)^2\\right]$ $=\\frac\\pi3\\cdot\\frac32$ $=\\frac\\pi2$."
+    ]
+  },
+  {
+    "question_text": "If $F(x)=\\displaystyle\\int_3^{x^3}\\frac3{t^3+3}\\,dt$, then $F'(x)=$",
+    "options": [
+      "$\\displaystyle \\frac{9x^2}{x^9+3}$",
+      "$\\displaystyle \\frac{9x^2}{x^6+3}$",
+      "$\\displaystyle \\frac3{x^9+3}$",
+      "$\\displaystyle \\frac3{x^9+3}-\\frac1{10}$",
+      "$\\displaystyle \\frac{-9x^2}{x^9+3}$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "hints": [
+      "Use the Fundamental Theorem with the chain rule."
+    ],
+    "explanation": [
+      "$F'(x)=\\frac3{(x^3)^3+3}\\cdot3x^2=\\frac{9x^2}{x^9+3}$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\displaystyle\\int_{\\sqrt x}^xe^{t^2}\\,dt$, then $f'(4)=$",
+    "options": [
+      "$\\displaystyle e^{16}-\\frac{e^4}4$",
+      "$\\displaystyle \\frac{e^4}4-e^{16}$",
+      "$e^{16}-e^4$",
+      "$4e^{16}-e^4$",
+      "$8e^{16}-4e^4$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "hints": [
+      "Both limits depend on $x$. Differentiate each contribution."
+    ],
+    "explanation": [
+      "$f'(x)=e^{x^2}-e^{x}\\cdot\\frac1{2\\sqrt x}$, so $f'(4)=e^{16}-\\frac{e^4}4$."
+    ]
+  },
+  {
+    "question_text": "$\\displaystyle\\int_{-4}^5f(x)\\,dx=$ (The graph of $y=f(x)$ is given below)\n\n![Graph of f made of line segments and a semicircle](assets/222_major1/q06.webp)",
+    "options": [
+      "$\\displaystyle \\frac52-2\\pi$",
+      "$6+2\\pi$",
+      "$3-2\\pi$",
+      "$5+2\\pi$",
+      "$\\displaystyle \\frac32-2\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "hints": [
+      "Add signed areas: a triangle, a semicircle, and part of a triangle. Note that $f(5)=1$."
+    ],
+    "explanation": [
+      "On $[-4,-2]$ the area is $-\\frac12(2)(1)=-1$. The semicircle on $[-2,2]$ gives $-2\\pi$. The triangle on $[2,6]$ has area $4$, and the piece on $[5,6]$ to remove has area $\\frac12$. The total is $-1-2\\pi+4-\\frac12=\\frac52-2\\pi$."
+    ]
+  },
+  {
+    "question_text": "The **average value** of $f(x)=\\sqrt x$ over the interval $[1,4]$ is",
+    "options": [
+      "$\\displaystyle \\frac{14}9$",
+      "$\\displaystyle \\frac79$",
+      "$\\displaystyle \\frac83$",
+      "$\\displaystyle \\frac29$",
+      "$\\displaystyle \\frac73$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "hints": [
+      "Divide the integral by the length of the interval."
+    ],
+    "explanation": [
+      "$\\frac13\\int_1^4\\sqrt x\\,dx$ $=\\frac13\\cdot\\frac23\\left(8-1\\right)$ $=\\frac{14}9$."
+    ]
+  },
+  {
+    "question_text": "If $f$ is an **even** function and $\\displaystyle\\int_0^1f(x)\\,dx=5$, then $\\displaystyle\\int_{-1}^1(3x-4)f(x)\\,dx=$",
+    "options": [
+      "$-40$",
+      "$40$",
+      "$20$",
+      "$-20$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "hints": [
+      "$xf(x)$ is odd when $f$ is even."
+    ],
+    "explanation": [
+      "$\\int_{-1}^13xf(x)\\,dx=0$ because $xf(x)$ is odd. $-4\\int_{-1}^1f(x)\\,dx=-4\\cdot2\\cdot5=-40$."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{2x-1}{\\sqrt{x+3}}\\,dx=$$",
+    "options": [
+      "$\\displaystyle \\frac23(2x-15)\\sqrt{x+3}+C$",
+      "$\\displaystyle \\frac23(2x-1)\\sqrt{x+3}+C$",
+      "$(2x-15)\\sqrt{(x+3)^3}+C$",
+      "$2(2x-15)\\sqrt{x+3}+C$",
+      "$\\displaystyle \\frac13(x+3)(2x-1)+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "hints": [
+      "Let $u=x+3$, so $2x-1=2u-7$."
+    ],
+    "explanation": [
+      "$\\int(2u^{1/2}-7u^{-1/2})\\,du$ $=\\frac43u^{3/2}-14u^{1/2}+C$ $=\\frac23\\sqrt{x+3}\\,\\left(2(x+3)-21\\right)+C$ $=\\frac23(2x-15)\\sqrt{x+3}+C$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\ln2}\\tanh x\\,dx=$$",
+    "options": [
+      "$\\displaystyle \\ln\\left(\\frac54\\right)$",
+      "$\\displaystyle \\ln\\left(\\frac32\\right)$",
+      "$\\ln(2)$",
+      "$1$",
+      "$0$"
+    ],
+    "correct_index": 0,
+    "section": "5.9",
+    "hints": [
+      "An antiderivative of $\\tanh x$ is $\\ln(\\cosh x)$."
+    ],
+    "explanation": [
+      "$\\left[\\ln(\\cosh x)\\right]_0^{\\ln2}$ $=\\ln\\frac{2+\\frac12}2-\\ln1$ $=\\ln\\frac54$."
+    ]
+  },
+  {
+    "question_text": "The **area** of the region bounded by the curves $y=(x+1)^2$ and $y=1-|x|$ is equal to",
+    "options": [
+      "$\\displaystyle \\frac16$",
+      "$\\displaystyle \\frac56$",
+      "$\\displaystyle \\frac23$",
+      "$1$",
+      "$\\displaystyle \\frac13$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "hints": [
+      "The curves meet at $x=-1$ and $x=0$. Write $|x|=-x$ there."
+    ],
+    "explanation": [
+      "On $[-1,0]$ the line $1+x$ is above the parabola. The area is $\\int_{-1}^0\\left[(1+x)-(x+1)^2\\right]dx$ $=\\int_{-1}^0(-x^2-x)\\,dx$ $=\\frac16$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_e^{e^2}\\frac1{x(\\ln x^2)^3}\\,dx=$$",
+    "options": [
+      "$\\displaystyle \\frac3{64}$",
+      "$\\displaystyle \\frac3{16}$",
+      "$\\displaystyle \\frac1{64}$",
+      "$\\displaystyle \\frac5{32}$",
+      "$\\displaystyle \\frac5{16}$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "hints": [
+      "Let $u=\\ln x^2$, so $du=\\frac2x\\,dx$."
+    ],
+    "explanation": [
+      "$u$ runs from $2$ to $4$. The integral is $\\frac12\\int_2^4u^{-3}du$ $=-\\frac14\\left(\\frac1{16}-\\frac14\\right)$ $=\\frac3{64}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int t\\sec t^2\\cdot(2\\sec t^2+\\tan t^2)\\,dt=$$",
+    "options": [
+      "$\\displaystyle \\tan t^2+\\frac12\\sec t^2+C$",
+      "$\\displaystyle \\frac12\\tan t^2+\\frac12\\sec t^2+C$",
+      "$\\tan^2t^2+\\sec^2t^2+C$",
+      "$\\sec t^2\\cdot\\tan t^2+C$",
+      "$\\ln|\\sec t^2+\\tan t^2|+C$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "hints": [
+      "Let $u=t^2$ and expand the product."
+    ],
+    "explanation": [
+      "With $u=t^2$: $\\frac12\\int(2\\sec^2u+\\sec u\\tan u)\\,du$ $=\\tan u+\\frac12\\sec u+C$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^3\\frac{x^2+2}{x+1}\\,dx=$$",
+    "options": [
+      "$\\displaystyle \\frac32+3\\ln4$",
+      "$\\displaystyle \\frac52$",
+      "$2-\\ln4$",
+      "$3+3\\ln4$",
+      "$\\displaystyle \\frac12-2\\ln4$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "hints": [
+      "Divide first: the remainder is $3$."
+    ],
+    "explanation": [
+      "$\\frac{x^2+2}{x+1}=x-1+\\frac3{x+1}$. The integral is $\\left[\\frac{x^2}2-x+3\\ln|x+1|\\right]_0^3=\\frac32+3\\ln4$."
+    ]
+  },
+  {
+    "question_text": "The **area** of the region bounded by the graph of $f(x)=4-x^2$, the $x$-axis and the vertical lines $x=1$ and $x=2$ is given by (Choose $c_i$ to be the right endpoint)",
+    "options": [
+      "$\\displaystyle \\lim_{n\\to\\infty}\\left(\\frac3n\\sum_{i=1}^n1-\\frac2{n^2}\\sum_{i=1}^ni-\\frac1{n^3}\\sum_{i=1}^ni^2\\right)$",
+      "$\\displaystyle \\lim_{n\\to\\infty}\\left(\\frac4n\\sum_{i=1}^n1-\\frac1{n^2}\\sum_{i=1}^ni-\\frac2{n^3}\\sum_{i=1}^ni^2\\right)$",
+      "$\\displaystyle \\lim_{n\\to\\infty}\\left(\\frac1n\\sum_{i=1}^n3-\\frac1{n^2}\\sum_{i=1}^ni\\right)$",
+      "$\\displaystyle \\lim_{n\\to\\infty}\\left(\\frac1n\\sum_{i=1}^n3+\\frac1{n^2}\\sum_{i=1}^ni+\\frac1{n^3}\\sum_{i=1}^ni^2\\right)$",
+      "$\\displaystyle \\lim_{n\\to\\infty}\\left(\\frac1n\\sum_{i=1}^n2-\\frac3{n^2}\\sum_{i=1}^ni+\\frac1{n^3}\\sum_{i=1}^ni^2\\right)$"
+    ],
+    "correct_index": 0,
+    "section": "5.2",
+    "hints": [
+      "Take $\\Delta x=\\frac1n$ and $c_i=1+\\frac in$, then expand $f(c_i)\\Delta x$."
+    ],
+    "explanation": [
+      "$f(c_i)\\Delta x$ $=\\left[4-\\left(1+\\frac in\\right)^2\\right]\\frac1n$ $=\\frac3n-\\frac{2i}{n^2}-\\frac{i^2}{n^3}$. Summing each term gives the stated limit."
+    ]
+  },
+  {
+    "question_text": "The velocity (in $m/s$) of a particle moving along a line is given by $v(t)=t^2-t-12$. The **total distance** the particle travels over the interval $0\\le t\\le5$ is",
+    "options": [
+      "$\\displaystyle \\frac{77}2$",
+      "$\\displaystyle \\frac{55}3$",
+      "$\\displaystyle \\frac{125}6$",
+      "$\\displaystyle \\frac{53}2$",
+      "$\\displaystyle \\frac{67}3$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "hints": [
+      "Integrate $|v(t)|$. The velocity changes sign at $t=4$."
+    ],
+    "explanation": [
+      "$v<0$ on $[0,4)$ and $v>0$ on $(4,5]$. The distance is $\\frac{104}3+\\frac{23}6=\\frac{231}6=\\frac{77}2$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\pi/6}\\frac{4\\cos x}{1+4\\sin^2x}\\,dx=$$",
+    "options": [
+      "$\\displaystyle \\frac\\pi2$",
+      "$\\displaystyle \\frac\\pi4$",
+      "$\\pi$",
+      "$4\\pi$",
+      "$2\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "5.8",
+    "hints": [
+      "Let $u=2\\sin x$."
+    ],
+    "explanation": [
+      "$du=2\\cos x\\,dx$ and $u$ runs from $0$ to $1$. The integral is $2\\int_0^1\\frac{du}{1+u^2}=2\\cdot\\frac\\pi4=\\frac\\pi2$."
+    ]
+  },
+  {
+    "question_text": "The **area** of the region in the first quadrant bounded by the graphs of $f(x)=x^2+2$, $g(x)=4-x^2$, $h(x)=2-x$ is equal to",
+    "options": [
+      "$2$",
+      "$3$",
+      "$\\displaystyle \\frac52$",
+      "$4$",
+      "$\\displaystyle \\frac72$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "hints": [
+      "The upper boundary changes at $x=1$, where $f$ and $g$ meet."
+    ],
+    "explanation": [
+      "The line $h$ is the lower boundary on $[0,2]$. The area is $\\int_0^1(x^2+x)\\,dx+\\int_1^2(2+x-x^2)\\,dx=\\frac56+\\frac76=2$."
+    ]
+  }
+]

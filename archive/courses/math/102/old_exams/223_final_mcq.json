@@ -1,0 +1,506 @@
+[
+  {
+    "question_text": "Which one of the following is **False** about the sequence with the $n$th term $a_n=\\dfrac{\\sin\\sqrt n}{\\sqrt n}$?",
+    "options": [
+      "diverges",
+      "converges",
+      "not monotonic",
+      "bounded",
+      "$a_n$ approaches $0$ as $n\\to\\infty$"
+    ],
+    "correct_index": 0,
+    "section": "9.1",
+    "hints": [
+      "Use the Squeeze Theorem."
+    ],
+    "explanation": [
+      "$|a_n|\\le\\frac1{\\sqrt n}\\to0$, so the sequence converges to $0$ and is bounded. The sine changes sign repeatedly, so it is not monotonic. The false claim is that it diverges."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements is **False** when the integral test is applied to $\\displaystyle\\sum_{n=1}^\\infty\\frac{\\arctan n}{n^2+1}$?",
+    "options": [
+      "The series diverges",
+      "The series converges",
+      "$f(x)=\\dfrac{\\arctan x}{x^2+1}$ is positive for $x\\ge1$",
+      "$f(x)=\\dfrac{\\arctan x}{x^2+1}$ is decreasing for $x\\ge1$",
+      "$f(x)=\\dfrac{\\arctan x}{x^2+1}$ is continuous for $x\\ge1$"
+    ],
+    "correct_index": 0,
+    "section": "9.3",
+    "hints": [
+      "Let $u=\\arctan x$."
+    ],
+    "explanation": [
+      "$\\int_1^\\infty\\frac{\\arctan x}{x^2+1}dx$ $=\\left[\\frac{(\\arctan x)^2}2\\right]_1^\\infty$ $=\\frac{3\\pi^2}{32}$, which is finite. The series converges, and $f$ is positive, continuous and decreasing for $x\\ge1$."
+    ]
+  },
+  {
+    "question_text": "$$\\sum_{n=2}^\\infty\\ln\\left(1-\\frac1{n^2}\\right)$$",
+    "options": [
+      "converges to $-\\ln2$",
+      "converges to $\\ln3-\\ln2$",
+      "converges to $\\ln2-\\ln3$",
+      "converges to $\\ln2$",
+      "diverges"
+    ],
+    "correct_index": 0,
+    "section": "9.2",
+    "hints": [
+      "Factor $1-\\frac1{n^2}=\\frac{(n-1)(n+1)}{n^2}$ and telescope."
+    ],
+    "explanation": [
+      "The partial product is $\\prod_{n=2}^N\\frac{(n-1)(n+1)}{n^2}$ $=\\frac{N+1}{2N}\\to\\frac12$. The sum is $\\ln\\frac12=-\\ln2$."
+    ]
+  },
+  {
+    "question_text": "How many of these series\n\n(i) $\\displaystyle\\sum_{n=1}^\\infty\\frac{\\ln n}{n+1}$\n\n(ii) $\\displaystyle\\sum_{n=0}^\\infty\\frac1{n!}$\n\n(iii) $\\displaystyle\\sum_{n=1}^\\infty\\frac{\\sin^2n}{n^3}$\n\n(iv) $\\displaystyle\\sum_{n=1}^\\infty\\frac1{4\\sqrt[3]n-1}$\n\nis (are) divergent series?",
+    "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$3$",
+      "$4$"
+    ],
+    "correct_index": 0,
+    "section": "9.4",
+    "hints": [
+      "Compare each one with a $p$-series or a geometric series."
+    ],
+    "explanation": [
+      "(i) diverges since $\\frac{\\ln n}{n+1}>\\frac1{n+1}$ for $n\\ge3$. (ii) converges to $e$. (iii) converges since $\\frac{\\sin^2n}{n^3}\\le\\frac1{n^3}$. (iv) diverges since $\\frac1{4\\sqrt[3]n-1}>\\frac1{4n^{1/3}}$. Two series diverge."
+    ]
+  },
+  {
+    "question_text": "$$\\sum_{n=1}^\\infty\\frac{x^{2n}}{2n}$$",
+    "options": [
+      "converges for $-1<x<1$",
+      "converges for $-1\\le x<1$",
+      "converges for $x=1$ or $x=-1$",
+      "converges for $x>1$ or $x<-1$",
+      "diverges for all $x\\in\\mathbb R$"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "hints": [
+      "Use the ratio test and then check $x=\\pm1$."
+    ],
+    "explanation": [
+      "The ratio tends to $x^2$, so the series converges for $|x|<1$. At $x=\\pm1$ it is $\\frac12\\sum\\frac1n$, which diverges."
+    ]
+  },
+  {
+    "question_text": "Which of the following series converges conditionally?",
+    "options": [
+      "$\\displaystyle \\sum_{n=0}^\\infty\\left(\\frac{\\cos n\\pi}{n+1}\\right)$",
+      "$\\displaystyle \\sum_{n=1}^\\infty\\frac{(-1)^{n+1}}{n\\sqrt n}$",
+      "$\\displaystyle \\sum_{n=1}^\\infty\\frac{\\cos\\left(n\\frac\\pi3\\right)}{n^2}$",
+      "$\\displaystyle \\sum_{n=0}^\\infty\\frac{(-1)^n}{e^{n^2}}$",
+      "$\\displaystyle \\sum_{n=0}^\\infty\\frac{(-1)^n}{(2n+1)!}$"
+    ],
+    "correct_index": 0,
+    "section": "9.5",
+    "hints": [
+      "Look for a series that converges while its absolute values form a divergent series."
+    ],
+    "explanation": [
+      "$\\cos n\\pi=(-1)^n$, so $\\sum\\frac{\\cos n\\pi}{n+1}$ is the alternating harmonic series. It converges, but $\\sum\\frac1{n+1}$ diverges. The other four converge absolutely."
+    ]
+  },
+  {
+    "question_text": "Applying the ratio test to the series $\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^{n-1}\\left(\\frac\\pi2\\right)^n}{n^2}$, we get $\\displaystyle\\lim_{n\\to\\infty}\\left|\\frac{a_{n+1}}{a_n}\\right|$",
+    "options": [
+      "$>1$ and then the series diverges",
+      "$<1$ and then the series converges",
+      "$=1$ and then the ratio test is inconclusive",
+      "$=\\infty$",
+      "$=0$"
+    ],
+    "correct_index": 0,
+    "section": "9.6",
+    "hints": [
+      "Compare $\\frac\\pi2$ with $1$."
+    ],
+    "explanation": [
+      "The limit is $\\lim\\frac\\pi2\\cdot\\frac{n^2}{(n+1)^2}$ $=\\frac\\pi2\\approx1.57>1$, so the series diverges."
+    ]
+  },
+  {
+    "question_text": "If $a_1=1$, and $a_{n+1}=\\dfrac{\\sin n+1}{\\sqrt n}\\,a_n$, then $\\displaystyle\\sum_{n=1}^\\infty a_n$",
+    "options": [
+      "converges by the ratio test",
+      "diverges by the ratio test",
+      "the ratio test is inconclusive",
+      "converges by the integral test",
+      "diverges by the integral test"
+    ],
+    "correct_index": 0,
+    "section": "9.6",
+    "hints": [
+      "The ratio $\\frac{a_{n+1}}{a_n}$ is given directly."
+    ],
+    "explanation": [
+      "$0\\le\\frac{a_{n+1}}{a_n}$ $=\\frac{\\sin n+1}{\\sqrt n}\\le\\frac2{\\sqrt n}\\to0<1$, so the series converges."
+    ]
+  },
+  {
+    "question_text": "$$\\int\\frac{x-8}{x^2-x-6}\\,dx=$$",
+    "options": [
+      "$\\displaystyle \\ln\\left|\\frac{(x+2)^2}{x-3}\\right|+C$",
+      "$\\displaystyle \\ln\\left|\\frac{x+2}{(x-3)^2}\\right|+C$",
+      "$\\displaystyle \\ln\\left|\\frac{x+2}{x-3}\\right|+C$",
+      "$\\displaystyle \\ln\\left|\\frac{x-3}{x+2}\\right|+C$",
+      "$\\displaystyle \\ln\\left|\\frac{(x-3)^2}{x+2}\\right|+C$"
+    ],
+    "correct_index": 0,
+    "section": "8.5",
+    "hints": [
+      "Factor the denominator as $(x-3)(x+2)$."
+    ],
+    "explanation": [
+      "$\\frac{x-8}{(x-3)(x+2)}=\\frac{-1}{x-3}+\\frac2{x+2}$, which integrates to $2\\ln|x+2|-\\ln|x-3|+C$."
+    ]
+  },
+  {
+    "question_text": "If $\\displaystyle\\int_3^4x^3\\sqrt{x^2-9}\\,dx=k\\left[\\frac{\\tan^3\\theta}3+\\frac{\\tan^5\\theta}5\\right]_0^{\\sec^{-1}\\left(\\frac43\\right)}$, then $k=$",
+    "options": [
+      "$243$",
+      "$139$",
+      "$97$",
+      "$175$",
+      "$39$"
+    ],
+    "correct_index": 0,
+    "section": "8.4",
+    "hints": [
+      "Substitute $x=3\\sec\\theta$ and collect the powers of $3$."
+    ],
+    "explanation": [
+      "The integral becomes $\\int27\\sec^3\\theta\\cdot3\\tan\\theta\\cdot3\\sec\\theta\\tan\\theta\\,d\\theta$ $=243\\int\\sec^4\\theta\\tan^2\\theta\\,d\\theta$ $=243\\left[\\frac{\\tan^3\\theta}3+\\frac{\\tan^5\\theta}5\\right]$."
+    ]
+  },
+  {
+    "question_text": "If $P_3(x)$ is the third Maclaurin polynomial for $f(x)=x^2e^x$, then $P_3(1)=$",
+    "options": [
+      "$2$",
+      "$1$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_index": 0,
+    "section": "9.7",
+    "hints": [
+      "Multiply the series of $e^x$ by $x^2$ and keep powers up to $3$."
+    ],
+    "explanation": [
+      "$x^2e^x=x^2+x^3+\\frac{x^4}2+\\cdots$, so $P_3(x)=x^2+x^3$ and $P_3(1)=2$."
+    ]
+  },
+  {
+    "question_text": "If $f(x)=\\displaystyle\\sum_{n=1}^\\infty\\frac{(-1)^{n+1}(x-5)^n}{n\\,5^n}$, then the interval of convergence for $f(x)$ is",
+    "options": [
+      "$(0,10]$",
+      "$(0,10)$",
+      "$[0,10)$",
+      "$(-5,5)$",
+      "$(-5,5]$"
+    ],
+    "correct_index": 0,
+    "section": "9.8",
+    "hints": [
+      "The center is $5$. Test both endpoints."
+    ],
+    "explanation": [
+      "The ratio test gives $|x-5|<5$. At $x=10$ the series is the alternating harmonic series, which converges. At $x=0$ it is $-\\sum\\frac1n$, which diverges."
+    ]
+  },
+  {
+    "question_text": "Which one of the following statements is **True**?",
+    "options": [
+      "If $f(x)=\\displaystyle\\sum_{n=0}^\\infty a_nx^n$ converges for $|x|<2$, then $\\displaystyle\\int_0^1f(x)\\,dx=\\sum_{n=0}^\\infty\\frac{a_n}{n+1}$.",
+      "If the power series $\\displaystyle\\sum_{n=1}^\\infty a_nx^n$ converges for $x=2$, then it also converges for $x=-2$.",
+      "It is possible to find a power series whose interval of convergence is $[0,\\infty)$.",
+      "If the interval of convergence for $\\displaystyle\\sum_{n=0}^\\infty a_nx^n$ is $(-1,1)$, then the interval of convergence for $\\displaystyle\\sum_{n=0}^\\infty a_n(x-1)^n$ is $(-2,0)$.",
+      "The radius of convergence for $\\displaystyle\\sum_{n=1}^\\infty\\frac1n$ is $1$."
+    ],
+    "correct_index": 0,
+    "section": "9.8",
+    "hints": [
+      "A power series can be integrated term by term inside its interval of convergence."
+    ],
+    "explanation": [
+      "$[0,1]$ lies inside $(-2,2)$, so $\\int_0^1\\sum a_nx^ndx=\\sum\\frac{a_n}{n+1}$. Endpoints can behave differently, so $x=-2$ may fail. An interval of convergence is symmetric about its center apart from endpoints, so $[0,\\infty)$ is impossible. Shifting to $x-1$ gives $(0,2)$. The series $\\sum\\frac1n$ is a divergent series of constants, not a power series."
+    ]
+  },
+  {
+    "question_text": "$$\\frac1{10}\\sum_{n=1}^\\infty n\\left(\\frac9{10}\\right)^n=$$",
+    "options": [
+      "$9$",
+      "$\\displaystyle \\frac1{10}$",
+      "$10$",
+      "$90$",
+      "$\\displaystyle \\frac9{10}$"
+    ],
+    "correct_index": 0,
+    "section": "9.9",
+    "hints": [
+      "Differentiate the geometric series to get $\\sum nx^n=\\frac x{(1-x)^2}$."
+    ],
+    "explanation": [
+      "At $x=\\frac9{10}$ the sum is $\\frac{0.9}{0.01}=90$. Multiplying by $\\frac1{10}$ gives $9$."
+    ]
+  },
+  {
+    "question_text": "If the area between the graph of $y=\\sin x$ and the line segment joining the points $(0,0)$ and $\\left(\\dfrac{7\\pi}6,-\\dfrac12\\right)$ (shown in the figure) equals $\\dfrac{\\sqrt3}2+\\dfrac{7\\pi}{24}+k$, then $k=$\n\n![Region between y = sin x and a line segment](assets/223_final/q15.webp)",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_index": 0,
+    "section": "7.1",
+    "hints": [
+      "Integrate $\\sin x$ minus the line $y=-\\frac3{7\\pi}x$."
+    ],
+    "explanation": [
+      "$\\int_0^{7\\pi/6}\\sin x\\,dx=1+\\frac{\\sqrt3}2$. The triangle between the axis and the line has area $\\frac12\\cdot\\frac{7\\pi}6\\cdot\\frac12=\\frac{7\\pi}{24}$. So $k=1$."
+    ]
+  },
+  {
+    "question_text": "The coefficient of $x^5$ in the power series of $f(x)=(\\cos x)\\ln(1+x)$ is",
+    "options": [
+      "$\\displaystyle \\frac3{40}$",
+      "$\\displaystyle \\frac5{24}$",
+      "$\\displaystyle \\frac{-1}6$",
+      "$\\displaystyle \\frac38$",
+      "$\\displaystyle \\frac15$"
+    ],
+    "correct_index": 0,
+    "section": "9.10",
+    "hints": [
+      "Multiply the two Maclaurin series and collect the $x^5$ terms."
+    ],
+    "explanation": [
+      "$\\left(1-\\frac{x^2}2+\\frac{x^4}{24}\\right)\\left(x-\\frac{x^2}2+\\frac{x^3}3-\\frac{x^4}4+\\frac{x^5}5\\right)$ has $x^5$ coefficient $\\frac15-\\frac16+\\frac1{24}=\\frac3{40}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^1e^{-x^3}\\,dx=$$",
+    "options": [
+      "$\\displaystyle \\sum_{n=0}^\\infty\\frac{(-1)^n}{(3n+1)\\cdot n!}$",
+      "$\\displaystyle \\sum_{n=1}^\\infty\\frac1{(3n+1)^n}$",
+      "$\\displaystyle \\sum_{n=1}^\\infty\\frac{(-1)^n}{(3n)(2n+1)!}$",
+      "$\\displaystyle \\sum_{n=0}^\\infty\\frac{(-1)^n}{(3n+1)(2n+1)!}$",
+      "$\\displaystyle \\sum_{n=0}^\\infty\\frac1{(3n+1)(2n+1)}$"
+    ],
+    "correct_index": 0,
+    "section": "9.10",
+    "hints": [
+      "Put $-x^3$ into the series for $e^x$ and integrate term by term."
+    ],
+    "explanation": [
+      "$e^{-x^3}=\\sum\\frac{(-1)^nx^{3n}}{n!}$, and $\\int_0^1x^{3n}dx=\\frac1{3n+1}$."
+    ]
+  },
+  {
+    "question_text": "$$\\sum_{n=0}^\\infty\\left[\\left(\\frac34\\right)^n-\\frac1{(n+1)(n+2)}\\right]=$$",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$4$",
+      "$5$"
+    ],
+    "correct_index": 0,
+    "section": "9.2",
+    "hints": [
+      "Split into a geometric series and a telescoping series."
+    ],
+    "explanation": [
+      "The geometric part is $\\frac1{1-3/4}=4$. The telescoping part is $\\sum\\left(\\frac1{n+1}-\\frac1{n+2}\\right)=1$. The sum is $3$."
+    ]
+  },
+  {
+    "question_text": "$$\\lim_{n\\to\\infty}\\sum_{i=1}^n\\left[\\sqrt{\\frac{i^2}{n^2}}\\left(\\frac{2i-1}{n^2}\\right)\\right]=$$",
+    "options": [
+      "$\\displaystyle \\frac23$",
+      "$\\displaystyle \\frac13$",
+      "$\\displaystyle \\frac12$",
+      "$\\displaystyle \\frac52$",
+      "$2$"
+    ],
+    "correct_index": 0,
+    "section": "5.3",
+    "hints": [
+      "Simplify the root to $\\frac in$ and use the summation formulas."
+    ],
+    "explanation": [
+      "The sum is $\\sum\\frac{2i^2-i}{n^3}$ $=\\frac{(n+1)(2n+1)}{3n^2}-\\frac{n+1}{2n^2}$, which tends to $\\frac23$."
+    ]
+  },
+  {
+    "question_text": "If $G(x)=\\displaystyle\\int_0^x\\left[s\\int_0^sf(t)\\,dt\\right]ds+\\int_0^{2x}t\\,dt$, then $G''(0)=$",
+    "options": [
+      "$4$",
+      "$0$",
+      "$G'(0)$",
+      "$1$",
+      "$2$"
+    ],
+    "correct_index": 0,
+    "section": "5.4",
+    "hints": [
+      "Differentiate once with the Fundamental Theorem, then again with the product rule."
+    ],
+    "explanation": [
+      "$G'(x)=x\\int_0^xf(t)\\,dt+(2x)(2)$ and $G''(x)=\\int_0^xf(t)\\,dt+xf(x)+4$. At $x=0$ this is $4$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_3^2(3-x)7^{(3-x)^2}\\,dx=$$",
+    "options": [
+      "$\\displaystyle \\frac{-3}{\\ln7}$",
+      "$\\displaystyle \\frac2{\\ln7}$",
+      "$\\displaystyle \\frac{-6}{\\ln7}$",
+      "$\\displaystyle \\frac1{\\ln7}$",
+      "$\\displaystyle \\frac4{\\ln7}$"
+    ],
+    "correct_index": 0,
+    "section": "5.5",
+    "hints": [
+      "Let $u=(3-x)^2$ and watch the order of the limits."
+    ],
+    "explanation": [
+      "$du=-2(3-x)\\,dx$ and $u$ runs from $0$ to $1$. The integral is $-\\frac12\\int_0^17^udu$ $=-\\frac12\\cdot\\frac6{\\ln7}$ $=-\\frac3{\\ln7}$."
+    ]
+  },
+  {
+    "question_text": "The average value of $f(x)=\\dfrac{\\ln x^2}x$ over $[1,e]$ is",
+    "options": [
+      "$\\displaystyle \\frac1{e-1}$",
+      "$\\displaystyle \\frac1e$",
+      "$1$",
+      "$\\displaystyle \\frac1{e^2}$",
+      "$e$"
+    ],
+    "correct_index": 0,
+    "section": "5.7",
+    "hints": [
+      "Use $\\ln x^2=2\\ln x$."
+    ],
+    "explanation": [
+      "$\\frac1{e-1}\\int_1^e\\frac{2\\ln x}xdx$ $=\\frac1{e-1}\\left[(\\ln x)^2\\right]_1^e$ $=\\frac1{e-1}$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^1\\frac{dx}{2\\sqrt{3-x}\\sqrt{x+1}}=$$",
+    "options": [
+      "$\\displaystyle \\frac\\pi{12}$",
+      "$\\displaystyle \\frac\\pi3$",
+      "$\\displaystyle \\frac\\pi4$",
+      "$\\displaystyle \\frac\\pi6$",
+      "$\\displaystyle \\frac\\pi2$"
+    ],
+    "correct_index": 0,
+    "section": "5.8",
+    "hints": [
+      "Multiply the roots and complete the square, or let $u=\\sqrt{x+1}$."
+    ],
+    "explanation": [
+      "$(3-x)(x+1)=4-(x-1)^2$. The integral is $\\frac12\\left[\\sin^{-1}\\frac{x-1}2\\right]_0^1$ $=\\frac12\\cdot\\frac\\pi6$ $=\\frac\\pi{12}$."
+    ]
+  },
+  {
+    "question_text": "The area of the region bounded by the graph of $y=\\dfrac1{2+\\cos x}$ (as shown in the figure) and $y=0$ for $0\\le x\\le\\dfrac\\pi2$ is\n\n![Graph of y = 1/(2 + cos x) with the region shaded](assets/223_final/q24.webp)",
+    "options": [
+      "$\\displaystyle \\frac{\\sqrt3}9\\,\\pi$",
+      "$\\displaystyle \\frac\\pi{\\sqrt3}$",
+      "$3\\sqrt3\\,\\pi$",
+      "$\\displaystyle \\frac{\\sqrt3}2\\,\\pi$",
+      "$\\displaystyle \\frac{\\sqrt3}{27}\\,\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "8.7",
+    "hints": [
+      "Substitute $u=\\tan\\frac x2$."
+    ],
+    "explanation": [
+      "The integral becomes $\\int_0^1\\frac{2\\,du}{3+u^2}$ $=\\frac2{\\sqrt3}\\tan^{-1}\\frac1{\\sqrt3}$ $=\\frac2{\\sqrt3}\\cdot\\frac\\pi6$ $=\\frac{\\sqrt3}9\\pi$."
+    ]
+  },
+  {
+    "question_text": "If the region bounded by $y=x^2$, $x=0$, and $y=9$ in the 1st quadrant is revolved about the line $x=3$, then the volume of the resulting solid is",
+    "options": [
+      "$\\displaystyle \\frac{135\\pi}2$",
+      "$\\displaystyle \\frac{123\\pi}3$",
+      "$\\displaystyle \\frac{113\\pi}5$",
+      "$\\displaystyle \\frac{27\\pi}4$",
+      "$\\displaystyle \\frac{143\\pi}6$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "hints": [
+      "Use washers in $y$: outer radius $3$, inner radius $3-\\sqrt y$."
+    ],
+    "explanation": [
+      "$V=\\pi\\int_0^9\\left[9-(3-\\sqrt y)^2\\right]dy$ $=\\pi\\int_0^9(6\\sqrt y-y)\\,dy$ $=\\pi\\left(108-\\frac{81}2\\right)$ $=\\frac{135\\pi}2$."
+    ]
+  },
+  {
+    "question_text": "The volume of the solid obtained by revolving the region bounded by $y=\\dfrac{10}{x^2}$, $y=0$, $x=1$ and $x=5$ about the line $y=10$ is given by",
+    "options": [
+      "$\\displaystyle 100\\pi\\int_1^5\\left(\\frac2{x^2}-\\frac1{x^4}\\right)dx$",
+      "$\\displaystyle 2\\pi\\int_1^5\\left(\\frac{100}x-\\frac2{x^4}\\right)dx$",
+      "$\\displaystyle \\pi\\int_1^5\\left(100-\\frac1{x^4}\\right)dx$",
+      "$\\displaystyle 200\\pi\\int_1^5\\left(\\frac1x-\\frac1{x^3}\\right)dx$",
+      "$\\displaystyle 10\\pi\\int_1^5\\left(\\frac1x-\\frac1{x^3}\\right)dx$"
+    ],
+    "correct_index": 0,
+    "section": "7.2",
+    "hints": [
+      "Use washers with outer radius $10$ and inner radius $10-\\frac{10}{x^2}$."
+    ],
+    "explanation": [
+      "$V=\\pi\\int_1^5\\left[100-\\left(10-\\frac{10}{x^2}\\right)^2\\right]dx$ $=\\pi\\int_1^5\\left(\\frac{200}{x^2}-\\frac{100}{x^4}\\right)dx$."
+    ]
+  },
+  {
+    "question_text": "The area of the surface, generated by revolving the graph of $y=3x$ over $[0,3]$ about the $x$-axis, is",
+    "options": [
+      "$27\\sqrt{10}\\,\\pi$",
+      "$3\\sqrt{10}\\,\\pi$",
+      "$9\\sqrt{10}\\,\\pi$",
+      "$18\\sqrt{10}\\,\\pi$",
+      "$6\\sqrt{10}\\,\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "7.4",
+    "hints": [
+      "$S=2\\pi\\int y\\sqrt{1+(y')^2}\\,dx$."
+    ],
+    "explanation": [
+      "$S=2\\pi\\int_0^33x\\sqrt{10}\\,dx$ $=6\\sqrt{10}\\,\\pi\\cdot\\frac92$ $=27\\sqrt{10}\\,\\pi$."
+    ]
+  },
+  {
+    "question_text": "$$\\int_0^{\\pi/2}\\frac{\\cos x}{1+\\sin^2x}\\,dx=$$",
+    "options": [
+      "$\\displaystyle \\frac\\pi4$",
+      "$\\displaystyle \\frac\\pi2$",
+      "$\\displaystyle \\frac\\pi3$",
+      "$\\displaystyle \\left(\\frac\\pi2\\right)^2$",
+      "$\\pi$"
+    ],
+    "correct_index": 0,
+    "section": "5.8",
+    "hints": [
+      "Let $u=\\sin x$."
+    ],
+    "explanation": [
+      "$\\int_0^1\\frac{du}{1+u^2}=\\tan^{-1}1=\\frac\\pi4$."
+    ]
+  }
+]
