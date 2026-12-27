@@ -1,0 +1,311 @@
+[
+  {
+    "question_text": "Performance in an exam depends on three inputs: study time, sleep duration the previous night and the complexity of the material. To visualize the relationship between these three inputs and performance on a two-dimensional plot, you need:",
+    "options": [
+      "Correlation analysis",
+      "Principal component analysis",
+      "Mechanistic analysis",
+      "Data summary analysis"
+    ],
+    "correct_index": 1,
+    "section": "5",
+    "explanation": [
+      "PCA reduces the three inputs so they can be drawn in two dimensions."
+    ]
+  },
+  {
+    "question_text": "All columns of your data are non-numerical and you want to do PCA. What is the best option?",
+    "options": [
+      "Dropping the columns",
+      "Converting the columns to object",
+      "Converting the columns to numeric",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "5",
+    "explanation": [
+      "PCA needs numbers, so encode the columns."
+    ]
+  },
+  {
+    "question_text": "The default color in a bivariate histogram shows:",
+    "options": [
+      "Frequency of data points",
+      "The smallest value as the darkest",
+      "The largest value as the lightest",
+      "Nothing"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "The shade encodes the count in each bin."
+    ]
+  },
+  {
+    "question_text": "In PCA the variance captured by PC1 is always greater than or equal to that of PC2 because:",
+    "options": [
+      "PC2 must be orthogonal to PC1, so its direction is constrained",
+      "PC2 captures the minimum variance",
+      "PC1 considers the most important columns",
+      "None of the given options is correct"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "PC1 is the best direction with no constraint."
+    ]
+  },
+  {
+    "question_text": "Ordinary least squares (OLS) regression depends on which error calculation?",
+    "options": [
+      "The sum of the errors",
+      "The sum of the squared errors",
+      "The sum of the absolute errors",
+      "The sum of the predicted values"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "OLS minimizes squared errors."
+    ]
+  },
+  {
+    "question_text": "To control overfitting in regression we use:",
+    "options": [
+      "MISO linear regression",
+      "Penalized linear regression",
+      "SISO linear regression",
+      "All given options"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "A penalty limits the size of the coefficients."
+    ]
+  },
+  {
+    "question_text": "Given cluster centers A, B, C and D, to which cluster does k-means assign point X?\n\n![pointx figure](assets/undated_final1/pointx.webp)",
+    "options": [
+      "Cluster A",
+      "Cluster B",
+      "Cluster C",
+      "Cluster D"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "C is the nearest center."
+    ]
+  },
+  {
+    "question_text": "______ is a measure of uncertainty or randomness; in classification it characterizes the impurity of the data with respect to the class label.",
+    "options": [
+      "Probability",
+      "Accuracy",
+      "Entropy",
+      "None of the given options"
+    ],
+    "correct_index": 2,
+    "section": "8",
+    "explanation": [
+      "That is the definition of entropy."
+    ]
+  },
+  {
+    "question_text": "Which describes linear regression?",
+    "options": [
+      "Categorical output, numerical or categorical inputs, non-linear regression line",
+      "Nominal output, numerical or categorical inputs, linear regression line",
+      "Categorical output, numerical or categorical inputs, linear regression line",
+      "Numeric output, numerical or categorical inputs, linear regression line"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "Regression predicts a number."
+    ]
+  },
+  {
+    "question_text": "A data set has features F1, F2 and label L with E(L|F1) = 1.8 and E(L|F2) = 0.2. Which feature splits the data into purer subsets with respect to L?",
+    "options": [
+      "Feature F2",
+      "It depends on the entropy of L",
+      "Feature F1",
+      "Both split the data into pure subsets"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Lower conditional entropy means purer subsets."
+    ]
+  },
+  {
+    "question_text": "When should Ridge regression be used?",
+    "options": [
+      "When the input columns are correlated",
+      "When there are many outliers",
+      "When the input columns are unrelated",
+      "When the input columns are categorical"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Ridge stabilizes correlated inputs."
+    ]
+  },
+  {
+    "question_text": "Which approach learns the relationship between input columns and a categorical output column?",
+    "options": [
+      "Classification",
+      "Regression",
+      "Correlation",
+      "Clustering"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "A categorical output means classification."
+    ]
+  },
+  {
+    "question_text": "The ______ of an association rule is the number of instances it predicts correctly.",
+    "options": [
+      "Coverage",
+      "Sensitivity",
+      "Precision",
+      "Accuracy"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Coverage is also called support."
+    ]
+  },
+  {
+    "question_text": "What is the difference between Lasso and Ridge regression?",
+    "options": [
+      "Lasso has a closed-form solution",
+      "Lasso's alpha is always greater than Ridge's",
+      "Lasso penalizes the squares of the coefficients",
+      "Lasso penalizes the absolute values of the coefficients"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "Lasso uses $L_1$; Ridge uses $L_2$."
+    ]
+  },
+  {
+    "question_text": "Clustering is typically considered a ______ learning method.",
+    "options": [
+      "Supervised",
+      "Unsupervised",
+      "Reinforcement",
+      "Group"
+    ],
+    "correct_index": 1,
+    "section": "9",
+    "explanation": [
+      "No labels are used."
+    ]
+  },
+  {
+    "question_text": "______ is the number of actually positive instances predicted correctly as positive.",
+    "options": [
+      "TP",
+      "FN",
+      "FP",
+      "TN"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "True positives."
+    ]
+  },
+  {
+    "question_text": "Which statement is NOT true about dendrograms?",
+    "options": [
+      "They depict the range of possible clusterings",
+      "They show the distance between connected pairs",
+      "They can be drawn for data with two input columns only",
+      "They depict a bottom-to-top clustering approach"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "They work for any number of columns."
+    ]
+  },
+  {
+    "question_text": "Which of these is NOT required by k-means clustering?",
+    "options": [
+      "The number of clusters",
+      "Pairwise distances between data points",
+      "Initial locations of the cluster centers",
+      "Output class labels for each data point"
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "k-means is unsupervised."
+    ]
+  },
+  {
+    "question_text": "In this dendrogram, how many clusters result from a threshold of 4000?\n\n![dendro4000 figure](assets/undated_final1/dendro4000.webp)",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "A horizontal line at 4000 cuts four branches."
+    ]
+  },
+  {
+    "question_text": "Which statement is NOT true of this decision tree?\n\n![tree figure](assets/undated_final1/tree.webp)",
+    "options": [
+      "If Tear ≤ 0.5, Astigmatic ≤ 0.5 and Age > 1.5, then Class = 2",
+      "If Tear ≤ 0.5, Astigmatic ≤ 0.5 and Age ≤ 0.5, then Class = 2",
+      "If Tear ≤ 0.5, Astigmatic > 0.5 and Spectacle ≤ 0.5, then Class = 0",
+      "If Tear > 0.5, then Class = 1"
+    ],
+    "correct_index": 2,
+    "section": "8",
+    "explanation": [
+      "That branch splits again on Age and can give class 1."
+    ]
+  },
+  {
+    "question_text": "Based on this Davies–Bouldin index plot, what is the best number of clusters?\n\n![dbi figure](assets/undated_final1/dbi.webp)",
+    "options": [
+      "2",
+      "18",
+      "11",
+      "7"
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "The index is lowest at 7."
+    ]
+  },
+  {
+    "question_text": "Which clustering matches the dendrogram? The options are drawn in the figure.\n\n![dendro24 figure](assets/undated_final1/dendro24.webp)",
+    "options": [
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "None of the given options"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "Merge order: {3,6}, {2,5}, then 4 joins {3,6}, then 1 joins them, then all."
+    ],
+    "no_shuffle": true
+  }
+]

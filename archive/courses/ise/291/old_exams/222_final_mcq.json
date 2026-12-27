@@ -1,0 +1,673 @@
+[
+  {
+    "question_text": "We performed PCA on a data set and computed four PCs. Which PC accounts for the highest possible variance of the original data?",
+    "options": [
+      "The first PC",
+      "The second PC",
+      "The third PC",
+      "The fourth PC"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "Components are ordered by the variance they capture."
+    ]
+  },
+  {
+    "question_text": "Data has 3 features $F_1, F_2, F_3$ and a label $L$, with $Entropy(L|F_1)=0.2$ and $Entropy(L)=0.8$. In the ID3 classifier, which is correct?",
+    "options": [
+      "Feature $F_1$ splits the data into pure subsets with respect to $L$",
+      "Information gained by $F_1$ is 0.8",
+      "Information gained by $F_1$ is 0.2",
+      "Information gained by $F_1$ is 0.6"
+    ],
+    "correct_index": 3,
+    "section": "8",
+    "explanation": [
+      "Gain $= 0.8 - 0.2 = 0.6$."
+    ]
+  },
+  {
+    "question_text": "When building a decision tree with ID3, we choose as the decision node the feature that results in:",
+    "options": [
+      "The highest entropy",
+      "Equal subsets of data",
+      "The highest information gain",
+      "The lowest information gain"
+    ],
+    "correct_index": 2,
+    "section": "8",
+    "explanation": [
+      "ID3 splits on the largest information gain."
+    ]
+  },
+  {
+    "question_text": "If you draw a horizontal line at $y = 2$ on this dendrogram, how many clusters are formed?\n\n![dendro4 figure](assets/222_final/dendro4.webp)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 1,
+    "section": "9",
+    "explanation": [
+      "Count the vertical branches the line crosses."
+    ]
+  },
+  {
+    "question_text": "The confusion matrix on testing data is below. What is the accuracy of the classifier?\n\n| Predicted \\ Actual | Apple | Banana | Cherry |\n|---|---|---|---|\n| Apple | 10 | 2 | 1 |\n| Banana | 3 | 8 | 1 |\n| Cherry | 2 | 1 | 12 |",
+    "options": [
+      "90%",
+      "75%",
+      "30%",
+      "95%"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "Accuracy $=(10+8+12)/40 = 75\\%$."
+    ]
+  },
+  {
+    "question_text": "Which statement is TRUE?",
+    "options": [
+      "Ridge regression does not have a closed-form solution",
+      "The Ridge regression penalty term is a sum of squared coefficients",
+      "Ridge regression does feature selection",
+      "Ridge regression eliminates unrelated input columns"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "Ridge uses an $L_2$ penalty."
+    ]
+  },
+  {
+    "question_text": "Which of the following represents how input variables affect the output variable?",
+    "options": [
+      "Entropy",
+      "Variance",
+      "Correlation",
+      "Regression"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "Regression models the output as a function of the inputs."
+    ]
+  },
+  {
+    "question_text": "Correlation ______ between two variables.",
+    "options": [
+      "models the relationship",
+      "describes only the strength of the relationship",
+      "describes only the direction of the relationship",
+      "describes both the strength and direction of the relationship"
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "The sign of $r$ gives direction and its size gives strength."
+    ]
+  },
+  {
+    "question_text": "With big data (many variables and records), which regression method may not work because of computer memory limits?",
+    "options": [
+      "Closed-form solution",
+      "Gradient descent mini-batch mode",
+      "Gradient descent batch mode",
+      "Gradient descent stochastic mode"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "Batch mode uses the whole data set in every update. (The closed-form solution also becomes expensive on large data; the answer follows the marked copy.)"
+    ]
+  },
+  {
+    "question_text": "Which statement is FALSE about principal component analysis (PCA)?",
+    "options": [
+      "It is a dimensionality reduction technique",
+      "One use of PCA is data visualization",
+      "All principal components are orthogonal to each other",
+      "It projects data into lower dimensions such that the variance of the projected data is minimized"
+    ],
+    "correct_index": 3,
+    "section": "5",
+    "explanation": [
+      "PCA maximizes the projected variance."
+    ]
+  },
+  {
+    "question_text": "Given this decision tree, which decision rule is TRUE?\n\n![tree11 figure](assets/222_final/tree11.webp)",
+    "options": [
+      "If eggs_Yes ≤ 0.5 AND legs ≤ 6, then Class is Mammal",
+      "If eggs_Yes ≤ 0.5 AND legs > 6, then Class is Mammal",
+      "If eggs_Yes ≤ 0.5, then Class is Invertebrate",
+      "If eggs_Yes > 0.5, then Class is Mammal"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Follow the left (true) branch twice."
+    ]
+  },
+  {
+    "question_text": "Medical data contains patient IDs, names, ages and blood groups. Plotting a histogram of blood groups is an example of:",
+    "options": [
+      "Diagnostic analytics",
+      "Descriptive analysis",
+      "Mechanistic analysis",
+      "Predictive analytics"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "It only summarizes what the data contains."
+    ]
+  },
+  {
+    "question_text": "Which statement is TRUE about clustering types?",
+    "options": [
+      "Agglomerative clustering starts from the bottom and moves up, while divisive starts from the top and moves down",
+      "Agglomerative and divisive clustering both start from the bottom and move up",
+      "Agglomerative and divisive clustering both start from the top and move down",
+      "Agglomerative clustering starts from the top and moves down, while divisive starts from the bottom and moves up"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "Agglomerative merges; divisive splits."
+    ]
+  },
+  {
+    "question_text": "Which of the following is required by the K-means clustering algorithm?",
+    "options": [
+      "A defined distance metric",
+      "An initial guess of the cluster centroids",
+      "The number of clusters",
+      "All of the mentioned"
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "K-means needs all three."
+    ]
+  },
+  {
+    "question_text": "Regression is one of the most frequently used techniques in:",
+    "options": [
+      "Diagnostic analytics",
+      "Prescriptive analytics",
+      "Exploratory analytics",
+      "Mechanistic analysis"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "The course textbook presents regression under mechanistic analysis."
+    ]
+  },
+  {
+    "question_text": "The linear regression model that fits a set of observed data points best is the one with the:",
+    "options": [
+      "Minimum predicted values",
+      "Minimum mean squared error",
+      "Maximum predicted values",
+      "Maximum mean squared error"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "Least squares minimizes the error."
+    ]
+  },
+  {
+    "question_text": "Given this data:\n\n|  | Size | Color | Shape | Fruit |\n|---|---|---|---|---|\n| 0 | Big | Red | Round | Apple |\n| 1 | Big | Green | Round | Apple |\n| 2 | Small | Red | Round | Cherry |\n| 3 | Small | Green | Round | Cherry |\n| 4 | Big | Green | Long | Banana |\n| 5 | Small | Yellow | Long | Banana |\n\nWhat are the support and accuracy of the rule **Size=Small and Shape=Round → Color=Red**?",
+    "options": [
+      "Support 1, accuracy 50%",
+      "Support 2, accuracy 100%",
+      "Support 1, accuracy 100%",
+      "Support 2, accuracy 50%"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Rows 2 and 3 match the condition and only row 2 is Red."
+    ]
+  },
+  {
+    "question_text": "Which statement is TRUE about the naive Bayes classifier?",
+    "options": [
+      "The key assumption is that the input features are dependent",
+      "It separates data based on posterior probabilities",
+      "It is an example of an ensemble method",
+      "The class with the smallest posterior probability is the prediction"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "It predicts the class with the largest posterior."
+    ]
+  },
+  {
+    "question_text": "The distance between the line of a regression model and an observed data point is called the:",
+    "options": [
+      "Error",
+      "Coefficient",
+      "Intercept",
+      "Slope"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "It is the error, or residual."
+    ]
+  },
+  {
+    "question_text": "What is the best number of clusters based on these Silhouette coefficient results?\n\n![silhouette20 figure](assets/222_final/silhouette20.webp)",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "Choose the k with the highest silhouette."
+    ]
+  },
+  {
+    "question_text": "Data contains person name, weight, height, age and diagnosis. We computed two PCs on the weight, height and age columns. Which is TRUE?",
+    "options": [
+      "Both PCs are linear combinations of all variables in the data",
+      "Only the second PC is a linear combination of the weight, height and age columns",
+      "Only the first PC is a linear combination of the weight, height and age columns",
+      "Both PCs are linear combinations of the weight, height and age columns"
+    ],
+    "correct_index": 3,
+    "section": "5",
+    "explanation": [
+      "Every PC is a combination of the columns given to PCA."
+    ]
+  },
+  {
+    "question_text": "The Euclidean measure is an example of a:",
+    "options": [
+      "Penalty function",
+      "Information gain function",
+      "Distance function",
+      "Entropy function"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "It measures the distance between points."
+    ]
+  },
+  {
+    "question_text": "Which clustering measure goes with the statement \"the K value that gives the minimum is the best\"?",
+    "options": [
+      "Adjusted Rand Index (ARI)",
+      "Davies-Bouldin Index (DBI)",
+      "Silhouette Index (SI)",
+      "Normalized Mutual Information (NMI)"
+    ],
+    "correct_index": 1,
+    "section": "9",
+    "explanation": [
+      "Lower DBI is better; the others are maximized."
+    ]
+  },
+  {
+    "question_text": "An approach to control over-fitting in regression is to:",
+    "options": [
+      "Add a penalty term to the error function",
+      "Minimize the mean absolute error",
+      "Minimize the mean squared error",
+      "Use the gradient descent method"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Regularization penalizes large coefficients."
+    ]
+  },
+  {
+    "question_text": "The decision tree classifier is a:",
+    "options": [
+      "Set of decision rules",
+      "Set of association rules",
+      "Linear combination of input variables",
+      "Linear combination of numerical input variables"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Each root-to-leaf path is a rule."
+    ]
+  },
+  {
+    "question_text": "Which code displays the figure below?\n\n![hist26 figure](assets/222_final/hist26.webp)",
+    "options": [
+      "`sns.histplot(x='X3', y='X2', bins=10, data=df)`",
+      "`sns.scatterplot(x='X3', y='X2', data=df)`",
+      "`sns.histplot(x='X2', y='X3', bins=10, data=df)`",
+      "`sns.scatterplot(x='X2', y='X3', data=df)`"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "It is a 2D histogram (binned tiles) with X3 on the horizontal axis."
+    ]
+  },
+  {
+    "question_text": "Which statement can be added to this code to perform PCA on all numerical columns of the DataFrame `df`?\n\n```python\ndf = pd.read_csv('data.csv', delimiter=',')\nnum_columns = df.select_dtypes(exclude='object').columns\nfrom sklearn.decomposition import PCA\npca = PCA(n_components=2)\n```",
+    "options": [
+      "`pca.transform(df[num_columns])`",
+      "`pca.fit(num_columns)`",
+      "`pc = pca.fit_transform(num_columns)`",
+      "`pc = pca.fit_transform(df[num_columns])`"
+    ],
+    "correct_index": 3,
+    "section": "5",
+    "explanation": [
+      "`num_columns` holds only column names, so the data is `df[num_columns]`. The marked copy chose `pca.fit(num_columns)`, which raises an error."
+    ]
+  },
+  {
+    "question_text": "```python\nfrom sklearn.linear_model import LassoCV\nreg3 = LassoCV(alphas=[1e-3, 1e-2, 1e-1, 1e0, 1e1, 1e2, 1e3],\n               fit_intercept=False, cv=10, random_state=0).fit(X_train, y_train)\ny_pred3 = reg3.predict(X_test)\n```\n\nThe code above uses which cross-validation method?",
+    "options": [
+      "Holdout method",
+      "Monte-Carlo method",
+      "Leave-one-out method",
+      "k-fold method"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "`cv=10` means 10-fold cross-validation."
+    ]
+  },
+  {
+    "question_text": "A DataFrame `df` has 10 records, features $F_1$–$F_4$ and a label `L` with 3 classes. Which code correctly prints the entropy of `L`?",
+    "options": [
+      "```python\nfrom scipy.stats import entropy\nE_L = entropy(probs, base=2)\nprint(f'E(L) = {E_L:0.4f}.')\n```",
+      "```python\nfrom scipy.stats import entropy\nprobs = df['L'].value_counts()/len(df.index)\nE_L = entropy(probs, base=2)\nprint(f'E(L) = {E_L:0.4f}.')\n```",
+      "```python\nfrom scipy.stats import entropy\nprobs = len(df.index)/df['L'].value_counts()\nE_L = entropy(probs, base=2)\nprint(f'E(L) = {E_L:0.4f}.')\n```",
+      "```python\nfrom scipy.stats import entropy\nE_L = entropy(probs, base=2)\nprobs = 3/10\nprint(f'E(L) = {E_L:0.4f}.')\n```"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "Class probabilities are the class counts divided by the number of rows, computed before the entropy."
+    ]
+  },
+  {
+    "question_text": "`df` holds the class labels in `df['Labels']` and `df2` holds all input features. Which code is correct for finding the performance measures?",
+    "options": [
+      "```python\nfor i, n in enumerate(k_vals):\n    kmeans = KMeans(n_clusters=n, max_iter=1000, n_init=10, random_state=0).fit(df2)\n    sShil_max[i] = metrics.silhouette_score(df2, kmeans.labels_)\n    rndAdj_max[i] = metrics.cluster.adjusted_rand_score(df['Labels'], kmeans.labels_)\n```",
+      "```python\nfor i, n in enumerate(k_vals):\n    kmeans = KMeans(n_clusters=n, max_iter=1000, n_init=10, random_state=0).fit(df2)\n    sShil_max[i] = metrics.silhouette_score(df2, kmeans.labels_)\n    rndAdj_max[i] = metrics.cluster.adjusted_rand_score(df2, kmeans.labels_)\n```",
+      "```python\nfor i, n in enumerate(k_vals):\n    kmeans = KMeans(n_clusters=n, max_iter=1000, n_init=10, random_state=0).fit(df2)\n    sShil_max[i] = metrics.silhouette_score(df['Labels'], kmeans.labels_)\n    rndAdj_max[i] = metrics.cluster.adjusted_rand_score(df['Labels'], kmeans.labels_)\n```",
+      "```python\nfor i, n in enumerate(k_vals):\n    kmeans = KMeans(n_clusters=n, max_iter=1000, n_init=10, random_state=0).fit(df2)\n    sShil_max[i] = metrics.silhouette_score(df['Labels'], kmeans.labels_)\n    rndAdj_max[i] = metrics.cluster.adjusted_rand_score(df2, kmeans.labels_)\n```"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "Silhouette needs the features; the adjusted Rand index needs the true labels."
+    ]
+  },
+  {
+    "question_text": "To get how much variation is captured by the first PC, we can use:",
+    "options": [
+      "`pca.explained_variance_ratio_[1]`",
+      "`pca.explained_variance_ratio_[0]`",
+      "`pca.components_[0]`",
+      "`pca.components_[1]`"
+    ],
+    "correct_index": 1,
+    "section": "5",
+    "explanation": [
+      "Index 0 is the first component."
+    ]
+  },
+  {
+    "question_text": "Which can be the output of this code for the correlation between Weight and Height? (Each option lists the rows Weight, Height.)\n\n```python\ncorr = df.corr(method='pearson')\ndisplay(corr)\n```",
+    "options": [
+      "`[[0.90, 0.39], [0.39, 1.00]]`",
+      "`[[1.0, 1.5], [1.5, 1.0]]`",
+      "`[[1.0, 0.7], [0.7, 1.0]]`",
+      "`[[1.0, 0.39], [0.6, 1.00]]`"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "A correlation matrix is symmetric, has 1 on the diagonal and values in $[-1,1]$."
+    ]
+  },
+  {
+    "question_text": "What is the `palette` parameter for in this code?\n\n```python\nhclus = AgglomerativeClustering(n_clusters=3, linkage=\"complete\").fit(df)\nplt.figure(figsize=(6, 6))\nsns.scatterplot(x='A', y='B', hue='cLabels', palette=['r','g','b'],\n                data=df.assign(cLabels=hclus.labels_))\n```",
+    "options": [
+      "To define the number of clusters in hierarchical clustering",
+      "To set the linkage method used in hierarchical clustering",
+      "To define the size of the scatterplot",
+      "To specify the colors used for each cluster in the scatterplot"
+    ],
+    "correct_index": 3,
+    "section": "4",
+    "explanation": [
+      "The palette maps each hue value to a color."
+    ]
+  },
+  {
+    "question_text": "```python\nfrom sklearn.linear_model import Ridge\nregr = Ridge(alpha=20)\nregr.fit(Xo, y)\n```\n\nIn the code above, `alpha` is the:",
+    "options": [
+      "Transparency value",
+      "Intercept value",
+      "Regularization coefficient",
+      "K-fold cross-validation parameter"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "`alpha` scales the penalty."
+    ]
+  },
+  {
+    "question_text": "```python\nimport numpy as np\nfrom sklearn.linear_model import LinearRegression\nreg = LinearRegression(fit_intercept=False)\n```\n\nThe code above means the value of $\\beta_0$ is:",
+    "options": [
+      "1",
+      "0",
+      "0.5",
+      "Infinite"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "No intercept is fitted."
+    ]
+  },
+  {
+    "question_text": "A sample of DataFrame `dfC` is shown, where `animalType` is the dependent variable. Which code splits it into features `x` and labels `y`?\n\n|  | legs | animalType | eggs_Yes | aquatic_Yes | predator_Yes | tail_Yes |\n|---|---|---|---|---|---|---|\n| 26 | 4 | 1 | 0 | 0 | 1 | 1 |\n| 12 | 0 | 1 | 0 | 1 | 1 | 1 |\n| 46 | 2 | 1 | 0 | 0 | 0 | 1 |",
+    "options": [
+      "```python\nx = dfC.iloc[:,:-1]\ny = dfC.iloc[:,-1]\n```",
+      "```python\nx = dfC.loc[:,:-1]\ny = dfC.loc[:,-1]\n```",
+      "```python\nx = dfC.drop('animalType', axis=1)\ny = dfC['animalType']\n```",
+      "```python\nx = dfC.iloc[:-1,:]\ny = dfC.iloc[-1,:]\n```"
+    ],
+    "correct_index": 2,
+    "section": "8",
+    "explanation": [
+      "The label is not the last column, so drop it by name."
+    ]
+  },
+  {
+    "question_text": "```python\nbest_beta = np.linalg.inv(X.T @ X) @ X.T @ y\n```\n\nThe code above finds the best $\\beta$ for:",
+    "options": [
+      "MISO linear regression",
+      "LASSO regression",
+      "Ridge regression",
+      "Penalized linear regression"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "It is the unpenalized normal equation."
+    ]
+  },
+  {
+    "question_text": "```python\nfrom sklearn.linear_model import LinearRegression\nreg = LinearRegression(fit_intercept=True)\nX = reg.coef_[0]\nY = reg.intercept_\n```\n\nAfter fitting, `X` and `Y` are:",
+    "options": [
+      "$\\beta_0$ and $\\beta_1$, respectively",
+      "$\\beta_1$ and $\\beta_0$, respectively",
+      "Input and output variables",
+      "Hyperparameters"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "`coef_` holds the slopes and `intercept_` the intercept."
+    ]
+  },
+  {
+    "question_text": "```python\nfrom sklearn.model_selection import train_test_split\nX = df.iloc[:,:-1].values\ny = df.iloc[:,-1].values\nX_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.25, random_state=42)\n```\n\nThe code splits the data into train and test in what ratio?",
+    "options": [
+      "42 : 58",
+      "75 : 25",
+      "25 : 75",
+      "58 : 42"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "`test_size=0.25` keeps 75% for training."
+    ]
+  },
+  {
+    "question_text": "Given test data `X_test` (features) and `Y_test` (labels), which code predicts the labels and evaluates the accuracy of a trained classifier `clf`?",
+    "options": [
+      "```python\nY_predict = clf.predict(X_test)\nfrom sklearn.metrics import accuracy_score, confusion_matrix\nprint(\"Accuracy:=\", accuracy_score(Y_test, Y_predict))\n```",
+      "```python\nY_predict = clf.predict(Y_test)\nfrom sklearn.metrics import accuracy_score, confusion_matrix\nprint(\"Accuracy:=\", accuracy_score(X_test, Y_predict))\n```",
+      "```python\nfrom sklearn.metrics import accuracy_score, confusion_matrix\nprint(\"Accuracy:=\", accuracy_score(X_test, Y_test))\n```"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "Predict from the features, then compare with the true labels."
+    ]
+  },
+  {
+    "question_text": "Which code builds this dendrogram using maximum distance?\n\n![dendro41 figure](assets/222_final/dendro41.webp)",
+    "options": [
+      "`shc.dendrogram(shc.linkage(df, method='single', metric='euclidean'))`",
+      "`shc.dendrogram(shc.linkage(df, method='average', metric='euclidean'))`",
+      "`shc.dendrogram(shc.linkage(df, method='ward', metric='euclidean'))`",
+      "`shc.dendrogram(shc.linkage(df, method='complete', metric='euclidean'))`"
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "Complete linkage uses the maximum distance."
+    ]
+  },
+  {
+    "question_text": "Below are the first five rows of `df`, with columns `gender`, `race`, `education`, `mathScore`, `readingScore`, `writingScore`. Which code finds the average `mathScore` for each combination of gender and race?",
+    "options": [
+      "```python\npTable = df.pivot_table(values=['race'], index=['gender'], columns=['mathScore'], aggfunc='mean')\ndisplay(pTable)\n```",
+      "```python\npTable = df.pivot_table(values=['mean'], index=['gender'], columns=['race'], aggfunc='mathScore')\ndisplay(pTable)\n```",
+      "```python\npTable = df.pivot_table(values=['gender'], index=['mathScore'], columns=['race'], aggfunc='mean')\ndisplay(pTable)\n```",
+      "```python\npTable = df.pivot_table(values=['mathScore'], index=['gender'], columns=['race'], aggfunc='mean')\ndisplay(pTable)\n```"
+    ],
+    "correct_index": 3,
+    "section": "4",
+    "explanation": [
+      "`values` is what is averaged; `index` and `columns` are the groupings."
+    ]
+  },
+  {
+    "question_text": "DataFrame `df` has the dependent variable `Grade`, and is already split into features `x` and labels `y`. Its first rows are:\n\n|  | pH | Temprature | Taste | Odor | Fat | Turbidity | Colour | Grade |\n|---|---|---|---|---|---|---|---|---|\n| 0 | 6.6 | 35 | 1 | 0 | 1 | 0 | 254 | high |\n| 1 | 6.6 | 36 | 0 | 1 | 0 | 1 | 253 | high |\n\nWhich code builds and trains a Gaussian naive Bayes classifier with scikit-learn?",
+    "options": [
+      "```python\nNBClf.fit(x,y)\nNBClf = GaussianNB()\n```",
+      "```python\nGaussianNB()\nNBClf.fit(x,y)\n```",
+      "```python\nNBClf = GaussianNB()\nNBClf.fit(x)\n```",
+      "```python\nNBClf = GaussianNB()\nNBClf.fit(x,y)\n```"
+    ],
+    "correct_index": 3,
+    "section": "8",
+    "explanation": [
+      "Create the model, then fit it on features and labels."
+    ]
+  },
+  {
+    "question_text": "Using DataFrame `df2`, which code generates the data plotted below?\n\n![indices44 figure](assets/222_final/indices44.webp)",
+    "options": [
+      "```python\nk_vals = range(8,22)\nfor i, n in enumerate(k_vals):\n    hclus = AgglomerativeClustering(n_clusters=n, linkage=\"complete\").fit(df2)\n    sShil_max[i] = metrics.silhouette_score(df2, hclus.labels_)\n    sDaBo_min[i] = metrics.davies_bouldin_score(df2, hclus.labels_)\n```",
+      "```python\nk_vals = range(2,15)\nfor i, n in enumerate(k_vals):\n    hclus = AgglomerativeClustering(n_clusters=n, linkage=\"complete\").fit(df2)\n    sShil_max[i] = metrics.silhouette_score(df2, hclus.labels_)\n    sDaBo_min[i] = metrics.davies_bouldin_score(df2, hclus.labels_)\n```",
+      "```python\nk_vals = range(2,15)\nfor i, n in enumerate(k_vals):\n    hclus = AgglomerativeClustering(n_clusters=n, linkage=\"complete\").fit(df2)\n    rndAdj_max[i] = metrics.cluster.adjusted_rand_score(df2, kmeans.labels_)\n    nmi_max[i] = metrics.cluster.normalized_mutual_info_score(df2, kmeans.labels_)\n```",
+      "```python\nk_vals = range(8,22)\nfor i, n in enumerate(k_vals):\n    hclus = AgglomerativeClustering(n_clusters=n, linkage=\"complete\").fit(df2)\n    rndAdj_max[i] = metrics.cluster.adjusted_rand_score(df2, kmeans.labels_)\n    nmi_max[i] = metrics.cluster.normalized_mutual_info_score(df2, kmeans.labels_)\n```"
+    ],
+    "correct_index": 1,
+    "section": "9",
+    "explanation": [
+      "The plot shows SI and DBI for K from 2 to 14."
+    ]
+  },
+  {
+    "question_text": "Which code shows the data for the association rule **Stocks=STC and Purchase=Online → Price and Quantity**?",
+    "options": [
+      "```python\ndf[(df['Stocks']=='STC') & (df['Purchase']=='Online'),\n   ['Stocks', 'Purchase', 'Price', 'Quantity']]\n```",
+      "```python\ndf[(df['Stocks']=='STC') | (df['Purchase']=='Online'),\n   ['Stocks', 'Purchase', 'Price', 'Quantity']]\n```",
+      "```python\ndf[(df['Stocks']=='STC') & (df['Quantity']=='Online'),\n   ['Price', 'Purchase']]\n```",
+      "```python\ndf[(df['Stocks']=='STC') | (df['Purchase']=='Online'),\n   ['Price', 'Quantity']]\n```"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "Both conditions of the rule must hold (`&`), and all four columns are shown. (As printed, a `.loc` is needed for this to run.)"
+    ]
+  },
+  {
+    "question_text": "Given this DataFrame:\n\n|  | Color | Size | Act | Age | Inflated |\n|---|---|---|---|---|---|\n| 0 | Yellow | Small | Stretch | Adult | T |\n| 1 | Yellow | Small | Stretch | Adult | T |\n| 2 | Yellow | Small | Stretch | Child | F |\n| 3 | Yellow | Small | Dip | Adult | F |\n| 4 | Yellow | Small | Dip | Child | F |\n| 5 | Yellow | Large | Stretch | Adult | T |\n| 6 | Yellow | Large | Stretch | Adult | T |\n| 7 | Yellow | Large | Stretch | Child | F |\n| 8 | Yellow | Large | Dip | Adult | F |\n| 9 | Yellow | Large | Dip | Child | F |\n\nand the crosstab below, what are A, B, C and D?\n\n| Inflated \\ Act | Dip | Stretch |\n|---|---|---|\n| T | A | B |\n| F | C | D |",
+    "options": [
+      "0, 4, 4, 2",
+      "4, 4, 2, 2",
+      "0, 2, 4, 4",
+      "2, 2, 4, 4"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "T rows are all Stretch (4); F rows are 4 Dip and 2 Stretch."
+    ]
+  },
+  {
+    "question_text": "$x$ is the input and $y$ the output, with $\\bar x = 76.5$, $\\bar y = 165$, $sd_x = 3.54$, $sd_y = 25.64$ and $r = 0.90$. Using $\\beta_1 = r\\,\\dfrac{sd_y}{sd_x}$, $\\beta_0 = \\bar y - \\beta_1\\bar x$ and $y = \\beta_0 + \\beta_1 x$, what is the estimated $y$ for $x = 82$?",
+    "options": [
+      "210.08",
+      "-333.67",
+      "200.85",
+      "6.52"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "$\\beta_1 = 6.52$, $\\beta_0 = -333.67$, so $y = 200.85$."
+    ]
+  },
+  {
+    "question_text": "Which code predicts with KMeans for these subsets, where `X` are the features and `y` the true labels?\n\n```python\nX_train, X_test, y_train, y_test, ind_train, ind_test = train_test_split(X, y, df2.index,\n                                        test_size=0.1, random_state=12)\n```",
+    "options": [
+      "```python\nkmeans = KMeans(n_clusters=6).fit(X_train)\ny_pred = kmeans.predict(X_train)\n```",
+      "```python\nkmeans = KMeans(n_clusters=6).fit(X_train)\ny_pred = kmeans.predict(Y_test)\n```",
+      "```python\nkmeans = KMeans(n_clusters=6).fit(X_train)\ny_pred = kmeans.predict(X_test)\n```",
+      "```python\nkmeans = KMeans(n_clusters=6).fit(X_test)\ny_pred = kmeans.predict(X_test)\n```"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "Fit on the training features and predict on the test features."
+    ]
+  }
+]

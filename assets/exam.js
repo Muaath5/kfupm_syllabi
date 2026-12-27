@@ -513,7 +513,7 @@
   async function setupInfinite() {
     const heading='Infinite Questions';
     const exams=course.exams.filter(exam=>exam.files.mcq);
-    const typeOf=exam=>exam.term==='undated'?'midterm':exam.assessment.startsWith('quiz')?'quiz':exam.assessment;
+    const typeOf=exam=>exam.term==='undated'?(exam.assessment.startsWith('final')?'final':'midterm'):exam.assessment.startsWith('quiz')?'quiz':exam.assessment;
     const types=[...new Set(exams.map(typeOf))].sort();
     if (!types.length) {
       host.innerHTML=title(heading)+'<p class="notice">No multiple-choice questions are available for this course.</p>';

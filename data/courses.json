@@ -1867,6 +1867,62 @@
     ],
     "prerequisites": [
       "ics104"
+    ],
+    "chapter_sets": {
+      "syllabus-261": {
+        "title": "Term 261 course outline",
+        "chapters": {
+          "1": "Introduction to Data Science",
+          "2": "Python Review",
+          "3": "Basic Statistics",
+          "4": "Structured Data and Visualization",
+          "5": "Data Understanding and Preparation",
+          "6": "Exploratory Data Analysis",
+          "7": "Linear Regression Methods",
+          "8": "Basic Classification Methods",
+          "9": "Basic Clustering Methods"
+        },
+        "source_file": "syllabi/261.pdf"
+      }
+    },
+    "archive_notes": [
+      {
+        "id": "exam-review",
+        "title": "Exam transcription notes and answer review",
+        "file": "archive_notes/exam-review.md"
+      }
+    ],
+    "exams": [
+      {
+        "term": 232,
+        "assessment": "final",
+        "chapter_set": "syllabus-261"
+      },
+      {
+        "term": 231,
+        "assessment": "final",
+        "chapter_set": "syllabus-261"
+      },
+      {
+        "term": 222,
+        "assessment": "final",
+        "chapter_set": "syllabus-261"
+      },
+      {
+        "term": 213,
+        "assessment": "final",
+        "chapter_set": "syllabus-261"
+      },
+      {
+        "term": "undated",
+        "assessment": "final1",
+        "chapter_set": "syllabus-261"
+      },
+      {
+        "term": "undated",
+        "assessment": "final2",
+        "chapter_set": "syllabus-261"
+      }
     ]
   },
   {

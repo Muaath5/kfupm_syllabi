@@ -1,0 +1,424 @@
+[
+  {
+    "question_text": "When obtaining principal components from given data, we should always:",
+    "options": [
+      "Exclude the output variable, for a valid analysis of the relationship between inputs and output",
+      "Include the output variable so PCA separates inputs and output better",
+      "Include all categorical columns using a label encoder",
+      "Include auxiliary variables to enhance PCA performance"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "PCA is applied to the inputs only."
+    ]
+  },
+  {
+    "question_text": "In a SISO linear regression model, if the input changes by 1 unit, how much does the output change?",
+    "options": [
+      "By 1",
+      "No change",
+      "By $\\beta_0$",
+      "By $\\beta_1$"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "$\\beta_1$ is the slope."
+    ]
+  },
+  {
+    "question_text": "In practice, the regression line is obtained when the:",
+    "options": [
+      "Sum of errors is minimum",
+      "Sum of errors is maximum",
+      "Sum of squared errors is minimum",
+      "Sum of squared errors is maximum"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "This is least squares."
+    ]
+  },
+  {
+    "question_text": "How many coefficients must be estimated in a MISO linear regression model with 3 input variables?",
+    "options": [
+      "1 or 2",
+      "3 or 4",
+      "5 or 6",
+      "6 or 7"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "Three slopes, plus an intercept if used."
+    ]
+  },
+  {
+    "question_text": "Which plot is best suited to check the linear relationship of numerical input and output variables?",
+    "options": [
+      "Scatter plot",
+      "Bar chart",
+      "Histograms",
+      "All of the above"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "A scatter plot shows the relation directly."
+    ]
+  },
+  {
+    "question_text": "Histograms, pie charts and cross-tables are appropriate tools for:",
+    "options": [
+      "Descriptive analysis",
+      "Mechanistic analysis",
+      "Predictive analytics",
+      "Prescriptive analytics"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "They summarize the data."
+    ]
+  },
+  {
+    "question_text": "The correlation between two financial variables is $-0.945$. The conclusion should be:",
+    "options": [
+      "The variables are weakly correlated",
+      "The variables are very strongly correlated",
+      "The variables are positively correlated",
+      "There is a calculation error, since correlation cannot be negative"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "$|r|$ is close to 1."
+    ]
+  },
+  {
+    "question_text": "Which can be true about the correlation between two numerical variables $x$ and $y$?",
+    "options": [
+      "It depicts how variable x is related to variable y",
+      "A positive correlation indicates a strong correlation between x and y",
+      "A negative correlation indicates that x decreases as y decreases",
+      "A negative correlation indicates that x increases as y decreases"
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "Negative correlation means they move in opposite directions."
+    ]
+  },
+  {
+    "question_text": "PCA projects data into a lower dimension by:",
+    "options": [
+      "Maximizing the sum of squared errors of the projected data",
+      "Minimizing the sum of squared errors of the projected data",
+      "Maximizing the variance along the projection line",
+      "Minimizing the variance along the projection line"
+    ],
+    "correct_index": 2,
+    "section": "5",
+    "explanation": [
+      "Components maximize variance."
+    ]
+  },
+  {
+    "question_text": "Which can be true about principal components?",
+    "options": [
+      "The first is orthogonal to the second but not to any other component",
+      "The first may capture less than 50% of the variation in the data",
+      "The second may capture more variation than the first",
+      "Each component corresponds to only one original variable"
+    ],
+    "correct_index": 1,
+    "section": "5",
+    "explanation": [
+      "With many directions of variation, PC1 can hold under half."
+    ]
+  },
+  {
+    "question_text": "When the input variables are uncorrelated and all of them are related to the output, the best linear regression method is:",
+    "options": [
+      "Ridge",
+      "LASSO",
+      "OLS",
+      "A and B"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "There is nothing for a penalty to fix or drop."
+    ]
+  },
+  {
+    "question_text": "Compared with OLS, Ridge regression works well if:",
+    "options": [
+      "We have more features",
+      "Some features are not related to the output",
+      "The features are highly correlated",
+      "The features are all numerical"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "Ridge handles correlated inputs."
+    ]
+  },
+  {
+    "question_text": "The graph shows a regression line between $x$ and $y$ and five points; the number beside each point is its error. Calculate the mean squared error.\n\n![mse13 figure](assets/undated_final2/mse13.webp)",
+    "options": [
+      "Zero",
+      "4.8",
+      "24",
+      "None of these"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "$(1+9+1+4+9)/5=4.8$."
+    ]
+  },
+  {
+    "question_text": "In Ridge regression, as the regularization parameter $\\alpha$ increases, the regression coefficients:",
+    "options": [
+      "Typically decrease",
+      "Typically increase",
+      "Typically stay the same",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "A larger penalty shrinks them."
+    ]
+  },
+  {
+    "question_text": "Which statement is NOT true about entropy?",
+    "options": [
+      "A high value of entropy implies high uncertainty",
+      "A high value of probability implies high entropy",
+      "A low value of entropy implies high certainty",
+      "A low value of probability implies low entropy"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "A probability near 1 means little uncertainty, so entropy is low."
+    ]
+  },
+  {
+    "question_text": "The coverage of an association rule, the number of instances it predicts correctly, is often called:",
+    "options": [
+      "Accuracy",
+      "Support",
+      "Sensitivity",
+      "Precision"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "Coverage and support are the same thing."
+    ]
+  },
+  {
+    "question_text": "A random forest is an ensemble of:",
+    "options": [
+      "Decision trees",
+      "Information gain",
+      "Dendrograms",
+      "Naive Bayes"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "It combines many trees."
+    ]
+  },
+  {
+    "question_text": "Which statement is NOT true of this decision tree?\n\n![tree18 figure](assets/undated_final2/tree18.webp)",
+    "options": [
+      "If X[3] ≤ 0.5, X[2] ≤ 0.5 and X[0] ≤ 0.5, then class = 2",
+      "If X[3] > 0.5, then class = 1",
+      "If X[3] ≤ 0.5, X[2] ≤ 0.5 and 0.5 < X[0] ≤ 1.5, then class = 1",
+      "If X[3] ≤ 0.5, X[2] > 0.5 and X[1] ≤ 0.5, then class = 0"
+    ],
+    "correct_index": 3,
+    "section": "8",
+    "explanation": [
+      "That leaf has class 1."
+    ]
+  },
+  {
+    "question_text": "Which approach learns the relationship between numerical input columns and a categorical output column?",
+    "options": [
+      "Correlation",
+      "Classification",
+      "Regression",
+      "Clustering"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "A categorical output means classification."
+    ]
+  },
+  {
+    "question_text": "The root node of a decision tree (as built in this course) is the column with:",
+    "options": [
+      "The highest value of entropy",
+      "The highest information gain",
+      "The lowest value of probability",
+      "The lowest information gain"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "Split on the most informative column first."
+    ]
+  },
+  {
+    "question_text": "Which statement is NOT true about the confusion matrix?",
+    "options": [
+      "The off-diagonal elements are preferred to be zeros",
+      "The diagonal elements are preferred to be very high",
+      "The diagonal elements are preferred to be zeros",
+      "Both A and B"
+    ],
+    "correct_index": 2,
+    "section": "8",
+    "explanation": [
+      "The diagonal holds the correct predictions."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Which is true about agglomerative and divisive clustering?",
+    "options": [
+      "Both are top-down",
+      "Both are bottom-up",
+      "Divisive is bottom-up while agglomerative is top-down",
+      "Agglomerative is bottom-up while divisive is top-down"
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "Agglomerative merges; divisive splits."
+    ]
+  },
+  {
+    "question_text": "Which describes the complete linkage method? The distance is:",
+    "options": [
+      "The average distance between a point and a cluster",
+      "The shortest distance between a point and a cluster",
+      "The longest distance between a point and a cluster",
+      "The distance between a point and the centroid of a cluster"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "Complete linkage takes the maximum."
+    ]
+  },
+  {
+    "question_text": "Which clustering represents the dendrogram? The options are drawn in the figure.\n\n![dendro24 figure](assets/undated_final2/dendro24.webp)",
+    "options": [
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "Merge order: {3,6}, {2,5}, then 4 joins {3,6}, then the two groups, then 1."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Cluster centers are X = (2,3), Y = (4,5) and Z = (6,2). Using Euclidean distance in k-means, to which cluster is (0,0) assigned?",
+    "options": [
+      "Cluster X",
+      "Cluster Y",
+      "Cluster Z",
+      "Both Y and Z"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "Distances are $\\sqrt{13}$, $\\sqrt{41}$, $\\sqrt{40}$."
+    ]
+  },
+  {
+    "question_text": "Which is true about supervised and unsupervised learning?",
+    "options": [
+      "True labels are available in both",
+      "True labels are available in supervised but not in unsupervised learning",
+      "True labels are available in unsupervised but not in supervised learning",
+      "True labels are not available in either"
+    ],
+    "correct_index": 1,
+    "section": "9",
+    "explanation": [
+      "Unsupervised learning has no labels."
+    ]
+  },
+  {
+    "question_text": "The goal of data clustering is to:",
+    "options": [
+      "Determine the relationship between input columns and the output column",
+      "Determine the nearest neighbors of each data point",
+      "Identify points that are similar to each other and put them in the same group",
+      "Choose the best data points from the set"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "Group similar points."
+    ]
+  },
+  {
+    "question_text": "______ is an unsupervised machine learning technique.",
+    "options": [
+      "Regression",
+      "Clustering",
+      "Classification",
+      "Correlation"
+    ],
+    "correct_index": 1,
+    "section": "9",
+    "explanation": [
+      "It needs no labels."
+    ]
+  },
+  {
+    "question_text": "In this dendrogram, how many clusters result from a threshold of 140?\n\n![dendro29 figure](assets/undated_final2/dendro29.webp)",
+    "options": [
+      "7",
+      "5",
+      "4",
+      "3"
+    ],
+    "correct_index": 1,
+    "section": "9",
+    "explanation": [
+      "A line at 140 cuts five branches."
+    ]
+  },
+  {
+    "question_text": "Based on these Davies–Bouldin results, what is the best number of clusters?\n\n![dbi30 figure](assets/undated_final2/dbi30.webp)",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "correct_index": 3,
+    "section": "9",
+    "explanation": [
+      "The index is lowest at K = 3."
+    ]
+  }
+]

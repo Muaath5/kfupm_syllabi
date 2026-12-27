@@ -201,6 +201,14 @@ class BuildTests(unittest.TestCase):
         used_chapters = {number for exam in exams.values() for number in exam['files']['mcq']['chapters']}
         self.assertEqual(used_chapters, set(chapters))
 
+    def test_undated_finals_are_labelled_and_grouped_as_finals(self):
+        exams = {(exam['term'], exam['assessment']): exam for exam in self.courses['ise291']['exams']}
+        for number in (1, 2):
+            exam = exams['undated', f'final{number}']
+            self.assertEqual(exam['title'], f'Undated final · Model {number}')
+            self.assertEqual(sorted(exam['files']), ['mcq', 'source', 'written'])
+        self.assertEqual({term for term, _ in exams if term != 'undated'}, {213, 222, 231, 232})
+
     def test_exam_archive_preserved(self):
         files = [file for course in self.courses.values() for exam in course['exams'] for file in exam['files'].values()]
         self.assertGreaterEqual(sum(item.get('count',0) for item in files),432)

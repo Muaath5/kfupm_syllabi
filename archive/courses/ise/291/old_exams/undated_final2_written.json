@@ -1,0 +1,42 @@
+[
+  {
+    "question_text": "**Problem A-1.** Find the first 3 principal components using all numerical columns of `dfA`, and add them as `pc1`, `pc2`, `pc3`.",
+    "solution": "```python\nfrom sklearn.decomposition import PCA\nnum = dfA.select_dtypes(include='number').columns\ndfA[['pc1', 'pc2', 'pc3']] = PCA(n_components=3).fit_transform(dfA[num])\n```\n\nIf `x14` is a numeric class label, drop it from `num` first: the output must not enter PCA.\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "5"
+  },
+  {
+    "question_text": "**Problem A-2.** Draw a scatter plot of the first two principal components, differentiated by column `x14`. Do they separate the data well? Explain.",
+    "solution": "```python\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nsns.scatterplot(x='pc1', y='pc2', hue='x14', data=dfA)\nplt.show()\n```\n\nThe separation is good if the `x14` groups form clusters with little overlap.\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "5"
+  },
+  {
+    "question_text": "**Problem B-1.** In `dfB` (`price` is the output), compute the OLS coefficients with the closed form on the first 30,000 records and predict the price for [0.4, 5, 4, 8, 61.4, 55, 4.79, 4.76, 2.93].",
+    "solution": "```python\nimport numpy as np\nd = dfB.iloc[:30000]\nX = np.c_[np.ones(len(d)), d.drop(columns='price').values]\ny = d['price'].values\nbeta = np.linalg.inv(X.T @ X) @ X.T @ y\nx_new = np.r_[1, [0.4, 5, 4, 8, 61.4, 55, 4.79, 4.76, 2.93]]\nprint(beta, x_new @ beta)\n```\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "7"
+  },
+  {
+    "question_text": "**Problem B-2.** Decide whether Ridge or LASSO is better for `dfB`: 78% training data, test MSE as criterion, alphas [0.01, 0.02, 0.04, 0.08], 5-fold CV, `random_state=291`.",
+    "solution": "```python\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.linear_model import RidgeCV, LassoCV\nfrom sklearn.metrics import mean_squared_error\nX = dfB.drop(columns='price'); y = dfB['price']\nXtr, Xte, ytr, yte = train_test_split(X, y, train_size=0.78, random_state=291)\nalphas = [0.01, 0.02, 0.04, 0.08]\nfor m in (RidgeCV(alphas=alphas, cv=5), LassoCV(alphas=alphas, cv=5, random_state=291)):\n    m.fit(Xtr, ytr)\n    print(type(m).__name__, m.alpha_, mean_squared_error(yte, m.predict(Xte)))\n```\n\nChoose the model with the smaller test MSE.\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "7"
+  },
+  {
+    "question_text": "**Problem C-1.** In `dfC` (`Lens` is the output), compute and print the information gain of `Lens` given `Age`.",
+    "solution": "```python\nimport numpy as np\ndef H(s):\n    p = s.value_counts(normalize=True)\n    return -(p * np.log2(p)).sum()\ncond = sum(len(g) / len(dfC) * H(g['Lens']) for _, g in dfC.groupby('Age'))\nprint(H(dfC['Lens']) - cond)\n```\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "8"
+  },
+  {
+    "question_text": "**Problem C-2.** Build a scikit-learn decision tree for `dfC` with 85% training data (entropy, best split, `random_state=142`), and print the test confusion matrix and accuracy.",
+    "solution": "```python\nfrom sklearn.preprocessing import OrdinalEncoder\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.tree import DecisionTreeClassifier\nfrom sklearn.metrics import confusion_matrix, accuracy_score\nX = OrdinalEncoder().fit_transform(dfC.drop(columns='Lens'))\ny = dfC['Lens']\nXtr, Xte, ytr, yte = train_test_split(X, y, train_size=0.85, random_state=142)\nt = DecisionTreeClassifier(criterion='entropy', splitter='best', random_state=142).fit(Xtr, ytr)\nyp = t.predict(Xte)\nprint(confusion_matrix(yte, yp)); print(accuracy_score(yte, yp))\n```\n\nThe paper does not give a seed for the split; this uses the same 142.\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "8"
+  },
+  {
+    "question_text": "**Problem D-1.** Draw the dendrogram of the input columns of `dfD` (`type` is the output) with the MAX distance rule and Euclidean norm.",
+    "solution": "```python\nimport matplotlib.pyplot as plt\nfrom scipy.cluster.hierarchy import linkage, dendrogram\nX = dfD.drop(columns='type')\ndendrogram(linkage(X, method='complete', metric='euclidean'))\nplt.show()\n```\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "9"
+  },
+  {
+    "question_text": "**Problem D-2.** For K from 2 to 10, plot the Davies–Bouldin and Adjusted Rand indices for k-means (`max_iter=2000`, `random_state=123`) and identify the best K.",
+    "solution": "```python\nimport matplotlib.pyplot as plt\nfrom sklearn.cluster import KMeans\nfrom sklearn.metrics import davies_bouldin_score, adjusted_rand_score\nX = dfD.drop(columns='type'); ks = range(2, 11); dbi = []; ari = []\nfor k in ks:\n    lab = KMeans(n_clusters=k, max_iter=2000, random_state=123).fit_predict(X)\n    dbi.append(davies_bouldin_score(X, lab))\n    ari.append(adjusted_rand_score(dfD['type'], lab))\nplt.plot(ks, dbi, label='DBI'); plt.plot(ks, ari, label='ARI')\nplt.legend(); plt.show()\n```\n\nPick the K with a low Davies–Bouldin index and a high Adjusted Rand index.\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "9"
+  }
+]

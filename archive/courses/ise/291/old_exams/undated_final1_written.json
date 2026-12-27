@@ -1,0 +1,52 @@
+[
+  {
+    "question_text": "**Problem A-1.** Using `dfA`, print the Pearson correlation between `X5` and `Y1` rounded to zero decimals, and interpret its strength and direction.",
+    "solution": "```python\nr = dfA['X5'].corr(dfA['Y1'])\nprint(round(r))\n```\n\nThe sign of $r$ gives the direction and $|r|$ the strength. Interpret the unrounded value, because rounding to zero decimals leaves only −1, 0 or 1.\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "3"
+  },
+  {
+    "question_text": "**Problem A-2.** `Y1`, `Y2`, `Y3` are outputs and the other columns of `dfA` are inputs. How many principal components are needed to capture at least 99.99% of the variance? Add them to the data frame as `pc1`, `pc2`, …",
+    "solution": "```python\nimport numpy as np\nfrom sklearn.decomposition import PCA\nX = dfA.drop(columns=['Y1', 'Y2', 'Y3'])\ncum = np.cumsum(PCA().fit(X).explained_variance_ratio_)\nk = int(np.argmax(cum >= 0.9999)) + 1\npcs = PCA(n_components=k).fit_transform(X)\nfor i in range(k):\n    dfA[f'pc{i+1}'] = pcs[:, i]\nprint(k)\n```\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "5"
+  },
+  {
+    "question_text": "**Problem A-3.** Make violin plots of size (10, 10) showing `Y3`, differentiated by `X5` and `X3`.",
+    "solution": "```python\nimport matplotlib.pyplot as plt\nimport seaborn as sns\nplt.figure(figsize=(10, 10))\nsns.violinplot(x='X5', y='Y3', hue='X3', data=dfA)\nplt.show()\n```\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "4"
+  },
+  {
+    "question_text": "**Problem B-1.** In `dfB` (`PRP` is the output), find and interpret $\\beta_1 = r\\,sd_y/sd_x$ and $\\beta_0 = \\bar y - \\beta_1\\bar x$ between `MMAX` and `PRP`.",
+    "solution": "```python\nx, y = dfB['MMAX'], dfB['PRP']\nb1 = x.corr(y) * y.std() / x.std()\nb0 = y.mean() - b1 * x.mean()\nprint(b0, b1)\n```\n\n$\\beta_1$ is the change in PRP for one unit of MMAX; $\\beta_0$ is the prediction at MMAX = 0.\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "7"
+  },
+  {
+    "question_text": "**Problem B-2.** Compute the Ridge coefficients of `dfB` with $\\alpha = 190$ using $\\beta = (X^TX+\\alpha I)^{-1}X^Ty$.",
+    "solution": "```python\nimport numpy as np\nX = dfB.drop(columns='PRP').values\ny = dfB['PRP'].values\nbeta = np.linalg.inv(X.T @ X + 190 * np.eye(X.shape[1])) @ X.T @ y\nprint(beta)\n```\n\nThe formula as printed has no intercept column.\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "7"
+  },
+  {
+    "question_text": "**Problem B-3.** Fit Lasso with an intercept on rows 0–149 of `dfB` without scaling, using 7-fold CV, random seed 142 and alphas [0.005, 0.001, 0.05, 0.01, 0.5, 5.0, 10.0]. Print the test MSE on the remaining rows, the best alpha and the coefficients. Are any inputs unrelated?",
+    "solution": "```python\nfrom sklearn.linear_model import LassoCV\nfrom sklearn.metrics import mean_squared_error\nX = dfB.drop(columns='PRP'); y = dfB['PRP']\nm = LassoCV(alphas=[0.005, 0.001, 0.05, 0.01, 0.5, 5.0, 10.0],\n            cv=7, random_state=142).fit(X.iloc[:150], y.iloc[:150])\nprint(mean_squared_error(y.iloc[150:], m.predict(X.iloc[150:])))\nprint(m.alpha_, m.coef_.round(2), round(m.intercept_, 2))\n```\n\nInputs whose coefficient is exactly 0 are dropped by Lasso as unrelated to the output.\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "7"
+  },
+  {
+    "question_text": "**Problem C-1.** Derive the decision rules from this tree. Management Risk, Competitiveness and Financial Flexibility are High = 1, Low = 0; the label is Bankruptcy (Yes/No).\n\n![tree rules figure](assets/undated_final1/rules.webp)",
+    "solution": "Class counts are [No, Yes].\n\n- Competitiveness Low and Management Risk Low → Yes [1, 21] (split further in hidden leaves).\n- Competitiveness Low and Management Risk High → Yes [0, 6].\n- Competitiveness High and Financial Flexibility Low → No [15, 0].\n- Competitiveness High and Financial Flexibility High → No [4, 3] (split further on Management Risk in hidden leaves).\n\nThe deepest leaves are not shown on the paper, so rules stop at the last visible node.",
+    "section": "8"
+  },
+  {
+    "question_text": "**Problem C-2.** In `dfC`, `animal_type` is the output and `animal_name` is auxiliary. Prepare and encode the data, split 75% for training (`random_state=10`), fit naive Bayes with alpha 0.1, `class_prior=None`, `fit_prior=True`, and report the accuracy.",
+    "solution": "```python\ndfC.info()\nfrom sklearn.preprocessing import OrdinalEncoder\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.naive_bayes import CategoricalNB\nX = OrdinalEncoder().fit_transform(dfC.drop(columns=['animal_type', 'animal_name']))\ny = dfC['animal_type']\nXtr, Xte, ytr, yte = train_test_split(X, y, train_size=0.75, random_state=10)\nnb = CategoricalNB(alpha=0.1, class_prior=None, fit_prior=True,\n                   min_categories=X.max(axis=0).astype(int) + 1).fit(Xtr, ytr)\nprint(nb.score(Xte, yte))\n```\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "8"
+  },
+  {
+    "question_text": "**Problem D-1.** Run hierarchical clustering on all of `dfD` with 4 clusters and the MAX distance rule.",
+    "solution": "```python\nfrom sklearn.cluster import AgglomerativeClustering\nlabels = AgglomerativeClustering(n_clusters=4, linkage='complete').fit_predict(dfD)\n```\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "9"
+  },
+  {
+    "question_text": "**Problem D-2.** For K from 2 to 10, plot the Davies–Bouldin and Silhouette indices for k-means (`max_iter=500`, `random_state=200`) on `dfD`, and choose the best K.",
+    "solution": "```python\nimport matplotlib.pyplot as plt\nfrom sklearn.cluster import KMeans\nfrom sklearn.metrics import davies_bouldin_score, silhouette_score\nks = range(2, 11); dbi = []; si = []\nfor k in ks:\n    lab = KMeans(n_clusters=k, max_iter=500, random_state=200).fit_predict(dfD)\n    dbi.append(davies_bouldin_score(dfD, lab))\n    si.append(silhouette_score(dfD, lab))\nplt.plot(ks, dbi, label='DBI'); plt.plot(ks, si, label='SI')\nplt.legend(); plt.show()\n```\n\nPick the K with a low Davies–Bouldin index and a high Silhouette index.\n\nThe data file (`.ipynb`) is not part of the source, so no numeric results are given.",
+    "section": "9"
+  }
+]

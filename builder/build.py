@@ -24,8 +24,10 @@ COURSE = re.compile(r'[a-z]+\d{3}\Z')
 TERM = re.compile(r'\d{2}[123]\Z')
 IDENTIFIER = re.compile(r'[a-z0-9][a-z0-9_-]*\Z')
 ASSESSMENT = r'(?:midterm|final|major\d+|quiz\d+)'
-QUESTION_FILE = re.compile(rf'(\d{{3}}|undated)_({ASSESSMENT}|model[1-9]\d*)_(mcq|written|programming)\.json\Z')
-PAPER_FILE = re.compile(rf'(\d{{3}})_({ASSESSMENT})(?:_(paper|solution|source))?\.pdf\Z')
+# Finals whose term is unknown are numbered: undated_final1, undated_final2, ...
+UNDATED_FINAL = r'final[1-9]\d*'
+QUESTION_FILE = re.compile(rf'(\d{{3}}|undated)_({UNDATED_FINAL}|{ASSESSMENT}|model[1-9]\d*)_(mcq|written|programming)\.json\Z')
+PAPER_FILE = re.compile(rf'(\d{{3}}|undated)_({UNDATED_FINAL}|{ASSESSMENT})(?:_(paper|solution|source))?\.pdf\Z')
 QUESTION_IMAGE = re.compile(r'!\[[^\]]*\]\(([^)]+)\)')
 LINKED_QUESTION_IMAGE = re.compile(r'\[(!\[[^\]]*\]\(([^)]+)\))\]\(\2\)')
 RESOURCE_FIELDS = {
@@ -156,12 +158,14 @@ def assessment_title(assessment):
 def exam_type(exam):
     """Filter group of an exam: all numbered quizzes share one group."""
     if exam['term'] == 'undated':
-        return 'midterm'
+        return 'final' if exam['assessment'].startswith('final') else 'midterm'
     return 'quiz' if exam['assessment'].startswith('quiz') else exam['assessment']
 
 
 def exam_title(term, assessment):
     if term == 'undated':
+        if assessment.startswith('final'):
+            return f'Undated final · Model {assessment[5:]}'
         return f'Undated midterm · Model {assessment[5:]}'
     return f'{assessment_title(assessment)} ({term})'
 
@@ -185,7 +189,7 @@ def special_course(title):
 
 def valid_exam(term, assessment):
     if term == 'undated':
-        return re.fullmatch(r'model[1-9]\d*', assessment)
+        return re.fullmatch(r'(?:model|final)[1-9]\d*', assessment)
     return valid_term(term) and re.fullmatch(ASSESSMENT, assessment)
 
 
