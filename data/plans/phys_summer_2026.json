@@ -1,0 +1,302 @@
+{
+  "id": "phys_summer_2026",
+  "major_id": "phys",
+  "title": "Physics",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=118",
+  "checked_on": "2026-12-28",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys204",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys205",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys213",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys210",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "stat201",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "phys301",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys308",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys305",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys311",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys302",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys309",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "phys306",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys310",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "phys399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "phys411",
+          "credits": 0
+        },
+        {
+          "kind": "course",
+          "course_id": "phys410",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys403",
+          "credits": 2
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs",
+          "code": "GS xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias",
+          "code": "IAS xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "PHYS 4xx Elective I",
+          "credits": 3,
+          "group": "phys4",
+          "code": "PHYS 4xx"
+        },
+        {
+          "kind": "elective",
+          "label": "Physics Elective I",
+          "credits": 3,
+          "group": "phys",
+          "code": "PHYS xxx"
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "phys412",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys430",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys499",
+          "credits": 1
+        },
+        {
+          "kind": "elective",
+          "label": "Physics Elective II",
+          "credits": 3,
+          "group": "phys",
+          "code": "PHYS xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "PHYS 4xx Elective II",
+          "credits": 3,
+          "group": "phys4",
+          "code": "PHYS 4xx"
+        },
+        {
+          "kind": "elective",
+          "label": "Engineering Elective",
+          "credits": 3,
+          "group": "engineering",
+          "code": "XE xxx"
+        }
+      ]
+    }
+  ],
+  "credits": 125
+}

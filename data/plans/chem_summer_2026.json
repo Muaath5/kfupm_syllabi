@@ -1,0 +1,333 @@
+{
+  "id": "chem_summer_2026",
+  "major_id": "chem",
+  "title": "Chemistry",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=97",
+  "checked_on": "2026-12-28",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "chem202",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "chem221",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "chem222",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem204",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "chem212",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "chem213",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "elective",
+          "label": "Math/STAT Elective",
+          "credits": 3,
+          "group": "math",
+          "code": "MATH/STAT xxx"
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem311",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "chem312",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "chem335",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "chem324",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "chem325",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem305",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "chem363",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "chem336",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "chem337",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective I",
+          "credits": 3,
+          "group": "technical",
+          "code": "XE xxx"
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem488",
+          "credits": 2
+        },
+        {
+          "kind": "elective",
+          "label": "Free Elective",
+          "credits": 3,
+          "group": "free",
+          "code": "XXX xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs",
+          "code": "GS xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Engineering Elective",
+          "credits": 3,
+          "group": "engineering",
+          "code": "XE xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Chemistry Elective I",
+          "credits": 3,
+          "group": "chem",
+          "code": "CHEM xxx"
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem458",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "chem459",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "chem479",
+          "credits": 1
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective II",
+          "credits": 3,
+          "group": "technical",
+          "code": "XE xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Chemistry Elective II",
+          "credits": 3,
+          "group": "chem",
+          "code": "CHEM xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias",
+          "code": "IAS xxx"
+        }
+      ]
+    }
+  ],
+  "credits": 123,
+  "elective_pools": [
+    {
+      "label": "Math/STAT elective options",
+      "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=97",
+      "course_ids": [
+        "math202",
+        "math208",
+        "math225",
+        "stat319"
+      ]
+    }
+  ]
+}

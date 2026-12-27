@@ -107,5 +107,50 @@
       "ise_summer_2026"
     ],
     "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=110"
+  },
+  {
+    "id": "math",
+    "title": "Mathematics",
+    "department": "MATH",
+    "plan_ids": [
+      "math_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=115"
+  },
+  {
+    "id": "phys",
+    "title": "Physics",
+    "department": "PHYS",
+    "plan_ids": [
+      "phys_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=118"
+  },
+  {
+    "id": "chem",
+    "title": "Chemistry",
+    "department": "CHEM",
+    "plan_ids": [
+      "chem_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=97"
+  },
+  {
+    "id": "ce",
+    "title": "Civil Engineering",
+    "department": "CE",
+    "plan_ids": [
+      "ce_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=98"
+  },
+  {
+    "id": "eeph",
+    "title": "Electrical Engineering and Physics",
+    "department": "EE",
+    "plan_ids": [
+      "eeph_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=120"
   }
 ]

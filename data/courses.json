@@ -7380,5 +7380,1034 @@
       "ise411",
       "ise499"
     ]
+  },
+  {
+    "credits": 3,
+    "department": "MATH",
+    "number": "202",
+    "title": "Elements of Differential Equations",
+    "description": "Solves first-order, constant-coefficient and linear systems of differential equations, including series methods.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH202",
+    "prerequisites": [
+      "math102"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "MATH",
+    "number": "323",
+    "title": "Algebra I",
+    "description": "Introduces groups, rings, fields and polynomial factorization.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH323",
+    "requirements_note": "Prerequisite options: MATH210 or MATH232 or (ICS253 and ICS254)."
+  },
+  {
+    "credits": 2,
+    "department": "MATH",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "A summer of work in industry, followed by a report and presentation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH399",
+    "prerequisites": [
+      "engl214"
+    ]
+  },
+  {
+    "credits": 0,
+    "department": "MATH",
+    "number": "413",
+    "title": "Senior Project I",
+    "description": "First half of the capstone: literature review and research proposal.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH413"
+  },
+  {
+    "credits": 3,
+    "department": "MATH",
+    "number": "414",
+    "title": "Senior Project II",
+    "description": "Second half of the capstone: carry out the proposed research, then report and present it.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH414",
+    "prerequisites": [
+      "math413"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "MATH",
+    "number": "441",
+    "title": "Real Analysis II",
+    "description": "Sequences of functions, multivariable differentiation, optimization and multiple integration.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH441",
+    "requirements_note": "Prerequisite options: MATH341 or MATH311."
+  },
+  {
+    "credits": 3,
+    "department": "MATH",
+    "number": "453",
+    "title": "Digital Topology",
+    "description": "Connectivity, adjacency and continuity in digital images.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH453",
+    "prerequisites": [
+      "math201"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "MATH",
+    "number": "490",
+    "title": "Seminar in Mathematics",
+    "description": "Weekly talks by faculty and students, ending with a written report.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH490",
+    "requirements_note": "Requires two of the program's 300-level mathematics core courses in the combinations listed in the bulletin."
+  },
+  {
+    "credits": 1,
+    "department": "PHYS",
+    "number": "205",
+    "title": "General Physics III Lab",
+    "description": "Experiments in electric circuits, geometrical optics and modern physics.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS205",
+    "corequisites": [
+      "phys204"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "210",
+    "title": "Methods of Theoretical Physics",
+    "description": "Vector calculus, Fourier series, complex variables, partial differential equations and tensors.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS210",
+    "prerequisites": [
+      "phys102"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "302",
+    "title": "Classical Mechanics II",
+    "description": "Particle systems, collisions, rigid bodies, coupled oscillations and special relativity.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS302",
+    "prerequisites": [
+      "phys301"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "306",
+    "title": "Electricity and Magnetism II",
+    "description": "Electrodynamics, conservation laws, electromagnetic waves and radiation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS306",
+    "prerequisites": [
+      "phys305"
+    ]
+  },
+  {
+    "credits": 4,
+    "department": "PHYS",
+    "number": "308",
+    "title": "Electronics",
+    "description": "Semiconductor physics, transistors, amplifiers, oscillators and digital electronics.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS308",
+    "has_lab": true,
+    "prerequisites": [
+      "phys102"
+    ]
+  },
+  {
+    "credits": 2,
+    "department": "PHYS",
+    "number": "309",
+    "title": "Experimental Physics",
+    "description": "Curve fitting, error estimation, computer interfacing and data acquisition.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS309",
+    "has_lab": true,
+    "prerequisites": [
+      "phys308"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "310",
+    "title": "Quantum Mechanics and Applications I",
+    "description": "Foundations of quantum mechanics and solutions of the Schrödinger equation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS310",
+    "prerequisites": [
+      "phys204",
+      "math208"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "PHYS",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "Eight weeks in industry or a research laboratory, with a report and presentation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS399",
+    "prerequisites": [
+      "engl214"
+    ]
+  },
+  {
+    "credits": 2,
+    "department": "PHYS",
+    "number": "403",
+    "title": "Senior Physics Laboratory",
+    "description": "Experiments in atomic, nuclear and condensed matter physics.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS403",
+    "has_lab": true,
+    "requirements_note": "Prerequisite options: PHYS309 or EE315."
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "410",
+    "title": "Quantum Mechanics and Applications II",
+    "description": "Spin, identical particles, angular momentum, perturbation and scattering theory.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS410",
+    "prerequisites": [
+      "phys310"
+    ]
+  },
+  {
+    "credits": 0,
+    "department": "PHYS",
+    "number": "411",
+    "title": "Senior Design Project I",
+    "description": "Capstone teams form, define their project and plan its management.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS411"
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "412",
+    "title": "Senior Design Project II",
+    "description": "Teams carry out the capstone project and build a prototype.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS412",
+    "prerequisites": [
+      "phys411"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "413",
+    "title": "Advanced Optics",
+    "description": "Coherence, interference spectroscopy, diffraction, image formation and nonlinear optics.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS413",
+    "prerequisites": [
+      "phys306",
+      "phys311"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "415",
+    "title": "Laser and Applications",
+    "description": "Laser physics, resonators, pulsed lasers and lidar.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS415"
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "416",
+    "title": "Cosmology and the Early Universe",
+    "description": "Cosmological models, thermal history, inflation and the microwave background.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS416",
+    "prerequisites": [
+      "math208",
+      "phys204"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "417",
+    "title": "Introduction to General Relativity",
+    "description": "Curved spacetime, the equivalence principle, black holes and gravitational waves.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS417",
+    "prerequisites": [
+      "phys204"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "422",
+    "title": "Nuclear Physics",
+    "description": "Nuclear forces, nuclear models, decay, detectors and reactions.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS422",
+    "prerequisites": [
+      "phys310"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "430",
+    "title": "Thermal and Statistical Physics",
+    "description": "Thermodynamics, entropy, free energy, phase transitions and quantum statistics.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS430",
+    "prerequisites": [
+      "phys204"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "431",
+    "title": "Monte Carlo Simulations in Statistical Mechanics",
+    "description": "Monte Carlo simulation of phase transitions, Ising models and Brownian dynamics.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS431"
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "432",
+    "title": "Introduction to Solid State Physics",
+    "description": "Crystal structure, diffraction, lattice vibrations and band theory.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS432",
+    "prerequisites": [
+      "phys310"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "434",
+    "title": "Introduction to the Physics of Surfaces",
+    "description": "Surface preparation, spectroscopy, thin films and surface states.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS434",
+    "prerequisites": [
+      "phys432"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "435",
+    "title": "Superconductivity",
+    "description": "Two-fluid model, superconductor electrodynamics, vortices and BCS theory.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS435",
+    "prerequisites": [
+      "phys432"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "441",
+    "title": "Particle Physics",
+    "description": "Symmetries, the quark model, Feynman calculus, electroweak theory and the Higgs.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS441",
+    "prerequisites": [
+      "phys310"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "442",
+    "title": "Relativistic Quantum Mechanics",
+    "description": "The Klein-Gordon and Dirac equations and propagator theory.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS442",
+    "requirements_note": "Prerequisite options: PHYS410 or PHYS402."
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "451",
+    "title": "Nanophysics and Nanotechnology",
+    "description": "Quantum effects at the nanoscale, nanomaterials and characterization.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS451",
+    "requirements_note": "Prerequisite options: PHYS213 or PHYS212."
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "461",
+    "title": "Introduction to Plasma Physics",
+    "description": "Particle motion, fluid description of plasmas, waves, stability and fusion.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS461",
+    "prerequisites": [
+      "phys306"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "471",
+    "title": "Introduction to Quantum Information and Computing",
+    "description": "Qubits, gates, entanglement, quantum algorithms and error correction.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS471",
+    "prerequisites": [
+      "math208"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "473",
+    "title": "Materials Informatics",
+    "description": "Computational methods, big data and machine learning for materials science.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS473"
+  },
+  {
+    "credits": 1,
+    "department": "PHYS",
+    "number": "499",
+    "title": "Seminar",
+    "description": "Attend and present seminars on current research.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS499"
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "315",
+    "title": "Astrophysics",
+    "description": "Stars, spectra, stellar structure, galaxies and cosmic structure.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS315",
+    "prerequisites": [
+      "phys102"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "323",
+    "title": "Physics of Nuclear Reactors",
+    "description": "Fission, criticality, reactor types and diffusion theory.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS323",
+    "prerequisites": [
+      "phys102"
+    ],
+    "requirements_note": "Also requires MATH202 or MATH208."
+  },
+  {
+    "credits": 3,
+    "department": "PHYS",
+    "number": "373",
+    "title": "Introduction to Computational Physics",
+    "description": "Numerical methods and simulation for physics problems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PHYS373",
+    "has_lab": true,
+    "prerequisites": [
+      "ics104",
+      "phys204"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CHEM",
+    "number": "204",
+    "title": "Organic Chemistry II",
+    "description": "Spectroscopic identification, carbonyl and amine chemistry, biomolecules and pericyclic reactions.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM204",
+    "prerequisites": [
+      "chem201"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CHEM",
+    "number": "212",
+    "title": "Physical Chemistry I: Chemical Thermodynamics",
+    "description": "Gas laws, thermodynamics, phase equilibria, solutions and electrochemistry.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM212",
+    "prerequisites": [
+      "chem102",
+      "math102",
+      "phys102"
+    ],
+    "corequisites": [
+      "chem213"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "CHEM",
+    "number": "213",
+    "title": "Chemical Thermodynamics Lab",
+    "description": "Experiments on calorimetry, vapor pressure, distillation and phase diagrams.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM213",
+    "has_lab": true,
+    "corequisites": [
+      "chem212"
+    ]
+  },
+  {
+    "credits": 2,
+    "department": "CHEM",
+    "number": "221",
+    "title": "Quantitative Chemical Analysis",
+    "description": "Gravimetric, titrimetric, electrochemical and chromatographic analysis.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM221",
+    "prerequisites": [
+      "chem102"
+    ],
+    "corequisites": [
+      "chem222"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "CHEM",
+    "number": "222",
+    "title": "Quantitative Chemical Analysis Laboratory",
+    "description": "Calibration, titrations, ion-selective electrodes and gravimetric analysis.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM222",
+    "has_lab": true,
+    "corequisites": [
+      "chem221"
+    ]
+  },
+  {
+    "credits": 2,
+    "department": "CHEM",
+    "number": "305",
+    "title": "Organic Synthesis and Characterization Laboratory",
+    "description": "Multi-step synthesis, purification and characterization of organic compounds.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM305",
+    "has_lab": true,
+    "corequisites": [
+      "chem204"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CHEM",
+    "number": "324",
+    "title": "Instrumental Chemical Analysis",
+    "description": "Electrochemical, spectroscopic and separation methods and data interpretation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM324",
+    "corequisites": [
+      "chem325"
+    ],
+    "requirements_note": "Also requires CHEM221 or CHEM321."
+  },
+  {
+    "credits": 1,
+    "department": "CHEM",
+    "number": "325",
+    "title": "Instrumental Chemical Analysis Laboratory",
+    "description": "Potentiometry, chromatography, ICP and mass spectrometry.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM325",
+    "has_lab": true,
+    "corequisites": [
+      "chem324"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CHEM",
+    "number": "335",
+    "title": "Fundamentals of Inorganic Chemistry",
+    "description": "Atomic structure, bonding, symmetry, molecular orbitals and coordination chemistry.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM335",
+    "prerequisites": [
+      "chem102"
+    ]
+  },
+  {
+    "credits": 2,
+    "department": "CHEM",
+    "number": "336",
+    "title": "Advanced Inorganic Chemistry",
+    "description": "Physical techniques, organometallics, catalysis and bioinorganic chemistry.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM336",
+    "prerequisites": [
+      "chem335"
+    ],
+    "corequisites": [
+      "chem337"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "CHEM",
+    "number": "337",
+    "title": "Inorganic Synthesis and Characterization Laboratory",
+    "description": "Synthesis and characterization of main group, coordination and organometallic compounds.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM337",
+    "has_lab": true,
+    "corequisites": [
+      "chem336"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "CHEM",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "Two months of industrial or research work, then a report and seminar.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM399",
+    "prerequisites": [
+      "engl214"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CHEM",
+    "number": "458",
+    "title": "Materials Chemistry",
+    "description": "Solid-state chemistry of ceramics, metals, semiconductors, polymers and nanomaterials.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM458",
+    "corequisites": [
+      "chem459"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "CHEM",
+    "number": "459",
+    "title": "Material Synthesis and Characterization Laboratory",
+    "description": "Synthesis and characterization of zeolites, MOFs, superconductors and quantum dots.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM459",
+    "has_lab": true,
+    "corequisites": [
+      "chem458"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "CHEM",
+    "number": "479",
+    "title": "Chemistry Seminar",
+    "description": "Seminars on current chemical research and information retrieval.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM479"
+  },
+  {
+    "credits": 2,
+    "department": "CHEM",
+    "number": "488",
+    "title": "Undergraduate Research",
+    "description": "A faculty-guided research project ending in a report.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CHEM488"
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "203",
+    "title": "Structural Mechanics I",
+    "description": "Stress and strain, axial and torsional loading, beam bending and deflection.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE203",
+    "prerequisites": [
+      "ce201"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "204",
+    "title": "Civil Engineering Materials",
+    "description": "Cement, aggregates, concrete, asphalt and structural steel.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE204",
+    "corequisites": [
+      "ce206"
+    ],
+    "requirements_note": "Also requires CE201 or CE202."
+  },
+  {
+    "credits": 1,
+    "department": "CE",
+    "number": "206",
+    "title": "Civil Engineering Materials Laboratory",
+    "description": "Tests on concrete, aggregates, asphalt binders, reinforced beams and metals.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE206",
+    "has_lab": true,
+    "corequisites": [
+      "ce204"
+    ]
+  },
+  {
+    "credits": 2,
+    "department": "CE",
+    "number": "216",
+    "title": "Computer Graphics",
+    "description": "AutoCAD drawing, projections, contour maps, earthwork and Civil 3D.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE216",
+    "has_lab": true
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "230",
+    "title": "Engineering Fluid Mechanics",
+    "description": "Hydrostatics, continuity, energy, momentum and open channel flow.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE230",
+    "prerequisites": [
+      "math102"
+    ],
+    "requirements_note": "Also requires CE201 or CE202."
+  },
+  {
+    "credits": 2,
+    "department": "CE",
+    "number": "261",
+    "title": "Surveying I",
+    "description": "Distance measurement, leveling, traverses, mapping, GPS and GIS.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE261",
+    "has_lab": true
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "305",
+    "title": "Structural Analysis I",
+    "description": "Moment diagrams, influence lines, virtual work and indeterminate structures.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE305",
+    "requirements_note": "Prerequisite options: CE203 or CE202."
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "315",
+    "title": "Reinforced Concrete I",
+    "description": "Flexure, shear and bond design of slabs, beams, short columns and footings.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE315",
+    "has_lab": true,
+    "prerequisites": [
+      "ce305"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "330",
+    "title": "Environmental Engineering Principles",
+    "description": "Water and wastewater treatment and solid and hazardous waste.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE330",
+    "prerequisites": [
+      "chem101"
+    ],
+    "requirements_note": "Corequisite options: CE375 or ESE371."
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "335",
+    "title": "Engineering Hydrology",
+    "description": "Precipitation, infiltration, streamflow, hydrographs, flood routing and groundwater.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE335",
+    "has_lab": true,
+    "prerequisites": [
+      "ce230"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "CE",
+    "number": "343",
+    "title": "Transportation Engineering Lab",
+    "description": "Transportation planning, vehicle characteristics and pavement design.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE343",
+    "has_lab": true,
+    "corequisites": [
+      "ce341"
+    ],
+    "requirements_note": "Also requires CE206 or CE303."
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "354",
+    "title": "Introduction to Geotechnical Engineering",
+    "description": "Soil classification, compaction, seepage, consolidation, strength and shallow foundations.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE354",
+    "prerequisites": [
+      "ce203"
+    ],
+    "corequisites": [
+      "ce230",
+      "ce356"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "CE",
+    "number": "356",
+    "title": "Geotechnical Engineering Lab",
+    "description": "Gradation, Atterberg limits, compaction, permeability, consolidation and shear tests.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE356",
+    "has_lab": true,
+    "corequisites": [
+      "ce354"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "CE",
+    "number": "375",
+    "title": "Environmental Chemistry Laboratory",
+    "description": "Water quality tests including oxygen, alkalinity, hardness, BOD and coliforms.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE375",
+    "has_lab": true,
+    "corequisites": [
+      "ce330"
+    ]
+  },
+  {
+    "credits": 1,
+    "department": "CE",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "Eight weeks of summer work in industry with a short report.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE399",
+    "prerequisites": [
+      "engl214"
+    ]
+  },
+  {
+    "credits": 0,
+    "department": "CE",
+    "number": "410",
+    "title": "Senior Design Project I",
+    "description": "Capstone teams form, define their project and discuss project management.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE410"
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "412",
+    "title": "Senior Design Project II",
+    "description": "Multidisciplinary teams develop a conceptual design and present it.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE412",
+    "prerequisites": [
+      "ce410"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "437",
+    "title": "Applied Hydraulic Engineering",
+    "description": "Water supply, sewers, open channel flow, hydraulic structures and computer analysis.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE437",
+    "prerequisites": [
+      "ce335"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "441",
+    "title": "Design of Pavement",
+    "description": "Pavement types, stresses, traffic, materials, thickness design and evaluation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE441",
+    "prerequisites": [
+      "ce204"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "444",
+    "title": "Traffic Engineering and Roadway Safety",
+    "description": "Traffic studies, capacity, signal timing, intersections and parking.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE444",
+    "prerequisites": [
+      "ce341"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "455",
+    "title": "Foundation and Earth Structure Design",
+    "description": "Site investigation, bearing capacity, settlement, retaining walls and piles.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE455",
+    "prerequisites": [
+      "ce354"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "CE",
+    "number": "471",
+    "title": "Water and Wastewater: Treatment and Reuse",
+    "description": "Water and wastewater treatment, natural systems and reuse.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CE471"
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "416",
+    "title": "Planning and Design of Structural Systems",
+    "description": "Structural planning, loads and selection of building systems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE416",
+    "requirements_note": "Prerequisite options: CE305 or ARC232."
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "417",
+    "title": "Innovative Building Structures",
+    "description": "Biomimetic designs and smart materials in building structures.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE417",
+    "requirements_note": "Prerequisite options: CE305 or ARC232."
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "418",
+    "title": "Structural Design of High-Rise Buildings",
+    "description": "Tall, long-span and seismic structural design.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE418",
+    "requirements_note": "Prerequisite options: CE315 or CE408."
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "420",
+    "title": "Solar Energy in Buildings",
+    "description": "Covers solar energy in buildings.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE420",
+    "requirements_note": "Requires senior standing or department approval."
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "423",
+    "title": "Building Performance Evaluation",
+    "description": "Energy, water, indoor environment and comfort assessment.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE423",
+    "requirements_note": "Requires senior standing or department approval."
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "426",
+    "title": "Room Acoustics",
+    "description": "Acoustic design of halls for speech and music.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE426",
+    "requirements_note": "Requires senior standing or department approval."
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "427",
+    "title": "Noise Control in Buildings",
+    "description": "Noise sources, transmission, isolation and control.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE427",
+    "requirements_note": "Requires senior standing or department approval."
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "430",
+    "title": "Contracts and Specifications",
+    "description": "Contract documents, specifications, bonds, liens and public works contracts.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE430"
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "435",
+    "title": "Construction Safety",
+    "description": "Causes of construction accidents, investigation and safety management.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE435"
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "436",
+    "title": "Fire Safety Management",
+    "description": "Fire behavior, detection, suppression, egress and smoke control.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE436"
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "437",
+    "title": "Decision Analysis and Modeling",
+    "description": "Multi-criteria decision methods, decision trees and simulation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE437"
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "438",
+    "title": "Facilities Planning and Management",
+    "description": "Operations, maintenance, space use and asset management.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE438"
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "457",
+    "title": "Introduction to Building Maintenance Management",
+    "description": "Maintenance types, work orders, preventive planning and maintenance contracts.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE457"
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "461",
+    "title": "Applications of AI in Smart Buildings",
+    "description": "AI and IoT for building energy, safety and comfort.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE461",
+    "prerequisites": [
+      "coe292"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "465",
+    "title": "Construction Processes and Methods",
+    "description": "Construction methods, equipment, scheduling, cost control and claims.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE465"
+  },
+  {
+    "credits": 3,
+    "department": "ARE",
+    "number": "492",
+    "title": "Mosque Systems and Operation",
+    "description": "HVAC, lighting, acoustics, air quality and ablution areas in mosques.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ARE492",
+    "requirements_note": "Requires senior standing or department approval."
+  },
+  {
+    "credits": 3,
+    "department": "CEM",
+    "number": "442",
+    "title": "Application of Digital Technologies in Construction Management",
+    "description": "BIM, visualization, project monitoring, automated data collection and smart equipment.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CEM442"
+  },
+  {
+    "credits": 3,
+    "department": "GEOL",
+    "number": "341",
+    "title": "Engineering Geology",
+    "description": "Geology in site selection and design, rock mass classification and site investigation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOL341",
+    "requirements_note": "Prerequisite options: GEOL101 or GEOL201 or GEOL102."
+  },
+  {
+    "credits": 3,
+    "department": "ME",
+    "number": "472",
+    "title": "Corrosion Engineering",
+    "description": "Types of corrosion, their economics and prevention.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME472",
+    "prerequisites": [
+      "chem101"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "ME",
+    "number": "482",
+    "title": "Mechanical Vibrations",
+    "description": "Free and forced vibration, damping, transient response and absorbers.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME482",
+    "prerequisites": [
+      "me201"
+    ]
   }
 ]

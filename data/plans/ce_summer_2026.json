@@ -1,0 +1,374 @@
+{
+  "id": "ce_summer_2026",
+  "major_id": "ce",
+  "title": "Civil Engineering",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=98",
+  "checked_on": "2026-12-28",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ce201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce216",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ce261",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ce203",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce204",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce230",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce206",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce305",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce318",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce330",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce375",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "elective",
+          "label": "Science Elective",
+          "credits": 3,
+          "group": "science",
+          "code": "GEOL/BIOL xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias",
+          "code": "IAS xxx"
+        },
+        {
+          "kind": "course",
+          "course_id": "ce315",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce354",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce356",
+          "credits": 1
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs",
+          "code": "GS xxx"
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ce399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ce410",
+          "credits": 0
+        },
+        {
+          "kind": "elective",
+          "label": "CE Elective I",
+          "credits": 3,
+          "group": "ce",
+          "code": "CE xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "CE Elective II",
+          "credits": 3,
+          "group": "ce",
+          "code": "CE xxx"
+        },
+        {
+          "kind": "course",
+          "course_id": "ce335",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce341",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce343",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "ce422",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ce412",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Free Elective",
+          "credits": 3,
+          "group": "free",
+          "code": "XXX xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "CE Design Elective I",
+          "credits": 3,
+          "group": "ce-design",
+          "code": "CE 4xx"
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective",
+          "credits": 3,
+          "group": "technical",
+          "code": "XE xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "CE Design Elective II",
+          "credits": 3,
+          "group": "ce-design",
+          "code": "CE 4xx"
+        }
+      ]
+    }
+  ],
+  "credits": 129,
+  "elective_pools": [
+    {
+      "label": "CE design elective I",
+      "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=98",
+      "course_ids": [
+        "ce441",
+        "ce444",
+        "ce455"
+      ]
+    },
+    {
+      "label": "CE design elective II",
+      "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=98",
+      "course_ids": [
+        "ce437",
+        "ce471"
+      ]
+    },
+    {
+      "label": "Technical electives",
+      "source_url": "https://ce.kfupm.edu.sa/docs/default-source/default-document-library/bs-in-civil-engineering---program-summer-training-option-(february-2026).pdf?sfvrsn=819e5c7f_1",
+      "course_ids": [
+        "are420",
+        "are457",
+        "ee204",
+        "geol341",
+        "ise307",
+        "math302",
+        "me201",
+        "me203",
+        "me482",
+        "math333",
+        "are416",
+        "are417",
+        "are418",
+        "are423",
+        "are426",
+        "are427",
+        "are430",
+        "are435",
+        "are436",
+        "are437",
+        "are438",
+        "are461",
+        "are465",
+        "are492",
+        "cem442",
+        "me472",
+        "math474",
+        "stat319"
+      ]
+    }
+  ]
+}

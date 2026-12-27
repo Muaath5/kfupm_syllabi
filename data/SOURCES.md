@@ -46,3 +46,21 @@ Aerospace Engineering uses the KFUPM Bulletin’s [Summer Training plan](https:/
 ICS480 uses the title, credits, and prerequisites in the [ICS undergraduate course listing](https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS). The 24 courses with current archived files were audited for descriptions.
 
 ISE (summer training option) was added 19 December 2026 from the bulletin's degree plan tab. The ISE electives are slots only, because the bulletin does not name a complete set; the internship option (program 109) is not yet imported. Prerequisite alternatives that the `prerequisites` array cannot express are in each course's `requirements_note`.
+
+## Mathematics, Physics, Chemistry, Civil Engineering, and Electrical Engineering and Physics
+
+Added 28 December 2026 from the KFUPM Bulletin 2026–2027 semester tables, with department pages used for elective lists. Semester credits add up to each published total.
+
+| Program | Degree credits | Published plan |
+| --- | ---: | --- |
+| Mathematics | 126 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/program?program_id=115) |
+| Physics | 125 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/program?program_id=118) |
+| Chemistry | 123 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/program?program_id=97) |
+| Civil Engineering (summer training) | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/program?program_id=98) |
+| Electrical Engineering and Physics | 129 | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/program?program_id=120) |
+
+- **Mathematics:** the Bulletin's semester table lists MATH202 in Year 2, but its core requirement table and the [department's degree plan](https://math.kfupm.edu.sa/bsinmathematics/degree-plan) list MATH371. The plan uses MATH371. The MATH451 or STAT301 choice is one slot.
+- **Civil Engineering:** the semester table matches the department's [February 2026 plan](https://ce.kfupm.edu.sa/academic-programs/undergraduate-program), which also supplies the technical elective list. Its footnote allows RES200 in place of the IAS elective. The internship option (program 89) is not imported.
+- **Electrical Engineering and Physics:** elective lists come from the [EE department's current page](https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-and-physics-(new)).
+- **Physics and Chemistry:** the Bulletin names no list for the PHYS, CHEM, or XE elective slots, apart from the Chemistry Math/STAT options.
+- The bulletin course listing gives PHYS399 2 credit hours; the Physics plan counts it as 1, and the course record follows the plan. The listing for ARE420 carries another course's description, so its description here comes from the title only.

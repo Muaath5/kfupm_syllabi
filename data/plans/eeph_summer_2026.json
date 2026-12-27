@@ -1,0 +1,423 @@
+{
+  "id": "eeph_summer_2026",
+  "major_id": "eeph",
+  "title": "Electrical Engineering and Physics",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=120",
+  "checked_on": "2026-12-28",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ee201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "phys204",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys205",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee207",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee203",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe202",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "phys301",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee315",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee272",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "phys305",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee390",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "EE Elective I",
+          "credits": 3,
+          "group": "ee",
+          "code": "EE 3xx"
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee303",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ee310",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ee340",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys310",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "EE Lab Elective I",
+          "credits": 1,
+          "group": "lab",
+          "code": "EE 3xx"
+        },
+        {
+          "kind": "elective",
+          "label": "EE Lab Elective II",
+          "credits": 1,
+          "group": "lab",
+          "code": "EE 3xx"
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ee399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ee411",
+          "credits": 0
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias",
+          "code": "IAS xxx"
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "phys403",
+          "credits": 2
+        },
+        {
+          "kind": "elective",
+          "label": "PHYS 3xx/4xx Elective",
+          "credits": 3,
+          "group": "phys",
+          "code": "PHYS xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "PHYS 4xx Elective",
+          "credits": 3,
+          "group": "phys4",
+          "code": "PHYS 4xx"
+        },
+        {
+          "kind": "elective",
+          "label": "EE Elective II",
+          "credits": 3,
+          "group": "ee",
+          "code": "EE 3xx"
+        },
+        {
+          "kind": "course",
+          "course_id": "phys336",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ee412",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs",
+          "code": "GS xxx"
+        },
+        {
+          "kind": "course",
+          "course_id": "phys430",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "EE Elective III",
+          "credits": 3,
+          "group": "ee",
+          "code": "EE 4xx"
+        }
+      ]
+    }
+  ],
+  "credits": 129,
+  "elective_pools": [
+    {
+      "label": "EE 300-level electives",
+      "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-and-physics-(new)",
+      "course_ids": [
+        "ee307",
+        "ee360",
+        "ee370",
+        "ee380"
+      ]
+    },
+    {
+      "label": "EE 400-level electives",
+      "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-and-physics-(new)",
+      "course_ids": [
+        "ee400",
+        "ee402",
+        "ee406",
+        "ee407",
+        "ee408",
+        "ee409",
+        "ee410",
+        "ee413",
+        "ee416",
+        "ee417",
+        "ee418",
+        "ee419",
+        "ee420",
+        "ee421",
+        "ee422",
+        "ee425",
+        "ee426",
+        "ee427",
+        "ee430",
+        "ee432",
+        "ee433",
+        "ee434",
+        "ee436",
+        "ee437",
+        "ee439",
+        "ee441",
+        "ee445",
+        "ee456",
+        "ee458",
+        "ee459",
+        "ee460",
+        "ee461",
+        "ee462",
+        "ee463",
+        "ee464",
+        "ee465",
+        "ee466",
+        "ee467",
+        "ee468",
+        "ee469",
+        "ee470",
+        "ee490",
+        "ee491",
+        "ee492",
+        "ee497"
+      ]
+    },
+    {
+      "label": "EE 300-level lab electives",
+      "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-and-physics-(new)",
+      "course_ids": [
+        "ee304",
+        "ee341",
+        "ee361",
+        "ee371",
+        "ee391"
+      ]
+    },
+    {
+      "label": "PHYS 3xx/4xx electives",
+      "source_url": "https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-and-physics-(new)",
+      "course_ids": [
+        "phys302",
+        "phys306",
+        "phys311",
+        "phys315",
+        "phys323",
+        "phys373",
+        "phys410",
+        "phys413",
+        "phys415",
+        "phys416",
+        "phys417",
+        "phys422",
+        "phys431",
+        "phys432",
+        "phys434",
+        "phys435",
+        "phys441",
+        "phys442",
+        "phys451",
+        "phys461",
+        "phys471",
+        "phys473"
+      ]
+    }
+  ]
+}

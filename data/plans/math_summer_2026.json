@@ -1,0 +1,317 @@
+{
+  "id": "math_summer_2026",
+  "major_id": "math",
+  "title": "Mathematics",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=115",
+  "checked_on": "2026-12-28",
+  "scope": "Degree program; preparatory year excluded",
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math210",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math225",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math371",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "stat201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Science Elective",
+          "credits": 3,
+          "group": "science",
+          "code": "XXX xxx"
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math333",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math341",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math323",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Free Elective",
+          "credits": 3,
+          "group": "free",
+          "code": "XXX xxx"
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math441",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        },
+        {
+          "kind": "elective",
+          "label": "MATH 451 or STAT 301",
+          "credits": 3,
+          "group": "math-choice",
+          "code": "MATH/STAT xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "MATH Elective I",
+          "credits": 3,
+          "group": "math",
+          "code": "MATH xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Engineering Elective",
+          "credits": 3,
+          "group": "engineering",
+          "code": "XE xxx"
+        }
+      ]
+    },
+    {
+      "label": "Summer training",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math399",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math413",
+          "credits": 0
+        },
+        {
+          "kind": "course",
+          "course_id": "math445",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "MATH Elective II",
+          "credits": 3,
+          "group": "math",
+          "code": "MATH xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "MATH Elective III",
+          "credits": 3,
+          "group": "math",
+          "code": "MATH xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective I",
+          "credits": 3,
+          "group": "technical",
+          "code": "XXX xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias",
+          "code": "IAS xxx"
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "math414",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math453",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math490",
+          "credits": 1
+        },
+        {
+          "kind": "elective",
+          "label": "MATH Elective IV",
+          "credits": 3,
+          "group": "math",
+          "code": "MATH xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Technical Elective II",
+          "credits": 3,
+          "group": "technical",
+          "code": "XXX xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs",
+          "code": "GS xxx"
+        }
+      ]
+    }
+  ],
+  "credits": 126,
+  "elective_pools": [
+    {
+      "label": "Analysis or probability choice",
+      "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=115",
+      "course_ids": [
+        "math451",
+        "stat301"
+      ]
+    }
+  ]
+}

@@ -272,7 +272,7 @@ const practicePage='courses/ics108/exam/index.html';
   site.close();
 
   site=await open('compare/index.html');
-  assert.equal(site.d.querySelector('#plan-left').options.length,13);
+  assert.equal(site.d.querySelector('#plan-left').options.length,18);
   const common=site.d.querySelector('.common-core');
   assert.match(common.textContent,/Common Core Courses/);
   assert.doesNotMatch(common.textContent,/Other Courses/);
