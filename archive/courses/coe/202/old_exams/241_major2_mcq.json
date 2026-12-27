@@ -1,0 +1,328 @@
+[
+  {
+    "question_text": "Module `Mod1(output Cout1, Cout0, Y, input Cin1, Cin0, X)` models the circuit shown.\n\nWhich statement correctly models `Y`?\n\n![mod1 diagram](assets/241_major2/mod1.webp)",
+    "options": [
+      "`assign Y = X ~^ Cin0;`",
+      "`assign Y = X ^ Cin0;`",
+      "`assign Y = X & Cin0;`",
+      "`assign Y = ~(X | Cin0);`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Look for the gate with a bubble on an XOR shape."
+    ],
+    "explanation": [
+      "`Y` is the XNOR of `X` and `Cin0`."
+    ]
+  },
+  {
+    "question_text": "Module `Mod1(output Cout1, Cout0, Y, input Cin1, Cin0, X)` models the circuit shown.\n\nWhich statement correctly models `Cout1`?\n\n![mod1 diagram](assets/241_major2/mod1.webp)",
+    "options": [
+      "`assign Cout1 = X | (Cin1 & Cin0);`",
+      "`assign Cout1 = X & (Cin1 | Cin0);`",
+      "`assign Cout1 = X ^ (Cin1 & Cin0);`",
+      "`assign Cout1 = ~X | (Cin1 & Cin0);`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "It is an OR fed by an AND."
+    ],
+    "explanation": [
+      "The AND of the two carry inputs is ORed with `X`."
+    ]
+  },
+  {
+    "question_text": "A combinational circuit takes a value 0–7. For inputs 0–3 the output is the input plus one; for 4–7 it is the input minus one.\n\nHow many inputs and outputs does it have?",
+    "options": [
+      "3 inputs, 3 outputs",
+      "3 inputs, 4 outputs",
+      "4 inputs, 3 outputs",
+      "8 inputs, 8 outputs"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Find the range of the output."
+    ],
+    "explanation": [
+      "Outputs range from 1 to 6, so 3 bits each way."
+    ]
+  },
+  {
+    "question_text": "A combinational circuit takes a value 0–7. For inputs 0–3 the output is the input plus one; for 4–7 it is the input minus one.\n\nWhich lists the outputs $ABC$ for inputs $000$ through $111$?",
+    "options": [
+      "001, 010, 011, 100, 011, 100, 101, 110",
+      "001, 010, 011, 100, 101, 110, 111, 000",
+      "001, 010, 011, 100, 101, 100, 101, 110",
+      "001, 010, 011, 100, 100, 101, 110, 111"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Write each result in binary."
+    ],
+    "explanation": [
+      "The values are 1, 2, 3, 4, 3, 4, 5, 6."
+    ]
+  },
+  {
+    "question_text": "Each full adder in the ripple-carry adder shown has a constant 1 ns delay. $A$ and $B$ are applied at $t=0$ with all sums and carries initially 0.\n\nWhich is the row $C_8 S_7 C_7 S_6 \\ldots C_1 S_0$ at $t = 2$ ns?\n\n![rca8 diagram](assets/241_major2/rca8.webp)",
+    "options": [
+      "`0 1 1 0 0 1 0 1 0 1 1 0 1 1 1 0`",
+      "`0 0 1 0 0 1 0 1 0 1 0 1 1 0 1 0`",
+      "`0 1 1 0 0 1 0 1 1 0 1 0 1 1 1 0`",
+      "`0 1 1 1 1 0 1 0 1 0 1 0 1 1 1 0`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "At 2 ns each adder uses the carry that existed at 1 ns."
+    ],
+    "explanation": [
+      "Recompute every adder with the 1 ns carries."
+    ]
+  },
+  {
+    "question_text": "Each full adder in the ripple-carry adder shown has a constant 1 ns delay. $A$ and $B$ are applied at $t=0$ with all sums and carries initially 0.\n\nWhat is the earliest time at which all sums and carries are stable?\n\n![rca8 diagram](assets/241_major2/rca8.webp)",
+    "options": [
+      "6 ns",
+      "8 ns",
+      "2 ns",
+      "16 ns"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Follow the longest carry chain that actually changes."
+    ],
+    "explanation": [
+      "For these inputs the values stop changing at 6 ns, sooner than the 8 ns worst case."
+    ]
+  },
+  {
+    "question_text": "In this two-row adder circuit each full adder has a 1 ns delay. What is the maximum propagation delay?\n\n![rca2 diagram](assets/241_major2/rca2.webp)",
+    "options": [
+      "10 ns",
+      "18 ns",
+      "9 ns",
+      "8 ns"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "The two rows work partly in parallel."
+    ],
+    "explanation": [
+      "The longest path crosses 10 full adders."
+    ]
+  },
+  {
+    "question_text": "For the same two-row adder, with unsigned inputs, $F$ equals:\n\n![rca2 diagram](assets/241_major2/rca2.webp)",
+    "options": [
+      "$A + B + C$",
+      "$A + B - C$",
+      "$A + B$",
+      "$2A + B + C$"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Each row is one addition."
+    ],
+    "explanation": [
+      "The first row adds two operands and the second adds the third."
+    ]
+  },
+  {
+    "question_text": "AND and OR gates take 1 ns and XOR takes 3 ns. What is the maximum delay of a 3-bit ripple-carry adder built from the full adder shown?\n\n![fa3 diagram](assets/241_major2/fa3.webp)",
+    "options": [
+      "10 ns",
+      "9 ns",
+      "18 ns",
+      "12 ns"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "An XOR appears only at the start and end of the critical path."
+    ],
+    "explanation": [
+      "$3 + 2\\cdot(1+1) + 3 = 10$ ns."
+    ]
+  },
+  {
+    "question_text": "Assume 6-bit 2's complement representation.\n\nThe largest representable value is:",
+    "options": [
+      "31",
+      "32",
+      "63",
+      "15"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "$2^5 - 1$."
+    ],
+    "explanation": [
+      "Five magnitude bits."
+    ]
+  },
+  {
+    "question_text": "Assume 6-bit 2's complement representation.\n\nThe smallest representable value is:",
+    "options": [
+      "$-32$",
+      "$-31$",
+      "$-64$",
+      "$-16$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "$-2^5$."
+    ],
+    "explanation": [
+      "2's complement has one extra negative value."
+    ]
+  },
+  {
+    "question_text": "Assume 6-bit 2's complement representation.\n\n$101010$ in decimal is:",
+    "options": [
+      "$-22$",
+      "$-21$",
+      "$42$",
+      "$-10$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "The top bit weighs $-32$."
+    ],
+    "explanation": [
+      "$-32 + 8 + 2 = -22$."
+    ]
+  },
+  {
+    "question_text": "Assume 6-bit 2's complement representation.\n\n$011010$ in decimal is:",
+    "options": [
+      "$26$",
+      "$-26$",
+      "$22$",
+      "$38$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "The sign bit is 0."
+    ],
+    "explanation": [
+      "$16+8+2$."
+    ]
+  },
+  {
+    "question_text": "Assume 6-bit 2's complement representation.\n\n$001100 - 111110 =$ ? State whether there is overflow.",
+    "options": [
+      "$001110$, no overflow",
+      "$001110$, overflow",
+      "$001010$, no overflow",
+      "$110010$, overflow"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Add the 2's complement of the second number."
+    ],
+    "explanation": [
+      "$12 - (-2) = 14$."
+    ]
+  },
+  {
+    "question_text": "Assume 6-bit 2's complement representation.\n\nThe 2's complement number $101010$ in 6-bit sign-magnitude is:",
+    "options": [
+      "$110110$",
+      "$101010$",
+      "$110101$",
+      "$010110$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "The value is $-22$."
+    ],
+    "explanation": [
+      "Sign 1 and magnitude $10110$."
+    ]
+  },
+  {
+    "question_text": "Assume 6-bit 2's complement representation.\n\nRepresent the 6-bit 2's complement number $101010$ in 8 bits.",
+    "options": [
+      "$11101010$",
+      "$00101010$",
+      "$10101010$",
+      "$10001010$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Sign-extend."
+    ],
+    "explanation": [
+      "Copy the sign bit twice."
+    ]
+  },
+  {
+    "question_text": "$F_1 = \\sum(3,5,6)$ and $F_2 = \\sum(2,3,5,6,7)$ of $(A,B,C)$ use one decoder with **inverted** outputs $d_i'$, followed by AND or NAND gates. Which choice has the fewest gate inputs?",
+    "options": [
+      "$F_1 = \\mathrm{NAND}(d_3', d_5', d_6')$, $F_2 = \\mathrm{AND}(d_0', d_1', d_4')$",
+      "$F_1 = \\mathrm{AND}(d_3', d_5', d_6')$, $F_2 = \\mathrm{NAND}(d_0', d_1', d_4')$",
+      "$F_1 = \\mathrm{NAND}(d_3', d_5', d_6')$, $F_2 = \\mathrm{NAND}(d_2', d_3', d_5', d_6', d_7')$",
+      "$F_1 = \\mathrm{AND}(d_0', d_1', d_2', d_4', d_7')$, $F_2 = \\mathrm{AND}(d_0', d_1', d_4')$"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "NAND of inverted outputs gives the OR of the minterms; AND gives the NOR."
+    ],
+    "explanation": [
+      "$F_2$ has only three 0s (0, 1, 4), so an AND of those outputs is smallest."
+    ]
+  },
+  {
+    "question_text": "| D3 | D2 | D1 | D0 | A1 | A0 | V |\n|---|---|---|---|---|---|---|\n| 0 | 0 | 0 | 0 | X | X | 0 |\n| 0 | 1 | 0 | 0 | 1 | 0 | 1 |\n| 1 | X | 0 | 0 | 1 | 1 | 1 |\n| X | X | 0 | 1 | 0 | 0 | 1 |\n| X | X | 1 | X | 0 | 1 | 1 |\n\nWhich are the highest and lowest priority inputs of this priority encoder?",
+    "options": [
+      "$D_1$ highest, $D_2$ lowest",
+      "$D_3$ highest, $D_0$ lowest",
+      "$D_0$ highest, $D_3$ lowest",
+      "$D_2$ highest, $D_1$ lowest",
+      "$D_1$ highest, $D_3$ lowest",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "An input has high priority if the rows ignore the others when it is 1."
+    ],
+    "explanation": [
+      "$D_1=1$ wins over everything; $D_2$ wins only when all others are 0."
+    ]
+  },
+  {
+    "question_text": "A 4-to-2 priority encoder has $D_3$ as highest priority and $D_2$ second. For $D_3D_2D_1D_0 = 0101$ the output is:",
+    "options": [
+      "$A = 10_2$, $V = 1$",
+      "$A = 00_2$, $V = 1$",
+      "$A = 01_2$, $V = 1$",
+      "$A = 11_2$, $V = 1$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Which of the set inputs has the higher priority?"
+    ],
+    "explanation": [
+      "$D_3=0$ and $D_2=1$, so the code is 2."
+    ]
+  }
+]

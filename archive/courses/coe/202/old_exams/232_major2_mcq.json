@@ -1,0 +1,355 @@
+[
+  {
+    "question_text": "Using a 3-to-8 decoder and OR or NOR gates, what is the minimum number of gate inputs needed, and what is the largest number of variables of **any** function you can implement?",
+    "options": [
+      "4-input gates; any 3-variable function",
+      "8-input gates; any 3-variable function",
+      "4-input gates; any 4-variable function",
+      "3-input gates; any 3-variable function"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Choose between minterms and maxterms."
+    ],
+    "explanation": [
+      "A 3-variable function has at most 4 minterms or at most 4 maxterms, so OR or NOR with 4 inputs always works."
+    ]
+  },
+  {
+    "question_text": "Using only a 2-to-1 MUX (no inverters), which gates can be implemented?",
+    "options": [
+      "Inverter, 2-input AND and 2-input OR",
+      "Inverter only",
+      "AND, OR, NAND and NOR",
+      "Every 2-input gate"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Data inputs may be 0, 1 or a variable."
+    ],
+    "explanation": [
+      "$M(x;1,0) = x'$, $M(x;0,y) = xy$, $M(x;y,1) = x+y$. NAND, NOR and XNOR need a complemented data input."
+    ]
+  },
+  {
+    "question_text": "True or false: adding two negative signed numbers **cannot** cause overflow.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Think of $-8 + -8$ in 4 bits."
+    ],
+    "explanation": [
+      "Two large negatives can go below the range."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false: adding numbers in signed-magnitude representation can never overflow.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Add two numbers of the same sign."
+    ],
+    "explanation": [
+      "The magnitude can exceed its field."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false: in 1's complement addition, an end carry indicates overflow.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "What do you do with the end carry?"
+    ],
+    "explanation": [
+      "The end carry is added back (end-around carry); it is not overflow."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false: a standard magnitude comparator can compare two **negative** 2's complement numbers.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Among negatives, how do the bit patterns order?"
+    ],
+    "explanation": [
+      "Both have sign bit 1, and a larger unsigned pattern is a larger (less negative) value."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "$A = 010101$, $B = 101101$ in **1's complement**. Compute $A+B$ and state whether there is overflow.",
+    "options": [
+      "$000011$, no overflow",
+      "$000010$, no overflow",
+      "$000011$, overflow",
+      "$000010$, overflow"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Use the end-around carry."
+    ],
+    "explanation": [
+      "$010101+101101 = 1\\,000010$; adding the carry gives $000011$ ($21 - 18 = 3$)."
+    ]
+  },
+  {
+    "question_text": "$A = 010101$, $B = 101101$ in **2's complement**. Compute $B-A$ and state whether there is overflow.",
+    "options": [
+      "$011000$, overflow",
+      "$011000$, no overflow",
+      "$101000$, no overflow",
+      "$111000$, overflow"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "$-A = 101011$."
+    ],
+    "explanation": [
+      "$-19 - 21 = -40$ is below $-32$: two negatives gave a positive pattern."
+    ]
+  },
+  {
+    "question_text": "For $A = 010101$ and $B = 101101$, what are their decimal values in signed-magnitude, 1's complement and 2's complement?",
+    "options": [
+      "$A = 21$ in all three; $B = -13, -18, -19$",
+      "$A = 21$ in all three; $B = -19, -18, -13$",
+      "$A = 21, 20, 19$; $B = -13, -18, -19$",
+      "$A = 21$ in all three; $B = -13, -19, -18$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Only negative numbers differ between the three."
+    ],
+    "explanation": [
+      "$B$: magnitude $01101 = 13$; inverting gives $010010 = 18$; 2's complement gives 19."
+    ]
+  },
+  {
+    "question_text": "$F(A,B,C,D)$:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 1 | X | 0 |\n| **11** | 0 | 1 | 1 | 0 |\n| **10** | X | 0 | 0 | 1 |\n\nExpress $F$ as a product of maxterms.",
+    "options": [
+      "$\\prod M(4,6,9,11,12,14)$",
+      "$\\prod M(1,3,7,8)$",
+      "$\\prod M(4,6,8,9,11,12,14)$",
+      "$\\prod M(0,2,5,10,13,15)$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Maxterms are the 0 cells."
+    ],
+    "explanation": [
+      "The don't cares are excluded."
+    ]
+  },
+  {
+    "question_text": "$F(A,B,C,D)$:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 1 | X | 0 |\n| **11** | 0 | 1 | 1 | 0 |\n| **10** | X | 0 | 0 | 1 |\n\nWhat is $\\sum d(\\ldots)$?",
+    "options": [
+      "$\\sum d(1,3,7,8)$",
+      "$\\sum d(1,2,6,8)$",
+      "$\\sum d(1,3,7,9)$",
+      "$\\sum d(4,6,9,11)$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Read the X cells."
+    ],
+    "explanation": [
+      "They are cells 0001, 0011, 0111 and 1000."
+    ]
+  },
+  {
+    "question_text": "$F(A,B,C,D)$:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 1 | X | 0 |\n| **11** | 0 | 1 | 1 | 0 |\n| **10** | X | 0 | 0 | 1 |\n\nWhich are all the prime implicants?",
+    "options": [
+      "$A'D$, $A'B'$, $B'D'$, $BD$",
+      "$B'D'$, $BD$",
+      "$A'D$, $B'D'$, $BD$",
+      "$A'D$, $A'B'$, $B'D'$, $BD$, $B'C'$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Look for groups of four."
+    ],
+    "explanation": [
+      "Cell 9 is 0, so $B'C'$ is not an implicant."
+    ]
+  },
+  {
+    "question_text": "$F(A,B,C,D)$:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 1 | X | 0 |\n| **11** | 0 | 1 | 1 | 0 |\n| **10** | X | 0 | 0 | 1 |\n\nWhich are the essential prime implicants?",
+    "options": [
+      "$B'D'$, $BD$",
+      "$A'B'$, $BD$",
+      "$B'D'$, $A'D$",
+      "$A'B'$, $A'D$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Which 1s have one cover only?"
+    ],
+    "explanation": [
+      "Minterm 10 needs $B'D'$; 13 and 15 need $BD$."
+    ]
+  },
+  {
+    "question_text": "$F(A,B,C,D)$:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 1 | X | 0 |\n| **11** | 0 | 1 | 1 | 0 |\n| **10** | X | 0 | 0 | 1 |\n\nWhat is the minimum sum-of-products form?",
+    "options": [
+      "$B'D' + BD$",
+      "$A'B' + BD$",
+      "$B'D' + A'D$",
+      "$B'D' + BD + A'B'$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "The essential terms may be enough."
+    ],
+    "explanation": [
+      "They cover all six 1s."
+    ]
+  },
+  {
+    "question_text": "$F(A,B,C,D)$:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 1 | X | 0 |\n| **11** | 0 | 1 | 1 | 0 |\n| **10** | X | 0 | 0 | 1 |\n\nWhat is the minimum product-of-sums form?",
+    "options": [
+      "$(B+D')(B'+D)$",
+      "$(B+D)(B'+D')$",
+      "$(A+D')(B'+D)$",
+      "$(B+D')(A'+D)$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Group the 0s."
+    ],
+    "explanation": [
+      "The 0s form groups $B'D$ (4,6,12,14 with $D=0$, $B=1$) and $BD'$ type pairs: $F' = BD' + B'D$."
+    ]
+  },
+  {
+    "question_text": "Which inputs of this $F(A,B,C,D)$ can be eliminated?\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 1 | X | 0 |\n| **11** | 0 | 1 | 1 | 0 |\n| **10** | X | 0 | 0 | 1 |",
+    "options": [
+      "$A$ and $C$",
+      "$B$ and $D$",
+      "$A$ only",
+      "None"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Minimize first."
+    ],
+    "explanation": [
+      "$F = B'D' + BD$ does not use $A$ or $C$."
+    ]
+  },
+  {
+    "question_text": "A circuit converts a 4-bit unsigned binary number to 5421-BCD (two digits). $y_1y_0$ are the two lowest output bits. Which lists $y_1y_0$ for inputs 0 to 15?",
+    "options": [
+      "`00 01 10 11 00 00 01 10 11 00 00 01 10 11 00 00`",
+      "`00 01 10 11 00 01 10 11 00 01 00 01 10 11 00 01`",
+      "`00 01 10 11 00 01 10 11 00 01 10 11 00 01 10 11`",
+      "`00 01 10 11 00 00 01 10 11 00 01 10 11 00 00 01`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "In 5421 code, digits 5–9 are 1000, 1001, 1010, 1011, 1100."
+    ],
+    "explanation": [
+      "Only the units digit matters: its code's low bits are 00,01,10,11,00 for 0–4 and again 00,01,10,11,00 for 5–9."
+    ]
+  },
+  {
+    "question_text": "| A B C | $f_2$ | $f_1$ | $f_0$ |\n|---|---|---|---|\n| 000 | 1 | 1 | 0 |\n| 001 | 0 | 1 | 1 |\n| 010 | 1 | 0 | 1 |\n| 011 | 1 | 0 | 0 |\n| 100 | 0 | 1 | 0 |\n| 101 | 0 | 1 | 1 |\n| 110 | 1 | 0 | 0 |\n| 111 | 1 | 0 | 0 |\n\nWhich are the minimal expressions for $f_2, f_1, f_0$?",
+    "options": [
+      "$f_2 = A'C' + B$, $f_1 = B'$, $f_0 = B'C + A'BC'$",
+      "$f_2 = A'C + B$, $f_1 = B'$, $f_0 = B'C + BC'$",
+      "$f_2 = A' + B$, $f_1 = B'$, $f_0 = B'C + A'BC'$",
+      "$f_2 = A'C' + B$, $f_1 = A' + B'$, $f_0 = B'C + A'B$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Use a 3-variable K-map for each output."
+    ],
+    "explanation": [
+      "$f_1$ is 1 exactly when $B=0$."
+    ]
+  },
+  {
+    "question_text": "| A B C | $f_2$ | $f_1$ | $f_0$ |\n|---|---|---|---|\n| 000 | 1 | 1 | 0 |\n| 001 | 0 | 1 | 1 |\n| 010 | 1 | 0 | 1 |\n| 011 | 1 | 0 | 0 |\n| 100 | 0 | 1 | 0 |\n| 101 | 0 | 1 | 1 |\n| 110 | 1 | 0 | 0 |\n| 111 | 1 | 0 | 0 |\n\n$f_0$ is built with one 4-to-1 MUX (selects $AB$) and an inverter. What are $I_0, I_1, I_2, I_3$?",
+    "options": [
+      "$C,\\ C',\\ C,\\ 0$",
+      "$C',\\ C,\\ C,\\ 0$",
+      "$C,\\ C,\\ C',\\ 0$",
+      "$C,\\ C',\\ C,\\ 1$"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Compare $f_0$ with $C$ in each pair of rows."
+    ],
+    "explanation": [
+      "Rows $AB = 00, 01, 10, 11$ give $C$, $C'$, $C$, 0."
+    ]
+  },
+  {
+    "question_text": "A half adder has delay 4 ns to $S$ and 2 ns to $C$; other gates take 3 ns. A full adder is built from two half adders and an OR gate.\n\nWhat are the worst-case delays from the inputs to $S$ and to $C_{out}$?",
+    "options": [
+      "$S$: 8 ns, $C_{out}$: 9 ns",
+      "$S$: 8 ns, $C_{out}$: 5 ns",
+      "$S$: 4 ns, $C_{out}$: 7 ns",
+      "$S$: 8 ns, $C_{out}$: 11 ns"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Trace $A$ through both half adders."
+    ],
+    "explanation": [
+      "$A \\to S_1$ (4) $\\to C_2$ (2) $\\to$ OR (3) = 9 ns; $S$ goes through two sum outputs."
+    ]
+  },
+  {
+    "question_text": "A half adder has delay 4 ns to $S$ and 2 ns to $C$; other gates take 3 ns. A full adder is built from two half adders and an OR gate.\n\nWhat is the worst-case delay of a 3-bit ripple-carry adder built from these full adders?",
+    "options": [
+      "19 ns",
+      "27 ns",
+      "24 ns",
+      "15 ns"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Later stages only add the carry-in to carry-out delay."
+    ],
+    "explanation": [
+      "$9 + 5 + 5 = 19$ ns."
+    ]
+  }
+]

@@ -1,0 +1,393 @@
+[
+  {
+    "question_text": "A ripple counter is a counter that:",
+    "options": [
+      "Works asynchronously by using each bit as a clock to the next bit",
+      "Works synchronously but passes the carry from one bit to the next",
+      "Works synchronously or asynchronously",
+      "Counts up synchronously and down asynchronously",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "What clocks the second flip-flop?"
+    ],
+    "explanation": [
+      "Each stage is clocked by the previous stage's output."
+    ]
+  },
+  {
+    "question_text": "To **set** the latch shown (make $Q \\leftarrow 1$), apply:\n\n![latch diagram](assets/232_final/latch.webp)",
+    "options": [
+      "$X=0$, $Y=1$, $Z=1$",
+      "$X=1$, $Y=0$, $Z=0$",
+      "$X=1$, $Y=1$, $Z=0$",
+      "$X=0$, $Y=1$, $Z=0$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Work out what each AND gate feeds into the cross-coupled pair."
+    ],
+    "explanation": [
+      "These values drive only the set side of the latch."
+    ]
+  },
+  {
+    "question_text": "A sequential circuit with 5 states needs ___ flip-flops and has ___ unused states.",
+    "options": [
+      "3 flip-flops, 3 unused",
+      "5 flip-flops, 3 unused",
+      "3 flip-flops, 5 unused",
+      "8 flip-flops, 5 unused",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "Find the smallest power of two at least 5."
+    ],
+    "explanation": [
+      "$2^3 = 8$ codes, 5 used."
+    ]
+  },
+  {
+    "question_text": "The circuit shown is:\n\n![moore diagram](assets/232_final/moore.webp)",
+    "options": [
+      "A synchronous Moore circuit with active-low asynchronous reset",
+      "A synchronous Moore circuit with active-high asynchronous reset",
+      "A synchronous Mealy circuit with active-low asynchronous reset",
+      "A negative-edge-triggered Mealy circuit with active-low asynchronous reset"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Does the output gate see the input directly?"
+    ],
+    "explanation": [
+      "The output is formed from the flip-flops only, and the reset bubbles make reset active low."
+    ]
+  },
+  {
+    "question_text": "How many unused states does this circuit have?\n\n![moore diagram](assets/232_final/moore.webp)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Look at the next-state equations $D_A = x B$, $D_B = x$."
+    ],
+    "explanation": [
+      "A can become 1 only together with B, so state $AB = 10$ is never entered from reset."
+    ]
+  },
+  {
+    "question_text": "True or false? A serial adder (operands arriving one bit at a time) can be built using only combinational circuits.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "What must be remembered between bits?"
+    ],
+    "explanation": [
+      "The carry has to be stored, which needs memory. (The paper asks this twice, as items 6 and 9.)"
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Setting $S_1S_0 = 11$ selects parallel load in this universal register. If $Q_3Q_2Q_1Q_0 = 1010$ initially, after 2 clock cycles it is:\n\n![universal diagram](assets/232_final/universal.webp)",
+    "options": [
+      "$0000$",
+      "$1010$",
+      "$0101$",
+      "$1111$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "$D_0 = D_2 = Q_0 \\oplus Q_1$ and $D_1 = D_3 = Q_2 \\oplus Q_3$."
+    ],
+    "explanation": [
+      "Cycle 1: both XORs are 1, giving 1111. Cycle 2: both XORs are 0, giving 0000."
+    ]
+  },
+  {
+    "question_text": "The circuit shown is a:\n\n![ripple diagram](assets/232_final/ripple.webp)",
+    "options": [
+      "3-bit down counter with enable",
+      "3-bit shift-right register with enable",
+      "3-bit shift-left register with enable",
+      "3-bit parallel-load register",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "What clocks the second and third flip-flops?"
+    ],
+    "explanation": [
+      "With En = 1 each flip-flop toggles, and each is clocked by a rising edge of the bit below it, so the value counts down."
+    ]
+  },
+  {
+    "question_text": "A circuit's output changes even while its inputs are held constant. It is most likely a:",
+    "options": [
+      "Sequential circuit",
+      "Combinational circuit",
+      "Mealy sequential machine",
+      "Moore combinational machine",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "What can change the output besides the inputs?"
+    ],
+    "explanation": [
+      "Internal state changes with the clock."
+    ]
+  },
+  {
+    "question_text": "A sequential circuit's output never changes in the middle of a clock cycle, even when the input changes. It is most likely a:",
+    "options": [
+      "Moore model circuit",
+      "Mealy model circuit"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Which output depends only on the state?"
+    ],
+    "explanation": [
+      "A Moore output changes only when the state does."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "A circuit detects a 1 in the middle of six zeros ($0001000$) in a serial input. What is the minimum number of states?",
+    "options": [
+      "None of the above",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "Every matched prefix needs its own state."
+    ],
+    "explanation": [
+      "A Mealy detector for a 7-bit pattern needs 7 states."
+    ]
+  },
+  {
+    "question_text": "A circuit reads 4-bit groups serially. If a group has an even number of 1s it outputs 1; after each group it returns to the reset state. What is the minimum number of states (Mealy)?",
+    "options": [
+      "7 states",
+      "4 states",
+      "5 states",
+      "9 states",
+      "11 states"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "Remember how many bits you have seen and their parity."
+    ],
+    "explanation": [
+      "One reset state, then even and odd parity after 1, 2 and 3 bits: $1+2+2+2 = 7$. The fourth bit produces the output and returns to reset. **The printed key marks 9, which is not minimal.**"
+    ]
+  },
+  {
+    "question_text": "A sequential circuit has 3 inputs, 4 flip-flops and 5 outputs. What is the maximum number of transition arrows leaving any state?",
+    "options": [
+      "8",
+      "3",
+      "4",
+      "16",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "One arrow per input combination."
+    ],
+    "explanation": [
+      "$2^3 = 8$."
+    ]
+  },
+  {
+    "question_text": "A 4-bit synchronous binary counter has a 32 MHz clock. The frequency of $Q_2$ is:",
+    "options": [
+      "4 MHz",
+      "2 MHz",
+      "8 MHz",
+      "16 MHz",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Each bit halves the frequency."
+    ],
+    "explanation": [
+      "$32/2^3 = 4$ MHz."
+    ]
+  },
+  {
+    "question_text": "| $A\\,B\\,X$ | $A^+ B^+$ | $Y$ |\n|---|---|---|\n| 000 | 00 | 1 |\n| 001 | 01 | 0 |\n| 010 | 01 | 0 |\n| 011 | 11 | 1 |\n| 100 | 00 | 0 |\n| 101 | 00 | 0 |\n| 110 | 01 | 1 |\n| 111 | 00 | 1 |\n\nThis circuit (input $X$, output $Y$) was designed as a:",
+    "options": [
+      "Mealy model circuit with 3 states",
+      "Moore model circuit with 4 states",
+      "Mealy model circuit with 4 states",
+      "Moore model circuit with 3 states",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Is $AB = 10$ ever a next state?"
+    ],
+    "explanation": [
+      "$Y$ depends on $X$ (Mealy), and state 10 is never entered."
+    ]
+  },
+  {
+    "question_text": "In the state diagram shown, what is the minimum number of clock cycles to go from state B to state A?\n\n![fsm diagram](assets/232_final/fsm.webp)",
+    "options": [
+      "2 cycles",
+      "1 cycle",
+      "3 cycles",
+      "4 cycles",
+      "5 cycles"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Follow the arrows; is there a direct B→A arc?"
+    ],
+    "explanation": [
+      "B goes to C, then C goes to A."
+    ]
+  },
+  {
+    "question_text": "Using the same diagram, starting in state A with input sequence $0,1,1,1,0$, the output sequence is:\n\n![fsm diagram](assets/232_final/fsm.webp)",
+    "options": [
+      "$0,0,0,0,0$",
+      "$0,1,1,0,1$",
+      "$0,1,0,1,0$",
+      "$1,1,1,1,1$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Trace one arc per input bit."
+    ],
+    "explanation": [
+      "None of the arcs taken has output 1."
+    ]
+  },
+  {
+    "question_text": "```verilog\nmodule multi_reg #(parameter n = 16) (output reg [n-1:0] Q,\n    input [n-1:0] Din, input [1:0] S, input SI, Clock, Reset);\n  always @(posedge Clock)\n  begin\n    if (Reset) Q <= 0;\n    else case (S)\n      2'b01: Q <= Din;\n      2'b10: Q <= {Q[n-2:0], SI};\n      2'b11: Q <= {Q[0], Q[n-1:1]};\n    endcase\n  end\nendmodule\n```\n\nThis register is:",
+    "options": [
+      "Positive edge-triggered with synchronous reset",
+      "Positive edge-triggered with asynchronous reset",
+      "Negative edge-triggered with synchronous reset",
+      "Negative edge-triggered with asynchronous reset",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Check the sensitivity list."
+    ],
+    "explanation": [
+      "Only `posedge Clock` is listed, so reset is sampled at the clock edge."
+    ]
+  },
+  {
+    "question_text": "```verilog\nmodule multi_reg #(parameter n = 16) (output reg [n-1:0] Q,\n    input [n-1:0] Din, input [1:0] S, input SI, Clock, Reset);\n  always @(posedge Clock)\n  begin\n    if (Reset) Q <= 0;\n    else case (S)\n      2'b01: Q <= Din;\n      2'b10: Q <= {Q[n-2:0], SI};\n      2'b11: Q <= {Q[0], Q[n-1:1]};\n    endcase\n  end\nendmodule\n```\n\nWhen `S = 00`, the register:",
+    "options": [
+      "Does nothing",
+      "Shifts and inserts SI",
+      "Rotates",
+      "Loads in parallel",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Is there a case item for 00?"
+    ],
+    "explanation": [
+      "With no matching item, `Q` keeps its value."
+    ]
+  },
+  {
+    "question_text": "```verilog\nmodule multi_reg #(parameter n = 16) (output reg [n-1:0] Q,\n    input [n-1:0] Din, input [1:0] S, input SI, Clock, Reset);\n  always @(posedge Clock)\n  begin\n    if (Reset) Q <= 0;\n    else case (S)\n      2'b01: Q <= Din;\n      2'b10: Q <= {Q[n-2:0], SI};\n      2'b11: Q <= {Q[0], Q[n-1:1]};\n    endcase\n  end\nendmodule\n```\n\nFor which `S` does the register shift and insert `SI`, and into which bit?",
+    "options": [
+      "S = 10, into Q0",
+      "S = 11, into Qn",
+      "S = 01, into Qn",
+      "S = 01, into Q0",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Find `SI` in the case items."
+    ],
+    "explanation": [
+      "`{Q[n-2:0], SI}` puts `SI` in the least significant bit."
+    ]
+  },
+  {
+    "question_text": "```verilog\nmodule multi_reg #(parameter n = 16) (output reg [n-1:0] Q,\n    input [n-1:0] Din, input [1:0] S, input SI, Clock, Reset);\n  always @(posedge Clock)\n  begin\n    if (Reset) Q <= 0;\n    else case (S)\n      2'b01: Q <= Din;\n      2'b10: Q <= {Q[n-2:0], SI};\n      2'b11: Q <= {Q[0], Q[n-1:1]};\n    endcase\n  end\nendmodule\n```\n\nTo load an integer and then multiply it by 2, apply the sequence of `S` values:",
+    "options": [
+      "01, then 10",
+      "00, then 01",
+      "10, then 11",
+      "11, then 00",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Multiplying by 2 is a left shift."
+    ],
+    "explanation": [
+      "01 loads, 10 shifts left (with `SI = 0`)."
+    ]
+  },
+  {
+    "question_text": "```verilog\nmodule multi_reg #(parameter n = 16) (output reg [n-1:0] Q,\n    input [n-1:0] Din, input [1:0] S, input SI, Clock, Reset);\n  always @(posedge Clock)\n  begin\n    if (Reset) Q <= 0;\n    else case (S)\n      2'b01: Q <= Din;\n      2'b10: Q <= {Q[n-2:0], SI};\n      2'b11: Q <= {Q[0], Q[n-1:1]};\n    endcase\n  end\nendmodule\n```\n\nTo replace the rotation with an arithmetic right shift, which change is needed?",
+    "options": [
+      "`2'b11: Q <= {Q[n-1], Q[n-1:1]};`",
+      "`2'b01: Q <= Q;`",
+      "`2'b01: Q <= {Q[n-2:0], Q[n-1]};`",
+      "`2'b01: Q <= {Q[n-1], Q[n-2:0]};`",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "An arithmetic shift keeps the sign bit."
+    ],
+    "explanation": [
+      "Replace the `2'b11` line so the old MSB is copied into the new MSB."
+    ]
+  }
+]

@@ -1,0 +1,462 @@
+[
+  {
+    "question_text": "Represent $(110)_{10}$ in base 2.",
+    "options": [
+      "$1101110$",
+      "$1110110$",
+      "$1101010$",
+      "$1111010$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "$127 = 1111111_2$."
+    ],
+    "explanation": [
+      "$110 = 64+32+8+4+2$."
+    ]
+  },
+  {
+    "question_text": "Represent $(E9)_{16}$ in base 4.",
+    "options": [
+      "$3221$",
+      "$3122$",
+      "$3212$",
+      "$1411$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Each hex digit is two base-4 digits."
+    ],
+    "explanation": [
+      "$E = 32_4$ and $9 = 21_4$."
+    ]
+  },
+  {
+    "question_text": "Represent $(42)_{10}$ in base 5.",
+    "options": [
+      "$132$",
+      "$231$",
+      "$82$",
+      "$142$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Divide by 5 repeatedly and read remainders backwards."
+    ],
+    "explanation": [
+      "$42 = 1\\cdot 25 + 3\\cdot 5 + 2$."
+    ]
+  },
+  {
+    "question_text": "$(0.7)_{10}$ is written in binary with 3 fraction bits (truncated). Give the representation and the error (actual minus represented).",
+    "options": [
+      "$0.101$, error $0.075$",
+      "$0.110$, error $-0.05$",
+      "$0.101$, error $0.2$",
+      "$0.011$, error $0.325$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Multiply by 2 three times."
+    ],
+    "explanation": [
+      "The bits are 1, 0, 1, so the value is $0.625$ and the error is $0.7-0.625$."
+    ]
+  },
+  {
+    "question_text": "$(0.E)_{16}$ in decimal is:",
+    "options": [
+      "$0.875$",
+      "$0.14$",
+      "$0.8125$",
+      "$0.9375$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "$E$ is 14."
+    ],
+    "explanation": [
+      "$14/16 = 0.875$."
+    ]
+  },
+  {
+    "question_text": "What is the largest value with three integer and two fraction digits in radix 8?",
+    "options": [
+      "$8^3 - 8^{-2}$",
+      "$8^3 - 1$",
+      "$8^5 - 1$",
+      "$8^3 - 8^2$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "One smallest step below $8^3$."
+    ],
+    "explanation": [
+      "The step is $8^{-2}$."
+    ]
+  },
+  {
+    "question_text": "Add $(01110111)_2 + (11011011)_2$ in 8 bits.",
+    "options": [
+      "$01010010$ with an end carry out",
+      "$01010010$ with no carry out",
+      "$10101100$ with an end carry out",
+      "$01010110$ with an end carry out"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Track the carry out of bit 7."
+    ],
+    "explanation": [
+      "$119+219 = 338 = 256 + 82$."
+    ]
+  },
+  {
+    "question_text": "Compute $(C10)_{16} - (9BA)_{16}$.",
+    "options": [
+      "$256$ with no end borrow",
+      "$256$ with an end borrow",
+      "$266$ with no end borrow",
+      "$346$ with no end borrow"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Borrowing in hex adds 16."
+    ],
+    "explanation": [
+      "$3088 - 2490 = 598 = 256_{16}$, and the minuend is larger."
+    ]
+  },
+  {
+    "question_text": "Convert $(13)_{10}$ to BCD 8421.",
+    "options": [
+      "$0001\\,0011$",
+      "$1101$",
+      "$0100\\,0110$",
+      "$0001\\,0101$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Code each digit."
+    ],
+    "explanation": [
+      "$1 \\to 0001$, $3 \\to 0011$."
+    ]
+  },
+  {
+    "question_text": "Convert the BCD number $(0100\\,1001)_{8421}$ to Excess-3.",
+    "options": [
+      "$0111\\,1100$",
+      "$0100\\,1100$",
+      "$0111\\,1001$",
+      "$0001\\,0110$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Add $0011$ to each digit."
+    ],
+    "explanation": [
+      "$0100+0011 = 0111$ and $1001+0011 = 1100$."
+    ]
+  },
+  {
+    "question_text": "With **odd**-parity error detection, the number of 1s received is odd. What can you conclude?",
+    "options": [
+      "No error is detected, but one may have happened",
+      "An error definitely happened",
+      "No error happened",
+      "A single-bit error happened and can be corrected"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Think about two bits flipping."
+    ],
+    "explanation": [
+      "An even number of flipped bits keeps the parity odd, so parity cannot rule out errors."
+    ]
+  },
+  {
+    "question_text": "With **even**-parity error detection, the number of 1s received is odd. What can you conclude?",
+    "options": [
+      "An error was detected and definitely happened",
+      "No error is detected, but one may have happened",
+      "No error happened",
+      "Exactly two bits were flipped"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "A correct word has an even count."
+    ],
+    "explanation": [
+      "An odd count can only come from a corrupted word (an odd number of flips)."
+    ]
+  },
+  {
+    "question_text": "7-bit ASCII characters are sent with an **odd** parity bit as the most significant bit. ASCII `a` is $61_{16}$ and `A` is $41_{16}$. Decode the received message $(78\\;4F\\;CB\\;21)_{16}$, writing `_` for a character with a parity error.",
+    "options": [
+      "`_OK_`",
+      "`xO_!`",
+      "`_Ok_`",
+      "`xOK!`"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Count the 1s in each byte, then drop the parity bit."
+    ],
+    "explanation": [
+      "$78$ and $21$ have an even number of 1s, so both are errors. $4F$ gives `O`; $CB$ without its parity bit is $4B$, `K`. (The printed key writes $6B$ for that byte but also reads it as K.)"
+    ]
+  },
+  {
+    "question_text": "Which equation represents the output $F$?\n\n![circuit diagram](assets/261_major1/circuit.webp)",
+    "options": [
+      "$F = C'(A+B) + (A+B)'$",
+      "$F = [C'(A+B) + (A+B)]'$",
+      "$F = C'[(A+B) + (A+B)']$",
+      "$F = C'(A+B) + (A'+B')$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "The OR gate feeds both the AND and an inverter."
+    ],
+    "explanation": [
+      "The AND gives $C'(A+B)$ and the inverter gives $(A+B)'$; the final OR adds them."
+    ]
+  },
+  {
+    "question_text": "Which minterms make $G = (AB' + C') \\oplus (A+B)$ equal to 1?",
+    "options": [
+      "$\\sum m(0,3,7)$",
+      "$\\sum m(0,3,6,7)$",
+      "$\\sum m(1,2,4,5,6)$",
+      "$\\sum m(0,7)$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Fill the two sides of the XOR for all 8 rows."
+    ],
+    "explanation": [
+      "They differ only in rows 000, 011 and 111."
+    ]
+  },
+  {
+    "question_text": "Minimize $F_1 = A'BCE' + ABDE' + BC'DE' + BDE$.",
+    "options": [
+      "$A'BCE' + BD$",
+      "$A'BC + BD$",
+      "$BCE' + BD$",
+      "$A'BCE' + BDE$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Try the consensus theorem, then absorption."
+    ],
+    "explanation": [
+      "Adding the consensus $BCDE'$ lets the three $D E'$ terms collapse to $BDE'$; with $BDE$ that gives $BD$."
+    ]
+  },
+  {
+    "question_text": "Minimize $F_2 = (A+B)(A+C)(A'+BC) + B'CD + CE + B'D'E'$.",
+    "options": [
+      "$C + B'D'E'$",
+      "$BC + B'D'E'$",
+      "$C + D'E'$",
+      "$AC + B'D'E'$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "First simplify $(A+BC)(A'+BC)$."
+    ],
+    "explanation": [
+      "$(A+BC)(A'+BC) = BC$. Then $BC + B'CD + CE = C(B+D+E)$, and together with $B'D'E' = (B+D+E)'$ this becomes $C + B'D'E'$."
+    ]
+  },
+  {
+    "question_text": "Find the complement of $F_3 = (B(A' + CE) + D)(E + G)$.",
+    "options": [
+      "$(B' + A(C'+E'))\\,D' + E'G'$",
+      "$(B' + A(C'+E')) + D' \\cdot E'G'$",
+      "$(B' + AC' + E')\\,D' + E' + G'$",
+      "$(B'A + C'E')\\,D' + E'G'$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "DeMorgan, keeping the grouping."
+    ],
+    "explanation": [
+      "Complement each level: AND becomes OR and each literal is inverted."
+    ]
+  },
+  {
+    "question_text": "$f = AB' + B(A+C)$, $g = \\sum m(0,2,4)$, $h = \\sum m(0,2,3,6)$. Express $f$ as a product of maxterms.",
+    "options": [
+      "$\\prod M(0,1,2)$",
+      "$\\prod M(3,4,5,6,7)$",
+      "$\\prod M(0,1,3)$",
+      "$\\prod M(5,6,7)$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Find where $f = 0$."
+    ],
+    "explanation": [
+      "$f = A + BC = \\sum m(3,4,5,6,7)$."
+    ]
+  },
+  {
+    "question_text": "$f = AB' + B(A+C)$, $g = \\sum m(0,2,4)$, $h = \\sum m(0,2,3,6)$. Which is $g'$ as a product of maxterms, written algebraically?",
+    "options": [
+      "$(A+B+C)(A+B'+C)(A'+B+C)$",
+      "$(A'+B'+C')(A'+B+C')(A+B'+C')$",
+      "$(A+B+C')(A+B'+C')(A'+B+C')$",
+      "$(A+B+C)(A+B'+C)(A'+B+C')$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "$g'$ is 0 exactly where $g$ is 1."
+    ],
+    "explanation": [
+      "$g' = \\prod M(0,2,4)$; in a maxterm a 0 bit appears uncomplemented."
+    ]
+  },
+  {
+    "question_text": "$f = AB' + B(A+C)$, $g = \\sum m(0,2,4)$, $h = \\sum m(0,2,3,6)$. Express $h + g$ as a product of maxterms.",
+    "options": [
+      "$\\prod M(1,5,7)$",
+      "$\\prod M(0,2)$",
+      "$\\prod M(1,3,5,7)$",
+      "$\\prod M(0,2,3,4,6)$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Take the union of the minterms first."
+    ],
+    "explanation": [
+      "$h+g = \\sum m(0,2,3,4,6)$."
+    ]
+  },
+  {
+    "question_text": "$f = AB' + B(A+C)$, $g = \\sum m(0,2,4)$, $h = \\sum m(0,2,3,6)$. Express $h\\cdot g'$ as a sum of minterms.",
+    "options": [
+      "$\\sum m(3,6)$",
+      "$\\sum m(0,2)$",
+      "$\\sum m(1,3,5,6,7)$",
+      "$\\sum m(3)$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Keep the minterms of $h$ that are not in $g$."
+    ],
+    "explanation": [
+      "$\\{0,2,3,6\\} - \\{0,2,4\\} = \\{3,6\\}$."
+    ]
+  },
+  {
+    "question_text": "For the circuit and gate delays shown, what are the critical path and its propagation delay?\n\n![path diagram](assets/261_major1/path.webp)",
+    "options": [
+      "$a$ or $b \\to G_1 \\to G_4 \\to G_6 \\to G_7$, 10 ns",
+      "$c$ or $d \\to G_2 \\to G_4 \\to G_6 \\to G_7$, 8.5 ns",
+      "$e$ or $f \\to G_3 \\to G_5 \\to G_6 \\to G_7$, 8.5 ns",
+      "$a$ or $b \\to G_1 \\to G_4 \\to G_7$, 6.5 ns"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Propagate the latest arrival time through every gate."
+    ],
+    "explanation": [
+      "$3.5 + 1.5 + 3.5 + 1.5 = 10$ ns."
+    ]
+  },
+  {
+    "question_text": "Which $(A,B,X)$ satisfy $(A\\oplus X)(B\\oplus X) + \\overline{(A\\oplus X)}\\cdot\\overline{(B\\oplus X)} = 1$?",
+    "options": [
+      "$(0,0,0), (0,0,1), (1,1,0), (1,1,1)$",
+      "$(0,1,0), (0,1,1), (1,0,0), (1,0,1)$",
+      "$(0,0,0), (1,1,1)$ only",
+      "All eight combinations"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "The left side is an XNOR."
+    ],
+    "explanation": [
+      "It is the XNOR of $A\\oplus X$ and $B\\oplus X$, which is 1 exactly when $A = B$, whatever $X$ is."
+    ]
+  },
+  {
+    "question_text": "$G(X,Y,Z,W) = \\sum m(0,1,4,5,7,8,10,12,13,14,15)$:\n\n| XY \\ ZW | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | 1 | 0 | 0 |\n| **01** | 1 | 1 | 1 | 0 |\n| **11** | 1 | 1 | 1 | 1 |\n| **10** | 1 | 0 | 0 | 1 |\n\nWhich are all the prime implicants?",
+    "options": [
+      "$Z'W'$, $X'Z'$, $YZ'$, $YW$, $XY$, $XW'$",
+      "$X'Z'$, $YW$, $XW'$",
+      "$Z'W'$, $X'Z'$, $YZ'$, $YW$, $XW'$",
+      "$Z'W'$, $X'Z'$, $YZ'$, $YW$, $XY$, $XW'$, $XZ$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Look for every maximal group of four."
+    ],
+    "explanation": [
+      "There are six maximal groups of four 1s."
+    ]
+  },
+  {
+    "question_text": "$G(X,Y,Z,W) = \\sum m(0,1,4,5,7,8,10,12,13,14,15)$:\n\n| XY \\ ZW | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | 1 | 0 | 0 |\n| **01** | 1 | 1 | 1 | 0 |\n| **11** | 1 | 1 | 1 | 1 |\n| **10** | 1 | 0 | 0 | 1 |\n\nWhich are the essential prime implicants?",
+    "options": [
+      "$X'Z'$, $YW$, $XW'$",
+      "$X'Z'$, $YW$, $XY$",
+      "$Z'W'$, $X'Z'$, $XW'$",
+      "$YZ'$, $YW$, $XW'$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Find 1s covered by one group only."
+    ],
+    "explanation": [
+      "Minterm 1 needs $X'Z'$, 7 needs $YW$ and 10 needs $XW'$."
+    ]
+  },
+  {
+    "question_text": "$G(X,Y,Z,W) = \\sum m(0,1,4,5,7,8,10,12,13,14,15)$:\n\n| XY \\ ZW | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | 1 | 0 | 0 |\n| **01** | 1 | 1 | 1 | 0 |\n| **11** | 1 | 1 | 1 | 1 |\n| **10** | 1 | 0 | 0 | 1 |\n\nWhich are all the minimal sum-of-products forms?",
+    "options": [
+      "Only $X'Z' + YW + XW'$",
+      "$X'Z' + YW + XW'$ and $Z'W' + YW + XY$",
+      "Only $X'Z' + YW + XY + XW'$",
+      "Only $Z'W' + X'Z' + YW$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Check what the essential terms leave uncovered."
+    ],
+    "explanation": [
+      "The three essential prime implicants already cover every 1."
+    ]
+  }
+]

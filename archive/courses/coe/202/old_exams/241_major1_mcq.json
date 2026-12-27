@@ -1,0 +1,392 @@
+[
+  {
+    "question_text": "Given $A = (11001100)_2$ and $B = (11111101)_2$, compute $A - B$ in binary. Is there a final borrow?",
+    "options": [
+      "$11001111$, with a final borrow",
+      "$11001111$, without a final borrow",
+      "$00110001$, without a final borrow",
+      "$11001001$, with a final borrow"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Compare the sizes of $A$ and $B$ first."
+    ],
+    "explanation": [
+      "$A = 204$ and $B = 253$. Since $A<B$, the subtraction needs a borrow out of the top bit and the 8-bit result is $204 - 253 + 256 = 207 = (11001111)_2$. ($00110001$ is $B-A$.)"
+    ]
+  },
+  {
+    "question_text": "Given $A = (10111)_2$ and $B = (110101)_2$, compute $A + B$. Is there a final carry?",
+    "options": [
+      "$001100$, with a final carry (that is, $1001100$)",
+      "$001100$, without a final carry",
+      "$101100$, without a final carry",
+      "$011100$, with a final carry"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Pad $A$ to six bits."
+    ],
+    "explanation": [
+      "$010111 + 110101 = 1\\,001100$. In decimal $23 + 53 = 76 = 64 + 12$, so the six-bit result is $001100$ and a carry comes out."
+    ]
+  },
+  {
+    "question_text": "$(1010)_2 \\times (1101)_2 = $ ?",
+    "options": [
+      "$(10000010)_2$",
+      "$(1111010)_2$",
+      "$(10010010)_2$",
+      "$(10000110)_2$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Add shifted copies of $1010$, one for each 1 in $1101$."
+    ],
+    "explanation": [
+      "The partial products are $1010$, $101000$ and $1010000$. Their sum is $10000010_2 = 130 = 10 \\times 13$."
+    ]
+  },
+  {
+    "question_text": "Which row gives the binary, octal and Excess-3 forms of decimal $169$?",
+    "options": [
+      "Binary $10101001$, octal $251$, Excess-3 $0100\\,1001\\,1100$",
+      "Binary $10101001$, octal $251$, Excess-3 $0001\\,0110\\,1001$",
+      "Binary $10101001$, octal $521$, Excess-3 $0100\\,1001\\,1100$",
+      "Binary $10011001$, octal $231$, Excess-3 $0100\\,1001\\,1100$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Excess-3 encodes each decimal digit plus 3."
+    ],
+    "explanation": [
+      "$169 = 128+32+8+1 = 10101001_2$. Grouping by threes gives $251_8$. Excess-3 encodes $4, 9, 12$: $0100\\,1001\\,1100$. ($0001\\,0110\\,1001$ is plain BCD.)"
+    ]
+  },
+  {
+    "question_text": "Convert $(1000001.11)_2$ to decimal and hexadecimal.",
+    "options": [
+      "$65.75$ and $41.C$",
+      "$65.75$ and $41.3$",
+      "$65.3$ and $41.C$",
+      "$129.75$ and $81.C$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Group bits in fours, starting at the binary point."
+    ],
+    "explanation": [
+      "Integer part: $64+1=65$; fraction: $0.5+0.25=0.75$. Grouping $0100\\,0001.1100$ gives $41.C_{16}$."
+    ]
+  },
+  {
+    "question_text": "Convert $(2C.8)_{16}$ to octal.",
+    "options": [
+      "$54.4$",
+      "$54.1$",
+      "$44.4$",
+      "$130.4$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Go through binary."
+    ],
+    "explanation": [
+      "$2C.8_{16} = 0010\\,1100.1000_2 = 101\\,100.100_2 = 54.4_8$."
+    ]
+  },
+  {
+    "question_text": "What is the minimum number of bits needed to number 300 books (0 to 299) in binary, and in Excess-3 code?",
+    "options": [
+      "9 bits in binary, 12 bits in Excess-3",
+      "9 bits in binary, 9 bits in Excess-3",
+      "8 bits in binary, 12 bits in Excess-3",
+      "300 bits in binary, 12 bits in Excess-3"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Excess-3 spends four bits on every decimal digit."
+    ],
+    "explanation": [
+      "$2^8 = 256 < 300 \\le 2^9$, so binary needs 9 bits. The largest number, 299, has three decimal digits, so Excess-3 needs $3 \\times 4 = 12$ bits."
+    ]
+  },
+  {
+    "question_text": "Find the base $x$ for which $(22)_4 + (13)_5 = (30)_x$.",
+    "options": [
+      "$6$",
+      "$5$",
+      "$7$",
+      "$9$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Convert both sides to decimal."
+    ],
+    "explanation": [
+      "$22_4 = 10$ and $13_5 = 8$, so $18 = 3x$ and $x = 6$."
+    ]
+  },
+  {
+    "question_text": "Which sum-of-products expression gives $F$ in this circuit?\n\n![circuit diagram](assets/241_major1/circuit.webp)",
+    "options": [
+      "$F = A'B'C' + AC + BC$",
+      "$F = A'B'C' + AB + C$",
+      "$F = (A+B)C$",
+      "$F = A'B' + AC + BC$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Name the two inputs of the final XNOR, then split on whether $A+B+C$ is 0."
+    ],
+    "explanation": [
+      "$F = \\overline{(A+B+C)' \\oplus ((A+B)C)'}$. When $A=B=C=0$ both XNOR inputs are 1, so $F=1$. Otherwise the NOR gives 0 and $F = (A+B)C = AC+BC$. Hence $F = A'B'C' + AC + BC$."
+    ]
+  },
+  {
+    "question_text": "The ASCII code of `A` is $41_{16}$ and of `a` is $61_{16}$. What is the word `Add` in ASCII (hex)?",
+    "options": [
+      "$41\\;64\\;64$",
+      "$41\\;44\\;44$",
+      "$61\\;64\\;64$",
+      "$41\\;63\\;63$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Letters are numbered consecutively; `d` is the fourth."
+    ],
+    "explanation": [
+      "`A` is $41$. Lowercase `d` is three after `a`: $61+3 = 64$."
+    ]
+  },
+  {
+    "question_text": "Give the truth table of $F(A,B,C) = (A'BC + (A+C)') \\oplus B$ as a list of minterms.",
+    "options": [
+      "$F = \\sum m(0,6,7)$",
+      "$F = \\sum m(0,2,3)$",
+      "$F = \\sum m(1,4,5)$",
+      "$F = \\sum m(0,2,3,6,7)$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Evaluate the parenthesis first, then invert it in the rows where $B=1$."
+    ],
+    "explanation": [
+      "The parenthesis is 1 for minterms 0, 2 (from $(A+C)' = A'C'$) and 3 (from $A'BC$). XOR with $B$ flips rows 2, 3, 6, 7, leaving $\\sum m(0,6,7)$."
+    ]
+  },
+  {
+    "question_text": "An even parity bit is added at the most significant position of every 8 bits of $(D63F)_{16}$. What is transmitted, written as two 9-bit words in hex?",
+    "options": [
+      "$1D6$ and $03F$",
+      "$0D6$ and $13F$",
+      "$1D6$ and $13F$",
+      "$D6$ and $13F$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Count the 1s in $D6$ and in $3F$."
+    ],
+    "explanation": [
+      "$D6 = 11010110$ has five 1s, so its parity bit is 1: $1D6$. $3F = 00111111$ has six 1s, so its parity bit is 0: $03F$."
+    ]
+  },
+  {
+    "question_text": "Minimize to the fewest literals (sum of products):\n\n$$(A+B'C)(A'+D) + (A'C+C'D')(A+C'D)$$",
+    "options": [
+      "$A'B'C + AC' + AD$",
+      "$AD + B'CD + C'D'$",
+      "$AD + A'B'C + A'C'D'$",
+      "$AD + A'B'C + C'D$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Multiply out both halves and drop the terms containing $XX'$."
+    ],
+    "explanation": [
+      "$(A+B'C)(A'+D) = AD + A'B'C + B'CD$ and $(A'C+C'D')(A+C'D) = AC'D'$. $B'CD$ is the consensus of $AD$ and $A'B'C$, so it drops. Then $AD + AC'D' = A(D + C') = AD + AC'$."
+    ]
+  },
+  {
+    "question_text": "Minimize $AB + A'CD' + BC'D'$ to the fewest literals (sum of products).",
+    "options": [
+      "$A'CD' + AB + BD'$",
+      "$AB + A'CD' + C'D'$",
+      "$AB + CD' + BD'$",
+      "$B + A'CD'$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Combine $AB$ with $BC'D'$, then use the consensus theorem."
+    ],
+    "explanation": [
+      "$AB + BC'D' = B(A + C'D')$, and with $A'CD'$ present the term $BC'D'$ can be traded for $BD'$: $AB + A'CD' + BD'$. A K-map shows no cheaper cover."
+    ]
+  },
+  {
+    "question_text": "True or false: there are values of $A$ and $B$ that make $(AB' + A'B)\\cdot\\big((AB)\\cdot(AB)'\\big) = 1$.",
+    "options": [
+      "False",
+      "True"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Look at the second factor on its own."
+    ],
+    "explanation": [
+      "$(AB)\\cdot(AB)' = X X' = 0$, so the left side is 0 for every $A$, $B$."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Find the complement of $F = AB' + C(DE + H')$ without simplifying.",
+    "options": [
+      "$F' = (A'+B)\\,(C' + (D'+E')H)$",
+      "$F' = (A'+B) + C'\\,(D'+E')H$",
+      "$F' = (A'+B)\\,(C' + D' + E' + H)$",
+      "$F' = (A'B)\\,(C' + (D'E')H)$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Apply DeMorgan from the outside in: swap AND/OR and complement each literal."
+    ],
+    "explanation": [
+      "$(AB')' = A'+B$ and $(C(DE+H'))' = C' + (D'+E')H$. The outer OR becomes an AND."
+    ]
+  },
+  {
+    "question_text": "$F(A,B,C,D) = A'CD' + BCD$. Which is its canonical form with the fewest terms?",
+    "options": [
+      "$\\sum m(2,6,7,15)$",
+      "$\\sum m(2,6,7,11)$",
+      "$\\sum m(2,3,7,15)$",
+      "$\\prod M(2,6,7,15)$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Expand each product over the missing variable."
+    ],
+    "explanation": [
+      "$A'CD'$ gives minterms 2 and 6; $BCD$ gives 7 and 15. Four minterms is shorter than twelve maxterms."
+    ]
+  },
+  {
+    "question_text": "$G(A,B,C,D) = (B+D)(A+C+D')$. Which is its canonical form with the fewest terms?",
+    "options": [
+      "$\\prod M(0,1,2,5,8,10)$",
+      "$\\sum m(0,1,2,5,8,10)$",
+      "$\\prod M(0,2,5,7,8,10)$",
+      "$\\prod M(1,2,5,8,10)$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Find where each sum term is 0."
+    ],
+    "explanation": [
+      "$B+D=0$ at 0, 2, 8, 10 and $A+C+D'=0$ at 1, 5. Six maxterms is shorter than ten minterms."
+    ]
+  },
+  {
+    "question_text": "For $F = A'CD' + BCD$, give $F'$ in the canonical form with the fewest terms.",
+    "options": [
+      "$\\prod M(2,6,7,15)$",
+      "$\\sum m(2,6,7,15)$",
+      "$\\prod M(0,1,3,4,5)$",
+      "$\\sum m(2,6,7)$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "The 0s of $F'$ are the 1s of $F$."
+    ],
+    "explanation": [
+      "$F = \\sum m(2,6,7,15)$, so $F' = \\prod M(2,6,7,15)$."
+    ]
+  },
+  {
+    "question_text": "Each XOR and XNOR gate has a 6 ns delay. What is the worst-case propagation delay of the circuit?\n\n![delay diagram](assets/241_major1/delay.webp)",
+    "options": [
+      "24 ns",
+      "18 ns",
+      "30 ns",
+      "12 ns"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Track the latest arrival time at each gate output."
+    ],
+    "explanation": [
+      "First XOR: 6 ns; XOR with $C$: 12 ns; XNOR of those two: 18 ns; XNOR of $B$, $D$: 6 ns; final XOR: $18+6 = 24$ ns."
+    ]
+  },
+  {
+    "question_text": "$F_3$ is given by this K-map:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | 0 | 0 | 1 |\n| **01** | 1 | 0 | 1 | 1 |\n| **11** | 0 | 1 | 1 | 0 |\n| **10** | 1 | 1 | 1 | 1 |\n\nWhich of these terms are **all** the prime implicants of $F_3$ among $A'D'$, $C'D'$, $BC$, $AB'$, $AD$, $B'D'$, $ABD$, $AC'D$, $A'BC$, $AB'D$, $BCD$, $A'BD'$?",
+    "options": [
+      "$A'D'$, $AB'$, $AD$, $B'D'$, $A'BC$, $BCD$",
+      "$A'D'$, $AB'$, $AD$, $B'D'$, $A'BC$",
+      "$A'D'$, $AB'$, $AD$, $A'BC$, $BCD$",
+      "$A'D'$, $BC$, $AB'$, $AD$, $B'D'$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "A prime implicant is a group of 1s that cannot be doubled."
+    ],
+    "explanation": [
+      "The maximal groups are $A'D'$, $B'D'$, $AB'$, $AD$, $A'BC$ and $BCD$. $BC$ is not an implicant because minterm 14 is 0. The other listed terms sit inside one of the six."
+    ]
+  },
+  {
+    "question_text": "$F_3$ is given by this K-map:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | 0 | 0 | 1 |\n| **01** | 1 | 0 | 1 | 1 |\n| **11** | 0 | 1 | 1 | 0 |\n| **10** | 1 | 1 | 1 | 1 |\n\nWhich are the **essential** prime implicants of $F_3$?",
+    "options": [
+      "$A'D'$, $AD$",
+      "$A'D'$, $BC$, $AD$",
+      "$A'D'$",
+      "$A'D'$, $AB'$, $AD$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Look for a 1 that only one prime implicant covers."
+    ],
+    "explanation": [
+      "Each essential prime implicant has a 1 that no other prime implicant covers: $A'D'$, $AD$."
+    ]
+  },
+  {
+    "question_text": "Find the simplest sum-of-products form of the function in this K-map:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | 1 | 1 | 1 |\n| **01** | 0 | 1 | 1 | 0 |\n| **11** | 0 | 0 | 0 | 0 |\n| **10** | 1 | 0 | 0 | 1 |",
+    "options": [
+      "$A'D + B'D'$",
+      "$A'B' + A'D + AB'D'$",
+      "$A'D + B'C'D' + B'CD'$",
+      "$A'B' + BD + AD'$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Use the four corners."
+    ],
+    "explanation": [
+      "$A'D$ covers 1, 3, 5, 7 and the corner group $B'D'$ covers 0, 2, 8, 10. All eight 1s are covered."
+    ]
+  }
+]

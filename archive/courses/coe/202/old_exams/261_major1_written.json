@@ -1,0 +1,22 @@
+[
+  {
+    "question_text": "Draw an **all-NOR**, minimum-gate implementation of $F = AB + A'B' + C$ using 2- and 3-input NOR gates. Show how an inverter is made from NOR.",
+    "solution": "Assuming $A'$, $B'$ are available:\n\n```\np = NOR(A', B')        # AB\nq = NOR(A, B)          # A'B'\nn = NOR(p, q, C)       # F'\nF = NOR(n, n)          # inverter\n```\n\nFour NOR gates. An inverter is a NOR with its inputs tied together. If only true inputs exist, two more NOR inverters produce $A'$ and $B'$.",
+    "section": "2"
+  },
+  {
+    "question_text": "Redraw this circuit using the minimum number of **2-input NAND** gates, without simplifying first.\n\n![nand diagram](assets/261_major1/nand.webp)",
+    "solution": "The circuit is $F = D\\,(AB + (B+C)') + (B+C)'$.\n\n```\nb  = NAND(B, B)\nc  = NAND(C, C)\ng1 = NAND(A, B)\ng2 = NAND(b, c)        # B + C\ng3 = NAND(g1, g2)      # AB + (B+C)'\ng4 = NAND(D, g3)\nF  = NAND(g4, g2)\n```\n\nSeven NAND gates, two of them inverters. The printed key takes $C'$ as an available input, which saves the inverter on $C$ (six gates).",
+    "section": "2"
+  },
+  {
+    "question_text": "Draw and fill the K-map of $F = (A+B+D)(A'+B+D)(B+C'+D)(B'+C'+D)$.",
+    "solution": "Each sum term marks its 0s; the map is below. (It simplifies to $F = D + BC'$.)\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 0 | 1 | 1 | 0 |\n| **01** | 1 | 1 | 1 | 0 |\n| **11** | 1 | 1 | 1 | 0 |\n| **10** | 0 | 1 | 1 | 0 |",
+    "section": "3"
+  },
+  {
+    "question_text": "Given $G(A,B,C,D) = \\sum m(0,1,2,5,9,14,15)$ with don't cares $\\sum d(3,7,10,13)$, minimize $G$ to the fewest literals in **product-of-sums** form.\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | 1 | X | 1 |\n| **01** | 0 | 1 | X | 0 |\n| **11** | 0 | X | 1 | 1 |\n| **10** | 0 | 1 | 0 | X |",
+    "solution": "Group the 0s (cells 4, 6, 8, 11, 12) to get $G'$, then complement. Either of these is accepted:\n\n$$G = (A+B'+D)(A'+C+D)(A'+B+C')$$\n\n$$G = (A+B'+D)(A'+C+D)(B+C'+D')$$",
+    "section": "3"
+  }
+]

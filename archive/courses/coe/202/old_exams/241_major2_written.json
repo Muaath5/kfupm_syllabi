@@ -1,0 +1,52 @@
+[
+  {
+    "question_text": "Module `Mod1(output Cout1, Cout0, Y, input Cin1, Cin0, X)` models the circuit shown.\n\nComplete the module, using gate primitives for `Cout0` and `assign` statements for `Y` and `Cout1`.\n\n![mod1 diagram](assets/241_major2/mod1.webp)",
+    "solution": "```verilog\nmodule Mod1 (output Cout1, Cout0, Y, input Cin1, Cin0, X);\n  not (w1, X);\n  and (w2, w1, Cin0);\n  xor (Cout0, w2, Cin1);\n  assign Y = X ~^ Cin0;\n  assign Cout1 = X | (Cin1 & Cin0);\nendmodule\n```",
+    "section": "5"
+  },
+  {
+    "question_text": "Three `Mod1` copies are chained as shown, with the first carry inputs tied to 0. Complete `module Mod2 (output Cout1, Cout0, Y2, Y1, Y0, input X2, X1, X0);`.\n\n![mod2 diagram](assets/241_major2/mod2.webp)",
+    "solution": "```verilog\nMod1 M1 (t1, t0, Y0, 1'b0, 1'b0, X0);\nMod1 M2 (t3, t2, Y1, t1, t0, X1);\nMod1 M3 (Cout1, Cout0, Y2, t3, t2, X2);\n```",
+    "section": "5"
+  },
+  {
+    "question_text": "Write a test bench for `Mod2` that applies $X_2X_1X_0 = 001$ and then $010$, 100 time units apart.",
+    "solution": "```verilog\nmodule Mod2_Test();\n  reg X2, X1, X0;\n  wire Cout1, Cout0, Y2, Y1, Y0;\n  Mod2 M1 (Cout1, Cout0, Y2, Y1, Y0, X2, X1, X0);\n  initial begin\n    X2=0; X1=0; X0=1;\n    #100 X1=1; X0=0;\n  end\nendmodule\n```",
+    "section": "5"
+  },
+  {
+    "question_text": "Draw a circuit computing $S = 2X - Y + 1$ for 4-bit 2's complement $X$, $Y$, using the minimum number of full adders and inverters and never overflowing.",
+    "solution": "$S$ ranges from $-22$ to $23$, so 6 bits. Use $S = 2X + \\overline{Y} + 2$, sign-extending both.\n\n- $S_0 = \\overline{Y_0}$ (the other operand bit is 0, no adder needed).\n- A full adder for each of bits 1–5: inputs $X_{i-1}$ and $\\overline{Y_i}$ (with $X_4 = X_5 = X_3$, $Y_4 = Y_5 = Y_3$), carry-in 1 at bit 1.\n\nFive full adders plus inverters on $Y$.",
+    "section": "5"
+  },
+  {
+    "question_text": "Complete the truth table of a 2-to-4 decoder and implement it with AND gates and inverters.",
+    "solution": "| $a_1a_0$ | $d_0$ | $d_1$ | $d_2$ | $d_3$ |\n|---|---|---|---|---|\n| 00 | 1 | 0 | 0 | 0 |\n| 01 | 0 | 1 | 0 | 0 |\n| 10 | 0 | 0 | 1 | 0 |\n| 11 | 0 | 0 | 0 | 1 |\n\n$d_0 = a_1'a_0'$, $d_1 = a_1'a_0$, $d_2 = a_1a_0'$, $d_3 = a_1a_0$: four AND gates and two inverters.",
+    "section": "5"
+  },
+  {
+    "question_text": "Build a 4-to-16 decoder with enable using 2-to-4 decoders with enable.",
+    "solution": "Five decoders. The first takes $a_3a_2$ and `EN`; its four outputs enable the other four, which all take $a_1a_0$ and produce $d_0\\ldots d_3$, $d_4\\ldots d_7$, $d_8\\ldots d_{11}$, $d_{12}\\ldots d_{15}$.",
+    "section": "5"
+  },
+  {
+    "question_text": "Using only inverters and tri-state buffers with an active-low enable, build a 2-to-1 multiplexer.",
+    "solution": "Both buffers drive the output $y$. The buffer for $d_0$ is enabled directly by $s$ (on when $s=0$). The buffer for $d_1$ is enabled by $s'$ (on when $s=1$). Only one drives $y$ at a time.",
+    "section": "5"
+  },
+  {
+    "question_text": "Build a 4-to-1 multiplexer from the 2-to-1 multiplexer above.",
+    "solution": "Two 2-to-1 muxes with select $s_0$ choose between $(d_0,d_1)$ and $(d_2,d_3)$; a third with select $s_1$ chooses between their outputs.",
+    "section": "5"
+  },
+  {
+    "question_text": "$f(a_4,\\ldots,a_0)$ is 1 when the 5-bit number is divisible by 7. Implement it with only 2-to-1 muxes, 4-to-1 muxes and inverters.",
+    "solution": "$f = \\sum m(0,7,14,21,28)$. Select with $a_4a_3a_2$; the residue in $(a_1,a_0)$ is:\n\n| $a_4a_3a_2$ | residue |\n|---|---|\n| 000 | $a_1'a_0'$ |\n| 001 | $a_1a_0$ |\n| 010 | 0 |\n| 011 | $a_1a_0'$ |\n| 100 | 0 |\n| 101 | $a_1'a_0$ |\n| 110 | 0 |\n| 111 | $a_1'a_0'$ |\n\nBuild each non-zero residue with a 4-to-1 mux on $a_1a_0$ (data tied to 0 and 1), then pick among the eight with two 4-to-1 muxes on $a_3a_2$ and one 2-to-1 mux on $a_4$.",
+    "section": "5"
+  },
+  {
+    "question_text": "Design a circuit with 4-bit 2's complement inputs $A$, $B$ and select $S$: $R = A - B$ when $S=0$ and $R = 2A$ when $S=1$, with overflow flag $V$. Use one ripple-carry adder and standard MSI parts.",
+    "solution": "A 4-bit 2-to-1 MUX picks $\\overline{B}$ ($S=0$) or $A$ ($S=1$) for one adder input; the other input is $A$; $C_0 = S'$. Then $R$ is the sum and $V = C_3 \\oplus C_4$.",
+    "section": "5"
+  }
+]

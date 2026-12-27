@@ -1,0 +1,17 @@
+[
+  {
+    "question_text": "$F = (A'+B)(A+B')$ is built as shown, with gate delays in ns: G1 = 1, G2 = 2, G3 = 4, G4 = 3, G5 = 2. $A$ starts at 1 and falls at $t = 4$ ns; $B$ starts at 0, rises at $t = 1$ ns and falls at $t = 5$ ns. Draw the timing diagram of G1–G5.\n\n![delay diagram](assets/242_major1/delay.webp)",
+    "solution": "G1 is the inverter on $A$ and G2 the inverter on $B$; G3 = G1 + B, G4 = A + G2, G5 = F = G3·G4. Shift each input change by the gate's delay:\n\n| Signal | Initial | Changes (ns) |\n|---|---|---|\n| G1 | 0 | rises at 5 |\n| G2 | 1 | falls at 3, rises at 7 |\n| G3 | 0 | rises at 5 (from $B$) and stays 1 |\n| G4 | 1 | falls at 8, rises at 10 |\n| G5 = F | 0 | rises at 7, falls at 10 |\n\nThe printed solution waveform is below.\n\n![timing solution diagram](assets/242_major1/timing_solution.webp)",
+    "section": "5"
+  },
+  {
+    "question_text": "Design the circuit that generates an **even** parity bit to the left of a 3-bit sequence $x_2x_1x_0$.",
+    "solution": "$P = x_2\\oplus x_1\\oplus x_0$ (one 3-input XOR, or two 2-input XOR gates).",
+    "section": "2"
+  },
+  {
+    "question_text": "At the receiver, design a circuit that takes the 4-bit word $P x_2x_1x_0$ (even parity) and outputs 1 if an error is detected.",
+    "solution": "$E = P\\oplus x_2\\oplus x_1\\oplus x_0$. With even parity the XOR of all four bits is 0 for a correct word, so $E=1$ signals an error (any odd number of flipped bits).",
+    "section": "2"
+  }
+]

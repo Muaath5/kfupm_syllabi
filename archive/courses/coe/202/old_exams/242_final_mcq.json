@@ -1,0 +1,214 @@
+[
+  {
+    "question_text": "To **reset** the circuit shown (make $Q \\leftarrow 0$), apply:\n\n![latch diagram](assets/242_final/latch.webp)",
+    "options": [
+      "$X=1$, $Y=1$, $Z=0$",
+      "$X=1$, $Y=0$, $Z=0$",
+      "$X=0$, $Y=1$, $Z=0$",
+      "$X=0$, $Y=1$, $Z=1$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Only the lower gate of the pair should be activated."
+    ],
+    "explanation": [
+      "$X=1,Y=1,Z=0$ activates only the reset path. **The printed key marks $X=0,Y=1,Z=1$, which sets the latch.**"
+    ]
+  },
+  {
+    "question_text": "Setting $S_1S_0 = 11$ selects load in this universal register. If $Q_3Q_2Q_1Q_0 = 1100$ initially, after 2 clock cycles it is:\n\n![universal diagram](assets/242_final/universal.webp)",
+    "options": [
+      "$0000$",
+      "$1010$",
+      "$0101$",
+      "$1111$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "$D_0 = D_2 = Q_0 \\oplus Q_1$ and $D_1 = D_3 = Q_2 \\oplus Q_3$."
+    ],
+    "explanation": [
+      "Cycle 1: both XORs are 0, giving 0000, which then stays. **The printed key marks 0101.**"
+    ]
+  },
+  {
+    "question_text": "A circuit has 2 inputs, 5 flip-flops and 3 outputs. What is the maximum number of transition arrows leaving any single state?",
+    "options": [
+      "4",
+      "2",
+      "8",
+      "16",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "One arrow per input combination."
+    ],
+    "explanation": [
+      "$2^2 = 4$."
+    ]
+  },
+  {
+    "question_text": "A 4-bit asynchronous binary counter has a 256 MHz clock. The frequency of $Q_3$ is:",
+    "options": [
+      "16 MHz",
+      "4 MHz",
+      "8 MHz",
+      "32 MHz",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Each bit halves the frequency."
+    ],
+    "explanation": [
+      "$256/16 = 16$ MHz."
+    ]
+  },
+  {
+    "question_text": "```verilog\nmodule MyModule (output reg Q, input x, C);\n  always @(C, x)\n    if (C==0) Q <= x;\n    else Q <= Q;\nendmodule\n```\n\nThis code describes:",
+    "options": [
+      "Active-low D latch",
+      "Active-high D latch",
+      "Positive-edge D flip-flop",
+      "Negative-edge D flip-flop",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Is the sensitivity list edge or level based?"
+    ],
+    "explanation": [
+      "Q follows x while C is 0."
+    ]
+  },
+  {
+    "question_text": "```verilog\nmodule MyModule (output reg Q, input x, C, R);\n  always @(C)\n    if (R==0) Q <= 0;\n    else      Q <= x;\nendmodule\n```\n\nThis code describes:",
+    "options": [
+      "None of the above",
+      "Active-high D latch",
+      "Active-low D latch",
+      "Positive-edge D flip-flop",
+      "Negative-edge D flip-flop"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "`@(C)` fires on both edges, but only when C changes."
+    ],
+    "explanation": [
+      "It updates on every change of C and ignores changes of x and R, so it is none of the listed elements."
+    ]
+  },
+  {
+    "question_text": "The counter shown has a synchronous clear and an 80 MHz clock. The frequency of OCLK, in MHz, is:\n\n![oclk diagram](assets/242_final/oclk.webp)",
+    "options": [
+      "None of the above",
+      "40",
+      "20",
+      "16",
+      "11.25"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Find the states the counter visits before clearing."
+    ],
+    "explanation": [
+      "OCLK is $Q_0 Q_2$, so the counter clears after state 5: it divides by 6, giving about 13.33 MHz. **The printed key marks 16.**"
+    ]
+  },
+  {
+    "question_text": "The counter shown has a **synchronous** load. It counts from ___ to ___ (binary).\n\n![load sync diagram](assets/242_final/load_sync.webp)",
+    "options": [
+      "0010 to 1001",
+      "0010 to 1000",
+      "0011 to 1000",
+      "0011 to 1001",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "A synchronous load happens at the next clock edge."
+    ],
+    "explanation": [
+      "The load value is 0010, and the state that asserts Load (1001) lasts a full cycle."
+    ]
+  },
+  {
+    "question_text": "The counter shown has an **asynchronous** load. It counts from ___ to ___ (binary).\n\n![load async diagram](assets/242_final/load_async.webp)",
+    "options": [
+      "0010 to 1000",
+      "0010 to 1001",
+      "0011 to 1000",
+      "0011 to 1001",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "An asynchronous load acts immediately."
+    ],
+    "explanation": [
+      "State 1001 is replaced at once, so the last stable state is 1000."
+    ]
+  },
+  {
+    "question_text": "For the FSM shown:\n\nHow many inputs does the circuit have?\n\n![fsm diagram](assets/242_final/fsm.webp)",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "6"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "Arc labels are input/output."
+    ],
+    "explanation": [
+      "One bit before the slash."
+    ]
+  },
+  {
+    "question_text": "For the FSM shown:\n\nHow many outputs does it have?\n\n![fsm diagram](assets/242_final/fsm.webp)",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "6"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "Count the bits after the slash."
+    ],
+    "explanation": [
+      "Two output bits."
+    ]
+  },
+  {
+    "question_text": "For the FSM shown:\n\nIts behaviour is that of a:\n\n![fsm diagram](assets/242_final/fsm.webp)",
+    "options": [
+      "Moore machine",
+      "Mealy machine"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Do the two arcs leaving a state ever have different outputs?"
+    ],
+    "explanation": [
+      "Every state has the same output on both of its arcs, so the output depends only on the state."
+    ],
+    "no_shuffle": true
+  }
+]

@@ -243,6 +243,117 @@
         ],
         "source_file": "syllabi/261.pdf"
       }
+    ],
+    "chapter_sets": {
+      "marcovitz-3e-261": {
+        "title": "Term 261 textbook (Marcovitz, Introduction to Logic Design, 3rd ed.)",
+        "chapters": {
+          "1": "Chapter 1 · Introduction: number systems and codes",
+          "2": "Chapter 2 · Combinational systems",
+          "3": "Chapter 3 · The Karnaugh map",
+          "4": "Chapter 4 · Function minimization algorithms",
+          "5": "Chapter 5 · Designing combinational systems",
+          "6": "Chapter 6 · Analysis of sequential systems",
+          "7": "Chapter 7 · The design of sequential systems",
+          "8": "Chapter 8 · Solving larger sequential problems"
+        },
+        "source_file": "syllabi/261.pdf",
+        "source_page": 1
+      }
+    },
+    "exams": [
+      {
+        "term": 261,
+        "assessment": "major1",
+        "chapter_set": "marcovitz-3e-261",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/261_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "final",
+        "chapter_set": "marcovitz-3e-261",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/242_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "major1",
+        "chapter_set": "marcovitz-3e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "final",
+        "chapter_set": "marcovitz-3e-261",
+        "duration_minutes": 150,
+        "duration_source": {
+          "file": "old_exams/241_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 241,
+        "assessment": "major2",
+        "chapter_set": "marcovitz-3e-261",
+        "duration_minutes": 150,
+        "duration_source": {
+          "file": "old_exams/241_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 241,
+        "assessment": "major1",
+        "chapter_set": "marcovitz-3e-261",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/241_major1_source.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 232,
+        "assessment": "final",
+        "chapter_set": "marcovitz-3e-261",
+        "duration_minutes": 150,
+        "duration_source": {
+          "file": "old_exams/232_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 232,
+        "assessment": "major2",
+        "chapter_set": "marcovitz-3e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/232_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 231,
+        "assessment": "major2",
+        "chapter_set": "marcovitz-3e-261",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/231_major2_solution.pdf",
+          "page": 1
+        }
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "coe202-exam-review",
+        "title": "COE202 transcription notes and answer review",
+        "file": "archive_notes/exam-review.md"
+      }
     ]
   },
   {

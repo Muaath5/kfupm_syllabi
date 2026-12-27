@@ -1,0 +1,508 @@
+[
+  {
+    "question_text": "Which code correctly models an active-high D latch (transparent when CLK = 1)?",
+    "options": [
+      "```verilog\nmodule dlatch(output reg Q, input D, CLK);\n  always @(CLK, D)\n    if (CLK) Q <= D;\nendmodule\n```",
+      "```verilog\nmodule dlatch(output Q, input D, CLK);\n  assign Q = CLK ? Q : D;\nendmodule\n```",
+      "```verilog\nmodule dlatch(output reg Q, input D, CLK);\n  assign Q = CLK ? D : Q;\nendmodule\n```",
+      "```verilog\nmodule dlatch(output reg Q, input D, CLK);\n  always @(posedge CLK)\n    if (CLK) Q <= D;\nendmodule\n```",
+      "```verilog\nmodule dlatch(output reg Q, input D, CLK);\n  always @(CLK, D)\n    if (CLK) Q <= D; else Q <= 0;\nendmodule\n```"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "A latch is level sensitive and holds when disabled."
+    ],
+    "explanation": [
+      "It reacts to both signals and keeps Q when CLK is 0."
+    ]
+  },
+  {
+    "question_text": "Which correctly models a positive-edge D flip-flop with **synchronous** active-high reset (`output reg Q`)?",
+    "options": [
+      "```verilog\nalways @(posedge CLK)\n  if (Reset) Q <= 0; else Q <= D;\n```",
+      "```verilog\nassign Q = (CLK && !Reset) ? D : 0;\n```",
+      "```verilog\nalways @(CLK, D, Reset)\n  if (Reset) Q <= 0; else Q <= D;\n```",
+      "```verilog\nalways @(posedge CLK, posedge Reset)\n  if (Reset) Q <= 0; else Q <= D;\n```",
+      "```verilog\nalways @(negedge CLK, negedge Reset)\n  if (Reset) Q <= 0; else Q <= D;\n```"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "A synchronous reset is not in the sensitivity list."
+    ],
+    "explanation": [
+      "Only the clock edge triggers the block."
+    ]
+  },
+  {
+    "question_text": "Which code correctly models an $n$-bit equality comparator?",
+    "options": [
+      "```verilog\nmodule EQComparator #(parameter n=32)\n  (input [n-1:0] A, B, output reg EQ);\n  always @(A, B) begin\n    EQ = 0;\n    if (A == B) EQ = 1;\n  end\nendmodule\n```",
+      "```verilog\nmodule EQComparator #(parameter n=32)\n  (input [n-1:0] A, B, output reg EQ);\n  assign EQ = (A == B);\nendmodule\n```",
+      "```verilog\nmodule EQComparator #(parameter n=32)\n  (input [n-1:0] A, B, output EQ);\n  assign EQ = (A = B);\nendmodule\n```",
+      "```verilog\nmodule EQComparator #(parameter n=32)\n  (input [n-1:0] A, B, output reg EQ);\n  always @(A, B)\n    if (A == B) EQ = 1;\nendmodule\n```",
+      "```verilog\nmodule EQComparator #(parameter n=32)\n  (input [n-1:0] A, B, output EQ);\n  always @(A, B)\n    if (A == B) EQ = 1;\n    else EQ = 0;\nendmodule\n```"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Procedural assignments need `reg` and a value on every path."
+    ],
+    "explanation": [
+      "A default followed by an override assigns EQ in all cases."
+    ]
+  },
+  {
+    "question_text": "```verilog\nmodule tb;\n  reg [1:0] a;\n  reg clk;\n  initial begin\n    a = 0; clk = 0; forever #5 clk = ~clk;\n  end\n  initial begin\n    @(posedge clk) a = 3;\n    @(posedge clk) a = 1;\n    #5 a = 0;\n    #15 a = 2;\n  end\nendmodule\n```\n\nWhat are the values of `a` at times 0, 6, 16 and 22?",
+    "options": [
+      "0, 3, 1, 0",
+      "0, 3, 1, 2",
+      "X, 3, 1, 2",
+      "X, 3, 1, 0",
+      "3, 1, 0, 2",
+      "X, 1, 0, 2"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "The rising edges are at 5, 15, 25."
+    ],
+    "explanation": [
+      "`a` becomes 3 at 5, 1 at 15 and 0 at 20; it becomes 2 only at 35."
+    ]
+  },
+  {
+    "question_text": "A 4-bit register has an **asynchronous** active-high reset and function select F: 00 no change, 01 shift left (serial in 0), 10 shift right (serial in 0), 11 parallel load. Which code models it?",
+    "options": [
+      "```verilog\nalways @(posedge clk, posedge reset) begin\n  if (reset) Q <= 0; else\n  case (F)\n    2'b00: Q <= Q;\n    2'b01: Q <= {Q[2:0], 1'b0};\n    2'b10: Q <= {1'b0, Q[3:1]};\n    2'b11: Q <= D;\n  endcase\nend\n```",
+      "```verilog\nalways @(posedge clk, posedge reset) begin\n  if (reset) Q <= 0; else\n  case (F)\n    2'b00: Q <= Q;\n    2'b01: Q <= {1'b0, Q[3:1]};\n    2'b10: Q <= {Q[2:0], 1'b0};\n    2'b11: Q <= D;\n  endcase\nend\n```",
+      "```verilog\nalways @(posedge clk) begin\n  if (reset) Q <= 0; else\n  case (F)\n    2'b00: Q <= Q;\n    2'b01: Q <= Q >> 1;\n    2'b10: Q <= Q << 1;\n    2'b11: Q <= D;\n  endcase\nend\n```",
+      "```verilog\nalways @(posedge clk, posedge reset) begin\n  if (reset) Q <= 0; else\n  case (F)\n    2'b00: Q <= Q;\n    2'b01: Q <= Q >> 1;\n    2'b10: Q <= Q << 1;\n    2'b11: Q <= D;\n  endcase\nend\n```",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Check both the sensitivity list and the shift directions."
+    ],
+    "explanation": [
+      "Left shift appends a 0 at the LSB end; right shift inserts a 0 at the MSB."
+    ]
+  },
+  {
+    "question_text": "The circuit shown is:\n\n![latch diagram](assets/241_final/latch.webp)",
+    "options": [
+      "None of the above",
+      "An active-low SR latch",
+      "A D latch",
+      "A D flip-flop"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "What happens when C is 1?"
+    ],
+    "explanation": [
+      "It is an active-high clocked SR latch, which is not in the list."
+    ]
+  },
+  {
+    "question_text": "In the waveforms, C, S, R and D are inputs and Q0–Q3 are outputs of different latches and flip-flops. Ignore delays.\n\nIf Q0 is an active-high clocked SR latch, what is the value in interval **b**?\n\n![waves diagram](assets/241_final/waves.webp)",
+    "options": [
+      "a",
+      "0",
+      "1",
+      "Cannot tell from the given information"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Is the latch enabled, or is it holding?"
+    ],
+    "explanation": [
+      "The latch holds its earlier value, so b equals a."
+    ]
+  },
+  {
+    "question_text": "In the waveforms, C, S, R and D are inputs and Q0–Q3 are outputs of different latches and flip-flops. Ignore delays.\n\nIf Q0 is an active-high clocked SR latch, what is the value in interval **g**?\n\n![waves diagram](assets/241_final/waves.webp)",
+    "options": [
+      "1",
+      "0",
+      "a",
+      "Cannot tell from the given information"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Find the last time the enabled latch was set or reset."
+    ],
+    "explanation": [
+      "The last enabled action set the latch."
+    ]
+  },
+  {
+    "question_text": "In the waveforms, C, S, R and D are inputs and Q0–Q3 are outputs of different latches and flip-flops. Ignore delays.\n\nWhich output corresponds to an active-high SR latch (unclocked)?\n\n![waves diagram](assets/241_final/waves.webp)",
+    "options": [
+      "Q3",
+      "Q1",
+      "Q2",
+      "Cannot tell from the given information"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Check when each output is allowed to change."
+    ],
+    "explanation": [
+      "It responds to S and R at any time."
+    ]
+  },
+  {
+    "question_text": "In the waveforms, C, S, R and D are inputs and Q0–Q3 are outputs of different latches and flip-flops. Ignore delays.\n\nWhich output corresponds to a negative-edge-triggered D flip-flop?\n\n![waves diagram](assets/241_final/waves.webp)",
+    "options": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Cannot tell from the given information"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Check when each output is allowed to change."
+    ],
+    "explanation": [
+      "It changes only at falling edges of C."
+    ]
+  },
+  {
+    "question_text": "In the waveforms, C, S, R and D are inputs and Q0–Q3 are outputs of different latches and flip-flops. Ignore delays.\n\nWhich output corresponds to an active-high D latch?\n\n![waves diagram](assets/241_final/waves.webp)",
+    "options": [
+      "Q2",
+      "Q1",
+      "Q3",
+      "Cannot tell from the given information"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Check when each output is allowed to change."
+    ],
+    "explanation": [
+      "It follows D while C is high."
+    ]
+  },
+  {
+    "question_text": "A state diagram has 5 states. The minimum number of D flip-flops is:",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "Smallest $k$ with $2^k \\ge 5$."
+    ],
+    "explanation": [
+      "$2^3 = 8$."
+    ]
+  },
+  {
+    "question_text": "Two flip-flops $F_1F_0$, input X, output Y, reset state 00:\n\n| $F_1 F_0 X$ | $F_1^+ F_0^+$ | $Y$ |\n|---|---|---|\n| 000 | 00 | 1 |\n| 001 | 01 | 1 |\n| 010 | 01 | 0 |\n| 011 | 10 | 0 |\n| 100 | 01 | 1 |\n| 101 | 10 | 1 |\n\nThis is which model?",
+    "options": [
+      "Moore model",
+      "Mealy model"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Does Y ever differ with X for the same state?"
+    ],
+    "explanation": [
+      "Y depends only on the state."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Two flip-flops $F_1F_0$, input X, output Y, reset state 00:\n\n| $F_1 F_0 X$ | $F_1^+ F_0^+$ | $Y$ |\n|---|---|---|\n| 000 | 00 | 1 |\n| 001 | 01 | 1 |\n| 010 | 01 | 0 |\n| 011 | 10 | 0 |\n| 100 | 01 | 1 |\n| 101 | 10 | 1 |\n\nThe minimized equation for Y is:",
+    "options": [
+      "$Y = F_0'$",
+      "$Y = F_1$",
+      "$Y = F_1'$",
+      "$Y = F_0'X' + F_1X$",
+      "$Y = F_1'F_0' + F_1F_0'$"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "State 11 is a don't care."
+    ],
+    "explanation": [
+      "Y is 1 exactly when $F_0 = 0$."
+    ]
+  },
+  {
+    "question_text": "Two flip-flops $F_1F_0$, input X, output Y, reset state 00:\n\n| $F_1 F_0 X$ | $F_1^+ F_0^+$ | $Y$ |\n|---|---|---|\n| 000 | 00 | 1 |\n| 001 | 01 | 1 |\n| 010 | 01 | 0 |\n| 011 | 10 | 0 |\n| 100 | 01 | 1 |\n| 101 | 10 | 1 |\n\nThe minimized equation for $F_1^+$ is:",
+    "options": [
+      "$X(F_1 + F_0)$",
+      "$XF_0$",
+      "$XF_1$",
+      "$XF_1F_0$",
+      "$X(F_1 \\oplus F_0)'$"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "Use the don't cares of state 11."
+    ],
+    "explanation": [
+      "$F_1^+ = XF_1 + XF_0$."
+    ]
+  },
+  {
+    "question_text": "Two flip-flops $F_1F_0$, input X, output Y, reset state 00:\n\n| $F_1 F_0 X$ | $F_1^+ F_0^+$ | $Y$ |\n|---|---|---|\n| 000 | 00 | 1 |\n| 001 | 01 | 1 |\n| 010 | 01 | 0 |\n| 011 | 10 | 0 |\n| 100 | 01 | 1 |\n| 101 | 10 | 1 |\n\nX is applied LSB first as a signed 2's complement number. Reading Y after each clock edge, what does the circuit compute?",
+    "options": [
+      "$Y = X - 1$",
+      "$Y = X + 1$",
+      "$Y = X + 2$",
+      "$Y = X - 2$"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "Try $X = 0$."
+    ],
+    "explanation": [
+      "The circuit subtracts 1 with a borrow. Because it is Moore, each output bit appears one cycle after its input bit."
+    ]
+  },
+  {
+    "question_text": "A tank has water sensors A (low), B, C (high), each 1 when wet, and two pumps X, Y (1 = on). When all sensors are dry, or only A is wet while filling, both pumps are on. When water reaches B while filling, only X stays on. When it reaches C, both turn off and stay off until all sensors are dry. Impossible sensor inputs are ignored. Reset turns both pumps off.\n\nWhich describes the valid states of the state machine?\n\n![tank diagram](assets/241_final/tank.webp)",
+    "options": [
+      "$XY \\in \\{00, 10, 11\\}$",
+      "All 8 combinations of ABC",
+      "$ABC \\in \\{000,100,110,111\\}$",
+      "All 4 combinations of XY"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "The state is what the controller must remember."
+    ],
+    "explanation": [
+      "The pumps are never in $XY = 01$. (ABC values are inputs, not states.)"
+    ]
+  },
+  {
+    "question_text": "A tank has water sensors A (low), B, C (high), each 1 when wet, and two pumps X, Y (1 = on). When all sensors are dry, or only A is wet while filling, both pumps are on. When water reaches B while filling, only X stays on. When it reaches C, both turn off and stay off until all sensors are dry. Impossible sensor inputs are ignored. Reset turns both pumps off.\n\nWhich is an invalid combination?",
+    "options": [
+      "$ABC = 101$",
+      "$ABC = 110$ and $XY = 00$",
+      "$XY = 00$",
+      "$XY = 10$"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "hints": [
+      "Water fills from the bottom."
+    ],
+    "explanation": [
+      "C cannot be wet while B is dry."
+    ]
+  },
+  {
+    "question_text": "The register holds $Q_2Q_1Q_0 = 010$. Modes: $S_1S_0$ = 00 no change, 01 shift right (RS enters at $Q_2$), 1X load. The clock is pulsed once per row, in order:\n\n| RS | $S_1$ | $S_0$ | $I_2I_1I_0$ |\n|---|---|---|---|\n| 1 | 1 | 0 | 011 |\n| 1 | 0 | 0 | 101 |\n| 1 | 0 | 1 | 111 |\n| 1 | 1 | 0 | 110 |\n\nWhat is $Q_2Q_1Q_0$ after each row?",
+    "options": [
+      "011, 011, 101, 110",
+      "011, 101, 111, 110",
+      "011, 011, 110, 110",
+      "101, 101, 110, 110"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Each row acts on the previous result."
+    ],
+    "explanation": [
+      "Load 011; hold; shift right with 1 gives 101; load 110."
+    ]
+  },
+  {
+    "question_text": "For the sequential circuit shown (flip-flops F1, F0, input X, output Y):\n\nWhat is the reset state $F_1F_0$?\n\n![analysis diagram](assets/241_final/analysis.webp)",
+    "options": [
+      "10",
+      "01",
+      "11",
+      "00",
+      "Cannot be determined"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "See where RESET is connected for each flip-flop."
+    ],
+    "explanation": [
+      "Reset forces $F_1 = 1$ and $F_0 = 0$."
+    ]
+  },
+  {
+    "question_text": "For the sequential circuit shown (flip-flops F1, F0, input X, output Y):\n\nIs the reset synchronous or asynchronous?\n\n![analysis diagram](assets/241_final/analysis.webp)",
+    "options": [
+      "Synchronous",
+      "Asynchronous",
+      "Cannot be determined"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Does RESET go to a flip-flop pin or into the D logic?"
+    ],
+    "explanation": [
+      "RESET gates the D inputs."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "For the sequential circuit shown (flip-flops F1, F0, input X, output Y):\n\nIs the circuit Mealy or Moore?\n\n![analysis diagram](assets/241_final/analysis.webp)",
+    "options": [
+      "Mealy",
+      "Moore",
+      "Cannot be determined"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "What drives Y?"
+    ],
+    "explanation": [
+      "$Y = X \\oplus F_0$ uses the input directly."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "For the sequential circuit shown (flip-flops F1, F0, input X, output Y):\n\nWith RESET inactive, fill the rows $F_1F_0X$ → $F_1^+F_0^+, Y$ for 000, 011, 101 and 111.\n\n![analysis diagram](assets/241_final/analysis.webp)",
+    "options": [
+      "000 → 00,0; 011 → 10,0; 101 → 10,1; 111 → 10,0",
+      "000 → 00,1; 011 → 10,0; 101 → 10,1; 111 → 10,0",
+      "000 → 00,0; 011 → 11,0; 101 → 10,1; 111 → 10,0",
+      "000 → 00,0; 011 → 10,0; 101 → 01,1; 111 → 11,0"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "Write $F_0^+$, $F_1^+$ and $Y$ from the gates."
+    ],
+    "explanation": [
+      "$F_0^+ = F_0'(X\\oplus F_1)$, $F_1^+ = X(F_0+F_1)$, $Y = X\\oplus F_0$."
+    ]
+  },
+  {
+    "question_text": "| $AB$ | next, X=0 | next, X=1 | Y, X=0 | Y, X=1 |\n|---|---|---|---|---|\n| 00 | 00 | 01 | 0 | 0 |\n| 01 | 01 | 10 | 0 | 0 |\n| 10 | 10 | 11 | 0 | 0 |\n| 11 | 11 | 00 | 0 | 1 |\n\nStarting in state 00 with input sequence $010111$, the output sequence is:",
+    "options": [
+      "000001",
+      "010101",
+      "111111",
+      "100000",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "hints": [
+      "The output is 1 only for every fourth 1."
+    ],
+    "explanation": [
+      "The fourth 1 is the last input bit."
+    ]
+  },
+  {
+    "question_text": "A 5-bit synchronous binary up counter has a 400 MHz clock. The frequency of $Q_3$ is:",
+    "options": [
+      "25 MHz",
+      "50 MHz",
+      "100 MHz",
+      "200 MHz",
+      "400 MHz"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Each bit halves the frequency."
+    ],
+    "explanation": [
+      "$400/2^4 = 25$ MHz."
+    ]
+  },
+  {
+    "question_text": "The 3-bit up counter shown has synchronous reset. With EN = 1, external Reset = 0 and an 840 MHz clock, the frequency of NCLK is:\n\n![nclk diagram](assets/241_final/nclk.webp)",
+    "options": [
+      "120 MHz",
+      "210 MHz",
+      "168 MHz",
+      "140 MHz",
+      "105 MHz"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Which state triggers the reset?"
+    ],
+    "explanation": [
+      "It counts 0 to 6, seven states: $840/7 = 120$ MHz."
+    ]
+  },
+  {
+    "question_text": "The 3-bit counter shown is a:\n\n![ripple diagram](assets/241_final/ripple.webp)",
+    "options": [
+      "Asynchronous down counter",
+      "Synchronous up counter",
+      "Synchronous down counter",
+      "Asynchronous up counter"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Look at what clocks each flip-flop."
+    ],
+    "explanation": [
+      "Stages are clocked from one another, and the count decreases."
+    ]
+  },
+  {
+    "question_text": "When EN = 1, this 3-bit counter will:\n\n![down2 diagram](assets/241_final/down2.webp)",
+    "options": [
+      "Count down by 2",
+      "Count up by 1",
+      "Count up by 2",
+      "Count down by 1"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "What happens to $Q_0$?"
+    ],
+    "explanation": [
+      "$Q_0$ never changes and $Q_2Q_1$ counts down, so the value drops by 2."
+    ]
+  },
+  {
+    "question_text": "Two 4-bit synchronous down counters with synchronous load form this circuit. PR = 1 loads each with hex F. With PR = 0 and EN = 1 it repeatedly counts down from:\n\n![two counters diagram](assets/241_final/two_counters.webp)",
+    "options": [
+      "255 to 227",
+      "255 to 3",
+      "255 to 4",
+      "255 to 228",
+      "255 to 243",
+      "255 to 244"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "hints": [
+      "Find the value detected by the gates that reload the counters."
+    ],
+    "explanation": [
+      "The reload condition is met at 227 (hex E3), which lasts one cycle."
+    ]
+  }
+]

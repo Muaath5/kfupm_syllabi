@@ -1,0 +1,32 @@
+[
+  {
+    "question_text": "For the FSM shown:\n\nWhat is the minimum number of D flip-flops needed to implement it?\n\n![fsm diagram](assets/242_final/fsm.webp)",
+    "solution": "$S_0 \\equiv S_1$, $S_2 \\equiv S_3$ and $S_4 \\equiv S_5$: each pair has the same outputs and goes to equivalent states. The reduced machine has **3 states, so 2 flip-flops**.\n\nThe printed key answers 3, which is the count for the six states without state reduction.",
+    "section": "7"
+  },
+  {
+    "question_text": "What is the minimum number of states for a **non-overlapping** detector of the serial input $0100$?",
+    "solution": "A **Mealy** detector needs **4** states (matched nothing, `0`, `01`, `010`). A **Moore** detector needs **5**, adding a state whose output is 1.\n\nThe question does not name the model; the printed key answers 5.",
+    "section": "7"
+  },
+  {
+    "question_text": "Obtain the state diagram of a circuit with two D flip-flops A and B, inputs X, Y and output Z, where $D_A = BX + AY'$, $D_B = A'X + B'Y$ and $Z = XAB$.",
+    "solution": "Next state $AB$ / output $Z$, for each input $XY$. Draw one arc per cell.\n\n| $AB$ | XY=00 | 01 | 10 | 11 |\n|---|---|---|---|---|\n| 00 | 00 / 0 | 01 / 0 | 01 / 0 | 01 / 0 |\n| 01 | 00 / 0 | 00 / 0 | 11 / 0 | 11 / 0 |\n| 10 | 10 / 0 | 01 / 0 | 10 / 0 | 01 / 0 |\n| 11 | 10 / 0 | 00 / 0 | 10 / 1 | 10 / 1 |",
+    "section": "6"
+  },
+  {
+    "question_text": "A serial input X arrives LSB first and the circuit outputs its 2's complement serially. Draw the minimized Moore state diagram.",
+    "solution": "Copy bits up to and including the first 1, then invert.\n\n| State / output | X=0 | X=1 |\n|---|---|---|\n| A / 0 (no 1 yet) | A | B |\n| B / 1 | B | C |\n| C / 0 | B | C |",
+    "section": "7"
+  },
+  {
+    "question_text": "A binary number arrives serially, MSB first. Design a Moore circuit that outputs the remainder mod 3 of the number seen so far (state diagram, state table, state assignment).",
+    "solution": "A new bit $x$ changes remainder $r$ to $(2r + x) \\bmod 3$. No states can be merged.\n\n| State ($AB$) = output | x=0 | x=1 |\n|---|---|---|\n| A (00) | A | B |\n| B (01) | C | A |\n| C (10) | B | C |",
+    "section": "7"
+  },
+  {
+    "question_text": "For the remainder circuit above, derive the D flip-flop input and output equations.",
+    "solution": "State 11 is a don't care.\n\n$$D_A = Ax + Bx' \\qquad D_B = Ax' + A'B'x \\qquad \\text{output} = AB$$",
+    "section": "7"
+  }
+]

@@ -1,0 +1,519 @@
+[
+  {
+    "question_text": "$(21.125)_{10}$ in binary is:",
+    "options": [
+      "$10101.001$",
+      "$10101.01$",
+      "$11001.001$",
+      "$10101.1$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Convert integer and fraction separately."
+    ],
+    "explanation": [
+      "$21 = 10101_2$ and $0.125 = 2^{-3} = .001_2$."
+    ]
+  },
+  {
+    "question_text": "$(21.12)_{10}$ in BCD (8421) is:",
+    "options": [
+      "$0010\\,0001.0001\\,0010$",
+      "$0001\\,0101.0001\\,0010$",
+      "$0010\\,0001.1100$",
+      "$0101\\,0100.0100\\,0101$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Code each decimal digit separately."
+    ],
+    "explanation": [
+      "The digits 2, 1, 1, 2 become $0010$, $0001$, $0001$, $0010$."
+    ]
+  },
+  {
+    "question_text": "The Excess-3 code of $(13)_{10}$ is:",
+    "options": [
+      "$0100\\,0110$",
+      "$0001\\,0011$",
+      "$0001\\,0000$",
+      "$0100\\,0011$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Add 3 to each digit."
+    ],
+    "explanation": [
+      "$1+3 = 4 = 0100$ and $3+3 = 6 = 0110$."
+    ]
+  },
+  {
+    "question_text": "$(10)_{17}$ in decimal is:",
+    "options": [
+      "$17$",
+      "$10$",
+      "$27$",
+      "$7$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "What is the place value of the second digit?"
+    ],
+    "explanation": [
+      "$1\\cdot 17 + 0 = 17$."
+    ]
+  },
+  {
+    "question_text": "$(11010100.0101)_2$ in hexadecimal is:",
+    "options": [
+      "$D4.5$",
+      "$D4.A$",
+      "$C4.5$",
+      "$324.24$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Group in fours from the point."
+    ],
+    "explanation": [
+      "$1101\\,0100.0101$ gives $D4.5$."
+    ]
+  },
+  {
+    "question_text": "$(1101.1)_2$ in octal is:",
+    "options": [
+      "$15.4$",
+      "$15.1$",
+      "$13.5$",
+      "$64.4$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Group in threes from the point, padding with zeros."
+    ],
+    "explanation": [
+      "$001\\,101.100$ gives $15.4$."
+    ]
+  },
+  {
+    "question_text": "What is the largest unsigned value with 5 integer digits and 3 fraction digits in base $r$?",
+    "options": [
+      "$r^5 - r^{-3}$",
+      "$r^5 - 1$",
+      "$r^8 - 1$",
+      "$r^5 - r^3$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "It is one smallest step below $r^5$."
+    ],
+    "explanation": [
+      "The smallest step is $r^{-3}$ and the first value needing a sixth digit is $r^5$."
+    ]
+  },
+  {
+    "question_text": "What is the minimum number of bits needed to give 1000 students unique binary codes?",
+    "options": [
+      "$10$",
+      "$9$",
+      "$1000$",
+      "$12$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Find the first power of two that is at least 1000."
+    ],
+    "explanation": [
+      "$2^9 = 512 < 1000 \\le 1024 = 2^{10}$."
+    ]
+  },
+  {
+    "question_text": "An **odd** parity bit is added to the left of $1011101$. The result is:",
+    "options": [
+      "$0\\,1011101$",
+      "$1\\,1011101$",
+      "$1011101\\,0$",
+      "$1011101\\,1$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Count the 1s already there."
+    ],
+    "explanation": [
+      "$1011101$ has five 1s, already odd, so the parity bit is 0."
+    ]
+  },
+  {
+    "question_text": "In which base is $12 \\times 4 = 52$ correct?",
+    "options": [
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Write both sides as polynomials in the base."
+    ],
+    "explanation": [
+      "$(b+2)\\cdot 4 = 5b+2$ gives $b = 6$."
+    ]
+  },
+  {
+    "question_text": "True or false?\n\n$$\\overline{a\\oplus b'}\\oplus c = (a\\oplus b)\\oplus c$$",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Count how many complements each side applies; for AND/OR try one row of the truth table."
+    ],
+    "explanation": [
+      "Both sides reduce to the same function."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false?\n\n$$a\\oplus\\overline{b'\\oplus c} = (a'\\oplus b)\\oplus c'$$",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Count how many complements each side applies; for AND/OR try one row of the truth table."
+    ],
+    "explanation": [
+      "Both sides reduce to the same function."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false?\n\n$$a\\oplus b'\\oplus c = a\\oplus b\\oplus c'$$",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Count how many complements each side applies; for AND/OR try one row of the truth table."
+    ],
+    "explanation": [
+      "Both sides reduce to the same function."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false?\n\n$$\\overline{\\overline{a\\oplus b}\\oplus c} = \\overline{a\\oplus b\\oplus c}$$",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "2",
+    "hints": [
+      "Count how many complements each side applies; for AND/OR try one row of the truth table."
+    ],
+    "explanation": [
+      "The two sides differ for some input combination, so the identity is false."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false?\n\n$$\\overline{a+b}+c = a+\\overline{b+c}$$",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "2",
+    "hints": [
+      "Count how many complements each side applies; for AND/OR try one row of the truth table."
+    ],
+    "explanation": [
+      "The two sides differ for some input combination, so the identity is false."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false?\n\n$$\\overline{a\\cdot b}\\cdot c = a\\cdot\\overline{b\\cdot c}$$",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "2",
+    "hints": [
+      "Count how many complements each side applies; for AND/OR try one row of the truth table."
+    ],
+    "explanation": [
+      "The two sides differ for some input combination, so the identity is false."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false?\n\n$$\\overline{a\\oplus b}\\oplus c = a\\oplus\\overline{b\\oplus c}$$",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Count how many complements each side applies; for AND/OR try one row of the truth table."
+    ],
+    "explanation": [
+      "Both sides reduce to the same function."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false?\n\n$$a'b' + ab = \\overline{a\\oplus b}$$",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Count how many complements each side applies; for AND/OR try one row of the truth table."
+    ],
+    "explanation": [
+      "Both sides reduce to the same function."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false? A two-level NOR-NOR circuit is equivalent to an OR-AND circuit.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Apply DeMorgan to the second-level NOR."
+    ],
+    "explanation": [
+      "A NOR of NORs is the AND of the first-level ORs."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "True or false? A two-level NAND-NOR circuit is equivalent to an AND-AND circuit.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Apply DeMorgan to the NOR."
+    ],
+    "explanation": [
+      "$\\big((ab)' + (cd)'\\big)' = abcd$, which is AND followed by AND."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "$F(a,b,c,d) = \\sum m(0,1,2,8,9,10)$ with don't cares $d(a,b,c,d) = \\sum m(5,7,13,15)$.\n\nWhich are all the prime implicants?",
+    "options": [
+      "$b'c'$, $b'd'$, $c'd$",
+      "$b'c'$, $b'd'$",
+      "$b'c'$, $b'd'$, $bd$",
+      "$b'd'$, $c'd$, $a'd$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Include don't cares when they enlarge a group, but every prime implicant must be maximal."
+    ],
+    "explanation": [
+      "$b'c'$ = {0,1,8,9}, $b'd'$ = {0,2,8,10}, $c'd$ = {1,5,9,13}. ($bd$ covers only don't cares, so it is never needed and the key does not list it.)"
+    ]
+  },
+  {
+    "question_text": "$F(a,b,c,d) = \\sum m(0,1,2,8,9,10)$ with don't cares $d(a,b,c,d) = \\sum m(5,7,13,15)$.\n\nWhich are the essential prime implicants?",
+    "options": [
+      "$b'd'$ only",
+      "$b'd'$ and $b'c'$",
+      "$b'c'$ only",
+      "$b'd'$ and $c'd$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Which 1 has only one possible group?"
+    ],
+    "explanation": [
+      "Only $b'd'$ covers minterms 2 and 10. Minterms 1 and 9 can use $b'c'$ or $c'd$."
+    ]
+  },
+  {
+    "question_text": "$F(a,b,c,d) = \\sum m(0,1,2,8,9,10)$ with don't cares $d(a,b,c,d) = \\sum m(5,7,13,15)$.\n\nWhich lists **all** the minimal sum-of-products forms?",
+    "options": [
+      "$b'd' + b'c'$ and $b'd' + c'd$",
+      "$b'd' + b'c'$ only",
+      "$b'd' + c'd$ only",
+      "$b'd' + b'c' + c'd$ only"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Start with the essential term, then cover what is left."
+    ],
+    "explanation": [
+      "After $b'd'$, minterms 1 and 9 remain; either $b'c'$ or $c'd$ covers both."
+    ]
+  },
+  {
+    "question_text": "$F(a,b,c,d) = \\sum m(0,1,2,8,9,10)$ with don't cares $d(a,b,c,d) = \\sum m(5,7,13,15)$.\n\nUsing the don't cares freely, which form of $F$ has the fewest literals?",
+    "options": [
+      "$b'(c'+d')$",
+      "$b'c' + b'd'$",
+      "$b'd' + c'd$",
+      "$(b'+c)(c'+d')$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Group the 0s and complement."
+    ],
+    "explanation": [
+      "Grouping the 0s gives $f' = b + cd$, so $f = b'(c'+d')$: three literals."
+    ]
+  },
+  {
+    "question_text": "$f$ and $g$ are functions of $a,b,c$:\n\n| $f$: a \\ bc | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **0** | 0 | 0 | 0 | 1 |\n| **1** | 1 | 1 | 0 | 1 |\n\n| $g$: a \\ bc | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **0** | 1 | 0 | 0 | 0 |\n| **1** | 1 | 0 | 0 | 0 |\n\n$f = \\sum m(?)$",
+    "options": [
+      "$\\sum m(2,4,5,6)$",
+      "$\\sum m(2,4,5,7)$",
+      "$\\sum m(1,4,5,6)$",
+      "$\\sum m(0,1,3,7)$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "In the map the columns are in Gray order."
+    ],
+    "explanation": [
+      "The 1s are at $abc$ = 010, 100, 101, 110."
+    ]
+  },
+  {
+    "question_text": "$f$ and $g$ are functions of $a,b,c$:\n\n| $f$: a \\ bc | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **0** | 0 | 0 | 0 | 1 |\n| **1** | 1 | 1 | 0 | 1 |\n\n| $g$: a \\ bc | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **0** | 1 | 0 | 0 | 0 |\n| **1** | 1 | 0 | 0 | 0 |\n\n$g = \\prod M(?)$",
+    "options": [
+      "$\\prod M(1,2,3,5,6,7)$",
+      "$\\prod M(0,4)$",
+      "$\\prod M(1,2,3,5,7)$",
+      "$\\prod M(1,3,5,7)$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Maxterms are where the function is 0."
+    ],
+    "explanation": [
+      "$g$ is 1 only at 0 and 4."
+    ]
+  },
+  {
+    "question_text": "$f$ and $g$ are functions of $a,b,c$:\n\n| $f$: a \\ bc | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **0** | 0 | 0 | 0 | 1 |\n| **1** | 1 | 1 | 0 | 1 |\n\n| $g$: a \\ bc | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **0** | 1 | 0 | 0 | 0 |\n| **1** | 1 | 0 | 0 | 0 |\n\n$f'\\cdot g = \\sum m(?)$",
+    "options": [
+      "$\\sum m(0)$",
+      "$\\sum m(4)$",
+      "$\\sum m(0,4)$",
+      "$\\sum m(0,1,3,4,7)$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Intersect the 0s of $f$ with the 1s of $g$."
+    ],
+    "explanation": [
+      "$f'$ is 1 at 0, 1, 3, 7; only 0 is also in $g$."
+    ]
+  },
+  {
+    "question_text": "$f$ and $g$ are functions of $a,b,c$:\n\n| $f$: a \\ bc | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **0** | 0 | 0 | 0 | 1 |\n| **1** | 1 | 1 | 0 | 1 |\n\n| $g$: a \\ bc | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **0** | 1 | 0 | 0 | 0 |\n| **1** | 1 | 0 | 0 | 0 |\n\n$f' + g = \\prod M(?)$",
+    "options": [
+      "$\\prod M(2,5,6)$",
+      "$\\prod M(0,1,3,4,7)$",
+      "$\\prod M(2,4,5,6)$",
+      "$\\prod M(2,5)$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "A maxterm needs both $f'$ and $g$ to be 0."
+    ],
+    "explanation": [
+      "$f'+g$ is 1 at 0, 1, 3, 4, 7."
+    ]
+  },
+  {
+    "question_text": "$f$ and $g$ are functions of $a,b,c$:\n\n| $f$: a \\ bc | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **0** | 0 | 0 | 0 | 1 |\n| **1** | 1 | 1 | 0 | 1 |\n\n| $g$: a \\ bc | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **0** | 1 | 0 | 0 | 0 |\n| **1** | 1 | 0 | 0 | 0 |\n\n$f\\oplus g = \\sum m(?)$",
+    "options": [
+      "$\\sum m(0,2,5,6)$",
+      "$\\sum m(0,2,4,5,6)$",
+      "$\\sum m(2,5,6)$",
+      "$\\sum m(1,3,4,7)$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Keep the cells where exactly one is 1."
+    ],
+    "explanation": [
+      "Symmetric difference of $\\{2,4,5,6\\}$ and $\\{0,4\\}$."
+    ]
+  },
+  {
+    "question_text": "In the circuit for $F$ (the NAND has an active-low enable $e$, the AND an active-high enable $e$, and both drive $F$), what is $F$?\n\n![valid f diagram](assets/242_major1/valid_f.webp)",
+    "options": [
+      "$F = e'\\,(ab)' + e\\,cd$",
+      "$F = e\\,(ab)' + e'\\,cd$",
+      "$F = e'\\,ab + e\\,(cd)'$",
+      "The circuit is invalid"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "Exactly one gate drives the wire for each value of $e$."
+    ],
+    "explanation": [
+      "$e=0$ enables the NAND and $e=1$ enables the AND, so the outputs never conflict."
+    ]
+  },
+  {
+    "question_text": "In the circuit for $G$, both the inverter and the NAND have active-low enables driven by $e$. What is $G$?\n\n![valid g diagram](assets/242_major1/valid_g.webp)",
+    "options": [
+      "The circuit is invalid",
+      "$G = e'\\,a' + e\\,(cd)'$",
+      "$G = e'\\,(a' + (cd)')$",
+      "$G = a'\\,(cd)'$"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "hints": [
+      "What happens when $e = 0$?"
+    ],
+    "explanation": [
+      "When $e=0$ both gates drive the same wire, possibly with different values; when $e=1$ nothing drives it."
+    ]
+  }
+]

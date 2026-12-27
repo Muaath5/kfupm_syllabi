@@ -1,0 +1,32 @@
+[
+  {
+    "question_text": "Complete the timing diagram for signals A, B, C, D (all initially 0) for the circuit and the CLK/X waveforms shown.\n\n![timing diagram](assets/232_final/timing.webp)",
+    "solution": "A is a D latch of X, transparent while CLK is high. B is set and reset from A while CLK is low. C is a positive-edge D flip-flop of X and D a negative-edge D flip-flop of C.\n\nMeasuring time in half clock periods from the start (CLK low first):\n\n| Signal | High during |\n|---|---|\n| A | 1 to 1.5, and from 5 on |\n| B | from 6 on |\n| C | 1 to 3, and from 5 on |\n| D | 2 to 4, and from 6 on |",
+    "section": "6"
+  },
+  {
+    "question_text": "Draw the state diagram of a minimum-state overlapping detector for the sequence $1011$, with an asynchronous reset.",
+    "solution": "Mealy, 4 states:\n\n| State (matched) | input 0 | input 1 |\n|---|---|---|\n| S0 (nothing) | S0 / 0 | S1 / 0 |\n| S1 (`1`) | S2 / 0 | S1 / 0 |\n| S2 (`10`) | S0 / 0 | S3 / 0 |\n| S3 (`101`) | S2 / 0 | S1 / 1 |",
+    "section": "7"
+  },
+  {
+    "question_text": "| $A\\,B\\,X$ | $A^+ B^+$ | $Y$ |\n|---|---|---|\n| 000 | 01 | 0 |\n| 001 | 11 | 0 |\n| 010 | 11 | 1 |\n| 011 | 01 | 1 |\n| 100 | 00 | 0 |\n| 101 | 00 | 0 |\n| 110 | 11 | 0 |\n| 111 | 00 | 0 |\n\nDraw the state diagram of this circuit.",
+    "solution": "Arcs are `X / Y`:\n\n| From | X = 0 | X = 1 |\n|---|---|---|\n| 00 | 01 / 0 | 11 / 0 |\n| 01 | 11 / 1 | 01 / 1 |\n| 10 | 00 / 0 | 00 / 0 |\n| 11 | 11 / 0 | 00 / 0 |\n\nThe drawing in the printed key swaps the two arcs leaving state 00; the table above follows the question's state table.",
+    "section": "6"
+  },
+  {
+    "question_text": "| $A\\,B\\,X$ | $A^+ B^+$ | $Y$ |\n|---|---|---|\n| 000 | 01 | 0 |\n| 001 | 11 | 0 |\n| 010 | 11 | 1 |\n| 011 | 01 | 1 |\n| 100 | 00 | 0 |\n| 101 | 00 | 0 |\n| 110 | 11 | 0 |\n| 111 | 00 | 0 |\n\nDesign the circuit with D flip-flops and the fewest gates. The asynchronous reset initializes it to state 01.",
+    "solution": "$$Y = A'B \\qquad D_A = A'B'X + BX' \\qquad D_B = A' + BX'$$\n\nShare the $BX'$ AND gate. Connect reset to the clear of flip-flop A and to the preset (set) of flip-flop B.",
+    "section": "6"
+  },
+  {
+    "question_text": "A 4-bit counter has synchronous load `LD`, synchronous active-low clear `CLR` and enable `E`. (a) Turn it into a decade counter. (b) Use it to count from 000 to 999.",
+    "solution": "(a) Tie $E=1$, $LD=0$, and drive $CLR = \\mathrm{NAND}(Q_3, Q_0)$, which clears on the edge after 9.\n\n(b) Use three decade counters with a common clock. Make each counter's clear depend on 'digit is 9 AND enabled'. Each next digit's enable is the previous digit's (digit is 9 AND enable).",
+    "section": "8"
+  },
+  {
+    "question_text": "Design a 3-bit register with D flip-flops: $S_1S_0$ = 00 hold, 01 shift right inserting $S_{in}$ from the left, 10 decrement, 11 parallel load $I_{2..0}$.",
+    "solution": "Put a 4-to-1 MUX (selects $S_1S_0$) before each flip-flop:\n\n| Bit | 00 | 01 | 10 | 11 |\n|---|---|---|---|---|\n| $D_2$ | $Q_2$ | $S_{in}$ | $Q_2 \\oplus (Q_1'Q_0')$ | $I_2$ |\n| $D_1$ | $Q_1$ | $Q_2$ | $Q_1 \\oplus Q_0'$ | $I_1$ |\n| $D_0$ | $Q_0$ | $Q_1$ | $Q_0'$ | $I_0$ |",
+    "section": "8"
+  }
+]

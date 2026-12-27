@@ -1,0 +1,27 @@
+[
+  {
+    "question_text": "Complete `module fsm(input clk, reset, x, output y)` with `localparam S0=0, S1=1, S2=2;` for the Moore diagram shown, with synchronous active-high reset.\n\n![fsm diagram](assets/241_final/fsm.webp)",
+    "solution": "```verilog\nreg [1:0] state;\nassign y = (state == S1);\nalways @(posedge clk) begin\n  if (reset) state <= S0;\n  else case (state)\n    S0: state <= x ? S2 : S1;\n    S1: state <= x ? S2 : S0;\n    S2: state <= x ? S0 : S2;\n    default: state <= S0;\n  endcase\nend\n```",
+    "section": "5"
+  },
+  {
+    "question_text": "A tank has water sensors A (low), B, C (high), each 1 when wet, and two pumps X, Y (1 = on). When all sensors are dry, or only A is wet while filling, both pumps are on. When water reaches B while filling, only X stays on. When it reaches C, both turn off and stay off until all sensors are dry. Impossible sensor inputs are ignored. Reset turns both pumps off.\n\nDraw the state diagram, showing transitions for valid inputs only.\n\n![tank diagram](assets/241_final/tank.webp)",
+    "solution": "Outputs are the state's $XY$. Inputs are $ABC$.\n\n| State | 000 | 100 | 110 | 111 |\n|---|---|---|---|---|\n| Both off (00) | Both on | off | off | off |\n| Both on (11) | on | on | X on | off |\n| X on (10) | Both on | Both on | X on | off |\n\nThe transitions from 'X on' to 'Both on' and from 'Both on' to 'off' are not expected to occur in practice; the printed key accepts diagrams that omit them.",
+    "section": "7"
+  },
+  {
+    "question_text": "Design a 3-bit register with parallel inputs $I_{2..0}$: $S_1S_0$ = 00 no change, 01 shift right, 1X parallel load. Use the fewest D flip-flops, components and gates.",
+    "solution": "Three D flip-flops. Before each, two 2-to-1 MUXes: the first (select $S_0$) chooses between $Q_i$ and the bit to its left (the serial input RS for bit 2); the second (select $S_1$) chooses between that and $I_i$.",
+    "section": "8"
+  },
+  {
+    "question_text": "| $AB$ | next, X=0 | next, X=1 | Y, X=0 | Y, X=1 |\n|---|---|---|---|---|\n| 00 | 00 | 01 | 0 | 0 |\n| 01 | 01 | 10 | 0 | 0 |\n| 10 | 10 | 11 | 0 | 0 |\n| 11 | 11 | 00 | 0 | 1 |\n\nDerive the state diagram.",
+    "solution": "A modulo-4 counter of 1s. Each state loops on `0/0`; `1/0` arcs go 00 → 01 → 10 → 11, and `1/1` goes from 11 back to 00.",
+    "section": "6"
+  },
+  {
+    "question_text": "Design a 3-bit synchronous up/down counter with D flip-flops and gates only: Reset=1 clears (synchronously); otherwise EN=0 holds, and EN=1 counts up (Dir=0) or down (Dir=1). Provide a `Cout` for cascading.",
+    "solution": "With $c_0 = EN$:\n\n$$c_{i+1} = c_i\\,(Q_i \\oplus Dir), \\qquad D_i = (Q_i \\oplus c_i)\\cdot Reset', \\qquad C_{out} = c_3$$\n\n$c_i$ is the carry when counting up and the borrow when counting down. Connect $C_{out}$ to EN of the next stage.",
+    "section": "8"
+  }
+]

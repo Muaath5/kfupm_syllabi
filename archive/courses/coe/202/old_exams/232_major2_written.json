@@ -1,0 +1,32 @@
+[
+  {
+    "question_text": "What can this circuit implement with no additional gates? (The four 3-input AND gates have 2, 1, 1 and 0 inverted inputs, and feed an OR gate. Inputs may be tied to variables, 0 or 1.)\n\n![andor diagram](assets/232_major2/andor.webp)",
+    "solution": "Using two variables as selects, the bubbles give the four combinations $s_1's_0'$, $s_1's_0$, $s_1s_0'$, $s_1s_0$, so it is a 4-to-1 MUX:\n\n- **Any 2-input function**: data inputs tied to 0 or 1. True.\n- **Any 3-input function**: no, a data input of $c'$ would need an inverter and, for example, $a'b'c'$ needs three inverted inputs on one gate.\n- **Some 3-input functions**: true.\n- **Some 4-input functions**: the printed key leaves this unchecked, but, for example, $abc + d$ can be wired (one gate gets $a,b,c$; another gets $d$ with its other inputs tied to constants). Read literally, this statement is also true.",
+    "section": "5"
+  },
+  {
+    "question_text": "Using the truth table, design the decoder implementation of $f_2, f_1, f_0$ with the minimum number of gates and wires.\n\n| A B C | $f_2$ | $f_1$ | $f_0$ |\n|---|---|---|---|\n| 000 | 1 | 1 | 0 |\n| 001 | 0 | 1 | 1 |\n| 010 | 1 | 0 | 1 |\n| 011 | 1 | 0 | 0 |\n| 100 | 0 | 1 | 0 |\n| 101 | 0 | 1 | 1 |\n| 110 | 1 | 0 | 0 |\n| 111 | 1 | 0 | 0 |",
+    "solution": "$f_0 = \\sum m(1,2,5)$: 3-input OR. $f_2 = \\prod M(1,4,5)$: 3-input NOR. $f_1 = B'$: a single inverter on input $B$ (no decoder outputs needed).",
+    "section": "5"
+  },
+  {
+    "question_text": "Use half adder blocks and the fewest extra gates to build a full adder, then use full adders to build a 3-bit adder.",
+    "solution": "HA1 adds $A,B$ giving $S_1, C_1$. HA2 adds $S_1, C_{in}$ giving $S$, $C_2$. $C_{out} = C_1 + C_2$ (one OR). Chain three full adders, $C_{out}$ of each into $C_{in}$ of the next.",
+    "section": "5"
+  },
+  {
+    "question_text": "Build a 3-to-8 decoder with enable using only 2-to-4 decoders with enable.",
+    "solution": "A first 2-to-4 decoder has inputs $(0, A_2)$ and enable $E$. Its outputs 0 and 1 enable two more 2-to-4 decoders with inputs $(A_1, A_0)$, giving $m_0\\ldots m_3$ and $m_4\\ldots m_7$.",
+    "section": "5"
+  },
+  {
+    "question_text": "Build an 8-to-1 MUX using only 4-to-1 MUXes.",
+    "solution": "Two 4-to-1 MUXes take $D_0\\ldots D_3$ and $D_4\\ldots D_7$ with selects $S_1S_0$. A third 4-to-1 MUX has selects $(0, S_2)$: data input 0 takes the first MUX, data input 1 the second.",
+    "section": "5"
+  },
+  {
+    "question_text": "Design a circuit for $Y = |2X - 7|$, where $X$ is 4-bit unsigned, using standard components.",
+    "solution": "$Y \\le 23$, so 5 bits; $2X = \\{X, 0\\}$.\n\n1. A 5-bit comparator checks $2X > 7$.\n2. MUX P picks $\\{X,0\\}$ if true, else $00111$.\n3. MUX Q picks $00111$ if true, else $\\{X,0\\}$; invert it.\n4. A 5-bit adder computes $P + \\overline{Q} + 1$, ignoring the carry out. This is $2X-7$ or $7-2X$.",
+    "section": "5"
+  }
+]

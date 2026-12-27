@@ -1,0 +1,530 @@
+[
+  {
+    "question_text": "$G(A,B,C,D) = BC'D' + B'CD$ with don't cares $d = \\sum(1,6,9,14)$. Which lists the 1s of $G$?",
+    "options": [
+      "$\\sum m(3,4,11,12)$",
+      "$\\sum m(2,4,10,12)$",
+      "$\\sum m(3,5,11,13)$",
+      "$\\sum m(1,3,4,6)$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Expand each product term."
+    ],
+    "explanation": [
+      "$BC'D'$ gives 4 and 12; $B'CD$ gives 3 and 11."
+    ]
+  },
+  {
+    "question_text": "$F$ is given by this K-map:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 0 | 0 | 1 |\n| **11** | 0 | 0 | 1 | 0 |\n| **10** | 1 | X | 1 | 0 |\n\nWhich are all the prime implicants?",
+    "options": [
+      "$A'CD'$, $A'B'$, $ACD$, $B'C'$, $B'D$",
+      "$A'CD'$, $ACD$, $B'C'$",
+      "$A'CD'$, $A'B'$, $ACD$, $B'C'$",
+      "$A'CD'$, $A'B'$, $ACD$, $B'C'$, $AB'$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Use don't cares to enlarge groups."
+    ],
+    "explanation": [
+      "Each listed term is a maximal group."
+    ]
+  },
+  {
+    "question_text": "$F$ is given by this K-map:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 0 | 0 | 1 |\n| **11** | 0 | 0 | 1 | 0 |\n| **10** | 1 | X | 1 | 0 |\n\nWhich are the essential prime implicants?",
+    "options": [
+      "$A'CD'$, $ACD$, $B'C'$",
+      "$A'B'$, $B'C'$, $B'D$",
+      "$A'CD'$, $ACD$, $A'B'$",
+      "$A'CD'$, $B'C'$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Which 1s have a single cover?"
+    ],
+    "explanation": [
+      "Minterm 6 needs $A'CD'$, 15 needs $ACD$, 8 needs $B'C'$."
+    ]
+  },
+  {
+    "question_text": "$F$ is given by this K-map:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 0 | 0 | 1 |\n| **11** | 0 | 0 | 1 | 0 |\n| **10** | 1 | X | 1 | 0 |\n\nWhat is the minimized sum-of-products form?",
+    "options": [
+      "$A'CD' + ACD + B'C'$",
+      "$A'B' + ACD + B'C'$",
+      "$A'CD' + ACD + B'D$",
+      "$A'CD' + ACD + B'C' + B'D$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Start from the essential terms."
+    ],
+    "explanation": [
+      "The three essential terms cover every 1."
+    ]
+  },
+  {
+    "question_text": "$F$ is given by this K-map:\n\n| AB \\ CD | 00 | 01 | 11 | 10 |\n|---|---|---|---|---|\n| **00** | 1 | X | X | 1 |\n| **01** | 0 | 0 | 0 | 1 |\n| **11** | 0 | 0 | 1 | 0 |\n| **10** | 1 | X | 1 | 0 |\n\nWhat is the minimized product-of-sums form?",
+    "options": [
+      "$(A'+C'+D)(B'+C)(A+D')$",
+      "$(A+C+D')(B'+C)(B'+D)$",
+      "$(A'+C'+D')(B'+C)(A+D')$",
+      "$(A'+C'+D)(B+C')(A+D')$"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "hints": [
+      "Group the 0s."
+    ],
+    "explanation": [
+      "The 0s are cells 4, 5, 7, 10, 12, 13, 14. Groups $AC D'$, $BC'$ and $A'D$ cover them."
+    ]
+  },
+  {
+    "question_text": "The circuit (inputs `X`, `Cin1`, `Cin0`; outputs `Cout1`, `Cout0`, `Y`) is modelled by module `XP3(output Cout1, Cout0, Y, input X, Cin1, Cin0)`.\n\nWhich statement correctly models $Y$ with a gate primitive?\n\n![xp3 diagram](assets/231_major2/xp3.webp)",
+    "options": [
+      "`xor (Y, X, Cin0);`",
+      "`XOR (Y, X, CIN0);`",
+      "`xor (X, Cin0, Y);`",
+      "`xor (x, cin0, y);`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Primitives are lower case, names are case sensitive, output first."
+    ],
+    "explanation": [
+      "`Y` is the XOR of `X` and `Cin0`."
+    ]
+  },
+  {
+    "question_text": "The circuit (inputs `X`, `Cin1`, `Cin0`; outputs `Cout1`, `Cout0`, `Y`) is modelled by module `XP3(output Cout1, Cout0, Y, input X, Cin1, Cin0)`.\n\nWhich statement correctly models `Cout1`?\n\n![xp3 diagram](assets/231_major2/xp3.webp)",
+    "options": [
+      "`and (Cout1, X, Cin1, Cin0);`",
+      "`AND (Cout1, X, Cin1, Cin0);`",
+      "`and (X, Cin1, Cin0, Cout1);`",
+      "`and (x, cin1, cin0, cout1);`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Output port comes first."
+    ],
+    "explanation": [
+      "`Cout1` is the 3-input AND of the inputs."
+    ]
+  },
+  {
+    "question_text": "The circuit (inputs `X`, `Cin1`, `Cin0`; outputs `Cout1`, `Cout0`, `Y`) is modelled by module `XP3(output Cout1, Cout0, Y, input X, Cin1, Cin0)`.\n\nWhich statement correctly models `Cout0`?\n\n![xp3 diagram](assets/231_major2/xp3.webp)",
+    "options": [
+      "`assign Cout0 = Cin1 & ~Cin0 | (Cin1 ^ X) & Cin0;`",
+      "`assign Cout0 = Cin1 && !Cin0 || Cin1 ^ X && Cin0;`",
+      "`assign Cout0 = Cin1 & ~Cin0 | Cin1 ^ X & Cin0;`",
+      "`assign cout0 = cin1 & ~cin0 | (cin1 ^ x) & cin0;`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "`&` binds tighter than `^`, which binds tighter than `|`."
+    ],
+    "explanation": [
+      "The OR combines $C_{in1}C_{in0}'$ and $(C_{in1}\\oplus X)C_{in0}$. The parentheses around the XOR are required."
+    ]
+  },
+  {
+    "question_text": "Three `XP3` instances M0, M1, M2 are chained as shown; M0's carry inputs are tied to 1.\n\nWhich statement instantiates M0?\n\n![cells diagram](assets/231_major2/cells.webp)",
+    "options": [
+      "`XP3 M0 (t1, t0, Y0, X0, 1, 1);`",
+      "`XP3 (t1, t0, Y0, X0, 2'b11);`",
+      "`M0 (t1, t0, Y0, X0, 1, 1);`",
+      "`XP3 M0 (Y0, t1, t0, X0, 1, 1);`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Positional order is Cout1, Cout0, Y, X, Cin1, Cin0."
+    ],
+    "explanation": [
+      "M0 drives $t_1$ (Cout1) and $t_0$ (Cout0)."
+    ]
+  },
+  {
+    "question_text": "Three `XP3` instances M0, M1, M2 are chained as shown; M0's carry inputs are tied to 1.\n\nWhich statement instantiates M1?\n\n![cells diagram](assets/231_major2/cells.webp)",
+    "options": [
+      "`XP3 M1 (t3, t2, Y1, X1, t1, t0);`",
+      "`XP3 M1 (t2, t3, Y1, X1, t0, t1);`",
+      "`XP3 M1 (t1, t0, Y1, X1, t3, t2);`",
+      "`XP3 M1 (Y1, t3, t2, X1, t1, t0);`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "M1's carry inputs come from M0."
+    ],
+    "explanation": [
+      "Outputs $t_3, t_2$; inputs $t_1, t_0$."
+    ]
+  },
+  {
+    "question_text": "Three `XP3` instances M0, M1, M2 are chained as shown; M0's carry inputs are tied to 1.\n\nWhich statement instantiates M2?\n\n![cells diagram](assets/231_major2/cells.webp)",
+    "options": [
+      "`XP3 M2 (COUT1, COUT0, Y2, X2, t3, t2);`",
+      "`XP3 M2 (Y2, COUT1, COUT0, X2, t3, t2);`",
+      "`XP3 M2 (COUT0, COUT1, Y2, X2, t2, t3);`",
+      "`XP3 M2 (X2, t3, t2, COUT1, COUT0, Y2);`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "M2 drives the module outputs."
+    ],
+    "explanation": [
+      "Outputs come first in port order."
+    ]
+  },
+  {
+    "question_text": "A test bench `Test_TBXP3` tests `TBXP3(output COUT1, COUT0, Y2, Y1, Y0, input X2, X1, X0)`.\n\nHow should the inputs be declared in the test bench?",
+    "options": [
+      "`reg X2, X1, X0;`",
+      "`wire X2, X1, X0;`",
+      "`reg [2:0] X;`",
+      "`wire [2:0] X;`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "They are assigned in an `initial` block."
+    ],
+    "explanation": [
+      "Signals assigned procedurally must be `reg`, and the ports are three separate bits."
+    ]
+  },
+  {
+    "question_text": "A test bench `Test_TBXP3` tests `TBXP3(output COUT1, COUT0, Y2, Y1, Y0, input X2, X1, X0)`.\n\nWhich statement instantiates the module under test?",
+    "options": [
+      "`TBXP3 M1 (COUT1,COUT0,Y2,Y1,Y0,X2,X1,X0);`",
+      "`TBXP3 M1 (COUT1,COUT0,Y,X);`",
+      "`TBXP3 M1 (Y2,Y1,Y0,COUT1,COUT0,X2,X1,X0);`",
+      "`TBXP3 M1 (X2,X1,X0,COUT1,COUT0,Y2,Y1,Y0);`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Match the port list."
+    ],
+    "explanation": [
+      "Positional connections follow the declaration order."
+    ]
+  },
+  {
+    "question_text": "A test bench `Test_TBXP3` tests `TBXP3(output COUT1, COUT0, Y2, Y1, Y0, input X2, X1, X0)`.\n\nWhich block applies $X_2X_1X_0 = 001$ and then, 20 time units later, $111$?",
+    "options": [
+      "```verilog\ninitial begin\n  X2=0; X1=0; X0=1;\n  #20 X2=1; X1=1;\nend\n```",
+      "```verilog\ninitial\n  X2=0; X1=0; X0=1;\n  #20 X2=1; X1=1;\n```",
+      "```verilog\ninitial begin\n  X2=0; X1=0; X0=1;\n  X2=1; X1=1; X0=1;\nend\n```",
+      "```verilog\ninitial\n  X=3'b001;\n  #20 X=3'b111;\n```"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Several statements need `begin ... end`."
+    ],
+    "explanation": [
+      "`X0` is already 1, so only `X2` and `X1` change after the delay."
+    ]
+  },
+  {
+    "question_text": "A circuit has a 3-bit unsigned input $A$ and output $Y = (A-1)^2$ when $A$ is even, $Y = A^2-1$ when $A$ is odd.\n\nHow many bits must $Y$ have?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Find the largest output."
+    ],
+    "explanation": [
+      "The maximum is $7^2 - 1 = 48$, which needs 6 bits."
+    ]
+  },
+  {
+    "question_text": "A circuit has a 3-bit unsigned input $A$ and output $Y = (A-1)^2$ when $A$ is even, $Y = A^2-1$ when $A$ is odd.\n\nCounting from the least significant bit $Y_0$, which minterms of $(A_2,A_1,A_0)$ make $Y_3 = 1$?",
+    "options": [
+      "$\\sum m(3,4,5,6)$",
+      "$\\sum m(3,5,6,7)$",
+      "$\\sum m(2,4,6)$",
+      "$\\sum m(4,5,6,7)$"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Tabulate $Y$ for all eight inputs."
+    ],
+    "explanation": [
+      "$Y = 1,0,1,8,9,24,25,48$; bit 3 is set for $8, 9, 24, 25$."
+    ]
+  },
+  {
+    "question_text": "Each full adder is two XORs for the sum, and two ANDs plus an OR for the carry. XOR = 3 ns, AND = 1 ns, OR = 1 ns. What is the worst-case delay to $C_4$ of the 4-bit ripple-carry adder?\n\n![rca diagram](assets/231_major2/rca.webp)",
+    "options": [
+      "11 ns",
+      "8 ns",
+      "14 ns",
+      "12 ns"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "The first stage must wait for its XOR."
+    ],
+    "explanation": [
+      "$C_1$ is ready at $3+1+1 = 5$ ns; each later stage adds $1+1 = 2$ ns, so $C_4$ is at 11 ns."
+    ]
+  },
+  {
+    "question_text": "Which is the 8-bit 2's complement representation of $+27$?",
+    "options": [
+      "$00011011$",
+      "$11100101$",
+      "$11100100$",
+      "$10011011$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Positive numbers are plain binary."
+    ],
+    "explanation": [
+      "$27 = 16+8+2+1$."
+    ]
+  },
+  {
+    "question_text": "Which is the 8-bit 2's complement representation of $-30$?",
+    "options": [
+      "$11100010$",
+      "$11100001$",
+      "$10011110$",
+      "$00011110$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Invert $+30$ and add 1."
+    ],
+    "explanation": [
+      "$00011110 \\to 11100001 \\to 11100010$."
+    ]
+  },
+  {
+    "question_text": "What is the decimal value of the 8-bit 2's complement number $10000000$?",
+    "options": [
+      "$-128$",
+      "$-0$",
+      "$+0$",
+      "$+128$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "The top bit weighs $-128$."
+    ],
+    "explanation": [
+      "Only the sign bit is set."
+    ]
+  },
+  {
+    "question_text": "$A = 11011100$ and $B = 01001010$ are 8-bit 2's complement. Compute $A - B$ and state whether there is overflow.",
+    "options": [
+      "$10010010$, no overflow",
+      "$10010010$, overflow",
+      "$00100110$, overflow",
+      "$01101110$, no overflow"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Add $A$ to the 2's complement of $B$."
+    ],
+    "explanation": [
+      "$-36 - 74 = -110$, which fits in 8 bits."
+    ]
+  },
+  {
+    "question_text": "$X$ and $Y$ are 4-bit signed. How many bits does $S = 2X - Y$ need to never overflow?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "7"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Find the extreme values."
+    ],
+    "explanation": [
+      "$S$ ranges from $-23$ to $22$; five bits only reach $-16$ to $15$."
+    ]
+  },
+  {
+    "question_text": "Sign-extend the 4-bit 2's complement number $1011$ to 6 bits.",
+    "options": [
+      "$111011$",
+      "$101011$",
+      "$001011$",
+      "$110100$"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "hints": [
+      "Copy the sign bit."
+    ],
+    "explanation": [
+      "Two more copies of the leading 1."
+    ]
+  },
+  {
+    "question_text": "You have a 1-to-2 decoder with enable. What is the most direct way to use it as a 1-to-2 demultiplexer?",
+    "options": [
+      "Use the enable as the data line and the decoder input as the select line",
+      "Use the decoder input as the data line and the enable as the select line",
+      "Use a decoder output as the data line and the enable as the select line",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "A demultiplexer routes data to the selected output."
+    ],
+    "explanation": [
+      "The selected output copies the enable, so feed data into the enable."
+    ]
+  },
+  {
+    "question_text": "Can three 2-to-1 encoders build a 4-to-2 encoder with no additional gates?",
+    "options": [
+      "No",
+      "Yes",
+      "Only if two of them are priority encoders",
+      "Only if one of them is a priority encoder"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Look at how the low output bit is formed."
+    ],
+    "explanation": [
+      "Composing the outputs needs extra OR logic."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "With one decoder and an OR gate, what is the smallest decoder that implements any function of three variables?",
+    "options": [
+      "3-to-8",
+      "2-to-4",
+      "1-to-2",
+      "4-to-16"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Each output is a minterm."
+    ],
+    "explanation": [
+      "Three variables have eight minterms."
+    ]
+  },
+  {
+    "question_text": "$f(a,b,c) = \\sum(1,5,6)$ is built with a 4-to-1 MUX with selects $a b$. What goes on data inputs $I_0, I_1, I_2, I_3$?",
+    "options": [
+      "$c,\\ 0,\\ c,\\ c'$",
+      "$c,\\ 1,\\ c,\\ c'$",
+      "$c',\\ 0,\\ c',\\ c$",
+      "$c,\\ 0,\\ c',\\ c$"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Pair the minterms by $ab$."
+    ],
+    "explanation": [
+      "$ab=00$: only minterm 1, so $c$; 01: none; 10: minterm 5, so $c$; 11: minterm 6, so $c'$."
+    ]
+  },
+  {
+    "question_text": "Without any extra gates (including inverters), an 8-to-1 MUX can implement:",
+    "options": [
+      "All functions of three variables and some of four variables",
+      "All functions of three variables, but none of four",
+      "All functions of three and four variables",
+      "Some, but not all, functions of three variables"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Data inputs may be 0, 1 or a variable."
+    ],
+    "explanation": [
+      "Three variables drive the selects. A fourth works only when every residue is 0, 1 or the variable itself."
+    ]
+  },
+  {
+    "question_text": "For $F = ab + bc + ca$ on an 8-to-1 MUX with selects $abc$, what are $I_0 \\ldots I_7$?",
+    "options": [
+      "$0,0,0,1,0,1,1,1$",
+      "$1,0,1,0,1,0,1,1$",
+      "$1,0,0,1,1,1,1,0$",
+      "$1,0,1,0,1,0,1,0$"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Each data input is $F$ at that minterm."
+    ],
+    "explanation": [
+      "$F = \\sum m(3,5,6,7)$."
+    ]
+  },
+  {
+    "question_text": "A 4-to-1 MUX has selects $ab$ and data inputs $I_0 = c$, $I_1 = c$, $I_2 = c'$, $I_3 = c'$. Its output is:",
+    "options": [
+      "$a \\oplus c$",
+      "$b \\oplus c$",
+      "$b \\oplus a$",
+      "$(a + c)'$"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Does $b$ matter?"
+    ],
+    "explanation": [
+      "The data depends only on $a$: $F = a'c + ac'$."
+    ]
+  },
+  {
+    "question_text": "Which tree of 2-to-1 MUXes implements $F = ab + bc + cd$? Notation: $M(s; I_0, I_1)$ outputs $I_0$ when $s=0$.",
+    "options": [
+      "$M\\big(c;\\ M(b;0,a),\\ M(b;d,1)\\big)$",
+      "$M\\big(d;\\ M(c;0,a),\\ M(c;b,1)\\big)$",
+      "$M\\big(c;\\ M(d;0,d),\\ M(d;b,1)\\big)$",
+      "$M\\big(a;\\ M(b;0,d),\\ M(b;c,1)\\big)$"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "hints": [
+      "Expand $F$ around one variable."
+    ],
+    "explanation": [
+      "For $c=0$, $F = ab$; for $c=1$, $F = b + d$."
+    ]
+  }
+]
