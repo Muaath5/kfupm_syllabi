@@ -1,0 +1,22 @@
+[
+  {
+    "question_text": "The university registrar asked you to build a system for grading multiple choice exams. Exam results are already stored in digital format, and you need to compare the answers with an answer key. An old system is available but it is very slow. Which software process model do you suggest? Give two reasons.",
+    "solution": "**Component-based development** (integration and configuration): the old system and existing components can be reused, which reduces development, cost and risk and delivers faster.\n\nThe printed key also accepts **waterfall** with a good justification (the requirements are clear and stable). It says incremental development is wrong here.",
+    "section": "2"
+  },
+  {
+    "question_text": "Choose the most appropriate requirements elicitation technique (interview, ethnography, brainstorming, workshops) for each scenario and justify it.\n\n1. Automating the accounting system of a company that does everything manually.\n2. Identifying new features that will make your software competitive in the market.\n3. Identifying and trying to resolve conflicts between stakeholders.",
+    "solution": "1. **Ethnography** (the key also accepts interview): observing shows how the manual work is really done.\n2. **Brainstorming**: it produces many new ideas quickly. Ethnography cannot find new features.\n3. **Workshops**: the stakeholders meet with a facilitator and negotiate.\n\nThe justifications were written for this archive; the key fixes only the techniques.",
+    "section": "3"
+  },
+  {
+    "question_text": "A student has name, ID, email, and major. Students enroll in courses by registering in an open section. A course has a title, creditHours, preReqCourses, courseCode. Several sections can be offered for a course. A section has a location, instructor, days, and time. An instructor has a name, ID, email, and rank. An instructor gives grades to the student and has a schedule based on the sections he/she is teaching in a semester. An instructor teaches 1 to 5 sections in a semester. A student can take a minimum of 1 course and a maximum of 5 courses in a semester. Graduate students can take a thesis which is a special course having pass/fail grades. A section shall have a minimum of 10 students and a maximum of 40 students. A student's schedule is based on the sections he/she is enrolled in a semester. Given an instructor, we should be able to know the courses he/she is teaching.\n\nWithout drawing the diagram, answer:\n\n1. Which class should have the attribute `creditHour`?\n2. Which class should have the attribute `grade`?\n3. The multiplicity between course and section.\n4. The relationship between student and transcript.\n5. The relationship between course and course.\n6. The relationship between course and section.\n7. The relationship between thesis and course.\n8. The multiplicity between section and student.",
+    "solution": "Answers of the printed key:\n\n1. Course\n2. Course\n3. One course to many (\\*) sections\n4. Composition\n5. All answers are accepted\n6. Composition\n7. Generalization (thesis is a special course)\n8. Section to student: 10 to 40\n\n**Notes added by this archive.** A grade belongs to one student in one section, so an association class (enrollment) is a better home for `grade` than `Course`. Course to course is a self-association for prerequisites. In item 8, one section has 10 to 40 students, and one student is in 1 to 5 sections.",
+    "section": "4"
+  },
+  {
+    "question_text": "**Digital cat.** Draw a state machine diagram for a program that models how a cat responds to stimuli:\n\n- When the cat is turned on it starts out happy.\n- If the cat is happy and receives punishment, it becomes sad.\n- If the cat is sad and receives praise, it becomes happy.\n- If the cat is sad and receives punishment, it is heartbroken.",
+    "solution": "![State diagram from the key](assets/231_midterm/state.webp)\n\nStates: Happy, Sad, Heartbroken. The key also draws a final state after Heartbroken, although the description does not ask for one.",
+    "section": "4"
+  }
+]

@@ -2477,6 +2477,89 @@
         ],
         "source_file": "syllabi/261.pdf"
       }
+    ],
+    "chapter_sets": {
+      "syllabus-261": {
+        "title": "Term 261 syllabus topics",
+        "chapters": {
+          "1": "Introduction to Software Engineering",
+          "2": "Software Process Models",
+          "3": "Requirements Engineering",
+          "4": "Software Design",
+          "5": "Human-Computer Interaction",
+          "6": "Software Testing",
+          "7": "Software Project Management",
+          "8": "Ethical and Professional Issues"
+        },
+        "source_file": "syllabi/261.pdf"
+      }
+    },
+    "archive_notes": [
+      {
+        "id": "exam-review",
+        "title": "Exam transcription notes and answer review",
+        "file": "archive_notes/exam-review.md"
+      }
+    ],
+    "slides": [
+      {
+        "term": 251,
+        "title": "All lecture slides (ZIP)",
+        "zip_of": "slides/251",
+        "file": "slides/251_SWE206_slides.zip"
+      },
+      {
+        "term": 251,
+        "title": "01 — Introduction",
+        "file": "slides/251/251_SWE206_01_Introduction.pdf"
+      },
+      {
+        "term": 251,
+        "title": "02 — Software Process Models",
+        "file": "slides/251/251_SWE206_02_SoftwareProcessModels.pdf"
+      },
+      {
+        "term": 251,
+        "title": "03 — Requirements Engineering",
+        "file": "slides/251/251_SWE206_03_RequirementsEngineering.pdf"
+      },
+      {
+        "term": 251,
+        "title": "04 — Software Design",
+        "file": "slides/251/251_SWE206_04_SoftwareDesign.pdf"
+      },
+      {
+        "term": 251,
+        "title": "05 — Human-Computer Interaction",
+        "file": "slides/251/251_SWE206_05_HCI.pdf"
+      },
+      {
+        "term": 251,
+        "title": "06 — Software Testing",
+        "file": "slides/251/251_SWE206_06_Testing.pdf"
+      },
+      {
+        "term": 251,
+        "title": "07 — Software Project Management",
+        "file": "slides/251/251_SWE206_07_ProjectManagement.pdf"
+      },
+      {
+        "term": 251,
+        "title": "08 — Ethical Issues",
+        "file": "slides/251/251_SWE206_08_EthicalIssues.pdf"
+      }
+    ],
+    "exams": [
+      {
+        "term": 231,
+        "assessment": "final",
+        "chapter_set": "syllabus-261"
+      },
+      {
+        "term": 231,
+        "assessment": "midterm",
+        "chapter_set": "syllabus-261"
+      }
     ]
   },
   {

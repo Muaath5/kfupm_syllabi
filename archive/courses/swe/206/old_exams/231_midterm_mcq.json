@@ -1,0 +1,484 @@
+[
+  {
+    "question_text": "**True or false:** Software engineering assumes that the people designing software are the same people who will implement the system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "Design and implementation are often done by different people, which is why designs are documented."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Generic software is developed for a single customer according to their specifications.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "That describes custom software. Generic software is sold to a range of customers."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** The waterfall model can be categorized as being a systematic process that allows clients to test and use the software as soon as possible.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "2",
+    "explanation": [
+      "Waterfall is systematic, but working programs are not available early."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** By developing the software incrementally, it's cheaper and easier to make changes in the software as it is being developed.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Incremental development lowers the cost of accommodating changes."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** In extreme programming, as soon as the work on a task is complete it's integrated into the whole system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "XP integrates continuously."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Software evolution can be avoided if we satisfy all the stakeholders' requirements.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "2",
+    "explanation": [
+      "Requirements change as the business changes, so software must evolve."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** A stakeholder is anyone who will purchase the completed software system under development.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "Stakeholders include anyone affected by the system, such as end users, managers and maintainers."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** A common problem with non-functional requirements is that users or customers often propose the requirements as a general goal.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "Goals such as \"easy to use\" are hard to verify."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Non-functional requirements add enhancements to the software product, but they are not necessary for the system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "They can be more critical than functional requirements."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Ethnography is a requirement validation technique.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "Ethnography is an elicitation technique."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Architectural design is usually done before developing class diagrams.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Architecture gives the overall structure that detailed design follows."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Using large components improves maintainability and using small fine-grain components improves performance.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "It is the other way round: large components help performance and fine-grain ones help maintainability."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Software design is a process to transform user requirements into some suitable form that helps the programmer in software coding and implementation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "This is the role of design."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Sequence diagrams in the UML are used to model interaction between objects.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "They show the order of messages between actors and objects."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** State machine diagrams are used to model the static structure of a system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "They model behaviour."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Which of these is **not** one of the software engineering activities of a software process?",
+    "options": [
+      "Software dependence",
+      "Software development",
+      "Software validation",
+      "Software specification"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "The activities are specification, development, validation and evolution."
+    ]
+  },
+  {
+    "question_text": "\"Are we building the right software?\" is the question answered by:",
+    "options": [
+      "Verification",
+      "Validation",
+      "Construction",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "6",
+    "explanation": [
+      "Validation checks the stakeholders' real needs."
+    ]
+  },
+  {
+    "question_text": "In extreme programming, user requirements are expressed as ________.",
+    "options": [
+      "Implementation tasks",
+      "Functionalities",
+      "User stories",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "2",
+    "explanation": [
+      "The unit of requirements gathering in XP is the user story."
+    ]
+  },
+  {
+    "question_text": "What is the first step of requirement elicitation?",
+    "options": [
+      "Identifying stakeholders",
+      "Listing out requirements",
+      "Requirements gathering",
+      "All of the above"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "You must know who to ask before gathering requirements."
+    ]
+  },
+  {
+    "question_text": "A heat sensor detects an intrusion and alerts the security company. What kind of requirement is the system providing?",
+    "options": [
+      "Functional requirement",
+      "Non-functional requirement",
+      "Domain requirement",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "It is a service the system provides in response to an input."
+    ]
+  },
+  {
+    "question_text": "\"Does the system provide the functions which best support the customer's needs?\" This is the:",
+    "options": [
+      "Completeness check",
+      "Validity check",
+      "Verifiability check",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "Validity asks whether these are the right functions."
+    ]
+  },
+  {
+    "question_text": "Several different requirements may be expressed together. This problem is called:",
+    "options": [
+      "Lack of clarity",
+      "Requirements confusion",
+      "Requirements amalgamation",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "Amalgamation merges several requirements into one."
+    ]
+  },
+  {
+    "question_text": "What are the four dimensions of dependability?",
+    "options": [
+      "Usability, Reliability, Security, Flexibility",
+      "Availability, Reliability, Maintainability, Security",
+      "Availability, Reliability, Security, Safety",
+      "Security, Safety, Testability, Usability"
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "The dimensions are availability, reliability, safety and security."
+    ]
+  },
+  {
+    "question_text": "An actor symbol is usually used in:",
+    "options": [
+      "Class diagrams and sequence diagrams",
+      "Use case diagrams and class diagrams",
+      "Class diagrams and state transition diagrams",
+      "Sequence diagrams and use case diagrams"
+    ],
+    "correct_index": 3,
+    "section": "4",
+    "explanation": [
+      "Both show actors interacting with the system."
+    ]
+  },
+  {
+    "question_text": "Which of the following UML diagrams has a static view?",
+    "options": [
+      "Use case",
+      "State machine",
+      "Activity",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4",
+    "explanation": [
+      "The course slides place use case, state machine and activity diagrams all under behaviour diagrams. The printed key says \"Use case\"."
+    ]
+  },
+  {
+    "question_text": "Classify according to the most applicable software type: software to control your PlayStation.",
+    "options": [
+      "Business information software",
+      "Embedded software",
+      "Communication software",
+      "Engineering and scientific software",
+      "Real-time software"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "It controls a hardware device."
+    ]
+  },
+  {
+    "question_text": "Classify according to the most applicable software type: the Global Positioning System in a Lexus RX 350.",
+    "options": [
+      "Business information software",
+      "Embedded software",
+      "Communication software",
+      "Engineering and scientific software",
+      "Real-time software"
+    ],
+    "correct_index": 4,
+    "section": "1",
+    "explanation": [
+      "It must respond to the car's position as it changes."
+    ]
+  },
+  {
+    "question_text": "Classify according to the most applicable software type: software for mathematical matrix manipulation.",
+    "options": [
+      "Business information software",
+      "Embedded software",
+      "Communication software",
+      "Engineering and scientific software",
+      "Real-time software"
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "It is numerical computation."
+    ]
+  },
+  {
+    "question_text": "Classify according to the most applicable software type: a program used by human resources personnel to manage employee salaries.",
+    "options": [
+      "Business information software",
+      "Embedded software",
+      "Communication software",
+      "Engineering and scientific software",
+      "Real-time software"
+    ],
+    "correct_index": 0,
+    "section": "1",
+    "explanation": [
+      "It processes business data."
+    ]
+  },
+  {
+    "question_text": "Classify according to the most applicable software type: a program used to wirelessly detect network printers.",
+    "options": [
+      "Business information software",
+      "Embedded software",
+      "Communication software",
+      "Engineering and scientific software",
+      "Real-time software"
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "It works over a network."
+    ]
+  },
+  {
+    "question_text": "For an online book store, is this requirement functional or non-functional? *The system should work on Chrome and Firefox browsers.*",
+    "options": [
+      "Functional",
+      "Non-functional"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "A constraint on the environment."
+    ]
+  },
+  {
+    "question_text": "For an online book store, is this requirement functional or non-functional? *The system shall allow the user to search for books by author and title.*",
+    "options": [
+      "Functional",
+      "Non-functional"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "A service of the system."
+    ]
+  },
+  {
+    "question_text": "For an online book store, is this requirement functional or non-functional? *The system should provide a list of all previously ordered books to the user.*",
+    "options": [
+      "Functional",
+      "Non-functional"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "A service of the system."
+    ]
+  },
+  {
+    "question_text": "For an online book store, is this requirement functional or non-functional? *The system should support a minimum of 1000 transactions per hour.*",
+    "options": [
+      "Functional",
+      "Non-functional"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "A performance constraint."
+    ]
+  },
+  {
+    "question_text": "For an online book store, is this requirement functional or non-functional? *The system should be available to all users 24/7.*",
+    "options": [
+      "Functional",
+      "Non-functional"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "An availability constraint."
+    ]
+  },
+  {
+    "question_text": "For an online book store, is this requirement functional or non-functional? *The system should allow the user to remove books from the shopping cart.*",
+    "options": [
+      "Functional",
+      "Non-functional"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "A service of the system."
+    ]
+  }
+]

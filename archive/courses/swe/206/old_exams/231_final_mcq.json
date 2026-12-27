@@ -1,0 +1,419 @@
+[
+  {
+    "question_text": "**True or false:** The problem with non-functional requirements is that people usually express them as a general goal.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "General goals are hard to verify."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** The class diagram's main goal is to show the functionality of the system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "It shows the classes and their relationships."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** State machines show the static behavior of the system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "They show dynamic behaviour."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Testing aims to ensure the robustness of the software.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "Robustness, the handling of bad input and unexpected conditions, is one thing testing checks."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** The Business Software Alliance is concerned with the act of illegally making copies of software or enabling others to access software to which they are not entitled.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "The BSA works against software piracy."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** The waterfall model allows users to test the program as soon as possible.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "2",
+    "explanation": [
+      "Incremental development does; waterfall delivers working software late."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Non-functional requirements are not necessary for the system.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "They are necessary and can be critical."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** For maintainability, use fine-grain, self-contained, replaceable components.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Small independent components are easier to change."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Validation **and verification** ensure that the software being developed will satisfy its stakeholders' real needs.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "6",
+    "explanation": [
+      "That is validation only; verification checks that the product is built right."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** System performance testing tests the entire system against the functional requirements.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "6",
+    "explanation": [
+      "That is system functional testing."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** The Business Software Alliance (BSA) mission is to ensure that briberies among organizations are prohibited.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "Its mission is to stop unauthorized copying of software."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Software piracy is the act of illegally making copies of software or enabling others to access software to which they are not entitled.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "This is the definition."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Deliverables are the tangible outcomes or results of a project that are provided to stakeholders or clients.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Deliverables are results handed to the customer."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Milestones are points in the schedule against which you can measure progress.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "A milestone marks the end of a process activity."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Software requirements are concerned with *what* the system should do rather than *how*.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The how belongs to design."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** Component-based software development uses existing components to minimize delivery time.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "Reuse gives faster delivery."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "**True or false:** The cost of discovering failures in the specification phase is negligible compared with the design phase.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "The cost of fixing a defect rises with each later phase."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "\"The system must consume less than 200 MB of drive space\" is a:",
+    "options": [
+      "Organizational requirement",
+      "External requirement",
+      "Product requirement",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "It constrains the product's own behaviour. The paper writes the unit as \"MG\"."
+    ]
+  },
+  {
+    "question_text": "Which kind of testing is derived from the internal code?",
+    "options": [
+      "White box",
+      "Red box",
+      "Green box",
+      "Black box"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "White-box tests come from the design or code."
+    ]
+  },
+  {
+    "question_text": "The risk ______ through the process.",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Remains the same",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "Uncertainty, and so risk, is highest at the start and falls as the project progresses. The printed key says \"Remains the same\"."
+    ]
+  },
+  {
+    "question_text": "Testing individual units as they are integrated together into composite components is:",
+    "options": [
+      "Unit testing",
+      "System testing",
+      "Integration testing",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "6",
+    "explanation": [
+      "Integration testing looks for problems in how components interact. The printed key says \"System testing\"."
+    ]
+  },
+  {
+    "question_text": "What is the consistency check?",
+    "options": [
+      "Can the requirements be checked?",
+      "Are all functions required by the customer included?",
+      "Are there any requirement conflicts?",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "Consistency means no conflicts."
+    ]
+  },
+  {
+    "question_text": "Bribes:",
+    "options": [
+      "Are made directly between donor and recipient",
+      "Are made openly and publicly",
+      "Come with no expectation",
+      "Are made indirectly between donor and recipient"
+    ],
+    "correct_index": 3,
+    "section": "8",
+    "explanation": [
+      "Gifts are open and direct with no expectation; bribes are hidden and indirect."
+    ]
+  },
+  {
+    "question_text": "Which indicates that a professional possesses a particular set of skills, knowledge, or abilities in the opinion of a certifying organization?",
+    "options": [
+      "Bribery",
+      "Piracy",
+      "Certification",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "8",
+    "explanation": [
+      "This defines certification."
+    ]
+  },
+  {
+    "question_text": "You get a cut-off customer approval after the:",
+    "options": [
+      "System acceptance test",
+      "System performance test",
+      "System functional test",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "Acceptance tests must pass before the client accepts the software."
+    ]
+  },
+  {
+    "question_text": "The critical path is:",
+    "options": [
+      "The minimum time to achieve a deliverable",
+      "The minimum time to complete a milestone",
+      "The minimum time to finish a task",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "It is the minimum time needed to finish the whole project."
+    ]
+  },
+  {
+    "question_text": "To make a process faster, we:",
+    "options": [
+      "Maximize work duration",
+      "Minimize task dependencies",
+      "Maximize work by adding more people",
+      "Minimize distributed tasks"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "Fewer dependencies mean less waiting."
+    ]
+  },
+  {
+    "question_text": "What is this relationship?\n\n![Student and Schedule](assets/231_final/relation.webp)",
+    "options": [
+      "Composition",
+      "Generalization",
+      "Aggregation",
+      "Association"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "A filled diamond marks composition."
+    ]
+  },
+  {
+    "question_text": "What does \"one-off\" mean for software projects?",
+    "options": [
+      "They are inevitable",
+      "They are intangible",
+      "They are unique",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "Each project differs from earlier ones."
+    ]
+  },
+  {
+    "question_text": "Which part of project management sets out the members of the project?",
+    "options": [
+      "Risk",
+      "Planning",
+      "Progressing",
+      "Scheduling"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "The project plan sets out the resources, including people."
+    ]
+  },
+  {
+    "question_text": "A requirements document should **not** be:",
+    "options": [
+      "Complete",
+      "Ambiguous",
+      "Consistent",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "Requirements must be unambiguous. The paper words this as what the document does not contain."
+    ]
+  }
+]

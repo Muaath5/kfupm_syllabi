@@ -1,0 +1,17 @@
+[
+  {
+    "question_text": "This method should return the last index of an element. If the array is empty it should throw an exception; if the element is found it returns its index; otherwise it returns -1.\n\n```java\n// Find an element y in the reverse order of an array\n// x is the array containing the element\n// Return -1 if the element is not found in reverse order\npublic class ReverseOrderFinder {\n    public static int findElementInReverse(int[] x, int y) {\n        for (int i = x.length - 1; i > 0; i--) {\n            if (x[i] == y) {\n                return i; // Return the index of the element found in reverse order\n            }\n        }\n        return -1;\n    }\n}\n```\n\n1.1 Identify the fault (not related to any exception).\n\n1.2 For `x = [2, 3, 5]`, write a test case that executes the fault but does not cause a failure, if possible.",
+    "solution": "**1.1** The loop condition `i > 0` should be `i >= 0`, so that index 0 is checked.\n\n**1.2** Any `y` that does not depend on index 0, for example `y = 5` (returns 2) or `y = 10` (returns -1). Both outputs are correct although the faulty condition runs. With `y = 2` the method returns -1 instead of 0, which is a failure.\n\nNote: the code also does not throw for an empty array; the question excludes that.",
+    "section": "6"
+  },
+  {
+    "question_text": "A graph is defined by $N=\\{1,\\dots,7\\}$, initial nodes $\\{1\\}$, final nodes $\\{7\\}$ and edges (1,2), (2,3), (3,2), (2,4), (4,5), (4,6), (5,6), (6,1), (1,7).\n\n2.1 Draw the graph.\n\n2.2 Which of these paths has node coverage but not edge coverage? Justify.\n\n- P1: [1,2,4,5,6,1,7]\n- P2: [1,2,3,2,4,6,1,7]\n- P3: [1,2,3,2,4,5,6,1,7]",
+    "solution": "**2.1**\n\n![Graph from the key](assets/231_final/graph.webp)\n\n**2.2** Only **P3**. It visits all seven nodes but never uses edge (4,6). P1 misses node 3 and P2 misses node 5.",
+    "section": "6"
+  },
+  {
+    "question_text": "Letters are task names and numbers are durations in days.\n\n![Activity network](assets/231_final/network.webp)\n\n3.1 Write all paths with their time cost and give the minimum time in which the project can finish.\n\n3.2 If task H takes 2 more days, update the affected paths, give the paths that now set the completion time, and justify.",
+    "solution": "**3.1**\n\n| Path | Days |\n|---|---|\n| A, G | 8 |\n| B, D, G | 11 |\n| B, D, H | 11 |\n| B, E, H | 10 |\n| C, E, H | 10 |\n| C, F | 13 |\n\nThe project needs at least **13 days**, the length of the longest (critical) path C, F.\n\n**3.2** B, D, H becomes 13; B, E, H and C, E, H become 12. There are now two critical paths, **B, D, H** and **C, F**, both 13 days, so the project still takes 13 days.",
+    "section": "7"
+  }
+]
