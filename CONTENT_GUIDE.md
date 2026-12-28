@@ -26,6 +26,7 @@ To preview locally, run `python3 -m http.server 8000 --directory dist` and open 
 | `data/courses.json` | Course records and optional resource metadata |
 | `data/majors.json` | Major IDs and available plan IDs |
 | `data/plans/*.json` | Versioned degree plans with source links and semester credit totals |
+| `data/offerings/` | Archived registrar sections per term, written by `tools/archive_offerings.py`; not published |
 | `archive/courses/ics/108/syllabi/252.pdf` | A syllabus published at `/courses/ics108/syllabi/252.pdf` |
 | `archive/courses/ics/108/old_exams/252_final_mcq.json` | A question set published at `/courses/ics108/old_exams/252_final_mcq.json` |
 | `layouts/base.html` | The common page layout |

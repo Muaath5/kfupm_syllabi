@@ -64,3 +64,7 @@ Added 28 December 2026 from the KFUPM Bulletin 2026–2027 semester tables, with
 - **Electrical Engineering and Physics:** elective lists come from the [EE department's current page](https://ee.kfupm.edu.sa/academics/Undergraduate_Programs/bs-in-electrical-engineering-and-physics-(new)).
 - **Physics and Chemistry:** the Bulletin names no list for the PHYS, CHEM, or XE elective slots, apart from the Chemistry Math/STAT options.
 - The bulletin course listing gives PHYS399 2 credit hours; the Physics plan counts it as 1, and the course record follows the plan. The listing for ARE420 carries another course's description, so its description here comes from the title only.
+
+## Course offerings
+
+`data/offerings/` holds the sections listed by [KFUPM's Banner class search](https://banner9-registration.kfupm.edu.sa/StudentRegistrationSsb/ssb/term/termSelection?mode=search), one file per term, plus `courses.json` (section counts per course and term) and `index.json` (fetch date and totals). It is internal data and is not published. Refresh it with `python3 tools/archive_offerings.py`. A course missing from recent terms is a candidate for review, not proof that it was retired.
