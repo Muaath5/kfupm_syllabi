@@ -483,7 +483,7 @@ def load(root=ROOT):
         require(original.get('credits') is None or numeric(original['credits']) and original['credits'] >= 0, f'{code}: invalid credits')
         require(isinstance(original.get('title'), str) and original['title'].strip() and web_url(original.get('source_url')), f'{code}: missing title or official source URL')
         require(isinstance(original.get('description', ''), str), f'{code}: invalid description')
-        for field in ('has_lab','has_recitation','core'):
+        for field in ('has_lab','has_recitation','core','old'):
             require(field not in original or type(original[field]) is bool, f'{code}: {field} must be a boolean')
         for field in ('prerequisites','corequisites','linked_lectures'):
             refs = original.get(field, [])
@@ -502,6 +502,13 @@ def load(root=ROOT):
         for folder in department.iterdir():
             require(folder.is_dir() and not folder.is_symlink() and department.name+folder.name in courses,
                     f'{folder}: no matching course record')
+    # Old (no longer taught) courses keep their records and files but are left out of everything published.
+    old = {cid for cid, course in courses.items() if course.get('old')}
+    courses = {cid: course for cid, course in courses.items() if cid not in old}
+    for course in courses.values():
+        for field in ('prerequisites','corequisites','linked_lectures'):
+            if field in course:
+                course[field] = [ref for ref in course[field] if ref not in old]
     link_lab_courses(root, courses)
     majors = read_json(directory / 'majors.json')
     major_ids = {m['id'] for m in majors}
@@ -522,6 +529,7 @@ def load(root=ROOT):
                 count += hours
                 if item['kind'] == 'course':
                     cid = item['course_id']
+                    require(cid not in old, f'{path}: {cid} is marked old but the plan still requires it')
                     require(cid in courses and cid not in named, f'{path}: unknown or duplicate course {cid}')
                     course = courses[cid]
                     named[cid] = {key: course[key] for key in ('id','code','title')}
@@ -539,6 +547,10 @@ def load(root=ROOT):
         seen_labels = set()
         for pool in plan.get('elective_pools', []):
             label, ids = pool.get('label'), pool.get('course_ids')
+            if isinstance(ids, list) and ids:
+                ids = [cid for cid in ids if not (isinstance(cid, str) and cid in old)]
+                if not ids:
+                    continue
             require(isinstance(label, str) and label.strip() and label not in seen_labels and web_url(pool.get('source_url')), f'{path}: invalid or duplicate elective pool')
             require(isinstance(ids, list) and ids and all(isinstance(cid,str) and cid in courses and cid not in named and not special_course(courses[cid]['title']) for cid in ids) and len(set(ids)) == len(ids), f'{path}: invalid elective course list in {label}')
             seen_labels.add(label)

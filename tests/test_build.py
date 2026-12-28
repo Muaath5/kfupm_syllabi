@@ -42,6 +42,17 @@ class BuildTests(unittest.TestCase):
         self.assertIn('STAT319 or STAT201', self.courses['ics381']['requirements_note'])
         self.assertEqual({p['id']:p['credits'] for p in self.plans if p['id'] in {'cs_summer_2026','swe_summer_2026','coe_summer_2026'}}, {'cs_summer_2026':129,'swe_summer_2026':129,'coe_summer_2026':128})
 
+    def test_old_courses_are_not_published(self):
+        records = json.loads((ROOT/'data'/'courses.json').read_text(encoding='utf-8'))
+        old = {(row['department']+row['number']).lower() for row in records if row.get('old')}
+        self.assertTrue({'ee202', 'cp206', 'math202'} <= old)
+        self.assertFalse(old & set(self.courses))
+        for course in self.courses.values():
+            for field in ('prerequisites', 'corequisites', 'linked_courses'):
+                self.assertFalse(old & set(course.get(field, [])))
+        for plan in self.plans:
+            self.assertFalse(old & {item['id'] for pool in plan['elective_pools'] for item in pool['courses']})
+
     def test_term_data_slot_and_profile_data(self):
         shipped = build.load_terms(ROOT, self.courses)
         self.assertEqual(set(shipped), {261})

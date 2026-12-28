@@ -211,12 +211,12 @@ const inDays=days=>{const d=new Date();d.setDate(d.getDate()+days);return iso(d)
   site.close();
 
   // Official dates (registrar data in the build) win over a student's own date.
-  site=await open('my-courses/index.html',{storage:{'kfupm-user-data':seeded({courses:{ics202:{added:true},acct201:{added:true}},dates:{ics202:'2030-01-01',acct201:inDays(4)}})}});
+  site=await open('my-courses/index.html',{storage:{'kfupm-user-data':seeded({courses:{ics202:{added:true},ae403:{added:true}},dates:{ics202:'2030-01-01',ae403:inDays(4)}})}});
   const official=site.d.querySelector('[data-course=ics202] .countdown').textContent;
   assert.match(official,/official/);
   assert.match(official,/19:00/);
   assert.equal(site.d.querySelector('[data-course=ics202] .my-date'),null,'no date field when the registrar date exists');
-  assert.match(site.d.querySelector('[data-course=acct201] .countdown').textContent,/your date/);
+  assert.match(site.d.querySelector('[data-course=ae403] .countdown').textContent,/your date/);
   site.close();
 
   // Empty state.
