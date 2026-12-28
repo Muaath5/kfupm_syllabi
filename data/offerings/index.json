@@ -1,0 +1,210 @@
+{
+  "source_url": "https://banner9-registration.kfupm.edu.sa/StudentRegistrationSsb/ssb/",
+  "checked": "2026-12-28",
+  "terms": {
+    "101": {
+      "sections": 2028,
+      "courses": 591
+    },
+    "102": {
+      "sections": 2098,
+      "courses": 618
+    },
+    "103": {
+      "sections": 290,
+      "courses": 86
+    },
+    "111": {
+      "sections": 2066,
+      "courses": 603
+    },
+    "112": {
+      "sections": 2166,
+      "courses": 642
+    },
+    "113": {
+      "sections": 275,
+      "courses": 82
+    },
+    "121": {
+      "sections": 2273,
+      "courses": 641
+    },
+    "122": {
+      "sections": 2272,
+      "courses": 680
+    },
+    "123": {
+      "sections": 312,
+      "courses": 89
+    },
+    "131": {
+      "sections": 2289,
+      "courses": 711
+    },
+    "132": {
+      "sections": 2214,
+      "courses": 703
+    },
+    "133": {
+      "sections": 249,
+      "courses": 75
+    },
+    "141": {
+      "sections": 2248,
+      "courses": 682
+    },
+    "142": {
+      "sections": 2310,
+      "courses": 721
+    },
+    "143": {
+      "sections": 235,
+      "courses": 71
+    },
+    "151": {
+      "sections": 2234,
+      "courses": 690
+    },
+    "152": {
+      "sections": 2313,
+      "courses": 696
+    },
+    "153": {
+      "sections": 260,
+      "courses": 63
+    },
+    "161": {
+      "sections": 2195,
+      "courses": 676
+    },
+    "162": {
+      "sections": 2185,
+      "courses": 683
+    },
+    "163": {
+      "sections": 308,
+      "courses": 75
+    },
+    "171": {
+      "sections": 2201,
+      "courses": 664
+    },
+    "172": {
+      "sections": 2257,
+      "courses": 678
+    },
+    "173": {
+      "sections": 330,
+      "courses": 70
+    },
+    "181": {
+      "sections": 2221,
+      "courses": 663
+    },
+    "182": {
+      "sections": 2351,
+      "courses": 691
+    },
+    "183": {
+      "sections": 335,
+      "courses": 77
+    },
+    "191": {
+      "sections": 2231,
+      "courses": 663
+    },
+    "192": {
+      "sections": 2258,
+      "courses": 665
+    },
+    "193": {
+      "sections": 199,
+      "courses": 47
+    },
+    "201": {
+      "sections": 2275,
+      "courses": 649
+    },
+    "202": {
+      "sections": 2280,
+      "courses": 691
+    },
+    "203": {
+      "sections": 385,
+      "courses": 95
+    },
+    "211": {
+      "sections": 2280,
+      "courses": 672
+    },
+    "212": {
+      "sections": 2340,
+      "courses": 740
+    },
+    "213": {
+      "sections": 349,
+      "courses": 96
+    },
+    "221": {
+      "sections": 2372,
+      "courses": 760
+    },
+    "222": {
+      "sections": 2359,
+      "courses": 780
+    },
+    "223": {
+      "sections": 360,
+      "courses": 80
+    },
+    "231": {
+      "sections": 2418,
+      "courses": 805
+    },
+    "232": {
+      "sections": 2454,
+      "courses": 816
+    },
+    "233": {
+      "sections": 285,
+      "courses": 62
+    },
+    "241": {
+      "sections": 2464,
+      "courses": 828
+    },
+    "242": {
+      "sections": 2718,
+      "courses": 854
+    },
+    "243": {
+      "sections": 214,
+      "courses": 39
+    },
+    "251": {
+      "sections": 2920,
+      "courses": 854
+    },
+    "252": {
+      "sections": 2900,
+      "courses": 861
+    },
+    "253": {
+      "sections": 201,
+      "courses": 37
+    },
+    "261": {
+      "sections": 3011,
+      "courses": 867
+    },
+    "262": {
+      "sections": 3182,
+      "courses": 917
+    },
+    "263": {
+      "sections": 252,
+      "courses": 42
+    }
+  }
+}
