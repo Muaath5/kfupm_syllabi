@@ -107,7 +107,8 @@ class BuildTests(unittest.TestCase):
 
     def test_search_index_offline_worker_and_feedback_slot(self):
         index = json.loads((ROOT/'dist'/'search-index.json').read_text())
-        self.assertEqual(len(index), len(self.courses))
+        self.assertEqual(sum(path.startswith('courses/') for _, _, path in index), len(self.courses))
+        self.assertTrue(all(path.startswith(('courses/', 'instructors/')) for _, _, path in index))
         self.assertIn(['ICS108', self.courses['ics108']['title'], 'courses/ics108/'], index)
         worker = (ROOT/'dist'/'sw.js').read_text()
         self.assertNotIn('__VERSION__', worker)

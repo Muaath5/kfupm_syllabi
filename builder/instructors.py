@@ -35,7 +35,10 @@ def load_terms(root):
 def display_name(raw):
     """'AL-GHAMDI,  SAMI' -> 'Sami Al-Ghamdi'."""
     last, _, first = raw.partition(',')
-    name = ' '.join(f'{first} {last}'.split())
+    name = ' '.join(re.sub('[\u064b-\u0652]', '', f'{first} {last}').split())
+    name = re.sub(r'^[^\w]+|[^\w.)]+$', '', name)
+    if all(word.casefold() in {'tba', 'tbd', 'staff'} for word in name.split()):
+        return ''  # placeholders, not people (also covers an empty name)
     return name.title() if name.isupper() else name
 
 
@@ -128,7 +131,7 @@ def course_sections(sections, term, checked, directory, base):
             row.append(escape((section.get('campus') or '').replace('KFUPM ', '')))
         if named:
             links = []
-            for raw in section.get('instructors') or []:
+            for raw in filter(display_name, section.get('instructors') or []):
                 slug = directory.slug(raw)
                 links.append(f'<a href="{base}instructors/{slug}/">{escape(display_name(raw))}</a>' if slug
                              else escape(display_name(raw)))

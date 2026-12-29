@@ -27,6 +27,12 @@ class InstructorsTest(unittest.TestCase):
         self.assertEqual({term: [s['code'] for s in rows] for term, rows in person['terms'].items()},
                          {262: ['ICS104'], 261: ['MATH101']})
 
+    def test_names_are_cleaned_and_placeholders_dropped(self):
+        self.assertEqual(instructors.display_name('AL-TEST,  SAMI'), 'Sami Al-Test')
+        self.assertEqual(instructors.display_name('KUMAR, -'), 'Kumar')
+        for raw in ('TBA, -', '', None or ','):
+            self.assertEqual(instructors.display_name(raw), '')
+
     def test_pages_link_and_escape(self):
         directory = instructors.Directory(TERMS)
         block = instructors.course_sections(TERMS[262][:1], 262, '2026-12-28', directory, '../../')
