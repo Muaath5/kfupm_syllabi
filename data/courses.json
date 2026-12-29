@@ -7301,6 +7301,56 @@
     "title": "Reverse Engineering and Exploitation",
     "description": "Introduces binary analysis, software vulnerability assessment, and defensive mitigations for low-level software.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS480",
+    "slides": [
+      {
+        "term": 261,
+        "title": "All lecture slides (ZIP)",
+        "zip_of": "slides/261",
+        "file": "slides/261_ICS480_slides.zip"
+      },
+      {
+        "term": 261,
+        "title": "01 — Course introduction",
+        "file": "slides/261/261_ICS480_01_Course_Introduction.pdf",
+        "instructor": "Dr. Mansour Alharthi"
+      },
+      {
+        "term": 261,
+        "title": "02 — Linux 101",
+        "file": "slides/261/261_ICS480_02_Linux_101.pdf",
+        "instructor": "Dr. Mansour Alharthi"
+      },
+      {
+        "term": 261,
+        "title": "03 — Reverse engineering x86 assembly",
+        "file": "slides/261/261_ICS480_03_RE_x86_Assembly.pdf",
+        "instructor": "Dr. Mansour Alharthi"
+      },
+      {
+        "term": 261,
+        "title": "04 — Reverse engineering x64 assembly",
+        "file": "slides/261/261_ICS480_04_RE_x64_Assembly.pdf",
+        "instructor": "Dr. Mansour Alharthi"
+      },
+      {
+        "term": 261,
+        "title": "05 — Shellcoding",
+        "file": "slides/261/261_ICS480_05_Shellcoding.pdf",
+        "instructor": "Dr. Mansour Alharthi"
+      },
+      {
+        "term": 261,
+        "title": "07 — Stack buffer overflow",
+        "file": "slides/261/261_ICS480_07_Stack_Buffer_Overflow.pdf",
+        "instructor": "Dr. Mansour Alharthi"
+      },
+      {
+        "term": 261,
+        "title": "08 — Stack canary",
+        "file": "slides/261/261_ICS480_08_Stack_Canary.pdf",
+        "instructor": "Dr. Mansour Alharthi"
+      }
+    ],
     "prerequisites": [
       "coe233",
       "ics344"
