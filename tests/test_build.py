@@ -62,6 +62,7 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(finals['math102'], {'date': '2026-12-24', 'time': '19:00'})
         self.assertTrue(all('2026-12-13' <= row['date'] <= '2026-12-24' for row in finals.values()))
         self.assertEqual(shipped[261]['source_url'], 'https://registrar.kfupm.edu.sa/exams-grades/final-exam-schedule/')
+        self.assertEqual(build.current_term(self.courses, self.site), 262)
         self.assertEqual(build.current_term(self.courses), 261)
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)

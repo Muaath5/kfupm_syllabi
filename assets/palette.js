@@ -5,7 +5,9 @@
   const button = document.getElementById('palette-open');
   let index = null, loading = null, dialog = null, results = [], active = 0, last = null;
   const pages = [
-    ['My courses', 'my-courses/'], ['Mistakes', 'mistakes/'], ['Saved questions', 'saved/'], ['Profile', 'profile/'],
+    ...(document.documentElement.dataset.dev === '1' ? [['My courses', 'my-courses/']] : []),
+    ...(window.KfupmStore.loggedIn() ? [['Profile', 'profile/']] : []),
+    ['Mistakes', 'mistakes/'], ['Saved questions', 'saved/'],
     ['Compare majors', 'compare/'], ['Departments', 'departments/'], ['Majors', 'majors/'],
   ];
   const norm = text => String(text).toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g, '');

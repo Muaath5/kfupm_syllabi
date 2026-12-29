@@ -26,7 +26,9 @@ To preview locally, run `python3 -m http.server 8000 --directory dist` and open 
 | `data/courses.json` | Course records and optional resource metadata |
 | `data/majors.json` | Major IDs and available plan IDs |
 | `data/plans/*.json` | Versioned degree plans with source links and semester credit totals |
-| `data/offerings/` | Archived registrar sections per term, written by `tools/archive_offerings.py`; not published |
+| `data/offerings/` | Archived registrar sections per term, written by `tools/archive_offerings.py`. Course pages show the current term's sections and instructor profiles are built from them |
+| `data/instructors.json` | Optional sourced `title` and `bio` per instructor profile, keyed by the profile's URL slug, each with an https `source_url`. Use official university pages only |
+| `current_term` in `data/site.json` | The semester shown on course pages and profiles; change it when a new semester starts |
 | `archive/courses/ics/108/syllabi/252.pdf` | A syllabus published at `/courses/ics108/syllabi/252.pdf` |
 | `archive/courses/ics/108/old_exams/252_final_mcq.json` | A question set published at `/courses/ics108/old_exams/252_final_mcq.json` |
 | `layouts/base.html` | The common page layout |

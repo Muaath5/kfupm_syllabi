@@ -28,6 +28,16 @@ class OfferingsTest(unittest.TestCase):
         self.assertNotIn('NAME', json.dumps(record))
         self.assertNotIn('example.com', json.dumps(offerings.section(ROW, instructors=True)))
 
+    def test_terms_without_names_are_fetched_again(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = pathlib.Path(tmp)
+            self.assertFalse(offerings.archived(folder / '261.json', False))
+            offerings.write_term(folder, 261, '202610', [offerings.section(ROW)])
+            self.assertTrue(offerings.archived(folder / '261.json', False))
+            self.assertFalse(offerings.archived(folder / '261.json', True))
+            offerings.write_term(folder, 261, '202610', [offerings.section(ROW, instructors=True)])
+            self.assertTrue(offerings.archived(folder / '261.json', True))
+
     def test_summary_and_not_offered(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = pathlib.Path(tmp)

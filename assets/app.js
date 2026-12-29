@@ -121,6 +121,31 @@
     profileBanner();
   }
 
+  if (page === 'instructors') {
+    const form = document.getElementById('instructor-filter');
+    if (form) {
+      const field = document.getElementById('instructor-search');
+      const now = document.getElementById('instructor-current');
+      const rows = [...document.querySelectorAll('.instructor-list li')];
+      // Before the current term is archived with names, do not start with an empty list.
+      if (!rows.some(row => row.dataset.current === '1')) now.checked = false;
+      function filter() {
+        const words = field.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+        let shown = 0;
+        for (const row of rows) {
+          row.hidden = !(words.every(word => row.dataset.search.includes(word)) && (!now.checked || row.dataset.current === '1'));
+          if (!row.hidden) shown++;
+        }
+        document.getElementById('instructor-count').textContent = `${shown} ${shown === 1 ? 'instructor' : 'instructors'}`;
+      }
+      form.onsubmit = event => event.preventDefault();
+      field.oninput = filter;
+      now.onchange = filter;
+      form.hidden = false;
+      filter();
+    }
+  }
+
   // The first-visit login window lives in login.js; this only adds the continue strip.
   function profileBanner() {
     const store = window.KfupmStore;

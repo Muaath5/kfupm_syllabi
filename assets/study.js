@@ -262,6 +262,12 @@
 
     function render() {
       profile = {...store.profile()};
+      if (!store.loggedIn()) {
+        host.innerHTML = '<p>Log in to see course suggestions from your degree plan.</p><div class="card-actions"><button type="button" class="button primary" id="pf-login">Login</button></div>';
+        document.getElementById('pf-login').onclick = () => window.KfupmUI.openLogin();
+        host.append(dataPanel(render));
+        return;
+      }
       const major = majors.find(item => item.id === profile.major);
       host.innerHTML = `<form class="pf-card" id="profile-form" novalidate>
         <div class="pf-grid">
@@ -309,11 +315,11 @@
       const before = new Set(current.semesters.slice(0, Math.max(semester - 1, 0)).flat().map(course => course.id));
       const passed = new Set(Array.isArray(profile.passed) ? profile.passed.filter(id => names.has(id)) : before);
       const mine = new Set(store.myCourses().map(row => row.id));
-      const row = course => `<li class="rec-row"><a href="${escape(url(`courses/${course.id}/`))}"><span class="mini-code">${course.code}</span><span>${escape(course.title)}</span></a><small>${course.credits} cr.</small><button type="button" class="button quiet add-course" data-course="${course.id}" aria-pressed="${mine.has(course.id)}">${mine.has(course.id) ? 'Added ✓' : 'Add'}</button></li>`;
+      const row = course => `<li class="rec-row"><a href="${escape(url(`courses/${course.id}/`))}"><span class="mini-code">${course.code}</span><span>${escape(course.title)}</span></a><small>${course.credits} cr.</small><button type="button" class="button quiet add-course" data-dev-only data-course="${course.id}" aria-pressed="${mine.has(course.id)}">${mine.has(course.id) ? 'Added ✓' : 'Add'}</button></li>`;
       const thisTerm = semester ? (current.semesters[semester - 1] || []).filter(course => !passed.has(course.id)) : [];
       const behind = semester ? current.semesters.slice(0, semester - 1).flat().filter(course => !passed.has(course.id)) : [];
       const groups = current.semesters.map((courses, index) => courses.length ? `<fieldset class="passed-group"><legend>${semesterLabel(index + 1)}</legend>${courses.map(course => `<label><input type="checkbox" value="${course.id}" ${passed.has(course.id) ? 'checked' : ''}> ${course.code} <small>${escape(course.title)}</small></label>`).join('')}</fieldset>` : '').join('');
-      view.innerHTML = `<section class="pf-section" aria-labelledby="rec-heading"><div class="pf-head"><h2 id="rec-heading">${semester ? `Semester ${semester}` : 'Recommended courses'}</h2>${thisTerm.length ? '<button type="button" class="button quiet" id="add-all">Add all</button>' : ''}</div>
+      view.innerHTML = `<section class="pf-section" aria-labelledby="rec-heading"><div class="pf-head"><h2 id="rec-heading">${semester ? `Semester ${semester}` : 'Recommended courses'}</h2>${thisTerm.length ? '<button type="button" class="button quiet" id="add-all" data-dev-only>Add all</button>' : ''}</div>
         ${!semester ? '<p class="meta">Choose your semester to see what the plan schedules now.</p>' : thisTerm.length ? `<ul class="rec-list">${thisTerm.map(row).join('')}</ul>` : '<p class="meta">Nothing left in this semester.</p>'}</section>
         ${behind.length ? `<details class="pf-more" id="pf-behind" ${open.behind ? 'open' : ''}><summary>Earlier courses not ticked as passed (${behind.length})</summary><ul class="rec-list">${behind.map(row).join('')}</ul></details>` : ''}
         <details class="pf-more" id="pf-passed" ${open.passed ? 'open' : ''}><summary>Courses you have passed (${passed.size})</summary>${semester > 1 ? `<button type="button" class="text-button" id="tick-before">Tick everything before semester ${semester}</button>` : ''}${groups}</details>

@@ -2,14 +2,13 @@
   'use strict';
   // A "login" here is a profile saved in this browser (name, batch, major). There is no server account.
   const store = window.KfupmStore;
-  const page = document.body.dataset.page;
   const root = document.body.dataset.root || './';
   const abs = path => new URL(root + path, document.baseURI).href;
   const escape = text => String(text).replace(/[&<>"']/g, ch => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
   const UI = window.KfupmUI = {};
   let modalCount = 0;
 
-  // ---- Small dialog used by login and Add course.
+  // ---- Small dialog used by login and Add course (My courses is developer-only).
   UI.modal = ({title, body}) => {
     const id = `modal-title-${++modalCount}`;
     const last = document.activeElement;
@@ -70,12 +69,12 @@
       <label><span>Batch</span><input name="batch" inputmode="numeric" maxlength="3" placeholder="251" value="${escape(profile.entryTerm || '')}" required><small>The term you started, like 251</small></label>
       <label><span>Major</span><select name="major" required><option value="">Choose your major</option>${(info?.majors || []).map(major => `<option value="${escape(major.id)}" ${major.id === profile.major ? 'selected' : ''}>${escape(major.title)}</option>`).join('')}</select></label>
       <p class="notice" role="alert" hidden></p>
-      <div class="card-actions"><button type="submit" class="button primary">Continue</button><button type="button" class="button quiet" data-skip>Skip for now</button></div>`;
-    const dialog = UI.modal({title: 'Welcome. Who is studying?', body: form});
+      <div class="card-actions"><button type="submit" class="button primary">Continue</button><button type="button" class="button quiet" data-cancel>Cancel</button></div>`;
+    const dialog = UI.modal({title: 'Log in', body: form});
     const message = form.querySelector('.notice');
     const fail = text => { message.textContent = text; message.hidden = false; };
     if (!info) fail('The major list could not be loaded. Check your connection and try again.');
-    form.querySelector('[data-skip]').onclick = () => { store.setProfile({skipped: true}); dialog.close(); };
+    form.querySelector('[data-cancel]').onclick = () => dialog.close();
     form.onsubmit = event => {
       event.preventDefault();
       const name = form.elements.name.value.trim();
@@ -85,9 +84,8 @@
       if (!/^\d{2}[123]$/.test(batch)) return fail('Batch is a three-digit term code such as 251.');
       if (!major) return fail('Choose your major.');
       const semester = UI.suggestSemester(batch, info.current_term);
-      store.setProfile({name, entryTerm: batch, major, plan: '', passed: undefined, skipped: false, ...(semester ? {semester} : {})});
-      dialog.onclose = null;
-      location.href = abs('my-courses/');
+      store.setProfile({name, entryTerm: batch, major, plan: '', passed: undefined, ...(semester ? {semester} : {})});
+      location.href = abs('profile/');
     };
     return dialog;
   };
@@ -105,25 +103,7 @@
     }
   }
 
-  // ---- Navigation depends on who is here.
-  const nav = document.querySelector('.main-nav');
-  if (nav) {
-    const mistakesLink = nav.querySelector('[data-needs-mistakes]');
-    if (mistakesLink && store.mistakes().length) mistakesLink.hidden = false;
-    if (loggedIn) {
-      const mine = [...nav.querySelectorAll('a')].find(link => /my-courses\/$/.test(new URL(link.href).pathname));
-      if (mine) nav.prepend(mine);
-    }
-  }
-  if (loggedIn) {
-    // The site root now opens My courses, so links to the course list ask for it by name.
-    const home = new URL(root, document.baseURI).pathname.replace(/index\.html$/, '');
-    for (const link of document.querySelectorAll('.main-nav a, .breadcrumbs a, .footer-links a')) {
-      const target = new URL(link.href);
-      if (target.origin === location.origin && target.pathname.replace(/index\.html$/, '') === home && !target.search) link.href = target.pathname + '?browse=1' + target.hash;
-    }
-    if (page === 'catalog' && !new URLSearchParams(location.search).has('browse')) location.replace(abs('my-courses/'));
-  } else if (!store.profile().skipped && (page === 'catalog' || page === 'my-courses')) {
-    UI.openLogin();
-  }
+  // Nothing asks for the student's details until they press Login.
+  const mistakesLink = document.querySelector('.main-nav [data-needs-mistakes]');
+  if (mistakesLink && store.mistakes().length) mistakesLink.hidden = false;
 })();

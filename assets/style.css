@@ -422,3 +422,8 @@ html[data-dev="1"] [data-non-dev] { display: none !important; }
 .compact-intro { margin-bottom: 8px; padding-block: 8px; }
 .compact-intro h1 { font-size: 1.5rem; margin: 0 0 2px; }
 .compact-intro p { margin: 0; font-size: .9rem; }
+
+.section-list summary { cursor: pointer; padding: 6px 0; font-weight: 700; }
+.instructor-filter { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 20px; margin-bottom: 8px; }
+.instructor-filter label:first-child { display: grid; gap: 4px; flex: 1 1 220px; }
+.instructor-list li[hidden] { display: none; }

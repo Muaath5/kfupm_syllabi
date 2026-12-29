@@ -8,7 +8,8 @@ Written files (internal data, the builder does not publish them):
   data/offerings/<term>.json  every section of one term
   data/offerings/courses.json course id -> {term: section count}
   data/offerings/index.json   source, fetch date and totals per term
-Instructor names are left out unless --instructors is given; emails and IDs are never stored.
+Instructor names are stored unless --no-instructors is given; emails and IDs are never stored.
+A finished term archived earlier without names is fetched again.
 """
 import argparse, datetime, html, json, pathlib, subprocess, sys, tempfile, time
 
@@ -100,6 +101,14 @@ def fetch_term(base, code, instructors, delay):
     return sorted((section(row, instructors) for row in rows), key=lambda s: (s['code'], s['section'] or '', s['crn'] or ''))
 
 
+def archived(path, instructors):
+    """True when a stored term already holds what this run would fetch."""
+    if not path.is_file():
+        return False
+    sections = json.loads(path.read_text(encoding='utf-8'))['sections']
+    return not instructors or all('instructors' in item for item in sections[:1])
+
+
 def write_term(folder, term, code, sections):
     head = json.dumps({'term': term, 'banner_term': code})[1:-1]
     body = ',\n'.join(json.dumps(s, ensure_ascii=False, separators=(',', ':')) for s in sections)
@@ -145,7 +154,7 @@ def git(*args, check=True):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
     ap.add_argument('--since', type=int, default=0, help='oldest term to fetch, e.g. 221 (default: all)')
-    ap.add_argument('--instructors', action='store_true', help='also store instructor names')
+    ap.add_argument('--no-instructors', dest='instructors', action='store_false', help='leave instructor names out')
     ap.add_argument('--refresh', action='store_true', help='fetch terms again even if already stored')
     ap.add_argument('--no-commit', action='store_true')
     ap.add_argument('--delay', type=float, default=1.0, help='pause between requests, seconds')
@@ -169,7 +178,7 @@ def main():
             continue
         # A finished term never changes; open terms are fetched every run.
         finished = '(View Only)' in entry['description']
-        if finished and not args.refresh and (folder / f'{term}.json').is_file():
+        if finished and not args.refresh and archived(folder / f'{term}.json', args.instructors):
             print(f'skip    {term}: already archived')
             continue
         try:

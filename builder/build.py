@@ -16,6 +16,7 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import quote, urlencode, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import instructors  # noqa: E402
 import mdlite  # noqa: E402
 import seo  # noqa: E402
 
@@ -44,7 +45,7 @@ GROUPS = {
     'archive-notes': ['archive_notes'],
 }
 # Pages and course sections shown only in developer mode (cookie kfupm_dev=1; client-side only).
-DEV_ONLY_PAGES = {'completion'}
+DEV_ONLY_PAGES = {'completion', 'my-courses'}
 QUESTION_FORMATS = ('mcq', 'written', 'programming')
 DEV_ONLY_SECTIONS = {'archive-notes'}
 SECTION_TITLES = {'exams':'Old exams','quizzes':'Old quizzes','coursework':'Coursework','materials':'Materials','archive-notes':'Archive notes'}
@@ -473,6 +474,7 @@ def load(root=ROOT):
     require(web_url(site.get('url')) and web_url(site.get('telegram_url')), 'Invalid site URL or Telegram contact URL')
     require(not site.get('feedback_url') or web_url(site['feedback_url']), 'Invalid feedback_url')
     require(not site.get('google_analytics_id') or re.fullmatch(r'G-[A-Z0-9]+', site['google_analytics_id']), 'Invalid Analytics measurement ID')
+    require(site.get('current_term') is None or valid_term(site['current_term']), 'Invalid current_term')
     departments = read_json(directory / 'departments.json')
     courses = {}
     for original in read_json(directory / 'courses.json'):
@@ -695,7 +697,7 @@ def cutoffs_panel(course, base):
     return ''.join(out)
 
 
-def course_page(course, courses):
+def course_page(course, courses, sections=''):
     cid = course['id']
     base = '../../'
     facts = []
@@ -739,6 +741,7 @@ def course_page(course, courses):
             selection = [row for row in syllabi if row['term']==term]
             parts.append(f'<div class="file-row" id="syllabus-{term}" data-bookmark-title="Syllabus ({term})"><h3>{term}</h3><div class="file-actions">{syllabus_buttons(cid,selection,base)}</div></div>')
         parts.append('</section></div>')
+    parts.append(sections)
     parts.append(cutoffs_panel(course, base))
     if groups:
         dev_nav = ' data-dev-only' if all(key in DEV_ONLY_SECTIONS for key in groups.values()) else ''
@@ -1100,7 +1103,10 @@ def load_terms(root, courses):
     return terms
 
 
-def current_term(courses):
+def current_term(courses, site=None):
+    """The term set in site.json, else the newest syllabus term."""
+    if site and site.get('current_term'):
+        return site['current_term']
     return max((item['term'] for course in courses.values() for item in course['syllabi']), default=None)
 
 
@@ -1385,6 +1391,7 @@ def shell(root, assets, page, title, content, site, base='', data=None, canonica
         ('catalog', base or './', 'Courses'),
         ('my-courses', base+'my-courses/', 'My courses'),
         ('mistakes', base+'mistakes/', 'Mistakes'),
+        *((('instructors', base+'instructors/', 'Instructors'),) if site.get('has_instructors') else ()),
         ('compare', base+'compare/', 'Compare Majors'),
         ('saved', base+'saved/', 'Saved'),
         ('completion', base+'completion/', 'Completion'),
@@ -1418,6 +1425,15 @@ def fingerprint_assets(output):
 
 def build(root=ROOT):
     site, departments, courses, majors, plans = load(root)
+    current = current_term(courses, site)
+    checked, offerings = instructors.load_terms(root)
+    hidden = {path['department'].lower() + path['number'] for path in read_json(root/'data'/'courses.json') if path.get('old')}
+    directory = instructors.Directory(offerings, hidden)
+    bios = instructors.load_bios(root, directory, require)
+    site = {**site, 'has_instructors': bool(directory.people)}
+    current_sections = defaultdict(list)
+    for section in offerings.get(current, []):
+        current_sections[section['code'].lower()].append(section)
     destination = root/'dist'
     output = root/'dist.new'
     if output.exists():
@@ -1458,7 +1474,7 @@ def build(root=ROOT):
     (output/'saved/index.html').write_text(shell(root,assets,'saved','Saved',saved,site,'../',{'courses':study},canonical='saved/',noindex=True),encoding='utf-8')
     terms = load_terms(root, courses)
     profile = profile_data(courses, majors, plans)
-    profile.update({'courses': study, 'current_term': current_term(courses), 'terms': terms})
+    profile.update({'courses': study, 'current_term': current_term(courses, site), 'terms': terms})
     (output/'profile').mkdir()
     profile_page = ('<section class="page-intro compact-intro"><h1>Profile</h1><p>Saved in this browser only.</p></section>'
                     '<div id="profile-view"><p class="notice">Loading your profile…</p></div>')
@@ -1489,7 +1505,8 @@ def build(root=ROOT):
             for row in rows:
                 if 'zip_of' in row:
                     write_zip(source/row['zip_of'], path/row['file'])
-        content = course_page(course,courses)
+        sections = instructors.course_sections(current_sections[cid], current, checked, directory, '../../') if current in offerings else ''
+        content = course_page(course,courses,sections)
         title = course['code']+' · '+course['title']
         course_date = (seo.newest(dates, f'archive/courses/{cid[:-3]}/{cid[-3:]}/') if dates else None) or data_date
         course_url = f'{site_url}courses/{cid}/'
@@ -1564,6 +1581,15 @@ def build(root=ROOT):
             nodes=[{'@type':'CollectionPage','@id':f'{site_url}departments/{code.lower()}/#page','name':f'{departments[code]} courses','url':f'{site_url}departments/{code.lower()}/','description':body_desc,
                     'mainEntity':item_list(entries, site_url)}]),encoding='utf-8')
         sitemap.append((f'departments/{code.lower()}/', data_date))
+    if directory.people:
+        (output/'instructors').mkdir()
+        (output/'instructors/index.html').write_text(shell(root,assets,'instructors','KFUPM Instructors',instructors.directory_page(directory,current,departments),site,'../',canonical='instructors/',
+            desc='KFUPM instructors and the sections they teach, by semester.',noindex=True),encoding='utf-8')
+        for slug, person in directory.people.items():
+            (output/'instructors'/slug).mkdir()
+            body = instructors.profile_page(person, bios.get(slug, {}), current, courses, departments, '../../')
+            (output/'instructors'/slug/'index.html').write_text(shell(root,assets,'instructors',person['name'],body,site,'../../',canonical=f'instructors/{slug}/',
+                desc=f'Courses and sections {person["name"]} teaches at KFUPM, by semester.',noindex=True),encoding='utf-8')
     (output/'majors').mkdir()
     hub, hub_desc = majors_hub(majors, plans)
     (output/'majors/index.html').write_text(shell(root,assets,'major','KFUPM Majors and Degree Plans',hub,site,'../',canonical='majors/',desc=hub_desc,
@@ -1583,8 +1609,9 @@ def build(root=ROOT):
                     'mainEntity':item_list(named, site_url)}]),encoding='utf-8')
         sitemap.append((f'majors/{major["id"]}/', data_date))
     entries = ''.join(f'<url><loc>{escape(site_url + path)}</loc>{f"<lastmod>{date}</lastmod>" if date else ""}</url>' for path, date in sitemap)
-    (output/'search-index.json').write_text(json.dumps([[course['code'], course['title'], f'courses/{cid}/'] for cid, course in sorted(courses.items())], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    (output/'majors.json').write_text(json.dumps({'current_term': current_term(courses), 'majors': [{'id': major['id'], 'title': major['title']} for major in majors]}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (output/'search-index.json').write_text(json.dumps([[course['code'], course['title'], f'courses/{cid}/'] for cid, course in sorted(courses.items())]
+        + [['', person['name'], f'instructors/{slug}/'] for slug, person in directory.people.items()], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (output/'majors.json').write_text(json.dumps({'current_term': current_term(courses, site), 'majors': [{'id': major['id'], 'title': major['title']} for major in majors]}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     shutil.copyfile(output/'assets'/'favicon.ico', output/'favicon.ico')
     stamp = hashlib.sha256(''.join(sorted(assets.values())).encode()).hexdigest()[:12]
     (output/'sw.js').write_text(service_worker(root, assets, stamp), encoding='utf-8')
@@ -1597,7 +1624,7 @@ def build(root=ROOT):
     if destination.exists():
         shutil.rmtree(destination)
     output.rename(destination)
-    print(f'Built {len(courses)} course pages and {len(plans)} comparison plans in {destination}')
+    print(f'Built {len(courses)} course pages, {len(directory.people)} instructor profiles and {len(plans)} comparison plans in {destination}')
     return destination
 
 
