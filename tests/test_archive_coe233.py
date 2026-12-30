@@ -31,12 +31,21 @@ def fake(url):
     return b'PK\x03\x04word/' if '1rs2Kq' in url else b'%PDF-1.4 test'
 
 
+def fresh_catalog(root, department, number):
+    """A copy of courses.json without the records the download tool adds."""
+    courses = json.loads((ROOT / 'data' / 'courses.json').read_text())
+    course = next(c for c in courses if c['department'] == department and c['number'] == number)
+    for key in ('quizzes', 'slides', 'other_resources', 'archive_notes'):
+        course.pop(key, None)
+    (root / 'data' / 'courses.json').write_text(json.dumps(courses, indent=2) + '\n')
+
+
 class CollectionTest(unittest.TestCase):
     def test_downloads_are_registered_and_web_pages_refused(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = pathlib.Path(tmp)
             (root / 'data').mkdir()
-            shutil.copy(ROOT / 'data' / 'courses.json', root / 'data')
+            fresh_catalog(root, 'COE', '233')
             original = tool.to_pdf
             tool.to_pdf = lambda data, extension: (data, extension)
             try:

@@ -19,7 +19,10 @@
     "title": "Career Essentials",
     "description": "Develops problem-solving and critical-thinking skills for work. Covers job searches, applications, interviews, workplace culture, performance expectations, and continuing professional development.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CGS#accord-1-heading-CGS392",
-    "core": true
+    "core": true,
+    "equivalents": [
+      "bus300"
+    ]
   },
   {
     "credits": 4,
@@ -354,6 +357,9 @@
         "title": "COE202 transcription notes and answer review",
         "file": "archive_notes/exam-review.md"
       }
+    ],
+    "equivalents": [
+      "coe233"
     ]
   },
   {
@@ -569,7 +575,10 @@
       }
     ],
     "description": "Connects digital logic to computer organization. Covers combinational and sequential circuits, MIPS assembly, processor datapaths and pipelines, memory, caches, and performance.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE233"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE233",
+    "equivalents": [
+      "coe202"
+    ]
   },
   {
     "credits": 3,
@@ -614,6 +623,17 @@
           261
         ],
         "source_file": "syllabi/261.pdf"
+      }
+    ],
+    "projects": [
+      {
+        "id": "coe292-261-classification",
+        "term": 261,
+        "title": "Classification project (K-NN, SVM, MLP)",
+        "requirements": [
+          "projects/261/requirements.pdf",
+          "projects/261/report-rubric.pdf"
+        ]
       }
     ]
   },
@@ -2149,6 +2169,9 @@
         "assessment": "final2",
         "chapter_set": "syllabus-261"
       }
+    ],
+    "equivalents": [
+      "data211"
     ]
   },
   {
@@ -2667,7 +2690,10 @@
     "number": "201",
     "title": "Probability and Statistics for Engineers and Scientists",
     "description": "Uses probability distributions, estimation, hypothesis tests, and regression to analyze data. Software-based exercises apply these methods to practical problems.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT#accord-1-heading-STAT201"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT#accord-1-heading-STAT201",
+    "equivalents": [
+      "stat319"
+    ]
   },
   {
     "credits": 3,
@@ -2678,7 +2704,10 @@
     "number": "319",
     "title": "Probability and Statistics for Engineers and Scientists",
     "description": "Applies probability models, statistical inference, and linear regression to engineering problems. Covers one-sample testing and software-based data analysis.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT#accord-1-heading-STAT319"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT#accord-1-heading-STAT319",
+    "equivalents": [
+      "stat201"
+    ]
   },
   {
     "credits": 3,
@@ -2903,6 +2932,9 @@
     "requirements_note": "Prerequisite options: MATH102 or MATH106.",
     "prerequisites": [
       "ics104"
+    ],
+    "equivalents": [
+      "ise291"
     ]
   },
   {
@@ -2951,6 +2983,9 @@
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=BUS300",
     "prerequisites": [
       "engl214"
+    ],
+    "equivalents": [
+      "cgs392"
     ]
   },
   {

@@ -487,14 +487,14 @@ def load(root=ROOT):
         require(isinstance(original.get('description', ''), str), f'{code}: invalid description')
         for field in ('has_lab','has_recitation','core','old'):
             require(field not in original or type(original[field]) is bool, f'{code}: {field} must be a boolean')
-        for field in ('prerequisites','corequisites','linked_lectures'):
+        for field in ('prerequisites','corequisites','linked_lectures','equivalents'):
             refs = original.get(field, [])
             require(isinstance(refs,list) and all(isinstance(ref,str) and ref != cid for ref in refs) and len(set(refs))==len(refs), f'{code}: invalid {field}')
         syllabi, exams = discover_course(root, cid, original)
         resources = course_resources(root, cid, original)
         courses[cid] = {**original, 'id': cid, 'code': code, 'syllabi': syllabi, 'exams': exams, 'resources': resources}
     for cid, course in courses.items():
-        for ref in course.get('prerequisites', []) + course.get('corequisites', []) + course.get('linked_lectures', []):
+        for ref in course.get('prerequisites', []) + course.get('corequisites', []) + course.get('linked_lectures', []) + course.get('equivalents', []):
             require(ref in courses, f'{cid}: unknown course requirement {ref}')
         for ref in course.get('linked_lectures', []):
             require(not courses[ref].get('linked_lectures'), f'{cid}: {ref} must be a lecture course')
@@ -508,7 +508,7 @@ def load(root=ROOT):
     old = {cid for cid, course in courses.items() if course.get('old')}
     courses = {cid: course for cid, course in courses.items() if cid not in old}
     for course in courses.values():
-        for field in ('prerequisites','corequisites','linked_lectures'):
+        for field in ('prerequisites','corequisites','linked_lectures','equivalents'):
             if field in course:
                 course[field] = [ref for ref in course[field] if ref not in old]
     link_lab_courses(root, courses)
@@ -723,7 +723,7 @@ def course_page(course, courses, sections=''):
     parts.append('<section class="course-section" id="overview"><h2>Overview</h2>')
     if course.get('description'):
         parts.append(f'<p>{escape(course["description"])}</p>')
-    for field,label in [('prerequisites','Prerequisites'),('corequisites','Corequisites')]:
+    for field,label in [('prerequisites','Prerequisites'),('corequisites','Corequisites'),('equivalents','Equivalent courses')]:
         if course.get(field):
             refs = ', '.join(f'<a href="{base}courses/{ref}/">{courses[ref]["code"]}</a>' for ref in course[field])
             parts.append(f'<p class="requirements"><strong>{label}</strong> {refs}</p>')
