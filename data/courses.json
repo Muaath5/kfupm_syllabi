@@ -3452,6 +3452,32 @@
         "title": "Still to add: T201 final (YouTube explanation, الدرايف الشامل)",
         "file": "archive_notes/missing.md"
       }
+    ],
+    "homeworks": [
+      {
+        "id": "ee201-261-hw1",
+        "term": 261,
+        "title": "Homework 1",
+        "file": "homeworks/261/hw-1.pdf"
+      },
+      {
+        "id": "ee201-261-hw2",
+        "term": 261,
+        "title": "Homework 2",
+        "file": "homeworks/261/hw-2.pdf"
+      },
+      {
+        "id": "ee201-261-hw3",
+        "term": 261,
+        "title": "Homework 3",
+        "file": "homeworks/261/hw-3.pdf"
+      },
+      {
+        "id": "ee201-261-hw5",
+        "term": 261,
+        "title": "Homework 5",
+        "file": "homeworks/261/hw-5.pdf"
+      }
     ]
   },
   {
