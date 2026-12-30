@@ -33,6 +33,17 @@ class InstructorsTest(unittest.TestCase):
         for raw in ('TBA, -', '', None or ','):
             self.assertEqual(instructors.display_name(raw), '')
 
+    def test_course_history_counts_sections_per_term(self):
+        directory = instructors.Directory(TERMS)
+        by_term = {262: [section('ICS104', '01', ['AL-TEST, SAMI']), section('ICS104', '02', ['AL-TEST, SAMI']),
+                         section('ICS104', '51', ['TBA, -'], 'Laboratory')], 261: [section('ICS104', '01', [])]}
+        page = instructors.course_history(by_term, directory, '../../../', shown=1)
+        self.assertIn('<td>262</td><td>3<br><small>2 Lecture, 1 Laboratory</small></td>', page)
+        self.assertIn('Sami Al-Test</a> <small>(2)</small>', page)
+        self.assertIn('1 older terms', page)
+        self.assertNotIn('Tba', page)
+        self.assertIn('no sections', instructors.course_history({}, directory, ''))
+
     def test_pages_link_and_escape(self):
         directory = instructors.Directory(TERMS)
         block = instructors.course_sections(TERMS[262][:1], 262, '2026-12-28', directory, '../../')

@@ -268,7 +268,8 @@ const practicePage='courses/ics108/exam/index.html';
 
   site=await open('courses/ics108/statistics/index.html');
   assert.match(site.d.querySelector('.stats-table').textContent,/Computer Science/);
-  assert.equal(site.d.querySelectorAll('.stats-table tbody tr').length,6);
+  assert.equal(site.d.querySelector('.stats-table').querySelectorAll('tbody tr').length,6);
+  assert.ok(site.d.querySelectorAll('#history tbody tr').length>0);
   site.close();
 
   site=await open('compare/index.html');

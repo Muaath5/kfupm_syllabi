@@ -222,3 +222,32 @@ def directory_page(directory, current, departments):
             '<label><span>Name or subject</span><input type="search" id="instructor-search" autocomplete="off"></label>'
             f'<label class="inline-field"><input type="checkbox" id="instructor-current" checked> Teaching in term {current}</label></form>'
             f'<p class="meta" id="instructor-count" role="status"></p><ul class="compare-list instructor-list">{"".join(rows)}</ul>')
+
+
+def term_row(term, sections, directory, base):
+    types = Counter(section.get('type') or 'Other' for section in sections)
+    kinds = ', '.join(f'{count} {kind}' for kind, count in sorted(types.items(), key=lambda item: (-item[1], item[0])))
+    taught = Counter()
+    for section in sections:
+        if section.get('type') not in SUPERVISION:
+            taught.update({name for name in map(display_name, section.get('instructors') or []) if name})
+    names = []
+    for name, count in sorted(taught.items(), key=lambda item: (-item[1], item[0].casefold())):
+        slug = directory.slugs.get(name.casefold())
+        link = f'<a href="{base}instructors/{slug}/">{escape(name)}</a>' if slug else escape(name)
+        names.append(f'{link} <small>({count})</small>' if count > 1 else link)
+    count = str(len(sections)) + (f'<br><small>{escape(kinds)}</small>' if len(types) > 1 else '')
+    return [str(term), count, ', '.join(names) or '—']
+
+
+def course_history(by_term, directory, base, shown=9):
+    """Sections and instructors of one course in every archived term, newest first."""
+    start = '<section class="course-section" id="history"><h2>Sections by term</h2>'
+    if not by_term:
+        return start + '<p class="meta">The archived registrar data lists no sections of this course.</p></section>'
+    headings = ['Term', 'Sections', 'Instructors']
+    rows = [term_row(term, by_term[term], directory, base) for term in sorted(by_term, reverse=True)]
+    older = (f'<details class="section-list"><summary>{len(rows) - shown} older terms</summary>{table(headings, rows[shown:])}</details>'
+             if len(rows) > shown else '')
+    note = '<p class="meta">From the registrar. A number after a name is how many sections they taught that term.</p>'
+    return start + table(headings, rows[:shown]) + older + note + '</section>'

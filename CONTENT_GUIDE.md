@@ -57,7 +57,9 @@ The **Electives** view in Compare Majors shows Common Electives and the two Dist
 
 Open **Course statistics** from a course page. The page lists the majors whose published plans explicitly name the course, the scheduled semester, and the credit hours assigned in each plan.
 
-To archive section history later, add an optional `sections` array to the course record. Use `term`, `section`, and `instructor`, with an optional `type` of `Lecture`, `Lab`, or `Recitation`. Link the reference using a course-relative `file` or HTTPS `url`, when available.
+The page also shows **Sections by term**, built from `data/offerings/`: the number of sections, their types and instructors for every archived term. Nothing needs to be added by hand.
+
+To add section records from another source, add an optional `sections` array to the course record. Use `term`, `section`, and `instructor`, with an optional `type` of `Lecture`, `Lab`, or `Recitation`. Link the reference using a course-relative `file` or HTTPS `url`, when available.
 
 ```json
 "sections": [

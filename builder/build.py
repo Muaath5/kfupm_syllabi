@@ -795,7 +795,7 @@ def course_page(course, courses, sections=''):
     return ''.join(parts)
 
 
-def statistics_page(course, plans):
+def statistics_page(course, plans, history=''):
     cid = course['id']
     matches = [(plan, item) for plan in plans for item in plan['courses'] if item['id'] == cid]
     major_count = len({plan['major_id'] for plan, _ in matches})
@@ -819,6 +819,7 @@ def statistics_page(course, plans):
     if elective_sources:
         links = ''.join(f'<li><a href="{escape(pool["source_url"])}">{escape(plan["title"])} · {escape(pool["label"])}</a></li>' for plan,pool in elective_sources)
         parts.append(f'<section class="course-section"><h2>Listed as an elective</h2><ul>{links}</ul></section>')
+    parts.append(history)
     if course.get('sections'):
         rows = []
         for record in sorted(course['sections'], key=lambda row: (-row['term'], row.get('type','Lecture'), row['section'])):
@@ -1434,6 +1435,10 @@ def build(root=ROOT):
     current_sections = defaultdict(list)
     for section in offerings.get(current, []):
         current_sections[section['code'].lower()].append(section)
+    history = defaultdict(lambda: defaultdict(list))
+    for term, rows in offerings.items():
+        for section in rows:
+            history[section['code'].lower()][term].append(section)
     destination = root/'dist'
     output = root/'dist.new'
     if output.exists():
@@ -1515,7 +1520,7 @@ def build(root=ROOT):
             crumbs=crumbs,nodes=[course_node(course,site,course_url)]),encoding='utf-8')
         sitemap.append((f'courses/{cid}/', course_date))
         (path/'statistics').mkdir()
-        stats = statistics_page(course, plans)
+        stats = statistics_page(course, plans, instructors.course_history(history.get(cid, {}), directory, '../../../') if offerings else '')
         listed_in = len({plan['major_id'] for plan in plans for item in plan['courses'] if item['id'] == cid})
         stats_desc = seo.trim(f'{course["code"]} {course["title"]}: listed in {seo.plural(listed_in, "KFUPM major")}' + (f' and {seo.plural(len(course["sections"]), "archived section")}' if course.get('sections') else '') + ', with the scheduled term and credits from each degree plan.', 158)
         (path/'statistics/index.html').write_text(shell(root,assets,'statistics',course['code']+' · Course statistics',stats,site,'../../../',canonical=f'courses/{cid}/statistics/',desc=stats_desc,
