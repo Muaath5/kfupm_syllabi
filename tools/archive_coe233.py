@@ -6,7 +6,8 @@ It does not commit or push. Look through the new files first: student copies of 
 can carry names, IDs and marks.
 
 PDF exams and quizzes go to old_exams/ and appear on the course page by their name.
-Word files are turned into PDF when LibreOffice is installed, otherwise kept as they are.
+Word files are turned into PDF when LibreOffice is on the PATH, otherwise kept as they are;
+tools/coe233_to_pdf.py converts them and the form quizzes afterwards.
 Google Forms are saved as text (questions and choices; forms do not publish answers).
 Files already downloaded are skipped, so run it again after a failure.
 """
