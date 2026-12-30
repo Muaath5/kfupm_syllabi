@@ -3445,6 +3445,13 @@
     "prerequisites": [
       "math102",
       "phys102"
+    ],
+    "archive_notes": [
+      {
+        "id": "ee201-missing",
+        "title": "Still to add: T201 final (YouTube explanation, الدرايف الشامل)",
+        "file": "archive_notes/missing.md"
+      }
     ]
   },
   {
