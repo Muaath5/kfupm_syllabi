@@ -1,0 +1,68 @@
+[
+  {
+    "question_text": "Which of the following is part of the instruction set architecture (ISA)?",
+    "options": [
+      "High-level language code",
+      "Number and the size of the general-purpose registers",
+      "ALU design",
+      "Size of the cache"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The ISA is what the programmer sees; the ALU and cache are implementation."
+    ]
+  },
+  {
+    "question_text": "Which MIPS general-purpose register is equal to 0 all the time?",
+    "options": [
+      "`$a0`",
+      "`$v0`",
+      "`$0`",
+      "None of the registers is always equal to 0"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "`$0` (`$zero`) is hardwired to zero."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Which MIPS instruction format contains a 16-bit immediate field?",
+    "options": [
+      "R-type instructions",
+      "I-type instructions",
+      "J-type instructions",
+      "Floating-point instructions"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "I-type holds two registers and a 16-bit immediate."
+    ]
+  },
+  {
+    "question_text": "If `var1: .word 0xFF, 0x1234` is defined in the data segment, how many bytes are allocated?",
+    "options": [
+      "3 bytes",
+      "4 bytes",
+      "6 bytes",
+      "8 bytes"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Two words of 4 bytes each."
+    ]
+  },
+  {
+    "question_text": "In little-endian byte ordering, the least significant byte is stored at:",
+    "options": [
+      "The highest memory address",
+      "The lowest memory address",
+      "An address that is multiple of 4",
+      "An address that is multiple of 8"
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "Little end first: the low byte takes the low address."
+    ]
+  }
+]

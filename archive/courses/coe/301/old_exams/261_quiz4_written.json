@@ -1,0 +1,18 @@
+[
+  {
+    "question_text": "Give the control signals for `ori $t1, $t2, 0xF080` in the single-cycle datapath (0, 1 or X): RegDst, ALUSrc, ExtOp, RegWr, WBdata.",
+    "solution": "| RegDst | ALUSrc | ExtOp | RegWr | WBdata |\n|---|---|---|---|---|\n| 0 | 1 | 0 | 1 | 0 |"
+  },
+  {
+    "question_text": "A single-cycle MIPS processor supports only R-type `add`, `sub`, `and`, `or`. You are asked to support `addi $t0, $t1, 10`.\n\n![Datapath for R-type instructions](assets/261_quiz4_datapath.png)\n\nWhich additional hardware components are required?",
+    "solution": "A 16-to-32-bit sign extender, a 2-to-1 mux on the second ALU input, a 2-to-1 mux on `RW` (Rt or Rd), and control logic to drive them."
+  },
+  {
+    "question_text": "A single-cycle MIPS processor supports only R-type `add`, `sub`, `and`, `or`. You are asked to support `addi $t0, $t1, 10`.\n\n![Datapath for R-type instructions](assets/261_quiz4_datapath.png)\n\nHow is the second ALU operand selected for R-type instructions and for `addi`?",
+    "solution": "A mux on the second ALU input picks `BusB` for R-type and the sign-extended immediate for `addi`."
+  },
+  {
+    "question_text": "A single-cycle MIPS processor supports only R-type `add`, `sub`, `and`, `or`. You are asked to support `addi $t0, $t1, 10`.\n\n![Datapath for R-type instructions](assets/261_quiz4_datapath.png)\n\nWhich control signals select the destination register and the second ALU operand for `addi`, and with what values?",
+    "solution": "`RegDst = 0` (write Rt) and `ALUSrc = 1` (immediate)."
+  }
+]

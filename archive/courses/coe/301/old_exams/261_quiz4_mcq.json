@@ -1,0 +1,15 @@
+[
+  {
+    "question_text": "In the single-cycle MIPS processor, which statement correctly describes `lw $t0, 12($s1)`?",
+    "options": [
+      "The ALU adds the contents of `$s1` and `$t0` to compute the memory address.",
+      "The ALU computes the address by adding 12 and `$s1`, and the value read from data memory is written into `$t0`.",
+      "The ALU computes the address by adding 12 and `$s1`, and the result of the ALU is written into `$t0`.",
+      "Data memory uses the contents of `$s1` directly as its address, while the immediate specifies the destination register."
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "The ALU forms the address; the loaded word, not the address, goes to `$t0`."
+    ]
+  }
+]

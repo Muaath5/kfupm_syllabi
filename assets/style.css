@@ -427,3 +427,5 @@ html[data-dev="1"] [data-non-dev] { display: none !important; }
 .instructor-filter { display: flex; flex-wrap: wrap; align-items: end; gap: 12px 20px; margin-bottom: 8px; }
 .instructor-filter label:first-child { display: grid; gap: 4px; flex: 1 1 220px; }
 .instructor-list li[hidden] { display: none; }
+.instructor-list li a { display: inline; }
+.instructor-list small { white-space: normal; text-align: right; }

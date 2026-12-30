@@ -1,0 +1,26 @@
+[
+  {
+    "question_text": "Fill in the blank: to translate high-level language programs to assembly or machine language, we use ___.",
+    "solution": "A **compiler**."
+  },
+  {
+    "question_text": "Considering registers, caches and main memory, which has the biggest capacity?",
+    "solution": "**Main memory**."
+  },
+  {
+    "question_text": "An Itanium processor with a 64-bit address bus uses byte-addressable memory. What is the maximum physical address space in bytes?",
+    "solution": "$2^{64}$ bytes."
+  },
+  {
+    "question_text": "Fill in the blank: ___ is an example of volatile memory.",
+    "solution": "**RAM** (registers and caches are volatile too)."
+  },
+  {
+    "question_text": "The directive used to define the code segment is ___.",
+    "solution": "`.text`"
+  },
+  {
+    "question_text": "`a` starts at address `0x10010000`. What is the address of `b`?\n\n```asm\n.data\na: .byte 1, 2, 3\n.align 2\nb: .word 5\n```",
+    "solution": "`0x10010004`: `a` takes 3 bytes and `.align 2` moves to the next multiple of 4."
+  }
+]

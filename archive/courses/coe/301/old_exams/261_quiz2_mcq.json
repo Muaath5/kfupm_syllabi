@@ -1,0 +1,16 @@
+[
+  {
+    "question_text": "`$t0 = 0x8000_0000` and `$t1 = 0xFFFF_FFFF`. Which of the following instructions will cause an exception?",
+    "options": [
+      "`add $t2, $t1, $t0`",
+      "`addiu $t2, $t0, -1`",
+      "`addi $t2, $t1, 1`",
+      "`sub $t2, $t0, $t1`",
+      "`div $t1, $zero`"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Only `add` overflows the signed range. `addiu` never traps, and MIPS division by zero raises no exception."
+    ]
+  }
+]

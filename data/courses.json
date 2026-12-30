@@ -436,6 +436,43 @@
     "title": "Computer Organization",
     "description": "Studies how software instructions run on a processor. Covers the MIPS instruction set, assembly programming, datapaths, pipelining, caches, and memory performance.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE301",
+    "projects": [
+      {
+        "id": "project-252-pipelined-processor",
+        "term": 252,
+        "title": "16-bit pipelined processor",
+        "requirements": [
+          "projects/252/pipelined-processor.pdf"
+        ]
+      }
+    ],
+    "exams": [
+      {
+        "term": 232,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/232_midterm_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "final",
+        "duration_minutes": 150,
+        "duration_source": {
+          "file": "old_exams/242_final_source.pdf",
+          "page": 1
+        }
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "coe301-exam-review",
+        "title": "COE301 answer review and corrections",
+        "file": "archive_notes/exam-review.md"
+      }
+    ],
     "requirements_note": "Prerequisite options: ICS104 or ICS102.",
     "books": [
       {

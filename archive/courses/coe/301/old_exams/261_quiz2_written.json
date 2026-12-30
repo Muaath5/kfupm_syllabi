@@ -1,0 +1,46 @@
+[
+  {
+    "question_text": "`$a0 = 2026` and `$a1 = 10` in decimal. Which registers are updated, and with what values, after `div $a0, $a1`?",
+    "solution": "`LO = 202` (quotient) and `HI = 6` (remainder). None of the printed options says this."
+  },
+  {
+    "question_text": "Initial values:\n\n| Register | Value | Register | Value | Register | Value |\n|---|---|---|---|---|---|\n| `$t0` | `0xffff_f800` | `$t2` | `0x0000_0004` | `$t4` | `0xffff_fffb` |\n| `$t1` | `0x1234_5678` | `$t3` | `0x8765_4321` | `$t5` | `0xfec8_0137` |\n\nExecuted on its own, which register does `subu $t1, $t2, $t4` modify, and what is its new value?",
+    "solution": "`$t1 = 9`"
+  },
+  {
+    "question_text": "Initial values:\n\n| Register | Value | Register | Value | Register | Value |\n|---|---|---|---|---|---|\n| `$t0` | `0xffff_f800` | `$t2` | `0x0000_0004` | `$t4` | `0xffff_fffb` |\n| `$t1` | `0x1234_5678` | `$t3` | `0x8765_4321` | `$t5` | `0xfec8_0137` |\n\nExecuted on its own, which register does `or $t2, $t1, $t3` modify, and what is its new value?",
+    "solution": "`$t2 = 0x97755779`"
+  },
+  {
+    "question_text": "Initial values:\n\n| Register | Value | Register | Value | Register | Value |\n|---|---|---|---|---|---|\n| `$t0` | `0xffff_f800` | `$t2` | `0x0000_0004` | `$t4` | `0xffff_fffb` |\n| `$t1` | `0x1234_5678` | `$t3` | `0x8765_4321` | `$t5` | `0xfec8_0137` |\n\nExecuted on its own, which register does `andi $t3, $t5, 0x7ff` modify, and what is its new value?",
+    "solution": "`$t3 = 0x00000137`"
+  },
+  {
+    "question_text": "Initial values:\n\n| Register | Value | Register | Value | Register | Value |\n|---|---|---|---|---|---|\n| `$t0` | `0xffff_f800` | `$t2` | `0x0000_0004` | `$t4` | `0xffff_fffb` |\n| `$t1` | `0x1234_5678` | `$t3` | `0x8765_4321` | `$t5` | `0xfec8_0137` |\n\nExecuted on its own, which register does `sll $t3, $t1, 2` modify, and what is its new value?",
+    "solution": "`$t3 = 0x48D159E0`"
+  },
+  {
+    "question_text": "Initial values:\n\n| Register | Value | Register | Value | Register | Value |\n|---|---|---|---|---|---|\n| `$t0` | `0xffff_f800` | `$t2` | `0x0000_0004` | `$t4` | `0xffff_fffb` |\n| `$t1` | `0x1234_5678` | `$t3` | `0x8765_4321` | `$t5` | `0xfec8_0137` |\n\nExecuted on its own, which register does `srav $t1, $t3, $t2` modify, and what is its new value?",
+    "solution": "`$t1 = 0xF8765432`"
+  },
+  {
+    "question_text": "Initial values:\n\n| Register | Value | Register | Value | Register | Value |\n|---|---|---|---|---|---|\n| `$t0` | `0xffff_f800` | `$t2` | `0x0000_0004` | `$t4` | `0xffff_fffb` |\n| `$t1` | `0x1234_5678` | `$t3` | `0x8765_4321` | `$t5` | `0xfec8_0137` |\n\nExecuted on its own, which register does `lui $t4, 0xc4` modify, and what is its new value?",
+    "solution": "`$t4 = 0x00C40000`"
+  },
+  {
+    "question_text": "Write MIPS native instructions for the pseudo-instruction `bgt $t0, $t1, Next`. Use only `$at` for intermediate values.",
+    "solution": "```asm\nslt $at, $t1, $t0\nbne $at, $zero, Next\n```"
+  },
+  {
+    "question_text": "`Matrix` is a 20x20 array of words and `Matrix[2][8]` is at `0x0040_00C0`. What is the address of `Matrix[4][4]`?",
+    "solution": "The base is `0x00400000`. $(4 \\times 20 + 4) \\times 4 = 336$, so the address is `0x00400150`."
+  },
+  {
+    "question_text": "Given:\n\n```asm\n0x1040_0000         j     L2\n0x1040_1AFC  L2:    addi  $a0, $a0, -1\n0x1040_2000  L1:    addu  $t0, $t1, $t2\n0x1040_8000         bne   $t1, $t2, L1\n```\n\nFind the 16-bit immediate of the `bne` and the 26-bit immediate of the `j`, in hexadecimal.",
+    "solution": "`bne`: $(\\text{0x10402000} - \\text{0x10408004}) / 4$ gives `0xE7FF`. `j`: the low 26 bits of `0x10401AFC >> 2` are `0x01006BF`."
+  },
+  {
+    "question_text": "(Bonus) Copy the maximum of `$a0` and `$a1` into `$v0` without conditional branches or jumps.",
+    "solution": "```asm\naddu $v0, $a0, $zero\nslt  $t0, $a0, $a1\nmovn $v0, $a1, $t0\n```"
+  }
+]

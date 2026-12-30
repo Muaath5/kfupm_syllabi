@@ -1,0 +1,62 @@
+[
+  {
+    "question_text": "Use the bfloat16 format: 1 sign bit, 8 exponent bits (same bias as single precision) and 7 fraction bits.\n\nComplete the following:\n\n- The maximum positive value is ___\n- The minimum positive normalized value is ___\n- The resolution for numbers around `0xD304` is ___\n- The number of levels at each resolution value is ___",
+    "solution": "- Maximum: `0x7F7F` $= (2-2^{-7}) \\times 2^{127} \\approx 3.39 \\times 10^{38}$\n- Minimum normalized: $2^{-126} \\approx 1.18 \\times 10^{-38}$\n- `0xD304` has exponent 39, so the step is $2^{39-7} = 2^{32}$\n- $2^7 = 128$ levels"
+  },
+  {
+    "question_text": "Use the bfloat16 format: 1 sign bit, 8 exponent bits (same bias as single precision) and 7 fraction bits.\n\nWithout any additional calculation bits (only 16 bits), calculate `0x427F + 0x3EC0 - 0x3EC0`.",
+    "solution": "`0x427F` $= 1.1111111 \\times 2^5$ and `0x3EC0` $= 1.1 \\times 2^{-2}$. Aligning with no extra bits gives $0.0000001 \\times 2^5$. The sum is $10.0000000 \\times 2^5 = 1.0 \\times 2^6 = 64$. Aligned to $2^6$, `0x3EC0` shifts out completely, so the result stays **64** (`0x4280`)."
+  },
+  {
+    "question_text": "Use the bfloat16 format: 1 sign bit, 8 exponent bits (same bias as single precision) and 7 fraction bits.\n\nIf $a = f \\times 2^e$ then $\\log_2 a = e + \\log_2 f$, and for $1 \\le f < 2$, $\\log_2 f \\approx 0.984f - 0.919$. Estimate $\\log_2$ of `0x45D0`.",
+    "solution": "$e = 139 - 127 = 12$ and $f = 1.625$, so $12 + 0.984(1.625) - 0.919 = 12.68$."
+  },
+  {
+    "question_text": "A 32 kB 2-way set-associative cache has 1 kB blocks. Integer (4-byte) matrices `A[256][256]` and `B[256][256]` are stored row-major, adjacent, and aligned to 1 kB.\n\n```c\nint accumulate (int A[][], int B[][])\n{\n    int i,j,res=0;\n    for (i=0; i<256; i++)\n        for (j=0; j<256; j++)\n            res = res + A[i][j] + B[i][j];\n    return res;\n}\n```\n\nCalculate the average cache hit rate.",
+    "solution": "A row is exactly one block. `A[i]` and `B[i]` map to the same set and both fit in its two ways. Each row costs one miss per array in 256 accesses, so the hit rate is $255/256 \\approx 99.6\\%$."
+  },
+  {
+    "question_text": "A 32 kB 2-way set-associative cache has 1 kB blocks. Integer (4-byte) matrices `A[256][256]` and `B[256][256]` are stored row-major, adjacent, and aligned to 1 kB.\n\n```c\nint accumulate (int A[][], int B[][])\n{\n    int i,j,res=0;\n    for (i=0; i<256; i++)\n        for (j=0; j<256; j++)\n            res = res + A[i][j] + B[i][j];\n    return res;\n}\n```\n\nCalculate the hit rate if the arrays were stored column-wise.",
+    "solution": "Consecutive `j` now lands in consecutive blocks. One inner loop brings 32 different blocks into each 2-way set, so every block is evicted before it is used again. The hit rate is **0%**."
+  },
+  {
+    "question_text": "A CPU has a base CPI of 2 and runs at $10^9$ Hz. Its cache has a 3% miss rate and main memory costs 100 ns. A second level cache with a 12 ns access time (hit or miss) is added, after which only 1% of accesses reach main memory. Calculate the speedup over the one-level system.",
+    "solution": "Assuming one access per instruction: one level gives CPI $= 2 + 0.03 \\times 100 = 5$. Two levels give CPI $= 2 + 0.03 \\times 12 + 0.01 \\times 100 = 3.36$. Speedup $= 5 / 3.36 = 1.49$."
+  },
+  {
+    "question_text": "`jal label` (op = 3, 26-bit address) does `$31 = PC+4` and jumps to `label`. For the single-cycle processor below, \n\n![Single-cycle datapath and control](assets/242_final_datapath.png)\n\ndescribe the changes to the datapath.",
+    "solution": "Add a way to select register 31 on `RW` (widen the RegDst mux) and a way to select the next PC on `BusW` (widen the write-back mux). The PC already takes the jump target from the existing mux."
+  },
+  {
+    "question_text": "`jal label` (op = 3, 26-bit address) does `$31 = PC+4` and jumps to `label`. For the single-cycle processor below, \n\n![Single-cycle datapath and control](assets/242_final_datapath.png)\n\ndescribe the additions to the main control unit.",
+    "solution": "Decode a new `Jal` signal. It selects 31 as the destination and next PC as the write data. `RegWr = 1`, `MemRd = 0`, `MemWr = 0`; `ALUSrc` and `ExtOp` are don't cares."
+  },
+  {
+    "question_text": "`jal label` (op = 3, 26-bit address) does `$31 = PC+4` and jumps to `label`. For the single-cycle processor below, \n\n![Single-cycle datapath and control](assets/242_final_datapath.png)\n\ndescribe any change to the PC control unit.",
+    "solution": "`jal` jumps like `j`, so select the jump target when `J` or `Jal` is set (`PCSrc = 01`)."
+  },
+  {
+    "question_text": "`jal label` (op = 3, 26-bit address) does `$31 = PC+4` and jumps to `label`. For the single-cycle processor below, \n\n![Single-cycle datapath and control](assets/242_final_datapath.png)\n\ndescribe any change to the ALU control unit.",
+    "solution": "None. `jal` does not use the ALU result, so `ALUOp` is a don't care."
+  },
+  {
+    "question_text": "```asm\nfunct: lw $t1, 0($a0)\n       lw $t2, 0($a1)\n       addu $t1, $t1, $t2\n       sw $t1, 0($a2)\n       addiu $a0, $a0, 4\n       addiu $a1, $a1, 4\n       addiu $a2, $a2, 4\n       addiu $a3, $a3, -1\n       bgtz $a3, funct\n       addiu $v0, $0, 0\n       jr $ra\n```\n\nAt 2.5 GHz with CPI `lw` 6, `sw` 5, `addu`/`addiu`/`xor` 4, `blez`/`bgtz`/`jr` 3, calculate the average CPI of one loop iteration.",
+    "solution": "9 instructions take $2(6) + 5 + 5(4) + 3 = 40$ cycles, so CPI $= 40/9 = 4.44$."
+  },
+  {
+    "question_text": "```asm\nfunct: lw $t1, 0($a0)\n       lw $t2, 0($a1)\n       addu $t1, $t1, $t2\n       sw $t1, 0($a2)\n       addiu $a0, $a0, 4\n       addiu $a1, $a1, 4\n       addiu $a2, $a2, 4\n       addiu $a3, $a3, -1\n       bgtz $a3, funct\n       addiu $v0, $0, 0\n       jr $ra\n```\n\nFor the same 2.5 GHz processor (`lw` 6, `sw` 5, `addu`/`addiu` 4, `bgtz`/`jr` 3 cycles), calculate the execution time when `$a3` is $10^9$.",
+    "solution": "$40 \\times 10^9 / 2.5 \\times 10^9 = 16$ seconds. The two instructions after the loop are negligible."
+  },
+  {
+    "question_text": "```asm\nfunct: lw $t1, 0($a0)\n       lw $t2, 0($a1)\n       addu $t1, $t1, $t2\n       sw $t1, 0($a2)\n       addiu $a0, $a0, 4\n       addiu $a1, $a1, 4\n       addiu $a2, $a2, 4\n       addiu $a3, $a3, -1\n       bgtz $a3, funct\n       addiu $v0, $0, 0\n       jr $ra\n```\n\nOn a 2.0 GHz pipelined MIPS32 with hazard detection, forwarding and stalling, find the CPU cycles and execution time when `$a3` is $10^9$.",
+    "solution": "Each iteration takes 9 cycles, plus 1 load-use stall (`addu` after `lw $t2`), plus 2 cycles for the taken branch: 12 cycles. That is $12 \\times 10^9$ cycles, or **6 seconds**."
+  },
+  {
+    "question_text": "A program takes 250 s: 70 s on FP, 85 s on load/store, 40 s on branches and the rest on integer instructions. What is the overall speedup if FP time is reduced by 20%?",
+    "solution": "New time $= 250 - 0.2(70) = 236$ s. Speedup $= 250/236 = 1.059$."
+  },
+  {
+    "question_text": "Benchmark bzip2 on processor X has $2.389 \\times 10^{12}$ instructions, an execution time of 750 s and a reference time of 9650 s. Find the SPEC ratio.",
+    "solution": "$9650 / 750 = 12.87$."
+  }
+]

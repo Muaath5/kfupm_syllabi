@@ -1,0 +1,86 @@
+[
+  {
+    "question_text": "One property of assembly language is that",
+    "options": [
+      "It is executed directly by the hardware without translation.",
+      "It is interpreted at runtime.",
+      "It uses mnemonics rather than 0s and 1s.",
+      "It supports object-oriented programming",
+      "It consists entirely of binary code: 1s and 0s"
+    ],
+    "correct_index": 2,
+    "explanation": [
+      "Assembly names each machine instruction with a mnemonic; an assembler translates it to binary."
+    ]
+  },
+  {
+    "question_text": "What components constitute the Disk Access Time for magnetic disk storage?",
+    "options": [
+      "Seek Time, Rotation Latency, and Transfer Time.",
+      "Seek Time and Transfer Time only.",
+      "Rotation Latency and Seek Time only.",
+      "Transfer Time and Buffer Time.",
+      "Seek Time, Rotation Latency, Transfer Time, and Cache Time."
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "The head moves to the track (seek), waits for the sector (rotation), then transfers the data."
+    ]
+  },
+  {
+    "question_text": "Which of the following statements is **NOT** true regarding assembly language directives?",
+    "options": [
+      "The `.TEXT` directive defines the code segment of a program.",
+      "The `.DATA` directive is used to define the entry point of the program.",
+      "The `.GLOBL` directive can be used to declare the main procedure of a program.",
+      "The `.DATA` directive is used to define variables.",
+      "The `.TEXT` directive contains the program's instructions."
+    ],
+    "correct_index": 1,
+    "explanation": [
+      "`.DATA` starts the data segment. It has nothing to do with the entry point."
+    ]
+  },
+  {
+    "question_text": "Consider the following non-leaf C function `foo`.\n\n```c\nint foo ( int a, int b )\n{\n    int ary[10];    // array of 10 integers\n    int i;\n    ary[0] = a + b;\n    for (i = 1; i < 10; i++) {\n        ary[i] = ary[i - 1] + bar (ary[i - 1], bar (a, b));\n    }\n    return ary[9];\n}\n```\n\nWhen translating this `foo` function to assembly, **the minimum size** of the stack frame in bytes is:",
+    "options": [
+      "4",
+      "12",
+      "44",
+      "56",
+      "64"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "The array needs 40 bytes, and `$ra`, `a`, `b` and `i` must survive the calls to `bar` (16 bytes)."
+    ]
+  },
+  {
+    "question_text": "Consider the following definition of data segment.\n\n```asm\n.DATA\nvar1: .HALF 0x4567, 0x89AB\nvar2: .BYTE 10\nvar3: .WORD 0x89ABCDEF\n```\n\nThe value of register `$t0` after executing `lh $t0, 2($t1)`, where `$t1` contains the address of label `var1` (in hexadecimal) is:",
+    "options": [
+      "`0x0000_0067`",
+      "`0x89AB_0000`",
+      "`0xFFFF_BA98`",
+      "`0xFFFF_89AB`",
+      "`0x0000_89AB`"
+    ],
+    "correct_index": 3,
+    "explanation": [
+      "Offset 2 is the second halfword, `0x89AB`. `lh` sign-extends it."
+    ]
+  },
+  {
+    "question_text": "Variables and arrays allocated dynamically at runtime through system calls will be in:",
+    "options": [
+      "The heap area",
+      "The static data area",
+      "The stack area",
+      "The text segment",
+      "variables cannot be initialized at runtime"
+    ],
+    "correct_index": 0,
+    "explanation": [
+      "Dynamic allocation grows the heap."
+    ]
+  }
+]

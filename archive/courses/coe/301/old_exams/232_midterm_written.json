@@ -1,0 +1,34 @@
+[
+  {
+    "question_text": "Which of the following instructions is an R-type instruction: `addiu`, `sll`, `jr`, `lbu`, `bgt`?",
+    "solution": "Both `sll` and `jr` are R-type instructions."
+  },
+  {
+    "question_text": "Write a MIPS assembly code fragment that calculates $\\$s2 = (\\$s0)^2 + (\\$s1)^2 + 5 \\times \\$s0 + 25$. You do not need to declare the `.data` segment.",
+    "solution": "```asm\nmul  $t0, $s0, $s0\nmul  $t1, $s1, $s1\nli   $t2, 5\nmul  $t2, $t2, $s0\nadd  $s2, $t2, $t0\naddi $s2, $s2, 25\nadd  $s2, $s2, $t1\n```"
+  },
+  {
+    "question_text": "Write a minimum sequence of MIPS native instructions for each pseudo-instruction. You can only modify `$at` besides the destination register. Branch and pseudo instructions are not allowed.\n\n```asm\nandi $t1, $t2, 0xABCD0001  # AND with a 32-bit immediate\nodd  $t0, $t1              # $t0 = 1 if $t1 is odd, else 0\n```",
+    "solution": "```asm\nlui  $at, 0xABCD\nori  $at, $at, 0x0001\nand  $t1, $t2, $at\n\nandi $t0, $t1, 1\n```"
+  },
+  {
+    "question_text": "```asm\n.DATA\narraySize: .byte  6\n\narrayIn0:  .half  0x6E00, 0x0B1F, 0xF6E0, 0x3955, 0x592F, 0x0778\narrayIn1:  .half  0xF6AB, 0xD2C7, 0x211F, 0x4D07, 0xD306, 0xB97F\narrayCond: .half  0x20F0, 0xDEAD, 0xC95C, 0xBEEF, 0xB9F2, 0xBEEF\narrayOut:  .half  0x0000:6\n```\n\nFill in the symbol table and show the memory content. Assume little-endian ordering and that `.DATA` starts at `0x0400_1000`.",
+    "solution": "| Symbol | Address |\n|---|---|\n| arraySize | `0x0400_1000` |\n| arrayIn0 | `0x0400_1002` |\n| arrayIn1 | `0x0400_100E` |\n| arrayCond | `0x0400_101A` |\n| arrayOut | `0x0400_1026` |\n\nMemory, offsets 0 to F (`--` is an uninitialized padding byte):\n\n```text\n0x04001000: 06 -- 00 6E 1F 0B E0 F6 55 39 2F 59 78 07 AB F6\n0x04001010: C7 D2 1F 21 07 4D 06 D3 7F B9 F0 20 AD DE 5C C9\n0x04001020: EF BE F2 B9 EF BE 00 00 00 00 00 00 00 00 00 00\n0x04001030: 00 00\n```"
+  },
+  {
+    "question_text": "```asm\n.DATA\narraySize: .byte  6\n\narrayIn0:  .half  0x6E00, 0x0B1F, 0xF6E0, 0x3955, 0x592F, 0x0778\narrayIn1:  .half  0xF6AB, 0xD2C7, 0x211F, 0x4D07, 0xD306, 0xB97F\narrayCond: .half  0x20F0, 0xDEAD, 0xC95C, 0xBEEF, 0xB9F2, 0xBEEF\narrayOut:  .half  0x0000:6\n```\n\nUsing ALU, shift, branch, jump, comparison and load/store instructions, write MIPS32 code for:\n\n```c\nfor(int i = 0; i < arraySize; i++) {\n  short int cond = arrayCond[i];\n  if (cond == 0xdead || cond == 0xbeef) {\n    arrayOut[i] = (arrayIn0[i] + arrayIn1[i]) / 2;\n  } else {\n    arrayOut[i] = (arrayIn0[i] - arrayIn1[i] + 0x766) / 2;\n  }\n}\n```\n\n`short int` is a signed 16-bit type. The array bases are in `$s0` (arrayIn0), `$s1` (arrayIn1), `$s2` (arrayCond), `$s3` (arrayOut), and the size is in `$s4`.",
+    "solution": "```asm\n          addiu $t3, $zero, 0xdead\n          addiu $t4, $zero, 0xbeef\nfor_impl: blez  $s4, for_break\n          lh    $t0, 0($s0)\n          lh    $t1, 0($s1)\n          lh    $t2, 0($s2)\n          beq   $t2, $t3, if_true\n          bne   $t2, $t4, if_else\nif_true:  addu  $t5, $t0, $t1\n          j     if_done\nif_else:  subu  $t5, $t0, $t1\n          addiu $t5, $t5, 0x766\nif_done:  srl   $t6, $t5, 31      # divide by 2, rounding toward zero like C\n          addu  $t5, $t5, $t6\n          sra   $t5, $t5, 1\n          sh    $t5, 0($s3)\n          addiu $s0, $s0, 2\n          addiu $s1, $s1, 2\n          addiu $s2, $s2, 2\n          addiu $s3, $s3, 2\n          addiu $s4, $s4, -1\n          j     for_impl\nfor_break:\n```"
+  },
+  {
+    "question_text": "Re-implement the if-statement of the previous question with conditional moves, using no branches or jumps.\n\n```c\nfor(int i = 0; i < arraySize; i++) {\n  short int cond = arrayCond[i];\n  if (cond == 0xdead || cond == 0xbeef) {\n    arrayOut[i] = (arrayIn0[i] + arrayIn1[i]) / 2;\n  } else {\n    arrayOut[i] = (arrayIn0[i] - arrayIn1[i] + 0x766) / 2;\n  }\n}\n```\n\nAssume `$t0`, `$t1`, `$t2` hold the two inputs and `cond`, and `$t3`, `$t4` hold `0xdead` and `0xbeef` sign-extended.",
+    "solution": "```asm\nsubu  $t5, $t0, $t1        # assume the else branch\naddiu $t5, $t5, 0x766\nsubu  $t6, $t2, $t3        # zero when cond == 0xdead\nsubu  $t7, $t2, $t4        # zero when cond == 0xbeef\naddu  $t2, $t0, $t1\nmovz  $t5, $t2, $t6\nmovz  $t5, $t2, $t7\n```"
+  },
+  {
+    "question_text": "Translate this C function into assembly, following MIPS programmers' conventions.\n\n```c\nint arraySum(int v[], int n) {\n    int i, rv;\n    rv = 0;\n    for (i = 0; i < n; i++) {\n        rv = rv + v[i];\n    }\n    return rv;\n}\n```",
+    "solution": "```asm\narraySum:\n      li    $v0, 0\n      li    $t0, 0\nloop: slt   $t2, $t0, $a1\n      beq   $t2, $zero, done\n      lw    $t1, 0($a0)\n      addu  $v0, $v0, $t1\n      addiu $a0, $a0, 4\n      addiu $t0, $t0, 1\n      j     loop\ndone: jr    $ra\n```"
+  },
+  {
+    "question_text": "Write a function `gcd(a, b)` for two unsigned integers, defined recursively:\n\n```text\ngcd(a, 0) = a               // if (b == 0)\ngcd(a, b) = gcd(b, a % b)\n```\n\nFor example: `gcd(8,12) = gcd(12,8) = gcd(8,4) = gcd(4,0) = 4`.",
+    "solution": "```asm\ngcd:\n    bne   $a1, $zero, recurse\n    addu  $v0, $a0, $zero\n    jr    $ra\nrecurse:\n    addiu $sp, $sp, -4\n    sw    $ra, 0($sp)\n    divu  $a0, $a1\n    addu  $a0, $a1, $zero\n    mfhi  $a1\n    jal   gcd\n    lw    $ra, 0($sp)\n    addiu $sp, $sp, 4\n    jr    $ra\n```"
+  }
+]

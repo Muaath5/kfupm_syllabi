@@ -1,0 +1,22 @@
+[
+  {
+    "question_text": "Convert $-0.291015625$ to IEEE 754 single precision in hexadecimal.",
+    "solution": "$0.291015625 = 1.0010101_2 \\times 2^{-2}$, sign 1, exponent 125: `0xBE950000`."
+  },
+  {
+    "question_text": "Convert $965.625$ to IEEE 754 single precision in hexadecimal.",
+    "solution": "$965.625 = 1.111000101101_2 \\times 2^9$, exponent 136: `0x44716800`."
+  },
+  {
+    "question_text": "Find the decimal value of the single-precision number `0 10000100 00001111000000000000000`.",
+    "solution": "$+1.00001111_2 \\times 2^5 = 33.875$."
+  },
+  {
+    "question_text": "Find the decimal value of the single-precision number `1 01111100 00101000000000000000000`.",
+    "solution": "$-1.00101_2 \\times 2^{-3} = -0.14453125$."
+  },
+  {
+    "question_text": "Convert the double-precision number `0x4072830421A263AE` to single precision, rounding to nearest even. Give S, E and F in binary.",
+    "solution": "S = `0`, E = `10000111`, F = `00101000001100000100001` (`0x43941821`)."
+  }
+]

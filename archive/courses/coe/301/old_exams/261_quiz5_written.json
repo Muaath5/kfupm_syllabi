@@ -1,0 +1,26 @@
+[
+  {
+    "question_text": "A program executes 150 million instructions on a 2.5 GHz CPU.\n\n| Instruction | Frequency | CPI |\n|---|---|---|\n| ALU | 40% | 1 |\n| Load/Store | 40% | 3 |\n| Flow control | 20% | 2 |\n\nWhat is the average CPI?",
+    "solution": "$0.4(1) + 0.4(3) + 0.2(2) = 2.0$."
+  },
+  {
+    "question_text": "A program of 150 million instructions with average CPI 2.0 runs at 2.5 GHz. Find the clock period in ns and the CPU time in ms.",
+    "solution": "Period $= 0.4$ ns. Time $= 150 \\times 10^6 \\times 2 \\times 0.4$ ns $= 120$ ms."
+  },
+  {
+    "question_text": "Code A has 150 million instructions at CPI 2.0. Code B does the same task on the same 2.5 GHz CPU with 120 million instructions at CPI 2.7. Which is faster, and by what factor?",
+    "solution": "B takes $129.6$ ms against $120$ ms for A, so **A** is faster by $1.08$."
+  },
+  {
+    "question_text": "A program takes 80 s, 75% of it on matrix multiplication. An upgrade makes only that operation 3 times as fast. Find the new time and the overall speedup.",
+    "solution": "$20 + 60/3 = 40$ s, a speedup of 2."
+  },
+  {
+    "question_text": "A program takes 80 s, 75% of it on matrix multiplication. How much further must that operation alone improve for a 5× overall speedup? What is the maximum overall speedup?",
+    "solution": "It cannot: 5× needs 16 s, but the other 25% already takes 20 s. The maximum is $80/20 = 4$."
+  },
+  {
+    "question_text": "Find the SPEC ratio of each benchmark, and their arithmetic and geometric means.\n\n| Benchmark | Reference | Tested |\n|---|---|---|\n| 1 | 75 s | 30 s |\n| 2 | 100 s | 50 s |",
+    "solution": "Ratios $2.5$ and $2$. Arithmetic mean $2.25$, geometric mean $\\sqrt{5} \\approx 2.24$."
+  }
+]
