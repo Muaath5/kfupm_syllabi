@@ -1,0 +1,464 @@
+[
+  {
+    "question_text": "In the waterfall model, investment (cost) starts immediately and continues until delivery is reached.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "When does the customer get value?"
+    ],
+    "explanation": [
+      "Money is spent in every phase, while value arrives only at delivery."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "In the waterfall model, it is assumed that all the requirements can be elicited at the beginning of the project.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Which phase comes first?"
+    ],
+    "explanation": [
+      "Waterfall fixes the requirements in its first phase."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "The Rational Unified Process (RUP) is intended for large-scale applications where robustness, scalability, and extensibility are mandatory.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Is RUP lightweight?"
+    ],
+    "explanation": [
+      "RUP is a heavier process aimed at large systems."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "The various phases of RUP model (inception, elaboration, construction, and transition) are executed in sequence.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Think about iterations."
+    ],
+    "explanation": [
+      "False according to the key: RUP is iterative, and its activities continue across the phases."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "In the Agile model, working software is the primary measure of progress.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Recall the Agile principles."
+    ],
+    "explanation": [
+      "This is one of the Agile Manifesto principles."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "In the Agile model, value delivery starts with the first shippable increment.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Compare with waterfall."
+    ],
+    "explanation": [
+      "Users benefit as soon as something usable ships."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "System requirements can be functional requirements, quality requirements, or constraints.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "How many kinds are there?"
+    ],
+    "explanation": [
+      "These are the three usual kinds."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "The context boundary separates the system to be developed from its context.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "There are two different boundaries."
+    ],
+    "explanation": [
+      "The system boundary does that. The context boundary separates the relevant context from the irrelevant environment."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "The system context is composed of 4 facets: Subject, Usage, IT system, and Maintenance.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Check the fourth facet."
+    ],
+    "explanation": [
+      "The fourth facet is Development, not Maintenance."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "A user story is not considered complete until it has passed an acceptance test.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "What does Confirmation mean?"
+    ],
+    "explanation": [
+      "Acceptance tests confirm the story."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "The product owner is responsible for adding user stories to the product backlog.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Who owns the backlog?"
+    ],
+    "explanation": [
+      "The product owner owns and orders the backlog."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "A user story is a special kind of story, used to describe system behavior in detail.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "How long is a story card?"
+    ],
+    "explanation": [
+      "A story is a short reminder for a conversation, not a detailed specification."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Ethnography seeks to explore the interpersonal factors within an organization.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Think about what an ethnographer watches."
+    ],
+    "explanation": [
+      "False is the official key. Ethnography observes how people actually work."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "User stories need little or no maintenance.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "How detailed are they?"
+    ],
+    "explanation": [
+      "Stories are lightweight and can be discarded once implemented."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "A user story form has three elements: Card, Conversation, and Confirmation.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Three Cs."
+    ],
+    "explanation": [
+      "These are the three Cs."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "A functional spike is used to reduce the uncertainty of a user story.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "What is a spike for?"
+    ],
+    "explanation": [
+      "A spike investigates behaviour before the story is estimated or built."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "User Experience Mock-up is one of the requirements discovery methods.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "What happens when users see a screen?"
+    ],
+    "explanation": [
+      "Mock-ups draw out feedback and new needs."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "The system context can be modified by the development process.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Is the context part of what you build?"
+    ],
+    "explanation": [
+      "The context is what surrounds the system and is taken as given."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "It is possible that one context element does not interact directly with the system but still influences the requirements of the systems.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Think of regulations."
+    ],
+    "explanation": [
+      "Laws and standards are examples."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "In the Scrum method, all development work is added to the product backlog.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Where does the team take work from?"
+    ],
+    "explanation": [
+      "The backlog is the single source of work."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "System requirements are not designed for:",
+    "options": [
+      "System end-users",
+      "System architects",
+      "Client managers",
+      "Software developers"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Who wants the least detail?"
+    ],
+    "explanation": [
+      "Client managers read the higher-level user requirements."
+    ]
+  },
+  {
+    "question_text": "Which one of the following is a quality requirement that is important primarily for developers?",
+    "options": [
+      "Testability",
+      "Availability",
+      "Usability",
+      "Flexibility"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Which one does a user never notice?"
+    ],
+    "explanation": [
+      "Testability mainly affects the people building and checking the system."
+    ]
+  },
+  {
+    "question_text": "The vision statement includes:",
+    "options": [
+      "Product name",
+      "Target customers",
+      "Competitive analysis",
+      "All above."
+    ],
+    "correct_index": 3,
+    "hints": [
+      "It summarises the product."
+    ],
+    "explanation": [
+      "A product vision names the product, its customers and how it differs from competitors."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "\"The system shall inform the customer that the purchase is confirmed\" describes:",
+    "options": [
+      "An optional requirement",
+      "A prohibited requirement",
+      "A required requirement",
+      "A recommended requirement"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Look at the verb."
+    ],
+    "explanation": [
+      "\"Shall\" marks a mandatory requirement."
+    ]
+  },
+  {
+    "question_text": "\"The system shall not allow the user to change his user name.\" describes:",
+    "options": [
+      "Optional requirement",
+      "Required requirement",
+      "Prohibited requirement",
+      "Recommended requirement"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Look at the negation."
+    ],
+    "explanation": [
+      "\"Shall not\" prohibits behaviour."
+    ]
+  },
+  {
+    "question_text": "\"The system should offer the user the possibility to change the application background.\" describes:",
+    "options": [
+      "Required requirement",
+      "Mandatory requirement",
+      "Recommended requirement",
+      "Prohibited"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Look at the verb."
+    ],
+    "explanation": [
+      "\"Should\" marks a recommendation."
+    ]
+  },
+  {
+    "question_text": "Checking the correctness of the system context is part of:",
+    "options": [
+      "Requirements elicitation",
+      "Requirements management",
+      "Requirements validation",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Which activity checks?"
+    ],
+    "explanation": [
+      "Checking correctness is validation."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Which of the following requirements discovery techniques is the cheapest in terms of cost?",
+    "options": [
+      "Interviews",
+      "Competitive analysis",
+      "Customer change request system",
+      "Ethnography"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Which one collects input by itself?"
+    ],
+    "explanation": [
+      "Requests arrive from customers without extra effort."
+    ]
+  },
+  {
+    "question_text": "Which of the following methods is typically used to create user personas?",
+    "options": [
+      "Randomly selecting characteristics from a dictionary",
+      "Conducting user research and interviews",
+      "Internet search",
+      "Using AI tools to generate personas"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Where does real data come from?"
+    ],
+    "explanation": [
+      "Personas are built from real user data."
+    ]
+  },
+  {
+    "question_text": "What is the primary purpose of a requirements workshop?",
+    "options": [
+      "To gather and clarify project requirements",
+      "To finalize project timelines",
+      "To generate project documentation",
+      "To select project team members"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "The name says it."
+    ],
+    "explanation": [
+      "Stakeholders meet to elicit and clarify requirements."
+    ]
+  }
+]

@@ -3120,7 +3120,44 @@
     "number": "216",
     "title": "Software Requirements Engineering",
     "description": "Covers how to elicit, analyze, validate, and document software requirements. A group project applies use cases, traceability, change management, and usability prototyping.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE216"
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE216",
+    "exams": [
+      {
+        "term": 241,
+        "assessment": "midterm",
+        "duration_minutes": 75,
+        "duration_source": {
+          "file": "old_exams/241_midterm_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 251,
+        "assessment": "final",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/251_final_paper.pdf",
+          "page": 1
+        }
+      }
+    ],
+    "projects": [
+      {
+        "id": "swe216-252-peerlearn",
+        "term": 252,
+        "title": "KFUPM PeerLearn requirements project",
+        "requirements": [
+          "projects/252/requirements.pdf"
+        ]
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "swe216-missing",
+        "title": "Still to add: term 242 quizzes",
+        "file": "archive_notes/missing.md"
+      }
+    ]
   },
   {
     "credits": 3,

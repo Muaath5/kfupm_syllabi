@@ -1,0 +1,724 @@
+[
+  {
+    "question_text": "In a Data Flow Diagram (DFD), data can flow directly from one external entity (Source) to another external entity (Sink/Target).",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Which element must take part in every flow?"
+    ],
+    "explanation": [
+      "Every data flow must start or end at a process."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "\"Vertical Prototyping\" is primarily useful for confirming system scope and user interface layout, but lacks depth in functionality.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Compare horizontal with vertical."
+    ],
+    "explanation": [
+      "That describes horizontal (broad, shallow) prototyping. A vertical prototype implements a narrow slice in depth."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "According to the Kano Model, \"Excitement\" attributes are features that customers do not explicitly request but are satisfied to find.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Think of delighters."
+    ],
+    "explanation": [
+      "Excitement attributes are unexpected, so their presence delights and their absence is not noticed."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Requirements verification asks the question: \"Are we building the right product?\"",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Verification and validation ask different questions."
+    ],
+    "explanation": [
+      "Validation asks whether we build the right product; verification asks whether we build the product right."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "A \"Structural Conflict\" arises due to an unequal balance of power between stakeholders.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Structure means roles, authority and resources."
+    ],
+    "explanation": [
+      "Unequal power, authority or resources are sources of structural conflict."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "In Fagan Inspections, the author of the requirements document should serve as the presenter of the SRS document during the inspection meeting.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Recall the roles in the meeting."
+    ],
+    "explanation": [
+      "True is the official key. Note that the classic Fagan method gives the reading/presenting role to someone other than the author, so check your lecture slides."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Requirements volatility refers to the tendency of requirements to change over time; high volatility usually increases project risk.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Volatile means likely to change."
+    ],
+    "explanation": [
+      "Frequent change causes rework and makes plans less reliable."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Hierarchical IDs (e.g., 2.1.3) remain stable and uniquely valid even if the document structure is reorganized",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "What does the number depend on?"
+    ],
+    "explanation": [
+      "A hierarchical number encodes the position in the document, so moving a section changes it."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Backward traceability links requirements to business goals.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Backward means towards the origin."
+    ],
+    "explanation": [
+      "Backward traceability goes from a requirement to its source, such as a goal or stakeholder."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "The project manager is responsible for maintaining and updating the Requirements Traceability Matrix throughout the project lifecycle.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Who works with requirements daily?"
+    ],
+    "explanation": [
+      "Maintaining the matrix is normally the job of the requirements engineer or business analyst."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "A \"Value Conflict\" is best resolved by providing more data or correcting misinformation among stakeholders.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Which conflict type is about information?"
+    ],
+    "explanation": [
+      "More information resolves data conflicts. Value conflicts come from different beliefs and priorities."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "If two features have the same Cost of Delay, prioritizing the highest effort job first yields the best economic return",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "WSJF divides by the job size."
+    ],
+    "explanation": [
+      "With equal cost of delay, the shortest job should be done first."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "In a UML State Machine diagram, a \"Guard\" is a condition that must be true for a transition to occur.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Guards are written in square brackets."
+    ],
+    "explanation": [
+      "The transition fires only when its event occurs and its guard is true."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "A UML state machine diagram is typically drawn from the perspective of one object and specifies its lifecycle behavior",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Compare it with a sequence diagram."
+    ],
+    "explanation": [
+      "A state machine shows the states of one object and how events move it between them."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "To calculate Weighted Shortest Job First (WSJF), you divide the Total Job Size (Effort) by the Cost of Delay.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Which one goes on top?"
+    ],
+    "explanation": [
+      "WSJF = Cost of Delay / Job Size."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "The 80-20 rule (Pareto Principle) in RE suggests that 80% of the value comes from 20% of the requirements.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Pareto is about uneven distribution."
+    ],
+    "explanation": [
+      "A small share of the requirements usually delivers most of the value."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "A team has completed 3 sprints with the following completed story points: 20, 24, and 22. What is the team's estimated Velocity",
+    "options": [
+      "66",
+      "22",
+      "20",
+      "60"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Velocity is a per-sprint figure."
+    ],
+    "explanation": [
+      "The average is (20 + 24 + 22) / 3 = 22."
+    ]
+  },
+  {
+    "question_text": "According to the Kano Model, what category of requirements that customers specifically ask for?",
+    "options": [
+      "Excitement",
+      "Performance",
+      "Basic",
+      "Indifferent"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Basic ones are assumed and often unspoken."
+    ],
+    "explanation": [
+      "Performance requirements are stated explicitly, and satisfaction grows with how well they are met."
+    ]
+  },
+  {
+    "question_text": "In the \"Critical, Important, Useful\" categorization method, how are votes typically weighted to calculate a final score?",
+    "options": [
+      "Critical=5, Important=3, Useful=1",
+      "Critical=10, Important=5, Useful=1",
+      "Critical=9, Important=3, Useful=1",
+      "Critical=3, Important=2, Useful=1"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "The weights are powers of the same number."
+    ],
+    "explanation": [
+      "The usual weights are 9, 3 and 1."
+    ]
+  },
+  {
+    "question_text": "Which conflict resolution strategy involves exchanging information and arriving to a compromise?",
+    "options": [
+      "Negotiation.",
+      "Decision by authority.",
+      "Voting.",
+      "Creative Solution."
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Both sides talk and give something up."
+    ],
+    "explanation": [
+      "Negotiation exchanges arguments until the parties agree."
+    ]
+  },
+  {
+    "question_text": "Which of the 5Es of Usability is measured by \"The speed (with accuracy) with which users can complete their tasks\"?",
+    "options": [
+      "Effectiveness",
+      "Efficiency",
+      "Error Tolerance",
+      "Estimated accuracy"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Speed is about resources spent."
+    ],
+    "explanation": [
+      "Efficiency is how quickly and accurately tasks are completed."
+    ]
+  },
+  {
+    "question_text": "What is a potential disadvantage of resolving conflicts through decision?",
+    "options": [
+      "It ignores the viewpoints of conflicting parties",
+      "It can be very time-consuming",
+      "It requires a high authority to make the final choice",
+      "It creates a Lose-Lose Situation"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "What must exist before this strategy can be used?"
+    ],
+    "explanation": [
+      "The strategy depends on someone with enough authority to make the call."
+    ]
+  },
+  {
+    "question_text": "You are analyzing a requirement: \"The system shall allow the user to find the 'Checkout' button in under 2 seconds.\" Which Usability Heuristic (Nielsen) best supports this requirement?",
+    "options": [
+      "Help and documentation",
+      "Visibility of system status",
+      "Recognition rather than recall",
+      "Aesthetic and minimalist design"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "The user should not have to remember where it is."
+    ],
+    "explanation": [
+      "A button that is visible and recognisable can be found without recalling anything."
+    ]
+  },
+  {
+    "question_text": "What is a key characteristic of a Fagan Inspection regarding management participation?",
+    "options": [
+      "The author's supervisor must lead the inspection",
+      "The author's supervisor chairs the meeting but does not comment",
+      "Only senior management can attend Fagan Inspections",
+      "The author's supervisor does not participate at all"
+    ],
+    "correct_index": 3,
+    "hints": [
+      "Inspections judge the document, not the person."
+    ],
+    "explanation": [
+      "Supervisors stay out so that defects can be raised freely."
+    ]
+  },
+  {
+    "question_text": "Requirements dependencies: R5 depends on R2, and R5 depends on R1. You change R1. Which set is the minimum correct set of requirements to include in impact analysis (dependency-wise)?",
+    "options": [
+      "{R1 only}",
+      "{R1, R2}",
+      "{R1, R2, R5}",
+      "{R1, R5}"
+    ],
+    "correct_index": 3,
+    "hints": [
+      "Follow the dependencies that point at the changed item."
+    ],
+    "explanation": [
+      "R5 depends on R1. R2 is not affected by a change to R1."
+    ]
+  },
+  {
+    "question_text": "Which V&V technique involves using mathematical methods to prove properties about a system model, such as checking if a Finite State Machine (FSM) satisfies certain safety properties?",
+    "options": [
+      "Reviews and Inspections",
+      "Formal V&V",
+      "Prototyping",
+      "Functional Test Design"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "The key word is prove."
+    ],
+    "explanation": [
+      "Formal methods, such as model checking, prove properties of a model mathematically."
+    ]
+  },
+  {
+    "question_text": "A conflict arises because stakeholders have different interpretations of the term \"handle rewritable CDs,\" with one believing it reflects read-only access and another believing it includes writing capability.",
+    "options": [
+      "Interest Conflict",
+      "Value Conflict",
+      "Structural Conflict",
+      "Data Conflict"
+    ],
+    "correct_index": 3,
+    "hints": [
+      "Is it about goals or understanding?"
+    ],
+    "explanation": [
+      "Different interpretations of the same information make a data conflict."
+    ]
+  },
+  {
+    "question_text": "A marketing manager wants a feature-rich system to attract tech-savvy users, while the finance department wants a basic system to minimize costs and target price-conscious customers.",
+    "options": [
+      "Interest Conflict",
+      "Value Conflict",
+      "Structural Conflict",
+      "Data Conflict"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Each side has a different goal."
+    ],
+    "explanation": [
+      "Competing goals or needs make an interest conflict."
+    ]
+  },
+  {
+    "question_text": "Which of the following is important for traceability planning?",
+    "options": [
+      "Size of the project",
+      "Constraints from the customer",
+      "Type of the system",
+      "All above"
+    ],
+    "correct_index": 3,
+    "hints": [
+      "How much tracing is worth it depends on several things."
+    ],
+    "explanation": [
+      "Project size, customer constraints and system type all affect the traceability plan."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Which of the following is not a requirement attribute?",
+    "options": [
+      "Creation date",
+      "Last update date",
+      "Next update date",
+      "All of the above"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Attributes record what is known."
+    ],
+    "explanation": [
+      "A future update date cannot be known, so it is not a usual attribute."
+    ],
+    "no_shuffle": true
+  },
+  {
+    "question_text": "In a state machine, a transition is labeled: Close [doorWay->isEmpty] / lock(). If the event Close occurs but the guard is false, what happens?",
+    "options": [
+      "The transition still occurs but without executing lock()",
+      "The event is ignored",
+      "The system moves to a final state",
+      "The state machine becomes invalid"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "The guard controls the whole transition."
+    ],
+    "explanation": [
+      "With a false guard the transition does not fire, so the event has no effect."
+    ]
+  },
+  {
+    "question_text": "In a DFD, you find a data flow Driver → Passenger labeled \"Trip status updates\" (both are external entities). Which change best fixes the model while preserving meaning?",
+    "options": [
+      "Add a process \"Update Trip Status\" so Driver → Process → Passenger",
+      "Replace Passenger with a data store so Driver → DataStore → Passenger",
+      "Remove the flow; external entities cannot exchange information in reality",
+      "Rename the data flow to \"Control signal\" so it is allowed"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Flows must pass through one kind of element."
+    ],
+    "explanation": [
+      "A process between the two entities keeps the meaning and follows the DFD rules."
+    ]
+  },
+  {
+    "question_text": "What is the primary purpose of a Requirements Traceability Matrix (RTM)?",
+    "options": [
+      "To document project timelines",
+      "To define the roles and responsibilities of the project team",
+      "To create a visual representation of requirements",
+      "To trace and manage relationships between requirements and other project artifacts"
+    ],
+    "correct_index": 3,
+    "hints": [
+      "The name says it."
+    ],
+    "explanation": [
+      "The matrix records links between requirements and other artifacts."
+    ]
+  },
+  {
+    "question_text": "Customers are very unhappy if a requirement is missing, but if it is present they consider it \"normal\" and are not especially delighted. In Kano, this is:",
+    "options": [
+      "Performance",
+      "Basic",
+      "Excitement",
+      "Reverse"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "It is taken for granted."
+    ],
+    "explanation": [
+      "Basic requirements cause dissatisfaction when missing and little satisfaction when present."
+    ]
+  },
+  {
+    "question_text": "What is a key usability strategy for beginner users?",
+    "options": [
+      "Offering shortcuts to speed up tasks.",
+      "Providing simple features with feedback and confirmation.",
+      "Eliminating feedback to avoid distractions.",
+      "Using customizable interfaces for unique preferences."
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Beginners need reassurance."
+    ],
+    "explanation": [
+      "Simple features with clear feedback help new users learn and avoid mistakes."
+    ]
+  },
+  {
+    "question_text": "Nielsen's heuristic \"Recognition rather than recall\" suggests interfaces should",
+    "options": [
+      "Make elements visible or easily retrievable to minimize user memory load.",
+      "Use familiar real-world metaphors for most interface elements",
+      "Provide extensive help documentation for every feature",
+      "Rely heavily on user memory for commands and workflows"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Think about memory load."
+    ],
+    "explanation": [
+      "Visible options spare users from remembering them."
+    ]
+  },
+  {
+    "question_text": "A user successfully completes a task but takes an excessively long route, frequently using 'undo' and backtracking. This indicates a potential deficiency primarily in which two of the 5 Es of Usability?",
+    "options": [
+      "Effectiveness",
+      "Efficiency",
+      "Error Tolerance",
+      "Engagement"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "The task was completed. What was wasted?"
+    ],
+    "explanation": [
+      "The goal was reached, so the main problem is efficiency. (The paper asks for two but the key gives one.)"
+    ]
+  },
+  {
+    "question_text": "In the following scenario: Two departments disagree on a feature. The CEO steps in and says, \"We will do it the Finance Department's way because they pay the bills.\" Which resolution strategy is this?",
+    "options": [
+      "Negotiation",
+      "Creative Solution",
+      "Decision",
+      "Priority (Financial Necessity)"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Who settles it?"
+    ],
+    "explanation": [
+      "Someone with authority settles the conflict."
+    ]
+  },
+  {
+    "question_text": "Nielsen's 'Visibility of system status' relates to:",
+    "options": [
+      "Minimalist design",
+      "Error recovery",
+      "Real-world mapping",
+      "Feedback to users"
+    ],
+    "correct_index": 3,
+    "hints": [
+      "Status must be communicated."
+    ],
+    "explanation": [
+      "The system should keep users informed through timely feedback."
+    ]
+  },
+  {
+    "question_text": "Ensuring software usability for people with diverse abilities is",
+    "options": [
+      "Standardization",
+      "Accessibility",
+      "Portability",
+      "Integration"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "Abilities differ."
+    ],
+    "explanation": [
+      "Accessibility is usability for people with the widest range of abilities."
+    ]
+  },
+  {
+    "question_text": "For a navigation system (GPS) to be used internationally, a stakeholder demands that a male voice only for the voice output. Another stakeholder considers this discriminatory against women and demands a female voice in addition. Which type of conflict does this situation describe?",
+    "options": [
+      "Interest",
+      "Value",
+      "Data",
+      "Relationship"
+    ],
+    "correct_index": 1,
+    "hints": [
+      "The disagreement is about what is right."
+    ],
+    "explanation": [
+      "It comes from different values."
+    ]
+  },
+  {
+    "question_text": "A team is arguing about a requirement. Stakeholder A says: \"The report must load in under 2 seconds.\" Stakeholder B says: \"The report must check 5 different databases to ensure 100% accuracy, which takes 10 seconds.\" It turns out both stakeholders have valid goals (Speed vs. Accuracy), but technical limitations prevent achieving both simultaneously. What type of conflict is this?",
+    "options": [
+      "Interest",
+      "Value",
+      "Data",
+      "Relationship"
+    ],
+    "correct_index": 0,
+    "hints": [
+      "Two valid goals compete."
+    ],
+    "explanation": [
+      "Competing goals make an interest conflict."
+    ]
+  },
+  {
+    "question_text": "Which 5E Usability dimension is described by: \"The system prevents the user from submitting incomplete form.\"?",
+    "options": [
+      "Efficiency",
+      "Engaging",
+      "Error tolerance",
+      "Easy to use"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Prevention of what?"
+    ],
+    "explanation": [
+      "Preventing mistakes is part of error tolerance."
+    ]
+  },
+  {
+    "question_text": "A team has 30 stories targeted for a release. The total number of story points for the release is 140. With an average velocity of 10, how many sprints are needed for the release?",
+    "options": [
+      "10",
+      "3",
+      "4",
+      "14"
+    ],
+    "correct_index": 3,
+    "hints": [
+      "The number of stories does not matter."
+    ],
+    "explanation": [
+      "140 / 10 = 14 sprints."
+    ]
+  },
+  {
+    "question_text": "The \"Maturation\" dimension of prototyping primarily distinguishes between",
+    "options": [
+      "Prototypes focusing on user interface versus underlying functionality",
+      "Prototypes created using paper versus computer-based tools",
+      "Throwaway versus evolutionary prototypes",
+      "The level of detail included in the prototype's visual design"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "Does the prototype grow into the product?"
+    ],
+    "explanation": [
+      "Maturation is about whether a prototype is discarded or evolved."
+    ]
+  },
+  {
+    "question_text": "In the context of Requirements Management, what is the \"Suspect Link\" flag used for?",
+    "options": [
+      "To identify requirements that came from an untrusted stakeholder",
+      "To flag requirements that have failed their test cases",
+      "To flag that a requirement might be invalid after a change",
+      "To flag requirements that are suspected to be linked with untestable requirements"
+    ],
+    "correct_index": 2,
+    "hints": [
+      "It appears after something changes."
+    ],
+    "explanation": [
+      "When a linked item changes, the link is marked so that the other side is rechecked."
+    ]
+  }
+]

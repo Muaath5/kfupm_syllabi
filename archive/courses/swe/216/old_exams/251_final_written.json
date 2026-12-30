@@ -1,0 +1,26 @@
+[
+  {
+    "question_text": "**Select all that apply** (zero, one or many).\n\nRequirements attributes, e.g., ID, description, etc. are useful for:\n\n- **A.** Filtering\n- **B.** Analysis\n- **C.** Metric computation\n- **D.** Traceability",
+    "solution": "**A, B, C and D.** Attributes support filtering, analysis, metrics and traceability."
+  },
+  {
+    "question_text": "**Select all that apply** (zero, one or many).\n\nA DFD includes external entities **Customer** and **Bank**, data stores **OrdersDB** and **InventoryDB**, and processes **PlaceOrder**, **ChargeCard**, **ReserveStock**. Which flows violate standard DFD creation rules?\n\n- **A.** Customer → OrdersDB (\"new order details\")\n- **B.** Customer → PlaceOrder (\"order details\")\n- **C.** Bank → Customer (\"payment approved\")\n- **D.** OrdersDB → InventoryDB (\"item list for reservation\")\n- **F.** OrdersDB → Bank (\"payment token\")",
+    "solution": "**A, C, D and F.** Every flow needs a process at one end.\n\nThe official key marks only A, C and D, but F (data store → external entity) breaks the same rule."
+  },
+  {
+    "question_text": "**Select all that apply** (zero, one or many).\n\nWhich of the following are benefits of Traceability:\n\n- **A.** Facilitates impact analysis when a requirement changes\n- **B.** Ensures that all requirements are tested and fulfilled\n- **C.** Create innovative solutions\n- **D.** Reduces the need for documenting requirements",
+    "solution": "**A and B.**"
+  },
+  {
+    "question_text": "**Select all that apply** (zero, one or many).\n\nSelect all statements that reflect correct understanding of **story points** and **Planning Poker**.\n\n- **A.** Estimates should come from the whole team (dev + testers), not only the product owner.\n- **B.** Story points are absolute units and can be compared directly across teams\n- **C.** The Fibonacci-like sequence reduces false precision by increasing gaps as uncertainty grows.\n- **D.** Very large estimates (e.g., 40 or 100) often indicate the item should be split (too big for one iteration).\n- **E.** Revealing cards simultaneously helps reduce bias.",
+    "solution": "**A, C, D and E.** Story points are relative to each team, so B is wrong."
+  },
+  {
+    "question_text": "**Select all that apply** (zero, one or many).\n\nWhich factors contribute to good usability?\n\n- **A.** Task efficiency for frequent users.\n- **B.** Ease of learning for various user groups.\n- **C.** Visual complexity to enhance engagement.\n- **D.** Users' satisfaction.",
+    "solution": "**A, B and D.**"
+  },
+  {
+    "question_text": "Given the effort and cost of delay for the following five features, prioritize these five features starting **from the highest priority to the lowest**.\n\n| Feature | Effort | User | Risk/Opportunity | Time |\n|---|---|---|---|---|\n| 1 | 4 | 8 | 2 | 2 |\n| 2 | 8 | 5 | 3 | 8 |\n| 3 | 5 | 4 | 6 | 6 |\n| 4 | 3 | 7 | 1 | 5 |\n| 5 | 6 | 6 | 4 | 4 |\n\nThe paper offers: A. 2,4,5,3,1 · B. 2,4,3,5,1 · C. 3,5,1,2,4 · D. 2,4,5,1,3 · E. 5,4,1,3,2",
+    "solution": "**4, 3, 1, 5, 2.** None of the printed options is correct (the official key marks E).\n\n$$\\text{WSJF}=\\frac{\\text{User}+\\text{Risk}+\\text{Time}}{\\text{Effort}}$$\n\n| Feature | Cost of delay | WSJF |\n|---|---|---|\n| 4 | 13 | 4.33 |\n| 3 | 16 | 3.20 |\n| 1 | 12 | 3.00 |\n| 5 | 14 | 2.33 |\n| 2 | 16 | 2.00 |"
+  }
+]
