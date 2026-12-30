@@ -379,6 +379,195 @@
     "department": "COE",
     "number": "233",
     "title": "Digital Logic and Computer Organization",
+    "quizzes": [
+      {
+        "id": "coe233-part-1-quiz-1",
+        "term": 242,
+        "title": "Quiz 1 (Part 1)",
+        "file": "quizzes/242/part-1/quiz-1.pdf"
+      },
+      {
+        "id": "coe233-part-1-quiz-2",
+        "term": 242,
+        "title": "Quiz 2 (Part 1)",
+        "file": "quizzes/242/part-1/quiz-2.pdf"
+      },
+      {
+        "id": "coe233-part-1-quiz-3-key",
+        "term": 242,
+        "title": "Quiz 3 key (Part 1)",
+        "file": "quizzes/242/part-1/quiz-3-key.pdf"
+      },
+      {
+        "id": "coe233-part-1-quiz-4-solution",
+        "term": 242,
+        "title": "Quiz 4 solution (Part 1)",
+        "file": "quizzes/242/part-1/quiz-4-solution.pdf"
+      },
+      {
+        "id": "coe233-part-1-quiz-5-key",
+        "term": 242,
+        "title": "Quiz 5 key (Part 1)",
+        "file": "quizzes/242/part-1/quiz-5-key.pdf"
+      },
+      {
+        "id": "coe233-part-1-quiz-6-solution",
+        "term": 242,
+        "title": "Quiz 6 solution (Part 1)",
+        "file": "quizzes/242/part-1/quiz-6-solution.pdf"
+      },
+      {
+        "id": "coe233-part-1-quiz-7-key",
+        "term": 242,
+        "title": "Quiz 7 key (Part 1)",
+        "file": "quizzes/242/part-1/quiz-7-key.pdf"
+      },
+      {
+        "id": "coe233-part-1-quiz-8-key",
+        "term": 242,
+        "title": "Quiz 8 key (Part 1)",
+        "file": "quizzes/242/part-1/quiz-8-key.pdf"
+      },
+      {
+        "id": "coe233-part-2-quiz-1-solution",
+        "term": 242,
+        "title": "Quiz 1 solution (Part 2)",
+        "file": "quizzes/242/part-2/quiz-1-solution.pdf"
+      },
+      {
+        "id": "coe233-part-2-quiz-2-solution",
+        "term": 242,
+        "title": "Quiz 2 solution (Part 2)",
+        "file": "quizzes/242/part-2/quiz-2-solution.pdf"
+      },
+      {
+        "id": "coe233-part-2-quiz-3-solution",
+        "term": 242,
+        "title": "Quiz 3 solution (Part 2)",
+        "file": "quizzes/242/part-2/quiz-3-solution.pdf"
+      },
+      {
+        "id": "coe233-part-2-quiz-4-solution",
+        "term": 242,
+        "title": "Quiz 4 solution (Part 2)",
+        "file": "quizzes/242/part-2/quiz-4-solution.pdf"
+      },
+      {
+        "id": "coe233-part-2-quiz-5-solution",
+        "term": 242,
+        "title": "Quiz 5 solution (Part 2)",
+        "file": "quizzes/242/part-2/quiz-5-solution.pdf"
+      },
+      {
+        "id": "coe233-part-2-quiz-6-solution",
+        "term": 242,
+        "title": "Quiz 6 solution (Part 2)",
+        "file": "quizzes/242/part-2/quiz-6-solution.pdf"
+      },
+      {
+        "id": "coe233-part-2-quiz-7-solution",
+        "term": 242,
+        "title": "Quiz 7 solution (Part 2)",
+        "file": "quizzes/242/part-2/quiz-7-solution.pdf"
+      },
+      {
+        "id": "coe233-part-2-quiz-8-solution",
+        "term": 242,
+        "title": "Quiz 8 solution (Part 2)",
+        "file": "quizzes/242/part-2/quiz-8-solution.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-0",
+        "term": 231,
+        "title": "Quiz 0",
+        "file": "quizzes/231/quiz-0.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-1",
+        "term": 231,
+        "title": "Quiz 1",
+        "file": "quizzes/231/quiz-1.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-2",
+        "term": 231,
+        "title": "Quiz 2",
+        "file": "quizzes/231/quiz-2.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-3",
+        "term": 231,
+        "title": "Quiz 3",
+        "file": "quizzes/231/quiz-3.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-4",
+        "term": 231,
+        "title": "Quiz 4",
+        "file": "quizzes/231/quiz-4.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-5",
+        "term": 231,
+        "title": "Quiz 5",
+        "file": "quizzes/231/quiz-5.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-6",
+        "term": 231,
+        "title": "Quiz 6",
+        "file": "quizzes/231/quiz-6.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-7",
+        "term": 231,
+        "title": "Quiz 7",
+        "file": "quizzes/231/quiz-7.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-8",
+        "term": 231,
+        "title": "Quiz 8",
+        "file": "quizzes/231/quiz-8.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-9",
+        "term": 231,
+        "title": "Quiz 9",
+        "file": "quizzes/231/quiz-9.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-10",
+        "term": 231,
+        "title": "Quiz 10",
+        "file": "quizzes/231/quiz-10.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-11",
+        "term": 231,
+        "title": "Quiz 11",
+        "file": "quizzes/231/quiz-11.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-12",
+        "term": 231,
+        "title": "Quiz 12",
+        "file": "quizzes/231/quiz-12.pdf"
+      },
+      {
+        "id": "coe233-231-quiz-13",
+        "term": 231,
+        "title": "Quiz 13",
+        "file": "quizzes/231/quiz-13.pdf"
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "coe233-source",
+        "title": "Source of the COE233 collection",
+        "file": "archive_notes/source.md"
+      }
+    ],
     "description": "Connects digital logic to computer organization. Covers combinational and sequential circuits, MIPS assembly, processor datapaths and pipelines, memory, caches, and performance.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE233"
   },
