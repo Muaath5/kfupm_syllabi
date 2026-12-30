@@ -94,8 +94,8 @@ const inDays=days=>{const d=new Date();d.setDate(d.getDate()+days);return iso(d)
   // First visit: nothing is asked, and nothing redirects.
   site=await open('index.html');
   assert.equal(site.d.querySelector('.modal'),null,'no window on the first visit');
-  assert.ok(site.d.querySelector('.main-nav a[href="my-courses/"]').hasAttribute('data-dev-only'),'My courses is hidden');
-  assert.ok(site.d.querySelector('.main-nav [data-needs-mistakes]').hidden,'Mistakes link hidden without mistakes');
+  assert.ok(site.d.querySelector('.site-menu a[href="my-courses/"]').hasAttribute('data-dev-only'),'My courses is hidden');
+  assert.ok(site.d.querySelector('.site-menu [data-needs-mistakes]').hidden,'Mistakes link hidden without mistakes');
   site.d.getElementById('login-open').click();
   await wait(60);
   const form=site.d.querySelector('.login-form');
@@ -126,19 +126,19 @@ const inDays=days=>{const d=new Date();d.setDate(d.getDate()+days);return iso(d)
   const blob=site.w.localStorage.getItem('kfupm-user-data');
   site.close();
 
-  // Logged in: name in the header, and the course list stays the home page.
+  // Logged in: name in the menu, and the course list stays the home page.
   site=await open('index.html',{storage:{'kfupm-user-data':blob}});
   assert.equal(site.d.querySelector('.modal'),null);
   assert.equal(site.d.getElementById('login-open'),null);
   assert.equal(site.d.querySelector('.account-chip span').textContent,'Muaath');
   assert.match(site.d.querySelector('.account-chip').href,/profile\/$/);
-  assert.doesNotMatch(site.d.querySelector('.main-nav a').href,/my-courses/);
+  assert.doesNotMatch(site.d.querySelector('.nav-primary a').href,/my-courses/);
   site.close();
 
   // Mistakes appears in the menu only when there are open mistakes.
   const withMistake=JSON.stringify({...JSON.parse(blob),mistakes:{m1:{key:'m1',id:'0123456789ab',course:'ics108',exam:'241-midterm',format:'mcq',text:'x',wrong:1,right:0,streak:0,mastered:false,last:1}}});
   site=await open('index.html',{storage:{'kfupm-user-data':withMistake}});
-  assert.equal(site.d.querySelector('.main-nav [data-needs-mistakes]').hidden,false);
+  assert.equal(site.d.querySelector('.site-menu [data-needs-mistakes]').hidden,false);
   site.close();
 
   // Continue strip on the home page.

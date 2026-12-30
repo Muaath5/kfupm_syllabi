@@ -9,16 +9,22 @@ const practicePage='courses/ics108/exam/index.html';
 
 (async()=>{
   let site=await open('index.html');
-  assert.ok(site.d.querySelector('.main-nav a[href="saved/"]'));
-  assert.ok(!site.d.querySelector('.main-nav a[href="cses/"]'));
-  assert.equal(site.d.querySelector('.main-nav a[href="completion/"]').textContent,'Completion');
-  assert.ok(site.d.querySelector('.brand img[src="assets/kfupm-seal.png"]'));
+  // Saved and the account live in the menu, not in the top navigation.
+  assert.ok(site.d.querySelector('.site-menu a[href="saved/"]'));
+  assert.ok(!site.d.querySelector('.nav-primary a[href="saved/"]'));
+  assert.match(site.d.querySelector('.nav-primary').textContent,/Compare majors/);
+  assert.ok(!site.d.querySelector('a[href="cses/"]'));
+  assert.equal(site.d.querySelector('.site-menu a[href="completion/"]').textContent,'Completion');
+  assert.ok(site.d.querySelector('.brand svg.logo'));
+  assert.match(site.d.querySelector('.brand').textContent,/Muaath KFUPM Archive/);
+  assert.ok(!site.d.querySelector('footer'));
+  assert.doesNotMatch(site.d.body.textContent,/unofficial/i);
   const redirect=new JSDOM(fs.readFileSync(path.join(ROOT,'cses/index.html'),'utf8'));
   assert.equal(redirect.window.document.querySelector('meta[http-equiv="refresh"]').content,'0;url=https://cses.fi/');
   redirect.window.close();
-  const catalogSyllabus=site.d.querySelector('[data-course=ics108] a[download]');
-  assert.equal(catalogSyllabus.download,'ICS108_261.pdf');
-  assert.equal(catalogSyllabus.textContent,'Syllabus (261)');
+  assert.equal(site.d.querySelector('[data-course=ics108]').getAttribute('href'),'courses/ics108/');
+  assert.equal(site.d.querySelectorAll('.course-card:not([hidden])').length,site.d.querySelectorAll('.course-card').length);
+  assert.doesNotMatch(site.d.querySelector('main').textContent,/Show \d+ more/);
   assert.ok(site.d.querySelector('[data-course=ics480]'));
   assert.ok(site.d.querySelectorAll('.course-card').length>=58);
   assert.ok(!site.d.querySelector('[data-course=ics399], [data-course=aisc412], [data-course=coe485], [data-course=ae398]'));
@@ -29,11 +35,21 @@ const practicePage='courses/ics108/exam/index.html';
   assert.equal(site.d.querySelectorAll('.course-card:not([hidden])').length,1);
   assert.match(site.d.querySelector('#resource-results a').href,/courses\/ics108\/#exam-/);
   change(site.w,site.d.getElementById('search'),'','input');
-  change(site.w,site.d.getElementById('major-filter'),'cs');
+  const pick=(name,value)=>site.d.querySelector(`#filter-panel input[name=${name}][value=${value}]`).click();
+  pick('major','cs');
   assert.equal(site.d.querySelector('[data-course=ics104]').hidden,false);
   assert.equal(site.d.querySelector('[data-course=ee201]').hidden,true);
-  change(site.w,site.d.getElementById('major-filter'),'all');
+  assert.equal(site.d.getElementById('filter-toggle').textContent,'Filters (1)');
+  site.d.querySelector('#active-filters button').click();
   assert.equal(site.d.querySelector('[data-course=ee201]').hidden,false);
+  pick('department','EE');
+  pick('has','exams');
+  assert.equal(site.d.querySelector('[data-course=ee201]').hidden,false);
+  assert.equal(site.d.querySelector('[data-course=ics104]').hidden,true);
+  assert.equal(site.d.querySelectorAll('#active-filters button').length,2);
+  site.d.getElementById('reset-filters').click();
+  assert.equal(site.d.querySelector('[data-course=ics104]').hidden,false);
+  assert.equal(site.d.querySelectorAll('#active-filters button').length,0);
   site.close();
 
   site=await open('courses/ics104/exam/index.html',{query:'?exam=243-final'});
@@ -45,37 +61,37 @@ const practicePage='courses/ics108/exam/index.html';
   site=await open('courses/ias111/index.html');
   assert.equal(site.d.querySelector('a[download="IAS111_261.pdf"]').textContent,'Syllabus (261)');
   assert.equal(site.d.querySelectorAll('#exams article.filter-row').length,14);
-  assert.equal(site.d.querySelectorAll('#exams article.filter-row .exam-primary > .primary').length,14);
+  assert.equal(site.d.querySelectorAll('#exams article.filter-row .exam-actions > .primary').length,14);
   assert.ok([...site.d.querySelectorAll('#exams article .meta')].every(p=>p.textContent.includes('45 min')));
-  assert.equal(site.d.querySelector('#exam-232-midterm .exam-downloads a[download]').textContent,'Solution PDF');
+  assert.equal([...site.d.querySelectorAll('#exam-232-midterm .exam-downloads a[download]')].at(-1).textContent,'Solution PDF');
   assert.ok(site.d.querySelector('#exam-232-midterm a[href$="232_midterm_solution.pdf"]'));
   assert.ok(site.d.querySelector('#exam-252-final a[href$="252_final_solution.pdf"]'));
-  assert.ok(site.d.querySelector('#materials a[href="https://ibnaljawzi.com/QdmgQgv"]'));
-  assert.ok(site.d.querySelector('#materials a[download][href$="/books/mithaq.pdf"]'));
+  assert.ok(site.d.querySelector('#books a[href="https://ibnaljawzi.com/QdmgQgv"]'));
+  assert.ok(site.d.querySelector('#books a[download][href$="/books/mithaq.pdf"]'));
   site.close();
 
   site=await open('courses/ias121/index.html');
   assert.equal(site.d.querySelector('a[download="IAS121_261.pdf"]').textContent,'Syllabus (261)');
   assert.equal(site.d.querySelectorAll('#exams article.filter-row').length,32);
-  assert.equal(site.d.querySelectorAll('#exams article.filter-row .exam-primary > .primary').length,32);
+  assert.equal(site.d.querySelectorAll('#exams article.filter-row .exam-actions > .primary').length,32);
   assert.ok([...site.d.querySelectorAll('#exams article .meta')].every(p=>p.textContent.includes('45 min')));
-  assert.ok(site.d.querySelector('#exams select option[value="undated"]'));
+  assert.match(site.d.querySelector('.exam-table tbody').textContent,/Undated/);
   const examRow=site.d.querySelector('#exam-252-midterm');
-  const [written, practice, pdf, untimed, save]=examRow.querySelectorAll('.exam-actions a, .exam-actions button');
+  const [practice, written, pdf, untimed, save]=examRow.querySelectorAll('.exam-actions a, .exam-actions button');
   assert.equal(untimed.textContent,'Untimed practice');
-  assert.equal(written.textContent,'Written');
+  assert.equal(practice.textContent,'Practice MCQ');
+  assert.equal(written.textContent,'Written questions');
   assert.match(written.href,/format=written/);
   assert.match(practice.href,/format=mcq/);
   assert.equal(pdf.textContent,'Original PDF');
-  assert.ok(!pdf.classList.contains('button'));
-  assert.ok(pdf.closest('.exam-primary'));
+  assert.ok(pdf.closest('.exam-downloads'));
   assert.ok(save.classList.contains('resource-save'));
   assert.doesNotMatch(examRow.textContent,/Written JSON/);
   assert.equal(site.d.querySelectorAll('#exams a[download][href$="_source.pdf"]').length,27);
   assert.ok(site.d.querySelector('#exam-261-midterm a[href^="exam/?exam=261-midterm"]'));
-  assert.ok(site.d.querySelector('#materials a[href="https://www.jarir.com/arabic-books-421938.html"]'));
-  assert.ok(site.d.querySelector('#materials a[download][href$="/books/maharat-lughawiyah-selected-pages.pdf"]'));
-  assert.match(site.d.querySelector('#materials').textContent,/صفحات مختارة/);
+  assert.ok(site.d.querySelector('#books a[href="https://www.jarir.com/arabic-books-421938.html"]'));
+  assert.ok(site.d.querySelector('#books a[download][href$="/books/maharat-lughawiyah-selected-pages.pdf"]'));
+  assert.match(site.d.querySelector('#books').textContent,/صفحات مختارة/);
   assert.ok(site.d.querySelector('#archive-notes a[href$="midterm-collection-191-233.pdf"]'));
   assert.ok(site.d.querySelector('#archive-notes a[href$="final-collection-231-251.pdf"]'));
   assert.ok(site.d.querySelector('#exam-242-final a[href^="exam/?exam=242-final"]'));
@@ -118,17 +134,19 @@ const practicePage='courses/ics108/exam/index.html';
   site=await open('courses/ics108/index.html');
   assert.match(site.d.querySelector('#exam-241-midterm').textContent,/120 min/);
   assert.ok(site.d.querySelector('#exam-241-midterm a[href^="exam/?exam=241-midterm"]'));
-  assert.match(site.d.querySelector('.exam-entry a[href$=chapter]').textContent,/Exam by Chapter/);
-  assert.match(site.d.querySelector('.exam-entry a[href$=infinite]').textContent,/Infinite Questions/);
-  assert.match(site.d.querySelector('#materials').textContent,/Absolute Java/);
+  assert.match(site.d.querySelector('.exam-entry a[href$=chapter]').textContent,/Exam by chapter/);
+  assert.match(site.d.querySelector('.exam-entry a[href$=infinite]').textContent,/Endless Practice/);
+  assert.match(site.d.querySelector('#books').textContent,/Absolute Java/);
   assert.ok(site.d.querySelector('a[href="statistics/"]'));
-  assert.ok(site.d.querySelector('.course-overview-grid > #overview'));
-  assert.ok(site.d.querySelector('.course-overview-grid > #syllabus-history'));
+  assert.ok(site.d.querySelector('#overview #syllabus-history'));
   assert.equal(site.d.querySelector('#syllabus-252 a[download]').download,'ICS108_252.pdf');
   assert.ok(site.d.querySelector('#archive-notes .file-row'));
-  assert.equal(site.d.querySelector('#course-resource-nav a[href="#exams"]').getAttribute('aria-current'),'location');
+  assert.equal(site.d.querySelector('#course-resource-nav a[href="#overview"]').getAttribute('aria-current'),'location');
+  site.d.querySelector('#course-resource-nav a[href="#exams"]').click();
+  assert.equal(site.w.location.hash,'#exams');
+  assert.ok(!site.d.getElementById('exams').hidden && site.d.getElementById('overview').hidden);
   assert.equal(site.d.querySelector('#course-resource-nav a[href="#quizzes"], #quizzes'),null);
-  assert.doesNotMatch(site.d.querySelector('#materials').textContent,/Syllabus reference/);
+  assert.doesNotMatch(site.d.querySelector('#books').textContent,/Syllabus reference/);
   assert.doesNotMatch(site.d.querySelector('#exams').textContent,/MCQ JSON/);
   const bookmark=site.d.querySelector('#exam-241-midterm .resource-save');
   assert.ok(bookmark.querySelector('svg'));
@@ -136,27 +154,29 @@ const practicePage='courses/ics108/exam/index.html';
   assert.equal(bookmark.getAttribute('aria-pressed'),'true');
   const bookmarks=site.w.localStorage.getItem('kfupm-archive-preferences');
   assert.match(bookmarks,/courses\/ics108\/#exam-241-midterm/);
-  change(site.w,site.d.querySelector('.assessment-filter select'),'final');
-  assert.ok(site.d.querySelector('#exam-241-midterm').hidden);
-  assert.ok(!site.d.querySelector('#exam-241-final').hidden);
-  change(site.w,site.d.querySelector('#exams .term-filter select'),'241');
-  assert.equal(site.d.querySelectorAll('#exams .filter-row:not([hidden])').length,1);
-  change(site.w,site.d.querySelector('#exams .term-filter select'),'222');
-  assert.deepEqual([...site.d.querySelector('.assessment-filter select').options].map(option=>option.value),['all','midterm']);
-  assert.equal(site.d.querySelector('#exams .filter-row:not([hidden])').id,'exam-222-midterm');
+  // Many old exams: a table of terms; a cell moves that exam, with its buttons and bookmark, under its row.
+  const cell=site.d.querySelector('.exam-table button[data-exam="exam-241-midterm"]');
+  assert.equal(cell.textContent,'MCQ, code');
+  cell.click();
+  assert.equal(cell.getAttribute('aria-expanded'),'true');
+  assert.ok(site.d.querySelector('.exam-table td.drawer #exam-241-midterm .resource-save'));
+  site.d.querySelector('.exam-table button[data-exam="exam-241-final"]').click();
+  assert.equal(site.d.querySelectorAll('.exam-table td.drawer').length,1);
+  assert.equal(cell.getAttribute('aria-expanded'),'false');
+  assert.ok(site.d.querySelector('.tabled-source #exam-241-midterm'));
+  site.d.querySelector('.exam-table button[data-exam="exam-241-final"]').click();
+  assert.equal(site.d.querySelectorAll('.exam-table td.drawer').length,0);
   site.close();
-  for (const [code,term,sheet,examCount] of [
-    ['phys101',252,'physics-101-unified-formula-sheet.pdf',3],
-    ['phys102',261,'phys102-unified-formula-sheet-241.pdf',6],
+  for (const [code,sheet,examCount] of [
+    ['phys101','physics-101-unified-formula-sheet.pdf',3],
+    ['phys102','phys102-unified-formula-sheet-241.pdf',6],
   ]) {
     site=await open('courses/'+code+'/index.html');
-    const types=site.d.querySelector('.assessment-filter select');
-    assert.deepEqual([...types.options].map(option=>option.textContent),['All exam types','Major 1','Major 2','Final']);
+    // The table appears only from six old exams; below that the exams are a plain list.
+    assert.equal(Boolean(site.d.querySelector('.exam-table')),examCount>=6);
+    if (examCount>=6) assert.deepEqual([...site.d.querySelectorAll('.exam-table thead th')].map(th=>th.textContent),['Term','Major 1','Major 2','Final']);
     assert.equal(site.d.querySelectorAll('#exams a[href$="'+sheet+'"]').length,examCount);
     assert.ok([...site.d.querySelectorAll('#exams .exam-row .meta')].every(meta=>meta.textContent.includes('120 min')));
-    change(site.w,site.d.querySelector('#exams .term-filter select'),String(term));
-    change(site.w,types,'major2');
-    assert.deepEqual([...site.d.querySelectorAll('#exams .exam-row:not([hidden])')].map(row=>row.id),['exam-'+term+'-major2']);
     site.close();
   }
 
@@ -239,7 +259,7 @@ const practicePage='courses/ics108/exam/index.html';
 
   // Developer mode: completion page, its nav link, and archive notes are developer-only.
   site=await open('completion/index.html');
-  assert.ok(site.d.querySelector('.main-nav a[href="../completion/"][data-dev-only]'));
+  assert.ok(site.d.querySelector('.site-menu a[href="../completion/"][data-dev-only]'));
   assert.ok(site.d.querySelector('[data-non-dev]') && site.d.querySelector('.completion-summary').closest('[data-dev-only]'));
   assert.ok(!site.d.querySelector('meta[http-equiv=refresh]') && site.d.querySelector('meta[name=robots]').content.includes('noindex'));
   assert.equal(site.d.documentElement.dataset.dev,undefined);
@@ -543,5 +563,5 @@ const practicePage='courses/ics108/exam/index.html';
   assert.deepEqual([...site.d.querySelectorAll('.exam-prompt')].map(prompt=>prompt.textContent.trim()).sort(),['Final only','Saved miss','Shared question']);
   site.close();
 
-  console.log('PASS: catalog, course downloads, bookmarks, compare totals/core lists, exams, Markdown/LaTeX, images, timers, review, print, custom/chapter exams and Infinite Questions.');
+  console.log('PASS: catalog, course downloads, bookmarks, compare totals/core lists, exams, Markdown/LaTeX, images, timers, review, print, custom/chapter exams and Endless Practice.');
 })().catch(error=>{console.error(error);process.exitCode=1});

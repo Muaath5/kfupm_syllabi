@@ -31,18 +31,44 @@
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     addEventListener('load', () => navigator.serviceWorker.register(url('sw.js')).catch(() => {}));
   }
+  const root = document.documentElement;
   function setTheme(theme) {
-    document.documentElement.dataset.theme = theme;
+    root.dataset.theme = theme;
     const button = document.getElementById('theme-toggle');
     button.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`);
     button.setAttribute('aria-pressed', String(theme === 'dark'));
+    document.querySelector('meta[name=theme-color]')?.setAttribute('content', theme === 'dark' ? '#111215' : '#f4f5f7');
   }
-  setTheme(document.documentElement.dataset.theme || 'light');
+  setTheme(root.dataset.theme || 'light');
   document.getElementById('theme-toggle').onclick = () => {
-    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
     setTheme(theme);
     try { localStorage.setItem('kfupm-theme',theme); } catch {}
   };
+
+  // Text size steps through normal, large and small, and is remembered.
+  const SIZES = ['normal', 'large', 'small'];
+  document.getElementById('size-toggle').onclick = () => {
+    const next = SIZES[(SIZES.indexOf(root.dataset.size || 'normal') + 1) % SIZES.length];
+    if (next === 'normal') delete root.dataset.size; else root.dataset.size = next;
+    document.getElementById('size-toggle').title = `Text size: ${next}`;
+    try { localStorage.setItem('kfupm-size', next); } catch {}
+  };
+
+  // The menu holds Saved, the account and the less used pages. The header button and the phone's
+  // "More" tab open the same list.
+  const menu = document.getElementById('site-menu');
+  const openers = [...document.querySelectorAll('[data-menu]')];
+  function showMenu(open) {
+    menu.hidden = !open;
+    for (const button of openers) button.setAttribute('aria-expanded', String(open));
+  }
+  for (const button of openers) button.addEventListener('click', event => { event.stopPropagation(); showMenu(menu.hidden); });
+  menu.addEventListener('click', event => { if (event.target.closest('a,button')) showMenu(false); });
+  document.addEventListener('click', event => { if (!menu.hidden && !menu.contains(event.target)) showMenu(false); });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !menu.hidden) { showMenu(false); openers.find(button => button.offsetParent)?.focus(); }
+  });
 
   // Developer mode: ten quick clicks on "Reset filters" toggle the kfupm_dev cookie.
   // This only reveals developer views in the browser; it is not access control.
@@ -72,22 +98,32 @@
 
   function catalog() {
     const form = document.getElementById('catalog-filters');
-    const reset = document.getElementById('reset-filters');
+    const search = document.getElementById('search');
+    const panel = document.getElementById('filter-panel');
+    const toggle = document.getElementById('filter-toggle');
+    const chips = document.getElementById('active-filters');
     const resources = document.getElementById('resource-results');
-    const fields = ['search','major-filter','department-filter','availability-filter'].map(id=>document.getElementById(id));
     const cards = [...document.querySelectorAll('.course-card')];
+    const radios = name => [...form.querySelectorAll(`input[name=${name}]`)];
+    const flags = radios('has');
     const params = new URLSearchParams(location.search);
-    function choose(select, candidate) {
-      if ([...select.options].some(option=>option.value===candidate)) select.value=candidate;
+    function choose(name, candidate) {
+      const match = radios(name).find(input => input.value === candidate);
+      if (match) match.checked = true;
     }
+    const chosen = name => radios(name).find(input => input.checked)?.value || 'all';
+    const labelOf = input => input.closest('label').title || input.nextElementSibling.textContent;
     function normalize(s) { return s.toLowerCase().replace(/([a-z])\s+(\d)/g,'$1$2').trim(); }
-    fields[0].value = params.get('q') ?? prefs.query ?? '';
-    choose(fields[1],params.get('major') ?? prefs.major);
-    choose(fields[2],prefs.department);
-    choose(fields[3],prefs.availability);
+    search.value = params.get('q') ?? prefs.query ?? '';
+    choose('major', params.get('major') ?? prefs.major);
+    choose('department', params.get('department') ?? prefs.department);
+    const wanted = Array.isArray(prefs.has) ? prefs.has : [];
+    for (const flag of flags) flag.checked = wanted.includes(flag.value);
     function filter() {
-      const [query,major,department,availability] = fields.map(field=>field.value);
-      Object.assign(prefs,{query,major,department,availability});
+      const query = search.value, major = chosen('major'), department = chosen('department');
+      const has = flags.filter(flag => flag.checked).map(flag => flag.value);
+      Object.assign(prefs, {query, major, department, has});
+      delete prefs.availability;
       save();
       const words = normalize(query).split(/\s+/).filter(Boolean);
       const matches = text => words.every(word=>normalize(text).includes(word));
@@ -96,7 +132,7 @@
       for (const card of cards) {
         const id = card.dataset.course;
         const course = data[id];
-        const allowed = (major==='all'||course.majors.includes(major)) && (department==='all'||course.department===department) && (availability==='all'||course.groups.includes(availability));
+        const allowed = (major==='all'||course.majors.includes(major)) && (department==='all'||course.department===department) && has.every(group => course.groups.includes(group));
         const related = words.length ? course.resources.filter(item=>matches(`${course.code} ${item.title}`)) : [];
         const show = allowed && (matches(`${course.code} ${course.title} ${course.description}`) || related.length > 0);
         card.hidden = !show;
@@ -105,20 +141,76 @@
           matched.push(...related.map(item=>({...item,course:course.code,id})));
         }
       }
-      document.getElementById('result-count').textContent = `${shown} ${shown===1?'course':'courses'}`;
+      const count = `${shown} ${shown===1?'course':'courses'}`;
+      document.getElementById('result-count').textContent = count;
+      document.getElementById('filter-done').textContent = `Show ${count}`;
       document.getElementById('empty-state').hidden = shown > 0;
       if (matched.length) {
-        resources.innerHTML = `<h2>Matching resources</h2><ul>${matched.slice(0,20).map(item=>`<li><a href="${escape(url(`courses/${item.id}/#${item.anchor}`))}">${escape(item.title)}</a> · ${item.course}</li>`).join('')}</ul>`;
+        resources.innerHTML = `<h2>Matching files</h2><ul>${matched.slice(0,8).map(item=>`<li><a href="${escape(url(`courses/${item.id}/#${item.anchor}`))}">${escape(item.title)}</a> · ${item.course}</li>`).join('')}</ul>`;
       }
       resources.hidden = !matched.length;
+      // Each active filter is a chip that removes itself.
+      const active = [...form.querySelectorAll('.filter-chip input:checked')].filter(input => input.value !== 'all');
+      toggle.textContent = active.length ? `Filters (${active.length})` : 'Filters';
+      chips.replaceChildren(...active.map(input => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'button chip';
+        button.textContent = `${labelOf(input)} ×`;
+        button.setAttribute('aria-label', `Remove filter ${labelOf(input)}`);
+        button.onclick = () => {
+          if (input.type === 'checkbox') input.checked = false; else choose(input.name, 'all');
+          filter();
+        };
+        return button;
+      }));
+    }
+    function openPanel(open) {
+      panel.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+    }
+    function clear() {
+      search.value = '';
+      choose('major', 'all'); choose('department', 'all');
+      for (const flag of flags) flag.checked = false;
+      filter();
     }
     form.onsubmit = event=>event.preventDefault();
-    for (const field of fields) field.addEventListener(field.tagName==='INPUT'?'input':'change',filter);
-    reset.onclick = () => { fields[0].value=''; for (const field of fields.slice(1)) field.value='all'; filter(); devTrigger(); };
+    search.addEventListener('input', filter);
+    form.addEventListener('change', filter);
+    toggle.onclick = () => openPanel(panel.hidden);
+    document.getElementById('filter-done').onclick = () => openPanel(false);
+    document.getElementById('reset-filters').onclick = () => { clear(); devTrigger(); };
+    document.getElementById('clear-search').onclick = clear;
     form.hidden = false;
-    reset.hidden = false;
     filter();
-    profileBanner();
+    pinned();
+    resume();
+  }
+
+  // Pinned courses sit above the list, in the order they were pinned.
+  function pinned() {
+    const host = document.getElementById('pins');
+    const rows = window.KfupmStore.pins().filter(id => data[id]);
+    host.hidden = !rows.length;
+    host.innerHTML = rows.length ? '<span class="meta">Pinned</span>' + rows.map(id =>
+      `<a class="button small course-code dpt" data-dept="${escape(data[id].department)}" href="${escape(url(`courses/${id}/`))}">${escape(data[id].code)}</a>`).join('') : '';
+  }
+
+  // "Continue where you left off". Closing it leaves nothing behind until something new is opened.
+  function resume() {
+    const store = window.KfupmStore;
+    const recent = store.recent();
+    const host = document.getElementById('resume-slot');
+    if (!recent || recent.dismissed || typeof recent.title !== 'string' || !/^courses\/[a-z]+\d{3}\/[\w\-./?=&%#:]*$/.test(recent.href)) return;
+    const course = data[recent.href.split('/')[1]];
+    const strip = document.createElement('aside');
+    strip.className = 'continue-strip dpt';
+    if (course) strip.dataset.dept = course.department;
+    strip.setAttribute('aria-label', 'Continue where you left off');
+    strip.innerHTML = `<div><span class="meta">Continue where you left off</span><strong>${escape(recent.title)}</strong></div><a class="button primary small" href="${escape(url(recent.href))}">Resume</a><button type="button" class="button dismiss" aria-label="Close">×</button>`;
+    strip.querySelector('button').onclick = () => { store.dismissRecent(); strip.remove(); };
+    host.append(strip);
   }
 
   if (page === 'instructors') {
@@ -126,6 +218,7 @@
     if (form) {
       const field = document.getElementById('instructor-search');
       const now = document.getElementById('instructor-current');
+      const department = document.getElementById('instructor-department');
       const rows = [...document.querySelectorAll('.instructor-list li')];
       // Before the current term is archived with names, do not start with an empty list.
       if (!rows.some(row => row.dataset.current === '1')) now.checked = false;
@@ -133,7 +226,8 @@
         const words = field.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
         let shown = 0;
         for (const row of rows) {
-          row.hidden = !(words.every(word => row.dataset.search.includes(word)) && (!now.checked || row.dataset.current === '1'));
+          row.hidden = !(words.every(word => row.dataset.search.includes(word)) && (!now.checked || row.dataset.current === '1') &&
+            (!department.value || row.dataset.dept.split(' ').includes(department.value)));
           if (!row.hidden) shown++;
         }
         document.getElementById('instructor-count').textContent = `${shown} ${shown === 1 ? 'instructor' : 'instructors'}`;
@@ -141,22 +235,9 @@
       form.onsubmit = event => event.preventDefault();
       field.oninput = filter;
       now.onchange = filter;
+      department.onchange = filter;
       form.hidden = false;
       filter();
-    }
-  }
-
-  // The first-visit login window lives in login.js; this only adds the continue strip.
-  function profileBanner() {
-    const store = window.KfupmStore;
-    const recent = store.recent();
-    const hero = document.querySelector('.page-intro');
-    if (recent && /^courses\/[a-z]+\d{3}\/[\w\-./?=&%#:]*$/.test(recent.href) && typeof recent.title === 'string') {
-      const strip = document.createElement('aside');
-      strip.className = 'continue-strip';
-      strip.setAttribute('aria-label', 'Continue where you left off');
-      strip.innerHTML = `<span class="meta">Continue where you left off</span><a class="button primary" href="${escape(url(recent.href))}">${escape(recent.title)}</a>`;
-      hero.after(strip);
     }
   }
 
@@ -237,7 +318,9 @@
     showTab(location.hash === '#questions' ? 'questions' : 'resources');
   }
 
+  // Term filters and bookmark buttons, then pins, progress, the exam table and the tabs.
   function course() {
+    const store = window.KfupmStore;
     const term = document.getElementById('cutoff-term');
     if (term) {
       const scales = [...document.querySelectorAll('[data-cutoff-term]')];
@@ -245,50 +328,26 @@
       term.onchange = update;
       update();
     }
+    const reveal = [];
     for (const section of document.querySelectorAll('.resource-section')) {
-      const labels = [...section.querySelectorAll('.section-filters label')];
-      if (!labels.length) continue;
+      const picker = section.querySelector('.term-filter select');
+      if (!picker) continue;
       section.querySelector('.section-filters').hidden=false;
-      for (const label of labels) label.hidden=false;
-      const termPicker = section.querySelector('.term-filter select');
-      const assessmentPicker = section.querySelector('.assessment-filter select');
-      const assessmentOptions = [...(assessmentPicker?.options || [])];
       const rows = [...section.querySelectorAll('.filter-row')];
       const id = `${location.pathname}#${section.id}`;
-      function remember(picker,key) {
-        if (!picker) return;
-        const filters = prefs[key] ||= {};
-        if ([...picker.options].some(option=>option.value===filters[id])) picker.value=filters[id];
-        picker.onchange = () => { filters[id]=picker.value; save(); update(); };
-      }
+      const filters = prefs.termFilters ||= {};
+      if ([...picker.options].some(option=>option.value===filters[id])) picker.value=filters[id];
       function update() {
-        const matchesTerm = row => !termPicker || termPicker.value==='all' ||
-          !row.dataset.terms || row.dataset.terms.split(' ').includes(termPicker.value);
-        if (assessmentPicker) {
-          const selection = assessmentPicker.value;
-          const available = new Set(rows.filter(matchesTerm).map(row=>row.dataset.assessment));
-          const options = assessmentOptions.filter(option=>option.value==='all'||available.has(option.value));
-          assessmentPicker.replaceChildren(...options);
-          assessmentPicker.value = available.has(selection) ? selection : 'all';
-        }
-        for (const row of rows) {
-          const typeMismatch = assessmentPicker && assessmentPicker.value!=='all' && row.dataset.assessment!==assessmentPicker.value;
-          row.hidden = !matchesTerm(row)||Boolean(typeMismatch);
-        }
+        for (const row of rows) row.hidden = picker.value!=='all' && Boolean(row.dataset.terms) && !row.dataset.terms.split(' ').includes(picker.value);
         for (const group of section.querySelectorAll('.resource-group')) group.hidden=!group.querySelector('.filter-row:not([hidden])');
         section.querySelector('.term-empty').hidden=rows.some(row=>!row.hidden);
       }
-      function revealLinkedRow() {
-        const row = document.getElementById(location.hash.slice(1));
-        if (row?.hidden && section.contains(row)) {
-          if (termPicker) termPicker.value='all';
-          if (assessmentPicker) assessmentPicker.value='all';
-          update(); row.scrollIntoView({block:'start'});
-        }
-      }
-      remember(termPicker,'termFilters');
-      remember(assessmentPicker,'assessmentFilters');
-      update(); revealLinkedRow(); window.addEventListener('hashchange',revealLinkedRow);
+      picker.onchange = () => { filters[id]=picker.value; save(); update(); };
+      update();
+      // A link straight to a file must show it even when another term is selected.
+      reveal.push(target => {
+        if (target.hidden && section.contains(target)) { picker.value='all'; update(); }
+      });
     }
     for (const row of document.querySelectorAll('.file-row[id]')) {
       const tools = row.querySelector('.file-actions');
@@ -300,29 +359,117 @@
         save();
       }));
     }
-    const navigation = document.getElementById('course-resource-nav');
-    if (navigation) {
-      const panels = [...document.querySelectorAll('[data-course-panel]')];
-      const links = [...navigation.querySelectorAll('a')];
-      function selectPanel(scroll = false) {
-        const target = document.getElementById(location.hash.slice(1));
-        const selected = target?.closest('[data-course-panel]') || panels[0];
-        for (const panel of panels) panel.hidden = panel!==selected;
-        for (const link of links) {
-          if (link.hash==='#'+selected.id) link.setAttribute('aria-current','location');
-          else link.removeAttribute('aria-current');
-        }
-        if (scroll && target && selected.contains(target)) target.scrollIntoView({block:'start'});
-      }
-      for (const link of links) link.addEventListener('click',event=>{
-        if (event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return;
-        event.preventDefault();
-        if (location.hash!==link.hash) history.pushState(null,'',link.hash);
-        selectPanel();
-      });
-      window.addEventListener('hashchange',()=>selectPanel(true));
-      selectPanel(Boolean(location.hash));
+
+    const pin = document.getElementById('pin-course');
+    if (pin) {
+      const paint = () => {
+        const on = store.pins().includes(pin.dataset.course);
+        pin.setAttribute('aria-pressed', String(on));
+        pin.textContent = on ? 'Pinned' : 'Pin';
+        pin.title = on ? 'Remove from the home page' : 'Keep at the top of the home page';
+      };
+      pin.hidden = false;
+      pin.onclick = () => { store.togglePin(pin.dataset.course); paint(); };
+      paint();
     }
+
+    for (const box of document.querySelectorAll('.my-progress')) {
+      const total = Number(box.dataset.total);
+      const {answered, retry} = store.progress(box.dataset.course);
+      const done = Math.min(answered, total);
+      box.querySelector('.progress-text').textContent = `${done} of ${total} answered${retry ? `, ${retry} to retry` : ''}`;
+      box.querySelector('.bar i').style.width = `${total ? 100 * done / total : 0}%`;
+      box.hidden = false;
+    }
+
+    examTable();
+    tabs(reveal);
+  }
+
+  // Courses with many old exams get a term-by-type table. Choosing a cell moves that exam's row, with its
+  // buttons, under the term; the row keeps its id and its bookmark button.
+  let openExam = () => {};
+  function examTable() {
+    const box = document.querySelector('.exam-table-box');
+    if (!box) return;
+    const list = document.querySelector('.tabled-source');
+    const cells = [...box.querySelectorAll('button[data-exam]')];
+    const home = [...list.children];
+    let current = null;
+    function close() {
+      if (!current) return;
+      const next = home.slice(home.indexOf(current.article) + 1).find(item => item.parentElement === list);
+      list.insertBefore(current.article, next || null);
+      current.drawer.remove();
+      current.button.setAttribute('aria-expanded', 'false');
+      current = null;
+    }
+    openExam = id => {
+      if (current?.article.id === id) return true;
+      const button = cells.find(cell => cell.dataset.exam === id);
+      if (!button) return false;
+      close();
+      const article = document.getElementById(id);
+      const drawer = document.createElement('tr');
+      const cell = document.createElement('td');
+      cell.className = 'drawer';
+      cell.colSpan = button.closest('tr').children.length;
+      cell.append(article);
+      drawer.append(cell);
+      button.closest('tr').after(drawer);
+      button.setAttribute('aria-expanded', 'true');
+      current = {article, drawer, button};
+      return true;
+    };
+    for (const button of cells) button.onclick = () => {
+      if (button.getAttribute('aria-expanded') === 'true') close(); else openExam(button.dataset.exam);
+    };
+    box.hidden = false;
+    list.classList.add('tabled');
+    list.querySelectorAll('.exam-row').forEach(row => row.classList.add('in-table'));
+  }
+
+  // One tab per kind of material. The tab is in the address (#exams) and remembered for each course.
+  function tabs(reveal) {
+    const navigation = document.getElementById('course-resource-nav');
+    if (!navigation) return;
+    const panels = [...document.querySelectorAll('[data-course-panel]')];
+    const links = [...navigation.querySelectorAll('a')];
+    const course = navigation.dataset.course;
+    const ALIASES = {coursework: ['homeworks', 'projects'], materials: ['slides', 'books']};
+    const panelById = id => panels.find(panel => panel.id === id);
+    document.body.classList.add('tabs-ready');
+    function selectPanel(scroll = false) {
+      const hash = decodeURIComponent(location.hash.slice(1));
+      const target = hash ? document.getElementById(hash) : null;
+      const alias = (ALIASES[hash] || []).map(panelById).find(Boolean);
+      const selected = target?.closest('[data-course-panel]') || alias || panels[0];
+      for (const panel of panels) panel.hidden = panel!==selected;
+      for (const link of links) {
+        if (link.hash==='#'+selected.id) {
+          link.setAttribute('aria-current','location');
+          link.scrollIntoView?.({block: 'nearest', inline: 'nearest'});
+        } else link.removeAttribute('aria-current');
+      }
+      (prefs.tabs ||= {})[course] = selected.id;
+      save();
+      if (!target || !selected.contains(target) || target === selected) return;
+      for (const show of reveal) show(target);
+      openExam(target.id);
+      if (scroll) target.scrollIntoView({block:'start'});
+    }
+    for (const link of links) link.addEventListener('click',event=>{
+      if (event.metaKey||event.ctrlKey||event.shiftKey||event.altKey) return;
+      event.preventDefault();
+      if (location.hash!==link.hash) history.pushState(null,'',link.hash);
+      selectPanel();
+    });
+    window.addEventListener('hashchange',()=>selectPanel(true));
+    window.addEventListener('popstate',()=>selectPanel());
+    // Without an address of its own, reopen the tab that was open last time.
+    const last = prefs.tabs?.[course];
+    if (!location.hash && last && last !== panels[0].id && panelById(last)) history.replaceState(history.state, '', '#'+last);
+    selectPanel(Boolean(location.hash));
   }
 
   function compare() {

@@ -61,7 +61,7 @@
     },
   };
   function blank() {
-    return {version: 1, bookmarks: {}, mistakes: {}, stats: {}, history: {}, profile: {}, courses: {}, dates: {}, activity: {}, recent: null};
+    return {version: 1, bookmarks: {}, mistakes: {}, stats: {}, history: {}, profile: {}, courses: {}, dates: {}, activity: {}, pins: {}, answered: {}, recent: null};
   }
   function normalize(value) {
     const data = isObject(value) ? value : blank();
@@ -150,6 +150,7 @@
       const counts = data.activity[day] ||= {};
       counts[meta.course] = (counts[meta.course] || 0) + 1;
       for (const old of Object.keys(data.activity).sort().slice(0, -60)) delete data.activity[old];
+      (data.answered[meta.course] ||= {})[meta.key] = correct ? 1 : 0;
       const chapter = meta.chapter ?? chapterOf(meta.section);
       if (chapter) {
         const stats = data.stats[meta.course] ||= {};
@@ -250,6 +251,27 @@
     return {cleared: Array.isArray(state.cleared) ? state.cleared.length : 0, seen: Array.isArray(state.seen) ? state.seen.length : 0};
   }
 
+  // ---------------------------------------------------------------- pinned courses and progress
+  // Pins keep the order they were added in.
+  const pins = () => Object.entries(read().pins).filter(([id]) => COURSE_ID.test(id)).sort((a, b) => a[1] - b[1]).map(([id]) => id);
+  function togglePin(id) {
+    if (!COURSE_ID.test(id)) return false;
+    return update(data => {
+      if (data.pins[id]) { delete data.pins[id]; return false; }
+      data.pins[id] = Date.now();
+      return true;
+    });
+  }
+  // Distinct questions answered in a course, and how many are still open mistakes.
+  function progress(course) {
+    const answered = new Set(Object.keys(read().answered[course] || {}));
+    const state = parse(rawGet(`kfupm-exams:${course}:infinite`), {});
+    for (const key of Array.isArray(state.seen) ? state.seen : []) answered.add(key);
+    const open = activeKeys(course);
+    for (const key of open) answered.add(key);
+    return {answered: answered.size, retry: open.size};
+  }
+
   // ---------------------------------------------------------------- Infinite history
   function history(course) {
     const list = read().history[course];
@@ -303,7 +325,8 @@
     }
     for (const [course, list] of Object.entries(other.history)) if (!result.history[course]) result.history[course] = list;
     for (const [course, stats] of Object.entries(other.stats)) if (!result.stats[course]) result.stats[course] = stats;
-    for (const field of ['profile', 'courses', 'dates', 'activity']) result[field] = {...other[field], ...result[field]};
+    for (const field of ['profile', 'courses', 'dates', 'activity', 'pins']) result[field] = {...other[field], ...result[field]};
+    for (const [course, keys] of Object.entries(other.answered)) result.answered[course] = {...keys, ...result.answered[course]};
     if (!result.recent) result.recent = other.recent;
     return result;
   }
@@ -333,6 +356,7 @@
     recordAnswer, mistakes, activeKeys, setMastered, removeMistake, enrich, chapterStats,
     history, pushHistory, clearHistory,
     exportData, importData, today,
+    pins, togglePin, progress,
     myCourses, addCourse, removeCourse, setGoal, setUserDate, answeredToday, infiniteState,
     profile: () => read().profile,
     setProfile: patch => update(data => { Object.assign(data.profile, patch); }),
@@ -341,5 +365,6 @@
     logout: () => update(data => { data.profile = {skipped: true}; }),
     remember: recent => update(data => { data.recent = {...recent, t: Date.now()}; }),
     recent: () => read().recent,
+    dismissRecent: () => update(data => { if (data.recent) data.recent.dismissed = true; }),
   };
 })();

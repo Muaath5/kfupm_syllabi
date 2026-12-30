@@ -140,8 +140,8 @@ class BuildTests(unittest.TestCase):
         ]
         course['resources'] = {**course['resources'],'quizzes':[{'term':261,'title':'Sample quiz','file':'quizzes/sample.pdf','anchor':'sample-quiz'}]}
         result = build.course_page(course,self.courses)
-        self.assertIn('<option value="major1">Major 1</option>',result)
-        self.assertIn('<option value="major2">Major 2</option>',result)
+        self.assertIn('<th scope="col">Major 1</th>',result)
+        self.assertIn('<th scope="col">Major 2</th>',result)
         self.assertLess(result.index('id="quizzes"'),result.index('id="sample-quiz"'))
         self.assertLess(result.index('id="sample-quiz"'),result.index('id="archive-notes"'))
         self.assertNotIn('MCQ JSON',result)
@@ -259,7 +259,8 @@ class BuildTests(unittest.TestCase):
         self.assertEqual([item['term'] for item in homeworks], [261, 261])
         result = build.course_page(course, self.courses)
         self.assertIn('id="quizzes"', result)
-        self.assertIn('id="coursework"', result)
+        self.assertIn('id="homeworks"', result)
+        self.assertNotIn('id="slides"', result)  # a tab exists only when the course has that material
         self.assertIn('201_Quiz%201%20Solution%20.pdf', result)
 
     def test_course_stats_supports_sections(self):

@@ -90,7 +90,7 @@
     return dialog;
   };
 
-  // ---- Header: Login button, or the name once logged in.
+  // ---- Menu: Log in button, or the name once logged in.
   const slot = document.getElementById('account-slot');
   const loggedIn = store.loggedIn();
   if (slot) {
@@ -98,12 +98,12 @@
       const name = store.profile().name;
       slot.innerHTML = `<a class="account-chip" href="${escape(abs('profile/'))}" title="Your profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 20c1-4 4-6 8-6s7 2 8 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span>${escape(name || 'Profile')}</span></a>`;
     } else {
-      slot.innerHTML = '<button type="button" id="login-open" class="button quiet login-button">Login</button>';
+      slot.innerHTML = '<button type="button" id="login-open" class="button quiet login-button">Log in</button>';
       slot.querySelector('button').onclick = () => UI.openLogin();
     }
   }
 
-  // Nothing asks for the student's details until they press Login.
-  const mistakesLink = document.querySelector('.main-nav [data-needs-mistakes]');
+  // Nothing asks for the student's details until they press Log in.
+  const mistakesLink = document.querySelector('.site-menu [data-needs-mistakes]');
   if (mistakesLink && store.mistakes().length) mistakesLink.hidden = false;
 })();

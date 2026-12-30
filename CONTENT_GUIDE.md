@@ -71,9 +71,22 @@ The archived sections table appears after section records are added.
 
 ## Course pages and bookmarks
 
-The desktop layout places Overview beside Syllabus History. Mobile presents them vertically. Course pages provide adjacent **Old exams** and **Old quizzes** tabs. Correction or provenance notes appear in their own **Archive notes** tab. Books can link to their own files or external pages. A book’s `source_file` still records its source in the course data.
+A course page has one tab for each kind of material, and a tab appears only when the course has something for it:
 
-Visitors can bookmark resources using the outline icon beside each item. The **Saved** item in the main menu opens the bookmarks on that device. Existing bookmarks continue to point to their course resource anchors.
+| Tab | What fills it |
+| --- | --- |
+| Overview | Description, requirements, linked and equivalent courses, what it opens, majors, syllabus history, grade cutoffs, `other_resources`, this term's instructors |
+| Old exams | Every exam except quizzes, plus `other_resources` whose title starts with `Old questions`. A table from six exams up |
+| Quizzes | Numbered quiz exams, then `quizzes` and `lab_quizzes` files |
+| Homeworks, Projects | `homeworks`, `projects` |
+| Labs | This term's lab sections and `lab_reports` |
+| Slides, Books | `slides` and `presentations`, `books` |
+| Sections | This term's lecture sections and earlier terms, from `data/offerings/` |
+| Archive notes | `archive_notes`, developer mode only |
+
+The open tab is in the address (`…/courses/ics108/#exams`) and is remembered for each course. Links to a single exam, syllabus or file open the right tab.
+
+Visitors can bookmark resources using the outline icon beside each item and pin a course to the home page. **Saved** in the menu opens the bookmarks on that device.
 
 ## Resources
 
@@ -105,7 +118,7 @@ For projects and lab reports, `requirements` is an array of relative filepaths. 
 
 ## Exams and chapters
 
-Store exams in a course’s `old_exams/` folder. Use `<term>_<midterm|final|major1|major2|quiz1|quiz2>_<mcq|written|programming>.json`. Numbered quizzes (`quiz1`, `quiz2`, ...) are listed as **Quiz N** and share one "Quiz" exam type in the filter and in Infinite Questions. Original PDFs use the same term and assessment, optionally ending in `_paper`, `_solution` or `_source` before `.pdf`. The exam listing groups files by term and assessment. Its Term and Exam type filters can be used together. The viewer still loads the MCQ JSON internally.
+Store exams in a course’s `old_exams/` folder. Use `<term>_<midterm|final|major1|major2|quiz1|quiz2>_<mcq|written|programming>.json`. Numbered quizzes (`quiz1`, `quiz2`, ...) appear as **Quiz N** in the **Quizzes** tab and share one "Quiz" type in Endless Practice. Original PDFs use the same term and assessment, optionally ending in `_paper`, `_solution` or `_source` before `.pdf`. The exam listing groups files by term and assessment. The viewer still loads the MCQ JSON internally.
 
 MCQs use `question_text`, `options`, and zero-based `correct_index`, with optional `section`, `hints`, `explanation`, and `no_shuffle`. Set `"no_shuffle": true` on any question whose options point at each other by letter ("(a) and (e)", "Both (b) and (d) are correct"). Such questions keep the printed order, and the site also detects them on its own. Options such as "None of the given answers is correct" are shuffled with the rest but always stay last. Written and programming arrays use `question_text`, `solution`, and optional `section`. Text supports Markdown and LaTeX. Keep referenced diagrams in `old_exams/assets/` and use Markdown paths relative to the JSON file.
 
@@ -160,6 +173,6 @@ These are example values for the format. The UI prints the denominator once abov
 
 ## Site settings and term data
 
-`data/site.json` has an optional `feedback_url`. Leave it empty to hide the footer feedback link; set it to your form's address (http or https) and the link appears on every page after the next build.
+`data/site.json` has an optional `feedback_url`. Leave it empty to hide the feedback link; set it to your form's address (http or https) and the link appears in the menu on every page after the next build.
 
 Final exam dates live in `data/terms/<term>.json`, for example `data/terms/261.json`. See `data/terms/README.md` for the format. The build validates every date and course id. My courses shows the official date when the current term has one and otherwise lets students enter their own date.

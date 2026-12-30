@@ -40,7 +40,7 @@
     active = Math.min(active, Math.max(results.length - 1, 0));
     const box = dialog.querySelector('[role=listbox]');
     box.innerHTML = results.length
-      ? results.map((row, i) => `<a role="option" id="palette-${i}" href="${escape(root + row.path)}" aria-selected="${i === active}"><strong>${escape(row.code)}</strong><span>${escape(row.title)}</span></a>`).join('')
+      ? results.map((row, i) => `<a role="option" id="palette-${i}" href="${escape(root + row.path)}" aria-selected="${i === active}"><strong class="course-code dpt" data-dept="${escape(row.code.replace(/\d.*/, ''))}">${escape(row.code)}</strong><span>${escape(row.title)}</span></a>`).join('')
       : '<p class="meta palette-empty">No matches. Try a course code such as ICS 108.</p>';
     input.setAttribute('aria-activedescendant', results.length ? `palette-${active}` : '');
   }
@@ -90,5 +90,6 @@
     else if (event.key === 'Escape') close();
   });
   if (button) button.onclick = open;
+  for (const tab of document.querySelectorAll('.tabbar [data-search]')) tab.onclick = open;
   window.KfupmPalette = {search, open, close, ready: load};
 })();

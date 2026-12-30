@@ -11,11 +11,12 @@ const skipped = JSON.stringify({version:2,profile:{skipped:true}});
   assert.deepEqual(types, [['Final','final'],['Quiz','quiz']]);
   site.close();
 
-  // The course page lists every quiz and offers a Quiz filter.
+  // The course page keeps every quiz in its own tab, apart from the old exams.
   site = await open('courses/ics353/index.html', {storage:{'kfupm-user-data':skipped}});
   const rows = [...site.d.querySelectorAll('.exam-row')].filter(row => row.dataset.assessment === 'quiz');
   assert.equal(rows.length, 11);
-  assert.deepEqual([...site.d.querySelectorAll('.assessment-filter option')].map(option => option.value), ['all','final','quiz']);
+  assert.ok(rows.every(row => row.closest('#quizzes')));
+  assert.equal(site.d.querySelector('#exams .exam-row[data-assessment=quiz]'), null);
   assert.match(rows[0].querySelector('h3').textContent, /^Quiz \d \(\d{3}\)$/);
   site.close();
 

@@ -1,0 +1,33 @@
+# Roadmap
+
+Goal: be the first and main resource for KFUPM students. Everything here is **planned, not built**.
+Ask the maintainer for details before starting any item.
+
+## Accounts and premium
+
+- Most things stay free and work without logging in.
+- Premium is cheap, ideally a one-time payment of about 49 SAR. Features that cost money per use, such as an AI tutor, do not fit that price and are ruled out.
+- Premium features decided so far:
+  - write a review comment on a course;
+  - a course-registration "radar bot" (coming soon).
+- This needs a server, a database and real accounts. Today "Log in" is only a profile kept in one browser, and a static site cannot enforce premium access.
+
+## Grades
+
+A **Grades** tab on each course so students can check grade boundaries. A course is graded one of two ways:
+
+- **Standard:** cutoffs written in the syllabus.
+- **Curve (average based):** boundaries depend on student-reported results, which the maintainer enters by hand.
+
+The course `cutoffs` field already holds per-term tables; it has no field yet for which of the two systems a course uses.
+
+## Schedules
+
+1. Final exam schedule.
+2. Planned weekly schedule by term, and for the current term.
+3. Google Calendar integration, after the term's syllabi have been turned into structured data (dates of quizzes, majors, homework).
+
+## Domain
+
+Move to `kfupm.muaath.dev` later. Saved progress, pins and bookmarks live in browser storage, which belongs to one address,
+so the old address needs a one-time transfer (export and import already exist on the Profile page) before it redirects.

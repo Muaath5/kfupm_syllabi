@@ -109,8 +109,8 @@ async function serviceWorker() {
 
   // Feedback link stays hidden until configured, and the offline files are generated.
   site=await open('index.html',{storage:{'kfupm-user-data':skipped}});
-  assert.equal(site.d.querySelector('footer a[href*="forms"]'),null);
-  assert.ok(!/Send feedback/.test(site.d.querySelector('footer').textContent));
+  assert.equal(site.d.querySelector('.site-menu a[href*="forms"]'),null);
+  assert.ok(!/Send feedback/.test(site.d.querySelector('.site-menu').textContent));
   site.close();
   await serviceWorker();
   console.log('PASS: quick search, offline worker and feedback slot.');

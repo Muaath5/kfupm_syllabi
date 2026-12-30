@@ -29,7 +29,7 @@
       const withData = [...new Set(everything.map(record => record.course))].sort();
       if (state.course && !courses[state.course]) state.course = '';
       if (!everything.length) {
-        host.innerHTML = '<section class="course-section"><h2>Nothing here yet</h2><p>Wrong answers from old exams and Infinite Questions are collected on this page so you can review and retake them.</p><a class="button quiet" href="' + escape(url('./')) + '">Browse courses</a></section>';
+        host.innerHTML = '<section class="course-section"><h2>Nothing here yet</h2><p>Wrong answers from old exams and Endless Practice are collected on this page so you can review and retake them.</p><a class="button quiet" href="' + escape(url('./')) + '">Browse courses</a></section>';
         return;
       }
       const course = state.course ? courses[state.course] : null;
@@ -139,7 +139,7 @@
       const section = document.createElement('section');
       section.className = 'course-section chapter-accuracy';
       section.setAttribute('aria-label', `${course.code} accuracy by chapter`);
-      section.innerHTML = `<h2>${escape(course.code)} · Accuracy by chapter</h2><p class="meta">Based on every question you answered in exams and Infinite Questions.</p>`;
+      section.innerHTML = `<h2>${escape(course.code)} · Accuracy by chapter</h2><p class="meta">Based on every question you answered in exams and Endless Practice.</p>`;
       for (const item of ordered) {
         const percent = item.answered ? Math.round(100 * item.correct / item.answered) : 0;
         const article = document.createElement('article');

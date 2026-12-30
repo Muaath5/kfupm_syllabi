@@ -638,34 +638,70 @@ def exam_url(key, fmt='mcq'):
     return 'exam/?' + urlencode({'exam': key, 'format': fmt})
 
 
+FORMAT_ACTIONS = {'mcq': 'Practice MCQ', 'written': 'Written questions', 'programming': 'Programming questions'}
+
+
 def exam_row(course, base, exam):
     cid = course['id']
     key = f'{exam["term"]}-{exam["assessment"]}'
     files = exam['files']
-    first = next((fmt for fmt in ('mcq', 'written', 'programming') if fmt in files), '')
-    secondary = [action(exam_url(key, fmt), fmt.title())
-                 for fmt in ('written', 'programming') if fmt in files and fmt != first]
-    links = []
+    first = next((fmt for fmt in QUESTION_FORMATS if fmt in files), '')
+    buttons = [action(exam_url(key, fmt), FORMAT_ACTIONS[fmt], primary=fmt == first)
+               for fmt in QUESTION_FORMATS if fmt in files]
+    pdfs = []
     paper_label = 'Exam PDF' if 'source' in files else 'Original PDF'
     for fmt, label in [('paper', paper_label), ('source', 'Original PDF'), ('solution', 'Solution PDF')]:
         if fmt in files:
-            href = escape(base + course_file_url(cid, files[fmt]['file']))
-            links.append(f'<a href="{href}" download>{label}</a>')
+            pdfs.append(action(base + course_file_url(cid, files[fmt]['file']), label, download=True))
+    if pdfs:
+        buttons.append(f'<span class="exam-downloads">{"".join(pdfs)}</span>')
+    more = []
     if sheet := course.get('formula_sheet'):
         href = escape(base + course_file_url(cid, sheet['file']))
-        links.append(f'<a href="{href}" target="_blank" rel="noopener">Formula sheet</a>')
+        more.append(f'<a href="{href}" target="_blank" rel="noopener">Formula sheet</a>')
     details = []
     if 'mcq' in files:
         details.append(str(files['mcq']['count'])+' MCQs')
         if 'duration_minutes' in exam:
-            links.append(f'<a href="{exam_url(key)}&amp;practice=1">Untimed practice</a>')
+            more.append(f'<a href="{exam_url(key)}&amp;practice=1">Untimed practice</a>')
     if 'duration_minutes' in exam:
         details.append(f'{exam["duration_minutes"]} min')
-    practice = action(exam_url(key, first), 'Try this Old Exam', primary=True) if first else ''
-    downloads = f'<div class="exam-downloads">{"".join(links)}</div>' if links else ''
-    actions = f'<div class="file-actions exam-actions"><div class="exam-secondary">{"".join(secondary)}</div><div class="exam-primary">{practice}{downloads}</div></div>'
-    assessment = exam_type(exam)
-    return f'<article class="file-row filter-row exam-row" id="exam-{key}" data-terms="{exam["term"]}" data-assessment="{assessment}"><div><h3>{escape(exam["title"])}</h3><p class="meta">{" · ".join(details)}</p></div>{actions}</article>'
+    meta = f'<p class="meta">{" · ".join(details)}</p>' if details else ''
+    extra = f'<span class="exam-more">{"".join(more)}</span>' if more else ''
+    return f'<article class="file-row filter-row exam-row" id="exam-{key}" data-terms="{exam["term"]}" data-assessment="{exam_type(exam)}"><div class="exam-name"><h3>{escape(exam["title"])}</h3>{meta}</div><div class="file-actions exam-actions">{"".join(buttons)}{extra}</div></article>'
+
+
+def format_summary(exam):
+    """What a table cell offers, in a few words."""
+    names = [label for fmt, label in [('mcq', 'MCQ'), ('written', 'written'), ('programming', 'code')] if fmt in exam['files']]
+    text = ', '.join(names) or 'PDF'
+    return text[0].upper() + text[1:]
+
+
+EXAM_COLUMNS = ('major1', 'major2', 'midterm', 'final')
+
+
+def exam_table(exams):
+    """Terms against exam types, for courses with many old exams. Scripting moves the chosen exam under its row."""
+    columns = sorted({exam_type(exam) for exam in exams},
+                     key=lambda value: (EXAM_COLUMNS.index(value) if value in EXAM_COLUMNS else len(EXAM_COLUMNS), value))
+    terms = sorted({exam['term'] for exam in exams}, key=lambda term: -term if type(term) is int else 0)
+    head = ''.join(f'<th scope="col">{assessment_title(value)}</th>' for value in columns)
+    rows = []
+    for term in terms:
+        label = 'Undated' if term == 'undated' else term
+        cells = []
+        for column in columns:
+            found = [exam for exam in exams if exam['term'] == term and exam_type(exam) == column]
+            if not found:
+                cells.append('<td class="blank"><span class="visually-hidden">Not archived</span></td>')
+                continue
+            cells.append('<td>' + ''.join(
+                f'<button type="button" data-exam="exam-{exam_key(exam)}" aria-expanded="false" aria-label="{escape(exam["title"])}: {format_summary(exam)}">{format_summary(exam)}</button>'
+                for exam in found) + '</td>')
+        rows.append(f'<tr><th scope="row">{label}</th>{"".join(cells)}</tr>')
+    return (f'<div class="exam-table-box" hidden><table class="exam-table"><caption class="visually-hidden">Old exams by term</caption>'
+            f'<thead><tr><th scope="col">Term</th>{head}</tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
 
 
 def cutoffs_panel(course, base):
@@ -697,102 +733,211 @@ def cutoffs_panel(course, base):
     return ''.join(out)
 
 
-def course_page(course, courses, sections=''):
+TABLE_FROM = 6  # old exams (not quizzes) before the table replaces the list
+TOPIC_PREFIX = 'Old questions'
+
+
+def topic_row(course, row):
+    """Shorter title under the "Old questions by topic" heading: no repeated prefix or file-name noise."""
+    title = re.sub(r'^Old questions by topic · ', '', row['title'])
+    title = re.sub(rf'{course["id"].upper()}_OldExams_', '', title, flags=re.I).replace('_', ' ')
+    return {**row, 'title': title}
+
+
+def resource_box(cid, base, field, rows, heading=''):
+    title = f'<h3>{heading}</h3>' if heading else ''
+    return f'<section class="course-section resource-group">{title}{"".join(resource_row(cid, base, field, row) for row in rows)}</section>'
+
+
+def term_filter(label, rows):
+    """A term picker, only where a tab holds files from more than one term."""
+    terms = set()
+    for row in rows:
+        terms.update(row.get('terms', []))
+        if 'term' in row:
+            terms.add(row['term'])
+    if len(terms) < 2:
+        return ''
+    options = ''.join(f'<option>{term}</option>' for term in sorted((t for t in terms if type(t) is int), reverse=True))
+    if 'undated' in terms:
+        options += '<option value="undated">Undated</option>'
+    return (f'<div class="section-filters" hidden><label class="term-filter"><span class="visually-hidden">Term</span>'
+            f'<select aria-label="{escape(label)} term"><option value="all">All terms</option>{options}</select></label></div>')
+
+
+def progress_box(cid, total):
+    return (f'<div class="progress-box my-progress" data-course="{cid}" data-total="{total}" hidden>'
+            '<div><strong>Your exam questions</strong><span class="progress-text"></span></div>'
+            '<div class="bar"><i></i></div></div>')
+
+
+def practice_buttons(course):
+    files = [exam['files'] for exam in course['exams']]
+    has_mcq = any('mcq' in item for item in files)
+    has_chapters = any(item.get(fmt, {}).get('chapters') for item in files for fmt in ('mcq', 'written'))
+    if not (has_mcq or has_chapters):
+        return ''
+    buttons = [action('exam/?mode=chapter', 'Exam by chapter', primary=True) if has_chapters else
+               '<button class="button quiet" disabled title="No verified chapter tags yet">Exam by chapter</button>']
+    if has_mcq:
+        buttons += [action('exam/?mode=mistakes', 'Practice your mistakes'), action('exam/?mode=infinite', 'Endless Practice'),
+                    action('exam/?mode=custom', 'Custom exam')]
+    note = '' if has_chapters else '<p class="meta chapter-note">Chapter practice becomes available when archived questions are tagged.</p>'
+    return f'<div class="card-actions exam-entry">{"".join(buttons)}</div>{note}'
+
+
+def overview_panel(course, courses, extra, other_files, progress):
     cid = course['id']
     base = '../../'
+
+    def tags(refs):
+        return ''.join(f'<a class="tag course-code dpt" data-dept="{courses[ref]["department"]}" href="{base}courses/{ref}/">{courses[ref]["code"]}</a>'
+                       for ref in refs)
+
+    main = []
+    description = f'<p>{escape(course["description"])}</p>' if course.get('description') else '<p class="meta">No description yet.</p>'
+    main.append(f'<section class="course-section" id="about"><h3>Description</h3>{description}</section>')
+    facts = []
+    if course.get('credits') is not None:
+        parts = [str(course['credits'])] + [word for key, word in [('has_lab', 'with a lab'), ('has_recitation', 'with a recitation')] if course.get(key)]
+        facts.append(('Credits', escape(', '.join(parts))))
+    for field, label in [('prerequisites', 'Pre-requisites'), ('corequisites', 'Co-requisites')]:
+        if course.get(field):
+            facts.append((label, tags(course[field])))
+    if course['linked_courses']:
+        facts.append(('Linked lectures' if course.get('linked_lectures') else 'Linked labs', tags(course['linked_courses'])))
+    if course.get('equivalents'):
+        facts.append(('Equivalent', tags(course['equivalents'])))
+    if extra.get('opens'):
+        facts.append(('Opens', tags(extra['opens'])))
+    listing = ''.join(f'<dt>{label}</dt><dd>{value}</dd>' for label, value in facts)
+    note = f'<p class="meta">{escape(course["requirements_note"])}</p>' if course.get('requirements_note') else ''
+    body = f'<dl class="facts">{listing}</dl>' if listing else ''
+    main.append(f'<section class="course-section" id="requirements">{body}{note}<p class="source-links">{source_link(course)}<a class="text-link" href="statistics/">Course statistics</a></p></section>')
+    if extra.get('majors'):
+        items = ''.join(f'<li><span>{escape(title)}</span><span class="meta">{escape(when)}</span></li>' for title, when in extra['majors'])
+        main.append(f'<section class="course-section" id="majors-taking"><h3>Majors taking this course</h3><ul class="major-list">{items}</ul></section>')
+    syllabi = course['syllabus_links']
+    if syllabi:
+        rows = []
+        for term in sorted({row['term'] for row in syllabi}, reverse=True):
+            selection = [row for row in syllabi if row['term'] == term]
+            rows.append(f'<div class="file-row" id="syllabus-{term}" data-bookmark-title="Syllabus ({term})"><h3>{term}</h3><div class="file-actions">{syllabus_buttons(cid, selection, base)}</div></div>')
+        main.append(f'<section class="course-section" id="syllabus-history"><h3>Syllabus history</h3>{"".join(rows)}</section>')
+    cutoffs = cutoffs_panel(course, base)
+    if cutoffs:
+        main.append(cutoffs)
+    if other_files:
+        main.append(resource_box(cid, base, 'other_resources', other_files, 'Other files'))
+    side = []
+    if progress:
+        side.append(progress)
+    if extra.get('teaching'):
+        side.append(f'<section class="course-section" id="teaching"><h3>Teaching in term {extra["term"]}</h3>{extra["teaching"]}</section>')
+    layout = 'course-overview-grid' if side else 'course-overview-grid solo'
+    aside = f'<aside>{"".join(side)}</aside>' if side else ''
+    return f'<div class="{layout}"><div>{"".join(main)}</div>{aside}</div>'
+
+
+def course_page(course, courses, extra=None):
+    """One course: a header and one tab for every kind of material the course actually has."""
+    extra = extra or {}
+    cid = course['id']
+    base = '../../'
+    resources = course['resources']
+    syllabi = course['syllabus_links']
+    old_exams = [exam for exam in course['exams'] if exam_type(exam) != 'quiz']
+    quizzes = [exam for exam in course['exams'] if exam_type(exam) == 'quiz']
+    topics = [row for row in resources.get('other_resources', []) if row['title'].startswith(TOPIC_PREFIX)]
+    other_files = [row for row in resources.get('other_resources', []) if row not in topics]
+    distinct = len({key for exam in course['exams'] for key in exam['files'].get('mcq', {}).get('question_keys', [])})
+    progress = progress_box(cid, distinct) if distinct else ''
+    practice = practice_buttons(course)
+
     facts = []
     if course.get('credits') is not None:
         facts.append(f'{course["credits"]} credit hours')
-    if course.get('has_lab'):
-        facts.append('Lab')
-    if course.get('has_recitation'):
-        facts.append('Recitation')
-    syllabi = course['syllabus_links']
-    parts = [f'<section class="page-intro course-intro"><p class="course-code">{course["code"]}</p><h1>{escape(course["title"])}</h1><p class="meta">{" · ".join(facts)}</p><div class="card-actions">{syllabus_buttons(cid,syllabi,base,latest=True,placeholder=True)}']
-    for group in sorted(course.get('telegram_groups', []), key=lambda item: -item.get('term',0)):
-        name = 'Telegram group' + (f' ({group["term"]})' if 'term' in group else '')
-        parts.append(action(group['url'], name))
-    parts.append('<a class="text-link" href="statistics/">Course statistics</a></div></section>')
-    groups = {}
-    has_archive = course['syllabi'] or course['exams'] or course['resources']
-    for key,fields in GROUPS.items():
-        if (key == 'exams' and has_archive) or any(course['resources'].get(field) for field in fields):
-            groups[SECTION_TITLES[key]] = key
-    if syllabi:
-        parts.append('<div class="course-overview-grid">')
-    parts.append('<section class="course-section" id="overview"><h2>Overview</h2>')
-    if course.get('description'):
-        parts.append(f'<p>{escape(course["description"])}</p>')
-    for field,label in [('prerequisites','Prerequisites'),('corequisites','Corequisites'),('equivalents','Equivalent courses')]:
-        if course.get(field):
-            refs = ', '.join(f'<a href="{base}courses/{ref}/">{courses[ref]["code"]}</a>' for ref in course[field])
-            parts.append(f'<p class="requirements"><strong>{label}</strong> {refs}</p>')
-    if course.get('requirements_note'):
-        parts.append(f'<p class="meta">{escape(course["requirements_note"])}</p>')
-    if course['linked_courses']:
-        label = 'Linked lectures' if course.get('linked_lectures') else 'Linked labs'
-        links = ', '.join(f'<a href="{base}courses/{ref}/">{courses[ref]["code"]}</a>' for ref in course['linked_courses'])
-        parts.append(f'<p class="requirements"><strong>{label}</strong> {links}</p>')
-    parts.append(source_link(course)+'</section>')
-    if syllabi:
-        terms = sorted({row['term'] for row in syllabi}, reverse=True)
-        parts.append('<section class="course-section" id="syllabus-history"><h2>Syllabus history</h2>')
-        for term in terms:
-            selection = [row for row in syllabi if row['term']==term]
-            parts.append(f'<div class="file-row" id="syllabus-{term}" data-bookmark-title="Syllabus ({term})"><h3>{term}</h3><div class="file-actions">{syllabus_buttons(cid,selection,base)}</div></div>')
-        parts.append('</section></div>')
-    parts.append(sections)
-    parts.append(cutoffs_panel(course, base))
-    if groups:
-        dev_nav = ' data-dev-only' if all(key in DEV_ONLY_SECTIONS for key in groups.values()) else ''
-        parts.append(f'<nav class="course-nav" id="course-resource-nav"{dev_nav} aria-label="Course resources">'+''.join(f'<a{" data-dev-only" if key in DEV_ONLY_SECTIONS else ""} href="#{key}">{escape(title)}</a>' for title,key in groups.items())+'</nav>')
-    for title,key in groups.items():
-        fields = GROUPS[key]
-        terms = {exam['term'] for exam in course['exams']} if key=='exams' else set()
-        for field in fields:
-            for row in course['resources'].get(field, []):
-                terms.update(row.get('terms', []))
-                if 'term' in row:
-                    terms.add(row['term'])
-        dev_only = ' data-dev-only' if key in DEV_ONLY_SECTIONS else ''
-        parts.append(f'<section class="course-section resource-section" data-course-panel{dev_only} id="{key}"><div class="section-title"><h2>{escape(title)}</h2>')
-        parts.append('<div class="section-filters" hidden>')
-        if terms:
-            options = ''.join(f'<option>{term}</option>' for term in sorted((t for t in terms if type(t) is int), reverse=True))
-            if 'undated' in terms:
-                options += '<option value="undated">Undated</option>'
-            parts.append(f'<label class="term-filter" hidden><span>Term</span><select aria-label="{escape(title)} term"><option value="all">All terms</option>{options}</select></label>')
-        if key=='exams' and course['exams']:
-            assessments = sorted({exam_type(exam) for exam in course['exams']},
-                                 key=lambda value: (0, int(value[5:])) if value.startswith('major')
-                                 else (2, 0) if value == 'quiz' else (1, value == 'final'))
-            options = ''.join(f'<option value="{value}">{assessment_title(value)}</option>' for value in assessments)
-            parts.append(f'<label class="assessment-filter" hidden><span>Exam type</span><select aria-label="Exam type"><option value="all">All exam types</option>{options}</select></label>')
-        parts.append('</div></div>')
-        if key=='exams' and course['exams']:
-            exam_files = [exam['files'] for exam in course['exams']]
-            has_mcq = any('mcq' in files for files in exam_files)
-            has_chapters = any(files.get(fmt, {}).get('chapters') for files in exam_files for fmt in ('mcq', 'written'))
-            if has_mcq or has_chapters:
-                actions = [action('exam/?mode=chapter', 'Exam by Chapter', primary=True) if has_chapters else
-                           '<button class="button quiet" disabled title="No verified chapter tags yet">Exam by Chapter</button>']
-                if has_mcq:
-                    actions.extend([action('exam/?mode=custom', 'Custom Exam'), action('exam/?mode=infinite', 'Infinite Questions')])
-                parts.append(f'<div class="card-actions exam-entry">{"".join(actions)}</div>')
-                if not has_chapters:
-                    parts.append('<p class="meta chapter-note">Chapter practice becomes available when archived questions are tagged.</p>')
-            parts.append(''.join(exam_row(course,base,exam) for exam in course['exams']))
+    facts += [word for key, word in [('has_lab', 'Lab'), ('has_recitation', 'Recitation')] if course.get(key)]
+    # The lecture syllabus leads; a lab or linked-course syllabus stays a quieter button beside it.
+    latest = re.findall(r'<a [^>]*>[^<]*</a>|<button [^>]*>[^<]*</button>', syllabus_buttons(cid, syllabi, base, latest=True, placeholder=True))
+    latest.sort(key=lambda item: '>Syllabus (' not in item)
+    if latest and '>Syllabus (' in latest[0]:
+        latest[0] = latest[0].replace('class="button quiet"', 'class="button primary"')
+    buttons = ''.join(latest)
+    buttons += (f'<button type="button" class="button" id="pin-course" data-course="{cid}" aria-pressed="false" hidden>Pin</button>')
+    for group in sorted(course.get('telegram_groups', []), key=lambda item: -item.get('term', 0)):
+        buttons += action(group['url'], 'Telegram group' + (f' ({group["term"]})' if 'term' in group else ''))
+    meta = f'<p class="meta">{" · ".join(facts)}</p>' if facts else ''
+    head = (f'<section class="page-intro course-intro dpt" data-dept="{course["department"]}"><div>'
+            f'<h1><span class="course-code">{course["code"]}</span> <span class="course-name">{escape(course["title"])}</span></h1>{meta}</div>'
+            f'<div class="card-actions">{buttons}</div></section>')
+
+    tabs = [('overview', 'Overview', 0, overview_panel(course, courses, extra, other_files, progress), '')]
+
+    def add(key, title, count, body, filters=''):
+        tabs.append((key, title, count, body, filters))
+
+    if old_exams or topics:
+        body = []
+        if old_exams:
+            body.append(progress + practice)
+            rows = ''.join(exam_row(course, base, exam) for exam in old_exams)
+            if len(old_exams) >= TABLE_FROM:
+                body.append(exam_table(old_exams) + f'<div class="exam-list tabled-source">{rows}</div>')
+            else:
+                body.append(f'<div class="exam-list">{rows}</div>')
             if any(any(fmt in exam['files'] for fmt in QUESTION_FORMATS) for exam in course['exams']):
-                parts.append('<p class="meta exam-hub-link"><a href="exams/">Read every old exam question with answers</a></p>')
-        for field in fields:
-            if course['resources'].get(field):
-                rows = ''.join(resource_row(cid,base,field,row) for row in course['resources'][field])
-                heading = f'<h3>{RESOURCE_FIELDS[field]}</h3>' if RESOURCE_FIELDS[field] != title and field != 'quizzes' else ''
-                parts.append(f'<section class="resource-group">{heading}{rows}</section>')
-        if key == 'exams' and not course['exams']:
-            parts.append(f'<p class="meta">No {title.lower()} archived yet.</p>')
-        parts.append('<p class="meta term-empty" hidden>No resources match these filters.</p></section>')
-    return ''.join(parts)
+                body.append('<p class="meta exam-hub-link"><a href="exams/">Read every old exam question with answers</a></p>')
+        if topics:
+            body.append(resource_box(cid, base, 'other_resources', [topic_row(course, row) for row in topics], 'Old questions by topic'))
+        add('exams', 'Old exams', len(old_exams), ''.join(body))
+
+    quiz_files = resources.get('quizzes', []) + resources.get('lab_quizzes', [])
+    if quizzes or quiz_files:
+        body = [] if old_exams else [progress + practice]
+        playable = lambda exam: any(fmt in exam['files'] for fmt in QUESTION_FORMATS)
+        for title, group in [('Interactive quizzes', [exam for exam in quizzes if playable(exam)]),
+                             ('Old quizzes', [exam for exam in quizzes if not playable(exam)])]:
+            if group:
+                body.append(f'<section class="resource-group"><h3>{title}</h3><div class="exam-list">{"".join(exam_row(course, base, exam) for exam in group)}</div></section>')
+        for field, title in [('quizzes', 'Quiz files'), ('lab_quizzes', 'Lab quizzes')]:
+            if resources.get(field):
+                body.append(resource_box(cid, base, field, resources[field], title))
+        add('quizzes', 'Quizzes', len(quizzes) + len(quiz_files), ''.join(body), term_filter('Quizzes', quiz_files))
+
+    for key, title, field in [('homeworks', 'Homeworks', 'homeworks'), ('projects', 'Projects', 'projects')]:
+        if resources.get(field):
+            add(key, title, len(resources[field]), resource_box(cid, base, field, resources[field]), term_filter(title, resources[field]))
+
+    lab_files = resources.get('lab_reports', [])
+    if extra.get('labs') or lab_files:
+        body = (extra.get('labs') or '') + (resource_box(cid, base, 'lab_reports', lab_files, 'Lab reports') if lab_files else '')
+        add('labs', 'Labs', extra.get('lab_count', 0) + len(lab_files), body, term_filter('Labs', lab_files))
+
+    slides = resources.get('slides', []) + resources.get('presentations', [])
+    if slides:
+        body = ''.join(resource_box(cid, base, field, resources[field], 'Presentations' if field == 'presentations' else '')
+                       for field in ('slides', 'presentations') if resources.get(field))
+        add('slides', 'Slides', len(slides), body, term_filter('Slides', slides))
+    if resources.get('books'):
+        add('books', 'Books', len(resources['books']), resource_box(cid, base, 'books', resources['books']), term_filter('Books', resources['books']))
+
+    if extra.get('lectures') or extra.get('history'):
+        add('sections', 'Sections', extra.get('lecture_count', 0), (extra.get('lectures') or '') + (extra.get('history') or ''))
+    if resources.get('archive_notes'):
+        add('archive-notes', 'Archive notes', 0, resource_box(cid, base, 'archive_notes', resources['archive_notes']))
+
+    def dev(key):
+        return ' data-dev-only' if key in DEV_ONLY_SECTIONS else ''
+
+    links = ''.join(f'<a{dev(key)} href="#{key}">{title}{f" <small>{count}</small>" if count else ""}</a>'
+                    for key, title, count, _, _ in tabs)
+    nav = f'<nav class="course-nav dpt" data-dept="{course["department"]}" id="course-resource-nav" data-course="{cid}" aria-label="Course">{links}</nav>' if len(tabs) > 1 else ''
+    panels = ''.join(
+        f'<section class="resource-section" data-course-panel{dev(key)} id="{key}"><div class="panel-head"><h2>{title}</h2>{filters}</div>{body}'
+        + ('<p class="meta term-empty" hidden>No files match this term.</p>' if filters else '') + '</section>'
+        for key, title, _, body, filters in tabs)
+    return head + nav + panels
 
 
 def statistics_page(course, plans, history=''):
@@ -829,6 +974,29 @@ def statistics_page(course, plans, history=''):
     return ''.join(parts)
 
 
+def card_summary(course):
+    """One short line under a course title: what you will find inside."""
+    exams = sum(1 for exam in course['exams'] if exam_type(exam) != 'quiz')
+    found = []
+    if exams:
+        found.append(seo.plural(exams, 'exam'))
+    if course['resources'].get('slides'):
+        found.append('slides')
+    if course['resources'].get('quizzes') or len(course['exams']) > exams:
+        found.append('quizzes')
+    if not found and course['syllabus_links']:
+        found.append(f'syllabus {max(item["term"] for item in course["syllabus_links"])}')
+    return ', '.join(found)
+
+
+def filter_chip(name, value, label, dept='', title='', checked=False, kind='radio'):
+    dot = '<span class="dot"></span>' if dept else ''
+    colour = f' dpt" data-dept="{dept}' if dept else ''
+    tip = f' title="{escape(title)}"' if title else ''
+    return (f'<label class="filter-chip{colour}"{tip}><input type="{kind}" name="{name}" value="{value}"'
+            f'{" checked" if checked else ""}><span>{dot}{escape(label)}</span></label>')
+
+
 def catalog_page(courses, departments, majors, plans):
     memberships = defaultdict(set)
     for plan in plans:
@@ -836,10 +1004,12 @@ def catalog_page(courses, departments, majors, plans):
             memberships[course['id']].add(plan['major_id'])
     cards = []
     index = {}
+    used = set()
     for course in sorted(courses.values(), key=lambda c:(int(c['number']), c['department'])):
         if special_course(course['title']):
             continue
         cid = course['id']
+        used.add(course['department'])
         groups = []
         titles = []
         if course['syllabus_links']:
@@ -848,6 +1018,8 @@ def catalog_page(courses, departments, majors, plans):
             groups.append('exams')
         if any('mcq' in exam['files'] for exam in course['exams']):
             groups.append('practice')
+        if course['resources'].get('slides') or course['resources'].get('presentations'):
+            groups.append('slides')
         for key in GROUPS:
             for field in GROUPS[key]:
                 for resource in course['resources'].get(field, []):
@@ -862,22 +1034,21 @@ def catalog_page(courses, departments, majors, plans):
         ]
         titles += [{'title':f'Grade cutoffs ({cutoff["term"]})','anchor':'grade-cutoffs','category':'cutoffs'} for cutoff in course.get('cutoffs', [])]
         index[cid] = {**{key:course[key] for key in ('code','title','department')},'description':course.get('description',''),'groups':sorted(set(groups)),'majors':sorted(memberships[cid]),'resources':titles}
-        summary = []
-        if course['exams']:
-            summary.append(f'{len(course["exams"])} old exams')
-        other = sum(len(items) for field,items in course['resources'].items() if field!='archive_notes')
-        if other:
-            summary.append(f'{other} other resources')
-        facts = ' · '.join(filter(None, [f'{course["credits"]} credits' if course.get('credits') is not None else '', 'Lab' if course.get('has_lab') else '', 'Recitation' if course.get('has_recitation') else '']))
-        desc = f'<p class="course-description">{escape(course["description"])}</p>' if course.get('description') else ''
-        counts = f'<p class="resource-count">{" · ".join(summary)}</p>' if summary else ''
-        links = syllabus_buttons(cid,course['syllabus_links'],'',latest=True,placeholder=True)
-        cards.append(f'<article class="course-card" data-course="{cid}"><div class="card-heading"><a class="course-code" href="courses/{cid}/">{course["code"]}</a><span class="meta">{facts}</span></div><h2><a href="courses/{cid}/">{escape(course["title"])}</a></h2>{desc}{counts}<div class="card-actions">{links}<a class="text-link" href="courses/{cid}/">Open course</a></div></article>')
-    major_options = ''.join(f'<option value="{m["id"]}">{escape(m["title"])} ({m["id"].upper()})</option>' for m in majors)
-    department_options = ''.join(f'<option value="{code}">{escape(title)} ({code})</option>' for code,title in departments.items())
-    content = f'''<section class="page-intro"><h1>Courses</h1><p>Syllabi, old exams, and course materials.</p></section>
-<form class="filters" id="catalog-filters" role="search" hidden><label class="search-field"><span>Find a course or resource</span><input id="search" type="search" placeholder="ICS108, programming, midterm…"></label><label><span>Major</span><select id="major-filter"><option value="all">All majors</option>{major_options}</select></label><label><span>Department</span><select id="department-filter"><option value="all">All departments</option>{department_options}</select></label><label><span>Resources</span><select id="availability-filter"><option value="all">All courses</option><option value="syllabi">Syllabi</option><option value="exams">Old exams</option><option value="quizzes">Old quizzes</option><option value="practice">Interactive exams</option><option value="coursework">Coursework</option><option value="materials">Materials</option></select></label></form>
-<div class="results-bar"><p id="result-count" role="status">{len(cards)} courses</p><button id="reset-filters" class="text-button" type="button" hidden>Reset filters</button></div><section id="resource-results" class="course-section" hidden></section><div id="course-grid" class="course-grid">{"".join(cards)}</div><p id="empty-state" class="empty-state" hidden>No courses match these filters.</p>'''
+        summary = card_summary(course)
+        has = f'<span class="card-has">{escape(summary)}</span>' if summary else ''
+        cards.append(f'<a class="course-card dpt" data-dept="{course["department"]}" data-course="{cid}" href="courses/{cid}/"><span class="course-code">{course["code"]}</span><span class="card-title">{escape(course["title"])}</span>{has}</a>')
+
+    major_chips = filter_chip('major', 'all', 'All majors', checked=True) + ''.join(
+        filter_chip('major', m['id'], m['title']) for m in majors)
+    department_chips = filter_chip('department', 'all', 'All', checked=True) + ''.join(
+        filter_chip('department', code, code, dept=code, title=title) for code, title in departments.items() if code in used)
+    flags = ''.join(filter_chip('has', value, label, kind='checkbox')
+                    for value, label in [('exams', 'Old exams'), ('practice', 'Interactive practice'), ('slides', 'Slides'), ('syllabi', 'A syllabus')])
+    content = f'''<h1 class="visually-hidden">KFUPM courses</h1>
+<form class="catalog-filters" id="catalog-filters" role="search" hidden><div class="find-row"><input id="search" type="search" placeholder="Course code, name or file" aria-label="Find a course or resource" autocomplete="off"><button type="button" class="button" id="filter-toggle" aria-expanded="false" aria-controls="filter-panel">Filters</button></div>
+<div class="filter-panel" id="filter-panel" hidden><fieldset><legend>Major</legend><div class="chips">{major_chips}</div></fieldset><fieldset><legend>Department</legend><div class="chips">{department_chips}</div></fieldset><fieldset><legend>Only courses with</legend><div class="chips">{flags}</div></fieldset><div class="panel-foot"><button type="button" class="button" id="reset-filters">Reset filters</button><button type="button" class="button primary" id="filter-done">Show {len(cards)} courses</button></div></div></form>
+<div id="active-filters" class="chips"></div><div id="resume-slot"></div><div id="pins" class="pins" hidden></div>
+<div class="results-bar"><h2>Courses</h2><p id="result-count" role="status">{len(cards)} courses</p></div><section id="resource-results" class="course-section" hidden></section><div id="course-grid" class="course-grid">{"".join(cards)}</div><p id="empty-state" class="notice" hidden>No course matches. Try a shorter code such as 202, or <button type="button" class="text-button" id="clear-search">clear the search and filters</button>.</p>'''
     return content, index
 
 
@@ -1193,7 +1364,7 @@ def course_description(course):
     facts = course_facts(course)
     lead = f'{course["code"]} {course["title"]} at KFUPM'
     if facts:
-        return seo.trim(f'{lead}: ' + ', '.join(facts) + '. Part of the unofficial student archive of KFUPM course materials.', 158)
+        return seo.trim(f'{lead}: ' + ', '.join(facts) + '. From Muaath KFUPM Archive (MKA).', 158)
     return seo.trim(f'{lead}: course page with the official bulletin link. Syllabi and exams are added as they are archived.', 158)
 
 
@@ -1360,15 +1531,46 @@ def exam_static_page(root, course, exam, base):
 
 
 def feedback_link(site):
-    """Footer link to the feedback form; shown only once data/site.json has a feedback_url."""
+    """Menu link to the feedback form; shown only once data/site.json has a feedback_url."""
     link = site.get('feedback_url')
     return f'<a href="{escape(link)}" target="_blank" rel="noopener">Send feedback</a>' if link else ''
 
 
 def service_worker(root, assets, stamp):
-    core = ['./', *assets.values(), 'assets/fonts/latin-modern-regular.woff2', 'assets/kfupm-seal.png', 'search-index.json', 'majors.json']
+    core = ['./', *assets.values(), 'assets/fonts/ibm-plex-sans-latin-400-normal.woff2',
+            'assets/fonts/ibm-plex-sans-latin-600-normal.woff2', 'search-index.json', 'majors.json']
     template = (root/'assets'/'sw.template.js').read_text(encoding='utf-8')
     return template.replace('__VERSION__', stamp).replace('__CORE__', json.dumps(core))
+
+
+CATALOG_PAGES = ('catalog', 'exam', 'course', 'statistics', 'department', 'major', 'exam-hub', 'exam-static')
+
+
+def navigation(page, site, base):
+    """(top navigation, hidden menu, phone tab bar). Saved and the account live in the menu, not the bar."""
+    current = 'catalog' if page in CATALOG_PAGES else page
+
+    def link(name, href, label, extra=''):
+        here = ' aria-current="page"' if current == name else ''
+        return f'<a href="{href}"{here}{extra}>{label}</a>'
+
+    instructors_link = link('instructors', base + 'instructors/', 'Instructors') if site.get('has_instructors') else ''
+    courses = link('catalog', base or './', 'Courses')
+    top = courses + instructors_link + link('compare', base + 'compare/', 'Compare majors')
+    menu = ''.join((
+        link('compare', base + 'compare/', 'Compare majors', ' class="menu-phone"'),
+        link('saved', base + 'saved/', 'Saved'),
+        link('mistakes', base + 'mistakes/', 'Mistakes', ' hidden data-needs-mistakes'),
+        link('my-courses', base + 'my-courses/', 'My courses', ' data-dev-only'),
+        link('completion', base + 'completion/', 'Completion', ' data-dev-only'),
+        link('department', base + 'departments/', 'Departments'),
+        link('major', base + 'majors/', 'Majors'),
+        f'<a href="{escape(site["telegram_url"])}" target="_blank" rel="noopener">Contact me on Telegram</a>',
+        feedback_link(site),
+    ))
+    tabs = (courses + '<button type="button" data-search>Search</button>' + instructors_link
+            + '<button type="button" data-menu aria-expanded="false" aria-controls="site-menu">More</button>')
+    return top, menu, tabs
 
 
 def shell(root, assets, page, title, content, site, base='', data=None, canonical='', desc=None, noindex=False, crumbs=None, nodes=()):
@@ -1388,17 +1590,8 @@ def shell(root, assets, page, title, content, site, base='', data=None, canonica
         scripts = f'<script defer src="{base}assets/vendor/marked.umd.js"></script><script src="{base}{assets["MATH_CONFIG"]}"></script><script id="mathjax-script" defer src="{base}assets/vendor/mathjax-tex-svg.js"></script><script defer src="{base}{assets["REPORT"]}"></script><script defer src="{base}{assets["EXAM"]}"></script>'
     if page in STUDY_PAGES:
         scripts += f'<script defer src="{base}{assets["STUDY"]}"></script>'
-    nav_links = (
-        ('catalog', base or './', 'Courses'),
-        ('my-courses', base+'my-courses/', 'My courses'),
-        ('mistakes', base+'mistakes/', 'Mistakes'),
-        *((('instructors', base+'instructors/', 'Instructors'),) if site.get('has_instructors') else ()),
-        ('compare', base+'compare/', 'Compare Majors'),
-        ('saved', base+'saved/', 'Saved'),
-        ('completion', base+'completion/', 'Completion'),
-    )
-    nav = ''.join(f'<a {"aria-current=page" if page==name or page in ("exam","course","statistics","department","major","exam-hub","exam-static") and name=="catalog" else ""}{" data-dev-only" if name in DEV_ONLY_PAGES else ""}{" hidden data-needs-mistakes" if name=="mistakes" else ""} href="{href}">{label}</a>' for name,href,label in nav_links)
-    tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'UNIVERSITY':escape(site['university_name']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'CONTENT':content,'TELEGRAM':escape(site['telegram_url']),'BOOT':json_script(data or {}),'SCRIPTS':scripts,'FEEDBACK':feedback_link(site),'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
+    nav, menu, tabs = navigation(page, site, base)
+    tokens = {'TITLE':escape(title),'SITE_NAME':escape(site['title']),'DESCRIPTION':escape(desc),'ROOT':base,'DATA_ROOT':base or './','CANONICAL':escape(canonical),'PAGE':page,'OGIMAGE':escape(site['url'].rstrip('/')+'/assets/social-card.png'),'JSONLD':json_script(metadata),'ANALYTICS':analytics,'VERIFICATION':verification,'NAV':nav,'MENU':menu,'TABS':tabs,'CONTENT':content,'BOOT':json_script(data or {}),'SCRIPTS':scripts,'ROBOTS':'<meta name="robots" content="noindex,follow">' if noindex else ''}
     tokens.update(assets)
     template = (root/'layouts/base.html').read_text(encoding='utf-8')
     return re.sub(r'\{\{([A-Z_]+)\}\}', lambda match:tokens[match[1]], template)
@@ -1424,6 +1617,43 @@ def fingerprint_assets(output):
     return paths
 
 
+def course_extra(cid, plans, opens, current, checked, offerings, current_sections, history, directory):
+    """Everything on a course page that does not come from the course itself."""
+    base = '../../'
+    majors = {}
+    for plan in plans:
+        for item in plan['courses']:
+            if item['id'] == cid:
+                majors.setdefault(plan['title'], item['semester'].replace(' · Semester ', ', semester '))
+    extra = {'term': current, 'opens': opens.get(cid, []), 'majors': sorted(majors.items())}
+    if current in offerings:
+        now = current_sections.get(cid, [])
+        labs = [row for row in now if 'Lab' in (row.get('type') or '')]
+        lectures = [row for row in now if row not in labs]
+        if lectures:
+            extra['lectures'] = instructors.course_sections(lectures, current, checked, directory, base)
+            extra['lecture_count'] = len(lectures)
+        if labs:
+            extra['labs'] = instructors.course_sections(labs, current, checked, directory, base, anchor='lab-sections', heading='Lab sections')
+            extra['lab_count'] = len(labs)
+        teaching = {}
+        for row in now:
+            for raw in row.get('instructors') or []:
+                if name := instructors.display_name(raw or ''):
+                    teaching.setdefault(name, []).append(row.get('section') or '')
+        lines = []
+        for name, numbers in sorted(teaching.items()):
+            slug = directory.slug(name)
+            who = f'<a href="{base}instructors/{slug}/">{escape(name)}</a>' if slug else escape(name)
+            lines.append(f'<li>{who}<span class="meta">{escape(", ".join(sorted(numbers)))}</span></li>')
+        if lines:
+            extra['teaching'] = f'<ul class="major-list">{"".join(lines)}</ul>'
+    earlier = {term: rows for term, rows in history.get(cid, {}).items() if term != current}
+    if earlier:
+        extra['history'] = instructors.course_history(earlier, directory, base, anchor='earlier-terms', heading='Earlier terms')
+    return extra
+
+
 def build(root=ROOT):
     site, departments, courses, majors, plans = load(root)
     current = current_term(courses, site)
@@ -1439,6 +1669,11 @@ def build(root=ROOT):
     for term, rows in offerings.items():
         for section in rows:
             history[section['code'].lower()][term].append(section)
+    opens = defaultdict(list)
+    for cid, course in sorted(courses.items(), key=lambda item: (item[1]['department'], int(item[1]['number']))):
+        if not special_course(course['title']) and cid not in hidden:
+            for needed in course.get('prerequisites', []):
+                opens[needed].append(cid)
     destination = root/'dist'
     output = root/'dist.new'
     if output.exists():
@@ -1489,7 +1724,7 @@ def build(root=ROOT):
                '<div id="my-courses-view"><p class="notice">Loading your courses…</p></div>')
     (output/'my-courses/index.html').write_text(shell(root,assets,'my-courses','My courses',my_page,site,'../',profile,'my-courses/',desc='Your courses with practice, old exams, exam countdowns and daily goals.',noindex=True),encoding='utf-8')
     (output/'mistakes').mkdir()
-    mistakes = ('<section class="page-intro"><h1>Mistakes</h1><p>Questions you answered wrong in old exams and Infinite Questions. They stay here until you answer them correctly twice in a row.</p></section>'
+    mistakes = ('<section class="page-intro"><h1>Mistakes</h1><p>Questions you answered wrong in old exams and Endless Practice. They stay here until you answer them correctly twice in a row.</p></section>'
                 '<div id="mistakes-view"><p class="notice">Loading your mistakes…</p></div>')
     (output/'mistakes/index.html').write_text(shell(root,assets,'mistakes','Mistakes',mistakes,site,'../',{'courses':study},'mistakes/',desc='Review and retake the exam questions you missed.',noindex=True),encoding='utf-8')
     (output/'completion').mkdir()
@@ -1510,8 +1745,8 @@ def build(root=ROOT):
             for row in rows:
                 if 'zip_of' in row:
                     write_zip(source/row['zip_of'], path/row['file'])
-        sections = instructors.course_sections(current_sections[cid], current, checked, directory, '../../') if current in offerings else ''
-        content = course_page(course,courses,sections)
+        extra = course_extra(cid, plans, opens, current, checked, offerings, current_sections, history, directory)
+        content = course_page(course, courses, extra)
         title = course['code']+' · '+course['title']
         course_date = (seo.newest(dates, f'archive/courses/{cid[:-3]}/{cid[-3:]}/') if dates else None) or data_date
         course_url = f'{site_url}courses/{cid}/'

@@ -321,9 +321,14 @@
     const review=links.length?`<nav class="wrong-review" aria-label="Review incorrect questions"><h3>Review incorrect questions</h3><div>${links.join('')}</div></nav>${mistakes}`:'';
     return `<section class="score-summary" id="score" tabindex="-1"><h2>Score · ${counts.correct} / ${items.length}</h2><p>${Math.round(counts.correct/items.length*100)}% · <span class="result-correct">${counts.correct} correct</span> · <span class="result-incorrect">${counts.incorrect} incorrect</span> · ${counts.unanswered} unanswered</p>${review}</section>`;
   }
+  // A running attempt shows one question at a time unless the student prefers one page.
+  const VIEW_KEY='kfupm-exam-view';
   function showMCQ(config,items,attempt,storeId) {
     clearInterval(timer);
     let showSheet=false;
+    let view=attempt.submitted?'all':readCache(VIEW_KEY,'one')==='all'?'all':'one';
+    let current=Math.max(0,items.findIndex(item=>item.id&&item.id===query.get('q')));
+    attempt.flags||={};
     const sheetLink=formulaSheet ? `<a href="${formulaSheet}" target="_blank" rel="noopener">Open PDF in a new tab</a>` : '';
     function finish() {
       if (attempt.submitted) return;
@@ -345,7 +350,9 @@
         (config.exam?references(config.exam):'')+
         `<div class="exam-bar"><div><span class="exam-clock" id="exam-clock" role="timer">${config.review?'Review':attempt.submitted?'Submitted':attempt.deadline?'':'Untimed'}</span><span id="exam-progress" class="meta">${config.review?`${total} to review`:`${answered()} / ${total} answered`}</span></div><div class="exam-bar-actions">${sheetControls}${retakeAction}</div></div>
         ${attempt.submitted&&!config.review?scoreReview(items,attempt.answers):''}
-        <div class="exam-workspace"><form class="question-paper" id="question-paper">${items.map((item,index)=>{
+        <div class="exam-view-tools" role="group" aria-label="How to show the questions"><button type="button" class="button small" data-view="one">One at a time</button><button type="button" class="button small" data-view="all">All on one page</button></div>
+        <nav class="question-map" id="question-map" aria-label="Questions"${total>40?' data-long="true"':''}>${items.map((_,index)=>`<button type="button" data-go="${index}">${index+1}</button>`).join('')}</nav>
+        <div class="exam-workspace"><div class="paper-column"><form class="question-paper" id="question-paper">${items.map((item,index)=>{
           const {question,base}=item;
           const order=attempt.orders[index];
           const chosen=attempt.answers[index];
@@ -355,7 +362,7 @@
           const hints=(question.hints||[]).map(text=>markdown(text,base)).join('');
           return `<section class="exam-question${status?` result-${status}`:''}" id="question-${index+1}" tabindex="-1">${questionHead(`<h2>Question ${index+1}${question.section?` <small>· Section ${escape(question.section)}</small>`:''}</h2>`,index)}<div class="markdown exam-prompt" dir="auto" id="prompt-${index}">${markdown(question.question_text,base)}</div><fieldset aria-labelledby="prompt-${index}">${options}</fieldset>
             ${config.review?`<p class="answer-feedback">${reviewNote(item)}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}`:attempt.submitted?`<p class="answer-feedback">${status}</p>${explanation?`<div class="markdown explanation" dir="auto">${explanation}</div>`:''}`:attempt.deadline?'':`<details class="solution"><summary>Reveal answer</summary><div class="markdown revealed-answer" dir="auto">${markdown(question.options[question.correct_index],base)}</div>${explanation?`<div class="markdown" dir="auto">${explanation}</div>`:''}</details>${hints?`<details class="solution"><summary>Hints</summary><div class="markdown" dir="auto">${hints}</div></details>`:''}`}</section>`;
-        }).join('')}</form>${formulaSheet?`<aside class="formula-panel course-section" id="formula-panel" aria-label="Formula sheet" ${showSheet?'':'hidden'}><h2>Formula sheet</h2>${sheetLink}<a href="${formulaSheet}" target="_blank" rel="noopener"><img loading="lazy" src="${formulaPreview}" alt="${course.code} formula sheet"></a></aside>`:''}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button>${attempt.submitted||!attempt.deadline?'<button id="print-solution" class="button quiet">Print model solution</button>':''}</div>`;
+        }).join('')}</form><div class="step-buttons"><button type="button" class="button" data-step="-1">Previous</button><button type="button" class="button primary" data-step="1">Next question</button></div></div>${formulaSheet?`<aside class="formula-panel course-section" id="formula-panel" aria-label="Formula sheet" ${showSheet?'':'hidden'}><h2>Formula sheet</h2>${sheetLink}<a href="${formulaSheet}" target="_blank" rel="noopener"><img loading="lazy" src="${formulaPreview}" alt="${course.code} formula sheet"></a></aside>`:''}</div><div class="card-actions exam-print"><button id="print-exam" class="button quiet">Print questions</button>${attempt.submitted||!attempt.deadline?'<button id="print-solution" class="button quiet">Print model solution</button>':''}</div>`;
       const sheetToggle=host.querySelector('.formula-toggle');
       if (sheetToggle) {
         const panel=document.getElementById('formula-panel');
@@ -378,8 +385,50 @@
         attempt.answers[Number(event.target.name.slice(1))]=Number(event.target.value);
         persist();
         document.getElementById('exam-progress').textContent=`${answered()} / ${total} answered`;
+        paint();
       };
       form.onclick=clickChoice;
+      const map=document.getElementById('question-map');
+      const questions=[...form.querySelectorAll('.exam-question')];
+      const steps=[...host.querySelectorAll('[data-step]')];
+      function paint() {
+        form.classList.toggle('paged',view==='one');
+        questions.forEach((question,index)=>question.classList.toggle('current',index===current));
+        [...map.children].forEach((button,index)=>{
+          const chosen=attempt.answers[index];
+          const status=attempt.submitted&&!config.review?answerStatus(items[index].question,chosen):'';
+          const flagged=Boolean(attempt.flags[index]);
+          button.classList.toggle('answered',status?status==='correct':chosen!==null&&!config.review);
+          button.classList.toggle('wrong',status==='incorrect');
+          button.classList.toggle('flagged',flagged);
+          if (view==='one'&&index===current) button.setAttribute('aria-current','true'); else button.removeAttribute('aria-current');
+          button.setAttribute('aria-label',`Question ${index+1}${status?`, ${status}`:chosen!==null&&!config.review?', answered':''}${flagged?', flagged':''}`);
+        });
+        steps[0].disabled=current===0; steps[1].disabled=current===total-1;
+        for (const button of host.querySelectorAll('[data-view]')) button.setAttribute('aria-pressed',String(button.dataset.view===view));
+      }
+      function go(index) {
+        current=Math.max(0,Math.min(total-1,index));
+        paint();
+        if (view==='all') questions[current].scrollIntoView({block:'start'});
+        else if (questions[current].getBoundingClientRect().top<0) map.scrollIntoView({block:'start'});
+      }
+      map.onclick=event=>{ const button=event.target.closest('[data-go]'); if (button) go(Number(button.dataset.go)); };
+      steps.forEach(button=>{ button.onclick=()=>go(current+Number(button.dataset.step)); });
+      for (const button of host.querySelectorAll('[data-view]')) button.onclick=()=>{
+        view=button.dataset.view; writeCache(VIEW_KEY,view); paint();
+      };
+      for (const link of host.querySelectorAll('.wrong-review a')) link.addEventListener('click',()=>{ current=Number(link.hash.slice(10))-1; paint(); });
+      // Keys for one-at-a-time: A to E picks a choice, the arrows move. Never while typing or in a dialog.
+      document.onkeydown=event=>{
+        if (view!=='one'||event.ctrlKey||event.metaKey||event.altKey||!form.isConnected) return;
+        const target=event.target;
+        if (/^(INPUT|TEXTAREA|SELECT)$/.test(target.tagName)||document.querySelector('.modal, .palette:not([hidden])')) return;
+        const choice=event.key.length===1?'abcde'.indexOf(event.key.toLowerCase()):-1;
+        if (choice>=0) questions[current].querySelectorAll('input[type=radio]')[choice]?.click();
+        else if (event.key==='ArrowRight') go(current+1);
+        else if (event.key==='ArrowLeft') go(current-1);
+      };
       const submitButton=document.getElementById('submit-exam');
       if (submitButton) submitButton.onclick=submit;
       const retake=document.getElementById('retake');
@@ -401,6 +450,20 @@
         timer=setInterval(tick,250); tick();
       }
       mountTools(host,i=>({item:items[i],number:i+1,chosen:()=>attempt.answers[i],review:config.review}));
+      if (!attempt.submitted) questions.forEach((question,index)=>{
+        const flag=document.createElement('button');
+        flag.type='button'; flag.className='button quiet flag-toggle';
+        const show=()=>{
+          const on=Boolean(attempt.flags[index]);
+          flag.textContent=on?'Flagged':'Flag';
+          flag.setAttribute('aria-pressed',String(on));
+          question.classList.toggle('flagged',on);
+        };
+        flag.onclick=()=>{ if (attempt.flags[index]) delete attempt.flags[index]; else attempt.flags[index]=true; persist(); show(); paint(); };
+        show();
+        question.querySelector('.question-tools')?.append(flag);
+      });
+      paint();
       focusLinked(items);
       typeset(host).catch(console.error);
     }
@@ -442,7 +505,7 @@
   async function setup(mode) {
     const exams=course.exams.filter(exam=>exam.files.mcq);
     const chapter=mode==='chapter';
-    const heading=chapter?'Exam by Chapter':'Custom Exam';
+    const heading=chapter?'Exam by chapter':'Custom exam';
     const pools=chapter?chapterPools(course.exams):new Map();
     const storeId=`builder:${mode}`;
     const prior=saved[storeId];
@@ -501,7 +564,7 @@
         const pool=[...uniqueQuestions(filtered).values()];
         if (count>pool.length) throw new Error(`This selection has ${pool.length} questions.`);
         const items=shuffle(pool).slice(0,count||pool.length);
-        const config={title:selected?selected.title:'Custom Exam',minutes};
+        const config={title:selected?selected.title:'Custom exam',minutes};
         const attempt=createAttempt(items,minutes);
         saveAttempt(storeId,config,attempt);
         showMCQ(config,items,attempt,storeId);
@@ -511,7 +574,7 @@
 
   }
   async function setupInfinite() {
-    const heading='Infinite Questions';
+    const heading='Endless Practice';
     const exams=course.exams.filter(exam=>exam.files.mcq);
     const typeOf=exam=>exam.term==='undated'?(exam.assessment.startsWith('final')?'final':'midterm'):exam.assessment.startsWith('quiz')?'quiz':exam.assessment;
     const types=[...new Set(exams.map(typeOf))].sort();
@@ -719,7 +782,7 @@
     const records=store.mistakes({course:course.id,exam:exam||undefined,chapterSet:split>=0?chapter.slice(0,split):undefined,chapter:split>=0?chapter.slice(split+1):''});
     const retake=query.get('retake')==='1';
     const heading=retake?'Retake mistakes':'Mistakes review';
-    if (!records.length) { emptyNotice(heading,'No open mistakes here. Questions you answer wrong in exams or Infinite Questions are collected for review.'); return; }
+    if (!records.length) { emptyNotice(heading,'No open mistakes here. Questions you answer wrong in exams or Endless Practice are collected for review.'); return; }
     const items=records.map(record=>byKey.get(record.key)).filter(Boolean);
     if (!items.length) { emptyNotice(heading,'The saved mistakes no longer match the archived questions.'); return; }
     remember(heading);
@@ -748,10 +811,10 @@
   }
   async function init() {
     const mode=query.get('mode');
-    if (mode==='infinite') { remember('Infinite Questions'); await setupInfinite(); return; }
+    if (mode==='infinite') { remember('Endless Practice'); await setupInfinite(); return; }
     if (mode==='mistakes') { await mistakesMode(); return; }
     if (mode==='saved') { await savedMode(); return; }
-    if (mode==='chapter'||mode==='custom') { remember(mode==='chapter'?'Exam by Chapter':'Custom Exam'); await setup(mode); return; }
+    if (mode==='chapter'||mode==='custom') { remember(mode==='chapter'?'Exam by chapter':'Custom exam'); await setup(mode); return; }
     const key=query.get('exam');
     const format=query.get('format')||'mcq';
     const exam=examByKey.get(key);
