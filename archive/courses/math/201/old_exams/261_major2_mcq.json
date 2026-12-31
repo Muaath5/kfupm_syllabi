@@ -1,0 +1,183 @@
+[
+  {
+    "question_text": "[![An equation of the plane passing through the points 3,−1,2 , 2,1,5 , and 1,−2,−2 is](assets/261_major2/q01-prompt.2x.webp)](assets/261_major2/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/261_major2/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/261_major2/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/261_major2/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/261_major2/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/261_major2/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Which of the following equations does NOT represent a real quadric surface?](assets/261_major2/q02-prompt.2x.webp)](assets/261_major2/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/261_major2/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/261_major2/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/261_major2/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/261_major2/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/261_major2/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Consider the function 8 f x,y = . 1 + 2x2 + y2 The level curve corresponding to c = 2 is](assets/261_major2/q03-prompt.2x.webp)](assets/261_major2/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/261_major2/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/261_major2/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/261_major2/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/261_major2/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/261_major2/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Consider the function ⎧ x2 + 2xy2 + y2 ⎨ , x,y ̸= 0,0 , f x,y = x2 + y2 ⎩L, x,y = 0,0 . The value of L that makes f continuous at 0,0 is](assets/261_major2/q04-prompt.2x.webp)](assets/261_major2/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/261_major2/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/261_major2/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/261_major2/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/261_major2/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/261_major2/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Let ︁ x3 y3 ︁1/3 f x,y = + . Then f 0,0 + f 0,0 = x y](assets/261_major2/q05-prompt.2x.webp)](assets/261_major2/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/261_major2/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/261_major2/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/261_major2/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/261_major2/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/261_major2/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Consider the function ⎧ 3x2y ⎨ , x,y ̸= 0,0 , x4 y2 f x,y = + ⎩0, x,y = 0,0 . Which of the following statements is FALSE?](assets/261_major2/q06-prompt.2x.webp)](assets/261_major2/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/261_major2/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/261_major2/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/261_major2/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/261_major2/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/261_major2/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![The radius and height of a right circular cylinder are measured to be 3 cm and 10 cm, respectively. If the maximum error in each measurement is 0.10 cm, then the approximate maximum propagated error i](assets/261_major2/q07-prompt.2x.webp)](assets/261_major2/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/261_major2/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/261_major2/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/261_major2/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/261_major2/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/261_major2/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Let w = f x,y , where f is differentiable, x = u − v, and y = v − u. Then ∂w ∂w + = ∂u ∂v](assets/261_major2/q08-prompt.2x.webp)](assets/261_major2/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/261_major2/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/261_major2/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/261_major2/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/261_major2/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/261_major2/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Suppose that w is defined by √ √ w = x − y − y − z, x y z. Then ∂w ∂w + = ∂x ∂y](assets/261_major2/q09-prompt.2x.webp)](assets/261_major2/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/261_major2/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/261_major2/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/261_major2/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/261_major2/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/261_major2/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "no_shuffle": true
+  },
+  {
+    "question_text": "[![Consider the function √︁ f x,y,z = x2 + y2 + z2. Which of the following statements is TRUE?](assets/261_major2/q10-prompt.2x.webp)](assets/261_major2/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/261_major2/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/261_major2/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/261_major2/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/261_major2/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/261_major2/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![In the three-dimensional coordinate system, which of the following is/are FALSE? I Two distinct planes in space are either parallel or intersect in a line. II If two lines are each parallel to the sam](assets/261_major2/q11-prompt.2x.webp)](assets/261_major2/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/261_major2/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/261_major2/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/261_major2/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/261_major2/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/261_major2/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Let f x,y,z = e−xsin yz . Then ︂ π ︂ f 0,0,1 + f 0, ,2 = xy yx 2](assets/261_major2/q12-prompt.2x.webp)](assets/261_major2/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/261_major2/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/261_major2/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/261_major2/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/261_major2/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/261_major2/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Consider the function x2y y2 f x,y = + − 4y + 3. At how many distinct points x,y are both first partial derivatives of f equal to zero?](assets/261_major2/q13-prompt.2x.webp)](assets/261_major2/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/261_major2/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/261_major2/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/261_major2/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/261_major2/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/261_major2/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Let f x,y be differentiable at 0,0 , and suppose its maximum directional derivative at 0,0 is 3. If g u,v = f 2u − v,u + 2v , then the maximum directional derivative of g at 0,0 is](assets/261_major2/q14-prompt.2x.webp)](assets/261_major2/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/261_major2/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/261_major2/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/261_major2/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/261_major2/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/261_major2/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![The surface consisting of all points equidistant from the point 0,0,3 and the plane z = −1 is](assets/261_major2/q15-prompt.2x.webp)](assets/261_major2/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/261_major2/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/261_major2/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/261_major2/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/261_major2/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/261_major2/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  }
+]

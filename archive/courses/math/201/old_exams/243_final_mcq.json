@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "[![Q 24. sec. 14.1 e y 4 dxdy = x2 + y2 1 0](assets/243_final/q01-prompt.2x.webp)](assets/243_final/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/243_final/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/243_final/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/243_final/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/243_final/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/243_final/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![Q. 63 sec. 14.1 1 2 4ey2 dydx = 0 2x](assets/243_final/q02-prompt.2x.webp)](assets/243_final/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/243_final/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/243_final/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/243_final/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/243_final/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/243_final/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![Q. 56 sec. 14.2 The average value of f x,y = sin x+y over the rectangular region with vertices 0,0 , π,0 , π,π and 0,π is equal to](assets/243_final/q03-prompt.2x.webp)](assets/243_final/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/243_final/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/243_final/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/243_final/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/243_final/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/243_final/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![Q. 25 sec. 14.2 The volume of the solid bounded by z = 8 1 − xy , z = 0, y = x, y = 1 and x = 0 is equal to](assets/243_final/q04-prompt.2x.webp)](assets/243_final/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/243_final/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/243_final/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/243_final/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/243_final/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/243_final/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![Q. 35 sec. 14.2 The volume of the solid region bounded above by the paraboloid z = 4 − x2 − y2 and the plane z = 4 − 2x is equal to](assets/243_final/q05-prompt.2x.webp)](assets/243_final/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/243_final/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/243_final/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/243_final/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/243_final/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/243_final/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![Q. 27 sec. 14.3 √ √ 2 x 2 2 8−x2 x2 + y2dydx + x2 + y2dydx = 0 0 2 0](assets/243_final/q06-prompt.2x.webp)](assets/243_final/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/243_final/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/243_final/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/243_final/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/243_final/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/243_final/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![≃ Q. 31 sec. 14.7 The volume of the solid inside the sphere x2 + y2 + z2 = 4, outside the cone z = x2 + y2, and above the xy-plane is](assets/243_final/q07-prompt.2x.webp)](assets/243_final/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/243_final/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/243_final/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/243_final/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/243_final/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/243_final/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![≃ Q. 15 x2+y2+z2 x−1 2+y2 The volume of the solid inside both = 4 and = 1 is equal to](assets/243_final/q08-prompt.2x.webp)](assets/243_final/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/243_final/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/243_final/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/243_final/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/243_final/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/243_final/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![Q. 7 sec. 14.6 4 1 x 2z e−x2 dydxdz = 1 0 0](assets/243_final/q09-prompt.2x.webp)](assets/243_final/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/243_final/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/243_final/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/243_final/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/243_final/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/243_final/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![≃ Q. 8 Sec. 13.10 3 The minimum value of f x,y = x + y + 1 subject to the constraint 2 x2y = 6 is equal to](assets/243_final/q10-prompt.2x.webp)](assets/243_final/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/243_final/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/243_final/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/243_final/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/243_final/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/243_final/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![≃ Example 1, sec. 13.9 A rectangular box is resting on the xy-plane with one vertex at the origin and its opposite vertex lying in the plane 5x+3y+2z = 30. The maximum possible volume of the box is eq](assets/243_final/q11-prompt.2x.webp)](assets/243_final/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/243_final/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/243_final/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/243_final/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/243_final/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/243_final/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q. 40 sec. 13.8 Let f x,y = x2 + xy, and R = x,y : x ≤ 2, y ≤ 1 . If M and m represent respectively the absolute maximum and absolute minimum of f over R, then m + M =](assets/243_final/q12-prompt.2x.webp)](assets/243_final/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/243_final/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/243_final/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/243_final/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/243_final/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/243_final/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q. 83 review The graph of the function 1 1 f x,y = xy + + x y has](assets/243_final/q13-prompt.2x.webp)](assets/243_final/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/243_final/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/243_final/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/243_final/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/243_final/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/243_final/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q. 51 sec. 13.7 x2 4y2 z2 Let P a,b,c , with a 0 be the point on the ellipsoid + + = 9 where the tangent plane is perpendicular to the line L : x = 2 − 4t, y = 1 + 8t, z = 3 − 2t. Then a + b + c =](assets/243_final/q14-prompt.2x.webp)](assets/243_final/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/243_final/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/243_final/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/243_final/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/243_final/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/243_final/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q. 35 Sec. 13.6 The maximum value of the directional derivative of f x,y,z = x2 + y2 + z2 at the point P 1,4,2 is](assets/243_final/q15-prompt.2x.webp)](assets/243_final/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/243_final/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/243_final/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/243_final/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/243_final/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/243_final/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q. 58 sec. 13.2 sin x2 + y2 lim = x2 + y2 x,y → 0,0](assets/243_final/q16-prompt.2x.webp)](assets/243_final/q16-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 16](assets/243_final/q16-choice1.2x.webp)",
+      "![Choice 2 of question 16](assets/243_final/q16-choice2.2x.webp)",
+      "![Choice 3 of question 16](assets/243_final/q16-choice3.2x.webp)",
+      "![Choice 4 of question 16](assets/243_final/q16-choice4.2x.webp)",
+      "![Choice 5 of question 16](assets/243_final/q16-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![≃ Example 1 sec. 13.1 x2 + y2 − 9 The domain of the function f x,y = is ex+y](assets/243_final/q17-prompt.2x.webp)](assets/243_final/q17-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 17](assets/243_final/q17-choice1.2x.webp)",
+      "![Choice 2 of question 17](assets/243_final/q17-choice2.2x.webp)",
+      "![Choice 3 of question 17](assets/243_final/q17-choice3.2x.webp)",
+      "![Choice 4 of question 17](assets/243_final/q17-choice4.2x.webp)",
+      "![Choice 5 of question 17](assets/243_final/q17-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q. 42 sec. 11.3 The vector component of ⃗u = ⟨8, 2, 0⟩ orthogonal to ⃗v = ⟨2, 1, −1⟩ is](assets/243_final/q18-prompt.2x.webp)](assets/243_final/q18-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 18](assets/243_final/q18-choice1.2x.webp)",
+      "![Choice 2 of question 18](assets/243_final/q18-choice2.2x.webp)",
+      "![Choice 3 of question 18](assets/243_final/q18-choice3.2x.webp)",
+      "![Choice 4 of question 18](assets/243_final/q18-choice4.2x.webp)",
+      "![Choice 5 of question 18](assets/243_final/q18-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![≃ Q. 34 Review The area of the parallelogram that has the vectors ⃗u = ⟨1, 2, 2⟩ and ⃗v = ⟨2, 1, −2⟩ as adjacent sides is equal to](assets/243_final/q19-prompt.2x.webp)](assets/243_final/q19-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 19](assets/243_final/q19-choice1.2x.webp)",
+      "![Choice 2 of question 19](assets/243_final/q19-choice2.2x.webp)",
+      "![Choice 3 of question 19](assets/243_final/q19-choice3.2x.webp)",
+      "![Choice 4 of question 19](assets/243_final/q19-choice4.2x.webp)",
+      "![Choice 5 of question 19](assets/243_final/q19-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Q. 91. sec. 10.3 The slope of the parametric curve x = 2 θ − sinθ , y = 2 1 − cosθ at π the point corresponding to θ = is equal to 6](assets/243_final/q20-prompt.2x.webp)](assets/243_final/q20-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 20](assets/243_final/q20-choice1.2x.webp)",
+      "![Choice 2 of question 20](assets/243_final/q20-choice2.2x.webp)",
+      "![Choice 3 of question 20](assets/243_final/q20-choice3.2x.webp)",
+      "![Choice 4 of question 20](assets/243_final/q20-choice4.2x.webp)",
+      "![Choice 5 of question 20](assets/243_final/q20-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  }
+]

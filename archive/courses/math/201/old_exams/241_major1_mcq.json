@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![Example 2 p: 702 The curve represented by the parametric equations 1 t x = √ and y = ; −1 t ≤ 0 t + 1 t + 1 is given by the rectangular equation](assets/241_major1/q01-prompt.2x.webp)](assets/241_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/241_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/241_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/241_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/241_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/241_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Question 43 p: 707 A possible set of parametric equations for the line through 0,0 and 4,−7 is](assets/241_major1/q02-prompt.2x.webp)](assets/241_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/241_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/241_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/241_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/241_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/241_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Question 38 p: 715 Let C be the curve given by the parametric equations x = cosθ, y = 2sin2θ on 0,2π Let m be the number of points on the curve at which the tangent line is horizontal, and n be the nu](assets/241_major1/q03-prompt.2x.webp)](assets/241_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/241_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/241_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/241_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/241_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/241_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Question 45 p: 716 The parametric curve given by x = 2t + lnt, and y = 2t − lnt is](assets/241_major1/q04-prompt.2x.webp)](assets/241_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/241_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/241_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/241_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/241_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/241_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Similar to Example 4 p: 722 An interval of θ over which the rose curve represented by the polar equation r = sin3θ is traced only once is](assets/241_major1/q05-prompt.2x.webp)](assets/241_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/241_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/241_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/241_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/241_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/241_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Question 64 p: 727 The slope of the tangent line to the graph of r = 2 + 3sinθ at θ = π, is](assets/241_major1/q06-prompt.2x.webp)](assets/241_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/241_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/241_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/241_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/241_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/241_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Similar to Question 13 p: 735 The area of the region interior of r = 2+sinθ and below the polar axis is](assets/241_major1/q07-prompt.2x.webp)](assets/241_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/241_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/241_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/241_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/241_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/241_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Question 45 p: 736 The area of the region that lies inside r = 1 + cosθ and outside r = cosθ is](assets/241_major1/q08-prompt.2x.webp)](assets/241_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/241_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/241_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/241_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/241_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/241_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Question 47 p: 760 Let ⃗v = ⟨a,b⟩ be the vector of magnitude 5 and in the same direction as the vector ⟨−1,2⟩. Then a + b =](assets/241_major1/q09-prompt.2x.webp)](assets/241_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/241_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/241_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/241_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/241_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/241_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Question 71 p:768 The four vertices of a parallelogram ABCD taken in order are A 2,9,1 , B 3,11,4 , C 1,12,a and D 0,b,2 . Then a + b =](assets/241_major1/q10-prompt.2x.webp)](assets/241_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/241_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/241_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/241_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/241_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/241_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Question 28 p: 777 The triangle with vertices −3,0,0 , 0,0,0 and 1,2,3](assets/241_major1/q11-prompt.2x.webp)](assets/241_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/241_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/241_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/241_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/241_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/241_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Question 44 p:777 The vector component of ⃗u = ⟨5,−1,−1⟩ orthogonal to ⃗v = ⟨−1,5,8⟩ is](assets/241_major1/q12-prompt.2x.webp)](assets/241_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/241_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/241_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/241_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/241_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/241_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Question 26 p: 785 The area of the triangle with vertices A 2,−3,4 , B 0,1,2 and C −1,2,0 is](assets/241_major1/q13-prompt.2x.webp)](assets/241_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/241_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/241_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/241_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/241_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/241_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Similar to Example 5 p: 784 Consider the three vectors ⃗u = ⟨1,3,1⟩, ⃗v = ⟨0,6,6⟩ and w⃗ = ⟨−4,0,−4⟩. Then ⃗u · ⃗v × w⃗ =](assets/241_major1/q14-prompt.2x.webp)](assets/241_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/241_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/241_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/241_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/241_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/241_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Question 41 p: 767 If the standard equation of the sphere with center −7,7,6 and tangent to the xy- plane is x−a 2+ y−b 2+ z−c 2 = r2, then a+b+c+r2 =](assets/241_major1/q15-prompt.2x.webp)](assets/241_major1/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/241_major1/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/241_major1/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/241_major1/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/241_major1/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/241_major1/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  }
+]

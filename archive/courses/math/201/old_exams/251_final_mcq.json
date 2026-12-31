@@ -1,0 +1,254 @@
+[
+  {
+    "question_text": "[![π/2 π/2 12 sin y2 dz dy dx = 0 x 2](assets/251_final/q01-prompt.2x.webp)](assets/251_final/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/251_final/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/251_final/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/251_final/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/251_final/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/251_final/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![The maximum value of f x,y = 6xy, where x 0 and y 0, subject to the x2 y2 constraint + = 1 is equal to 4 9](assets/251_final/q02-prompt.2x.webp)](assets/251_final/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/251_final/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/251_final/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/251_final/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/251_final/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/251_final/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Let a,b,c be a point on the line x = 3t + 1,y = t − 1,z = 4t + 2. If the distance from this point to the plane 2x + 2y + z = 2 is 8, then a possible value of a2 + b2 + c2 =](assets/251_final/q03-prompt.2x.webp)](assets/251_final/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/251_final/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/251_final/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/251_final/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/251_final/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/251_final/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![If D is the distance between the point Q 0,−2,2 and the line given by the set of parametric equations x = t, y = 2t − 3, z = 2t, then D =](assets/251_final/q04-prompt.2x.webp)](assets/251_final/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/251_final/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/251_final/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/251_final/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/251_final/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/251_final/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![The point with rectangular coordinates x,y,z = 3,1,2 3 is represented in spherical coordinates by ρ,θ,ϕ =](assets/251_final/q05-prompt.2x.webp)](assets/251_final/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/251_final/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/251_final/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/251_final/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/251_final/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/251_final/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![The area of the region that lies inside r = 1 + cosθ and outside r = cosθ is](assets/251_final/q06-prompt.2x.webp)](assets/251_final/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/251_final/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/251_final/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/251_final/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/251_final/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/251_final/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![∂w If w = x2 + y2 + z2, x = tsins, y = tcoss, z = s t2, then the value of , when ∂t s = 3 and t = 2, is equal to](assets/251_final/q07-prompt.2x.webp)](assets/251_final/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/251_final/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/251_final/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/251_final/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/251_final/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/251_final/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![The surface of a mountain is modeled by the equation 0.001x2 0.004y2 h x,y = 5000 − − A mountain climber is at the point 500, 300, 4390 . Which of the following vectors points in the direction of stee](assets/251_final/q08-prompt.2x.webp)](assets/251_final/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/251_final/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/251_final/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/251_final/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/251_final/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/251_final/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![4x2 2y2 z2 If a,b,c , with a 0, is the point on the surface + − = 100 where the a2 b2 c2 tangent plane is parallel to the yz-plane , then + + =](assets/251_final/q09-prompt.2x.webp)](assets/251_final/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/251_final/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/251_final/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/251_final/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/251_final/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/251_final/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![The graph of the function 2y2 x3 f x,y = 4x − 4xy + − 4y + + 10 has](assets/251_final/q10-prompt.2x.webp)](assets/251_final/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/251_final/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/251_final/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/251_final/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/251_final/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/251_final/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![4x2 4y2 The maximum value of f x,y = + − 8y over the region in the xy-plane 2x2 bounded by the graphs of y = and y = 2 is equal to](assets/251_final/q11-prompt.2x.webp)](assets/251_final/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/251_final/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/251_final/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/251_final/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/251_final/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/251_final/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![If a,b,c is the point on the paraboloid z = x2 + y2 that is closest to the point 3,3,1 , then a3 + b3 + c3 =](assets/251_final/q12-prompt.2x.webp)](assets/251_final/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/251_final/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/251_final/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/251_final/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/251_final/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/251_final/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![x2+y2−z2 The highest point on the curve of intersection of the cone = 0 and the plane x + 4z = 9 is](assets/251_final/q13-prompt.2x.webp)](assets/251_final/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/251_final/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/251_final/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/251_final/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/251_final/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/251_final/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![√ If R = x,y : 0 ≤ x ≤ π, 0 ≤ y ≤ 1 , then 4 2 y cosxdA = 4 R](assets/251_final/q14-prompt.2x.webp)](assets/251_final/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/251_final/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/251_final/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/251_final/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/251_final/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/251_final/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![4 y f x,y dxdy = 0 0](assets/251_final/q15-prompt.2x.webp)](assets/251_final/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/251_final/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/251_final/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/251_final/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/251_final/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/251_final/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![The volume of the solid region bounded by the graphs of the equations x2 y2 z = 4 − − and z = 4 − 2x is equal to](assets/251_final/q16-prompt.2x.webp)](assets/251_final/q16-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 16](assets/251_final/q16-choice1.2x.webp)",
+      "![Choice 2 of question 16](assets/251_final/q16-choice2.2x.webp)",
+      "![Choice 3 of question 16](assets/251_final/q16-choice3.2x.webp)",
+      "![Choice 4 of question 16](assets/251_final/q16-choice4.2x.webp)",
+      "![Choice 5 of question 16](assets/251_final/q16-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![Let f x,y = 2xy and R be the triangular region with vertices 0,0 , −3,−1 , and 0,−1 . Then the average value of f over R is equal to](assets/251_final/q17-prompt.2x.webp)](assets/251_final/q17-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 17](assets/251_final/q17-choice1.2x.webp)",
+      "![Choice 2 of question 17](assets/251_final/q17-choice2.2x.webp)",
+      "![Choice 3 of question 17](assets/251_final/q17-choice3.2x.webp)",
+      "![Choice 4 of question 17](assets/251_final/q17-choice4.2x.webp)",
+      "![Choice 5 of question 17](assets/251_final/q17-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![√ 3/ 2 9−y2 x2 + y2dx dy = 0 y](assets/251_final/q18-prompt.2x.webp)](assets/251_final/q18-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 18](assets/251_final/q18-choice1.2x.webp)",
+      "![Choice 2 of question 18](assets/251_final/q18-choice2.2x.webp)",
+      "![Choice 3 of question 18](assets/251_final/q18-choice3.2x.webp)",
+      "![Choice 4 of question 18](assets/251_final/q18-choice4.2x.webp)",
+      "![Choice 5 of question 18](assets/251_final/q18-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![The volume of the solid region bounded below by the upper nappe of the cone z2 x2 y2 x2 y2 z2 = + and above by the sphere + + = 4 is equal to](assets/251_final/q19-prompt.2x.webp)](assets/251_final/q19-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 19](assets/251_final/q19-choice1.2x.webp)",
+      "![Choice 2 of question 19](assets/251_final/q19-choice2.2x.webp)",
+      "![Choice 3 of question 19](assets/251_final/q19-choice3.2x.webp)",
+      "![Choice 4 of question 19](assets/251_final/q19-choice4.2x.webp)",
+      "![Choice 5 of question 19](assets/251_final/q19-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![√ 3 9−x2 9−x2−y2 x2 + y2 + z2 dz dy dx = 0 0 0](assets/251_final/q20-prompt.2x.webp)](assets/251_final/q20-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 20](assets/251_final/q20-choice1.2x.webp)",
+      "![Choice 2 of question 20](assets/251_final/q20-choice2.2x.webp)",
+      "![Choice 3 of question 20](assets/251_final/q20-choice3.2x.webp)",
+      "![Choice 4 of question 20](assets/251_final/q20-choice4.2x.webp)",
+      "![Choice 5 of question 20](assets/251_final/q20-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "[![Let L be the arc length of the curve represented by the parametric equations π x = ae−tcost, y = ae−tsint, 0 ≤ t ≤ . 2 e−π If L = 4 1 − , then a = 2](assets/251_final/q21-prompt.2x.webp)](assets/251_final/q21-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 21](assets/251_final/q21-choice1.2x.webp)",
+      "![Choice 2 of question 21](assets/251_final/q21-choice2.2x.webp)",
+      "![Choice 3 of question 21](assets/251_final/q21-choice3.2x.webp)",
+      "![Choice 4 of question 21](assets/251_final/q21-choice4.2x.webp)",
+      "![Choice 5 of question 21](assets/251_final/q21-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  }
+]

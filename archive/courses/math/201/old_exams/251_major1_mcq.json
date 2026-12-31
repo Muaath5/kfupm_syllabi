@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![The parametric curve t3 t4 x = , y = 1 + t2 + 3 8 is similar to ex 43, 44 sec](assets/251_major1/q01-prompt.2x.webp)](assets/251_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/251_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/251_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/251_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/251_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/251_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Which of the following sets of parametric equations describe a parabola or any part of a parabola? similar to ex 34, 20, 22, 18 8 sec 10.3](assets/251_major1/q02-prompt.2x.webp)](assets/251_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/251_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/251_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/251_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/251_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/251_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![The parametric curve 2t2 3t4 4t3 x = − 8t, y = − has similar to ex 35, 36 sec](assets/251_major1/q03-prompt.2x.webp)](assets/251_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/251_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/251_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/251_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/251_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/251_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![The area of the triangle with vertices P 0,0,2 , Q 1,0,3 , R −3,2,0 is equal to similar to ex 25 sec 11.4](assets/251_major1/q04-prompt.2x.webp)](assets/251_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/251_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/251_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/251_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/251_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/251_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![The slope of the tangent line to the polar curve r = 2 + 3sin θ at the point corresponding to θ = π is equal to](assets/251_major1/q05-prompt.2x.webp)](assets/251_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/251_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/251_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/251_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/251_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/251_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![2 The polar equation r = can be converted to the rectangular equation 1 + cosθ](assets/251_major1/q06-prompt.2x.webp)](assets/251_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/251_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/251_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/251_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/251_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/251_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![The area of one petal of the rose curve r = 2cos 3 θ is equal to example 1 sec 10.5](assets/251_major1/q07-prompt.2x.webp)](assets/251_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/251_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/251_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/251_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/251_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/251_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![π In the xy-plane, if the vector ⃗u is of magnitude 4 and makes an angle of with the 6 2π positive x-axis, and the vector ⃗u + ⃗v is of magnitude 6 and makes an angle of 3 with the positive x axis, th](assets/251_major1/q08-prompt.2x.webp)](assets/251_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/251_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/251_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/251_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/251_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/251_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![If the points P 1,−2,−k , Q k − 1,1,0 , R 9,10,3k are collinear, then 2k − 1 2 = similar](assets/251_major1/q09-prompt.2x.webp)](assets/251_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/251_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/251_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/251_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/251_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/251_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![⃗u ×⃗v If ⃗u = −1,2,2 , and ⃗v = 0,1,2 , then = ex39,11.1 ∥3⃗v − ⃗u∥ and ex12,11.4](assets/251_major1/q10-prompt.2x.webp)](assets/251_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/251_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/251_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/251_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/251_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/251_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![The area of the region inside the polar curve r = 2sinθ and outside r = 2 1+cosθ is equal to similar to ex 45 sec 10.5](assets/251_major1/q11-prompt.2x.webp)](assets/251_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/251_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/251_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/251_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/251_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/251_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![The projection of ⃗u = 5,−1,−1 onto ⃗v = −1,5,8 is ex 44 sec 11.3](assets/251_major1/q12-prompt.2x.webp)](assets/251_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/251_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/251_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/251_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/251_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/251_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![The number of intersection points between the two polar curves r = 1 − 2 cosθ and r = 3 sin 2θ is similar to ex 51 sec 10.3 Also see Points of Intersection of 731](assets/251_major1/q13-prompt.2x.webp)](assets/251_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/251_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/251_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/251_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/251_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/251_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![The volume of the parallelepiped with adjacent edges ⃗u,⃗v, and w⃗ , where ⃗u = 1,2,1 , and ⃗v × w⃗ = −24,−24,24 , is equal to similar to ex 36 sec 11.4](assets/251_major1/q14-prompt.2x.webp)](assets/251_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/251_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/251_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/251_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/251_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/251_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![If ⃗u and ⃗v are two unit vectors in 3D-space and ⃗ ⃗a = Proj u, b = Proj v, v u ⃗ then ⃗a · b = see ex 46 and 47 sec 11.3](assets/251_major1/q15-prompt.2x.webp)](assets/251_major1/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/251_major1/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/251_major1/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/251_major1/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/251_major1/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/251_major1/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  }
+]

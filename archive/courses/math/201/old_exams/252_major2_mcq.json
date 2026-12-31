@@ -1,0 +1,185 @@
+[
+  {
+    "question_text": "[![If the parametric equations of the line passing through the point 2,3,4 and per- pendicular to the plane given by 3x + 2y − z = 6 are x = 2 + at, y = 3 + bt, z = 4 − t, then a + b =](assets/252_major2/q01-prompt.2x.webp)](assets/252_major2/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/252_major2/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/252_major2/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/252_major2/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/252_major2/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/252_major2/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![x2 2y2 z2 The graph of the equation − + − 4x + 4y − 6z = k, represents](assets/252_major2/q02-prompt.2x.webp)](assets/252_major2/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/252_major2/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/252_major2/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/252_major2/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/252_major2/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/252_major2/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![If z is defined implicitly as a differentiable function of x and y by the equation 3x2z x2y2 2z3 − + + 3yz − 5 = 0, ∂z then is equal to ∂x](assets/252_major2/q03-prompt.2x.webp)](assets/252_major2/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/252_major2/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/252_major2/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/252_major2/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/252_major2/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/252_major2/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![x2 y2 The range of the function f x,y = ln 25 − − is](assets/252_major2/q04-prompt.2x.webp)](assets/252_major2/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/252_major2/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/252_major2/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/252_major2/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/252_major2/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/252_major2/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![ye2xy If the symmetric equations of the normal line to the surface z = at the point 0,2,2 are given by x y − 2 z − 2 = = , 8 b c then b + c =](assets/252_major2/q05-prompt.2x.webp)](assets/252_major2/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/252_major2/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/252_major2/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/252_major2/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/252_major2/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/252_major2/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Consider the function f x,y = x2 + y2 2 , then 3](assets/252_major2/q06-prompt.2x.webp)](assets/252_major2/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/252_major2/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/252_major2/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/252_major2/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/252_major2/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/252_major2/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![The total resistance R in ohms of two resistors connected in parallel is given by 1 1 1 = + . R R R 1 2 By using the differentials dR, the change in R as R is increased from 10 ohms to 1 10.5 ohms and](assets/252_major2/q07-prompt.2x.webp)](assets/252_major2/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/252_major2/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/252_major2/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/252_major2/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/252_major2/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/252_major2/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![x − y lim √ √ = x − y x,y → 0,0](assets/252_major2/q08-prompt.2x.webp)](assets/252_major2/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/252_major2/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/252_major2/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/252_major2/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/252_major2/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/252_major2/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13",
+    "explanation": [
+      "The last page of the paper explains the key: the textbook definition needs a disk around the point inside the function's domain, so the limit does not exist."
+    ]
+  },
+  {
+    "question_text": "[![yex Let f x,y,z = + xlnz, then f 1,1,1 + f 1,1,1 + f 1,1,1 = xzz zxz zzx](assets/252_major2/q09-prompt.2x.webp)](assets/252_major2/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/252_major2/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/252_major2/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/252_major2/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/252_major2/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/252_major2/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![√ The maximum value of the directional derivative of f x,y = y2 − x y at the point 0,3 is equal to](assets/252_major2/q10-prompt.2x.webp)](assets/252_major2/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/252_major2/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/252_major2/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/252_major2/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/252_major2/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/252_major2/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![z2 −2x2 −2y2 If the equation of the tangent plane to the surface = 12 at the point 1,−1,4 is given by x + ay + bz + c = 0, then a + b + c =](assets/252_major2/q11-prompt.2x.webp)](assets/252_major2/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/252_major2/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/252_major2/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/252_major2/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/252_major2/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/252_major2/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![The distance between the point 2,8,4 and the plane 2x + y + z = 5, is equal to](assets/252_major2/q12-prompt.2x.webp)](assets/252_major2/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/252_major2/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/252_major2/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/252_major2/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/252_major2/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/252_major2/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![x2sin2y π The directional derivative of f x,y = at the point 1, in the direction 2 of the vector v = 3i − 4j, is equal to](assets/252_major2/q13-prompt.2x.webp)](assets/252_major2/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/252_major2/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/252_major2/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/252_major2/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/252_major2/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/252_major2/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![∂w If w = xy + yz + xz, where x = scost, y = ssint, and z = t, then when ∂s s = 1 and t = 2π is equal to](assets/252_major2/q14-prompt.2x.webp)](assets/252_major2/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/252_major2/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/252_major2/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/252_major2/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/252_major2/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/252_major2/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![3x2 +2y2 If θ is the angle of inclination of the tangent plane to the surface −z = 4 at the point 1,1,1 , then cosθ =](assets/252_major2/q15-prompt.2x.webp)](assets/252_major2/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/252_major2/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/252_major2/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/252_major2/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/252_major2/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/252_major2/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  }
+]

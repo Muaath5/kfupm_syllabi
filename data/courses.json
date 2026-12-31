@@ -2848,6 +2848,202 @@
         ],
         "source_file": "syllabi/261.pdf"
       }
+    ],
+    "chapter_sets": {
+      "larson-etf-7e-261": {
+        "title": "Term 261 textbook (Larson and Edwards, Calculus: Early Transcendental Functions, 7th ed.)",
+        "chapters": {
+          "10": "Chapter 10 · Conics, parametric equations and polar coordinates",
+          "11": "Chapter 11 · Vectors and the geometry of space",
+          "13": "Chapter 13 · Functions of several variables",
+          "14": "Chapter 14 · Multiple integration"
+        },
+        "source_file": "syllabi/261.pdf"
+      }
+    },
+    "exams": [
+      {
+        "term": 261,
+        "assessment": "major1",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 261,
+        "assessment": "major2",
+        "chapter_set": "larson-etf-7e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/261_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 261,
+        "assessment": "final",
+        "chapter_set": "larson-etf-7e-261",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/261_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 253,
+        "assessment": "major1",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 253,
+        "assessment": "major2",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 253,
+        "assessment": "final",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 252,
+        "assessment": "major1",
+        "chapter_set": "larson-etf-7e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/252_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 252,
+        "assessment": "major2",
+        "chapter_set": "larson-etf-7e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/252_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 252,
+        "assessment": "final",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 251,
+        "assessment": "major1",
+        "chapter_set": "larson-etf-7e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/251_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 251,
+        "assessment": "major2",
+        "chapter_set": "larson-etf-7e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/251_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 251,
+        "assessment": "final",
+        "chapter_set": "larson-etf-7e-261",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/251_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 243,
+        "assessment": "major1",
+        "chapter_set": "larson-etf-7e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/243_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 243,
+        "assessment": "major2",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 243,
+        "assessment": "final",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 242,
+        "assessment": "major1",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 242,
+        "assessment": "major2",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 242,
+        "assessment": "final",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "major1",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "major2",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "final",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 233,
+        "assessment": "major1",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 233,
+        "assessment": "major2",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 233,
+        "assessment": "final",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 232,
+        "assessment": "major1",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 232,
+        "assessment": "major2",
+        "chapter_set": "larson-etf-7e-261"
+      },
+      {
+        "term": 232,
+        "assessment": "final",
+        "chapter_set": "larson-etf-7e-261"
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "math201-exam-review",
+        "title": "MATH201 exam sources",
+        "file": "archive_notes/exam-review.md"
+      }
     ]
   },
   {

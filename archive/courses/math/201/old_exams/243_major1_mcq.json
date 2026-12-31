@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![Q.34, p.747 A rectangular equation of the parametric curve x = 2cotθ and y = 4sinθcosθ, 0 θ π is](assets/243_major1/q01-prompt.2x.webp)](assets/243_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/243_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/243_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/243_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/243_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/243_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Q.44, p.707 A set of parametric equations of the line passing through −3,1 and 1,9 is](assets/243_major1/q02-prompt.2x.webp)](assets/243_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/243_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/243_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/243_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/243_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/243_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Q.13, p.715 The slope of the parametric curve x = −4cosθ, y = 4sinθ π at θ = is 4](assets/243_major1/q03-prompt.2x.webp)](assets/243_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/243_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/243_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/243_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/243_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/243_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Q.31, p.715 The parametric curve x = cosθ + θsinθ, y = sinθ − θcosθ has](assets/243_major1/q04-prompt.2x.webp)](assets/243_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/243_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/243_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/243_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/243_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/243_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Q.51, p.715 The length of the parametric curve x = e−tcost, y = e−tsint, 0 ≤ t ≤ 1 is equal to](assets/243_major1/q05-prompt.2x.webp)](assets/243_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/243_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/243_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/243_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/243_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/243_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Q.38, p.726 The polar curve r = 5cosθ is a circle with center C a,b and radius c. Then a + b + c =](assets/243_major1/q06-prompt.2x.webp)](assets/243_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/243_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/243_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/243_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/243_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/243_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Q.7, p.748 3π A rectangular equation of the polar curve θ = is 4](assets/243_major1/q07-prompt.2x.webp)](assets/243_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/243_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/243_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/243_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/243_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/243_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![∼Example 5, p.734 The area of the surface formed by revolving the circle r = 2cosθ, θ ∈ 0,π π about the line θ = is 2](assets/243_major1/q08-prompt.2x.webp)](assets/243_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/243_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/243_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/243_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/243_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/243_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![Q.21, p.735 The area of the inner loop of r = 1 + 2sinθ is](assets/243_major1/q09-prompt.2x.webp)](assets/243_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/243_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/243_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/243_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/243_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/243_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "[![∼Q.71, p.760 Which one of the following vectors is perpendicular to the tangent to the graph of f x = 25 − x2 at the point 4,3 ?](assets/243_major1/q10-prompt.2x.webp)](assets/243_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/243_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/243_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/243_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/243_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/243_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Q.48, p.760 √ Let ⃗u = ⟨a,b⟩ be the vector of magnitude 2 in the same direction as ⟨ 3,3⟩. Then a + b2 =](assets/243_major1/q11-prompt.2x.webp)](assets/243_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/243_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/243_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/243_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/243_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/243_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![∼Q.90, p.768 If R a,b,c is the point that lies one-third of the way from P 1,2,5 to Q 6,8,2 , then 3a + b + c =](assets/243_major1/q12-prompt.2x.webp)](assets/243_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/243_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/243_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/243_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/243_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/243_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![∼Example 6, p.775 Let ⟨a,b,c⟩ be the vector projection of ⃗u = ⟨3,−5,2⟩ onto ⃗v = ⟨7,1,−2⟩. Then a + b + c =](assets/243_major1/q13-prompt.2x.webp)](assets/243_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/243_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/243_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/243_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/243_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/243_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![∼Example 5, p.784 Consider the following three vectors ⃗u = ⟨b,−5,1⟩, ⃗v = ⟨0,1,−1⟩, w⃗ = ⟨3,1,1⟩. If ⃗u · ⃗v × w⃗ = 36, then b =](assets/243_major1/q14-prompt.2x.webp)](assets/243_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/243_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/243_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/243_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/243_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/243_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Q.17, p.785 A vector orthogonal to both ⃗u = ⟨−3,2,−5⟩ and ⃗v = ⟨1,−1,4⟩ is](assets/243_major1/q15-prompt.2x.webp)](assets/243_major1/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/243_major1/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/243_major1/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/243_major1/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/243_major1/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/243_major1/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  }
+]

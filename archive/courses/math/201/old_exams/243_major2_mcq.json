@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![Q20 Sec. 11.5 The line through the point −4,5,2 and perpendicular to the plane given by −x+2y+z = 5 also passes through the point −3,a,b . Then a+b =](assets/243_major2/q01-prompt.2x.webp)](assets/243_major2/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/243_major2/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/243_major2/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/243_major2/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/243_major2/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/243_major2/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Q53 Sec. 11.5 The plane ax+by+cz = 21 contains the points 4,1,3 and 2,−2,1 and is perpendicular to the plane x + 2y − z = 2. Then a + b + c =](assets/243_major2/q02-prompt.2x.webp)](assets/243_major2/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/243_major2/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/243_major2/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/243_major2/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/243_major2/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/243_major2/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Q97 Sec. 11.5 The distance between the point −2,1,3 and the line given by x = 1 − t, y = 2 + t, z = −2t is equal to](assets/243_major2/q03-prompt.2x.webp)](assets/243_major2/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/243_major2/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/243_major2/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/243_major2/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/243_major2/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/243_major2/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Project b. Sec. 11.5 The distance between the skew lines L : x = 2t, y = 4t, z = 6t and L : x = 1−s, y = 4+s, z = −1+s 1 2 is equal to](assets/243_major2/q04-prompt.2x.webp)](assets/243_major2/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/243_major2/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/243_major2/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/243_major2/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/243_major2/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/243_major2/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![∼ Example 4 Sec. 11.6 The graph of the equation 2x2 + 4y2 + 2z2 − 8x + 8y − 4z = c is an ellipsoid when c =](assets/243_major2/q05-prompt.2x.webp)](assets/243_major2/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/243_major2/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/243_major2/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/243_major2/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/243_major2/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/243_major2/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![∼ Q15. Sec. 13.4 Using differentials, the quantity 2.01 2 6.01 − 22.6 = is approximately equal to](assets/243_major2/q06-prompt.2x.webp)](assets/243_major2/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/243_major2/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/243_major2/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/243_major2/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/243_major2/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/243_major2/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q38. Sec. 13.5 √ √ ∂w ∂w ∂w Let w = x − y + y − z. The value of + + at x = 5, y = 3 ∂x ∂y ∂z and z = 1 is](assets/243_major2/q07-prompt.2x.webp)](assets/243_major2/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/243_major2/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/243_major2/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/243_major2/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/243_major2/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/243_major2/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q29. Sec. 13.1 Let D be the domain and R be the range of f x,y = arccos x−y . Then](assets/243_major2/q08-prompt.2x.webp)](assets/243_major2/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/243_major2/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/243_major2/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/243_major2/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/243_major2/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/243_major2/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q75. Sec. 13.1 The level surfaces of the function f x,y,z = 4x2 + 4y2 − z2 are](assets/243_major2/q09-prompt.2x.webp)](assets/243_major2/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/243_major2/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/243_major2/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/243_major2/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/243_major2/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/243_major2/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![∼Q44. Sec. 13.5 Let w = f x,y with x = g s,t and y = h s,t , where f, g, and h are differentiable functions, with the following values: g 1,2 h 1,2 g 1,2 h 1,2 f 4,3 f 4,3 s s x y 4 3 −3 5 −4 6 Then w](assets/243_major2/q10-prompt.2x.webp)](assets/243_major2/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/243_major2/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/243_major2/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/243_major2/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/243_major2/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/243_major2/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![∼Q30. Sec. 13.2 2x − y − 1 lim √ = 2x − y − 1 x,y → 1,1](assets/243_major2/q11-prompt.2x.webp)](assets/243_major2/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/243_major2/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/243_major2/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/243_major2/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/243_major2/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/243_major2/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q84. Sec. 13.2 Let x2 − y2 f x,y = xy . x2 y2 + The value of f 0,0 such that f is continuous at the origin is](assets/243_major2/q12-prompt.2x.webp)](assets/243_major2/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/243_major2/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/243_major2/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/243_major2/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/243_major2/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/243_major2/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q34. Sec. 13.5 ∂z If xlny + y2z + z2 = 8, then = ∂x](assets/243_major2/q13-prompt.2x.webp)](assets/243_major2/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/243_major2/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/243_major2/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/243_major2/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/243_major2/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/243_major2/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q98. Sec. 13.3 y If z = arctan , then x ∂2z ∂2z + = ∂x2 ∂y2](assets/243_major2/q14-prompt.2x.webp)](assets/243_major2/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/243_major2/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/243_major2/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/243_major2/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/243_major2/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/243_major2/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "[![Q21. Sec. 13.5 If w = zexy, x = s − t, y = s + t, z = st, then w = s](assets/243_major2/q15-prompt.2x.webp)](assets/243_major2/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/243_major2/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/243_major2/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/243_major2/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/243_major2/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/243_major2/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  }
+]
