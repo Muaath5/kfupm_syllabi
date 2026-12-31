@@ -1,0 +1,170 @@
+[
+  {
+    "question_text": "[![A part selected for testing is equally likely to have been produced on any one of six cutting tools. The probability that the part is from tool 3 or tool 5?](assets/233_major1/q01-prompt.2x.webp)](assets/233_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/233_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/233_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/233_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/233_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/233_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![The analysis of shafts for a compressor is summarized by conformance to specifica- tion. Round Conforms Yes No Yes 345 5 Surface finish conforms No 12 8 If a shaft is selected at random, what is the p](assets/233_major1/q02-prompt.2x.webp)](assets/233_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/233_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/233_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/233_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/233_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/233_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![The analysis of shafts for a compressor is summarized by conformance to specifica- tion. Round Conforms Yes No Yes 345 5 Surface finish conforms No 12 8 If a shaft is selected at random, what is the p](assets/233_major1/q03-prompt.2x.webp)](assets/233_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/233_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/233_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/233_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/233_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/233_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![A lot of 100 semiconductor chips contains 20 that are defective. Two are selected randomly, without replacement, from the lot. What is the probability that both are defective?](assets/233_major1/q04-prompt.2x.webp)](assets/233_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/233_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/233_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/233_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/233_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/233_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![The following circuit operates if and only if there is a path of functional devices from left to right. The probability that each device functions is as shown. As- sume that the probability that a dev](assets/233_major1/q05-prompt.2x.webp)](assets/233_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/233_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/233_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/233_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/233_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/233_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![x 1 Let f x = c , x = 1,2,3. Determine the value of the constant c so that the 2 function f x satisfies the conditions of being a probability mass function](assets/233_major1/q06-prompt.2x.webp)](assets/233_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/233_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/233_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/233_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/233_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/233_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![2x + 1 If f x = , x = 0,1,2,3,4, then P X 1 X 3 = 25](assets/233_major1/q07-prompt.2x.webp)](assets/233_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/233_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/233_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/233_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/233_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/233_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![In a NiCd battery, a fully charged cell is composed on Nickelic Hydroxide. Nickel is an element that has multiple oxidation states that is usually found in the following states: Nickel Charge Proporti](assets/233_major1/q08-prompt.2x.webp)](assets/233_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/233_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/233_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/233_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/233_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/233_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Each sample of water has a 10% chance of containing a particular organic pollu- tant. Assume that the samples are independent with regard to the presence of the pollutant. Find the probability that in](assets/233_major1/q09-prompt.2x.webp)](assets/233_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/233_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/233_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/233_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/233_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/233_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Errors in an experimental transmission channel are found when the transmission is checked by a certifier that detects missing pulses. The number of errors found in an eight-bit byte is a random variab](assets/233_major1/q10-prompt.2x.webp)](assets/233_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/233_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/233_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/233_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/233_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/233_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![The number of errors in a textbook follows a Poisson distribution with a mean of 0.01 error per page. What is the probability that there are three or less errors in 100 pages?](assets/233_major1/q11-prompt.2x.webp)](assets/233_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/233_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/233_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/233_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/233_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/233_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![A sample of size eight measurements were made on the inside diameter of forged piston rings used in an automobile engine. The data in millimeters are 74.001, 74.002, 74.014, 74.002, 74.005, 74.002, 74](assets/233_major1/q12-prompt.2x.webp)](assets/233_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/233_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/233_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/233_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/233_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/233_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![The following data on the motor fuel octane ratings of several blends of gasoline: 82 83 85 85 86 87 87 89 89 89 89 89 90 90 91 92 94 94 96 98 The 90th percentile equal to](assets/233_major1/q13-prompt.2x.webp)](assets/233_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/233_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/233_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/233_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/233_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/233_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![1st2nd, 3rd You are told that the minimum, quartiles and the maximum for a set of 100 distance in meters achieved by a particular brand of golf ball in the overall distance test are 210,251,260,275 an](assets/233_major1/q14-prompt.2x.webp)](assets/233_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/233_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/233_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/233_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/233_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/233_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  }
+]

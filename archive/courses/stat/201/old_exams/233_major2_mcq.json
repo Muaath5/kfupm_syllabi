@@ -1,0 +1,170 @@
+[
+  {
+    "question_text": "[![The diameter of a particle of contamination in micrometers is modeled with the 2 probability density function f x = , x 1, then the third quartile is x3](assets/233_major2/q01-prompt.2x.webp)](assets/233_major2/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/233_major2/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/233_major2/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/233_major2/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/233_major2/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/233_major2/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The diameter of a particle of contamination in micrometers is modeled with the 2 probability density function f x = , x 1, then the expected value of the x3 diameter of a particle of contamination in ](assets/233_major2/q02-prompt.2x.webp)](assets/233_major2/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/233_major2/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/233_major2/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/233_major2/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/233_major2/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/233_major2/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Assume that in the detection of a digital signal the background noise follows a normal distribution with a mean of 0 volt and standard deviation of 0.45 volt. Determine symmetric bounds about the mean](assets/233_major2/q03-prompt.2x.webp)](assets/233_major2/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/233_major2/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/233_major2/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/233_major2/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/233_major2/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/233_major2/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The compressive strength of samples of cement can be modeled by a normal distribu- tion with a mean of 6000 kilograms per square centimeter and a standard deviation of 100 kilograms per square centime](assets/233_major2/q04-prompt.2x.webp)](assets/233_major2/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/233_major2/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/233_major2/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/233_major2/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/233_major2/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/233_major2/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The distance between major cracks in a highway follows an exponential distribution with a mean of 10 km. Given that there are no cracks in the first 10 km inspected, what is the probability that there](assets/233_major2/q05-prompt.2x.webp)](assets/233_major2/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/233_major2/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/233_major2/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/233_major2/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/233_major2/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/233_major2/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Suppose that x has a Weibull distribution with β = 2 and δ = 8.6, then the value of a such that P X a = 0.9 will be](assets/233_major2/q06-prompt.2x.webp)](assets/233_major2/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/233_major2/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/233_major2/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/233_major2/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/233_major2/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/233_major2/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![ω2 Suppose that X has a lognormal distribution with parameters θ = 2 and = 4. Then the conditional probability that X 1500 given that X 1000 equals to](assets/233_major2/q07-prompt.2x.webp)](assets/233_major2/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/233_major2/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/233_major2/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/233_major2/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/233_major2/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/233_major2/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![An electronics company manufactures resistors that have a mean resistance of 100 ohms and a standard deviation of 10 ohms. The distribution of resistance is normal, for a sample of size 25 resistors, ](assets/233_major2/q08-prompt.2x.webp)](assets/233_major2/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/233_major2/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/233_major2/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/233_major2/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/233_major2/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/233_major2/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![The amount of time that a customer spends waiting at an airport check-in counter is a random variable with mean 8.2 minutes and standard deviation 2 minutes. Suppose that a random sample of size 49 cu](assets/233_major2/q09-prompt.2x.webp)](assets/233_major2/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/233_major2/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/233_major2/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/233_major2/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/233_major2/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/233_major2/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![For a normal population with known variance, what is the confidence level for the σ interval x¯ ± 2.14√ n](assets/233_major2/q10-prompt.2x.webp)](assets/233_major2/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/233_major2/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/233_major2/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/233_major2/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/233_major2/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/233_major2/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![The diameter of holes for a cable harness is known to have a normal distribution with standard deviation of 0.01 inch. A random sample of size 10 yields an average diameter of 1.5045 inch. A 99% confi](assets/233_major2/q11-prompt.2x.webp)](assets/233_major2/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/233_major2/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/233_major2/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/233_major2/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/233_major2/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/233_major2/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![An Izod impact test was performed on 20 specimens of PVC pipe. The sample mean is 1.25 and the sample standard deviation is 0.25. Assuming the population is normal, then the length of a 99% confidence](assets/233_major2/q12-prompt.2x.webp)](assets/233_major2/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/233_major2/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/233_major2/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/233_major2/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/233_major2/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/233_major2/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![The life in hours of a 75-watt light bulb is known to be normally distributed with hours2. variance 225 If we wanted the error in estimating the mean life from the conference interval to be three hour](assets/233_major2/q13-prompt.2x.webp)](assets/233_major2/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/233_major2/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/233_major2/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/233_major2/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/233_major2/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/233_major2/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![The fraction of defective integrated circuits produced in a photolithography process is being studied. A random sample of 350 circuits is tested, revealing 336 non- defective circuits. A 95% confidenc](assets/233_major2/q14-prompt.2x.webp)](assets/233_major2/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/233_major2/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/233_major2/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/233_major2/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/233_major2/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/233_major2/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  }
+]

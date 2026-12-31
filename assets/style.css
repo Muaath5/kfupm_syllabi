@@ -400,6 +400,8 @@ label > span:first-child { display: block; font-size: .87rem; margin-bottom: 4px
 .markdown code { font-family: var(--mono); }
 .markdown :not(pre) > code { background: var(--tint); border-radius: 4px; padding: 1px 3px; }
 .markdown .exam-image { display: block; max-width: 100%; height: auto; background: white; }
+/* A `.2x.` file was cut at twice its display size. */
+.markdown .exam-image[src*=".2x."] { zoom: .5; }
 .markdown table { border-collapse: collapse; display: block; overflow-x: auto; max-width: 100%; }
 .markdown td, .markdown th { border: 1px solid var(--line); padding: 3px 8px; }
 .markdown mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }

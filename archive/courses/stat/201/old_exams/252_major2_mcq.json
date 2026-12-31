@@ -1,0 +1,170 @@
+[
+  {
+    "question_text": "[![Exercise 4-6 Suppose that f x = e− x−4 for x 4. Determine P 3.5 X 4.4 .](assets/252_major2/q01-prompt.2x.webp)](assets/252_major2/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/252_major2/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/252_major2/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/252_major2/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/252_major2/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/252_major2/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Exercise 4-22 The probability density function of the time you arrive at a terminal in minutes after 8:00 a.m. is f x = e−x for x 0. Determine the cumulative distribution function of X.](assets/252_major2/q02-prompt.2x.webp)](assets/252_major2/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/252_major2/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/252_major2/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/252_major2/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/252_major2/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/252_major2/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Exercise 4-35 The thickness of a conductive coating in micrometers has a density function 200, 100 x c, x2 f x = 0, otherwise where c is chosen so that f is a valid probability density function. What ](assets/252_major2/q03-prompt.2x.webp)](assets/252_major2/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/252_major2/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/252_major2/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/252_major2/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/252_major2/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/252_major2/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Exercise 4-60 Cholesterol is a fatty substance that is an important part of the outer lining membrane of cells in the body of animals. Its normal range for an adult is 120 – 240 mg/dl. The Food and Nu](assets/252_major2/q04-prompt.2x.webp)](assets/252_major2/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/252_major2/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/252_major2/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/252_major2/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/252_major2/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/252_major2/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Suggested Problem 4-98 The time between the arrival of electronic messages at your computer is exponentially distributed with a mean of three hours. If you have not had a message in the last two hours](assets/252_major2/q05-prompt.2x.webp)](assets/252_major2/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/252_major2/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/252_major2/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/252_major2/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/252_major2/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/252_major2/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Suggested Problem 4-134 Suppose that X has a Weibull distribution with β = 1.5 and δ = 7.5. Determine the value of x such that P X x = 0.95.](assets/252_major2/q06-prompt.2x.webp)](assets/252_major2/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/252_major2/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/252_major2/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/252_major2/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/252_major2/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/252_major2/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Suggested Problem 4-141 The length of time in seconds that a user views a page on a Web site before moving to another page is a lognormal random variable with ω2 parameters θ = 0.6 and = 1.5. What is ](assets/252_major2/q07-prompt.2x.webp)](assets/252_major2/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/252_major2/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/252_major2/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/252_major2/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/252_major2/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/252_major2/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Suggested Problem 7-10 Suppose that the random variable X has the exponential distribution 0.25e−0.25x, x ≥ 0, f x = 0, otherwise Suppose that a random sample of n = 36 observations is selected from t](assets/252_major2/q08-prompt.2x.webp)](assets/252_major2/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/252_major2/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/252_major2/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/252_major2/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/252_major2/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/252_major2/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![Exercise 7-58 A random sample of size n = 9 is taken from a normal population σ2 with µ = 25 and = 4. Find the probability that the sample mean is less than 22.](assets/252_major2/q09-prompt.2x.webp)](assets/252_major2/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/252_major2/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/252_major2/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/252_major2/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/252_major2/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/252_major2/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![Exercise 8-46 The sugar content of the syrup in canned peaches is normally dis- tributed. A random sample of n = 16 cans yields a sample mean x¯ = 23.9 and sample standard deviation s = 5.8 milligrams](assets/252_major2/q10-prompt.2x.webp)](assets/252_major2/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/252_major2/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/252_major2/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/252_major2/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/252_major2/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/252_major2/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![Exercise 8-17 The life in hours of a 75-watt light bulb is known to be normally distributed with σ = 17 hours. We want the total width of the two-sided confidence interval on mean life to be six hours](assets/252_major2/q11-prompt.2x.webp)](assets/252_major2/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/252_major2/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/252_major2/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/252_major2/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/252_major2/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/252_major2/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![Exercise 8-28 An Izod impact test was performed on 25 specimens of PVC pipe. The sample mean is 1.35 and the sample standard deviation is 0.5. Compute a 98% confidence interval on average Izod impact ](assets/252_major2/q12-prompt.2x.webp)](assets/252_major2/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/252_major2/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/252_major2/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/252_major2/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/252_major2/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/252_major2/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![Exercise 8-25 A random sample has been taken from a normal distribution. Out- put from a software package is given below: Variable n Mean SE Mean StDev Variance Sum X 9 ? ? 69.3 ? 23010.3 Find a 95% t](assets/252_major2/q13-prompt.2x.webp)](assets/252_major2/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/252_major2/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/252_major2/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/252_major2/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/252_major2/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/252_major2/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![Exercise 8-59 The Arizona Department of Transportation wishes to survey state residents to determine what proportion of the population would like to increase statewide highway speed limits to 120 kmph](assets/252_major2/q14-prompt.2x.webp)](assets/252_major2/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/252_major2/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/252_major2/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/252_major2/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/252_major2/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/252_major2/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  }
+]

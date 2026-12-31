@@ -1,0 +1,170 @@
+[
+  {
+    "question_text": "[![Exercise 2-82 A computer system uses passwords that are six characters, and each character is one of the 26 letters a − z or 10 integers 0 − 9 . Uppercase letters are not used. Let A denote the event ](assets/252_major1/q01-prompt.2x.webp)](assets/252_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/252_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/252_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/252_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/252_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/252_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Exercise 2-95 A lot of 11 semiconductor chips contains 4 that are defective. Two are selected randomly, with replacement that is, the first chip is returned to the lot before the second selection , fr](assets/252_major1/q02-prompt.2x.webp)](assets/252_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/252_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/252_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/252_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/252_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/252_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Exercise 2-99 In the following Venn diagram, event A is represented by the larger circle, and event B is rep- resented by the smaller A circle contained entirely within A. B Assuming P B 0, what is P ](assets/252_major1/q03-prompt.2x.webp)](assets/252_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/252_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/252_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/252_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/252_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/252_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Exercise 2-107 The probability is 3% that an electrical connector that is kept dry fails during the warranty period of a portable computer. If the connector is ever wet, the probability of a failure d](assets/252_major1/q04-prompt.2x.webp)](assets/252_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/252_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/252_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/252_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/252_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/252_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Exercise 2-124 If P A = 0.3,P B = 0.3, and A and B are mutually exclusive. Which statement is true for the two events A and B ?](assets/252_major1/q05-prompt.2x.webp)](assets/252_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/252_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/252_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/252_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/252_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/252_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Exercise 3-17 2x + 1 f x = , x = 0,1,2,3,4. Determine P X −10 25](assets/252_major1/q06-prompt.2x.webp)](assets/252_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/252_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/252_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/252_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/252_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/252_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Exercise 3-43 0, x −10 0.1, −10 ≤ x 30 F x = 0.6, 30 ≤ x 50 1, 50 ≤ x Determine P 40 X 60](assets/252_major1/q07-prompt.2x.webp)](assets/252_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/252_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/252_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/252_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/252_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/252_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Exercise 3-49 If the range of X is the set 0,1,2,3,4,5 and • P X = x = 0.2 for each x ∈ 2,3,4,5 , • P X = 0 = P X = 1 . Determine the mean of the random variable X.](assets/252_major1/q08-prompt.2x.webp)](assets/252_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/252_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/252_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/252_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/252_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/252_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Exercise 3-86 An electronic product contains 45 integrated circuits. The proba- bility that any integrated circuit is defective is 0.015, and the integrated circuits are independent. The product opera](assets/252_major1/q09-prompt.2x.webp)](assets/252_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/252_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/252_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/252_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/252_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/252_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Suggested Problem 3-123 A company employs 50 men under the age of 55. Sup- pose that 4% i.e. 2 out of 50 men carry a marker on the male chromosome that indicates an increased risk for high blood press](assets/252_major1/q10-prompt.2x.webp)](assets/252_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/252_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/252_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/252_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/252_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/252_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Suggested Problem 3-135 Astronomers treat the number of stars in a given volume of space as a Poisson random variable. The density in the Milky Way Galaxy in the vicinity of our solar system is one st](assets/252_major1/q11-prompt.2x.webp)](assets/252_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/252_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/252_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/252_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/252_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/252_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Exercise 6-24 A stem-and-leaf plot for the percentage of cotton in material used to manufacture men’s shirts is given below stem unit = 1.0, leaf unit = 0.1 : 31 1 32 5 5 6 9 33 1 1 4 4 5 6 6 6 6 6 8 ](assets/252_major1/q12-prompt.2x.webp)](assets/252_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/252_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/252_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/252_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/252_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/252_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![Suggested Problem 6-43 Following histogram is constructed for the numbers of cycles to failure of aluminum test coupons subjected to repeated alternating stress kN/m2, at 144,790 18 50 cycles per seco](assets/252_major1/q13-prompt.2x.webp)](assets/252_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/252_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/252_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/252_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/252_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/252_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![Suggested Problem 6-1 Which one of the following is not necessarily true about the sample mean x¯?](assets/252_major1/q14-prompt.2x.webp)](assets/252_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/252_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/252_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/252_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/252_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/252_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  }
+]

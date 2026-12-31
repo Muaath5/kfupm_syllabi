@@ -1019,7 +1019,7 @@
     "title": "Computer Networks",
     "description": "Studies Internet applications, socket programming, transport protocols, congestion control, routing, and link-layer communication. Includes local and wireless networks.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=COE#accord-1-heading-COE344",
-    "requirements_note": "Prerequisite options: COE241 or COE341 or EE207 or CISE315 or CIE315. Prerequisite options: STAT319 or EE315 or STAT201 or ISE205."
+    "requirements_note": "Prerequisite options: COE241 or COE341 or EE207 or CISE315 or CIE315. Prerequisite options: EE315 or STAT201 or ISE205."
   },
   {
     "credits": 3,
@@ -2288,7 +2288,7 @@
     "title": "Principles of Artificial Intelligence",
     "description": "Surveys AI methods for search, constraint satisfaction, logical reasoning, and planning. Introduces learning and inference under uncertainty.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=ICS#accord-1-heading-ICS381",
-    "requirements_note": "Corequisite options: STAT319 or STAT201. The term 261 syllabus specifies STAT201."
+    "requirements_note": "Corequisite: STAT201. The term 261 syllabus specifies STAT201."
   },
   {
     "credits": 1,
@@ -3248,6 +3248,182 @@
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT#accord-1-heading-STAT201",
     "replaces": [
       "stat319"
+    ],
+    "chapter_sets": {
+      "montgomery-6e-261": {
+        "title": "Term 261 textbook (Montgomery and Runger, Applied Statistics and Probability for Engineers, 6th ed.)",
+        "chapters": {
+          "2": "Chapter 2 · Probability",
+          "3": "Chapter 3 · Discrete random variables",
+          "4": "Chapter 4 · Continuous random variables",
+          "6": "Chapter 6 · Descriptive statistics",
+          "7": "Chapter 7 · Sampling distributions",
+          "8": "Chapter 8 · Confidence intervals",
+          "9": "Chapter 9 · Tests of hypotheses",
+          "11": "Chapter 11 · Simple linear regression and correlation",
+          "12": "Chapter 12 · Multiple linear regression"
+        },
+        "source_file": "syllabi/261.pdf"
+      }
+    },
+    "exams": [
+      {
+        "term": 252,
+        "assessment": "major1",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/252_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 252,
+        "assessment": "major2",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/252_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 252,
+        "assessment": "final",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/252_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 251,
+        "assessment": "major1",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/251_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 251,
+        "assessment": "major2",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/251_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 251,
+        "assessment": "final",
+        "chapter_set": "montgomery-6e-261"
+      },
+      {
+        "term": 243,
+        "assessment": "major1",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/243_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "major1",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/242_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "major2",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/242_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 242,
+        "assessment": "final",
+        "chapter_set": "montgomery-6e-261"
+      },
+      {
+        "term": 241,
+        "assessment": "major1",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/241_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 241,
+        "assessment": "major2",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/241_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 241,
+        "assessment": "final",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/241_final_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 233,
+        "assessment": "major1",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/233_major1_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 233,
+        "assessment": "major2",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 90,
+        "duration_source": {
+          "file": "old_exams/233_major2_solution.pdf",
+          "page": 1
+        }
+      },
+      {
+        "term": 233,
+        "assessment": "final",
+        "chapter_set": "montgomery-6e-261",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/233_final_solution.pdf",
+          "page": 1
+        }
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "stat201-exam-review",
+        "title": "STAT201 exam sources",
+        "file": "archive_notes/exam-review.md"
+      }
     ]
   },
   {
@@ -3506,7 +3682,7 @@
     "title": "Software Quality Engineering",
     "description": "Studies how to measure software quality. Covers measurement theory, empirical experiments, software metrics, and interpreting the results of quality evaluations.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=SWE#accord-1-heading-SWE439",
-    "requirements_note": "Prerequisite options: STAT319 or STAT201.",
+    "requirements_note": "Prerequisite: STAT201.",
     "prerequisites": [
       "swe316"
     ]
@@ -3533,7 +3709,7 @@
     "title": "Cryptography and Blockchain Applications",
     "description": "Surveys cryptographic principles and how they relate to blockchain-based systems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS440",
-    "requirements_note": "Prerequisite options: MATH208 or MATH202 or MATH260 or ICS254. Prerequisite options: STAT319 or STAT201."
+    "requirements_note": "Prerequisite options: MATH208 or MATH202 or MATH260 or ICS254. Prerequisite: STAT201."
   },
   {
     "credits": 3,
@@ -3542,7 +3718,7 @@
     "title": "Deep Learning",
     "description": "Studies neural network architectures, training principles, and evaluation for deep learning.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS471",
-    "requirements_note": "Requirement options: COE292 or ICS381*. An asterisk marks a corequisite. Prerequisite options: MATH208 or MATH260 or MATH202 or ICS254. Prerequisite options: STAT319 or STAT201."
+    "requirements_note": "Requirement options: COE292 or ICS381*. An asterisk marks a corequisite. Prerequisite options: MATH208 or MATH260 or MATH202 or ICS254. Prerequisite: STAT201."
   },
   {
     "credits": 3,
@@ -3551,7 +3727,7 @@
     "title": "Machine Learning",
     "description": "Introduces computational methods for learning from data and evaluating predictive models.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS485",
-    "requirements_note": "Requirement options: COE292 or ICS381*. An asterisk marks a corequisite. Prerequisite options: STAT319 or STAT201. Prerequisite options: MATH208 or ICS254 or MATH202 or MATH260."
+    "requirements_note": "Requirement options: COE292 or ICS381*. An asterisk marks a corequisite. Prerequisite: STAT201. Prerequisite options: MATH208 or ICS254 or MATH202 or MATH260."
   },
   {
     "credits": 3,
@@ -3914,7 +4090,7 @@
     "title": "Probability for Data Science",
     "description": "Introduces probability models and random variables as foundations for reasoning about data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA201",
-    "requirements_note": "Prerequisite options: STAT201 or STAT319. Prerequisite options: MATH208 or MATH225."
+    "requirements_note": "Prerequisite: STAT201. Prerequisite options: MATH208 or MATH225."
   },
   {
     "credits": 3,
@@ -4045,7 +4221,7 @@
     "title": "Big Data Analytics",
     "description": "Studies techniques and systems for analyzing large datasets.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=DATA471",
-    "requirements_note": "Prerequisite options: MATH101 or MATH106. Prerequisite options: STAT319 or STAT201."
+    "requirements_note": "Prerequisite options: MATH101 or MATH106. Prerequisite: STAT201."
   },
   {
     "credits": 1,
@@ -5110,7 +5286,7 @@
     "title": "Big Data Analytics",
     "description": "Study predictive modeling, clustering, classification, and machine learning for large datasets.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS474",
-    "requirements_note": "Prerequisite options: ISE205 or STAT201 or STAT212 or STAT319 or EE315 or STAT213."
+    "requirements_note": "Prerequisite options: ISE205 or STAT201 or STAT212 or EE315 or STAT213."
   },
   {
     "credits": 3,
@@ -5140,7 +5316,7 @@
     "title": "Intelligent Decision Support Systems",
     "description": "Study how decision support systems use models and data to assist with complex decisions.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS487",
-    "requirements_note": "Prerequisite options: ISE205 or STAT319 or EE315 or STAT201."
+    "requirements_note": "Prerequisite options: ISE205 or EE315 or STAT201."
   },
   {
     "credits": 3,
@@ -5665,7 +5841,7 @@
     "title": "Learning from Data",
     "description": "Use matrix methods, probability models, and statistical tools to learn from data.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MATH405",
-    "requirements_note": "Prerequisite options: MATH102 or MATH106. Prerequisite options: STAT201 or STAT212 or STAT319 or ISE205. Prerequisite options: ICS103 or ICS104."
+    "requirements_note": "Prerequisite options: MATH102 or MATH106. Prerequisite options: STAT201 or STAT212 or ISE205. Prerequisite options: ICS103 or ICS104."
   },
   {
     "credits": 3,
@@ -5674,7 +5850,7 @@
     "title": "Computer System Performance Evaluation",
     "description": "Evaluates computer systems using performance metrics, workload models, and probability.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=COE402",
-    "requirements_note": "Prerequisite options: STAT319 or EE315 or ISE205 or STAT201.",
+    "requirements_note": "Prerequisite options: EE315 or ISE205 or STAT201.",
     "old": true
   },
   {
@@ -6024,7 +6200,7 @@
     "title": "Probability Theory and Mathematical Statistics",
     "description": "Develop probability from its axioms and apply it to statistical inference.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=STAT301",
-    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or STAT319 or ISE315.",
+    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or ISE315.",
     "prerequisites": [
       "math201"
     ]
@@ -6047,7 +6223,7 @@
     "title": "Regression Analysis",
     "description": "Fit and evaluate linear regression models using estimation, inference, and diagnostic tools.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=STAT310",
-    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or STAT319 or ISE315."
+    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or ISE315."
   },
   {
     "credits": 3,
@@ -6067,7 +6243,7 @@
     "title": "Statistical Quality Control",
     "description": "Use control charts and process capability measures to assess manufacturing and service quality.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=STAT320",
-    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or STAT319 or ISE315."
+    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or ISE315."
   },
   {
     "credits": 3,
@@ -6609,7 +6785,7 @@
     "title": "Autonomy and Decision Making",
     "description": "Uses computational models to reason about autonomous decisions under uncertainty.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CIE486",
-    "requirements_note": "Prerequisite options: ISE205 or STAT211 or STAT319 or STAT201. Senior standing or department approval is also required."
+    "requirements_note": "Prerequisite options: ISE205 or STAT211 or STAT201. Senior standing or department approval is also required."
   },
   {
     "credits": 3,
@@ -7089,7 +7265,7 @@
     "title": "Operations Research I",
     "description": "Formulate decision problems as optimization models and solve them with linear programming.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=STAT361",
-    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or STAT319 or ISE315.",
+    "requirements_note": "Prerequisite options: STAT201 or STAT212 or STAT214 or ISE315.",
     "old": true
   },
   {
@@ -8266,7 +8442,7 @@
     "title": "Engineering Statistics",
     "description": "Reviews estimation and covers one- and two-sample hypothesis tests, simple and multiple linear regression, single-factor experiments with ANOVA, and multi-factor designs with engineering case studies.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE315",
-    "requirements_note": "Prerequisite options: ISE205 or STAT319 or STAT201."
+    "requirements_note": "Prerequisite options: ISE205 or STAT201."
   },
   {
     "credits": 3,
@@ -8284,7 +8460,7 @@
     "title": "Work and Process Improvements",
     "description": "Covers methods design and work measurement, process and operation analysis, introductory human engineering, standardization, predetermined motion-time systems, standard data, and work sampling.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE324",
-    "requirements_note": "Prerequisite options: ISE205 or STAT319 or STAT201."
+    "requirements_note": "Prerequisite options: ISE205 or STAT201."
   },
   {
     "credits": 3,
@@ -8304,7 +8480,7 @@
     "title": "Industrial Engineering Design",
     "description": "Introduces engineering design: problem formulation, the design process, quality function deployment, generating and evaluating alternatives, and communication. Includes a team project in a manufacturing or service setting.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE391",
-    "requirements_note": "Prerequisites: (ISE205 or STAT319 or STAT201) and ENGL214."
+    "requirements_note": "Prerequisites: (ISE205 or STAT201) and ENGL214."
   },
   {
     "credits": 0,
@@ -8333,7 +8509,7 @@
     "title": "Production Systems and Inventory Control",
     "description": "Covers production organization, forecasting, product and process design, inventory systems with known and random demand, scheduling and line balancing, capacity planning, MRP, and case studies.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ISE402",
-    "requirements_note": "Prerequisites: (ISE303 and (ISE205 or STAT319 or STAT201)) or (MATH106, OM210 and OM311)."
+    "requirements_note": "Prerequisites: (ISE303 and (ISE205 or STAT201)) or (MATH106, OM210 and OM311)."
   },
   {
     "credits": 3,

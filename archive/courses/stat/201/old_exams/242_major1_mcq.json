@@ -1,0 +1,170 @@
+[
+  {
+    "question_text": "[![Orders for a computer are summarized by the optional features that are requested as follows: Number of Operational Features Proportion of Orders No optional features 0.3 One optional feature 0.5 More ](assets/242_major1/q01-prompt.2x.webp)](assets/242_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/242_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/242_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/242_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/242_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/242_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![The rise time of a reactor is measured in minutes and fractions of minutes . Let the sample space be positive, real numbers. We define the events A and B as: A = x x 72.5 and B = x x 52.5 . Describe t](assets/242_major1/q02-prompt.2x.webp)](assets/242_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/242_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/242_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/242_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/242_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/242_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![If A,B, and C are mutually exclusive events with P A = 0.2, P B = 0.3, and P C = 0.4. Determine P A∩B ∩C .](assets/242_major1/q03-prompt.2x.webp)](assets/242_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/242_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/242_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/242_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/242_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/242_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Suppose that P A B = 0.4 and P B = 0.5. Determine P A ∩B .](assets/242_major1/q04-prompt.2x.webp)](assets/242_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/242_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/242_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/242_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/242_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/242_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Computer keyboard failures are due to faulty electrical connects 12% or mechanical defects 88% . Mechanical defects are related to loose keys 27% or improper assembly 73% . Electrical connect defects ](assets/242_major1/q05-prompt.2x.webp)](assets/242_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/242_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/242_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/242_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/242_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/242_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Two web colors are used for a site advertisement. If a site visitor arrives from an affiliate, the probabilities of the blue or green colors are 0.8 and 0.2, respectively. If the site visitor arrives ](assets/242_major1/q06-prompt.2x.webp)](assets/242_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/242_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/242_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/242_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/242_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/242_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![For a discrete random variable X, the cumulative distribution function is given as: 0, x −2 0.2, −2 ≤ x 0 F x = 0.7, 0 ≤ x 2 1, x ≥ 2 What is probability that x is exactly equal to 2?](assets/242_major1/q07-prompt.2x.webp)](assets/242_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/242_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/242_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/242_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/242_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/242_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Two new product designs are to be compared on the basis of revenue potential. Marketing feels that 3 the revenue from design A can be predicted quite accurately to be million. The revenue potential of](assets/242_major1/q08-prompt.2x.webp)](assets/242_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/242_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/242_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/242_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/242_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/242_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Amanufacturingprocesshas100customerorderstofill. Eachorderrequiresonecomponentpartthat is purchased from a supplier. However, typically, 2% of the components are identified as defective, and the compo](assets/242_major1/q09-prompt.2x.webp)](assets/242_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/242_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/242_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/242_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/242_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/242_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Contamination is a problem in the manufacture of optical storage disks CDs . The number of particles of contamination that occur on an optical disk has a Poisson distribution, and the average number o](assets/242_major1/q10-prompt.2x.webp)](assets/242_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/242_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/242_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/242_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/242_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/242_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Suppose that the mean of a sample data is 4, and all the data values are same as the sample mean. What is the computed value of sample standard deviation?](assets/242_major1/q11-prompt.2x.webp)](assets/242_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/242_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/242_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/242_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/242_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/242_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![The “cold ignition time” of an automobile engine is being investigated by a gasoline manufacturer. Thefollowingtimes inseconds wereobtainedforatestvehicle: 1.75,1.92,2.62,2.35,3.09,3.15,2.53,1.91. Wha](assets/242_major1/q12-prompt.2x.webp)](assets/242_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/242_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/242_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/242_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/242_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/242_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![The given figure provides the stem-and-leaf diagram for 25 observations on batch yields from a chemical process. If stem: Tens digits. Leaf: Ones digits, then what is the maximum value of the data? St](assets/242_major1/q13-prompt.2x.webp)](assets/242_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/242_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/242_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/242_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/242_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/242_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![What statement is true for the histogram given here for a dataset?](assets/242_major1/q14-prompt.2x.webp)](assets/242_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/242_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/242_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/242_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/242_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/242_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "question_text": "[![For the copper current measurement, the cumulative distribution function of continuous random variable X is given as: 0, x 0 F x = 0.05x, 0 ≤ x 20 1, x ≥ 20 What is the probability density function of](assets/242_major2/q01-prompt.2x.webp)](assets/242_major2/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/242_major2/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/242_major2/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/242_major2/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/242_major2/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/242_major2/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Suppose that contamination particle size in micrometers can be modeled as: 2x−3, x 1 f x = 0, otherwise Determine the mean of X.](assets/242_major2/q02-prompt.2x.webp)](assets/242_major2/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/242_major2/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/242_major2/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/242_major2/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/242_major2/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/242_major2/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Suppose the current measurements in a strip of wire are assumed to follow a normal distribution with a mean of 10 milliamperes and a variance of 4 milliamperes 2. What is the probability that a measur](assets/242_major2/q03-prompt.2x.webp)](assets/242_major2/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/242_major2/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/242_major2/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/242_major2/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/242_major2/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/242_major2/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![In a large corporate computer network, user log-ons to the system can be modeled as a Poisson process with a mean of 25 log-ons per hour. What is the probability that there are no log-ons in an interv](assets/242_major2/q04-prompt.2x.webp)](assets/242_major2/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/242_major2/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/242_major2/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/242_major2/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/242_major2/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/242_major2/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![In a large corporate computer network, user log-ons to the system can be modeled as a Poisson process with a mean of 25 log-ons per hour. What is the interval of time in minutes such that the probabil](assets/242_major2/q05-prompt.2x.webp)](assets/242_major2/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/242_major2/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/242_major2/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/242_major2/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/242_major2/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/242_major2/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![In a large corporate computer network, user log-ons to the system can be modeled as a Poisson process with a mean of 25 log-ons per hour. What is the standard deviation of the time in minutes until th](assets/242_major2/q06-prompt.2x.webp)](assets/242_major2/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/242_major2/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/242_major2/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/242_major2/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/242_major2/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/242_major2/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The time to failure in hours of a bearing in a mechanical shaft is satisfactorily modeled as a Weibull 1 random variable with β = and δ = 5000 hours. What is the mean time in hours until failure? 2](assets/242_major2/q07-prompt.2x.webp)](assets/242_major2/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/242_major2/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/242_major2/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/242_major2/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/242_major2/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/242_major2/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The lifetime of a semiconductor laser has a lognormal distribution with θ = 10 hours and ω = 1.5 hours. What lifetime is exceeded by 99% of lasers?](assets/242_major2/q08-prompt.2x.webp)](assets/242_major2/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/242_major2/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/242_major2/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/242_major2/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/242_major2/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/242_major2/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![An electronics company manufacutures resistors that have a mean resistance of 100 ohms and a standard deviation of 10 ohms. The distribution of resistance is normal. Find the probability that a random](assets/242_major2/q09-prompt.2x.webp)](assets/242_major2/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/242_major2/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/242_major2/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/242_major2/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/242_major2/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/242_major2/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![Suppose that the random variable X has the continuous distribution given by the following pdf: 1, 0 ≤ x ≤ 1 f x = 0, otherwise Suppose that a random sample of size n = 12 is selected from this distrib](assets/242_major2/q10-prompt.2x.webp)](assets/242_major2/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/242_major2/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/242_major2/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/242_major2/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/242_major2/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/242_major2/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![A civil engineer is analyzing the compressive strength of concrete. Compressive strength is normally distributed with σ2 = 1000 psi 2. A random sample of 12 specimens has a mean compressive strength o](assets/242_major2/q11-prompt.2x.webp)](assets/242_major2/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/242_major2/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/242_major2/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/242_major2/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/242_major2/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/242_major2/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![The brightness of a television picture tube can by evaluated by measuring the amount of current required to achieve a particular brightness level. A sample of 10 tubes results in x¯ = 317.2 and s = 15](assets/242_major2/q12-prompt.2x.webp)](assets/242_major2/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/242_major2/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/242_major2/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/242_major2/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/242_major2/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/242_major2/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![In a random sample of 85 automobile engine crankshaft bearings, 10 have a surface finish that is rougher than the specifications allow. How large a sample is required if we want to be at least 95% con](assets/242_major2/q13-prompt.2x.webp)](assets/242_major2/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/242_major2/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/242_major2/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/242_major2/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/242_major2/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/242_major2/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![Of 1500 randomly selected cases of lung cancer, 850 resulted in death within 10 years. Calculate a 95% two-sided confidence interval on the death rate from lung cancer. What is the upper limit of the ](assets/242_major2/q14-prompt.2x.webp)](assets/242_major2/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/242_major2/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/242_major2/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/242_major2/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/242_major2/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/242_major2/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  }
+]

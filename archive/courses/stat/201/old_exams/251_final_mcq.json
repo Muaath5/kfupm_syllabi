@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "[![Suggested Problem 2-180 The following circuit operates if and only if there is a path of functional devices from left to right. Assume devices fail independently and that the probability of failure of](assets/251_final/q01-prompt.2x.webp)](assets/251_final/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/251_final/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/251_final/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/251_final/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/251_final/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/251_final/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Suggested Problem 3-133 Suppose that the number of customers who enter a bank in an hour is a Poisson random variable, and suppose that P X = 0 = 0.0655. Determine the variance of X.](assets/251_final/q02-prompt.2x.webp)](assets/251_final/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/251_final/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/251_final/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/251_final/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/251_final/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/251_final/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Exercise 4-35 The thickness of a conductive coating in micrometers has a density 400x−2 function of for 80 µm x 100 µm. If the coating costs 0.40 per micrometer of thickness on each part, what is the ](assets/251_final/q03-prompt.2x.webp)](assets/251_final/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/251_final/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/251_final/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/251_final/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/251_final/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/251_final/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Exercise 6-24 A dataset on the percentage of cotton in material used to manu- facture men’s shirts is available. A stem-and-leaf display for these data is shown below. 30 6 8 31 2 9 9 32 6 8 33 1 2 3 ](assets/251_final/q04-prompt.2x.webp)](assets/251_final/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/251_final/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/251_final/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/251_final/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/251_final/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/251_final/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![Exercise 7-5 A synthetic fiber used in manufacturing carpet has tensile strength that is normally distributed with mean 74.0 psi and standard deviation 4.0 psi. Find the probability that a random samp](assets/251_final/q05-prompt.2x.webp)](assets/251_final/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/251_final/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/251_final/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/251_final/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/251_final/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/251_final/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![Exercise 8-53 The fraction of defective integrated circuits produced in a pho- tolithography process is being studied. A random sample of 400 circuits is tested, revealing 54 defectives. Calculate a 9](assets/251_final/q06-prompt.2x.webp)](assets/251_final/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/251_final/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/251_final/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/251_final/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/251_final/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/251_final/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![Exercise 9-15 A consumer products company is formulating a new shampoo and is interested in foam height in millimeters . Foam height is approximately normally distributed and has a standard deviation ](assets/251_final/q07-prompt.2x.webp)](assets/251_final/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/251_final/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/251_final/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/251_final/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/251_final/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/251_final/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![Exercise 9-42 A melting point test of n = 20 samples of a binder used in manufac- turing a rocket propellant resulted in x¯ = 148.9◦F. Assume that the melting point is normally distributed with σ = 2.](assets/251_final/q08-prompt.2x.webp)](assets/251_final/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/251_final/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/251_final/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/251_final/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/251_final/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/251_final/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![Exercise 9-61 The sodium content of nine 300-gram boxes of organic cornflakes was determined. The data in milligrams are as follows: 130.41, 128.98, 131.43, 129.69, 128.08, 129.49, 128.43, 128.85, 129](assets/251_final/q09-prompt.2x.webp)](assets/251_final/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/251_final/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/251_final/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/251_final/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/251_final/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/251_final/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![Exercise 9-81 A tire engineer for a tire manufacturer is investigating tire life for a new rubber component and has built 20 tires and tested them to end-of-life in a road test. The engineer wants to ](assets/251_final/q10-prompt.2x.webp)](assets/251_final/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/251_final/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/251_final/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/251_final/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/251_final/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/251_final/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![Suggested Problem 9-92 An article in Fortune September 21, 1992 claimed that nearly one-half of all engineers continue academic studies beyond the B.S. degree, ultimately receiving either an M.S. or a](assets/251_final/q11-prompt.2x.webp)](assets/251_final/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/251_final/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/251_final/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/251_final/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/251_final/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/251_final/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![Example Page 311 Suppose a researcher tests a null hypothesis H versus an 0 alternative hypothesis H and obtains a p−value of 0.03. Which one of the following 1 statements gives a correct interpretati](assets/251_final/q12-prompt.2x.webp)](assets/251_final/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/251_final/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/251_final/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/251_final/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/251_final/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/251_final/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![Note: For this question, round your calculations to at least 5 decimal places. Exercise 11-9 An article in Wear 1992, Vol. 152, pp. 171–181 presents data on the fretting wear of mild steel and oil vis](assets/251_final/q13-prompt.2x.webp)](assets/251_final/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/251_final/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/251_final/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/251_final/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/251_final/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/251_final/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Note: For this question, round your calculations to at least 5 decimal places. Exercise 11-9 An article in Wear 1992, Vol. 152, pp. 171–181 presents data on the fretting wear of mild steel and oil vis](assets/251_final/q14-prompt.2x.webp)](assets/251_final/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/251_final/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/251_final/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/251_final/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/251_final/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/251_final/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Note: For this question, round your calculations to at least 5 decimal places. Exercise 11-47 An article in Wear 1992, Vol. 152, pp. 171–181 presents data on the fretting wear of mild steel and oil vi](assets/251_final/q15-prompt.2x.webp)](assets/251_final/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/251_final/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/251_final/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/251_final/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/251_final/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/251_final/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Exercise 11-66 Suppose that data are obtained from 25 pairs of x,y and the sample correlation coefficient is 0.48. To test the presence of linear association between x and y at 5% level of significanc](assets/251_final/q16-prompt.2x.webp)](assets/251_final/q16-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 16](assets/251_final/q16-choice1.2x.webp)",
+      "![Choice 2 of question 16](assets/251_final/q16-choice2.2x.webp)",
+      "![Choice 3 of question 16](assets/251_final/q16-choice3.2x.webp)",
+      "![Choice 4 of question 16](assets/251_final/q16-choice4.2x.webp)",
+      "![Choice 5 of question 16](assets/251_final/q16-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![Exercise 12-26 The electric power consumed each month by a chemical plant is thought to be related to the average ambient temperature x , the number of 1 days in the month x , the average product puri](assets/251_final/q17-prompt.2x.webp)](assets/251_final/q17-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 17](assets/251_final/q17-choice1.2x.webp)",
+      "![Choice 2 of question 17](assets/251_final/q17-choice2.2x.webp)",
+      "![Choice 3 of question 17](assets/251_final/q17-choice3.2x.webp)",
+      "![Choice 4 of question 17](assets/251_final/q17-choice4.2x.webp)",
+      "![Choice 5 of question 17](assets/251_final/q17-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "[![Exercise 12-44 The electric power consumed each month by a chemical plant is thought to be related to the average ambient temperature x , the number of 1 days in the month x , the average product puri](assets/251_final/q18-prompt.2x.webp)](assets/251_final/q18-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 18](assets/251_final/q18-choice1.2x.webp)",
+      "![Choice 2 of question 18](assets/251_final/q18-choice2.2x.webp)",
+      "![Choice 3 of question 18](assets/251_final/q18-choice3.2x.webp)",
+      "![Choice 4 of question 18](assets/251_final/q18-choice4.2x.webp)",
+      "![Choice 5 of question 18](assets/251_final/q18-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "[![Exercise 12-26 The electric power consumed each month by a chemical plant is thought to be related to the average ambient temperature x , the number of 1 days in the month x , the average product puri](assets/251_final/q19-prompt.2x.webp)](assets/251_final/q19-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 19](assets/251_final/q19-choice1.2x.webp)",
+      "![Choice 2 of question 19](assets/251_final/q19-choice2.2x.webp)",
+      "![Choice 3 of question 19](assets/251_final/q19-choice3.2x.webp)",
+      "![Choice 4 of question 19](assets/251_final/q19-choice4.2x.webp)",
+      "![Choice 5 of question 19](assets/251_final/q19-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "[![Example 12-10, Page 490 Following figure shows a residuals versus fitted-values plot from a multiple linear regression model with response Y and three predictors x ,x , and 1 2 x . 3 Based on this plo](assets/251_final/q20-prompt.2x.webp)](assets/251_final/q20-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 20](assets/251_final/q20-choice1.2x.webp)",
+      "![Choice 2 of question 20](assets/251_final/q20-choice2.2x.webp)",
+      "![Choice 3 of question 20](assets/251_final/q20-choice3.2x.webp)",
+      "![Choice 4 of question 20](assets/251_final/q20-choice4.2x.webp)",
+      "![Choice 5 of question 20](assets/251_final/q20-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  }
+]

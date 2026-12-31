@@ -14,6 +14,7 @@ import seo
 MATH = re.compile(r'\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)|\$[^\n$]+\$')
 CODE_SPAN = re.compile(r'(`+)([^`\n]+?)\1')
 IMAGE = re.compile(r'!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)')
+LINKED_IMAGE = re.compile(r'\[(!\[[^\]]*\]\([^)\s]+\))\]\(([^)\s]+)\)')
 LINK = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)')
 FENCE = re.compile(r'^```([\w+-]*)\n([\s\S]*?)\n```[ \t]*$', re.M)
 BOLD = re.compile(r'\*\*(?=\S)([\s\S]+?)(?<=\S)\*\*')
@@ -46,6 +47,7 @@ def render(text, resolve_image, folder=None):
             size = f' width="{width}" height="{height}"' if width and height else ''
             return keep(f'<img class="exam-image" loading="lazy" src="{html.escape(src)}" alt="{html.escape(match[1] or "Exam diagram")}"{size}>')
 
+        source = LINKED_IMAGE.sub(lambda m: keep(f'<a href="{html.escape(resolve_image(m[2])[0])}">{IMAGE.sub(image, m[1])}</a>'), source)
         source = IMAGE.sub(image, source)
         source = LINK.sub(lambda m: keep(f'<a href="{html.escape(m[2])}" rel="noopener">{html.escape(m[1])}</a>'), source)
         source = html.escape(source, quote=False)

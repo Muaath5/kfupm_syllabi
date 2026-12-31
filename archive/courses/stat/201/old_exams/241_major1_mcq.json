@@ -1,0 +1,170 @@
+[
+  {
+    "question_text": "[![Q: 2-19 c , page 45 Three events are shown on the Venn diagram in the following figure: The shaded region corresponds to which of the following events?](assets/241_major1/q01-prompt.2x.webp)](assets/241_major1/q01-prompt.2x.webp)",
+    "options": [
+      "(E₁ ∩ E₂) ∪ E₃",
+      "(E₁ ∪ E₂) ∪ E₃",
+      "(E₁ ∪ E₂) ∩ E₃",
+      "(E₁ ∩ E₂) ∩ E₃",
+      "(E₁ ∪ E₂)′ ∪ E₃"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Q: 2-59 c , page 48 An injection-molded part is equally likely to be obtained from any one of the ten cavities on a mold. What is the probability that a part is from neither cavity 7 nor 8?](assets/241_major1/q02-prompt.2x.webp)](assets/241_major1/q02-prompt.2x.webp)",
+    "options": [
+      "8/10",
+      "10/12",
+      "2/10",
+      "8/12",
+      "2/8"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Q: 2-89 a , page 52 The analysis of results from a leaf transmutation experiment turning a leaf into a petal is summarized by type of transformation completed: Total Textural Transformation Total Colo](assets/241_major1/q03-prompt.2x.webp)](assets/241_major1/q03-prompt.2x.webp)",
+    "options": [
+      "0.853",
+      "0.773",
+      "0.928",
+      "0.907",
+      "0.167"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Q: 2-129 c , page 55 The probability that a lab specimen contains high levels of contamination is 0.15. Four samples are checked, and the samples are independent. What is the probability that at least](assets/241_major1/q04-prompt.2x.webp)](assets/241_major1/q04-prompt.2x.webp)",
+    "options": [
+      "0.478",
+      "0.344",
+      "0.092",
+      "0.908",
+      "0.850"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Q: 2-148 a , page 56 An inspector working for a manufacturing company has a 99% 0.99 chance of correctly identifying defective items and a 0.5% 0.005 chance of incorrectly classifying a good item as d](assets/241_major1/q05-prompt.2x.webp)](assets/241_major1/q05-prompt.2x.webp)",
+    "options": [
+      "0.0247",
+      "0.0049",
+      "0.0148",
+      "0.0198",
+      "0.0050"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Q: 3-28, page 94 An assembly consists of two mechanical components. Suppose that the probabilities that the first and second components meet specifications are 0.95 and 0.98, respectively. Assume that](assets/241_major1/q06-prompt.2x.webp)](assets/241_major1/q06-prompt.2x.webp)",
+    "options": [
+      "P(X = 0) = 0.001, P(X = 1) = 0.068, P(X = 2) = 0.931",
+      "P(X = 0) = 0.020, P(X = 1) = 0.060, P(X = 2) = 0.920",
+      "P(X = 0) = 0.002, P(X = 1) = 0.070, P(X = 2) = 0.928",
+      "P(X = 0) = 0.010, P(X = 1) = 0.080, P(X = 2) = 0.910",
+      "P(X = 0) = 0.005, P(X = 1) = 0.065, P(X = 2) = 0.930"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Q: 3-57, page 95 The range of the random variable X is 1,2,4,7,x where x is unknown. If each value is equally likely and the mean of X is 6, determine x. Note: The values 1,2,4,7,x represent all possi](assets/241_major1/q07-prompt.2x.webp)](assets/241_major1/q07-prompt.2x.webp)",
+    "options": [
+      "16",
+      "14",
+      "18",
+      "20",
+      "12"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Q: 3-88, page 97 A multiple-choice test contains 14 questions, each with five an- swers. Assume that a student just guesses on each question. What is the probability that the student answers fewer tha](assets/241_major1/q08-prompt.2x.webp)](assets/241_major1/q08-prompt.2x.webp)",
+    "options": [
+      "0.1979",
+      "0.1539",
+      "0.0440",
+      "0.2501",
+      "0.4481"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Q: 3-127 a , page 101 A slitter assembly contains 20 blades. Four blades are selected at random and evaluated each day for sharpness. If any dull blade is found, the assembly is replaced with a newly ](assets/241_major1/q09-prompt.2x.webp)](assets/241_major1/q09-prompt.2x.webp)",
+    "options": [
+      "0.5088",
+      "0.4672",
+      "0.5328",
+      "0.4816",
+      "0.4211"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Q: 3-143, page 102 The number of content changes to a Web site follows a Poisson distribution with a mean of 0.15 per day. What is the probability of no content changes in six days?](assets/241_major1/q10-prompt.2x.webp)](assets/241_major1/q10-prompt.2x.webp)",
+    "options": [
+      "0.4066",
+      "0.3585",
+      "0.4275",
+      "0.3894",
+      "0.3916"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Q: 6-17, page 219 The pH of a solution X is measured eight times by one operator using the same instrument. She obtains the following data: 7.05, 6.89, 7.14, 7.03, 8 8 X2 7.20, 6.92, 7.07, and 7.11 wi](assets/241_major1/q11-prompt.2x.webp)](assets/241_major1/q11-prompt.2x.webp)",
+    "options": [
+      "0.1052",
+      "0.0984",
+      "0.0111",
+      "0.2784",
+      "0.0775"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![Q: 6-50, page 222 Following is a histogram for energy consumption data: Which one of the following comments on the shape of the histogram is true?](assets/241_major1/q12-prompt.2x.webp)](assets/241_major1/q12-prompt.2x.webp)",
+    "options": [
+      "The data is positively skewed.",
+      "The data is normally distributed.",
+      "The data is negatively skewed.",
+      "The data has a symmetric distribution.",
+      "The data has no skewness."
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![Q: 6-30, page 220 The students in an undergraduate engineering core course self- reported their heights to the nearest inch. The data follow. Calculate the sample median of height. 67, 65, 61, 63, 64,](assets/241_major1/q13-prompt.2x.webp)](assets/241_major1/q13-prompt.2x.webp)",
+    "options": [
+      "65.5",
+      "65",
+      "67.5",
+      "66",
+      "67"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![Q: 6-63, page 223 Using the data on heights of female and male students, we constructed the following comparative box plots: Which one of the following is true about the above comparative boxplot?](assets/241_major1/q14-prompt.2x.webp)](assets/241_major1/q14-prompt.2x.webp)",
+    "options": [
+      "Male students have a higher IQR.",
+      "Female students have a higher median.",
+      "Both genders have the same range.",
+      "Female students have a higher Q₁.",
+      "Q₃ is the same for both genders."
+    ],
+    "correct_index": 0,
+    "section": "6"
+  }
+]

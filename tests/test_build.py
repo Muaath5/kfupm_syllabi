@@ -31,6 +31,12 @@ class BuildTests(unittest.TestCase):
         result = build.load(ROOT)
         cls.site, cls.departments, cls.courses, cls.majors, cls.plans = result
 
+    def test_linked_exam_images_render_as_links_around_images(self):
+        import mdlite
+        html = mdlite.render('[![Stem](assets/a.2x.webp)](assets/a.2x.webp)', lambda url: (url, 40, 20))
+        self.assertIn('<a href="assets/a.2x.webp"><img class="exam-image"', html)
+        self.assertNotIn('](', html)
+
     def test_course_metadata_and_plans(self):
         self.assertTrue({'ics108','ics202','swe363','phys102'} <= set(self.courses))
         expected = 'math101 math102 phys101 phys102 chem101 engl101 engl102 engl214 ics104 ise291 coe292 ias111 ias121 ias212 pe101 bus200 cgs392'.split()
@@ -39,7 +45,8 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(self.courses['phys102']['corequisites'], ['math102'])
         self.assertEqual(self.courses['ics381']['prerequisites'], ['ics253'])
         self.assertFalse(self.courses['ics381'].get('corequisites'))
-        self.assertIn('STAT319 or STAT201', self.courses['ics381']['requirements_note'])
+        self.assertIn('STAT201', self.courses['ics381']['requirements_note'])
+        self.assertNotIn('STAT319', self.courses['ics381']['requirements_note'])
         self.assertEqual({p['id']:p['credits'] for p in self.plans if p['id'] in {'cs_summer_2026','swe_summer_2026','coe_summer_2026'}}, {'cs_summer_2026':129,'swe_summer_2026':129,'coe_summer_2026':128})
 
     def test_replaced_course_codes(self):

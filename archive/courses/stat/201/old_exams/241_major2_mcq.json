@@ -1,0 +1,170 @@
+[
+  {
+    "question_text": "[![Q: 4-9 b , page 139 The probability density function of the net weight in kg of a 1 packaged chemical herbicide is f x = for 15.5 x 24.5 kg. How much chemical 9 is contained in 90% of all packages, i.](assets/241_major2/q01-prompt.2x.webp)](assets/241_major2/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/241_major2/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/241_major2/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/241_major2/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/241_major2/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/241_major2/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Q: 4-23, page 140 The gap width is an important property of a magnetic recording head. In coded units, if the width is a continuous random variable over the range from 0 x 0.5 with f x = 8x, determine](assets/241_major2/q02-prompt.2x.webp)](assets/241_major2/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/241_major2/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/241_major2/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/241_major2/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/241_major2/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/241_major2/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Q: 4-73, page 143 Assume that a random variable is normally distributed with a mean of 54 and a standard deviation of 2.5. Consider an interval of length two units that starts at the value a, so that ](assets/241_major2/q03-prompt.2x.webp)](assets/241_major2/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/241_major2/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/241_major2/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/241_major2/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/241_major2/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/241_major2/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Q: 4-103 e , page 146 The lifetime of a mechanical assembly in a vibration test is exponentially distributed with a mean of 500 hours. If 10 assemblies are tested, what is the probability that all hav](assets/241_major2/q04-prompt.2x.webp)](assets/241_major2/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/241_major2/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/241_major2/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/241_major2/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/241_major2/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/241_major2/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Q: 4-36 b , page 140 The probability density function of the weight of packages 50 delivered by a post office is f x = for 1 x 50 kg. If the shipping cost is 49x2 2.50 per kg, what is the average ship](assets/241_major2/q05-prompt.2x.webp)](assets/241_major2/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/241_major2/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/241_major2/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/241_major2/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/241_major2/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/241_major2/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Q: 4-131 c , page 147 The life in hours of a magnetic resonance imaging machine MRI is modeled by a Weibull distribution with parameters β = 2 and δ = 500 hours. Determine the probability that the MRI](assets/241_major2/q06-prompt.2x.webp)](assets/241_major2/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/241_major2/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/241_major2/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/241_major2/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/241_major2/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/241_major2/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Q: 4-169 c , page 150 Suppose that X has a lognormal distribution and that the σ2 mean µ and variance of X are 36 and 3000, respectively. Determine the probability that X is less than 100.](assets/241_major2/q07-prompt.2x.webp)](assets/241_major2/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/241_major2/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/241_major2/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/241_major2/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/241_major2/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/241_major2/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Q: 7-7, page 260 The compressive strength of concrete is normally distributed with 2 2 µ = 17200KN/m and σ = 345KN/m . Find the probability that a random sample of n = 5 specimens will have a sample m](assets/241_major2/q08-prompt.2x.webp)](assets/241_major2/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/241_major2/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/241_major2/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/241_major2/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/241_major2/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/241_major2/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![Q: 7-6, page 260 A synthetic fiber used in manufacturing carpet has tensile strength KN/m² that is normally distributed with mean 520 and standard deviation 25 KN/m². A random sample of n = 6 fiber sp](assets/241_major2/q09-prompt.2x.webp)](assets/241_major2/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/241_major2/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/241_major2/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/241_major2/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/241_major2/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/241_major2/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![Q: 8-9, page 291 Suppose that n = 100 random samples of water from a freshwater lake were taken and the calcium concentration mg/L measured. A 95% Confidence Interval CI on the mean calcium concentrat](assets/241_major2/q10-prompt.2x.webp)](assets/241_major2/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/241_major2/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/241_major2/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/241_major2/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/241_major2/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/241_major2/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![Q: 8-16, page 291 The life in hours of a 75-watt light bulb is known to be normally distributed with σ = 39 hours. Suppose that you wanted the total width of the two-sided confidence interval on mean ](assets/241_major2/q11-prompt.2x.webp)](assets/241_major2/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/241_major2/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/241_major2/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/241_major2/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/241_major2/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/241_major2/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![Q: 8-35, page 292 The brightness of a television picture tube can be evaluated by measuring the amount of current required to achieve a particular brightness level. A sample of 5 tubes results in x¯ =](assets/241_major2/q12-prompt.2x.webp)](assets/241_major2/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/241_major2/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/241_major2/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/241_major2/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/241_major2/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/241_major2/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![Q: 8-96, page 298 A manufacturer of electronic calculators takes a random sample of 120 calculators and finds nine defective units. Construct a 95% two-sided con- fidence interval on the population pr](assets/241_major2/q13-prompt.2x.webp)](assets/241_major2/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/241_major2/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/241_major2/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/241_major2/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/241_major2/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/241_major2/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![Q: 8-58, page 295 A random sample of 90 suspension helmets used by motorcycle riders and automobile race-car drivers was subjected to an impact test, and some damage was observed on 18 of these helmet](assets/241_major2/q14-prompt.2x.webp)](assets/241_major2/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/241_major2/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/241_major2/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/241_major2/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/241_major2/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/241_major2/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  }
+]

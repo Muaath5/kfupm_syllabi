@@ -1,0 +1,171 @@
+[
+  {
+    "question_text": "[![Samples of emissions from three suppliers are classified for conformance to air-quality specifications. The results from 100 samples are summarized as follows: Conforms Supplier Yes No H 22 8 L 25 5 M](assets/243_major1/q01-prompt.2x.webp)](assets/243_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/243_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/243_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/243_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/243_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/243_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![If A,B, and C are mutually exclusive events with P A = 0.2, P B = 0.3, and P C = 0.4, then P A∩B ∩C =](assets/243_major1/q02-prompt.2x.webp)](assets/243_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/243_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/243_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/243_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/243_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/243_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![A lot of 50 spacing washers contains 30 washers that are thicker than the target dimension. Washers are selected from the lot at random without replacement; what is the minimum number of washers that ](assets/243_major1/q03-prompt.2x.webp)](assets/243_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/243_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/243_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/243_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/243_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/243_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![An email filter is being developed to help distinguish between spam and real non-spam emails. In this system, 10% of all emails are spam. The word ’free’ appears in 80% of spam emails and in only 3% o](assets/243_major1/q04-prompt.2x.webp)](assets/243_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/243_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/243_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/243_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/243_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/243_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![The thickness of wood paneling in inches that a customer orders is a random variable with the following cumulative distribution function: 0 for x 1 0.2 for 1 ≤ x 2 F x = 0.5 for 2 ≤ x 3 0.9 for 3 ≤ x ](assets/243_major1/q05-prompt.2x.webp)](assets/243_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/243_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/243_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/243_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/243_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/243_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![In a sample of 30 heart failure patients, each independently having a 13% chance of being affected by external factors, what is the probability that at least 3 patients are affected by external factor](assets/243_major1/q06-prompt.2x.webp)](assets/243_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/243_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/243_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/243_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/243_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/243_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![A batch contains 40 bacterial cells, 12 of which are unable to replicate. If three cells are randomly selected without replacement, what is the probability that at least one of them is unable to repli](assets/243_major1/q07-prompt.2x.webp)](assets/243_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/243_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/243_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/243_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/243_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/243_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![The number of telephone calls that arrive at a phone exchange is often modeled as a Poisson random variable. Assume that on the average there are 8 calls per hour, what is the probability that there a](assets/243_major1/q08-prompt.2x.webp)](assets/243_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/243_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/243_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/243_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/243_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/243_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![There is a chance that a bit transmitted through a digital transmission channel is received in error. LetX equalthenumberofbitsinerrorinthenextfourbitstransmitted. Assumethattheprobability mass functi](assets/243_major1/q09-prompt.2x.webp)](assets/243_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/243_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/243_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/243_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/243_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/243_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![The “cold start ignition time” of an automobile engine is being investigated by a gasoline manufac- turer. Two formulation of the gasoline was tested in the same vehicle. Use the following graph to co](assets/243_major1/q10-prompt.2x.webp)](assets/243_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/243_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/243_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/243_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/243_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/243_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![Which of the following statements is NOT true?](assets/243_major1/q11-prompt.2x.webp)](assets/243_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/243_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/243_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/243_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/243_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/243_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![Which of the following statements is true?](assets/243_major1/q12-prompt.2x.webp)](assets/243_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/243_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/243_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/243_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/243_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/243_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "no_shuffle": true
+  },
+  {
+    "question_text": "[![The following data are direct solar intensity measurements watts/m2 on different days at a location in southern Spain: 562 869 708 775 775 704 809 856 655 806 878 909 918 558 768 870 918 940 946 661 8](assets/243_major1/q13-prompt.2x.webp)](assets/243_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/243_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/243_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/243_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/243_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/243_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![The data are available on compressive strengths in pounds are square inch psi of 80 specimens of a new aluminum-lithium alloy undergoing evaluation as a possible material for aircraft structural eleme](assets/243_major1/q14-prompt.2x.webp)](assets/243_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/243_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/243_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/243_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/243_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/243_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  }
+]

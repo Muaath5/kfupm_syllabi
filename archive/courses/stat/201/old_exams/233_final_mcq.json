@@ -1,0 +1,243 @@
+[
+  {
+    "question_text": "[![A synthetic fiber used in manufacturing carpet has tensile strength that is normally distributed with mean 75.5 psi and standard deviation 3.5 psi. Find the probability that a random sample of 6 fiber](assets/233_final/q01-prompt.2x.webp)](assets/233_final/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/233_final/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/233_final/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/233_final/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/233_final/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/233_final/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![A sample preparation for a chemical measurement is completed correctly by 25% of the lab technicians, completed with a minor error by 70%, and completed with a major error by 5%. What is the probabili](assets/233_final/q02-prompt.2x.webp)](assets/233_final/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/233_final/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/233_final/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/233_final/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/233_final/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/233_final/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![The mean pull-off force of a connector depends on cure time, which of the following is a correctly hypotheses used to demonstrate that the pull-off force is 25 newtons?](assets/233_final/q03-prompt.2x.webp)](assets/233_final/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/233_final/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/233_final/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/233_final/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/233_final/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/233_final/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![The heat evolved in calories per gram of a cement mixture is approximately normally distributed. The mean is thought to be 100 and the standard deviation is 2. You wish to test H : μ = 100 vs. H : μ 1](assets/233_final/q04-prompt.2x.webp)](assets/233_final/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/233_final/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/233_final/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/233_final/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/233_final/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/233_final/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![A hypothesis will be used to test that a population mean equals 10 against the alternative that the population mean is greater than 10 with known variance. At Z 0.1 significance level, what is the cri](assets/233_final/q05-prompt.2x.webp)](assets/233_final/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/233_final/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/233_final/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/233_final/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/233_final/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/233_final/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![Air crew escape systems are powered by a solid propellant. The burning rate of this propellant is an important product characteristic. Specifications require that the mean burning rate must be 50 cent](assets/233_final/q06-prompt.2x.webp)](assets/233_final/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/233_final/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/233_final/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/233_final/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/233_final/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/233_final/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![A random sample of 200 circuits generated 13 defectives. To test that the percentage of defectives is different from 5%, the p-value of the test is](assets/233_final/q07-prompt.2x.webp)](assets/233_final/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/233_final/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/233_final/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/233_final/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/233_final/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/233_final/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![Consider the computer output below One-Sample T Test mu = 34 vs not = 34 Variable N Mean StDev SE Mean 95% CI T P x 16 35.3 1.78 A 95% confidence interval on the true mean is given by](assets/233_final/q08-prompt.2x.webp)](assets/233_final/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/233_final/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/233_final/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/233_final/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/233_final/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/233_final/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![Consider the computer output below One-Sample T mu vs Test = 34 not = 34 Variable N Mean StDev SE Mean 95% CI T P x 16 35.3 1.78 If you wish to test the claim that the mean is more than 34, H , the sm](assets/233_final/q09-prompt.2x.webp)](assets/233_final/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/233_final/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/233_final/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/233_final/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/233_final/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/233_final/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "[![methods were used to analyze the data from a study investigating the relationship roadway surface temperature x and pavement deflection y . Summary quantities the given information, solve the next fiv](assets/233_final/q10-prompt.2x.webp)](assets/233_final/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/233_final/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/233_final/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/233_final/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/233_final/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/233_final/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![The mean pavement deflection when the surface temperature is 90 ◦F equals to](assets/233_final/q11-prompt.2x.webp)](assets/233_final/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/233_final/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/233_final/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/233_final/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/233_final/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/233_final/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![To test H : β = 0 vs. H : β 0 at 1% level of significance, the test statistic 0 1 1 1 equals to](assets/233_final/q12-prompt.2x.webp)](assets/233_final/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/233_final/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/233_final/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/233_final/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/233_final/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/233_final/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![The percentage of the variation in the pavement deflection that can be explained by the variation from roadway surface temperature is](assets/233_final/q13-prompt.2x.webp)](assets/233_final/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/233_final/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/233_final/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/233_final/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/233_final/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/233_final/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![The length of a 99% prediction interval on pavement deflection when the tempera- ◦F ture is 90 is](assets/233_final/q14-prompt.2x.webp)](assets/233_final/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/233_final/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/233_final/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/233_final/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/233_final/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/233_final/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![electric power consumed each month by a chemical plant is thought to be related to average ambient temperature x in oF , the number of days in the month x , the 1 2 product purity x in % , and the ton](assets/233_final/q15-prompt.2x.webp)](assets/233_final/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/233_final/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/233_final/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/233_final/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/233_final/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/233_final/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "[![To test the overall significance of the model, the test statistic is](assets/233_final/q16-prompt.2x.webp)](assets/233_final/q16-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 16](assets/233_final/q16-choice1.2x.webp)",
+      "![Choice 2 of question 16](assets/233_final/q16-choice2.2x.webp)",
+      "![Choice 3 of question 16](assets/233_final/q16-choice3.2x.webp)",
+      "![Choice 4 of question 16](assets/233_final/q16-choice4.2x.webp)",
+      "![Choice 5 of question 16](assets/233_final/q16-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "[![The proportion of total variability that is explained by this model taken the sample size and the number of variables into account, is](assets/233_final/q17-prompt.2x.webp)](assets/233_final/q17-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 17](assets/233_final/q17-choice1.2x.webp)",
+      "![Choice 2 of question 17](assets/233_final/q17-choice2.2x.webp)",
+      "![Choice 3 of question 17](assets/233_final/q17-choice3.2x.webp)",
+      "![Choice 4 of question 17](assets/233_final/q17-choice4.2x.webp)",
+      "![Choice 5 of question 17](assets/233_final/q17-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "[![t-test Using the to assess the contribution of each regressor to the model, at 0.05 level of significance, the critical value equals to](assets/233_final/q18-prompt.2x.webp)](assets/233_final/q18-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 18](assets/233_final/q18-choice1.2x.webp)",
+      "![Choice 2 of question 18](assets/233_final/q18-choice2.2x.webp)",
+      "![Choice 3 of question 18](assets/233_final/q18-choice3.2x.webp)",
+      "![Choice 4 of question 18](assets/233_final/q18-choice4.2x.webp)",
+      "![Choice 5 of question 18](assets/233_final/q18-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "[![Using the t-test to assess the contribution of each regressor to the model, at 0.05 level of significance, we conclude that](assets/233_final/q19-prompt.2x.webp)](assets/233_final/q19-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 19](assets/233_final/q19-choice1.2x.webp)",
+      "![Choice 2 of question 19](assets/233_final/q19-choice2.2x.webp)",
+      "![Choice 3 of question 19](assets/233_final/q19-choice3.2x.webp)",
+      "![Choice 4 of question 19](assets/233_final/q19-choice4.2x.webp)",
+      "![Choice 5 of question 19](assets/233_final/q19-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "12",
+    "no_shuffle": true
+  },
+  {
+    "question_text": "[![The upper end boundary of the 95% confidence interval for the increase in the electric power consumed for 1◦F increase in the ambient temperature, holding the other regressors constant is](assets/233_final/q20-prompt.2x.webp)](assets/233_final/q20-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 20](assets/233_final/q20-choice1.2x.webp)",
+      "![Choice 2 of question 20](assets/233_final/q20-choice2.2x.webp)",
+      "![Choice 3 of question 20](assets/233_final/q20-choice3.2x.webp)",
+      "![Choice 4 of question 20](assets/233_final/q20-choice4.2x.webp)",
+      "![Choice 5 of question 20](assets/233_final/q20-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  }
+]

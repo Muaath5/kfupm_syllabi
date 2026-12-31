@@ -1,0 +1,171 @@
+[
+  {
+    "question_text": "[![Exercise 2-56 Orders for a computer are summarized by the optional features that are requested as follows: Optional Features Proportion of Orders No optional features 0.18 One optional feature 0.62 Mo](assets/251_major1/q01-prompt.2x.webp)](assets/251_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/251_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/251_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/251_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/251_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/251_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Exercise 2-79 The analysis of shafts for a compressor is summarized by confor- mance to specifications. Roundness Conforms Surface Finish Yes No Yes 329 18 No 17 12 What is the probability that the se](assets/251_major1/q02-prompt.2x.webp)](assets/251_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/251_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/251_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/251_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/251_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/251_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Exercise 2-95 A lot of 40 semiconductor chips contains 5 that are defective. Two are selected randomly, without replacement, from the lot. What is the probability that the second one selected is defec](assets/251_major1/q03-prompt.2x.webp)](assets/251_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/251_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/251_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/251_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/251_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/251_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Suggested Problem 2-29 The rise time of a reactor is measured in minutes and fractions of minutes . Let the sample space be positive, real numbers. Define the events A and B as follows: A = x x 45.5 ,](assets/251_major1/q04-prompt.2x.webp)](assets/251_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/251_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/251_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/251_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/251_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/251_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Exercise 2-135 Disks of polycarbonate plastic from a supplier are analyzed for scratch and shock resistance. The results from 95 disks are summarized as follows: Shock Resistance Scratch Resistance Hi](assets/251_major1/q05-prompt.2x.webp)](assets/251_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/251_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/251_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/251_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/251_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/251_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Suggested Problem 2-147 Customers are used to evaluate preliminary product designs. In the past, 90% of highly successful products received good reviews, 70% of moderately successful products received](assets/251_major1/q06-prompt.2x.webp)](assets/251_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/251_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/251_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/251_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/251_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/251_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "[![Exercise 3-89 A particularly long traffic light on your morning commute is green 10% of the time that you approach it. Assume that each morning represents an independent trial. Over 30 mornings, what ](assets/251_major1/q07-prompt.2x.webp)](assets/251_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/251_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/251_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/251_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/251_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/251_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Exercise 3-29 probability mass function three components](assets/251_major1/q08-prompt.2x.webp)](assets/251_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/251_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/251_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/251_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/251_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/251_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Exercise 3-42 Errors in an experimental transmission channel are found when the transmission is checked by a certifier that detects missing pulses. The number of errors found in an eight-bit byte is a](assets/251_major1/q09-prompt.2x.webp)](assets/251_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/251_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/251_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/251_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/251_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/251_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Exercise 3-175 From 500 customers, a major appliance manufacturer will randomly select a sample without replacement. The company estimates that 30% of the customers will provide useful data. If this e](assets/251_major1/q10-prompt.2x.webp)](assets/251_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/251_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/251_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/251_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/251_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/251_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Exercise 3-138 The number of flaws in bolts of cloth in textile manufacturing is assumed to be Poisson distributed with a mean of 0.22 flaw per square meter. What is the probability that there is one ](assets/251_major1/q11-prompt.2x.webp)](assets/251_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/251_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/251_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/251_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/251_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/251_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Exercise 6-6 Suppose that you add 7 to all of the observations in a sample. How does this change the sample mean? How does it change the sample standard devi- ation?](assets/251_major1/q12-prompt.2x.webp)](assets/251_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/251_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/251_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/251_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/251_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/251_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "no_shuffle": true
+  },
+  {
+    "question_text": "[![Exercise 6-55 The twelve measurements that follow are furnace temperature recorded ◦C : on successive batches in a semiconductor manufacturing process units are 498.17, 504.23, 504.83, 510.30, 511.35,](assets/251_major1/q13-prompt.2x.webp)](assets/251_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/251_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/251_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/251_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/251_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/251_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![Exercise 6-47 The shear strengths of 100 spot welds in a titanium alloy are recorded. A histogram of these data is presented below. Which one of the following statements about this histogram is true?](assets/251_major1/q14-prompt.2x.webp)](assets/251_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/251_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/251_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/251_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/251_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/251_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  }
+]
