@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "The figure shows two fixed particles: one with charge $q_1=-q$ located at the origin and the other with charge $q_2=+9q$ at the position $x = L$. At what point (other than infinitely far away) can a proton be placed so that it is in equilibrium?\n\n![Figure for this question](assets/241_major2/q01-fig.webp)",
+    "options": [
+      "$x=-L/2$",
+      "$x=-L/5$",
+      "$x=-L/9$",
+      "$x=-3L$",
+      "$x=-9L$"
+    ],
+    "correct_index": 0,
+    "section": "21"
+  },
+  {
+    "question_text": "Two separate identical conducting spheres $A$ and $B$ carry the charges $Q$ and $-Q$, respectively. A third uncharged identical conducting sphere $C$ is first touched to $A$, then to $B$ and finally to $A$ again. As a result, the final sum of the charges held by the three disconnected spheres is:",
+    "options": [
+      "0",
+      "$+Q/2$",
+      "$-Q/2$",
+      "$+3Q/4$",
+      "$+4Q/3$"
+    ],
+    "correct_index": 0,
+    "section": "21"
+  },
+  {
+    "question_text": "A charged oil drop with a mass of $2.0\\times10^{-4}$ kg is held suspended by a downward electric field of 300 N/C. The charge on the drop is:",
+    "options": [
+      "−6.5 μC",
+      "−1.5 μC",
+      "+6.5 μC",
+      "+1.5 μC",
+      "−2.5 μC"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "A dipole with a dipole moment of $2.0\\times10^{-9}$ C·m is initially oriented perpendicular to a 300 N/C electric field. It then rotates to align with the field. The work done by the electric field in this process is:",
+    "options": [
+      "$+6.0\\times10^{-7}$ J",
+      "$-6.0\\times10^{-7}$ J",
+      "0 J",
+      "$-1.2\\times10^{-6}$ J",
+      "$+1.2\\times10^{-6}$ J"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "A point charge $Q = +500$ nC and two unknown point charges, $q_1$ and $q_2$, are placed in the $xy$ plane as shown in the figure. The net electric field at the origin due to the three charges is equal to zero. The charges $q_1$ and $q_2$, respectively, are:\n\n![Figure for this question](assets/241_major2/q05-fig.webp)",
+    "options": [
+      "−62.5 nC, +108 nC",
+      "+210 nC, −206 nC",
+      "−210 nC, +106 nC",
+      "+270 nC, −75.5 nC",
+      "−100 nC, +100 nC"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "An insulating solid sphere of radius 3.00 cm has a uniform volume charge density. If the maximum electric field produced by the sphere is 68.0 N/C, find the magnitude of the electric field at a distance of 1.00 cm from the center of the sphere.",
+    "options": [
+      "22.7 N/C",
+      "7.56 N/C",
+      "11.0 N/C",
+      "48.1 N/C",
+      "55.0 N/C"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "A point charge $q = 9.00$ nC is placed at the center of a hemisphere of radius 5.00 cm as shown in the figure. Find the electric flux due to the charge through the curved portion of the hemisphere.\n\n![Figure for this question](assets/241_major2/q07-fig.webp)",
+    "options": [
+      "508 N·m²/C",
+      "251 N·m²/C",
+      "634 N·m²/C",
+      "102 N·m²/C",
+      "Zero"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "A particle of charge 30.0 nC is placed at point P located 10.5 cm away from an infinitely long uniformly charged thin wire as shown in the figure. If the wire has a linear charge density of 0.0100 C/m, find the magnitude of the electric force on the particle due to the wire.\n\n![Figure for this question](assets/241_major2/q08-fig.webp)",
+    "options": [
+      "51.4 N",
+      "120 N",
+      "111 N",
+      "91.8 N",
+      "75.2 N"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "Two infinite, nonconducting charged sheets are parallel as shown in the figure. The left sheet has a uniform surface charge density $\\sigma=+9.5$ nC/m², and the one on the right has a uniform charge density $-\\sigma$. If an electron is shot from the left sheet toward the right sheet with an initial velocity of $3.9\\times10^6$ m/s, after how long will it momentarily stop?\n\n![Figure for this question](assets/241_major2/q09-fig.webp)",
+    "options": [
+      "21 ns",
+      "18 ns",
+      "33 ns",
+      "40 ns",
+      "55 ns"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "Four charges are located at the midpoints of the edges of a square of side $d$ as shown in the figure. If $q = 300$ μC, what is the charge $q'$ that makes the electric potential zero at the right top corner of the square? (The electric potential is zero at infinity.)\n\n![Figure for this question](assets/241_major2/q10-fig.webp)",
+    "options": [
+      "−134 μC",
+      "+178 μC",
+      "−110 μC",
+      "−312 μC",
+      "+363 μC"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "An 8.0 μC charge is displaced by $\\vec{D}=(4.0\\,\\hat{\\imath}-2.0\\,\\hat{\\jmath})$ m in a uniform electric field $\\vec{E}=(2.0\\,\\hat{\\imath}+3.0\\,\\hat{\\jmath})$ N/C. The work done by the electric field over the displacement is:",
+    "options": [
+      "$1.6\\times10^{-5}$ J",
+      "$1.3\\times10^{-5}$ J",
+      "$1.1\\times10^{-5}$ J",
+      "$1.9\\times10^{-5}$ J",
+      "$2.1\\times10^{-5}$ J"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "Two identical particles, each with a charge of 5.0 μC and a mass of 2.0 g, are both shot from infinity towards each other with the same initial speed. The minimum distance that they approach each other is $6.0\\times10^{-6}$ m. The initial speed of the charges is:",
+    "options": [
+      "$4.3\\times10^3$ m/s",
+      "$3.9\\times10^3$ m/s",
+      "$3.2\\times10^3$ m/s",
+      "$2.7\\times10^3$ m/s",
+      "$2.1\\times10^3$ m/s"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "Over the $x$-$y$ region, the electric potential is given as $V(x,y)=-4xy^2+5yx^2$. Find the electric field at the point (2.0, −1.0). The distances are expressed in meters and $V(x,y)$ in V.",
+    "options": [
+      "$\\vec{E}=(24\\,\\hat{\\imath}-36\\,\\hat{\\jmath})$ V/m",
+      "$\\vec{E}=(14\\,\\hat{\\imath}+22\\,\\hat{\\jmath})$ V/m",
+      "$\\vec{E}=(-25\\,\\hat{\\imath}+18\\,\\hat{\\jmath})$ V/m",
+      "$\\vec{E}=(20\\,\\hat{\\imath}-16\\,\\hat{\\jmath})$ V/m",
+      "$\\vec{E}=(26\\,\\hat{\\imath}-14\\,\\hat{\\jmath})$ V/m"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "A battery with a potential difference of 42 V is connected to two capacitors as shown in the figure. The final charge on capacitor $C_2$ is 360 μC. What is the capacitance $C_2$?\n\n![Figure for this question](assets/241_major2/q14-fig.webp)",
+    "options": [
+      "10 μF",
+      "20 μF",
+      "26 μF",
+      "32 μF",
+      "16 μF"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "You are to connect two capacitors $C_1=10$ μF and $C_2=20$ μF to the same battery, first individually, then in series and finally in parallel. In which configuration is the total stored energy the largest?",
+    "options": [
+      "$C_1$ and $C_2$ connected in parallel",
+      "$C_1$ and $C_2$ connected in series",
+      "$C_1$ connected alone",
+      "$C_2$ connected alone",
+      "In all cases the same amount of energy is stored"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A parallel-plate capacitor with an area $A$ and a separation $d$ has a capacitance $C_0$. Find its new capacitance if it is filled with two dielectrics, as shown in the figure. $\\kappa_1 = 3$ and $\\kappa_2 = 4$.\n\n![Figure for this question](assets/241_major2/q16-fig.webp)",
+    "options": [
+      "$\\frac{15}{4}C_0$",
+      "$\\frac{7}{4}C_0$",
+      "$\\frac{6}{5}C_0$",
+      "$\\frac{9}{4}C_0$",
+      "$\\frac{7}{6}C_0$"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "What is the equivalent capacitance between the points A and B in the figure? $C_1 = 42$ μF, $C_2 = 84$ μF.\n\n![Figure for this question](assets/241_major2/q17-fig.webp)",
+    "options": [
+      "24 μF",
+      "58 μF",
+      "42 μF",
+      "96 μF",
+      "20 μF"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A 1.0 m long wire has a 1.0 mm² cross-sectional area. It carries a current of 4.0 A when a 2.0 V potential difference is applied between its ends. Calculate the conductivity of the wire.",
+    "options": [
+      "$2.0\\times10^6$ (Ω·m)⁻¹",
+      "$1.7\\times10^2$ (Ω·m)⁻¹",
+      "$3.6\\times10^6$ (Ω·m)⁻¹",
+      "$1.0\\times10^6$ (Ω·m)⁻¹",
+      "$4.4\\times10^6$ (Ω·m)⁻¹"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  },
+  {
+    "question_text": "At what temperature would the resistance of a copper conductor be double its resistance at 20.0 °C? ($\\alpha_{Cu}=4.30\\times10^{-3}$ /°C; suppose the linear behavior of the resistance is still valid.)",
+    "options": [
+      "253 °C",
+      "207 °C",
+      "356 °C",
+      "314 °C",
+      "417 °C"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  },
+  {
+    "question_text": "The current density in a wire is uniform and has a magnitude of $2.0\\times10^6$ A/m², the wire's length is 5.0 m, and the density of conduction electrons is $8.5\\times10^{28}$ m⁻³. How long does an electron take to travel the length of the wire?",
+    "options": [
+      "$3.4\\times10^4$ s",
+      "$2.2\\times10^4$ s",
+      "$1.5\\times10^4$ s",
+      "$2.8\\times10^4$ s",
+      "$1.0\\times10^4$ s"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  }
+]

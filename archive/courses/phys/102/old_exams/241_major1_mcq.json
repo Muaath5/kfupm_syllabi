@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "A wave on a string of linear mass density 0.033 g/cm is described by the equation $y(x,t)=0.11\\sin(1.8x-72t)$, where $x$ and $y$ are in meters and $t$ is in seconds. What is the tension in the string?",
+    "options": [
+      "5.3 N",
+      "0.16 N",
+      "1.2 N",
+      "2.4 N",
+      "13 N"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A transverse wave on a string is described by $y(x,t)=12\\sin(0.30x-8.0t+\\phi)$, where $x$ and $y$ are in centimeters and $t$ is in seconds. At $t = 0$, a point on the string at $x = 0$ has a displacement of 6.0 cm and is going upward. The value of $\\phi$ is:",
+    "options": [
+      "$+5\\pi/6$ rad",
+      "$+7\\pi/6$ rad",
+      "0",
+      "$+\\pi/6$ rad",
+      "$+\\pi/3$ rad"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Two identical sinusoidal waves which differ only by a constant phase travel in the same direction. They interfere and produce a resultant wave described by $y(x,t)=1.2\\sin\\left(kx+\\omega t+\\frac{\\pi}{6}\\right)$, where $x$ and $y$ are in meters and $t$ in seconds. Find the amplitude of the interfering waves.",
+    "options": [
+      "0.69 m",
+      "4.1 m",
+      "1.4 m",
+      "0.82 m",
+      "1.7 m"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "When a string is fixed at both ends, its fundamental frequency is 20 Hz. If both the tension in the string and its length are doubled (while keeping the linear mass density fixed), the new fundamental frequency will be:",
+    "options": [
+      "14 Hz",
+      "10 Hz",
+      "32 Hz",
+      "16 Hz",
+      "41 Hz"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A sound wave traveling through air is described by $s(x,t)=(4.0\\text{ nm})\\sin((8.750\\text{ rad/m})x+(3000\\text{ rad/s})t)$. What is the shortest time interval required for the displacement at a certain position to change from $s=-4.0$ nm to $s=0$ nm? ($x$ is in meters and $t$ in seconds.)",
+    "options": [
+      "0.52 ms",
+      "1.0 ms",
+      "2.1 ms",
+      "0.26 ms",
+      "0.72 ms"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "Two identical speakers ($S_1$ and $S_2$) facing each other are driven by a common oscillator of frequency 686 Hz. How many points of minimum intensity are there on the line joining the two speakers? The distance between the two speakers is $d = 3.00$ m (see the figure).\n\n![Figure for this question](assets/241_major1/q06-fig.webp)",
+    "options": [
+      "12",
+      "4",
+      "5",
+      "8",
+      "7"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A sound with a frequency of 1800 Hz is emitted into the air. At a certain point, the sound level is 110 dB. Find the amplitude of oscillation of air molecules at that point. The air density is 1.21 kg/m³.",
+    "options": [
+      "1.94 μm",
+      "2.85 μm",
+      "1.21 μm",
+      "3.50 μm",
+      "4.10 μm"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A train traveling at 125 km/h sounds its whistle at a frequency of 420 Hz as it approaches a mountain. The sound reflects off the mountain. What is the frequency of the echo heard by the driver?",
+    "options": [
+      "515 Hz",
+      "474 Hz",
+      "452 Hz",
+      "486 Hz",
+      "420 Hz"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "What minimum mass of steam initially at 100 °C should be used to completely melt 60.0 g of ice at 0 °C? (The final temperature of the mixture is 0 °C.)",
+    "options": [
+      "7.47 g",
+      "9.42 g",
+      "7.15 g",
+      "5.52 g",
+      "4.10 g"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A glass window with a thickness of 0.60 cm and a cross-sectional area of 0.50 m² has a heat flow rate of 2000 W between its faces. If the temperature on one face of the window is −15 °C and on the other face the temperature is 25 °C, determine the thermal conductivity of the glass.",
+    "options": [
+      "0.60 W/m·°C",
+      "1.20 W/m·°C",
+      "0.40 W/m·°C",
+      "0.20 W/m·°C",
+      "0.80 W/m·°C"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A large metallic ring with an initial inner radius of 200.20 cm and an outer radius of 300.50 cm is being heated until the new outer radius reaches 300.80 cm. Find the corresponding new inner radius.",
+    "options": [
+      "200.40 cm",
+      "200.46 cm",
+      "200.27 cm",
+      "200.31 cm",
+      "200.52 cm"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "An isolated gas is taken along the thermodynamic cycle (on the P-V diagram) shown in the figure. Calculate the net heat the system exchanges with its surroundings during one complete cycle.\n\n![Figure for this question](assets/241_major1/q12-fig.webp)",
+    "options": [
+      "$-9.1\\times10^5$ J",
+      "$+9.1\\times10^5$ J",
+      "$+15\\times10^5$ J",
+      "$-15\\times10^5$ J",
+      "$-14\\times10^5$ J"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "In the p-V diagram shown in the figure, the ideal gas performs 5 J of work when taken along the isothermal path $ab$ and 4 J when taken along the adiabatic path $bc$. What is the change in the internal energy of the gas when it is taken along the straight path from $a$ to $c$?\n\n![Figure for this question](assets/241_major1/q13-fig.webp)",
+    "options": [
+      "−4 J",
+      "+4 J",
+      "−5 J",
+      "+5 J",
+      "+9 J"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "The molecules of an ideal gas have a root-mean-square speed of 546 m/s. If the molecular mass is $6.62\\times10^{-26}$ kg, what is the gas temperature in degrees Celsius?",
+    "options": [
+      "203",
+      "377",
+      "173",
+      "405",
+      "524"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "An ideal monatomic gas consisting of 10.3 moles is initially at $T = 359$ K and a pressure $P = 0.937$ atm. The gas is compressed adiabatically to a pressure of 2.13 atm. What is the final volume of the gas?",
+    "options": [
+      "0.198 m³",
+      "0.161 m³",
+      "0.171 m³",
+      "0.183 m³",
+      "0.149 m³"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "The temperature of an ideal gas remains constant as its volume is decreased. Which one of the following statements is correct?",
+    "options": [
+      "Heat flows out of the gas into the surroundings.",
+      "The pressure of the gas decreases in the process.",
+      "The gas does positive work on its surroundings.",
+      "The average kinetic energy of the gas molecules increases.",
+      "The process is adiabatic."
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "One mole of an ideal monatomic gas can follow three different processes to go from state A to state B as shown in the figure. Rank these processes according to the change in entropy of the gas, greatest first.\n\n![Figure for this question](assets/241_major1/q17-fig.webp)",
+    "options": [
+      "All tie.",
+      "1, 2, 3",
+      "3, 2, 1",
+      "1, 3, 2",
+      "2, 1, 3"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A container has 6.00 moles of an ideal diatomic gas. The pressure of the gas is tripled at constant volume. How much is the change in the entropy of the gas?",
+    "options": [
+      "+137 J/K",
+      "+101 J/K",
+      "+128 J/K",
+      "+112 J/K",
+      "+119 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "Three Carnot engines, Engine 1, Engine 2, and Engine 3, shown in the drawing operate between hot and cold reservoirs. Based upon the information given in the figure, rank the efficiencies of the engines, smallest first.\n\n![Figure for this question](assets/241_major1/q19-fig.webp)",
+    "options": [
+      "Engine 1, Engine 3, Engine 2",
+      "Engine 2, Engine 3, Engine 1",
+      "Engine 2 and Engine 3 tie, Engine 1",
+      "Engine 3, Engine 1, Engine 2",
+      "Engine 3, Engine 2, Engine 1"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A 500 W Carnot refrigerator operates between two heat reservoirs at −5.00 °C and 33.0 °C. How long should the refrigerator be operated in order for it to remove 450 kJ of heat from the cold reservoir?",
+    "options": [
+      "128 s",
+      "207 s",
+      "246 s",
+      "309 s",
+      "349 s"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  }
+]

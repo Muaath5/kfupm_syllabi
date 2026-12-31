@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "The function $y(x,t)=(15.0\\text{ cm})\\cos(\\pi x-15\\pi t)$, with $x$ in meters and $t$ in seconds, describes a wave on a stretched string. What is the transverse speed for a point on the string at an instant when that point has the displacement $y = +12.0$ cm?",
+    "options": [
+      "4.24 m/s",
+      "1.83 m/s",
+      "2.91 m/s",
+      "3.67 m/s",
+      "7.20 m/s"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A string along which waves can travel is 2.70 m long and has a mass of 0.260 kg. The tension in the string is 36.0 N. What must be the frequency of traveling waves of amplitude $7.70\\times10^{-3}$ m for the average power to be 85.0 W?",
+    "options": [
+      "198 Hz",
+      "210 Hz",
+      "234 Hz",
+      "181 Hz",
+      "222 Hz"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Two identical sinusoidal waves, moving in the same direction along a stretched string, interfere with each other. The amplitude $y_m$ of each wave is 9.8 mm, and the phase difference $\\phi$ between them is 100°. What is the amplitude $y'_m$ of the resultant wave due to the interference?",
+    "options": [
+      "13 mm",
+      "10 mm",
+      "15 mm",
+      "19 mm",
+      "6.5 mm"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A rope, under a tension of 200 N and fixed at both ends, oscillates in a second-harmonic standing wave pattern. The displacement of the rope is given by $y=(0.10\\text{ m})\\left(\\sin\\frac{\\pi x}{2}\\right)\\sin 12\\pi t$. If the rope oscillates in a third-harmonic standing wave pattern, what will be the frequency of oscillation?",
+    "options": [
+      "9.0 Hz",
+      "20 Hz",
+      "15 Hz",
+      "7.5 Hz",
+      "12 Hz"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Two point sources A and B emit sound waves isotropically. The power of each source is constant. The sound levels $\\beta$ of their emissions are plotted in the figure versus the radial distance $r$ from the sources. The vertical axis scale is set by $\\beta_1 = 85.0$ dB and $\\beta_2 = 65.0$ dB. What is the ratio of the larger power to the smaller power?\n\n![Figure for this question](assets/243_major1/q05-fig.webp)",
+    "options": [
+      "3.2",
+      "2.6",
+      "2.0",
+      "1.5",
+      "1.0"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A sound wave in a fluid medium is reflected at a barrier so that a standing wave is formed. The frequency of the sound wave is $20\\times10^3$ Hz and the speed of propagation is 1500 m/s. Find the distance between the nodes.",
+    "options": [
+      "3.8 cm",
+      "2.0 cm",
+      "4.2 cm",
+      "4.9 cm",
+      "7.6 cm"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A stationary source sends sound waves of frequency 150 kHz toward a truck approaching at a speed of 25.0 m/s. What is the frequency of the waves reflected back to the source?",
+    "options": [
+      "174 kHz",
+      "185 kHz",
+      "195 kHz",
+      "161 kHz",
+      "149 kHz"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "The figure shows two identical point sources $S_1$ and $S_2$ that emit sounds in phase with wavelength $\\lambda = 2.0$ m. If the separation between the sources is $d = 4.0$ m, find the distance of point $P$ from $S_1$, on the $+x$-axis, where the path length difference between the two waves is $0.5\\lambda$.\n\n![Figure for this question](assets/243_major1/q08-fig.webp)",
+    "options": [
+      "7.5 m",
+      "8.4 m",
+      "12 m",
+      "6.2 m",
+      "9.9 m"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "Suppose that on a linear temperature scale X, water boils at −53.5 °X and freezes at −170 °X. What is a temperature of 340 K on the X scale?",
+    "options": [
+      "−92 °X",
+      "−88 °X",
+      "−74 °X",
+      "−80 °X",
+      "−98 °X"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "At 20 °C, a brass cube has an edge length of 30 cm. What is the increase in the cube's surface area when it is heated from 20 °C to 75 °C? ($\\alpha = 19\\times10^{-6}$ /°C)",
+    "options": [
+      "11 cm²",
+      "1.5 cm²",
+      "20 cm²",
+      "6.3 cm²",
+      "9.4 cm²"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "How much water remains unfrozen after 50.2 kJ is transferred as heat from 260 g of liquid water initially at its freezing point?",
+    "options": [
+      "109 g",
+      "220 g",
+      "70.0 g",
+      "130 g",
+      "180 g"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A metallic rod is 60 cm long and has a cross-sectional area of 1.3 cm². The left end of the rod is in contact with a reservoir at 100 °C, and the right end is in contact with a reservoir at 0 °C. In steady state, what is the temperature at a point that is 15 cm from the left end?",
+    "options": [
+      "75 °C",
+      "30 °C",
+      "55 °C",
+      "64 °C",
+      "47 °C"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "One mole of an ideal diatomic gas goes from $a$ to $c$ along the diagonal path in the figure. The scale of the vertical axis is set by $p_{ab} = 5.0$ kPa and $p_c = 2.0$ kPa, and the scale of the horizontal axis is set by $V_{bc} = 4.0$ m³ and $V_a = 2.0$ m³. During the transition from $a$ to $c$, what is the change in internal energy of the gas?\n\n![Figure for this question](assets/243_major1/q13-fig.webp)",
+    "options": [
+      "−5.0 kJ",
+      "−3.9 kJ",
+      "−5.8 kJ",
+      "−6.0 kJ",
+      "−6.9 kJ"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "Suppose 1.00 L of a gas with $\\gamma = 1.30$, initially at 273 K, is suddenly compressed adiabatically to half its initial volume. Find its final temperature.",
+    "options": [
+      "336 K",
+      "222 K",
+      "250 K",
+      "298 K",
+      "314 K"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "Calculate the magnitude of the work done on the gas during an isothermal compression of 1.00 mol of oxygen from a volume of 22.4 L at 0 °C to a volume of 16.8 L.",
+    "options": [
+      "653 J",
+      "547 J",
+      "438 J",
+      "760 J",
+      "580 J"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "Under constant pressure, the temperature of 2.00 mol of an ideal monatomic gas is raised 15.0 K. What is the change $\\Delta K$ in the average kinetic energy per atom?",
+    "options": [
+      "$3.11\\times10^{-22}$ J",
+      "$3.96\\times10^{-22}$ J",
+      "$7.98\\times10^{-22}$ J",
+      "$4.27\\times10^{-22}$ J",
+      "$4.80\\times10^{-22}$ J"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "A 0.01 kg ice cube at −10 °C is placed in a lake whose temperature is 15 °C. Calculate the change in entropy of the lake as the ice cube comes to thermal equilibrium with the lake. The specific heat of ice is 2220 J/kg·K.",
+    "options": [
+      "−14.5 J/K",
+      "−19.2 J/K",
+      "−12.6 J/K",
+      "−10.5 J/K",
+      "−11.2 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A Carnot engine has an efficiency of 0.22. It operates between constant-temperature reservoirs differing in temperature by 75.0 C°. What are the values of the lower-temperature reservoir ($T_L$) and higher-temperature reservoir ($T_H$)?",
+    "options": [
+      "$T_L=266$ K, $T_H=341$ K",
+      "$T_L=222$ K, $T_H=297$ K",
+      "$T_L=245$ K, $T_H=320$ K",
+      "$T_L=233$ K, $T_H=308$ K",
+      "$T_L=252$ K, $T_H=327$ K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "One kilogram of water at 20 °C is placed in an ideal refrigerator and cools to 5.0 °C in one hour. If the power of the refrigerator is 8.0 W, what is its coefficient of performance?",
+    "options": [
+      "2.2",
+      "2.9",
+      "3.6",
+      "1.9",
+      "4.2"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "In four experiments, 2.5 mol of hydrogen gas undergoes reversible isothermal expansions, starting from the same volume but at different temperatures. The corresponding p-V plots are shown in the figure. Rank the situations according to the change in the entropy of the gas, greatest first.\n\n![Figure for this question](assets/243_major1/q20-fig.webp)",
+    "options": [
+      "$a$ and $c$ tie, then $b$ and $d$ tie",
+      "$a$, $c$, $b$, $d$",
+      "$a$, $b$, $c$, $d$",
+      "$d$, $c$, $b$, $a$",
+      "$a$ and $b$ tie, then $c$ and $d$ tie"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  }
+]

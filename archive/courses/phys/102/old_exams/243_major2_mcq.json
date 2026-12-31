@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "Consider a positively charged metal sphere $A$ that is brought into contact with an identical uncharged (neutral) metal sphere $B$. As a result:",
+    "options": [
+      "$A$ is positively charged and $B$ is positively charged",
+      "$A$ is positively charged and $B$ is neutral",
+      "$A$ is positively charged and $B$ is negatively charged",
+      "$A$ is neutral and $B$ is positively charged",
+      "$A$ is neutral and $B$ is negatively charged"
+    ],
+    "correct_index": 0,
+    "section": "21"
+  },
+  {
+    "question_text": "In the figure, four charged particles form a square of side length $a = 5.0$ cm. The charges are $q_1=-q_4=100$ nC and $q_2=-q_3=-200$ nC. What is the net electrostatic force on particle 3 in unit-vector notation?\n\n![Figure for this question](assets/243_major2/q02-fig.webp)",
+    "options": [
+      "$(0.12\\,\\hat{\\imath}-0.021\\,\\hat{\\jmath})$ N",
+      "$(0.17\\,\\hat{\\imath}+0.056\\,\\hat{\\jmath})$ N",
+      "$(0.36\\,\\hat{\\imath}-0.87\\,\\hat{\\jmath})$ N",
+      "$(0.06\\,\\hat{\\imath}+0.093\\,\\hat{\\jmath})$ N",
+      "$(0.87\\,\\hat{\\imath}-0.36\\,\\hat{\\jmath})$ N"
+    ],
+    "correct_index": 0,
+    "section": "21"
+  },
+  {
+    "question_text": "In the figure, the four particles are fixed in place and have charges $q_1=q_2=+5e$, $q_3=+3e$, and $q_4=-12e$. If the distance $d = 5.0$ μm, what is the magnitude of the net electric field at point P due to the four charges?\n\n![Figure for this question](assets/243_major2/q03-fig.webp)",
+    "options": [
+      "0.0 N/C",
+      "$2.00\\times10^6$ N/C",
+      "$1.59\\times10^6$ N/C",
+      "$9.81\\times10^5$ N/C",
+      "$1.00\\times10^6$ N/C"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "An electron enters a region of uniform electric field with an initial velocity of 40.0 km/s in the same direction as the electric field of magnitude $E = 50.0$ N/C. What is the speed of the electron 2.00 ns after entering this region?",
+    "options": [
+      "22.4 km/s",
+      "60.2 km/s",
+      "48.1 km/s",
+      "20.0 km/s",
+      "13.4 km/s"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "An electric dipole with dipole moment $\\vec{p}=(3.72\\,\\hat{\\imath}+4.96\\,\\hat{\\jmath})\\times10^{-30}$ C·m is placed in an electric field $\\vec{E}=5000\\,\\hat{\\imath}$ N/C. What is the potential energy of the electric dipole?",
+    "options": [
+      "$-1.86\\times10^{-26}$ J",
+      "$-2.48\\times10^{-26}$ J",
+      "$+4.96\\times10^{-27}$ J",
+      "$+1.86\\times10^{-26}$ J",
+      "$+2.48\\times10^{-26}$ J"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "A point charge is initially located at the center of a spherical Gaussian surface of radius $R$. Under which of the following conditions will the electric flux through the surface change?",
+    "options": [
+      "The point charge is moved to a location outside the spherical surface.",
+      "The point charge is shifted off-center but remains inside the spherical surface.",
+      "The spherical surface is replaced by a cube that encloses the point charge.",
+      "An additional point charge is placed outside the spherical surface.",
+      "The spherical surface is replaced by a smaller sphere of radius $R/2$, still enclosing the point charge."
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "A thick metal spherical shell, with inner surface of radius $a$ and outer surface of radius $b$, is carrying a net charge of $-12Q$. A particle of charge $-8.0Q$ is placed at the center of the spherical shell. What is the net charge on the outer surface of the shell (at radius $b$)?",
+    "options": [
+      "$-20Q$",
+      "$+4.0Q$",
+      "$-18Q$",
+      "$-4.0Q$",
+      "$+20Q$"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "In the figure, short sections of two very long parallel lines of charge are shown, fixed in place, separated by a distance $L = 9.0$ cm. The uniform linear charge densities are +6.0 μC/m for line 1 and −2.0 μC/m for line 2. At what position along the $x$-axis (from the origin) is the net electric field due to the two lines equal to zero?\n\n![Figure for this question](assets/243_major2/q08-fig.webp)",
+    "options": [
+      "9.0 cm",
+      "6.0 cm",
+      "8.0 cm",
+      "10 cm",
+      "7.0 cm"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "A particle of mass $m = 5.0$ g and charge $q = -1.0$ μC is held stationary between two parallel horizontal non-conducting sheets that carry equal but opposite surface charge densities (see the figure). What is the magnitude of the surface charge density on each plate?\n\n![Figure for this question](assets/243_major2/q09-fig.webp)",
+    "options": [
+      "$4.3\\times10^{-7}$ C/m²",
+      "$7.1\\times10^{-7}$ C/m²",
+      "$6.5\\times10^{-7}$ C/m²",
+      "$3.2\\times10^{-7}$ C/m²",
+      "$5.5\\times10^{-7}$ C/m²"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "The electric potential at points in an $xy$-plane is given by $V = 2.0x^2-3.0y^2$, where $x$ and $y$ are in meters and $V$ in volts. In unit-vector notation, what is the electric field at the point (3.0 m, 2.0 m)?",
+    "options": [
+      "$(-12\\,\\hat{\\imath}+12\\,\\hat{\\jmath})$ V/m",
+      "$(+6.0\\,\\hat{\\imath}-6.0\\,\\hat{\\jmath})$ V/m",
+      "$(+12\\,\\hat{\\imath}+12\\,\\hat{\\jmath})$ V/m",
+      "$(-6.0\\,\\hat{\\imath}+6.0\\,\\hat{\\jmath})$ V/m",
+      "$(-6.0\\,\\hat{\\imath}-6.0\\,\\hat{\\jmath})$ V/m"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "The electric field in a region of space has components $E_y=E_z=0$ and $E_x=5.00x$, where $x$ is in meters and $E$ is in V/m. Point $A$ is on the $y$-axis at $y = 3.00$ m, and point $B$ is on the $x$-axis at $x = 4.00$ m. What is the potential difference $V_B-V_A$?",
+    "options": [
+      "−40 V",
+      "−32 V",
+      "−16 V",
+      "+16 V",
+      "+10 V"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "Calculate the ratio of the speed of an electron to that of a proton, $\\frac{v_{electron}}{v_{proton}}$, both accelerated from rest through the same potential difference.",
+    "options": [
+      "42.8",
+      "87.7",
+      "65.6",
+      "32.1",
+      "16.5"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "Two point charges $q = +2.0$ μC are fixed a distance $d = 2.0$ cm apart as shown in the figure. How much work must be done to bring a third point charge $q = +2.0$ μC from infinity to point C? (The potential $V = 0$ at infinity.)\n\n![Figure for this question](assets/243_major2/q13-fig.webp)",
+    "options": [
+      "5.1 J",
+      "1.8 J",
+      "4.2 J",
+      "7.3 J",
+      "3.6 J"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "In the figure, the battery has a potential difference of $V = 10$ V and the four capacitors each have a capacitance of 10 μF. What is the charge on capacitor $C_1$?\n\n![Figure for this question](assets/243_major2/q14-fig.webp)",
+    "options": [
+      "20 μC",
+      "10 μC",
+      "15 μC",
+      "32 μC",
+      "9.0 μC"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A certain parallel-plate capacitor is filled with a dielectric for which $\\kappa = 5.5$. The area of each plate is 0.034 m², and the plates are separated by a distance $d = 2.0$ mm. The capacitor will fail (short out and burn up) if the electric field between the plates exceeds 200 kN/C. What is the maximum energy that can be stored in the capacitor?",
+    "options": [
+      "$6.6\\times10^{-5}$ J",
+      "$3.2\\times10^{-5}$ J",
+      "$8.5\\times10^{-5}$ J",
+      "$4.3\\times10^{-5}$ J",
+      "$2.1\\times10^{-5}$ J"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A 2.0 μF capacitor and a 4.0 μF capacitor are connected in parallel across a 300 V potential difference. Calculate the total energy stored in the two capacitors.",
+    "options": [
+      "0.27 J",
+      "0.90 J",
+      "1.2 J",
+      "0.18 J",
+      "0.36 J"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "The spherical surfaces of a spherical capacitor have radii 38.0 mm and 40.0 mm. What must be the plate area of a parallel-plate capacitor that has the same plate separation and capacitance as the spherical capacitor?",
+    "options": [
+      "191 cm²",
+      "362 cm²",
+      "125 cm²",
+      "220 cm²",
+      "506 cm²"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A copper wire of length 10 m and cross-sectional area 0.10 mm² has a potential difference of 2.0 V applied across its ends. What is the current in the wire? (Resistivity of copper = $1.68\\times10^{-8}$ Ω·m.)",
+    "options": [
+      "1.2 A",
+      "2.4 A",
+      "24 A",
+      "12 A",
+      "36 A"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  },
+  {
+    "question_text": "Two wires, one made of copper and the other of nichrome, have equal resistance at 20 °C. Their temperature coefficients of resistance are $\\alpha_{Cu}=0.0040$ /°C and $\\alpha_{Nichrome}=0.00040$ /°C. What is the ratio of their resistances, $R_{Cu}/R_{Nichrome}$, when both wires are heated to 220 °C?",
+    "options": [
+      "1.67",
+      "1.25",
+      "2.00",
+      "1.50",
+      "3.26"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  },
+  {
+    "question_text": "A 100 W light bulb is to be operated on a 100 V line. If the line voltage changes to 140 V, what is the change in the light bulb's power, assuming that the bulb's electrical resistance remains constant?",
+    "options": [
+      "96 W",
+      "36 W",
+      "40 W",
+      "57 W",
+      "30 W"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  }
+]

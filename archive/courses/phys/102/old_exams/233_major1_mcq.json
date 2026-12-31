@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "The figure shows the displacement $y$ versus time $t$ (s) of a point on a string at $x = 0$, as a wave passes through that point. The wave has the form $y(x,t)=y_m\\sin[(3.35\\,\\text{m}^{-1})x-(15.0\\,\\text{s}^{-1})t+\\Phi]$. What is the phase constant $\\Phi$?\n\n![Figure for this question](assets/233_major1/q01-fig.webp)",
+    "options": [
+      "161°",
+      "214°",
+      "23.3°",
+      "102°",
+      "130°"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "The equation for a transverse sinusoidal wave traveling on a string with a linear mass density of 0.0220 kg/m is given by $y(x,t)=(0.00850)\\sin(175x-485t)$ (SI units). The average power carried by the wave is:",
+    "options": [
+      "0.518 W",
+      "0.340 W",
+      "0.275 W",
+      "0.781 W",
+      "0.672 W"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Two sinusoidal waves, identical except for the phase, travel in the same direction along a stretched string, producing a resultant wave $y'(x,t)=0.050\\sin(15x-2.4t+0.78)$, where $x$ and $y'$ are in meters and $t$ is in seconds. What is the amplitude of the interfering waves?",
+    "options": [
+      "0.035 m",
+      "0.048 m",
+      "0.065 m",
+      "0.057 m",
+      "0.085 m"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A string fixed at both ends is oscillating in the standing wave pattern shown in the figure. The wave has a speed of 195 m/s and a frequency of 240 Hz. The amplitude of the standing wave at an antinode is 0.500 cm. Calculate the maximum transverse speed at a point that is 10.0 cm from the left end of the string.\n\n![Figure for this question](assets/233_major1/q04-fig.webp)",
+    "options": [
+      "5.27 m/s",
+      "3.11 m/s",
+      "1.33 m/s",
+      "6.45 m/s",
+      "7.72 m/s"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A sound wave enters a tube at the source end, as shown in the figure. At point $P$, the sound wave splits into two waves that recombine at point $Q$. The first sound minimum is observed at the detector when $r = 40.0$ cm. What is the frequency of the sound?\n\n![Figure for this question](assets/233_major1/q05-fig.webp)",
+    "options": [
+      "435 Hz",
+      "519 Hz",
+      "208 Hz",
+      "302 Hz",
+      "604 Hz"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "The third harmonic frequency of a pipe that is open at both ends is 1770 Hz. What will be the fundamental frequency if we close one end of this pipe?",
+    "options": [
+      "295 Hz",
+      "590 Hz",
+      "118 Hz",
+      "148 Hz",
+      "522 Hz"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "At a distance of 20.0 m from a point source of sound, the sound level is 30 dB. At what distance from the source is the sound level double? (Assume that the point source emits sound uniformly in all directions.)",
+    "options": [
+      "63.2 cm",
+      "15.2 cm",
+      "31.7 cm",
+      "45.2 cm",
+      "51.2 cm"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A sound source and a detector are moving with the same speed of 30 m/s along a straight line. In which situation will there be a maximum frequency shift (absolute value) due to the Doppler effect?",
+    "options": [
+      "Source and detector are moving toward each other.",
+      "Source and detector are moving away from each other.",
+      "Detector moves toward a source that is moving away.",
+      "Source moves toward a detector that is moving away.",
+      "The shift is always equal to zero."
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "Suppose that on a linear temperature scale X, water boils at −53.5 °X and freezes at −170 °X. What is a temperature of 340 K on the X scale?",
+    "options": [
+      "−91.9 °X",
+      "−75.2 °X",
+      "+140 °X",
+      "+15.3 °X",
+      "−38.6 °X"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A lead block has a mass of 20.0 kg and a density of $11.3\\times10^3$ kg/m³ at a temperature of 0 °C. What is its density at 90.0 °C? The linear coefficient of thermal expansion of lead is $2.93\\times10^{-5}$ °C⁻¹.",
+    "options": [
+      "$11.2\\times10^3$ kg/m³",
+      "$11.8\\times10^3$ kg/m³",
+      "$10.5\\times10^3$ kg/m³",
+      "$9.40\\times10^3$ kg/m³",
+      "$12.3\\times10^3$ kg/m³"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A 1.50 kg block of copper at 20.0 °C is dropped into a large vessel of liquid nitrogen at 77.3 K. How many kilograms of nitrogen boil away by the time the copper reaches a temperature of 77.3 K? (The boiling point of nitrogen is 77.3 K, the specific heat of copper is 387 J/kg·K, and the latent heat of vaporization of nitrogen is $2.01\\times10^5$ J/kg.)",
+    "options": [
+      "0.623 kg",
+      "0.414 kg",
+      "0.320 kg",
+      "0.553 kg",
+      "0.381 kg"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A gas expands from I to F as shown in the figure. The energy added to the gas as heat along the direct (diagonal) path IF is 418 J. How much energy must be added to the gas as heat along the indirect path IAF?\n\n![Figure for this question](assets/233_major1/q12-fig.webp)",
+    "options": [
+      "721 J",
+      "540 J",
+      "414 J",
+      "328 J",
+      "600 J"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "One end of a steel bar is welded to a copper bar (see the figure). Both bars have the same length and the same cross-sectional area. The free end of the steel bar is maintained at 100 °C and the free end of the copper bar is maintained at 0.0 °C. Find the temperature at the junction in a steady state. ($k_{steel}=50.2$ W/m·K and $k_{copper}=385$ W/m·K)\n\n![Figure for this question](assets/233_major1/q13-fig.webp)",
+    "options": [
+      "11.5 °C",
+      "23.0 °C",
+      "6.82 °C",
+      "18.3 °C",
+      "34.5 °C"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "During an adiabatic compression, the volume of an ideal diatomic gas decreases to 1/4 of its original value. Calculate its final pressure if its original pressure was 1 atm.",
+    "options": [
+      "7.0 atm",
+      "5.6 atm",
+      "3.5 atm",
+      "2.2 atm",
+      "0.14 atm"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "A spherical balloon of diameter 30.0 cm is filled with 0.8 moles of helium gas at a pressure of 1.00 atm. What is the rms speed of the helium atoms? ($M_{He}=4.00\\times10^{-3}$ kg/mole)",
+    "options": [
+      "1.16 km/s",
+      "3.37 km/s",
+      "0.45 km/s",
+      "2.48 km/s",
+      "0.26 km/s"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "0.825 moles of an ideal gas undergo an isothermal process. Its initial volume is 0.200 m³ and its final volume is 0.300 m³. If the heat added to the gas is 1000 J, find the temperature of the gas.",
+    "options": [
+      "360 K",
+      "245 K",
+      "123 K",
+      "415 K",
+      "183 K"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "The figure shows a cycle undergone by 1.0 mol of a monatomic ideal gas. What is the heat added to the gas during the whole cycle?\n\n![Figure for this question](assets/233_major1/q17-fig.webp)",
+    "options": [
+      "$2.9\\times10^3$ J",
+      "$4.3\\times10^3$ J",
+      "$6.1\\times10^4$ J",
+      "$5.5\\times10^4$ J",
+      "$7.0\\times10^4$ J"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "A 0.500 kg piece of silver at 850 °C is dropped into a bucket containing 5.00 kg of water initially at 20.0 °C. If the heat stays within the silver-water system, calculate the entropy change of the silver-water system when the system reaches a thermal equilibrium temperature of 37.5 °C. (The specific heat of silver is 900 J/kg·K.)",
+    "options": [
+      "637 J/K",
+      "845 J/K",
+      "710 J/K",
+      "585 J/K",
+      "998 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "Three Carnot engines a, b, and c shown in the drawing operate with hot and cold reservoirs. Based upon the information given in the figure, rank the efficiencies of the engines, greatest first.\n\n![Figure for this question](assets/233_major1/q19-fig.webp)",
+    "options": [
+      "c, b, a",
+      "a and c tie, b",
+      "All tie",
+      "a, b, c",
+      "b and c tie, a"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A Carnot refrigerator transfers 46 kJ as heat during each cycle to the room, operating with a coefficient of performance of 5.2. Find the work done per cycle.",
+    "options": [
+      "7.3 kJ",
+      "1.9 kJ",
+      "8.8 kJ",
+      "4.4 kJ",
+      "5.9 kJ"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  }
+]

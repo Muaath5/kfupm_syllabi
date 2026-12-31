@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "A sinusoidal wave travels along a string. The time for a particular point to move from its maximum displacement to zero is 0.170 s. The wave speed is 2.06 m/s, the amplitude is 10 mm, and the phase constant is $\\pi/3$ rad. The wavelength of the wave is",
+    "options": [
+      "1.40 m",
+      "0.680 m",
+      "4.12 m",
+      "2.34 m",
+      "0.540 m"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "The linear mass density of a string is $\\mu=0.160$ kg/m. A transverse wave on the string is described by $y(x,t)=(0.030\\text{ m})\\sin(3.00x-40.0t)$. What is the tension in the string? ($x$ is in meters and $t$ in seconds.)",
+    "options": [
+      "28.4 N",
+      "15.2 N",
+      "13.3 N",
+      "19.8 N",
+      "11.2 N"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A string along which a wave travels is 5.00 m long and has a mass of 150 g. The tension in the string is 45.0 N. What must be the frequency of the traveling wave of amplitude 8.00 mm such that the transferred average power is 100 W?",
+    "options": [
+      "261 Hz",
+      "214 Hz",
+      "167 Hz",
+      "154 Hz",
+      "120 Hz"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Two identical sinusoidal waves which differ only by a constant phase travel in the same direction. They interfere and produce a resultant wave described by $y(x,t)=4.20\\sin\\left(3.20x+3.00t+\\frac{\\pi}{6}\\right)$, where $x$ and $y$ are in meters and $t$ in seconds. Find the amplitude of the interfering waves.",
+    "options": [
+      "2.42 m",
+      "1.14 m",
+      "0.690 m",
+      "3.42 m",
+      "2.96 m"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Two sound waves, from two different sources with the same frequency of 450 Hz, travel in the same direction at 343 m/s. The sources are in phase. What is the phase difference between the waves at a point that is 5.40 m from one source and 5.10 m from the other?",
+    "options": [
+      "2.47 rad",
+      "3.08 rad",
+      "1.32 rad",
+      "2.86 rad",
+      "2.76 rad"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "Pipe A, with both ends open, has a fundamental frequency of 300 Hz. The third harmonic of pipe B, with one end closed, has the same frequency as the second harmonic of pipe A. How long is pipe B? (Sound speed in air = 343 m/s.)",
+    "options": [
+      "0.429 m",
+      "0.572 m",
+      "0.362 m",
+      "0.185 m",
+      "0.864 m"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A sound wave with a frequency of 455 Hz travels to the right from a source $S$ through a tube. The tube consists of straight sections and a semicircular section, which is tilted at an angle of 30.0° and has its center at point $O$ (see the figure). The sound wave splits into two parts: one travels along the upper arc of the semicircle, and the other travels along the lower arc. Both parts recombine at point $O$, and their interference is detected at point $D$. What is the smallest radius $r$ of the semicircular arc that results in minimum intensity at the detector $D$?\n\n![Figure for this question](assets/242_major1/q07-fig.webp)",
+    "options": [
+      "18.0 cm",
+      "20.0 cm",
+      "15.0 cm",
+      "13.0 cm",
+      "11.0 cm"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "An ambulance with a siren emitting a sound wave at 1600 Hz overtakes and passes a cyclist pedaling a bike at 2.44 m/s. After being passed, the cyclist hears a frequency of 1590 Hz. How fast is the ambulance moving?",
+    "options": [
+      "4.61 m/s",
+      "6.36 m/s",
+      "9.12 m/s",
+      "3.44 m/s",
+      "7.68 m/s"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "The coefficient of linear expansion of gold is $14.20\\times10^{-6}$ /K. If the density of gold is 19.30 g/cm³ at 20 °C, the density of gold at 90 °C is",
+    "options": [
+      "19.24 g/cm³",
+      "19.08 g/cm³",
+      "19.34 g/cm³",
+      "19.42 g/cm³",
+      "19.48 g/cm³"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "How much heat is needed to convert 80 g of ice initially at −10 °C to steam at 100 °C? The heat of fusion of water is 80 cal/g, the heat of vaporization of water is 540 cal/g, the specific heat of water is 1.0 cal/g·C°, and the specific heat of ice is 0.50 cal/g·C°.",
+    "options": [
+      "58 kcal",
+      "22 kcal",
+      "65 kcal",
+      "16 kcal",
+      "75 kcal"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "The wall of a home is 0.20 m thick, 3.0 m high, 4.0 m wide and has a thermal conductivity of 0.40 W/m·K. If the inside temperature is 15 °C and the outside temperature is −5.0 °C, how much energy is lost in one hour?",
+    "options": [
+      "1.7 MJ",
+      "0.86 MJ",
+      "0.43 MJ",
+      "0.35 MJ",
+      "3.4 MJ"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "Three moles of an ideal diatomic gas are taken through the cycle $acba$ as shown in the figure, where $cb$ is an adiabatic process. The temperatures of the gas in states $a$, $c$, and $b$ are $T_a = 200$ K, $T_c = 328$ K, and $T_b = 400$ K, respectively. Calculate the net work for the cycle.\n\n![Figure for this question](assets/242_major1/q12-fig.webp)",
+    "options": [
+      "−1.30 kJ",
+      "+1.30 kJ",
+      "−1.95 kJ",
+      "+1.95 kJ",
+      "0"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A 5.00 mole sample of an ideal gas is in a container at 27.0 °C and its root mean square speed is 517 m/s. Find the total mass of the gas.",
+    "options": [
+      "140 g",
+      "162 g",
+      "177 g",
+      "186 g",
+      "192 g"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "Two moles of an ideal gas initially at a pressure of 1.2 atm undergo an isothermal expansion to twice the original volume. During the expansion, the gas absorbs 25 kJ of heat. Find the initial volume of the gas.",
+    "options": [
+      "0.30 m³",
+      "0.22 m³",
+      "0.13 m³",
+      "0.46 m³",
+      "0.58 m³"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "600 kJ of heat energy is supplied to an ideal monatomic gas which undergoes an isobaric expansion. The change in its internal energy during this process is",
+    "options": [
+      "360 kJ",
+      "316 kJ",
+      "286 kJ",
+      "412 kJ",
+      "453 kJ"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "An ideal gas undergoes a constant-pressure process. The root mean square speed:",
+    "options": [
+      "Increases as the volume increases.",
+      "Decreases as the volume increases.",
+      "Decreases as the temperature increases.",
+      "Doubles if the temperature is doubled.",
+      "Decreases by one-half if the temperature is doubled."
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "3.00 moles of a diatomic gas are initially at 25.0 °C and 1.00 atm. The gas is then cooled to −18.0 °C. What is the entropy change of the gas if the pressure is maintained at 1.00 atm during the cooling?",
+    "options": [
+      "−13.6 J/K",
+      "−15.8 J/K",
+      "−11.3 J/K",
+      "+14.4 J/K",
+      "+12.8 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "The arrow $OA$ in the PV diagram shown in the figure represents a reversible adiabatic expansion of an ideal gas. The same sample of gas, starting from the same state $O$, now undergoes an adiabatic free expansion to the same final volume. What point on the diagram could represent the final state of the gas?\n\n![Figure for this question](assets/242_major1/q18-fig.webp)",
+    "options": [
+      "Point $B$",
+      "Point $A$",
+      "Point $C$",
+      "Points $B$ and $C$",
+      "All three points are possible"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "The coefficient of performance of a refrigerator is 5.0. The compressor uses 7.0 J of energy per cycle. How much heat is exhausted (expelled) per cycle?",
+    "options": [
+      "42 J",
+      "35 J",
+      "28 J",
+      "18 J",
+      "56 J"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A Carnot heat engine operates between two reservoirs at 300 K and 600 K and absorbs $2.52\\times10^3$ J of heat per cycle. What is the power output of this engine if it completes 10 cycles per minute?",
+    "options": [
+      "210 W",
+      "120 W",
+      "185 W",
+      "245 W",
+      "288 W"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  }
+]

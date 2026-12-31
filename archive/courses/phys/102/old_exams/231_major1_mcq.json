@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "A 1.50 m horizontal wire is held fixed at both ends and stretched under a tension of 150 N. If it takes a transverse wave 0.0123 s to travel from one end of the wire to the other end, find the linear mass density of this wire.",
+    "options": [
+      "0.101 g/cm",
+      "0.682 g/cm",
+      "1.08 g/cm",
+      "1.23 kg/m",
+      "0.101 kg/m"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A horizontal wire is stretched under a tension of 90.0 N so that the speed of transverse waves on this wire is 500 m/s. Find the amplitude of a traveling wave, $y_m$, of frequency 70.0 Hz so that the average power carried by the wave be 0.365 W.",
+    "options": [
+      "4.58 mm",
+      "5.64 mm",
+      "3.12 mm",
+      "6.81 mm",
+      "1.76 mm"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A string has a linear density of $8.50\\times10^{-3}$ kg/m and is under a tension of 280 N. The string is 1.80 m long, fixed at both ends, and is vibrating in the standing wave pattern shown in the figure. Determine the frequency of the traveling waves that make up the standing wave.\n\n![Figure for this question](assets/231_major1/q03-fig.webp)",
+    "options": [
+      "151 Hz",
+      "200 Hz",
+      "350 Hz",
+      "400 Hz",
+      "280 Hz"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A transverse wave in a string is given by $y(x,t)=0.0300\\text{ m}\\cos(13.6x-738t)$, where $x$ is in m and $t$ is in s. The linear mass density of the string is 4.00 g/m. Find the tension in the string.",
+    "options": [
+      "11.8 N",
+      "14.8 kN",
+      "14.8 N",
+      "18.7 N",
+      "11.8 kN"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Bird A is flying directly toward a stationary bird B and emits a frequency $f_A=1250$ Hz. Bird B, however, hears a frequency $f_B=1290$ Hz. What is the speed of bird A? (Speed of sound in air is 343.0 m/s.)",
+    "options": [
+      "10.64 m/s",
+      "15.82 m/s",
+      "12.81 m/s",
+      "12.50 m/s",
+      "10.98 m/s"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A point source emits 20.0 W of sound equally in all directions. A small microphone intercepts the sound in an area of 0.450 cm² at a distance of 150 m from the point source. Calculate the power intercepted by the microphone.",
+    "options": [
+      "3.18 nW",
+      "1.48 nW",
+      "4.01 nW",
+      "2.81 nW",
+      "5.29 nW"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A tube of length $L$ is open only at one end. A certain harmonic produced by the tube has a frequency of 450 Hz. The next higher harmonic has a frequency of 750 Hz. Find the length $L$ of this tube. (Speed of sound in air is 343 m/s.)",
+    "options": [
+      "0.572 m",
+      "0.435 m",
+      "0.361 m",
+      "0.218 m",
+      "0.918 m"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "For a person with normal hearing, the faintest (weakest) sound that can be heard at a frequency of $4.0\\times10^2$ Hz has a pressure oscillation amplitude of $6.0\\times10^{-5}$ Pa. If the displacement oscillation amplitude of this sound wave is $5.8\\times10^{-11}$ m, calculate the average intensity of the sound.",
+    "options": [
+      "$4.4\\times10^{-12}$ W/m²",
+      "$3.3\\times10^{-12}$ W/m²",
+      "$1.7\\times10^{-12}$ W/m²",
+      "$2.2\\times10^{-12}$ W/m²",
+      "$6.5\\times10^{-12}$ W/m²"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "At what temperature is the Fahrenheit scale reading, $T_F$, equal to five times that of the Celsius scale reading, $T_C$?",
+    "options": [
+      "50 F",
+      "39 F",
+      "31 F",
+      "22 F",
+      "70 F"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "On a hot day in Dhahran, an oil trucker was loaded with $3.60\\times10^4$ L of diesel fuel. He encountered cold weather on the way to Abha, where the temperature was 28.5 K lower than in Dhahran, and where he delivered his entire load. How many liters of fuel did he deliver in Abha? The coefficient of volume expansion for diesel fuel is $\\beta=9.50\\times10^{-4}$ (°C)⁻¹.",
+    "options": [
+      "$3.50\\times10^4$ L",
+      "$1.60\\times10^4$ L",
+      "$2.70\\times10^4$ L",
+      "$5.40\\times10^4$ L",
+      "$2.16\\times10^4$ L"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "The figure represents a closed cycle for a gas (the figure is not drawn to scale). The change in the internal energy of the gas as it moves from $a$ to $c$ along the path $abc$ is −400 J. As it moves from $c$ to $d$, 360 J must be added to it as heat. An additional amount of 160 J of heat is added to it to move it from $d$ to $a$. Find the work done by the gas as it moves from $c$ to $d$.\n\n![Figure for this question](assets/231_major1/q11-fig.webp)",
+    "options": [
+      "120 J",
+      "50.0 J",
+      "200 J",
+      "310 J",
+      "0 J"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "What is the rate at which heat is conducted through a glass window in a steady-state process, given the following data: the glass window surface area is 2.0 m², and its thickness is 1.0 cm; the inside glass surface temperature is 35 °C and the outside surface temperature is at 5.0 °C; the thermal conductivity of the glass is 0.96 W/m·K.",
+    "options": [
+      "5.8 kW",
+      "4.0 kW",
+      "2.3 kW",
+      "10 kW",
+      "3.5 kW"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "The pressure in a vacuum chamber containing an ideal gas is $5.00\\times10^{-13}$ Pa at 312 K. How many gas molecules per cubic centimetre are in the chamber?",
+    "options": [
+      "116",
+      "193",
+      "623",
+      "280",
+      "318"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "What is the average translational kinetic energy per mole of an ideal gas at 70 °C?",
+    "options": [
+      "$4.3\\times10^3$ J",
+      "$7.1\\times10^{-21}$ J",
+      "$1.4\\times10^{-21}$ J",
+      "$8.9\\times10^3$ J",
+      "$1.6\\times10^3$ J"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "Under constant pressure, the temperature of 2.00 mol of an ideal monatomic gas is raised by 13.0 K. What is the change in the internal energy of the gas during this process?",
+    "options": [
+      "324 J",
+      "470 J",
+      "623 J",
+      "249 J",
+      "831 J"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "When 1.0 mol of oxygen (O₂) ideal gas is heated at constant pressure starting at 0 °C (273 K), how much energy must be added to the gas as heat to increase its volume from $V_i$ to $V_f=1.5V_i$? (The molar specific heat of O₂ at constant volume is $C_V=5R/2$.)",
+    "options": [
+      "3.97 kJ",
+      "7.05 kJ",
+      "1.68 kJ",
+      "6.45 kJ",
+      "5.10 kJ"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "Five moles of a monatomic ideal gas expand at a constant pressure of 1.00 atm from a volume of 2.00 liters to a volume of 10.0 liters. Calculate the entropy change during this process.",
+    "options": [
+      "167 J/K",
+      "304 J/K",
+      "623 J/K",
+      "249 J/K",
+      "831 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A 100 g sample of ice at 0 °C is heated to 80.0 °C. Calculate the change in entropy of the ice during this process.",
+    "options": [
+      "230 J/K",
+      "394 J/K",
+      "435 J/K",
+      "149 J/K",
+      "531 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A Carnot engine operates between a hot reservoir at 320 K and a cold one at 260 K. If the engine absorbs 500 J as heat per cycle at the hot reservoir, how much work per cycle does it deliver?",
+    "options": [
+      "93.8 J",
+      "125 J",
+      "651 J",
+      "54.3 J",
+      "287 J"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A small ice cube at 0 °C is placed in a very large swimming pool filled with water at 30 °C and allowed to melt, causing no appreciable change in the temperature of the water. Which one of the following statements is true?",
+    "options": [
+      "The entropy of the system (ice plus water) increases because the process is irreversible.",
+      "The entropy gained by the ice cube is equal to the entropy lost by the water.",
+      "The entropy lost by the ice cube is equal to the entropy gained by the water.",
+      "The net entropy change of the system (ice plus water) is zero because no heat was added to the system.",
+      "The entropy of the water does not change because its temperature did not change."
+    ],
+    "correct_index": 0,
+    "section": "20"
+  }
+]

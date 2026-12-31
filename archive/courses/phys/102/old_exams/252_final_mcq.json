@@ -1,0 +1,362 @@
+[
+  {
+    "question_text": "Standing waves are produced by two traveling sinusoidal waves, each of frequency $f = 100$ Hz. The distance between the second node and the fifth node is 60 cm. What is the speed of each of the two interfering waves?",
+    "options": [
+      "40 m/s",
+      "30 m/s",
+      "10 m/s",
+      "20 m/s",
+      "50 m/s"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "An ambulance with siren frequency 800 Hz travels at 30.0 m/s toward a stationary wall. Taking the speed of sound as 343 m/s, what frequency does the ambulance driver hear, reflected from the wall?",
+    "options": [
+      "953 Hz",
+      "877 Hz",
+      "871 Hz",
+      "820 Hz",
+      "670 Hz"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "An ice cube, of mass 0.10 kg, initially at 0 °C, is dropped into 1.0 kg of water at 100 °C. What is the final equilibrium temperature of the mixture?",
+    "options": [
+      "84 °C",
+      "91 °C",
+      "120 °C",
+      "75 °C",
+      "50 °C"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A gas expands from ($p_1 = 200$ kPa, $V_1 = 1.0$ L) to ($p_2 = 100$ kPa, $V_2 = 5.0$ L) along a straight-line path in a $p-V$ diagram. What is the work done by the gas?",
+    "options": [
+      "600 J",
+      "500 J",
+      "400 J",
+      "750 J",
+      "900 J"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A heat engine absorbs 52 kJ as heat and exhausts 36 kJ as heat in each cycle. What is the engine's efficiency?",
+    "options": [
+      "31%",
+      "16%",
+      "21%",
+      "44%",
+      "69%"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "Two particles are separated by a distance $d$. Particle A has a charge $+Q$ and particle B has a charge $+3Q$. At what distance from particle A along the line connecting particles A and B would you place a third charged particle such that no net electrostatic force acts on it?",
+    "options": [
+      "$0.37d$",
+      "$0.25d$",
+      "$0.50d$",
+      "$0.16d$",
+      "$0.11d$"
+    ],
+    "correct_index": 0,
+    "section": "21"
+  },
+  {
+    "question_text": "An electron enters a region of uniform electric field $\\vec{E}=90\\,\\hat{\\imath}$ (N/C) with a velocity $\\vec{v}_i=80\\,\\hat{\\imath}$ (km/s). How far does the electron travel in the first $2.0\\times10^{-9}$ s time interval after entering the field?",
+    "options": [
+      "$1.3\\times10^{-4}$ m",
+      "$7.9\\times10^{-4}$ m",
+      "$4.2\\times10^{-4}$ m",
+      "$6.4\\times10^{-4}$ m",
+      "$9.2\\times10^{-4}$ m"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "A thick conducting spherical shell has inner radius $a$ and outer radius $b$. The electric field magnitude just outside the outer surface is $E_b = 1.00\\times10^6$ N/C. What is the surface charge density on the outer surface?",
+    "options": [
+      "8.85 μC/m²",
+      "17.7 μC/m²",
+      "4.43 μC/m²",
+      "1.00 μC/m²",
+      "6.25 μC/m²"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "Three point charges are placed at the vertices of an equilateral triangle with side length 0.50 m: $q_1 = +2.0$ μC, $q_2 = -3.0$ μC, and $q_3 = +4.0$ μC. What is the electric potential energy of this system?",
+    "options": [
+      "−0.18 J",
+      "+0.36 J",
+      "+0.18 J",
+      "−0.07 J",
+      "−0.36 J"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "Two capacitors of equal capacitance, $C_1 = C_2$, are connected to a battery of voltage $V$. A dielectric material is then inserted into capacitor $C_2$, as shown in the figure. Which of the following statements is true for the two capacitors after the dielectric is inserted? ($V_1$, $Q_1$) and ($V_2$, $Q_2$) are the voltages and charges of capacitors $C_1$ and $C_2$, respectively.\n\n![Figure for this question](assets/252_final/q10-fig.webp)",
+    "options": [
+      "$V_1>V_2$; $Q_1=Q_2$",
+      "$V_1=V_2$; $Q_1=Q_2$",
+      "$V_1>V_2$; $Q_1>Q_2$",
+      "$V_1<V_2$; $Q_1=Q_2$",
+      "$V_1=V_2$; $Q_1<Q_2$"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A conducting wire has resistance 12.0 Ω at 20.0 °C. The temperature coefficient of resistivity is $\\alpha = 3.90\\times10^{-3}$ °C⁻¹. At what temperature will its resistance be half of its value at 20.0 °C?",
+    "options": [
+      "165 K",
+      "300 K",
+      "119 K",
+      "78.1 K",
+      "64.5 K"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  },
+  {
+    "question_text": "In the figure, $\\mathcal{E}_1 = 10$ V, $\\mathcal{E}_2 = 6.0$ V, $R_1 = 10$ Ω, and $R_2 = 30$ Ω. Find the potential difference $V_Q-V_P$.\n\n![Figure for this question](assets/252_final/q12-fig.webp)",
+    "options": [
+      "−7.0 V",
+      "+7.0 V",
+      "−12 V",
+      "+12 V",
+      "−5.0 V"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "In the figure, $R = 20$ Ω. If an ideal battery is connected across points $F$ and $H$, and has a voltage of 100 V, what is the current in the horizontal resistance?\n\n![Figure for this question](assets/252_final/q13-fig.webp)",
+    "options": [
+      "5.0 A",
+      "20 A",
+      "10 A",
+      "2.0 A",
+      "2.5 A"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "Consider a series RC circuit as shown in the figure, where $R = 1.0$ MΩ, $C = 5.0$ μF, and $\\mathcal{E} = 30$ V. The switch is closed at $t = 0$ when the capacitor is uncharged. What is the current in the resistance $R$ at $t = 10$ s?\n\n![Figure for this question](assets/252_final/q14-fig.webp)",
+    "options": [
+      "4.1 μA",
+      "2.5 μA",
+      "3.4 μA",
+      "1.5 μA",
+      "0.75 μA"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "In the figure, the current in the 1.0 Ω resistor is 0.50 A. What is the rate of total energy dissipated in the combination of resistors shown?\n\n![Figure for this question](assets/252_final/q15-fig.webp)",
+    "options": [
+      "1.7 W",
+      "2.5 W",
+      "3.9 W",
+      "6.6 W",
+      "7.3 W"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "Find the potential difference $V_B-V_A$ in the circuit shown in the figure.\n\n![Figure for this question](assets/252_final/q16-fig.webp)",
+    "options": [
+      "−10 V",
+      "+10 V",
+      "−15 V",
+      "+15 V",
+      "+18 V"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "An electron moves with constant velocity $\\vec{v}=2.0\\times10^6\\,\\hat{\\imath}$ (m/s) through crossed electric and magnetic fields. If the electric field $\\vec{E}=7.0\\times10^3\\,\\hat{\\jmath}$ (V/m), what is the magnetic field?",
+    "options": [
+      "$+3.5\\,\\hat{k}$ (mT)",
+      "$-3.5\\,\\hat{k}$ (mT)",
+      "$+3.5\\,\\hat{\\jmath}$ (mT)",
+      "$-3.5\\,\\hat{\\jmath}$ (mT)",
+      "$+3.5\\,\\hat{\\imath}$ (mT)"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A charged particle undergoes a uniform circular motion of radius 30 mm in a uniform magnetic field. The magnetic force on the particle has a magnitude of $5.0\\times10^{-17}$ N. What is the kinetic energy of the particle?",
+    "options": [
+      "$7.5\\times10^{-19}$ J",
+      "$4.9\\times10^{-19}$ J",
+      "$6.7\\times10^{-19}$ J",
+      "$3.2\\times10^{-19}$ J",
+      "$8.1\\times10^{-19}$ J"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A current loop, carrying a current of 5 A, is in the shape of a right triangle with sides 30, 40, and 50 cm. The loop is in a uniform magnetic field of magnitude 100 mT whose direction is parallel to the current in the 50 cm side of the loop. Find the magnitude of the torque on the loop.",
+    "options": [
+      "0.03 N·m",
+      "0.05 N·m",
+      "0.04 N·m",
+      "0.07 N·m",
+      "0.09 N·m"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A horizontal straight wire, of mass 0.150 kg and length 1.50 m, has a current of 1.50 A passing through it, as shown in the figure. The wire lies in a region of a uniform magnetic field of magnitude 0.150 T, directed into the page. If the wire hangs from its center of mass and is in equilibrium, what is the tension in the vertical insulated string?\n\n![Figure for this question](assets/252_final/q20-fig.webp)",
+    "options": [
+      "1.13 N",
+      "1.81 N",
+      "1.43 N",
+      "1.47 N",
+      "1.32 N"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "The coil in the figure lies parallel to the $xz$ plane and carries a current $i = 2$ A in the direction indicated. The coil has 4 turns, each with an area of $5\\times10^{-4}$ m², and is in a uniform magnetic field $\\vec{B}=(4\\,\\hat{\\imath}-2\\,\\hat{\\jmath})$ mT. What is the magnetic potential energy of the coil?\n\n![Figure for this question](assets/252_final/q21-fig.webp)",
+    "options": [
+      "−8 μJ",
+      "−6 μJ",
+      "+2 μJ",
+      "+3 μJ",
+      "−9 μJ"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A closed loop consists of two semicircles of radii $R_1 = 30$ cm and $R_2 = 60$ cm centered at $P$. A current $i = 4.0$ A exists in this loop as shown in the figure. Find the magnitude of the magnetic field at $P$.\n\n![Figure for this question](assets/252_final/q22-fig.webp)",
+    "options": [
+      "$6.3\\times10^{-6}$ T",
+      "$7.7\\times10^{-6}$ T",
+      "$2.1\\times10^{-6}$ T",
+      "$1.7\\times10^{-6}$ T",
+      "$9.8\\times10^{-6}$ T"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "The figure shows, in cross section, three current-carrying wires that are long, straight, and parallel to one another at the given separations. Wire 1 and wire 2 both carry a current of 2.0 A into the page and wire 3 carries a current of 3.2 A out of the page. Find the magnitude of the net force per unit length on wire 3 due to wires 1 and 2.\n\n![Figure for this question](assets/252_final/q23-fig.webp)",
+    "options": [
+      "$3.8\\times10^{-5}$ N/m",
+      "$7.9\\times10^{-5}$ N/m",
+      "$9.6\\times10^{-5}$ N/m",
+      "$2.7\\times10^{-5}$ N/m",
+      "$5.3\\times10^{-5}$ N/m"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "Each of the four wires in the figure carries 2 A of current into or out of the page. For the indicated closed path, evaluate $\\oint\\vec{B}\\cdot d\\vec{s}$.\n\n![Figure for this question](assets/252_final/q24-fig.webp)",
+    "options": [
+      "$-8\\pi\\times10^{-7}$ T·m",
+      "$+8\\pi\\times10^{-7}$ T·m",
+      "$-4\\pi\\times10^{-7}$ T·m",
+      "$+4\\pi\\times10^{-7}$ T·m",
+      "$-10\\pi\\times10^{-7}$ T·m"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "A solenoid 1.30 m long and 2.60 cm in diameter carries a current of 18.0 A. The magnetic field inside the solenoid is 23.0 mT. Find the length of the wire forming the solenoid.",
+    "options": [
+      "108 m",
+      "235 m",
+      "175 m",
+      "398 m",
+      "332 m"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "Four long straight wires are placed at the vertices of a square of side length 1.0 cm, as shown in cross-section in the figure. All wires carry currents out of the page, with $i_1 = 1.0$ A, $i_2 = 2.0$ A, $i_3 = 3.0$ A, and $i_4 = 4.0$ A. What is the magnitude of the net magnetic field at the center of the square?\n\n![Figure for this question](assets/252_final/q26-fig.webp)",
+    "options": [
+      "80 μT",
+      "120 μT",
+      "60 μT",
+      "68 μT",
+      "0"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "Consider a cube of side $L = 10$ cm positioned as shown in the figure. Throughout the region, there is a magnetic field $\\vec{B}=(4.0\\,\\hat{\\imath}+5.0\\,\\hat{\\jmath}-6.0\\,\\hat{k})$ T. Calculate the magnitude of the magnetic flux through the shaded face of the cube.\n\n![Figure for this question](assets/252_final/q27-fig.webp)",
+    "options": [
+      "0.060 T·m²",
+      "0.040 T·m²",
+      "0.050 T·m²",
+      "0.010 T·m²",
+      "0.020 T·m²"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A 200-turn coil has a cross-sectional area of 0.20 m² and a resistance of 20 Ω. The coil is placed in a magnetic field perpendicular to the cross-section of the coil. The magnitude of the magnetic field decreases uniformly from 1.6 mT to zero in 0.020 seconds. What is the current induced in the coil?",
+    "options": [
+      "0.16 A",
+      "0.46 A",
+      "0.38 A",
+      "0.73 A",
+      "0.80 A"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "A conducting rod is moving with a speed of 10 m/s on two parallel conducting rails connected by a strip of metal at one end, as shown in the figure. The rails are separated by a distance $L = 1.2$ m. The magnetic field is 0.55 T into the page. Calculate the induced emf in the loop.\n\n![Figure for this question](assets/252_final/q29-fig.webp)",
+    "options": [
+      "6.6 V",
+      "0",
+      "2.2 V",
+      "8.8 V",
+      "5.5 V"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "A 2.0 m long copper wire, with resistance 5.0 Ω, is shaped into a square loop and placed perpendicular to a uniform magnetic field that is increasing at the constant rate of 10 mT/s. At what rate is thermal energy generated in the loop?",
+    "options": [
+      "1.3 μW",
+      "4.5 μW",
+      "2.2 μW",
+      "3.2 μW",
+      "5.6 μW"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  }
+]

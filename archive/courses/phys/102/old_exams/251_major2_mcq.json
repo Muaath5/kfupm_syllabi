@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "In the figure shown, three point charges are fixed in place. Determine the magnitude of the net electrostatic force acting on the charge $q$ located on the $x$-axis.\n\n![Figure for this question](assets/251_major2/q01-fig.webp)",
+    "options": [
+      "73.2 N",
+      "54.9 N",
+      "45.7 N",
+      "27.4 N",
+      "36.7 N"
+    ],
+    "correct_index": 0,
+    "section": "21"
+  },
+  {
+    "question_text": "Two small identical conducting spheres of radius 5.00 cm, initially uncharged, are separated by a distance of 1.00 m center to center. Find the number of electrons that must be transferred from one sphere to the other in order to produce an attractive force of $5.20\\times10^4$ N between the spheres.",
+    "options": [
+      "$1.50\\times10^{16}$ electrons",
+      "$1.43\\times10^{16}$ electrons",
+      "$1.35\\times10^{16}$ electrons",
+      "$3.62\\times10^{13}$ electrons",
+      "$3.43\\times10^{13}$ electrons"
+    ],
+    "correct_index": 0,
+    "section": "21"
+  },
+  {
+    "question_text": "Three point charges are placed at three vertices of a square of side $a$, as shown in the figure. Two of the charges are equal: $q_1=q_2=+3.0$ μC. If the net electric field at the origin is zero, what must be the value of the third charge $Q$?\n\n![Figure for this question](assets/251_major2/q03-fig.webp)",
+    "options": [
+      "−8.5 μC",
+      "+8.5 μC",
+      "−3.0 μC",
+      "+4.2 μC",
+      "−4.2 μC"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "In the figure, particle 1 with charge +1.5 mC and particle 2 with charge −3.5 mC are fixed along the $x$-axis, separated by a distance $L = 10$ cm. Determine the coordinate $x$ along the $x$-axis where the net electric field due to these two charges is zero.\n\n![Figure for this question](assets/251_major2/q04-fig.webp)",
+    "options": [
+      "$x=-19$ cm",
+      "$x=-4.0$ cm",
+      "$x=-7.5$ cm",
+      "$x=-3.0$ cm",
+      "$x=+3.0$ cm"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "An electric dipole consists of charges $+2e$ and $-2e$ separated by $d = 0.78$ nm. It is in an electric field of strength $E=1.7\\times10^6$ N/C. Calculate the magnitude of the torque on the dipole when the dipole moment is perpendicular to the electric field.",
+    "options": [
+      "$4.2\\times10^{-22}$ N·m",
+      "zero",
+      "$8.6\\times10^{-22}$ N·m",
+      "$2.2\\times10^{-22}$ N·m",
+      "$3.1\\times10^{-22}$ N·m"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "A uniform electric field $\\vec{E}$ fills the space and is inclined at an angle $\\theta = 60^\\circ$ to the vertical, as shown in the figure. A hemisphere is placed with its flat surface lying on a horizontal plane. The hemisphere encloses no charge. Determine the electric flux through the curved surface of the hemisphere.\n\n![Figure for this question](assets/251_major2/q06-fig.webp)",
+    "options": [
+      "$-E\\pi R^2/2$",
+      "$+E\\pi R^2/2$",
+      "$+E\\pi R^2\\sqrt{3}/2$",
+      "$-E\\pi R^2\\sqrt{3}/2$",
+      "zero"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "At a distance of 40.0 cm from a very long, straight wire with a uniform linear charge distribution, the electric field is measured to be 840 N/C, directed radially outward from the wire (see the figure). What is the amount of charge contained in a 2.00 cm segment of the wire?\n\n![Figure for this question](assets/251_major2/q07-fig.webp)",
+    "options": [
+      "0.374 nC",
+      "0.150 nC",
+      "0.740 nC",
+      "0.400 μC",
+      "2.17 μC"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "Three large insulating sheets with the given charge densities are arranged as shown in the figure. What are the electric fields at regions (I) and (II), respectively? Take the rightward direction to be positive.\n\n![Figure for this question](assets/251_major2/q08-fig.webp)",
+    "options": [
+      "0, $+\\sigma/\\varepsilon_0$",
+      "0, $-\\sigma/\\varepsilon_0$",
+      "$-\\sigma/4\\varepsilon_0$, $+\\sigma/4\\varepsilon_0$",
+      "$-\\sigma/2\\varepsilon_0$, $+\\sigma/2\\varepsilon_0$",
+      "$+\\sigma/2\\varepsilon_0$, $-\\sigma/2\\varepsilon_0$"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "A conducting spherical shell carries a net charge of 20 C and has an outer radius $R_{out}=5.0$ cm and an inner radius of $R_{in}=4.0$ cm. A point charge of 30 C is placed inside the shell at a distance of $R_{out}/7$ from its center. Determine the surface charge density on the outer surface of the shell.",
+    "options": [
+      "$1.6\\times10^3$ C/m²",
+      "$0.94\\times10^3$ C/m²",
+      "$0.65\\times10^3$ C/m²",
+      "$0.30\\times10^3$ C/m²",
+      "$6.2\\times10^3$ C/m²"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "A charge of +67.6 nC is placed at the origin in a uniform electric field directed along the positive $y$-axis with a magnitude of $2.73\\times10^4$ V/m. Calculate the work done by the electric field when the charge moves to the point (3.35 m, 5.16 m).",
+    "options": [
+      "+9.52 mJ",
+      "−9.52 mJ",
+      "+6.18 mJ",
+      "−6.18 mJ",
+      "+11.4 mJ"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "An isolated conducting sphere has a radius $R = 0.726$ m and carries a charge of +12.4 nC. Point A lies at a distance of $3R$ from the center of the sphere. If $V_C$ denotes the electric potential at the center of the sphere, calculate the electric potential difference $V_C-V_A$.",
+    "options": [
+      "102 V",
+      "51.0 V",
+      "203 V",
+      "32.2 V",
+      "42.5 V"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "The electric potential at points in an $x$-$y$ plane is given by $V(x,y)=5.60(x^2-y^2)$, where $V$ is in volts, and $x$ and $y$ are in meters. Determine the magnitude of the electric field at the point (2.91 m, 3.21 m).",
+    "options": [
+      "48.5 V/m",
+      "62.6 V/m",
+      "24.3 V/m",
+      "74.2 V/m",
+      "52.9 V/m"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "What is the electric potential energy of an electron at a distance $r=2.4\\times10^{-10}$ m from the nucleus of a hydrogen atom (the nucleus consists of a single proton)?",
+    "options": [
+      "−6.0 eV",
+      "−6.8 eV",
+      "+6.8 eV",
+      "+6.0 eV",
+      "−8.5 eV"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "A parallel-plate capacitor has circular plates with a radius of 8.20 cm and a separation of 1.30 mm. What is the charge stored on the plates when a potential difference of 110 V is applied?",
+    "options": [
+      "15.8 nC",
+      "20.2 nC",
+      "1.32 pC",
+      "76.4 pC",
+      "18.0 nC"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A group of capacitors is connected to a 10.0 V battery, as shown in the figure. What is the total energy stored in the system by all the capacitors combined?\n\n![Figure for this question](assets/251_major2/q15-fig.webp)",
+    "options": [
+      "1.25 J",
+      "12.7 J",
+      "0.542 J",
+      "8.31 J",
+      "6.89 J"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A parallel-plate capacitor is constructed using a dielectric material with a dielectric constant of 2.8 and a maximum electric field of $1.8\\times10^7$ V/m. To achieve a capacitance of $7.0\\times10^{-8}$ F and ensure the capacitor can withstand a maximum potential difference of $V = 4.0$ kV without dielectric breakdown, what is the required plate area?",
+    "options": [
+      "0.63 m²",
+      "1.3 m²",
+      "0.32 m²",
+      "0.16 m²",
+      "0.75 m²"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A parallel-plate capacitor is fully charged to a potential difference $V$. A dielectric with dielectric constant $\\kappa = 4$ is then inserted completely between the plates while the potential difference remains constant. Which one of the following statements is incorrect?",
+    "options": [
+      "The electric field between the plates increases by a factor of four.",
+      "The energy density is increased by a factor of four.",
+      "The capacitance increases by a factor of four.",
+      "The stored energy increases by a factor of four.",
+      "The charge on the capacitor increases by a factor of four."
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "Wire A is three times as long as wire B. The cross-sectional area of wire A is one-third that of wire B. When a battery is connected across wire A, a current of 3.0 A flows through it. If the same battery is connected across wire B, what will be the current in wire B? Assume both wires are made of the same material.",
+    "options": [
+      "27 A",
+      "3.0 A",
+      "0.33 A",
+      "1.0 A",
+      "9.0 A"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  },
+  {
+    "question_text": "A potential difference of 0.50 V is applied to a 3.0 m long iron wire. Calculate the magnitude of the current density in the wire. The resistivity of iron is $9.68\\times10^{-8}$ Ω·m.",
+    "options": [
+      "$1.7\\times10^6$ A/m²",
+      "$1.5\\times10^6$ A/m²",
+      "$6.2\\times10^6$ A/m²",
+      "$4.3\\times10^6$ A/m²",
+      "$3.4\\times10^6$ A/m²"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  },
+  {
+    "question_text": "A wire of radius 2.0 mm and length 4.0 m has a current of 2.0 A uniformly distributed across its area. The resistivity of the wire is $3.5\\times10^{-5}$ Ω·m. How much electrical energy is transferred to thermal energy in 30 minutes?",
+    "options": [
+      "80 kJ",
+      "44 kJ",
+      "11 kJ",
+      "42 kJ",
+      "62 kJ"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  }
+]

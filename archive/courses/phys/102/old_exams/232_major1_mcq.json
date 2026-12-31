@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "A transverse wave is given as $y(x,t)=0.450\\sin(1.25x-8.50t)$, where $x$ and $y$ are in meters and $t$ is in seconds. Find the distance between two points separated by a phase difference of 45.0°.",
+    "options": [
+      "62.8 cm",
+      "1.50 cm",
+      "30.5 cm",
+      "8.50 cm",
+      "12.5 cm"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A sinusoidal travelling wave of frequency 120 Hz is set up on a string of length 1.5 m and mass 100 g. The string is under a tension of 60 N. Find the average rate at which energy is transported if the amplitude of the wave is 8.5 mm.",
+    "options": [
+      "41 W",
+      "15 W",
+      "36 W",
+      "19 W",
+      "69 W"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A travelling sinusoidal wave on a string is given by $y(x,t)=0.15\\sin(3\\pi x+7\\pi t)$, where $y$ and $x$ are in cm and $t$ is in seconds. Find the transverse speed for a point on the string at a time when its vertical displacement is 0.10 cm.",
+    "options": [
+      "2.5 cm/s",
+      "14 cm/s",
+      "17 cm/s",
+      "1.3 cm/s",
+      "9.0 cm/s"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A string is oscillating in its fundamental mode with the wave equation given as $y(x,t)=0.050\\sin(0.30\\pi x)\\cos(12.5t)$, where $y$ and $x$ are in centimeters and $t$ is in seconds. Find the length of the string.",
+    "options": [
+      "3.3 cm",
+      "2.1 cm",
+      "8.6 cm",
+      "4.2 cm",
+      "1.4 cm"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Shown in the figure are two identical speakers A and B facing each other and emitting sound in phase at a frequency of 100 Hz. A person at the midpoint between the two loudspeakers moves toward one of them until he detects the first minimum in sound. What distance did he move?\n\n![Figure for this question](assets/232_major1/q05-fig.webp)",
+    "options": [
+      "0.86 m",
+      "1.0 m",
+      "2.5 m",
+      "0.57 m",
+      "0.24 m"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A speaker emits sound with an average output power of 500 W. A listener detects a sound level of 115 dB. How far is the listener from the speaker?",
+    "options": [
+      "11.2 m",
+      "9.50 m",
+      "23.7 m",
+      "5.89 m",
+      "7.55 m"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "Two consecutive resonant frequencies of a pipe that is open at both ends are 900 Hz and 1200 Hz. What is the length of the pipe?",
+    "options": [
+      "57.2 cm",
+      "35.5 cm",
+      "18.0 cm",
+      "27.1 cm",
+      "41.0 cm"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A person standing on the side of the road hears the siren of an approaching ambulance at a frequency of 440 Hz. After the ambulance passes the person, he hears the siren at a frequency of 390 Hz. Find the speed of the ambulance.",
+    "options": [
+      "74.3 km/h",
+      "95.1 km/h",
+      "120 km/h",
+      "104 km/h",
+      "86.0 km/h"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "Calculate the change in the length of a 3.15 m aluminum wire if its temperature is changed by 80.9 °F. The coefficient of thermal expansion for aluminum is $23.0\\times10^{-6}$ /°C.",
+    "options": [
+      "3.26 mm",
+      "12.9 mm",
+      "10.6 mm",
+      "5.57 mm",
+      "4.80 mm"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "Find the minimum heat required to completely melt 126 g of aluminum initially at 23.7 °C. The specific heat of aluminum is 900 J/kg·K, the heat of fusion for aluminum is $3.97\\times10^5$ J/kg, and the melting point of aluminum is 660 °C.",
+    "options": [
+      "122 kJ",
+      "136 kJ",
+      "88.5 kJ",
+      "140 kJ",
+      "95.1 kJ"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A gas is compressed at a constant pressure of 1.30 atm from a volume of 9.12 L to 2.34 L. In the process, 405 J of heat flows out of the gas. What is the change in internal energy of the gas?",
+    "options": [
+      "485 J",
+      "600 J",
+      "210 J",
+      "117 J",
+      "326 J"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "An insulated aluminum rod has a length of 1.97 m and a diameter of 2.15 cm. The ends of the rod are maintained at a temperature difference of 195 °C. Find the heat transferred along the rod in one minute. The thermal conductivity of aluminum is 238 W/m·K.",
+    "options": [
+      "513 J",
+      "205 J",
+      "432 J",
+      "855 J",
+      "127 J"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "An ideal monatomic gas is taken through the cycle ABCA, as shown in the $PV$ diagram in the figure. Find the change in the internal energy of the gas as it goes from point $A$ to point $B$.\n\n![Figure for this question](assets/232_major1/q13-fig.webp)",
+    "options": [
+      "−198 J",
+      "+321 J",
+      "−150 J",
+      "+272 J",
+      "−250 J"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "At what temperature will nitrogen gas (N₂) have the same rms speed as that of helium (He) gas at 20.00 °C? The molar mass of nitrogen is 28.02 g/mol and the molar mass of helium is 4.003 g/mol.",
+    "options": [
+      "1778 °C",
+      "1120 °C",
+      "2150 °C",
+      "3005 °C",
+      "1852 °C"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "6.0 grams of helium (molar mass = 4.0 g/mol) expands isothermally at 370 K and does 9600 J of work. Assuming that helium is an ideal gas, what is the ratio of the final volume of the gas to its initial volume?",
+    "options": [
+      "8.0",
+      "3.0",
+      "5.0",
+      "2.0",
+      "6.0"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "A sample of an ideal monatomic gas absorbs heat at constant volume, which causes an increase in its temperature by 75 K. If instead the same amount of heat was absorbed by the gas at constant pressure, what would be the increase in the temperature of the gas?",
+    "options": [
+      "45 K",
+      "36 K",
+      "75 K",
+      "90 K",
+      "28 K"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "One mole of an ideal monatomic gas expands adiabatically from an initial volume of 2.25 L and an initial temperature of 0 °C to a final volume of 5.90 L. Find the work done by the gas.",
+    "options": [
+      "1.61 kJ",
+      "2.93 kJ",
+      "1.04 kJ",
+      "3.50 kJ",
+      "7.11 kJ"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "Which of the following choices is always correct for a reversible adiabatic expansion of an ideal gas?",
+    "options": [
+      "The change in the entropy of the gas is zero.",
+      "The work done by the gas is zero.",
+      "The temperature of the gas remains constant.",
+      "Heat is removed from the gas.",
+      "The entropy of the system decreases."
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "Find the change in entropy of 3.20 mol of an ideal monatomic gas when the temperature of the gas is slowly increased from 380 K to 425 K at a constant volume of 10.0 L.",
+    "options": [
+      "4.46 J/K",
+      "7.01 J/K",
+      "6.30 J/K",
+      "9.24 J/K",
+      "10.4 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "The efficiency of an ideal Carnot engine operating between a cold reservoir and a hot reservoir is 60.0%. If the temperature of the cold reservoir is 38.0 °C, find the temperature of the hot reservoir.",
+    "options": [
+      "505 °C",
+      "350 °C",
+      "940 °C",
+      "221 °C",
+      "770 °C"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  }
+]

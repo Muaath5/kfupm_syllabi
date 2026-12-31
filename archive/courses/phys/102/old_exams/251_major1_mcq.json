@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "A wave on a string is represented by $y(x,t)=0.0241\\sin(3.53x-157t)$, where $x$ and $y$ are in meters and $t$ is in seconds. Calculate the transverse speed at $x = 3.94$ m and $t = 1.26$ s.",
+    "options": [
+      "0.485 m/s",
+      "3.05 m/s",
+      "3.38 m/s",
+      "3.09 m/s",
+      "0.762 m/s"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Organ pipe A, open at both ends, has a fundamental frequency of 300 Hz. The third harmonic of organ pipe B, which is open at one end and closed at the other, has the same frequency as the second harmonic of pipe A. Taking the speed of sound to be 343 m/s, find the length of pipe B.",
+    "options": [
+      "42.9 cm",
+      "57.2 cm",
+      "76.3 cm",
+      "28.6 cm",
+      "50.1 cm"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A vibrator generates a transverse sinusoidal wave on a string. If a string element takes 1.15 ms to move from a point of zero transverse acceleration to the next point of zero transverse acceleration, what is the frequency of the vibrator?",
+    "options": [
+      "435 Hz",
+      "217 Hz",
+      "870 Hz",
+      "4600 Hz",
+      "1370 Hz"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "If the phase difference between two identical traveling waves, with amplitude 3.10 cm, moving in the same direction along a stretched string, is $2.400\\lambda$, where $\\lambda$ is the wavelength of the wave, compute the resultant amplitude.",
+    "options": [
+      "1.92 cm",
+      "6.20 cm",
+      "5.02 cm",
+      "4.34 cm",
+      "5.90 cm"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Two sinusoidal waves traveling on the same string are described by $y_1(x,t)=1.87\\sin(0.242x-7.43t)$ and $y_2(x,t)=1.87\\sin(0.242x+7.43t)$, where $x$, $y_1$ and $y_2$ are in centimeters and $t$ is in seconds. What is the amplitude of the resultant wave at $x = 3.00$ cm?",
+    "options": [
+      "2.48 cm",
+      "2.95 cm",
+      "3.73 cm",
+      "2.81 cm",
+      "0.917 cm"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A sound source emits a 400 Hz wave (see the figure). The sound reaches a detector via two paths, SAD and SBD. When the movable pipe B is at a particular position, the detector detects destructive interference (a minimum). Given that the speed of sound in air is 343 m/s, what is the minimum distance, $h$, that pipe B must be lowered to produce constructive interference (a maximum) at the detector?\n\n![Figure for this question](assets/251_major1/q06-fig.webp)",
+    "options": [
+      "0.214 m",
+      "0.429 m",
+      "zero",
+      "0.858 m",
+      "1.21 m"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "An ambulance siren emits a sound at 1.40 kHz. A student running at 2.40 m/s hears the frequency as 1.20 kHz after the ambulance has passed. If the speed of sound is 340 m/s, how fast is the ambulance moving? The runner and the ambulance are moving along the same line.",
+    "options": [
+      "59.3 m/s",
+      "54.1 m/s",
+      "50.5 m/s",
+      "46.7 m/s",
+      "40.5 m/s"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A factory machine produces a sound with a sound level of 90.0 dB at a distance of 2.00 meters. Assuming the sound spreads uniformly in all directions, what would be the sound level at a distance of 8.00 meters from the machine?",
+    "options": [
+      "78.0 dB",
+      "88.2 dB",
+      "74.0 dB",
+      "82.0 dB",
+      "84.0 dB"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A sinusoidal sound wave is given by $\\Delta p(x,t)=50.0\\sin(1.25x-1850t+\\frac{\\pi}{8})$, where $x$ is in meters, $t$ in seconds and $\\Delta p$ in Pa. If the wave travels in a medium with bulk modulus $B=1.95\\times10^9$ N/m², find the displacement amplitude.",
+    "options": [
+      "$2.05\\times10^{-8}$ m",
+      "$1.22\\times10^{-8}$ m",
+      "$4.49\\times10^{-8}$ m",
+      "$5.57\\times10^{-8}$ m",
+      "$1.29\\times10^{-8}$ m"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "An insulated container holds 0.500 kg of water at 25.0 °C. How much ice at 0 °C must be added to the water so the final temperature is 5.00 °C? Ignore the container.",
+    "options": [
+      "118 g",
+      "135 g",
+      "127 g",
+      "515 g",
+      "265 g"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A 2.00 cm diameter cylinder contains 50.0 mL of water at 10.0 °C. If the temperature rises to 80.0 °C, what is the change in water level? (Ignore tube expansion; $\\beta_{water}=2.10\\times10^{-4}$ /°C, 1 mL = 1 cm³.)",
+    "options": [
+      "0.234 cm",
+      "0.735 cm",
+      "0.0584 cm",
+      "0.117 cm",
+      "0.184 cm"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A small black sphere with a radius of 5.00 cm is suspended in a large room maintained at 20.0 °C. The sphere's surface temperature is 80.0 °C. Assuming it behaves as a perfect blackbody ($\\varepsilon = 1.00$), calculate the net power lost by the sphere due to the thermal radiation exchange with the surrounding room.",
+    "options": [
+      "14.6 W",
+      "27.7 W",
+      "13.2 W",
+      "0.243 W",
+      "20.5 W"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A steel container holds a gas at 27 °C and a pressure of 2.00 atm. The container is heated until the gas pressure becomes 3.50 atm, while the volume remains constant. What is the final temperature of the gas?",
+    "options": [
+      "525 K",
+      "375 K",
+      "252 K",
+      "273 K",
+      "420 K"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "A system is taken through the cycle $abca$ shown in the $pV$ diagram in the figure. The net work done in the cycle is 1.2 J. Along path $a \\to b$, the change in the internal energy is +3.0 J and the magnitude of the work done is 5.0 J. Along path $c \\to a$, the heat transferred to the system is 2.5 J. How much heat is transferred along path $b \\to c$?\n\n![Figure for this question](assets/251_major1/q14-fig.webp)",
+    "options": [
+      "9.3 J out of the system",
+      "9.3 J into the system",
+      "4.3 J out of the system",
+      "4.3 J into the system",
+      "6.7 J into the system"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A 24.0 g sample of helium gas (molar mass = 4.00 g/mol) undergoes an isobaric expansion as its temperature increases from 30 °C to 75 °C. Calculate the work done by the gas during this process.",
+    "options": [
+      "2.24 kJ",
+      "3.37 kJ",
+      "5.67 kJ",
+      "7.85 kJ",
+      "1.59 kJ"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "A diatomic gas initially at pressure $p_1 = 10.0$ atm and volume $V_1$ undergoes an isothermal expansion until its volume doubles. It is then adiabatically compressed back to its original volume $V_1$. What is the final pressure of the gas?",
+    "options": [
+      "13.2 atm",
+      "15.9 atm",
+      "1.89 atm",
+      "1.57 atm",
+      "10.0 atm"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "A sample of argon gas ($M_{Ar}=40.0$ g/mol) is at four times the absolute temperature of hydrogen gas ($M_{H_2}=2.00$ g/mol). What is the ratio of the rms speed of the argon atoms to that of hydrogen molecules?",
+    "options": [
+      "0.45",
+      "0.11",
+      "0.22",
+      "0.39",
+      "8.9"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "A total of 12.7 kg of water at 65.7 °C is mixed with an equal mass of water at 15.2 °C, and when the system reaches thermal equilibrium, determine the change in entropy of the mixture.",
+    "options": [
+      "346 J/K",
+      "370 J/K",
+      "297 J/K",
+      "318 J/K",
+      "262 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "0.262 moles of an ideal monatomic gas undergo a reversible isobaric expansion from a volume of 40.8 L to a volume of 95.6 L. What is the change in the entropy of the gas?",
+    "options": [
+      "4.63 J/K",
+      "1.75 J/K",
+      "2.78 J/K",
+      "6.49 J/K",
+      "2.31 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A heat engine operates between 600 K and 300 K. In each cycle, it takes 100 J from the hot reservoir, loses 25 J to the cold reservoir, and does 75 J of work. This heat engine violates:",
+    "options": [
+      "The second law, but not the first law of thermodynamics.",
+      "The first law, but not the second law of thermodynamics.",
+      "Neither the first law nor the second law.",
+      "Conservation of energy.",
+      "Both the first law and the second law of thermodynamics."
+    ],
+    "correct_index": 0,
+    "section": "20"
+  }
+]

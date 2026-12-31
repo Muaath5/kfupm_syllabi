@@ -1,0 +1,362 @@
+[
+  {
+    "question_text": "Consider the circuit shown in the figure. What is the total power dissipated in the circuit?\n\n![Figure for this question](assets/243_final/q01-fig.webp)",
+    "options": [
+      "60 W",
+      "45 W",
+      "20 W",
+      "10 W",
+      "75 W"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "An ideal battery of emf $\\mathcal{E} = 12$ V is connected in series with a resistor $R = 6.0$ Ω and a capacitor $C = 200$ μF, as shown in the figure. Initially, the capacitor is uncharged, and at time $t = 0$ the switch is closed (connected to point $a$) to begin charging the capacitor. What is the current in the resistor after time $t = 2\\tau$ ($\\tau$ is the time constant of the circuit)?\n\n![Figure for this question](assets/243_final/q02-fig.webp)",
+    "options": [
+      "0.27 A",
+      "0.45 A",
+      "1.2 A",
+      "0.051 A",
+      "2.5 A"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "A capacitor with initial charge $q_0$ is discharged through a resistor. What multiple of the time constant $\\tau$ gives the time that the capacitor takes to lose two-thirds of its charge?",
+    "options": [
+      "1.1",
+      "2.3",
+      "5.4",
+      "3.2",
+      "4.2"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "In the figure, the ideal batteries have emfs $\\mathcal{E}_1 = 100$ V and $\\mathcal{E}_2 = 40$ V and the resistances are $R_1 = 10$ Ω and $R_2 = 5.0$ Ω. If the potential at point P is 10 V, what is the potential at point Q?\n\n![Figure for this question](assets/243_final/q04-fig.webp)",
+    "options": [
+      "−70 V",
+      "+70 V",
+      "+30 V",
+      "+10 V",
+      "−30 V"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "For the circuit given in the figure, if the current through the 5.00 Ω resistor is 0.630 A, find the current through the 3.00 Ω resistor.\n\n![Figure for this question](assets/243_final/q05-fig.webp)",
+    "options": [
+      "2.28 A",
+      "1.45 A",
+      "3.65 A",
+      "1.65 A",
+      "2.98 A"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "An electron moves along a circle in a region of uniform magnetic field of magnitude 4.00 mT. It experiences a magnetic force of magnitude $3.20\\times10^{-15}$ N. What is the radius of the electron orbit?",
+    "options": [
+      "7.12 mm",
+      "2.53 mm",
+      "3.45 mm",
+      "5.11 mm",
+      "4.56 mm"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A single square loop of edge length 10.0 cm carries a current of 2.0 A. It is placed in a uniform magnetic field of magnitude 1.5 T. The angle between the magnetic field and the plane of the loop is $\\theta = 40^\\circ$, as shown in the figure. What is the magnitude of the torque exerted on the loop by the magnetic field?\n\n![Figure for this question](assets/243_final/q07-fig.webp)",
+    "options": [
+      "0.023 N·m",
+      "0.042 N·m",
+      "0.055 N·m",
+      "0.019 N·m",
+      "0.064 N·m"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "An electron with velocity $\\vec{v}=(2.0\\times10^6\\,\\hat{\\imath}+3.0\\times10^6\\,\\hat{\\jmath})$ m/s moves through the uniform magnetic field $\\vec{B}=(0.030\\,\\hat{\\imath}-0.15\\,\\hat{\\jmath})$ T. Find the magnitude of the magnetic force on the electron.",
+    "options": [
+      "$6.2\\times10^{-14}$ N",
+      "$4.5\\times10^{-14}$ N",
+      "$3.3\\times10^{-14}$ N",
+      "$1.5\\times10^{-14}$ N",
+      "$5.4\\times10^{-14}$ N"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "The coil in the figure carries a current $I = 2.0$ A in the direction indicated, is parallel to an $xz$ plane, has three turns and an area of $4.0\\times10^{-3}$ m², and lies in a uniform magnetic field $\\vec{B}=(2.0\\,\\hat{\\imath}-3.0\\,\\hat{\\jmath}-4.0\\,\\hat{k})$ mT. What is the potential energy of the coil in the magnetic field?\n\n![Figure for this question](assets/243_final/q09-fig.webp)",
+    "options": [
+      "$-7.2\\times10^{-5}$ J",
+      "$-5.1\\times10^{-5}$ J",
+      "$-5.9\\times10^{-5}$ J",
+      "$-2.3\\times10^{-5}$ J",
+      "$-9.5\\times10^{-5}$ J"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A 25.0 g wire of length $L = 72.0$ cm is suspended by a pair of flexible leads in a uniform magnetic field of magnitude 0.570 T directed into the page as shown in the figure. What is the current required to remove the tension in the supporting leads?\n\n![Figure for this question](assets/243_final/q10-fig.webp)",
+    "options": [
+      "0.597 A to the right",
+      "0.597 A to the left",
+      "0.467 A to the right",
+      "0.467 A to the left",
+      "0.324 A to the right"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "In the figure, a closed loop carries current $i = 400$ mA. The loop consists of two radial straight wires and two concentric circular arcs of radii 2.00 m and 4.00 m. The angle $\\theta = \\pi/2$ rad. What are the magnitude and direction of the net magnetic field at point P?\n\n![Figure for this question](assets/243_final/q11-fig.webp)",
+    "options": [
+      "$4.71\\times10^{-8}$ T into the page",
+      "$4.71\\times10^{-8}$ T out of the page",
+      "$2.35\\times10^{-8}$ T into the page",
+      "$2.35\\times10^{-8}$ T out of the page",
+      "$1.52\\times10^{-8}$ T into the page"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "A cylindrical cable of radius 8.00 mm carries a current of 25.0 A, uniformly spread over its cross-sectional area. At what distance from the center of the wire is there a point within the wire where the magnetic field magnitude is 0.100 mT?",
+    "options": [
+      "1.28 mm",
+      "2.45 mm",
+      "4.98 mm",
+      "3.45 mm",
+      "4.04 mm"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "The figure shows the cross section of three long parallel wires along the $y$ axis separated by distance $d = 8.00$ cm and carrying identical currents of 3.00 A directed out of the page. What is the magnitude of the net magnetic force per unit length on wire 3?\n\n![Figure for this question](assets/243_final/q13-fig.webp)",
+    "options": [
+      "$3.38\\times10^{-5}$ N/m",
+      "$2.33\\times10^{-2}$ N/m",
+      "$1.25\\times10^{-6}$ N/m",
+      "$4.72\\times10^{-3}$ N/m",
+      "$0.175\\times10^{-4}$ N/m"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "A 200-turn solenoid having a length of 300 cm and a diameter of 20.0 cm carries a current of 0.900 A. Calculate the magnitude of the magnetic field inside the solenoid.",
+    "options": [
+      "75.4 μT",
+      "54.6 μT",
+      "24.9 μT",
+      "10.5 μT",
+      "33.5 μT"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "The figure shows the cross section of three thin wires that are parallel, straight, and long. They carry identical currents $i = 3.00$ A in the directions indicated. All three wires are at distance $d = 15.0$ cm from the origin of the coordinate system. Calculate the net magnetic field at the origin.\n\n![Figure for this question](assets/243_final/q15-fig.webp)",
+    "options": [
+      "$4.00\\times10^{-6}$ T in the positive $x$ direction",
+      "$4.00\\times10^{-6}$ T in the negative $x$ direction",
+      "$2.40\\times10^{-6}$ T in the positive $x$ direction",
+      "$2.40\\times10^{-6}$ T in the negative $x$ direction",
+      "$3.40\\times10^{-6}$ T in the positive $x$ direction"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "The magnetic flux through a loop increases according to the relation $\\Phi_B=6.00t^4-3.00t^2$, where $\\Phi_B$ is in milliwebers and $t$ is in seconds. What is the magnitude of the emf induced in the loop when $t = 3.00$ s?",
+    "options": [
+      "630 mV",
+      "205 mV",
+      "105 mV",
+      "290 mV",
+      "272 mV"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "The figure shows three situations in which a wire loop lies partially in a magnetic field. The magnitude of the field is either increasing or decreasing, as indicated. In each situation, a battery is part of the loop. In which situations are the induced emf and the battery emf in the same direction along the loop?\n\n![Figure for this question](assets/243_final/q17-fig.webp)",
+    "options": [
+      "b only",
+      "a only",
+      "c only",
+      "a and b",
+      "b and c"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "A uniform magnetic field is perpendicular to the plane of a circular loop of diameter 10.0 cm formed from wire of radius 1.25 mm and resistivity $1.69\\times10^{-8}$ Ω·m. At what rate must the magnitude of $\\vec{B}$ change to induce a 10.0 A current in the loop?",
+    "options": [
+      "1.38 T/s",
+      "1.52 T/s",
+      "1.95 T/s",
+      "1.22 T/s",
+      "1.09 T/s"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "The conducting rod shown in the figure has length $L$ and is being pulled along horizontal, frictionless conducting rails at a constant velocity. The rails are connected at one end with a metal strip. A uniform magnetic field $\\vec{B}$, directed out of the page, fills the region in which the rod moves. Assume that $L = 10$ cm, $v = 5.0$ m/s, and $B = 1.2$ T. Assume that the resistance of the rod is 0.40 Ω and that the resistance of the rails and metal strip is negligibly small. At what rate is thermal energy being generated in the rod?\n\n![Figure for this question](assets/243_final/q19-fig.webp)",
+    "options": [
+      "0.90 W",
+      "0.50 W",
+      "0.20 W",
+      "0.40 W",
+      "1.2 W"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "A string has a linear density of $8.50\\times10^{-3}$ kg/m and is under a tension of 280 N. The string is 1.80 m long, fixed at both ends, and is vibrating in the standing wave pattern shown in the figure. Determine the frequency of the traveling waves that make up the standing wave.\n\n![Figure for this question](assets/243_final/q20-fig.webp)",
+    "options": [
+      "151 Hz",
+      "205 Hz",
+      "352 Hz",
+      "410 Hz",
+      "280 Hz"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A sound wave of frequency 300 Hz has an intensity of 1.00 μW/m². What is the amplitude of the air oscillations caused by this wave? (Density of air = 1.21 kg/m³.)",
+    "options": [
+      "36.8 nm",
+      "24.5 nm",
+      "14.2 nm",
+      "10.5 nm",
+      "45.6 nm"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A sphere of radius 0.500 m and emissivity 0.850 is located in an environment of temperature 77.0 °C. At what rate does the sphere absorb thermal radiation?",
+    "options": [
+      "2.27 kW",
+      "3.45 kW",
+      "10.2 kW",
+      "1.67 kW",
+      "4.50 kW"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "Calculate the change in internal energy during an isobaric compression of 1.00 mole of oxygen from an initial temperature of 50.0 °C to a final temperature of 20.0 °C.",
+    "options": [
+      "−624 J",
+      "+624 J",
+      "−345 J",
+      "+345 J",
+      "0"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "Find the change in entropy of a 2.00 kg block of copper whose temperature is increased reversibly from 25.0 °C to 100 °C. The specific heat of copper is 386 J/kg·K.",
+    "options": [
+      "173 J/K",
+      "200 J/K",
+      "324 J/K",
+      "95.0 J/K",
+      "430 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A charge $q_1 = +2.0$ nC is placed at the origin and a charge $q_2 = -18$ nC is placed along the $x$-axis at $x = 2.0$ m. At what position along the $x$-axis is the net electric field zero?",
+    "options": [
+      "$x = -1.0$ m",
+      "$x = -2.0$ m",
+      "$x = +1.0$ m",
+      "$x = +2.0$ m",
+      "$x = -1.5$ m"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "The magnitude of the electrostatic force between two identical ions that are separated by a distance of $5.0\\times10^{-10}$ m is $3.7\\times10^{-9}$ N. How many electrons are \"missing\" from each ion?",
+    "options": [
+      "2",
+      "10",
+      "14",
+      "8",
+      "19"
+    ],
+    "correct_index": 0,
+    "section": "21"
+  },
+  {
+    "question_text": "Two charged concentric spherical shells have radii 10.0 cm and 15.0 cm. The charge on the inner shell is $4.00\\times10^{-8}$ C, and that on the outer shell is $2.00\\times10^{-8}$ C. Find the magnitude of the electric field at $r = 20.0$ cm.",
+    "options": [
+      "$1.35\\times10^4$ N/C",
+      "$6.43\\times10^4$ N/C",
+      "$8.99\\times10^3$ N/C",
+      "$4.50\\times10^3$ N/C",
+      "$2.25\\times10^4$ N/C"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "The figure shows the electric field as a function of position in a particular region of space. If $E_{xs} = 100$ N/C, what is the potential difference between $x = 3.0$ m and $x = 6.0$ m?\n\n![Figure for this question](assets/243_final/q28-fig.webp)",
+    "options": [
+      "−250 V",
+      "+50 V",
+      "−300 V",
+      "−50 V",
+      "+250 V"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "A battery is used to charge a parallel-plate capacitor, after which it is disconnected. Then the plates are pulled apart to twice their original separation. This process will double the:",
+    "options": [
+      "Stored energy in the capacitor",
+      "Surface charge density on each plate",
+      "Capacitance of the capacitor",
+      "Electric field between the two plates",
+      "Charge on each plate"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A copper wire carries a current of $I = 3.0$ A. The wire has a cross-sectional area of $A = 1.0$ mm² and the number density of conduction electrons in copper is $n = 8.5\\times10^{28}$ electrons/m³. What is the average drift speed of the electrons?",
+    "options": [
+      "$2.2\\times10^{-4}$ m/s",
+      "$3.5\\times10^{-4}$ m/s",
+      "$1.5\\times10^{-4}$ m/s",
+      "$3.9\\times10^{-4}$ m/s",
+      "$5.5\\times10^{-4}$ m/s"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  }
+]

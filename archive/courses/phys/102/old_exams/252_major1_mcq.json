@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "A string of length 1.20 m is fixed at both ends and vibrates in its third harmonic at a frequency of 180 Hz. What is the tension in the string if the mass of the string is 10.0 g?",
+    "options": [
+      "173 N",
+      "210 N",
+      "320 N",
+      "195 N",
+      "120 N"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Two transverse sinusoidal waves having the same frequency travel on two separate strings (A and B) having the same linear mass density. The tension and wave amplitude in string A are twice those in string B. What is the ratio of the average power transmitted by wave A to that of wave B ($P_A/P_B$)?",
+    "options": [
+      "5.66",
+      "3.23",
+      "2.95",
+      "4.22",
+      "8.10"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A transverse sinusoidal wave with amplitude 2.5 cm is travelling on a stretched string. The speed of the wave on the string is 35 cm/s, and the maximum transverse speed of a particle on the string is 7.5 cm/s. What is the wavelength of the wave?",
+    "options": [
+      "0.73 m",
+      "0.52 m",
+      "0.25 m",
+      "0.15 m",
+      "2.5 m"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "Two identical sinusoidal transverse waves travel simultaneously in the same direction along a stretched string. Each wave has amplitude $y_m$ and wavelength $\\lambda$. If the path length difference between the two waves is $0.15\\lambda$, what is the amplitude of the resultant wave?",
+    "options": [
+      "$1.8\\,y_m$",
+      "$3.6\\,y_m$",
+      "$2.7\\,y_m$",
+      "$4.5\\,y_m$",
+      "$5.4\\,y_m$"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "The figure shows two isotropic point sources of sound, $S_1$ and $S_2$, that emit waves in phase at wavelength $\\lambda = 0.500$ m. The sources are separated by a distance $L = 1.75$ m. A large circle is centered at the midpoint between the two sound sources. How many points of destructive interference exist on this circle?\n\n![Figure for this question](assets/252_major1/q05-fig.webp)",
+    "options": [
+      "14",
+      "2",
+      "4",
+      "7",
+      "12"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "An ambulance siren emits sound at a frequency of 1.40 kHz. A student running at a speed of 2.40 m/s hears a frequency of 1.55 kHz as the ambulance approaches him from behind. If the speed of sound is 340 m/s, how fast is the ambulance moving? The student and the ambulance are moving along the same straight line.",
+    "options": [
+      "35.1 m/s",
+      "30.7 m/s",
+      "33.8 m/s",
+      "39.1 m/s",
+      "36.4 m/s"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "Three identical devices each produce a sound level of 90 dB when operating alone. When all three operate at the same time, the combined sound level is:",
+    "options": [
+      "95 dB",
+      "270 dB",
+      "90 dB",
+      "86 dB",
+      "182 dB"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A standing sound wave in a pipe has 3 nodes and 3 antinodes. Find the harmonic number for this standing wave.",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "8",
+      "6"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "A bridge is made of identical concrete segments, each of length $L = 30$ m, that are placed end to end. Every two adjacent segments are separated by a spacing $\\Delta L$ to allow for thermal expansion and avoid segments touching. If the temperature changes by 120 F°, what should be the minimum value of $\\Delta L$? The coefficient of linear expansion of concrete is $12\\times10^{-6}$ (°C)⁻¹.",
+    "options": [
+      "2.4 cm",
+      "5.2 cm",
+      "3.6 cm",
+      "7.4 cm",
+      "1.8 cm"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A bar of gold is in thermal contact with a bar of silver having the same length and cross-sectional area (see the figure). One end of the connected bars is maintained at 60.0 °C and the opposite end is at 40.0 °C. When the energy transfer reaches steady state, what is the temperature at the junction A? (The thermal conductivity for gold is 314 W/m·°C and for silver is 427 W/m·°C.)\n\n![Figure for this question](assets/252_major1/q10-fig.webp)",
+    "options": [
+      "48.5 °C",
+      "69.3 °C",
+      "23.2 °C",
+      "15.8 °C",
+      "36.7 °C"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "What mass of steam at 100 °C must be mixed with 200 g of ice at its melting point, in a thermally insulated container, to produce liquid water at 50.0 °C?",
+    "options": [
+      "44.0 g",
+      "30.0 g",
+      "200 g",
+      "910 g",
+      "93.2 g"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "Determine the work done by a gas that expands from $i$ to $f$, as indicated in the figure.\n\n![Figure for this question](assets/252_major1/q12-fig.webp)",
+    "options": [
+      "+12 MJ",
+      "−12 MJ",
+      "−6 MJ",
+      "+6 MJ",
+      "−3 MJ"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "A closed system contains 2.0 kg of liquid water in a well-insulated container. An electric heater supplies 500 kJ of heat to the system. During the process, the system does 120 kJ of work on the surroundings. What is the change in the internal energy of the water?",
+    "options": [
+      "+380 kJ",
+      "−380 kJ",
+      "+620 kJ",
+      "−620 kJ",
+      "+500 kJ"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "An ideal gas ($n = 0.400$ mol) expands isothermally at $T = 350$ K from $V_i = 3.00$ L to $V_f = 9.00$ L. How much heat is absorbed by the gas?",
+    "options": [
+      "1.28 kJ",
+      "0.850 kJ",
+      "0",
+      "1.78 kJ",
+      "2.56 kJ"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "A cylinder with a frictionless movable piston initially holds nitrogen gas at pressure 1.50 atm, volume 2.00 L, and temperature 27.0 °C. The gas is isothermally compressed to a volume of 1.20 L. Assuming ideal-gas behavior, what is the final pressure?",
+    "options": [
+      "2.50 atm",
+      "3.90 atm",
+      "4.80 atm",
+      "5.20 atm",
+      "7.50 atm"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "Helium gas at 300 K has a certain rms speed. At what temperature must neon gas be so that its rms speed equals that of helium at 300 K? Use molar masses $M_{He}=4.00$ g/mol and $M_{Ne}=20.2$ g/mol.",
+    "options": [
+      "1515 K",
+      "760 K",
+      "300 K",
+      "2520 K",
+      "6060 K"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "A diatomic ideal gas expands adiabatically from an initial state with $p_1 = 4.00$ atm and $T_1 = 300$ K to a final pressure $p_2 = 1.00$ atm. What is the final temperature $T_2$? Take $\\gamma = 1.40$.",
+    "options": [
+      "202 K",
+      "180 K",
+      "225 K",
+      "240 K",
+      "300 K"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "Five moles of an ideal monatomic gas are allowed to expand isobarically. The initial volume is 40.0 cm³ and the final volume is 60.0 cm³. Find the change in entropy of the gas.",
+    "options": [
+      "42.1 J/K",
+      "33.4 J/K",
+      "15.6 J/K",
+      "74.3 J/K",
+      "11.7 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "An ideal monatomic gas at initial temperature $T_0$ (in kelvin) expands from an initial volume $V_0$ to a final volume $2V_0$ by each of the five processes indicated in the T-V diagram of the figure. In which processes does the entropy of the gas decrease?\n\n![Figure for this question](assets/252_major1/q19-fig.webp)",
+    "options": [
+      "None",
+      "AF",
+      "AE",
+      "AC",
+      "AB"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "A Carnot heat engine whose low-temperature reservoir is at 17.0 °C has an efficiency of 40%. By how much should the temperature of the high-temperature reservoir be increased to increase the efficiency to 50%? The low temperature is kept constant.",
+    "options": [
+      "97.0 K",
+      "193 K",
+      "207 K",
+      "585 K",
+      "725 K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  }
+]

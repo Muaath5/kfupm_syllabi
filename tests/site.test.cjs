@@ -169,7 +169,7 @@ const practicePage='courses/ics108/exam/index.html';
   site.close();
   for (const [code,sheet,examCount] of [
     ['phys101','physics-101-unified-formula-sheet.pdf',3],
-    ['phys102','phys102-unified-formula-sheet-241.pdf',6],
+    ['phys102','phys102-unified-formula-sheet-241.pdf',26],
   ]) {
     site=await open('courses/'+code+'/index.html');
     // The table appears only from six old exams; below that the exams are a plain list.

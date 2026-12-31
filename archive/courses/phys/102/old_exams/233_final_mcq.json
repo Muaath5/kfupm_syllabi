@@ -1,0 +1,362 @@
+[
+  {
+    "question_text": "A wave in a string is given by $y(x,t)=0.24\\sin(3.0x-24t)$, where $x$ and $y$ are in meters and $t$ is in seconds. Calculate the value of the transverse speed at $x = 2.0$ m and $t = 1.0$ s.",
+    "options": [
+      "3.8 m/s",
+      "5.1 m/s",
+      "0.2 m/s",
+      "2.0 m/s",
+      "4.5 m/s"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "A pipe open at both ends is 78.0 cm long. The third harmonic of this pipe is equal to the fundamental frequency of a pipe open at one end only. How long is the pipe with one open end?",
+    "options": [
+      "13 cm",
+      "39 cm",
+      "26 cm",
+      "52 cm",
+      "65 cm"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "512 g of a metal at a temperature of 15.0 °C is dropped into a thermally insulated 225 g copper container containing 325 g of water at 98.0 °C. A short time later, the system reaches its final equilibrium temperature of 78.0 °C. Find the specific heat of the metal. (Specific heat of copper: 400 J/kg·K. Specific heat capacity of water: 4190 J/kg·K.)",
+    "options": [
+      "900 J/kg·K",
+      "789 J/kg·K",
+      "844 J/kg·K",
+      "560 J/kg·K",
+      "733 J/kg·K"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "0.500 mole of a monatomic ideal gas expands adiabatically and does 610 J of work. By how many kelvins does the temperature change?",
+    "options": [
+      "−97.8 K",
+      "−58.7 K",
+      "+48.9 K",
+      "−21.4 K",
+      "+65.2 K"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "5.0 moles of an ideal monatomic gas undergo a constant pressure process at a pressure of 2.0 atm from an initial volume of 0.50 m³ to a final volume of 0.30 m³. What is the change in entropy of the gas during this process?",
+    "options": [
+      "−53 J/K",
+      "+32 J/K",
+      "+53 J/K",
+      "−32 J/K",
+      "−64 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "An electric field $\\vec{E}=10^5\\,\\hat{\\imath}$ (N/C) causes the 5.00 g point charge in the figure to be in equilibrium at $\\theta = 20.0^\\circ$. What is the charge on the ball?\n\n![Figure for this question](assets/233_final/q06-fig.webp)",
+    "options": [
+      "+178 nC",
+      "+168 nC",
+      "−460 nC",
+      "−178 nC",
+      "−168 nC"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "A 5.14 μC point charge is at the center of a cube with sides of length 0.250 m. What is the electric flux through one of the faces of the cube?",
+    "options": [
+      "$9.68\\times10^4$ N·m²/C",
+      "$5.81\\times10^4$ N·m²/C",
+      "$7.04\\times10^4$ N·m²/C",
+      "$3.29\\times10^4$ N·m²/C",
+      "$1.94\\times10^4$ N·m²/C"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "The electric potential at the surface of a conducting sphere is 200 V. At a point that is 10.0 cm from the surface, the electric potential is 150 V. What is the radius of the sphere?",
+    "options": [
+      "30 cm",
+      "20 cm",
+      "15 cm",
+      "10 cm",
+      "35 cm"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "Initially, a capacitor $C_1$ has a charge $q_0$ when connected to a battery of potential difference $V_0$. Then a second capacitor $C_2$ is added in series. The new charge and new voltage across $C_1$ are $q_1$ and $V_1$, respectively. Which of the following is correct?",
+    "options": [
+      "$q_1<q_0$, $V_1<V_0$",
+      "$q_1=q_0$, $V_1=V_0$",
+      "$q_1>q_0$, $V_1<V_0$",
+      "$q_1>q_0$, $V_1>V_0$",
+      "$q_1<q_0$, $V_1=V_0$"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "Two real batteries of emf 8.0 V and 12 V (with internal resistances $r_1$ and $r_2$) are connected in a circuit, shown in the figure. Find the current through the 2.0 Ω resistor.\n\n![Figure for this question](assets/233_final/q10-fig.webp)",
+    "options": [
+      "0.50 A",
+      "4.0 A",
+      "0.40 A",
+      "0.67 A",
+      "2.5 A"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "For the circuit shown in the figure, if the current through the 150 Ω resistor is 1.00 A and the electric potential at point Q is 10.0 V, find the electric potential at point P.\n\n![Figure for this question](assets/233_final/q11-fig.webp)",
+    "options": [
+      "292 V",
+      "270 V",
+      "94.0 V",
+      "174 V",
+      "149 V"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "For the circuit given in the figure, if the current $I=\\frac{2}{3}$ A, find the magnitude of the current through the 3.00 Ω resistor.\n\n![Figure for this question](assets/233_final/q12-fig.webp)",
+    "options": [
+      "0.889 A",
+      "4.00 A",
+      "0",
+      "1.33 A",
+      "1.71 A"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "For the circuit given in the figure, find the electric potential difference between points a and b ($V_a-V_b$).\n\n![Figure for this question](assets/233_final/q13-fig.webp)",
+    "options": [
+      "−1.00 V",
+      "+4.25 V",
+      "+3.70 V",
+      "+1.50 V",
+      "−5.00 V"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "The circuit in the figure shows five resistors of equal resistance $R = 21$ Ω. What is the equivalent resistance of the circuit between points A and B?\n\n![Figure for this question](assets/233_final/q14-fig.webp)",
+    "options": [
+      "13 Ω",
+      "2.5 Ω",
+      "10 Ω",
+      "15 Ω",
+      "7.5 Ω"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "A 90 μF capacitor is connected to a 20 V battery through two 2.0 kΩ resistors, as shown in the figure. Initially the capacitor is fully discharged. If you close the switch at $t = 0$, find the time when the voltage across the resistor $R_1$ is 2.0 V.\n\n![Figure for this question](assets/233_final/q15-fig.webp)",
+    "options": [
+      "0.58 s",
+      "1.2 s",
+      "0.27 s",
+      "0.39 s",
+      "0.95 s"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "A proton moves through a uniform magnetic field given by $\\vec{B}=(b\\,\\hat{\\imath}+3.0b\\,\\hat{\\jmath})$ (T). At a particular instant, the proton has a velocity $\\vec{v}=(2.0\\,\\hat{\\imath}+4.0\\,\\hat{\\jmath})$ (m/s), such that the magnetic force acting on it is $3.9\\times10^{-19}\\,\\hat{k}$ (N). Find the value of the constant $b$.",
+    "options": [
+      "1.2",
+      "4.1",
+      "5.3",
+      "2.0",
+      "3.4"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "The figure shows two circular paths, one for a proton and one for an electron, that travel at the same speed $v$ in a uniform magnetic field $B$ directed into the page as shown. Then:\n\n![Figure for this question](assets/233_final/q17-fig.webp)",
+    "options": [
+      "The proton follows the bigger circle and travels counterclockwise",
+      "The electron follows the smaller circle and travels counterclockwise",
+      "The electron follows the bigger circle and travels clockwise",
+      "The proton follows the bigger circle and travels clockwise",
+      "The proton follows the smaller circle and travels counterclockwise"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A straight, horizontal copper wire has a current $i = 10$ A along the +z-axis as shown in the figure. What is the minimum magnetic field needed to suspend the wire? The linear density of the wire is 50 g/m.\n\n![Figure for this question](assets/233_final/q18-fig.webp)",
+    "options": [
+      "$+4.9\\times10^{-2}\\,\\hat{\\imath}$ (T)",
+      "$-4.9\\times10^{-2}\\,\\hat{\\imath}$ (T)",
+      "$+3.7\\times10^{-2}\\,\\hat{k}$ (T)",
+      "$+1.6\\times10^{-2}\\,\\hat{\\jmath}$ (T)",
+      "$-1.6\\times10^{-2}\\,\\hat{\\jmath}$ (T)"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A square loop of edge length 10 cm carries a current of 8.0 A. An external magnetic field of 2.0 T is directed at 35° with the plane of the loop as shown in the figure. The magnitude of the torque exerted by the magnetic field on the loop is:\n\n![Figure for this question](assets/233_final/q19-fig.webp)",
+    "options": [
+      "0.13 N·m",
+      "0.21 N·m",
+      "0.34 N·m",
+      "0.06 N·m",
+      "0.27 N·m"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "The figure shows a circular coil with 300 turns, an area $A$ of $2.52\\times10^{-4}$ m², and a current of 100 μA placed in a uniform magnetic field $B = 0.900$ T with its magnetic dipole moment initially aligned with $\\vec{B}$. How much work is required to rotate it 90.0° from its initial orientation?\n\n![Figure for this question](assets/233_final/q20-fig.webp)",
+    "options": [
+      "+6.80 μJ",
+      "+3.21 μJ",
+      "−6.80 μJ",
+      "−3.21 μJ",
+      "0 J"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A proton travels through a magnetic field $\\vec{B}=(2.50\\,\\hat{\\imath}+1.30\\,\\hat{\\jmath})$ (mT) and an electric field $\\vec{E}=+4.00\\,\\hat{k}$ (V/m). Find the net force acting on the proton when its velocity is $\\vec{v}=+2000\\,\\hat{\\jmath}$ (m/s).",
+    "options": [
+      "$-1.6\\times10^{-19}\\,\\hat{k}$ N",
+      "$+1.6\\times10^{-19}\\,\\hat{k}$ N",
+      "$+1.44\\times10^{-18}\\,\\hat{k}$ N",
+      "$-1.44\\times10^{-18}\\,\\hat{k}$ N",
+      "$+2.00\\times10^{-18}\\,\\hat{\\jmath}$ N"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "Two long, parallel wires carry currents of $I_1 = 3.00$ A and $I_2 = 5.00$ A in the directions indicated in the figure. The wires are separated by the distance $d = 10.0$ cm. Find the magnitude of the net magnetic field at point $P$, located $d = 10.0$ cm above the wire carrying current $I_2$.\n\n![Figure for this question](assets/233_final/q22-fig.webp)",
+    "options": [
+      "$1.33\\times10^{-5}$ T",
+      "$3.16\\times10^{-5}$ T",
+      "$8.00\\times10^{-5}$ T",
+      "$6.50\\times10^{-5}$ T",
+      "$4.25\\times10^{-5}$ T"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "A conductor wire consists of a circular loop of radius $R = 10.0$ cm and two long, straight sections as shown in the figure. The wire lies in the plane of the paper and carries a current $I = 4.50$ A. Find the magnetic field at the center of the loop.\n\n![Figure for this question](assets/233_final/q23-fig.webp)",
+    "options": [
+      "$3.73\\times10^{-5}$ T, into the page",
+      "$3.73\\times10^{-5}$ T, out of the page",
+      "$1.93\\times10^{-5}$ T, into the page",
+      "$1.93\\times10^{-5}$ T, out of the page",
+      "$2.84\\times10^{-5}$ T, into the page"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "Two long straight wires hang vertically parallel to the y-axis as shown in the figure. Wire 1 at $x = 0$ carries an upward current $I_1 = 1.50$ A. Wire 2 at $x = 20.0$ cm carries a downward current $I_2 = 4.00$ A. A third straight wire, wire 3, is to be hung vertically and located such that when it carries a current $I_3 = 2.50$ A in the downward direction, wire 1 experiences no net magnetic force. Find the position of wire 3 on the x-axis.\n\n![Figure for this question](assets/233_final/q24-fig.webp)",
+    "options": [
+      "−12.5 cm",
+      "+12.5 cm",
+      "+8.30 cm",
+      "−8.30 cm",
+      "−29.0 cm"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "A long, cylindrical conductor of radius $R = 5.00$ cm carries a current $I = 300$ mA as shown in the figure. Find the distance $r_2$ outside the cylinder where the magnetic field is equal to the magnetic field at distance $r_1 = 2.0$ cm from the axis of the cylinder.\n\n![Figure for this question](assets/233_final/q25-fig.webp)",
+    "options": [
+      "12.5 cm",
+      "18.4 cm",
+      "10.8 cm",
+      "24.0 cm",
+      "36.7 cm"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "A long solenoid has 100 turns/cm and carries current $i$. An electron moves within the solenoid in a circle of radius 2.30 cm perpendicular to the solenoid axis. The speed of the electron is $3.50\\times10^6$ m/s. Find the current $i$ in the solenoid.",
+    "options": [
+      "68.9 mA",
+      "13.5 mA",
+      "25.0 mA",
+      "38.6 mA",
+      "45.0 mA"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "In the figure, a loop of conducting wire carries a current $i = 30.0$ mA. The loop consists of two semicircles of radii $a = 5.00$ cm and $b = 9.00$ cm with a common center $P$. What is the loop's magnetic dipole moment?\n\n![Figure for this question](assets/233_final/q27-fig.webp)",
+    "options": [
+      "$5.00\\times10^{-4}$ A·m²",
+      "$6.20\\times10^{-4}$ A·m²",
+      "$7.31\\times10^{-4}$ A·m²",
+      "$4.11\\times10^{-4}$ A·m²",
+      "$2.65\\times10^{-4}$ A·m²"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "The figure shows a conducting loop of resistance 2.0 Ω. Part of the loop lies in a uniform magnetic field $\\vec{B}$ directed out of the page; the field magnitude is given by $B = 4.0t^2 + 2.0t + 3.0$, with $B$ in teslas and $t$ in seconds. What is the magnitude of the induced emf in the loop by the field at $t = 10$ s? ($h = 20$ cm, $\\alpha = 30^\\circ$; figure is not to scale.)\n\n![Figure for this question](assets/233_final/q28-fig.webp)",
+    "options": [
+      "5.7 V",
+      "9.1 V",
+      "6.2 V",
+      "3.7 V",
+      "7.4 V"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "A 10 cm long conducting rod moves at a constant velocity with $v = 50$ m/s on zero-resistance horizontal wires towards a 2.0 Ω resistor in a uniform magnetic field $B = 0.70$ T, as shown in the figure. Find the magnitude of the external force acting on the rod to keep its motion uniform.\n\n![Figure for this question](assets/233_final/q29-fig.webp)",
+    "options": [
+      "0.12 N",
+      "0.43 N",
+      "0.81 N",
+      "0.60 N",
+      "0.37 N"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "A rectangular conducting loop is placed near a long straight wire carrying a constant current $I$, as shown in the figure. Which of the following actions will induce a counterclockwise current in the loop?\n\n![Figure for this question](assets/233_final/q30-fig.webp)",
+    "options": [
+      "Moving the loop up away from the wire",
+      "Moving the loop down toward the wire",
+      "Moving the loop to the right (parallel to the wire)",
+      "Moving the loop to the left (parallel to the wire)",
+      "Increasing current in the straight wire while keeping the loop stationary"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  }
+]

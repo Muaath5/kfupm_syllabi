@@ -1,0 +1,362 @@
+[
+  {
+    "question_text": "A sinusoidal wave travels along a stretched string. A particle on the string has a maximum transverse speed of 2.0 m/s and a maximum transverse acceleration of $2.0\\times10^2$ m/s². What is the frequency of the wave?",
+    "options": [
+      "16 Hz",
+      "32 Hz",
+      "8.0 Hz",
+      "64 Hz",
+      "12 Hz"
+    ],
+    "correct_index": 0,
+    "section": "16"
+  },
+  {
+    "question_text": "The maximum pressure amplitude $\\Delta p_m$ that the human ear can tolerate in loud sound is about 28.0 Pa. What is the displacement amplitude $s_m$ for such a sound in air of density 1.21 kg/m³, at a frequency of 5.00 kHz and a speed of 343 m/s?",
+    "options": [
+      "2.15 μm",
+      "1.14 μm",
+      "1.77 μm",
+      "2.67 μm",
+      "3.12 μm"
+    ],
+    "correct_index": 0,
+    "section": "17"
+  },
+  {
+    "question_text": "On a linear X temperature scale, water freezes at −100 °X and boils at 400 °X. On a linear Y temperature scale, water freezes at −40.0 °Y and boils at 10.0 °Y. A temperature of 40.0 °Y corresponds to what temperature on the X scale?",
+    "options": [
+      "700 °X",
+      "900 °X",
+      "450 °X",
+      "425 °X",
+      "998 °X"
+    ],
+    "correct_index": 0,
+    "section": "18"
+  },
+  {
+    "question_text": "One mole of an ideal monatomic gas is at a pressure of $1.00\\times10^5$ Pa and a temperature of 40.0 °C. It expands until its volume is 35.0 L and its temperature is 52.0 °C. What is the change in the internal energy of the gas in this process?",
+    "options": [
+      "150 J",
+      "141 J",
+      "132 J",
+      "127 J",
+      "109 J"
+    ],
+    "correct_index": 0,
+    "section": "19"
+  },
+  {
+    "question_text": "Two copper blocks A and B, each with a mass of 1.60 kg, are at 30.0 °C and 70.0 °C, respectively. They are put in contact until they reach 50.0 °C at equilibrium. What is the change in entropy of block A? (Copper specific heat $c = 386$ J/kg·K.)",
+    "options": [
+      "39.5 J/K",
+      "34.2 J/K",
+      "44.8 J/K",
+      "51.7 J/K",
+      "54.5 J/K"
+    ],
+    "correct_index": 0,
+    "section": "20"
+  },
+  {
+    "question_text": "Two small identical charged spheres, each of mass $m = 15.0$ g and charge $q$, are suspended by two non-conducting strings each of length $L = 1.20$ m as shown in the figure. At equilibrium, the strings form an angle $\\theta = 25.0^\\circ$ with the vertical, making a distance $d = 1.01$ m between the spheres. Find the magnitude of $q$.\n\n![Figure for this question](assets/241_final/q06-fig.webp)",
+    "options": [
+      "2.79 μC",
+      "1.40 μC",
+      "3.60 μC",
+      "0.700 μC",
+      "4.40 μC"
+    ],
+    "correct_index": 0,
+    "section": "21"
+  },
+  {
+    "question_text": "An electric dipole of charge magnitude $q = 4.50$ nC and separation $d = 3.10$ mm is put in a uniform electric field. The field makes an angle of $\\theta = 36.9^\\circ$ with the dipole moment. What is the magnitude of this field if the torque exerted on the dipole has a magnitude of $7.20\\times10^{-9}$ N·m?",
+    "options": [
+      "860 N/C",
+      "437 N/C",
+      "551 N/C",
+      "732 N/C",
+      "683 N/C"
+    ],
+    "correct_index": 0,
+    "section": "22"
+  },
+  {
+    "question_text": "A solid conducting sphere of radius $R$ carries a positive charge $Q$. It is concentric with a very thin insulating shell of radius $2R$, which also carries a charge $Q$ distributed uniformly over its surface. Find the magnitude of the electric field at $r > 2R$.",
+    "options": [
+      "$E=\\frac{1}{4\\pi\\varepsilon_0}\\frac{2Q}{r^2}$",
+      "$E=\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R^2}$",
+      "$E=\\frac{1}{4\\pi\\varepsilon_0}\\frac{2Q}{4R^2}$",
+      "$E=\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}$",
+      "$E=0$"
+    ],
+    "correct_index": 0,
+    "section": "23"
+  },
+  {
+    "question_text": "The electric field just above the surface of a charged, solid, copper sphere with radius 0.200 m is $3.80\\times10^3$ N/C directed toward the center of the sphere. What is the potential at the center of the sphere, if we take the potential to be zero infinitely far from the sphere?",
+    "options": [
+      "−760 V",
+      "+760 V",
+      "−380 V",
+      "+380 V",
+      "0"
+    ],
+    "correct_index": 0,
+    "section": "24"
+  },
+  {
+    "question_text": "Two parallel plates have equal and opposite charges. When the space between the plates is empty, the electric field is $E = 3.20\\times10^5$ V/m. When the space is filled with dielectric, the electric field is $E = 2.50\\times10^5$ V/m. What is the dielectric constant?",
+    "options": [
+      "1.28",
+      "0.781",
+      "2.52",
+      "1.88",
+      "2.99"
+    ],
+    "correct_index": 0,
+    "section": "25"
+  },
+  {
+    "question_text": "A silver wire with a cross-sectional area of $5.31\\times10^{-6}$ m² transfers a charge of 420 C in 80 min. Silver contains $5.80\\times10^{28}$ free electrons per cubic meter. What is the magnitude of the drift velocity of the electrons in the wire?",
+    "options": [
+      "$1.78\\times10^{-6}$ m/s",
+      "$1.94\\times10^{-6}$ m/s",
+      "$2.11\\times10^{-6}$ m/s",
+      "$2.45\\times10^{-6}$ m/s",
+      "$2.88\\times10^{-6}$ m/s"
+    ],
+    "correct_index": 0,
+    "section": "26"
+  },
+  {
+    "question_text": "Four identical resistors, each with a resistance of 6.00 Ω, are connected as shown in the figure. The ideal battery has an emf $\\mathcal{E} = 15.0$ V. Find the value of the current $i_2$ passing through $R_2$.\n\n![Figure for this question](assets/241_final/q12-fig.webp)",
+    "options": [
+      "625 mA",
+      "522 mA",
+      "410 mA",
+      "373 mA",
+      "291 mA"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "A capacitor with $C = 400$ μF is connected in series with a resistor $R = 15.0$ Ω and an emf $\\mathcal{E} = 18.0$ V. Find the time needed to charge the capacitor to 1/3 of its maximum charge.",
+    "options": [
+      "2.43 ms",
+      "5.21 ms",
+      "4.15 ms",
+      "3.21 ms",
+      "1.88 ms"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "What is the current through the 2.0 kΩ resistor in the circuit shown in the figure? The current through the 6.0 kΩ resistor is $i = 0.45$ mA.\n\n![Figure for this question](assets/241_final/q14-fig.webp)",
+    "options": [
+      "1.4 mA",
+      "2.3 mA",
+      "1.1 mA",
+      "2.8 mA",
+      "3.4 mA"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "Three identical resistors, each with a resistance $R = 10.0$ Ω, and a capacitor with capacitance $C = 100$ μF are connected to an ideal battery of emf 30 V as shown in the figure. After a very long time, what is the potential difference $V_a-V_b$?\n\n![Figure for this question](assets/241_final/q15-fig.webp)",
+    "options": [
+      "15.0 V",
+      "12.0 V",
+      "7.50 V",
+      "9.80 V",
+      "0 V"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "In the figure, the potential difference between points $a$ and $b$ is $(V_a-V_b) = +20$ V, the current $I = 2.0$ A, and $\\mathcal{E}_2 = 5.0$ V. Find the power of the battery $\\mathcal{E}_1$.\n\n![Figure for this question](assets/241_final/q16-fig.webp)",
+    "options": [
+      "18 W",
+      "42 W",
+      "2.0 W",
+      "24 W",
+      "15 W"
+    ],
+    "correct_index": 0,
+    "section": "27"
+  },
+  {
+    "question_text": "A charged particle travels in a uniform magnetic field $\\vec{B}=-(0.25\\text{ T})\\,\\hat{k}$ with a velocity $\\vec{v}=(1.0\\times10^5)[-8.0\\,\\hat{\\imath}+4.0\\,\\hat{\\jmath}+2.0\\,\\hat{k}]$ m/s. If the $x$-component of the magnetic force on the particle is −5.0 N, find its charge.",
+    "options": [
+      "+50 μC",
+      "−50 μC",
+      "−25 μC",
+      "+25 μC",
+      "+10 μC"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "An electron moves along the positive $x$-axis with a constant speed in a region where an electric field and a magnetic field are normal to each other. If the electric field points along the positive $y$-axis, the direction of the magnetic field is along",
+    "options": [
+      "the positive $z$-axis",
+      "the negative $z$-axis",
+      "the positive $x$-axis",
+      "the negative $x$-axis",
+      "45 degrees between the positive $x$-axis and the positive $y$-axis"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "What is the time, in nanoseconds, required for an electron to complete one revolution when the electron moves in a circular trajectory perpendicular to a $0.500\\times10^{-4}$ T magnetic field?",
+    "options": [
+      "715 ns",
+      "117 ns",
+      "223 ns",
+      "955 ns",
+      "458 ns"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A closed semicircle wire loop of radius $R = 2.0$ m carries a current of 1.5 A and lies in the $xy$-plane in a uniform magnetic field $\\vec{B}=0.20\\,\\hat{\\jmath}$ T, as shown in the figure. Find the magnetic force on the curved portion of the wire in newtons.\n\n![Figure for this question](assets/241_final/q20-fig.webp)",
+    "options": [
+      "$-1.2\\,\\hat{k}$",
+      "$+1.2\\,\\hat{k}$",
+      "$-0.60\\,\\hat{k}$",
+      "$+0.60\\,\\hat{k}$",
+      "0"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A coil lying in the $xz$-plane carries a current in the direction indicated in the figure. It is placed in an external uniform magnetic field $\\vec{B}=(5\\,\\hat{\\imath}+5\\,\\hat{\\jmath})$ mT. What is the axis of rotation of the coil?\n\n![Figure for this question](assets/241_final/q21-fig.webp)",
+    "options": [
+      "$z$-axis",
+      "$y$-axis",
+      "$x$-axis",
+      "along the $(\\hat{\\imath}+\\hat{k})$ direction",
+      "along the $(\\hat{\\imath}-\\hat{k})$ direction"
+    ],
+    "correct_index": 0,
+    "section": "28"
+  },
+  {
+    "question_text": "A long wire is bent as shown in the figure. The radius of the circular arc is 5.00 cm, and the arc angle is $\\theta = 2\\pi/3$ rad. Calculate the magnetic field at the center $O$ if the current $I = 15.0$ A.\n\n![Figure for this question](assets/241_final/q22-fig.webp)",
+    "options": [
+      "$6.28\\times10^{-5}$ T, into the page",
+      "$2.42\\times10^{-6}$ T, out of the page",
+      "$1.12\\times10^{-7}$ T, into the page",
+      "$9.31\\times10^{-2}$ T, out of the page",
+      "$4.67\\times10^{-3}$ T, into the page"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "A long, cylindrical wire of radius $R = 60$ cm carries a uniform current density $J = 900$ A/m². Calculate the magnetic field at a distance $r = 30$ cm from the center of the cylinder.",
+    "options": [
+      "$1.7\\times10^{-4}$ T",
+      "$2.3\\times10^{-4}$ T",
+      "$1.1\\times10^{-4}$ T",
+      "$6.4\\times10^{-4}$ T",
+      "$4.6\\times10^{-4}$ T"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "Two long wires are arranged such that one is along the $x$-axis and the other is along the $y$-axis as shown in the figure. Both wires carry the same current of 80.0 A. Calculate the magnitude of the magnetic field at point C located at coordinates (3.00, 4.00) cm.\n\n![Figure for this question](assets/241_final/q24-fig.webp)",
+    "options": [
+      "133 μT",
+      "404 μT",
+      "511 μT",
+      "723 μT",
+      "933 μT"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "A two-meter long solenoid consists of 6000 turns and generates a magnetic field $B = 0.85$ mT at its center. Calculate the current passing through the solenoid.",
+    "options": [
+      "225 mA",
+      "124 mA",
+      "283 mA",
+      "313 mA",
+      "417 mA"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "Two identical 3.0 m long parallel wires, each carrying 40 A of current, are located on the $x$-axis at positions −20 cm and +20 cm. Both currents are directed out of the page as shown in the figure. The force of one wire on the other is:\n\n![Figure for this question](assets/241_final/q26-fig.webp)",
+    "options": [
+      "$2.4\\times10^{-3}$ N, attractive",
+      "$3.2\\times10^{-3}$ N, repulsive",
+      "$5.4\\times10^{-3}$ N, attractive",
+      "$1.3\\times10^{-3}$ N, repulsive",
+      "$4.5\\times10^{-3}$ N, attractive"
+    ],
+    "correct_index": 0,
+    "section": "29"
+  },
+  {
+    "question_text": "A circular wire loop of area 0.08 m² lies on the ground. The Earth's magnetic field in Dhahran is 41 μT and makes an angle of 42 degrees with respect to the ground. Find the magnetic flux through the loop.",
+    "options": [
+      "$2.2\\times10^{-6}$ T·m²",
+      "$5.1\\times10^{-6}$ T·m²",
+      "$3.4\\times10^{-6}$ T·m²",
+      "$4.1\\times10^{-6}$ T·m²",
+      "$7.9\\times10^{-6}$ T·m²"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "A circular wire loop with an area $A$ changes with time according to $A = 1.00 - 0.100t$, where $A$ and $t$ are in SI units. The loop lies in a region of uniform magnetic field of magnitude 0.500 T directed perpendicular to the loop. What is the magnitude of the induced emf in the loop?",
+    "options": [
+      "50.0 mV",
+      "Zero",
+      "120 mV",
+      "73.0 mV",
+      "16.0 mV"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "A square wire loop with 0.500 m sides is perpendicular to a uniform magnetic field as shown in the figure, with half the area of the loop in the field. The loop contains an ideal battery with emf $\\mathcal{E} = 12.0$ V. If the magnitude of the field varies with time according to $B = 12.0 + 24.0t$, with $B$ in teslas and $t$ in seconds, what is the net emf in the circuit?\n\n![Figure for this question](assets/241_final/q29-fig.webp)",
+    "options": [
+      "9.00 V",
+      "Zero",
+      "12.0 V",
+      "18.0 V",
+      "24.0 V"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  },
+  {
+    "question_text": "A 10 cm long conducting rod moves at a constant speed $v = 0.50$ m/s on zero-resistance horizontal rails towards a resistor of $R = 2.0$ Ω in a uniform magnetic field of magnitude $B$, as shown in the figure. If the power dissipated in the resistor is $1.8\\times10^{-7}$ W, what is the value of $B$?\n\n![Figure for this question](assets/241_final/q30-fig.webp)",
+    "options": [
+      "12 mT",
+      "10 mT",
+      "14 mT",
+      "16 mT",
+      "18 mT"
+    ],
+    "correct_index": 0,
+    "section": "30"
+  }
+]
