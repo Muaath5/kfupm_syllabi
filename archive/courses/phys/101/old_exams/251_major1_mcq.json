@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "The acceleration $a$ of a mass $m$, pulled by a constant horizontal force $F$, depends on the applied force via the power law $a=kF^pm^q$. If $k$ is a dimensionless constant, find the exponents $p$ and $q$, respectively, that make the equation dimensionally correct.",
+    "options": [
+      "1, −1",
+      "1, 1",
+      "1, 2",
+      "−1, −1",
+      "−1, 2"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "A cylindrical container with radius $r=6.00$ cm holds water to a height $h=20.0$ cm. All the water is poured into a cube with side length $a=14.0$ cm. Determine the height of the water in the cube.",
+    "options": [
+      "11.5 cm",
+      "14.0 cm",
+      "12.2 cm",
+      "13.1 cm",
+      "10.9 cm"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "A car starts from rest and accelerates uniformly along a straight line at 2.00 m/s² for 10.0 s. It then moves at constant velocity for another 20.0 s. Find the total displacement of the car.",
+    "options": [
+      "500 m",
+      "300 m",
+      "400 m",
+      "200 m",
+      "600 m"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "A stone is thrown vertically upward at 12.0 m/s from the top of a building that is 60.0 m above the ground. Find the total time of the stone's travel before it hits the ground.",
+    "options": [
+      "4.93 s",
+      "5.42 s",
+      "3.27 s",
+      "7.10 s",
+      "6.88 s"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "A particle moves such that its position is given by $x(t)=15.0t^2-2.00t^3$ with $x$ in meters and $t$ in seconds. What is the acceleration of the particle at the instant it stops momentarily (other than at $t=0$)?",
+    "options": [
+      "−30.0 m/s²",
+      "0 m/s²",
+      "−35.0 m/s²",
+      "+35.0 m/s²",
+      "25.0 m/s²"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "A ball moves in a straight line along the $x$-axis. The figure shows its velocity as a function of time $t$. What is the ball's average speed over the period from $t=0$ to $t=3.00$ s?\n\n![Figure for this question](assets/251_major1/q06-fig.webp)",
+    "options": [
+      "2.33 m/s",
+      "0.330 m/s",
+      "3.33 m/s",
+      "1.33 m/s",
+      "1.66 m/s"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "Two vectors are represented by $\\vec A=4\\hat i+3\\hat j$ and $\\vec B=B_x\\hat i+B_y\\hat j$. If the two vectors have equal magnitude, which of the following $\\vec B$ vectors is perpendicular to vector $\\vec A$?",
+    "options": [
+      "$-3\\hat i+4\\hat j$",
+      "$-3\\hat i-4\\hat j$",
+      "$-\\hat i-\\hat j$",
+      "$\\hat i+5\\hat j$",
+      "$5\\hat i+\\hat j$"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "The two vectors $\\vec A$ and $\\vec B$ shown in the figure have equal magnitudes of 20.0 m each. Find the magnitude and direction of the resultant, $\\vec R$, of these vectors.\n\n![Figure for this question](assets/251_major1/q08-fig.webp)",
+    "options": [
+      "$R=28.3$ m, $\\theta=80.0°$",
+      "$R=20.0$ m, $\\theta=90.0°$",
+      "$R=24.0$ m, $\\theta=55.0°$",
+      "$R=32.0$ m, $\\theta=35.0°$",
+      "$R=40.0$ m, $\\theta=45.0°$"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements is correct?",
+    "options": [
+      "The magnitude of a vector cannot be negative.",
+      "The magnitude of a particle's displacement can be greater than the distance traveled.",
+      "It is possible to add a vector quantity to a scalar quantity.",
+      "When the result of adding two vectors gives zero, then these vectors have different magnitudes.",
+      "If an object moves around one complete circle, then it has a non-zero displacement."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "An object is at the origin of coordinates at time $t=0$. For the time interval from 0 to 10 s, the object's average velocity is $\\vec v_{avg}=(4.0\\hat i+3.0\\hat j)$ m/s. How far is the particle from the origin at $t=10$ s?",
+    "options": [
+      "50 m",
+      "40 m",
+      "70 m",
+      "30 m",
+      "10 m"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "A projectile is launched from the top of a building with an initial velocity of 30.0 m/s at an angle of 60.0° above the horizontal, as shown in the figure. The magnitude of its velocity 5.00 s after launch is:\n\n![Figure for this question](assets/251_major1/q11-fig.webp)",
+    "options": [
+      "27.5 m/s",
+      "23.0 m/s",
+      "7.3 m/s",
+      "15.0 m/s",
+      "50.4 m/s"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "A car moves in uniform circular motion on a horizontal road. At some point on the circle, the car's speed is $v=10.0$ m/s and its acceleration is $a=20.0$ m/s². What is the period of the motion?",
+    "options": [
+      "3.14 s",
+      "2.33 s",
+      "3.81 s",
+      "4.71 s",
+      "4.26 s"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "The pilot of an airplane flies due north relative to the ground with a speed of 700 km/h. A wind is blowing towards the east with a speed of 100 km/h. What is the speed of the airplane relative to the wind?",
+    "options": [
+      "707 km/h",
+      "800 km/h",
+      "600 km/h",
+      "760 km/h",
+      "890 km/h"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "An object of mass $m=1.0$ kg moves along the $x$-axis under the effect of a single variable force according to $x(t)=-10.0+2.0t-3.0t^3$, where $x$ is in meters and $t$ in seconds. Find the magnitude of the force at $t=1$ s.",
+    "options": [
+      "18 N",
+      "20 N",
+      "−18 N",
+      "11 N",
+      "7.0 N"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "A ball hangs by a massless rope from the ceiling of an ascending elevator that decelerates at 3.6 m/s². If the rope's tension is 53 N, what is the ball's mass?",
+    "options": [
+      "8.5 kg",
+      "3.9 kg",
+      "7.5 kg",
+      "3.1 kg",
+      "17 kg"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "Two masses $M$ and $3M$ are connected by a light cord and move on a frictionless surface as shown in the figure. If $F=14$ N, what is the magnitude of the tension between block $M$ and block $3M$?\n\n![Figure for this question](assets/251_major1/q16-fig.webp)",
+    "options": [
+      "3.5 N",
+      "2.0 N",
+      "1.5 N",
+      "1.8 N",
+      "4.5 N"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "A 9.00 kg hanging mass is connected by a string over a massless and frictionless pulley to a 5.00 kg block that is sliding on a horizontal table (see the figure). If the coefficient of kinetic friction is 0.200, calculate the acceleration of the 5.00 kg block.\n\n![Figure for this question](assets/251_major1/q17-fig.webp)",
+    "options": [
+      "5.60 m/s²",
+      "8.60 m/s²",
+      "3.60 m/s²",
+      "2.60 m/s²",
+      "5.20 m/s²"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "A block of mass $m=36$ kg is on a frictionless incline that makes an angle of 25° with the horizontal. A horizontal force $F=55$ N is applied as shown in the figure. Find the acceleration of the block along the incline.\n\n![Figure for this question](assets/251_major1/q18-fig.webp)",
+    "options": [
+      "2.8 m/s² down the incline",
+      "5.2 m/s² up the incline",
+      "7.5 m/s² up the incline",
+      "8.2 m/s² down the incline",
+      "7.5 m/s² down the incline"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "A car of mass $m=1000$ kg goes over the top of a circular bump of radius $R=25.0$ m as shown in the figure. What is the maximum speed the car can have at the highest point without losing contact with the road?\n\n![Figure for this question](assets/251_major1/q19-fig.webp)",
+    "options": [
+      "15.7 m/s",
+      "12.0 m/s",
+      "14.0 m/s",
+      "10.0 m/s",
+      "18.0 m/s"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Find the minimum coefficient of static friction between the tires of a car and a level road if the car is to make a circular turn of radius 80.0 m at a speed of 50.0 km/h without slipping.",
+    "options": [
+      "0.246",
+      "0.521",
+      "0.423",
+      "0.214",
+      "0.125"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  }
+]

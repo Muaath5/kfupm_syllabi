@@ -1,0 +1,362 @@
+[
+  {
+    "question_text": "In the figure, one end of a uniform beam of weight 56.0 N is hinged to a wall; the other end is supported by a wire that makes an angle $\\theta=30.0°$ with the beam. Find the magnitude of the horizontal component of the force of the hinge on the beam.\n\n![Figure for this question](assets/241_final/q01-fig.webp)",
+    "options": [
+      "48.5 N",
+      "28.0 N",
+      "97.0 N",
+      "111 N",
+      "19.8 N"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "How much pressure is needed to compress the volume of a steel block by 0.15%? The bulk modulus of steel is $1.4\\times10^{11}$ N/m².",
+    "options": [
+      "$2.1\\times10^8$ Pa",
+      "$5.3\\times10^{10}$ Pa",
+      "$1.4\\times10^8$ Pa",
+      "$2.7\\times10^8$ Pa",
+      "$3.2\\times10^8$ Pa"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "In the figure, a uniform sphere of mass $m=2.0$ kg and radius $r=3.0$ cm is held in place by a massless rope attached to a frictionless wall a distance $L=6.0$ cm above the center of the sphere. Find the tension in the rope.\n\n![Figure for this question](assets/241_final/q03-fig.webp)",
+    "options": [
+      "22 N",
+      "9.4 N",
+      "10 N",
+      "98 N",
+      "57 N"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "In the figure, a uniform beam of length $L$ and mass $m=1.8$ kg is at rest on two scales. A uniform block with mass $M=2.5$ kg is at rest on the horizontal beam, with its center a distance $L/4$ from the beam's left end. What does the scale (B) on the right end read?\n\n![Figure for this question](assets/241_final/q04-fig.webp)",
+    "options": [
+      "15 N",
+      "13 N",
+      "9.8 N",
+      "38 N",
+      "44 N"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "Two moons orbit a planet in circular orbits. Moon A has orbital radius $R$ and mass $m$, and moon B has orbital radius $2R$ and mass $4m$. If moon A has a period of 24 days, find the period of moon B.",
+    "options": [
+      "68 days",
+      "35 days",
+      "48 days",
+      "19 days",
+      "96 days"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "What is the escape speed on a spherical planet whose radius is 500 km and whose gravitational acceleration at the surface is 5.00 m/s²?",
+    "options": [
+      "$2.24\\times10^3$ m/s",
+      "$1.41\\times10^3$ m/s",
+      "$2.69\\times10^3$ m/s",
+      "$5.38\\times10^3$ m/s",
+      "$2.57\\times10^3$ m/s"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "A 90.0 kg satellite orbits the Earth (mass $M=5.98\\times10^{24}$ kg and radius $R=6.37\\times10^6$ m) in a circular orbit of radius $1.5R$. The satellite is moved from this orbit to another orbit of radius $2.5R$. What is the difference in the mechanical energy of the satellite in the two orbits?",
+    "options": [
+      "$7.51\\times10^8$ J",
+      "$1.50\\times10^8$ J",
+      "$1.13\\times10^9$ J",
+      "$1.50\\times10^9$ J",
+      "$2.25\\times10^9$ J"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "In the figure, three 5.00 kg point masses are shown, where $d_1=0.400$ m and $d_2=0.500$ m. What is the magnitude of the net gravitational force on mass $B$ due to masses $A$ and $C$?\n\n![Figure for this question](assets/241_final/q08-fig.webp)",
+    "options": [
+      "$1.24\\times10^{-8}$ N",
+      "$6.25\\times10^{-8}$ N",
+      "$0.53\\times10^{-8}$ N",
+      "$1.04\\times10^{-8}$ N",
+      "$2.14\\times10^{-8}$ N"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "A solid uniform sphere has a mass of $1.0\\times10^4$ kg and a radius of 1.0 m. What is the magnitude of the gravitational force due to the sphere on a particle of mass $m=2.0$ kg located at a distance of 0.7 m from the center of the sphere?",
+    "options": [
+      "$9.3\\times10^{-7}$ N",
+      "$2.7\\times10^{-6}$ N",
+      "$3.0\\times10^{-7}$ N",
+      "$4.5\\times10^{-7}$ N",
+      "0"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "One-third of the body volume of a person floating in a sea is above the water surface. Assuming that the human body density is 0.99 g/cm³, find the density of the water in the sea.",
+    "options": [
+      "1.5 g/cm³",
+      "1.3 g/cm³",
+      "0.8 g/cm³",
+      "0.6 g/cm³",
+      "1.9 g/cm³"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "A U-tube of uniform cross-sectional area, open to the atmosphere, is partially filled with water. Oil is then poured into both arms. If the equilibrium configuration of the tube is as shown in the figure, with $h_2=5.00$ cm, determine the value of $h_1$. (Densities of water and oil are $\\rho_w=1.00$ g/cm³ and $\\rho_o=0.800$ g/cm³, respectively. $h_1$ and $h_2$ are not drawn to scale.)\n\n![Figure for this question](assets/241_final/q11-fig.webp)",
+    "options": [
+      "1.25 cm",
+      "12.6 cm",
+      "11.3 cm",
+      "3.75 cm",
+      "10.6 cm"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "An object hangs from a spring balance. The balance registers 30 N in air, 20 N when this object is completely immersed in water, and 22 N when the object is completely immersed in another liquid of unknown density. What is the density of that other liquid?",
+    "options": [
+      "$8.0\\times10^2$ kg/m³",
+      "$6.0\\times10^2$ kg/m³",
+      "$1.1\\times10^3$ kg/m³",
+      "$4.2\\times10^2$ kg/m³",
+      "$2.8\\times10^2$ kg/m³"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "A cylindrical tank with a large diameter is filled with water to a depth $D=0.30$ m and is open to air. A hole of cross-sectional area $A=7.5$ cm² at the bottom of the tank allows water to drain out. What is the rate at which water flows out from the hole?",
+    "options": [
+      "$1.8\\times10^{-3}$ m³/s",
+      "$1.2\\times10^{-3}$ m³/s",
+      "$2.8\\times10^{-3}$ m³/s",
+      "$4.8\\times10^{-3}$ m³/s",
+      "$6.8\\times10^{-3}$ m³/s"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "Water flows smoothly through the pipe shown in the figure, descending in the process. Rank the four numbered sections of the pipe according to the volume flow rate $R_V$ through them.\n\n![Figure for this question](assets/241_final/q14-fig.webp)",
+    "options": [
+      "All tie",
+      "1 and 2 tie, then 3 and 4 tie",
+      "2, 1, 3, 4",
+      "1, 2, 3, 4",
+      "4, 3, 2, 1"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "The motion of a particle attached to a spring is described by $x=0.10\\sin(\\pi t)$, where $x$ is in meters and $t$ is in seconds. What is the shortest time at which the potential energy becomes equal to the kinetic energy?",
+    "options": [
+      "0.25 s",
+      "0.50 s",
+      "0.75 s",
+      "1.0 s",
+      "0.45 s"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "The plots of the kinetic energy $K$ versus position $x$ for three linear simple harmonic oscillators that have the same mass are shown in the figure. Rank the plots according to the corresponding period of the oscillator, greatest first.\n\n![Figure for this question](assets/241_final/q16-fig.webp)",
+    "options": [
+      "3, 2, 1",
+      "1, 2, 3",
+      "2, 1, 3",
+      "1, 3, 2",
+      "3, 1, 2"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "In the figure, a physical pendulum consists of a uniform solid disk of radius $R=2.5$ cm supported in a vertical plane by a pivot located a distance $d=1.5$ cm from the center of the disk. The disk is displaced by a small angle and released. What is the period of the resulting simple harmonic motion?\n\n![Figure for this question](assets/241_final/q17-fig.webp)",
+    "options": [
+      "0.38 s",
+      "0.25 s",
+      "0.62 s",
+      "0.54 s",
+      "0.32 s"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "A mass of 0.50 kg is connected to a spring which oscillates with amplitude 35 cm and frequency 2.8 Hz. What is the maximum speed of the mass on a horizontal frictionless surface?",
+    "options": [
+      "6.2 m/s",
+      "0.98 m/s",
+      "0.49 m/s",
+      "1.1 m/s",
+      "2.8 m/s"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "A uniform solid sphere has a radius of 0.500 m. An applied torque of 100.0 N·m gives the sphere an angular acceleration of 8.50 rad/s² about a fixed axis through the center of the sphere. What is the mass of the sphere?",
+    "options": [
+      "118 kg",
+      "40.0 kg",
+      "178 kg",
+      "18.0 kg",
+      "250 kg"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "In the figure, two particles of mass $m=28$ g are fastened to two massless rods of length $d=10$ cm. The rigid assembly rotates around point $O$ at an angular speed of 1.2 rad/s. About point $O$, what is the magnitude of the angular momentum of the system?\n\n![Figure for this question](assets/241_final/q20-fig.webp)",
+    "options": [
+      "$1.7\\times10^{-3}$ kg·m²/s",
+      "$4.5\\times10^{-3}$ kg·m²/s",
+      "$3.4\\times10^{-3}$ kg·m²/s",
+      "$7.3\\times10^{-3}$ kg·m²/s",
+      "$2.1\\times10^{-3}$ kg·m²/s"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "A 140 kg hoop rolls along a horizontal floor so that the hoop's center of mass has a speed of 0.400 m/s. Find the magnitude of the work that must be done on the hoop to stop it.",
+    "options": [
+      "22.4 J",
+      "3.15 J",
+      "56.0 J",
+      "12.5 J",
+      "8.96 J"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "A 30 g bullet moving vertically upward at $1.0\\times10^3$ m/s strikes and passes through the center of mass of a 10 kg wooden block initially at rest, as shown in the figure. The bullet emerges from the block with a speed of $4.0\\times10^2$ m/s. What is the speed of the block just after the collision? Neglect the block motion and material removed during the penetration time of the bullet.\n\n![Figure for this question](assets/241_final/q22-fig.webp)",
+    "options": [
+      "1.8 m/s",
+      "0.98 m/s",
+      "1.2 m/s",
+      "3.0 m/s",
+      "2.8 m/s"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "The figure shows four situations for an initially stationary block: one is vertical dropping and three in which the block is allowed to slide down frictionless ramps. Rank the situations according to the kinetic energy of the block at point B, greatest first.\n\n![Figure for this question](assets/241_final/q23-fig.webp)",
+    "options": [
+      "All tie",
+      "(2) and (3) tie, then (1) and (4) tie",
+      "(1), (2), (3), (4)",
+      "(4), (3), (2), (1)",
+      "(3), (2), (1), (4)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "A worker does 300 J of work in moving a 20.0 kg box a distance $D$ on a rough horizontal floor. The box starts from rest and its speed after moving the distance $D$ is 4.00 m/s. Find the work done by the force of friction.",
+    "options": [
+      "−140 J",
+      "−120 J",
+      "−180 J",
+      "+140 J",
+      "+120 J"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "The figure shows an initially stationary block of mass $m=1.0$ kg on a horizontal floor. A force of magnitude 5.0 N is then applied at upward angle $\\theta=30°$. What is the magnitude of the acceleration of the block across the floor if the kinetic friction coefficient between the block and the surface is $\\mu_k=0.50$?\n\n![Figure for this question](assets/241_final/q25-fig.webp)",
+    "options": [
+      "0.68 m/s²",
+      "2.5 m/s²",
+      "9.2 m/s²",
+      "1.2 m/s²",
+      "5.6 m/s²"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "An elevator cab has a mass of $3.00\\times10^3$ kg. Find the tension in the supporting cable when the elevator, moving downward, is brought to rest with constant acceleration of magnitude 2.25 m/s².",
+    "options": [
+      "$3.62\\times10^4$ N",
+      "$4.31\\times10^4$ N",
+      "$7.56\\times10^4$ N",
+      "$1.26\\times10^4$ N",
+      "$6.89\\times10^4$ N"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "You throw a ball toward a wall at speed 25.0 m/s and angle $\\theta=40.0°$ above the horizontal (see the figure). The wall is a distance $d=30.0$ m from the release point of the ball. How far above the release point does the ball hit the wall?\n\n![Figure for this question](assets/241_final/q27-fig.webp)",
+    "options": [
+      "13.2 m",
+      "19.2 m",
+      "21.2 m",
+      "16.5 m",
+      "18.1 m"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "You are given the two vectors $\\vec A$ and $\\vec B$. If $\\vec A\\cdot\\vec B=3.00$ and $|\\vec A\\times\\vec B|=4.00$, then the angle between $\\vec A$ and $\\vec B$ is:",
+    "options": [
+      "53.1°",
+      "23.4°",
+      "12.3°",
+      "64.8°",
+      "72.9°"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "With what speed must a ball be thrown vertically from ground level to rise to a maximum height of 40.0 m?",
+    "options": [
+      "28.0 m/s",
+      "31.3 m/s",
+      "20.0 m/s",
+      "19.6 m/s",
+      "39.2 m/s"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "The speed $v$ of an object as a function of time is calculated by $v=(A/B)t^4+Bt$, where $t$ is measured in seconds and $v$ is in m/s. Determine the dimension of the constant $A$.",
+    "options": [
+      "L² T⁻⁷",
+      "L T⁻⁴",
+      "L⁻¹ T³",
+      "L⁻³ T⁴",
+      "L³ T⁻¹"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  }
+]

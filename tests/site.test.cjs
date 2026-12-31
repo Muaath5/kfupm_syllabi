@@ -168,7 +168,7 @@ const practicePage='courses/ics108/exam/index.html';
   assert.equal(site.d.querySelectorAll('.exam-table td.drawer').length,0);
   site.close();
   for (const [code,sheet,examCount] of [
-    ['phys101','physics-101-unified-formula-sheet.pdf',3],
+    ['phys101','physics-101-unified-formula-sheet.pdf',12],
     ['phys102','phys102-unified-formula-sheet-241.pdf',26],
   ]) {
     site=await open('courses/'+code+'/index.html');

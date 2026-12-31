@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "Suppose $P=\\dfrac{c}{V-b}-\\dfrac{a}{V^2}$, where $P$ is the pressure (kg·m⁻¹·s⁻²) and $V$ is the volume (m³). $a$, $b$ and $c$ are constants. What are the dimensions of $a$ and $c$, respectively?",
+    "options": [
+      "$ML^5T^{-2}$, $ML^2T^{-2}$",
+      "$ML^2T^{-3}$, $L^3T^{-2}$",
+      "$ML^7T^{-2}$, $ML^3T^{-2}$",
+      "$L^3T^{-5}$, $ML^6T^{-3}$",
+      "$ML^3T^{-2}$, $ML^{-3}T^{-2}$"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "A copper cylinder of density 8.90 g/cm³ has a radius of 2.30 in and a height of 1.4 m. What is the mass of the cylinder? (1 in = 2.54 cm)",
+    "options": [
+      "134 kg",
+      "207 kg",
+      "276 kg",
+      "121 kg",
+      "164 kg"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "A particle starts from rest and accelerates (along the $x$-axis), as shown in the figure. Determine the speed of the particle at $t=20$ s.\n\n![Figure for this question](assets/242_major1/q03-fig.webp)",
+    "options": [
+      "5.0 m/s",
+      "20 m/s",
+      "0 m/s",
+      "60 m/s",
+      "10 m/s"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "A ball is thrown vertically downward with an initial speed of 10 m/s from the top of a building of height 40 m. After what time interval does it strike the ground?",
+    "options": [
+      "2.0 s",
+      "4.1 s",
+      "5.3 s",
+      "8.2 s",
+      "3.9 s"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "The position of an object is given as a function of time by $x=4.0t^2-3.0t^3$, where $x$ is in meters and $t$ is in seconds. Its average acceleration during the interval from $t=1.0$ s to $t=2.0$ s is:",
+    "options": [
+      "−19 m/s²",
+      "−26 m/s²",
+      "−10 m/s²",
+      "17 m/s²",
+      "zero"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "A baseball player moves in a straight-line path in order to catch a fly ball hit to the outfield. His velocity as a function of time is shown in the figure. Rank his instantaneous acceleration at points $H$, $K$ and $L$, greatest first.\n\n![Figure for this question](assets/242_major1/q06-fig.webp)",
+    "options": [
+      "$K$, $L$, $H$",
+      "$L$, $K$, $H$",
+      "$H$, $K$, $L$",
+      "$L$, $H$, $K$",
+      "$H$ and $K$ tie, then $L$"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "Given $\\vec A=-8.70\\hat i+15.0\\hat j$ and $\\vec B=13.2\\hat i-6.60\\hat j$, if $\\vec A-\\vec B-3\\vec C=0$, what is $\\vec C$?",
+    "options": [
+      "$-7.30\\hat i+7.20\\hat j$",
+      "$-2.10\\hat i-6.10\\hat j$",
+      "$2.21\\hat i+6.10\\hat j$",
+      "$-9.34\\hat i-2.27\\hat j$",
+      "$5.34\\hat i+8.10\\hat j$"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "If $\\vec A=3.00\\hat i-5.00\\hat j$, $\\vec B=-5.00\\hat i+2.00\\hat j$ and $\\vec C=-5.00\\hat i+2.00\\hat k$, what is $\\vec C\\cdot(\\vec A\\times3\\vec B)$?",
+    "options": [
+      "−114",
+      "30.0",
+      "0",
+      "$15.0\\hat k$",
+      "56"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "In the figure, vector $\\vec A$ has magnitude 12 m and vector $\\vec B$ has magnitude 8.0 m. The $y$-component of vector $\\vec A-\\vec B$ is:\n\n![Figure for this question](assets/242_major1/q09-fig.webp)",
+    "options": [
+      "15.4 m",
+      "7.61 m",
+      "4.48 m",
+      "12.5 m",
+      "2.56 m"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "The position of a particle as a function of time is given by $\\vec r=(3.00t)\\hat i+(2.00t^2)\\hat j$. Find the angle between the velocity and acceleration vectors of the particle at $t=5.00$ s.",
+    "options": [
+      "8.50°",
+      "6.50°",
+      "3.60°",
+      "33.7°",
+      "56.3°"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "A projectile is thrown from the top of a building with an initial velocity of 30 m/s in the horizontal direction. If the top of the building is 30 m above the ground, what is the speed of the projectile just before it strikes the ground?",
+    "options": [
+      "39 m/s",
+      "0",
+      "27 m/s",
+      "43 m/s",
+      "54 m/s"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "The water in a straight river is flowing with a speed of 0.50 m/s with respect to the ground. A student swims at a constant speed of 1.20 m/s in water. How much time will the student take to swim upstream a distance of 200 m?",
+    "options": [
+      "286 s",
+      "403 s",
+      "314 s",
+      "249 s",
+      "612 s"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "A stone is tied to the end of a string and is swung at constant speed in a horizontal circle of radius 1.5 m. If it makes two complete revolutions each second, the magnitude of its acceleration is:",
+    "options": [
+      "$2.4\\times10^2$ m/s²",
+      "$1.2\\times10^2$ m/s²",
+      "$7.5\\times10^2$ m/s²",
+      "$3.0\\times10^2$ m/s²",
+      "$1.5\\times10^2$ m/s²"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "The figure shows a block of mass $m_1=10$ kg placed on a frictionless inclined surface and connected to a block of mass $m_2=2.0$ kg, which is accelerated downward. The pulley is massless and frictionless. The incline makes an angle $\\beta=30°$ with the horizontal. Find the tension in the cord.\n\n![Figure for this question](assets/242_major1/q14-fig.webp)",
+    "options": [
+      "8.2 N",
+      "3.3 N",
+      "9.8 N",
+      "6.1 N",
+      "3.7 N"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "Four blocks of masses $m_1=10$ kg, $m_2=3.0$ kg, $m_3=5.0$ kg and $m_4=2.0$ kg are placed on a frictionless surface and are connected with each other by cords. A force $F=15$ N is pulling the system to the right as shown in the figure. Find the tension in cord 3.\n\n![Figure for this question](assets/242_major1/q15-fig.webp)",
+    "options": [
+      "13.5 N",
+      "11.0 N",
+      "15.0 N",
+      "20.0 N",
+      "5.00 N"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "Two forces $\\vec F_1=(3\\hat i-4\\hat j)$ N and $\\vec F_2=(-1\\hat i-2\\hat j)$ N act on a block of mass 2.3 kg. Find the magnitude and direction (with the positive direction of the $x$-axis) of the acceleration of the block.",
+    "options": [
+      "2.75 m/s² at 288.4°",
+      "3.16 m/s² at 236.3°",
+      "2.98 m/s² at 53.6°",
+      "4.29 m/s² at 126.4°",
+      "5.32 m/s² at 180.0°"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "A block hangs vertically from a cord in a descending elevator that accelerates at 1.8 m/s². If the tension in the cord is 55 N, what is the block's mass?",
+    "options": [
+      "6.9 kg",
+      "4.7 kg",
+      "5.6 kg",
+      "2.1 kg",
+      "9.8 kg"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "In three experiments, three different horizontal forces are applied to the same block lying on the same horizontal surface. The force magnitudes are $F_1=12$ N, $F_2=8$ N and $F_3=4$ N. In each experiment, the block remains stationary. Rank the applied forces according to the magnitude $f_s$ of the static frictional force on the block, greatest first.",
+    "options": [
+      "$F_1$, $F_2$, $F_3$",
+      "All tie",
+      "$F_1$ and $F_2$ tie, then $F_3$",
+      "$F_3$, $F_2$, $F_1$",
+      "$F_1$, then $F_2$ and $F_3$ tie"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "The figure shows a conical pendulum, in which the bob (the small object at the lower end of the cord) moves in a horizontal circle at constant speed. The bob has a mass of $m=0.050$ kg, and the string has length $L=1.0$ m and negligible mass. The bob follows a circular path of radius $r=0.20$ m. What is the speed of the bob? ($L$ and $r$ are not drawn to scale.)\n\n![Figure for this question](assets/242_major1/q19-fig.webp)",
+    "options": [
+      "0.63 m/s",
+      "0.24 m/s",
+      "1.9 m/s",
+      "1.2 m/s",
+      "0.64 m/s"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "A 2.5 kg block is initially at rest on a horizontal surface. A horizontal force $\\vec F$ of magnitude 6.0 N and a vertical force $\\vec P$ of magnitude 12 N are then applied to the block, as shown in the figure. The coefficients of static and kinetic friction between the block and the surface are $\\mu_s=0.40$ and $\\mu_k=0.25$, respectively. What is the magnitude of the friction force acting on the block?\n\n![Figure for this question](assets/242_major1/q20-fig.webp)",
+    "options": [
+      "3.1 N",
+      "11 N",
+      "12 N",
+      "8.1 N",
+      "6.1 N"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "A 5.0 kg block moves in a straight line on a horizontal frictionless surface under the influence of a single force that varies with position as shown in the figure. The scale of the vertical axis is set by $F_s=30$ N. How much work is done by the force as the block moves from $x=0.0$ m to $x=8.0$ m?\n\n![Figure for this question](assets/241_major2/q01-fig.webp)",
+    "options": [
+      "75 J",
+      "90 J",
+      "60 J",
+      "15 J",
+      "45 J"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "At a certain instant, a particle is acted on by a force $\\vec F=(4.0\\hat i-2.0\\hat j+9.0\\hat k)$ N while the object's velocity is $\\vec v=(2.0\\hat i+4.0\\hat k)$ m/s. What is the instantaneous rate at which the force does work on the particle?",
+    "options": [
+      "44 W",
+      "10 W",
+      "36 W",
+      "0 W",
+      "28 W"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "The figure shows a block of mass $m=25$ kg which slides down along a frictionless ramp of angle $\\theta=50°$, while a man applies a force of magnitude $F$ parallel to the incline. As the block slides through a distance $d=0.65$ m, its kinetic energy increases by 70 J. What is the magnitude of the force $F$?\n\n![Figure for this question](assets/241_major2/q03-fig.webp)",
+    "options": [
+      "80.0 N",
+      "50.0 N",
+      "295 N",
+      "260 N",
+      "140 N"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "An object of mass $m=5.0$ kg, attached to a light cord of length $L=50$ cm, is held horizontally from a fixed support $O$ as shown in the figure. The object is then released from rest. What is the speed of the object at the lowest point of its swing?\n\n![Figure for this question](assets/241_major2/q04-fig.webp)",
+    "options": [
+      "3.1 m/s",
+      "5.0 m/s",
+      "2.2 m/s",
+      "4.3 m/s",
+      "3.9 m/s"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "The figure shows two blocks connected by a massless string that passes over a frictionless, massless pulley. The block $m_1=5.00$ kg is connected to a spring of force constant $k=400$ N/m. Initially, the system is released from rest when the spring is unstretched. The hanging block of mass $m_2=3.00$ kg comes momentarily to rest after falling a distance $h=0.100$ m. Calculate the coefficient of kinetic friction between the block of mass $m_1$ and the surface.\n\n![Figure for this question](assets/241_major2/q05-fig.webp)",
+    "options": [
+      "0.192",
+      "0.235",
+      "0.154",
+      "0.289",
+      "0.350"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "In the figure, a 40 kg block is pulled up an incline at a constant speed by a cable. The indicated distances are $d_1=40$ m and $d_2=30$ m. The coefficient of kinetic friction between the block and the incline is 0.40. The pulley is frictionless and massless. How much work is done on the block by the cable to move it the distance $d$?\n\n![Figure for this question](assets/241_major2/q06-fig.webp)",
+    "options": [
+      "18 kJ",
+      "22 kJ",
+      "41 kJ",
+      "6.5 kJ",
+      "3.9 kJ"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "A block slides along a track from one level to a higher level after passing through an intermediate valley, as shown in the figure. The track is frictionless until the block reaches the higher level. There a frictional force stops the block in a distance $d=2.0$ m. The height $h=1.5$ m, and $\\mu_k=0.50$. Find the block's initial speed $v_0$.\n\n![Figure for this question](assets/241_major2/q07-fig.webp)",
+    "options": [
+      "7.0 m/s",
+      "5.0 m/s",
+      "4.0 m/s",
+      "6.0 m/s",
+      "3.4 m/s"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "Four particles, each of mass 0.2 kg, are placed at the vertices of a square with sides of length 1.0 m, as shown in the figure. The particles are connected by rods of negligible mass. This rigid body can rotate in a vertical plane about a horizontal axis $A$ that passes through one of the particles. What is the rotational inertia of the rigid body about axis $A$?\n\n![Figure for this question](assets/241_major2/q08-fig.webp)",
+    "options": [
+      "0.8 kg·m²",
+      "0.2 kg·m²",
+      "0.6 kg·m²",
+      "0.5 kg·m²",
+      "0.4 kg·m²"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "A 1.0 kg block (at rest on a horizontal frictionless surface) is connected to a spring ($k=2.0\\times10^2$ N/m) whose other end is fixed to a wall (see the figure). A 3.0 kg block, moving at $V_1=4.0$ m/s, collides with the 1.0 kg block. If the two blocks stick together after the collision, what will be the maximum compression of the spring when the two blocks momentarily stop?\n\n![Figure for this question](assets/241_major2/q09-fig.webp)",
+    "options": [
+      "0.42 m",
+      "0.12 m",
+      "1.1 m",
+      "0.33 m",
+      "0.88 m"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "A 2.0 kg stationary gun is loaded with a bullet of mass 3.0 g. The gun fires the bullet at a speed of 400 m/s. The recoil (backward) speed of the gun when the bullet was fired is:",
+    "options": [
+      "0.60 m/s",
+      "0.12 m/s",
+      "0.75 m/s",
+      "0.32 m/s",
+      "0.47 m/s"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "A 1.5 kg ball drops vertically onto a horizontal floor, hitting it with a speed of 20 m/s. It rebounds with a speed of 10 m/s. If the ball is in contact with the floor for 0.050 s, what is the magnitude of the average force on the floor from the ball?",
+    "options": [
+      "900 N",
+      "750 N",
+      "500 N",
+      "250 N",
+      "600 N"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "A turntable rotating at 60 rev/min slows down and stops in 30 s after the motor is turned off. Find the magnitude of its (constant) angular acceleration.",
+    "options": [
+      "0.21 rad/s²",
+      "0.38 rad/s²",
+      "2.4 rad/s²",
+      "0.50 rad/s²",
+      "1.8 rad/s²"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "A 100 N block is suspended by a massless light string from a 5.00 kg pulley, as shown in the figure. The block is released from rest and falls as the pulley rotates. The pulley is considered a solid disk of radius 0.200 m. Find the speed of the block as it falls a distance of 1.00 m.\n\n![Figure for this question](assets/241_major2/q13-fig.webp)",
+    "options": [
+      "3.97 m/s",
+      "12.5 m/s",
+      "4.62 m/s",
+      "1.57 m/s",
+      "51.4 m/s"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "The figure shows a square uniform metal plate with a quarter of its area removed. Five lettered points are indicated as $a$, $b$, $c$, $d$ and $h$. At which of these points can the center of mass be located?\n\n![Figure for this question](assets/241_major2/q14-fig.webp)",
+    "options": [
+      "$h$",
+      "$b$",
+      "$a$",
+      "$d$",
+      "$c$"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "A thin uniform rod has length 2.0 m and can pivot about a horizontal, frictionless pin through one end. It is released from rest at angle $\\theta=30°$ above the horizontal. Determine the angular speed of the rod as it passes through the horizontal position while moving in a vertical plane as shown in the figure.\n\n![Figure for this question](assets/241_major2/q15-fig.webp)",
+    "options": [
+      "2.7 rad/s",
+      "4.1 rad/s",
+      "3.1 rad/s",
+      "3.8 rad/s",
+      "4.9 rad/s"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "The body in the figure is pivoted at $O$, and two external forces ($F_1$ and $F_2$) act on it as shown. If $r_1=1.5$ m, $r_2=2.5$ m, $F_1=4.5$ N, $F_2=5.0$ N, $\\theta_1=70°$ and $\\theta_2=60°$, what is the net torque about the pivot?\n\n![Figure for this question](assets/241_major2/q16-fig.webp)",
+    "options": [
+      "−4.5 N·m",
+      "+17 N·m",
+      "−5.5 N·m",
+      "+2.5 N·m",
+      "−8.5 N·m"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "The figure shows three particles of the same mass and the same constant speed moving as indicated by the velocity vectors. Points $a$, $b$ and $c$ form a right-angled triangle of side $L$. Rank the points according to the magnitude of the net angular momentum of the three-particle system when measured about each of these points, greatest first.\n\n![Figure for this question](assets/241_major2/q17-fig.webp)",
+    "options": [
+      "a, then b and c tie",
+      "b, c, a",
+      "b, a, c",
+      "c, then a and b tie",
+      "c, b, a"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "A cart with mass 0.54 kg moving on a frictionless linear air track at an initial speed of 1.2 m/s undergoes an elastic collision with an initially stationary cart of unknown mass. After the collision, the first cart continues in its original direction at 0.6 m/s. What is the mass of the second cart?",
+    "options": [
+      "0.18 kg",
+      "0.54 kg",
+      "0.72 kg",
+      "0.27 kg",
+      "0.09 kg"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "A horizontal platform in the shape of a circular solid disk rotates in a horizontal plane about a frictionless vertical axle. The platform has a mass of $M=100$ kg and a radius $R=2.0$ m. A student whose mass is $m=60$ kg walks slowly from the rim of the disk toward its center. If the angular speed of the system is 4.0 rad/s when the student is at the rim, what is the angular speed when he has reached a point $r=0.50$ m from the center? (Consider the student as a point mass.)",
+    "options": [
+      "8.2 rad/s",
+      "2.1 rad/s",
+      "4.0 rad/s",
+      "2.8 rad/s",
+      "6.1 rad/s"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "The figure gives the center-of-mass speed versus time for a uniform wheel, of radius $R$ and rotational inertia $4.0\\times10^{-3}$ kg·m², that rolls smoothly down a 30° incline. The mass of the wheel is 1.0 kg. What is the value of $R$?\n\n![Figure for this question](assets/241_major2/q20-fig.webp)",
+    "options": [
+      "10 cm",
+      "15 cm",
+      "6.0 cm",
+      "4.0 cm",
+      "2.0 cm"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  }
+]

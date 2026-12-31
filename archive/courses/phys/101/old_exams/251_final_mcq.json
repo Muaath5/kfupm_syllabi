@@ -1,0 +1,362 @@
+[
+  {
+    "question_text": "A uniform horizontal bar of length 2.0 m and weight 30 N rests on two supports, A and B, as shown in the figure. A block is placed at a distance of 0.50 m from point A. If the magnitude of the normal force at A is 30 N, what is the weight of the block?\n\n![Figure for this question](assets/251_final/q01-fig.webp)",
+    "options": [
+      "20 N",
+      "30 N",
+      "28 N",
+      "15 N",
+      "17 N"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "The figure shows a 1.2 m long rod of cross-section area $A=2.0\\times10^{-4}$ m² fixed to a wall. At the other end a $5.0\\times10^2$ N block is hanging, and causes a deflection $\\Delta x=2.0$ mm. Calculate the shear modulus $G$ of the rod.\n\n![Figure for this question](assets/251_final/q02-fig.webp)",
+    "options": [
+      "$1.5\\times10^9$ N/m²",
+      "$3.7\\times10^8$ N/m²",
+      "$1.1\\times10^7$ N/m²",
+      "$2.2\\times10^{10}$ N/m²",
+      "$4.5\\times10^9$ N/m²"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "The figure shows a uniform ladder of length 5.00 m and weight 400 N leaning against a smooth vertical wall. The wall is frictionless, while the floor is rough. The ladder makes an angle of 60.0° with the floor. Calculate the frictional force between the ladder and the floor.\n\n![Figure for this question](assets/251_final/q03-fig.webp)",
+    "options": [
+      "115 N",
+      "235 N",
+      "111 N",
+      "415 N",
+      "76.0 N"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "A soft plastic spherical ball is completely lowered into water to a depth at which its volume is reduced to 0.98 times its volume in air. If the bulk modulus of the ball is $B=1.2\\times10^7$ N/m², what is the fluid pressure acting on the submerged ball?",
+    "options": [
+      "$2.4\\times10^5$ Pa",
+      "$1.2\\times10^5$ Pa",
+      "$6.0\\times10^5$ Pa",
+      "$8.0\\times10^5$ Pa",
+      "$4.4\\times10^5$ Pa"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "A planet is in a circular orbit around the Sun. Its orbital radius is six times the orbital radius of Earth from the Sun. Find the period of this planet, in Earth years.",
+    "options": [
+      "14.7 years",
+      "6.00 years",
+      "3.40 years",
+      "1.00 year",
+      "36.0 years"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "A satellite is moving in a circular orbit around the Earth with a speed equal to half the magnitude of the escape velocity from the Earth's surface. Determine the altitude $h$ of the satellite above the Earth's surface in terms of Earth's radius $R_E$.",
+    "options": [
+      "$h=R_E$",
+      "$h=\\frac12 R_E$",
+      "$h=\\frac32 R_E$",
+      "$h=2R_E$",
+      "$h=\\frac14 R_E$"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "At what distance from the Earth's center, inside the Earth, is the gravitational acceleration one-fourth of its value at the Earth's surface?",
+    "options": [
+      "$r=1593$ km",
+      "$r=3185$ km",
+      "$r=4778$ km",
+      "$r=6370$ km",
+      "$r=637$ km"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "Two point masses are placed on a straight line. Mass $m_1=12.0$ kg is located at the origin, and mass $m_2=5.33$ kg is placed 10.0 m away. At what distance from $m_1$ must a third mass be positioned so that the net gravitational force acting on it is zero?",
+    "options": [
+      "6.00 m",
+      "4.50 m",
+      "5.20 m",
+      "7.25 m",
+      "8.10 m"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "Four identical objects, each of mass 5.00 kg, are placed at the corners of a square whose side length is 2.00 m, as shown in the figure. How much work must be done to move three of these masses to infinity?\n\n![Figure for this question](assets/251_final/q09-fig.webp)",
+    "options": [
+      "$4.51\\times10^{-9}$ J",
+      "$3.20\\times10^{-9}$ J",
+      "$5.75\\times10^{-9}$ J",
+      "$1.10\\times10^{-8}$ J",
+      "$8.40\\times10^{-9}$ J"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "A U-tube of uniform cross-sectional area, open to the atmosphere, is partially filled with mercury (density $\\rho_{Hg}=13.6\\times10^3$ kg/m³). Water is then poured into both arms. If the equilibrium configuration of the tube is as shown in the figure, with $h_2=1.50$ cm, determine the value of $h_1$. ($h_1$ and $h_2$ are not drawn to scale.)\n\n![Figure for this question](assets/251_final/q10-fig.webp)",
+    "options": [
+      "18.9 cm",
+      "12.6 cm",
+      "1.50 cm",
+      "3.00 cm",
+      "9.80 cm"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "A rectangular block of density 7.0 g/cm³ floats in a fluid of density 13.5 g/cm³, as shown in the figure. The block has height $H=6.0$ cm. By what depth $h$ is the block submerged? ($H$ and $h$ are not drawn to scale.)\n\n![Figure for this question](assets/251_final/q11-fig.webp)",
+    "options": [
+      "3.1 cm",
+      "0.32 cm",
+      "2.3 cm",
+      "4.2 cm",
+      "1.5 cm"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "A hydraulic lift of compressed air exerts a force on a small piston that has a radius of 5.00 cm. This pressure is transmitted through an incompressible fluid to a piston that has a radius of 15.0 cm. What is the required air pressure to lift a car of mass 2000 kg?",
+    "options": [
+      "$2.77\\times10^5$ N/m²",
+      "$1.88\\times10^5$ N/m²",
+      "$4.86\\times10^5$ N/m²",
+      "$3.00\\times10^5$ N/m²",
+      "$1.48\\times10^5$ N/m²"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "A 5.0 kg object has an apparent weight of 30 N when fully submerged in water. What is the density of the object?",
+    "options": [
+      "$2.6\\times10^3$ kg/m³",
+      "$1.0\\times10^3$ kg/m³",
+      "$1.8\\times10^3$ kg/m³",
+      "$3.4\\times10^3$ kg/m³",
+      "$5.0\\times10^2$ kg/m³"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "Water flows at 4.0 m/s through a pipe with a cross-sectional area of 5.0 cm². The pipe descends 9.8 m while its cross-sectional area decreases to 4.0 cm². If the pressure in the upper section is $1.6\\times10^5$ Pa, what is the pressure in the lower section?",
+    "options": [
+      "$2.5\\times10^5$ Pa",
+      "$2.1\\times10^5$ Pa",
+      "$3.0\\times10^5$ Pa",
+      "$1.8\\times10^5$ Pa",
+      "$1.4\\times10^5$ Pa"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "A block hangs from a spring with spring constant $k=12.0$ N/m and oscillates vertically in simple harmonic motion. The period of the oscillation is $T=3.14$ s, and the amplitude is $y_m=0.750$ m. What is the mass of the block?",
+    "options": [
+      "3.00 kg",
+      "2.50 kg",
+      "4.00 kg",
+      "1.80 kg",
+      "5.00 kg"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "A particle moves in simple harmonic motion with amplitude $A$ along the $x$-axis. At what distance from the equilibrium position are the kinetic energy and potential energy equal?",
+    "options": [
+      "$x=A/\\sqrt2$",
+      "$x=A/2$",
+      "$x=A$",
+      "$x=\\sqrt2\\,A$",
+      "$x=0$"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "A 200 g block is attached to a spring with spring constant $k=5.00$ N/m and is free to oscillate on a frictionless, horizontal surface. The block is pulled 5.00 cm from its equilibrium position and released from rest. What is the maximum acceleration of the block?",
+    "options": [
+      "1.25 m/s²",
+      "0.800 m/s²",
+      "2.50 m/s²",
+      "0.500 m/s²",
+      "3.00 m/s²"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "The figure shows a pendulum consisting of a uniform solid disk of mass 4.0 kg and radius 0.20 m, pivoted about point $O$ on its circumference. What is the angular frequency $\\omega$ of its oscillations?\n\n![Figure for this question](assets/251_final/q18-fig.webp)",
+    "options": [
+      "5.7 rad/s",
+      "4.1 rad/s",
+      "6.5 rad/s",
+      "3.2 rad/s",
+      "8.0 rad/s"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "At a traffic light, a truck passes a car just as the car begins to move from rest. The truck continues at a constant speed of 15 m/s, while the car accelerates uniformly at 3.0 m/s². Determine the time it takes the car to catch up with the truck.",
+    "options": [
+      "10 s",
+      "17 s",
+      "23 s",
+      "20 s",
+      "25 s"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "A cat moves in two straight-line segments. First, it walks $d_1=5.00$ m directly due east. Then, it continues with a second displacement of $d_2=12.0$ m, at an angle of 60.0° north of east. Find the magnitude of the cat's resultant displacement vector, measured from its starting point to its final position.",
+    "options": [
+      "15.1 m",
+      "12.5 m",
+      "13.8 m",
+      "16.4 m",
+      "18.0 m"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "A projectile is launched from the ground with an initial velocity. At a height of 45 m above the ground, its velocity is $\\vec v=(30\\hat i+40\\hat j)$ m/s. Find the initial velocity of the projectile.",
+    "options": [
+      "$(30\\hat i+50\\hat j)$ m/s",
+      "$(40\\hat i+40\\hat j)$ m/s",
+      "$(30\\hat i+20\\hat j)$ m/s",
+      "$(50\\hat i+60\\hat j)$ m/s",
+      "$(30\\hat i+30\\hat j)$ m/s"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Two students are pulling a box of mass $m=100$ kg across a frictionless horizontal surface ($xy$-plane), as shown in the figure. The first student applies a force $F_1=40.0$ N, while the second applies a force $F_2$. Both forces lie in the $xy$-plane. If the box accelerates in the $x$-direction, determine the magnitude of the second force $F_2$. (Arrows are not to scale.)\n\n![Figure for this question](assets/251_final/q22-fig.webp)",
+    "options": [
+      "69.3 N",
+      "86.6 N",
+      "28.9 N",
+      "35.6 N",
+      "41.3 N"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "The figure shows a 5.0 kg block on a horizontal surface. A force of 50 N is applied at an angle of 30°, pushing the block to the right. The coefficient of kinetic friction between the block and the surface is $\\mu_k=0.50$. What is the magnitude of the kinetic frictional force acting on the block?\n\n![Figure for this question](assets/251_final/q23-fig.webp)",
+    "options": [
+      "37 N",
+      "29 N",
+      "43 N",
+      "18 N",
+      "50 N"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "The figure shows a 4.00 kg block on a frictionless ramp that is inclined at 70° above the horizontal. A force $F=50.0$ N is applied directly up and parallel to the incline. The block starts from rest. What is the block's speed after it has been pulled a distance $d=3.00$ m up the ramp?\n\n![Figure for this question](assets/251_final/q24-fig.webp)",
+    "options": [
+      "4.44 m/s",
+      "2.70 m/s",
+      "5.10 m/s",
+      "3.25 m/s",
+      "6.80 m/s"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "A ball of mass 1.00 kg is dropped from the top of a tower. Find the power delivered by the gravitational force at time $t=2.00$ s.",
+    "options": [
+      "192 W",
+      "98.0 W",
+      "19.6 W",
+      "0 W",
+      "384 W"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "Which statement best describes the relationship between the work done by a conservative force ($W_c$) and the potential energy ($U$)?",
+    "options": [
+      "When $W_c$ is positive, $U$ decreases.",
+      "When $W_c$ is positive, $U$ increases.",
+      "$W_c$ is always equal to the $U$.",
+      "$W_c$ does not affect $U$.",
+      "When $W_c$ is zero, then $U$ must be zero."
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "In the figure, determine the character of the collision. The masses of the blocks and the velocities before and after are given.\n\n![Figure for this question](assets/251_final/q27-fig.webp)",
+    "options": [
+      "Elastic collision",
+      "Inelastic collision",
+      "Completely inelastic collision",
+      "Characterized by an increase in kinetic energy",
+      "Not possible because momentum is not conserved"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "The angular position of a point on the rim of a rotating wheel is given by $\\theta=4.0t-3.0t^2+t^3$, where $\\theta$ is in radians and $t$ is in seconds. What is the average angular acceleration for the time interval that begins at $t=2.0$ s and ends at $t=4.0$ s?",
+    "options": [
+      "12 rad/s²",
+      "6.0 rad/s²",
+      "18 rad/s²",
+      "24 rad/s²",
+      "30 rad/s²"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "A uniform disk with rotational inertia $I$ rotates about a fixed axis with constant angular velocity. Which of the following statements is always correct?",
+    "options": [
+      "The disk's angular acceleration is zero.",
+      "A net external torque acts on the disk.",
+      "The disk has zero angular momentum.",
+      "The disk's angular velocity increases with time.",
+      "The rotational kinetic energy decreases with time."
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "A thin hoop of mass $M$ and radius $R$ rolls without slipping along a horizontal surface. Determine the ratio of its translational kinetic energy to its total kinetic energy.",
+    "options": [
+      "1/2",
+      "1",
+      "2/3",
+      "1/3",
+      "3/2"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  }
+]

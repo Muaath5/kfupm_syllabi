@@ -2925,6 +2925,98 @@
     "has_recitation": true,
     "corequisites": [
       "math101"
+    ],
+    "chapter_sets": {
+      "halliday-10e": {
+        "title": "Principles of Physics, 10th edition",
+        "chapters": {
+          "1": "Chapter 1 · Measurement",
+          "2": "Chapter 2 · Motion along a straight line",
+          "3": "Chapter 3 · Vectors",
+          "4": "Chapter 4 · Motion in two and three dimensions",
+          "5": "Chapter 5 · Force and motion I",
+          "6": "Chapter 6 · Force and motion II",
+          "7": "Chapter 7 · Kinetic energy and work",
+          "8": "Chapter 8 · Potential energy and conservation of energy",
+          "9": "Chapter 9 · Center of mass and linear momentum",
+          "10": "Chapter 10 · Rotation",
+          "11": "Chapter 11 · Rolling, torque and angular momentum",
+          "12": "Chapter 12 · Equilibrium and elasticity",
+          "13": "Chapter 13 · Gravitation",
+          "14": "Chapter 14 · Fluids",
+          "15": "Chapter 15 · Oscillations"
+        },
+        "source_file": "syllabi/261.pdf"
+      }
+    },
+    "exams": [
+      {
+        "term": 252,
+        "assessment": "final",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 252,
+        "assessment": "major1",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 252,
+        "assessment": "major2",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 251,
+        "assessment": "final",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 251,
+        "assessment": "major1",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 251,
+        "assessment": "major2",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 242,
+        "assessment": "final",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 242,
+        "assessment": "major1",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 242,
+        "assessment": "major2",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 241,
+        "assessment": "final",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 241,
+        "assessment": "major1",
+        "chapter_set": "halliday-10e"
+      },
+      {
+        "term": 241,
+        "assessment": "major2",
+        "chapter_set": "halliday-10e"
+      }
+    ],
+    "archive_notes": [
+      {
+        "id": "phys101-241-major1-short",
+        "title": "Term 241 Major 1: the archived file has 4 pages and 15 questions.",
+        "file": "old_exams/241_major1_solution.pdf"
+      }
     ]
   },
   {

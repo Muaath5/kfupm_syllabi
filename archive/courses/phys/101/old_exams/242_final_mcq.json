@@ -1,0 +1,362 @@
+[
+  {
+    "question_text": "A 4.0 m long uniform beam weighing $1.8\\times10^3$ N is hinged to a wall and supported by a wire at $\\theta=60.0°$ above the horizontal, as shown in the figure. A block of weight $3.2\\times10^3$ N is put on the beam at $x=2.9$ m from the free end. What is the magnitude of the tension in the wire?\n\n![Figure for this question](assets/242_final/q01-fig.webp)",
+    "options": [
+      "$2.1\\times10^3$ N",
+      "$4.2\\times10^3$ N",
+      "$3.3\\times10^3$ N",
+      "$6.3\\times10^3$ N",
+      "$2.5\\times10^3$ N"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "When the pressure applied to an unknown liquid is increased from $1.0\\times10^7$ N/m² to $5.5\\times10^7$ N/m², the volume of the liquid decreases by 0.70%. What is the bulk modulus of the liquid?",
+    "options": [
+      "$6.4\\times10^9$ N/m²",
+      "$2.1\\times10^8$ N/m²",
+      "$4.4\\times10^9$ N/m²",
+      "$7.6\\times10^7$ N/m²",
+      "$1.3\\times10^8$ N/m²"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "A uniform ladder is 10.0 m long and weighs 200 N. In the figure, the ladder leans against a vertical, frictionless wall at height $h=8.00$ m above the ground. Assuming static equilibrium and no slipping, find the normal force exerted by the wall on the ladder.\n\n![Figure for this question](assets/242_final/q03-fig.webp)",
+    "options": [
+      "75.0 N",
+      "123 N",
+      "98.0 N",
+      "149 N",
+      "13.2 N"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "The figure shows three birds hanging from a ceiling. Each crossbar of length $L$ is horizontal, has negligible mass, and extends two times as far to the right of the wire supporting it as to the left. The supporting vertical wires are of negligible mass. Bird 1 has mass $m_1=48$ kg. What is the mass of bird 2?\n\n![Figure for this question](assets/242_final/q04-fig.webp)",
+    "options": [
+      "16 kg",
+      "12 kg",
+      "35 kg",
+      "28 kg",
+      "14 kg"
+    ],
+    "correct_index": 0,
+    "section": "12"
+  },
+  {
+    "question_text": "An object of mass $m$ is released from rest when it is at height $h=4.0\\times10^6$ m above the surface of a planet of mass $M=4.0\\times10^{24}$ kg and radius $R=5.0\\times10^6$ m. What is the speed of the object just before striking the surface of the planet? Neglect any air resistance.",
+    "options": [
+      "6.9 km/s",
+      "7.8 km/s",
+      "3.5 km/s",
+      "5.4 km/s",
+      "4.8 km/s"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "The figure shows four particles, each of mass $m=0.020$ kg, that form a square with an edge length of $d=0.80$ m. What is the gravitational potential energy of the four-particle system?\n\n![Figure for this question](assets/242_final/q06-fig.webp)",
+    "options": [
+      "$-1.8\\times10^{-13}$ J",
+      "$-1.2\\times10^{-13}$ J",
+      "$-2.7\\times10^{-13}$ J",
+      "$-5.4\\times10^{-13}$ J",
+      "$-3.6\\times10^{-13}$ J"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "A satellite circles the Earth in a circular orbit at a location where the acceleration due to gravity is 9.0 m/s². Determine the orbital period of the satellite.",
+    "options": [
+      "90 min",
+      "44 min",
+      "71 min",
+      "60 min",
+      "32 min"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "The figure shows three situations involving a point particle $P$ with mass $m$ and a spherical shell with a uniformly distributed mass $M$. The radii of the shells are given. Rank the situations according to the magnitude of the gravitational force on particle $P$ due to the shell, greatest first.\n\n![Figure for this question](assets/242_final/q08-fig.webp)",
+    "options": [
+      "2 and 3 tie, then 1",
+      "1, 2, 3",
+      "3, 2, 1",
+      "All tie",
+      "2, 3, 1"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "A 200 kg object and a 500 kg object are fixed on the $x$-axis and separated by 0.600 m. Find the magnitude of the net gravitational force exerted by these objects on a 50.0 kg object placed on the $x$-axis midway between them.",
+    "options": [
+      "$1.1\\times10^{-5}$ N",
+      "$2.7\\times10^{-5}$ N",
+      "$2.3\\times10^{-5}$ N",
+      "$4.6\\times10^{-5}$ N",
+      "0"
+    ],
+    "correct_index": 0,
+    "section": "13"
+  },
+  {
+    "question_text": "A block of wood floats in water with 2/3 of its volume submerged. If the same block is put in oil, it will float with 0.900 of its volume submerged. Find the density of the oil.",
+    "options": [
+      "741 kg/m³",
+      "800 kg/m³",
+      "912 kg/m³",
+      "618 kg/m³",
+      "723 kg/m³"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "The U-tube in the figure contains two liquids in static equilibrium: water is in the right arm, and oil of unknown density is in the left. Measurement gives $l=150$ mm and $d=20.0$ mm. What is the density of the oil? ($l$ and $d$ are not drawn to scale.)\n\n![Figure for this question](assets/242_final/q11-fig.webp)",
+    "options": [
+      "882 kg/m³",
+      "954 kg/m³",
+      "787 kg/m³",
+      "918 kg/m³",
+      "944 kg/m³"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "Fluid fills the container of four branches, as shown in the figure. Rank the indicated points according to the pressure at depth $h$, greatest first.\n\n![Figure for this question](assets/242_final/q12-fig.webp)",
+    "options": [
+      "All tie",
+      "1, 4, then 2 and 3 tie",
+      "4, 3, 2, 1",
+      "1, 4, 3, 2",
+      "1, 2, 3, 4"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "Water pours through a very small hole of 2.0 mm diameter in an open large water tank at a distance $h=1.5$ m below the water surface, as shown in the figure. What is the speed of the water exiting the tank from the hole?\n\n![Figure for this question](assets/242_final/q13-fig.webp)",
+    "options": [
+      "5.4 m/s",
+      "3.7 m/s",
+      "1.6 m/s",
+      "7.1 m/s",
+      "3.0 m/s"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "A block of density 7.87 g/cm³ is completely submerged in water. The weight of the block in water is 400 N lighter than in air. What is the volume of the block?",
+    "options": [
+      "$4.08\\times10^{-2}$ m³",
+      "$1.28\\times10^{-2}$ m³",
+      "$3.87\\times10^{-2}$ m³",
+      "$2.24\\times10^{-2}$ m³",
+      "$5.18\\times10^{-2}$ m³"
+    ],
+    "correct_index": 0,
+    "section": "14"
+  },
+  {
+    "question_text": "A 0.10 kg block oscillates back and forth along a straight line on a frictionless horizontal surface. Its displacement from the origin is given by $x=(10\\text{ cm})\\cos[(10\\text{ rad/s})t+\\pi/2\\text{ rad}]$. What is the maximum speed acquired by the block?",
+    "options": [
+      "1.0 m/s",
+      "3.1 m/s",
+      "2.5 m/s",
+      "2.0 m/s",
+      "3.5 m/s"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "An oscillating block–spring system has a mechanical energy of 5.00 J, an amplitude of 20.0 cm, and a maximum speed of 1.20 m/s. What is the spring constant?",
+    "options": [
+      "250 N/m",
+      "600 N/m",
+      "100 N/m",
+      "180 N/m",
+      "120 N/m"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "A physical pendulum consists of a 30 cm stick that can oscillate about a pin inserted at point $A$, as shown in the figure. What is the pendulum's frequency of oscillation?\n\n![Figure for this question](assets/242_final/q17-fig.webp)",
+    "options": [
+      "1.1 Hz",
+      "5.4 Hz",
+      "0.71 Hz",
+      "2.3 Hz",
+      "3.4 Hz"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "A block whose mass $m=0.52$ kg is fastened to a spring whose spring constant $k=75$ N/m. The block is pulled a distance $x=15$ cm from its equilibrium position at $x=0$ on a frictionless surface and released from rest at $t=0$. What is the magnitude of the maximum acceleration of the block?",
+    "options": [
+      "22 m/s²",
+      "13 m/s²",
+      "18 m/s²",
+      "15 m/s²",
+      "24 m/s²"
+    ],
+    "correct_index": 0,
+    "section": "15"
+  },
+  {
+    "question_text": "A car starts from rest and accelerates at a rate of 2.0 m/s² in a straight line until it reaches a speed of 20 m/s. How much time does it take to reach this speed?",
+    "options": [
+      "10 s",
+      "20 s",
+      "30 s",
+      "40 s",
+      "50 s"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "If $\\vec B$ is added to $\\vec C=3.0\\hat i+4.0\\hat j$, the result is a vector in the positive direction of the $y$-axis, with a magnitude equal to that of $\\vec C$. What is the magnitude of $\\vec B$?",
+    "options": [
+      "3.2",
+      "1.4",
+      "2.5",
+      "4.6",
+      "2.0"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "A stone is thrown toward a building of height $h$ with initial speed $v_0=42.0$ m/s directed at angle $\\theta_0=60.0°$ above the horizontal, as shown in the figure. After 5.50 s from throwing the stone, it strikes point $A$ at the top of the building. Find the height $h$ of the building.\n\n![Figure for this question](assets/242_final/q21-fig.webp)",
+    "options": [
+      "51.8 m",
+      "45.5 m",
+      "31.8 m",
+      "40.0 m",
+      "25.5 m"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Only two horizontal forces act on a 3.0 kg body that can move over a frictionless floor with acceleration of 1.3 m/s² due east. One force is 9.0 N, acting due east, and the other force is acting due west. What is the magnitude of the other force?",
+    "options": [
+      "5.1 N",
+      "4.3 N",
+      "3.5 N",
+      "2.1 N",
+      "1.3 N"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "In the figure, the coefficient of kinetic friction between the block and the inclined plane is 0.20, and the angle $\\theta=60°$. What is the magnitude of the block's acceleration if it slides down the incline?\n\n![Figure for this question](assets/242_final/q23-fig.webp)",
+    "options": [
+      "7.5 m/s²",
+      "3.4 m/s²",
+      "10 m/s²",
+      "9.5 m/s²",
+      "5.2 m/s²"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "A single force acts on a 3.0 kg particle-like object whose position is given by $x=3.0t+4.0t^2$, with $x$ in meters and $t$ in seconds. What is the work done by the force from $t=0$ to $t=2.0$ s?",
+    "options": [
+      "528 J",
+      "460 J",
+      "370 J",
+      "140 J",
+      "0 J"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "A 4.0 kg block begins sliding up a 30° incline with 150 J of kinetic energy. The coefficient of kinetic friction between block and incline is 0.30. How far will it slide up the incline before stopping?",
+    "options": [
+      "5.0 m",
+      "2.1 m",
+      "3.6 m",
+      "7.2 m",
+      "6.0 m"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "A 60.0 g ball moving at a speed of 5.00 m/s strikes the wall at an angle $\\theta=40.0°$ and bounces off at the same speed and angle, as shown in the figure. The ball is in contact with the wall for $2.00\\times10^{-3}$ s. What is the magnitude of the average force exerted by the ball on the wall?\n\n![Figure for this question](assets/242_final/q26-fig.webp)",
+    "options": [
+      "230 N",
+      "150 N",
+      "110 N",
+      "360 N",
+      "450 N"
+    ],
+    "correct_index": 0,
+    "section": "9"
+  },
+  {
+    "question_text": "A spinning wheel is slowed down by a brake, giving it a constant angular acceleration of −5.60 rad/s². During a 4.00 s time interval, the wheel rotates through 62.4 rad. What is the angular speed of the wheel at the end of the 4.00 s interval?",
+    "options": [
+      "4.40 rad/s",
+      "3.10 rad/s",
+      "6.61 rad/s",
+      "3.62 rad/s",
+      "1.83 rad/s"
+    ],
+    "correct_index": 0,
+    "section": "10"
+  },
+  {
+    "question_text": "Three solid cylinders (1), (2) and (3) are of the same length $L$ and made from the same material. The radii of the cylinders are 1.0 cm, 3.0 cm and 4.0 cm, respectively. Suppose all cylinders roll without slipping from rest down a ramp, as shown in the figure. Rank the cylinders according to the magnitudes of the accelerations of their centers of mass ($a_{com}$), greatest first.\n\n![Figure for this question](assets/242_final/q28-fig.webp)",
+    "options": [
+      "All tie",
+      "1 and 2 tie, then 3",
+      "3, 2, 1",
+      "2, 3, 1",
+      "1, 2, 3"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "A disk with rotational inertia $I_1=150$ kg·m² rotates about a frictionless, vertical axle with angular speed $\\omega_i=5.0$ rad/s. A second disk with rotational inertia $I_2=40$ kg·m², initially not rotating, drops onto the first disk (see the figure). Immediately, the two disks combine and reach the same angular speed $\\omega_f$. What is the angular frequency $\\omega_f$ of the combination?\n\n![Figure for this question](assets/242_final/q29-fig.webp)",
+    "options": [
+      "3.9 rad/s",
+      "2.5 rad/s",
+      "5.0 rad/s",
+      "2.2 rad/s",
+      "3.4 rad/s"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "The acceleration $a$ (in m/s²) of an object as a function of time $t$ (in seconds) is calculated by $a=At+(A^2/B)t^2$, where $A$ and $B$ are constants. Determine the dimension of the constant $B$.",
+    "options": [
+      "L T⁻²",
+      "T⁻²",
+      "L T⁻³",
+      "L⁻³ T²",
+      "L³ T⁻¹"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  }
+]

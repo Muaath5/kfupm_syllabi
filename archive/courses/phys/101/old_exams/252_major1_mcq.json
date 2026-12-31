@@ -8,7 +8,8 @@
       "![(A)J=LT, (B) =L](assets/252_major1/q01-choice4.webp)",
       "![(A)= LT\", (B) = LT?](assets/252_major1/q01-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "1"
   },
   {
     "question_text": "[![Consider a cube of aluminum with amass of 1.20 kg and a side length of 3.00 inches. What is the density of the cube in kg/m? (1 inch = 2.54 cm)](assets/252_major1/q02-prompt1.webp)](assets/252_major1/q02-prompt1.webp)",
@@ -19,7 +20,8 @@
       "![4270](assets/252_major1/q02-choice4.webp)",
       "![7810](assets/252_major1/q02-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "1"
   },
   {
     "question_text": "[![Figure 1 represents the velocity of a car (v) moving on a straight line as a function of time (/). Find the acceleration of the car at 6.0 s.](assets/252_major1/q03-prompt1.webp)](assets/252_major1/q03-prompt1.webp)\n\n[![v (m/s) 12.0 ---, 0 t(s) Oo 20 40 60 8.0](assets/252_major1/q03-prompt2.webp)](assets/252_major1/q03-prompt2.webp)",
@@ -30,7 +32,8 @@
       "![—5.40 m/s?](assets/252_major1/q03-choice4.webp)",
       "![—1.80 m/s?](assets/252_major1/q03-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "2"
   },
   {
     "question_text": "[![The position of a particle moving along the x-axis is given by x(#) = 2.08 — 9.0 + 6.0t, where x is in meters and ¢ is in seconds. What is the velocity of the particle at the time when its acceleration is zero?](assets/252_major1/q04-prompt1.webp)](assets/252_major1/q04-prompt1.webp)",
@@ -41,7 +44,8 @@
       "![+6.0 m/s](assets/252_major1/q04-choice4.webp)",
       "![+2.0 m/s](assets/252_major1/q04-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "2"
   },
   {
     "question_text": "[![The position of a particle moving along a straight line is given by x(t) =—2.06 + 5.0P where x is measured in meters and ¢ in seconds. What is the average acceleration of the particle over the time interval from f= 0 to t= 3.0 s?](assets/252_major1/q05-prompt1.webp)](assets/252_major1/q05-prompt1.webp)",
@@ -52,7 +56,8 @@
       "![-18 m/s?](assets/252_major1/q05-choice4.webp)",
       "![6.0 m/s?](assets/252_major1/q05-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "2"
   },
   {
     "question_text": "[![A ball is thrown straight upward from the top of a building that is 40 m above the ground with an initial speed of 12 m/s. How long does it take the ball to reach the ground?](assets/252_major1/q06-prompt1.webp)](assets/252_major1/q06-prompt1.webp)",
@@ -63,7 +68,8 @@
       "![5.0s](assets/252_major1/q06-choice4.webp)",
       "![6.45](assets/252_major1/q06-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "2"
   },
   {
     "question_text": "[![A car starts from rest and accelerates uniformly at 3.0 m/s? along a straight road until it reaches a speed of 24 m/s. The car then slows down with a constant acceleration of 2.0 m/s? until it comes to a complete stop. What is the total time elapsed from the moment the car starts moving until it stops?](assets/252_major1/q07-prompt1.webp)](assets/252_major1/q07-prompt1.webp)",
@@ -74,7 +80,8 @@
       "![22s](assets/252_major1/q07-choice4.webp)",
       "![14s](assets/252_major1/q07-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "2"
   },
   {
     "question_text": "[![An airplane must reach a speed of 360 km/h in order to take off. The available runway length is 1.8 km, and the airplane starts from rest. Assuming the acceleration is constant, what is the minimum acceleration required for the airplane to take off?](assets/252_major1/q08-prompt1.webp)](assets/252_major1/q08-prompt1.webp)",
@@ -85,7 +92,8 @@
       "![3.6 m/s?](assets/252_major1/q08-choice4.webp)",
       "![4.5 m/s?](assets/252_major1/q08-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "2"
   },
   {
     "question_text": "[![Given A = (1.07 + 2.0k), B = (3.0f + 1.0k), € = (2.02 + 1.0f), evaluate the product A: (Bx).](assets/252_major1/q09-prompt1.webp)](assets/252_major1/q09-prompt1.webp)",
@@ -96,7 +104,8 @@
       "![26](assets/252_major1/q09-choice4.webp)",
       "![—26](assets/252_major1/q09-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "3"
   },
   {
     "question_text": "[![Find the angle between vectors A= (5.007 + 2.00f) and B = (1.007 + 4.00j) in the xy- plane.](assets/252_major1/q10-prompt1.webp)](assets/252_major1/q10-prompt1.webp)",
@@ -107,7 +116,8 @@
       "![126°](assets/252_major1/q10-choice4.webp)",
       "![143°](assets/252_major1/q10-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "3"
   },
   {
     "question_text": "[![A ball is launched horizontally from the top of a building with a height # = 127 m above the ground, as shown in Figure 2. The ball leaves the building with an initial speed of 11.0 m/s. Determine the horizontal distance d the ball travels before reaching the ground. Yo = 11.0 ns](assets/252_major1/q11-prompt1.webp)](assets/252_major1/q11-prompt1.webp)\n\n[![h=127m _ | dé — SSS](assets/252_major1/q11-prompt2.webp)](assets/252_major1/q11-prompt2.webp)",
@@ -118,7 +128,8 @@
       "![25.0 m](assets/252_major1/q11-choice4.webp)",
       "![47.0m](assets/252_major1/q11-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "4"
   },
   {
     "question_text": "[![Ship A moves at a speed of 40 km/h in a direction 30° west of north. Ship B moves at a speed of 25 km/h in a direction due north. What is the magnitude of the velocity of ship A relative to ship B?](assets/252_major1/q12-prompt1.webp)](assets/252_major1/q12-prompt1.webp)",
@@ -129,7 +140,8 @@
       "![30 km/h](assets/252_major1/q12-choice4.webp)",
       "![40 km/h](assets/252_major1/q12-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "4"
   },
   {
     "question_text": "[![A toy racing car moves at constant speed around a circular track in the xy-plane, as shown in Figure 3. At point A the car is at x = 0, y = —4.0 m and its velocity is 8.0 m/s ?. When the car is at point B, what are its velocity (in m/s) and acceleration (in m/s)?](assets/252_major1/q13-prompt1.webp)](assets/252_major1/q13-prompt1.webp)\n\n[![aan Hl B x 1A](assets/252_major1/q13-prompt2.webp)](assets/252_major1/q13-prompt2.webp)",
@@ -140,7 +152,8 @@
       "![v= —8.07,a = 167](assets/252_major1/q13-choice4.webp)",
       "![v= —8.0i,a = -167](assets/252_major1/q13-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "4"
   },
   {
     "question_text": "[![The position of a particle moving in the xy-plane is given by 7 = (3.0t— 2.0t?)¢ + 4.0t37, where 7 is in meters and ¢ is in seconds. What is the particle’s acceleration (in m/s?) at t=1.0s?](assets/252_major1/q14-prompt1.webp)](assets/252_major1/q14-prompt1.webp)",
@@ -151,7 +164,8 @@
       "![a = 3.0?+ 127](assets/252_major1/q14-choice4.webp)",
       "![a=0?i+ 247](assets/252_major1/q14-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "4"
   },
   {
     "question_text": "[![Block A of mass 3.6 kg rests on a frictionless horizontal surface and is connected by a light string over a massless, frictionless pulley to a hanging block B whose weight is 9.6 N (see Figure 4). What is the magnitude of the acceleration of block A?](assets/252_major1/q15-prompt1.webp)](assets/252_major1/q15-prompt1.webp)\n\n[![: a](assets/252_major1/q15-prompt2.webp)](assets/252_major1/q15-prompt2.webp)",
@@ -162,7 +176,8 @@
       "![2.7 m/s?](assets/252_major1/q15-choice4.webp)",
       "![3.2 m/s?](assets/252_major1/q15-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "5"
   },
   {
     "question_text": "[![Two blocks of masses m; = 3.0 kg and m2= 5.0 kg move together on a horizontal frictionless surface. Block | is acted on by a horizontal force of 40 N to the right, while block 2 is acted on by a horizontal force of 8.0 N to the left (see Figure 5). What is the magnitude of the force exerted by block 2 on block 1?](assets/252_major1/q16-prompt1.webp)](assets/252_major1/q16-prompt1.webp)\n\n[![7s J](assets/252_major1/q16-prompt2.webp)](assets/252_major1/q16-prompt2.webp)",
@@ -173,7 +188,8 @@
       "![32N](assets/252_major1/q16-choice4.webp)",
       "![36N](assets/252_major1/q16-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "5"
   },
   {
     "question_text": "[![A massless rope passes over a massless, frictionless pulley, with two blocks hanging from its ends. Block 2 has a mass of 8 kg and is heavier, so it accelerates downward (see Figure 6). When the system is released from rest, the magnitude of the acceleration is a = g/7. Determine the mass of block 1 (m1).](assets/252_major1/q17-prompt1.webp)](assets/252_major1/q17-prompt1.webp)\n\n[![Original exam figure or continuation](assets/252_major1/q17-prompt2.webp)](assets/252_major1/q17-prompt2.webp)",
@@ -184,7 +200,8 @@
       "![3 kg](assets/252_major1/q17-choice4.webp)",
       "![7Tkg](assets/252_major1/q17-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "5"
   },
   {
     "question_text": "[![An elevator cab with a total mass of 1800 kg is being pulled upward by a cable. The elevator accelerates upward at 1.50 m/s?. What is the tension in the cable?](assets/252_major1/q18-prompt1.webp)](assets/252_major1/q18-prompt1.webp)",
@@ -195,7 +212,8 @@
       "![2.25x10N](assets/252_major1/q18-choice4.webp)",
       "![3.00104 N](assets/252_major1/q18-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "5"
   },
   {
     "question_text": "[![A 1200 kg car travels around a flat circular road of radius 150 m. What is the coefficient of static friction between the tires and the road when the car’s speed is 20 m/s?](assets/252_major1/q19-prompt1.webp)](assets/252_major1/q19-prompt1.webp)",
@@ -206,7 +224,8 @@
       "![0.59](assets/252_major1/q19-choice4.webp)",
       "![0.17](assets/252_major1/q19-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "6"
   },
   {
     "question_text": "[![A 3.0 kg block slides down a rough inclined plane that makes an angle of 0 = 20° with the horizontal. A force F = 2.2 N, acting parallel to the incline and up the plane, is applied to the block (see Figure 7). The block accelerates down the incline at 1.2 m/s. What is the magnitude of the friction force acting on the block?](assets/252_major1/q20-prompt1.webp)](assets/252_major1/q20-prompt1.webp)\n\n[![=](assets/252_major1/q20-prompt2.webp)](assets/252_major1/q20-prompt2.webp)",
@@ -217,6 +236,7 @@
       "![6.2N](assets/252_major1/q20-choice4.webp)",
       "![8.1N](assets/252_major1/q20-choice5.webp)"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "6"
   }
 ]
