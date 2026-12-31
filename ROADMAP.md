@@ -8,6 +8,7 @@ Ask the maintainer for details before starting any item.
 In the order raised; nothing here is built yet. The size item is urgent.
 
 - [ ] Urgent: the built site is about 986 MiB and GitHub Pages allows 1 GB. Compress the PDFs or move them to other storage before adding large files.
+- [ ] COE292 needs more cleaning.
 - [ ] Turn the six EE236 exam PDFs (terms 242 to 261) into interactive practice. The 242 one is headed EE 234.
 - [ ] Schedule planner.
 - [ ] Move the site to `kfupm.muaath.dev` before publicising it, because saved progress is tied to the address (see Domain below).
@@ -18,7 +19,6 @@ In the order raised; nothing here is built yet. The size item is urgent.
 
 - [ ] SWE216: the term 242 quizzes, which the maintainer may upload.
 - [ ] EE201: the term 201 old final is explained in a YouTube video shared in the "الدرايف الشامل" group.
-- [ ] PHYS101 and PHYS102: collect grades and averages for each term from the Telegram the maintainer will share.
 
 ## Accounts and premium
 

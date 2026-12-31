@@ -218,6 +218,189 @@
         "assessment": "final",
         "chapter_set": "burdge-4e"
       }
+    ],
+    "cutoffs": [
+      {
+        "term": 261,
+        "out_of": 400,
+        "grades": {
+          "A+": 341.5,
+          "A": 316.83,
+          "B+": 292.63,
+          "B": 273,
+          "C+": 252.12,
+          "C": 228,
+          "D+": 210,
+          "D": 168
+        },
+        "note": "Averages: Major 1 74.35%, Major 2 73.87%, Final 59.2%.",
+        "source_url": "https://t.me/CHEM101_KFUPM/618225"
+      },
+      {
+        "term": 253,
+        "out_of": 400,
+        "grades": {
+          "A+": 347.93,
+          "A": 327.25,
+          "B+": 301.42,
+          "B": 270,
+          "C": 237.4,
+          "D+": 211,
+          "D": 198
+        },
+        "note": "Averages: Major 1 73%, Major 2 83%, Final 68%.",
+        "source_url": "https://t.me/CHEM101_KFUPM/575684"
+      },
+      {
+        "term": 252,
+        "out_of": 400,
+        "grades": {
+          "A+": 344.64,
+          "A": 317,
+          "B+": 295,
+          "B": 277,
+          "C+": 254,
+          "C": 226,
+          "D+": 210,
+          "D": 187
+        },
+        "note": "Averages: Major 1 69.95%, Major 2 68.64%, Final 69.96%.",
+        "source_url": "https://t.me/CHEM101_KFUPM/550300"
+      },
+      {
+        "term": 243,
+        "out_of": 400,
+        "grades": {
+          "A+": 351,
+          "A": 332,
+          "B+": 313,
+          "B": 287,
+          "C+": 265,
+          "D": 208
+        },
+        "note": "Averages: Major 1 72.78%, Major 2 79.02%, Final 75%.",
+        "source_url": "https://t.me/CHEM101_KFUPM/458275"
+      },
+      {
+        "term": 233,
+        "out_of": 400,
+        "grades": {
+          "A+": 341,
+          "A": 320,
+          "B+": 307,
+          "B": 286
+        },
+        "note": "Averages: Major 1 75.65%, Major 2 72.73%, Final 71.33%.",
+        "source_url": "https://t.me/CHEM101_KFUPM/311077"
+      },
+      {
+        "term": 232,
+        "out_of": 400,
+        "grades": {
+          "A+": 336,
+          "A": 306,
+          "B+": 281,
+          "B": 262,
+          "C+": 242,
+          "C": 227,
+          "D": 184
+        },
+        "source_url": "https://t.me/CHEM101_KFUPM/285076"
+      },
+      {
+        "term": 231,
+        "out_of": 400,
+        "grades": {
+          "A+": 337,
+          "A": 306,
+          "B+": 284,
+          "B": 262,
+          "C+": 240,
+          "C": 226,
+          "D+": 198,
+          "D": 176
+        },
+        "note": "Averages: Major 1 66.66%, Major 2 65.59%, Final 63.41%. The post states no maximum; 400 is inferred from the ranges.",
+        "source_url": "https://t.me/CHEM101_KFUPM/234005"
+      },
+      {
+        "term": 223,
+        "out_of": 400,
+        "grades": {
+          "A+": 342,
+          "A": 322,
+          "B+": 302,
+          "B": 284,
+          "C+": 267,
+          "D": 193
+        },
+        "note": "Averages: Major 1 72.56%, Major 2 74.41%, Final 67.76%.",
+        "source_url": "https://t.me/CHEM101_KFUPM/175954"
+      },
+      {
+        "term": 222,
+        "out_of": 400,
+        "grades": {
+          "A+": 341,
+          "A": 322,
+          "B+": 303,
+          "B": 283,
+          "C+": 269,
+          "C": 249,
+          "D+": 226,
+          "D": 180
+        },
+        "note": "Averages: Major 1 67.16%, Major 2 69.67%, Final 62.87%. Few students had answered.",
+        "source_url": "https://t.me/CHEM101_KFUPM/155077"
+      },
+      {
+        "term": 213,
+        "out_of": 400,
+        "grades": {
+          "A+": 363,
+          "A": 339,
+          "B+": 314,
+          "B": 289,
+          "C+": 269,
+          "C": 246,
+          "D+": 223,
+          "D": 198
+        },
+        "note": "The post rates A+ to B as very accurate, C+ and C as fair, and lower grades as weak.",
+        "source_url": "https://t.me/CHEM101_KFUPM/144259"
+      },
+      {
+        "term": 212,
+        "out_of": 400,
+        "grades": {
+          "A+": 350,
+          "A": 330,
+          "B+": 300,
+          "B": 280,
+          "C+": 250,
+          "C": 230,
+          "D+": 200,
+          "D": 160
+        },
+        "note": "Averages: Major 1 68.53%, Major 2 71.8%, Final 62.1%.",
+        "source_url": "https://t.me/CHEM101_KFUPM/144257"
+      },
+      {
+        "term": 211,
+        "out_of": 100,
+        "grades": {
+          "A+": 83,
+          "A": 80,
+          "B+": 72,
+          "B": 68,
+          "C+": 65,
+          "C": 59,
+          "D+": 50,
+          "D": 37
+        },
+        "note": "Averages: Major 1 62.9%, Major 2 54.46%, Final 57.5%.",
+        "source_url": "https://t.me/CHEM101_KFUPM/144255"
+      }
     ]
   },
   {
@@ -1036,6 +1219,16 @@
     "exam_duration_minutes": {
       "midterm": 45,
       "final": 45
+    },
+    "grading_standard": {
+      "A+": 94,
+      "A": 89,
+      "B+": 84,
+      "B": 79,
+      "C+": 74,
+      "C": 69,
+      "D+": 64,
+      "D": 59
     }
   },
   {
@@ -1268,6 +1461,16 @@
           "7": "الإعراب"
         }
       }
+    },
+    "grading_standard": {
+      "A+": 94,
+      "A": 89,
+      "B+": 84,
+      "B": 79,
+      "C+": 74,
+      "C": 69,
+      "D+": 64,
+      "D": 59
     }
   },
   {
@@ -1395,6 +1598,189 @@
         "id": "ics104-exam-review",
         "title": "ICS104 exam coverage and source notes",
         "file": "archive_notes/exam-review.md"
+      }
+    ],
+    "cutoffs": [
+      {
+        "term": 261,
+        "out_of": 100,
+        "grades": {
+          "A+": 89.49,
+          "A": 83.5,
+          "B+": 75.45,
+          "B": 67.4,
+          "C+": 60,
+          "C": 54.1,
+          "D+": 46.53,
+          "D": 36
+        },
+        "note": "Averages: Midterm 80%, Final programming 70.3%, Final 71.2%.",
+        "source_url": "https://t.me/ics_104_kfupm/698557"
+      },
+      {
+        "term": 253,
+        "out_of": 100,
+        "grades": {
+          "A+": 91.02,
+          "A": 85.63,
+          "B+": 78.86,
+          "B": 69.56,
+          "C+": 61.2,
+          "C": 58.11,
+          "D+": 49.44,
+          "D": 44.5
+        },
+        "note": "Averages: Midterm 80%, Final programming 53.3%, Final 65.71%.",
+        "source_url": "https://t.me/ics_104_kfupm/628928"
+      },
+      {
+        "term": 252,
+        "out_of": 100,
+        "grades": {
+          "A+": 89.04,
+          "A": 83.67,
+          "B+": 75.13,
+          "B": 68.39,
+          "C+": 60.38,
+          "C": 54.97,
+          "D+": 47.85,
+          "D": 39.84
+        },
+        "note": "Averages: Midterm 75.92%, Final programming 71.1%, Final 68.7%.",
+        "source_url": "https://t.me/ics_104_kfupm/606948"
+      },
+      {
+        "term": 251,
+        "out_of": 100,
+        "grades": {
+          "A+": 89.01,
+          "A": 83.02,
+          "B+": 74.61,
+          "B": 67.12,
+          "C+": 60.18,
+          "C": 53.96,
+          "D+": 46.91,
+          "D": 41.31
+        },
+        "note": "Averages: Midterm 73.1%, Final programming 72%, Final 69.2%.",
+        "source_url": "https://t.me/ics_104_kfupm/568522"
+      },
+      {
+        "term": 243,
+        "out_of": 100,
+        "grades": {
+          "A+": 90.35,
+          "A": 85.8,
+          "B+": 78.11,
+          "B": 71.4,
+          "C+": 67.5,
+          "C": 60.84,
+          "D+": 56.9
+        },
+        "note": "Averages: Midterm 79.96%, Final programming 63.37%, Final 74.21%.",
+        "source_url": "https://t.me/ics_104_kfupm/509019"
+      },
+      {
+        "term": 242,
+        "out_of": 100,
+        "grades": {
+          "A+": 87.55,
+          "A": 79.13,
+          "B+": 72.43,
+          "B": 62.94,
+          "C+": 55.28,
+          "C": 51.69,
+          "D+": 49,
+          "D": 44.84
+        },
+        "note": "Averages: Midterm 67.9%, Final 62.1%.",
+        "source_url": "https://t.me/ics_104_kfupm/484734"
+      },
+      {
+        "term": 241,
+        "out_of": 100,
+        "grades": {
+          "A+": 87.09,
+          "A": 81.35,
+          "B+": 75.18,
+          "B": 70.2,
+          "C+": 64.72,
+          "C": 57.11,
+          "D+": 52.4,
+          "D": 48
+        },
+        "note": "Averages: Midterm 64.2%, Final 72.77%.",
+        "source_url": "https://t.me/ics_104_kfupm/449972"
+      },
+      {
+        "term": 233,
+        "out_of": 100,
+        "grades": {
+          "A+": 90.7,
+          "A": 85.6,
+          "B+": 79.4,
+          "B": 72
+        },
+        "note": "Course average: 83.68%.",
+        "source_url": "https://t.me/ics_104_kfupm/342252"
+      },
+      {
+        "term": 232,
+        "out_of": 100,
+        "grades": {
+          "A+": 84.44,
+          "A": 75.05,
+          "B+": 68.11,
+          "B": 62,
+          "C+": 56.51,
+          "C": 51.2,
+          "D+": 47,
+          "D": 42
+        },
+        "note": "Averages: Midterm 71.1%, Final 50.8%.",
+        "source_url": "https://t.me/ics_104_kfupm/298890"
+      },
+      {
+        "term": 231,
+        "out_of": 100,
+        "grades": {
+          "A+": 89,
+          "A": 83.24,
+          "B+": 74.99,
+          "B": 68.43,
+          "C+": 63,
+          "C": 56,
+          "D+": 53,
+          "D": 44.52
+        },
+        "source_url": "https://t.me/ics_104_kfupm/229720"
+      },
+      {
+        "term": 223,
+        "out_of": 100,
+        "grades": {
+          "A+": 89,
+          "A": 82,
+          "B+": 77,
+          "C+": 65,
+          "C": 59
+        },
+        "note": "Averages: Midterm 70.71%, Final 63.92%.",
+        "source_url": "https://t.me/ics_104_kfupm/164337"
+      },
+      {
+        "term": 222,
+        "out_of": 100,
+        "grades": {
+          "A+": 89.24,
+          "A": 82.38,
+          "B+": 77.3,
+          "B": 71.78,
+          "C+": 67,
+          "C": 61
+        },
+        "note": "Averages: Midterm 70.5%, Final 64.16%.",
+        "source_url": "https://t.me/ics_104_kfupm/100786"
       }
     ]
   },
@@ -1556,7 +1942,125 @@
         "source_file": "syllabi/252.pdf",
         "source_page": 2
       }
-    }
+    },
+    "cutoffs": [
+      {
+        "term": 261,
+        "out_of": 100,
+        "grades": {
+          "A+": 91.53,
+          "A": 85.9,
+          "B+": 80.81,
+          "B": 72.63,
+          "C+": 65.62,
+          "C": 63.99
+        },
+        "note": "Averages: Midterm 69.48%, Final 73.62%. The totals leave out quiz normalisation, so they may be off.",
+        "source_url": "https://t.me/KFUPM_ICS108/104223"
+      },
+      {
+        "term": 252,
+        "out_of": 100,
+        "grades": {
+          "A+": 91.22,
+          "A": 84.06,
+          "B+": 78.67,
+          "B": 69,
+          "C+": 63.96,
+          "C": 59.23
+        },
+        "note": "Averages: Midterm 70%, Final 75%.",
+        "source_url": "https://t.me/KFUPM_ICS108/87515"
+      },
+      {
+        "term": 251,
+        "out_of": 100,
+        "grades": {
+          "A+": 93.2,
+          "A": 90.11,
+          "B+": 85.2,
+          "B": 80.26,
+          "C+": 78.16,
+          "C": 71,
+          "D+": 61.4,
+          "D": 49.4
+        },
+        "note": "Averages: Major 1 87.47%, Major 2 80.23%, Lab test 96.47%, Final 75.34%.",
+        "source_url": "https://t.me/KFUPM_ICS108/71806"
+      },
+      {
+        "term": 242,
+        "out_of": 100,
+        "grades": {
+          "A+": 90.4,
+          "A": 85,
+          "B+": 78.05,
+          "B": 69.53,
+          "C+": 64.5,
+          "C": 59.1,
+          "D+": 54.31,
+          "D": 50.3
+        },
+        "note": "Averages: Midterm 81.13%, Final 68.31%, Lab test 58.52%, Quizzes 85.3%.",
+        "source_url": "https://t.me/KFUPM_ICS108/59458"
+      },
+      {
+        "term": 241,
+        "out_of": 100,
+        "grades": {
+          "A+": 91.3,
+          "A": 85,
+          "B+": 76.3,
+          "B": 66.15,
+          "C+": 55
+        },
+        "note": "Averages: Midterm 23.7 out of 30, Lab test 55.45%, Final 67.75%.",
+        "source_url": "https://t.me/KFUPM_ICS108/42865"
+      },
+      {
+        "term": 232,
+        "out_of": 100,
+        "grades": {
+          "A+": 90.3,
+          "A": 81.8,
+          "B+": 73.45,
+          "B": 64.65,
+          "C+": 59.45,
+          "D": 45.65
+        },
+        "note": "Averages: Midterm 70.55%, Final 62.56%, Course 74%.",
+        "source_url": "https://t.me/KFUPM_ICS108/35608"
+      },
+      {
+        "term": 231,
+        "out_of": 100,
+        "grades": {
+          "A+": 87,
+          "A": 84,
+          "B+": 74,
+          "B": 68.7,
+          "C+": 64.52
+        },
+        "note": "Averages: Midterm 70.86%, Final 69.16%.",
+        "source_url": "https://t.me/KFUPM_ICS108/19352"
+      },
+      {
+        "term": 222,
+        "out_of": 100,
+        "grades": {
+          "A+": 92,
+          "A": 86,
+          "B+": 76,
+          "B": 69,
+          "C+": 61,
+          "C": 53,
+          "D+": 45,
+          "D": 39.5
+        },
+        "note": "Averages: Midterm 74.86%, Final 69.43%.",
+        "source_url": "https://t.me/KFUPM_ICS108/7518"
+      }
+    ]
   },
   {
     "credits": 4,
@@ -1725,6 +2229,98 @@
         "term": 261,
         "title": "14 — String Matching",
         "file": "slides/261/261_ICS202_14_StringMatching.pdf"
+      }
+    ],
+    "cutoffs": [
+      {
+        "term": 261,
+        "out_of": 100,
+        "grades": {
+          "A+": 86.31,
+          "A": 79.17,
+          "B+": 73.13,
+          "B": 63.2,
+          "C+": 56.26,
+          "C": 51.75,
+          "D+": 46.49
+        },
+        "note": "Averages: Midterm 61.63%, Final 64%.",
+        "source_url": "https://t.me/ICS202/65782"
+      },
+      {
+        "term": 252,
+        "out_of": 100,
+        "grades": {
+          "A+": 89.1,
+          "A": 83.28,
+          "B+": 77.83,
+          "B": 67,
+          "C+": 61,
+          "C": 57
+        },
+        "note": "Averages: Midterm 64%, Final 73.4%.",
+        "source_url": "https://t.me/ICS202/54895"
+      },
+      {
+        "term": 251,
+        "out_of": 100,
+        "grades": {
+          "A+": 86.66,
+          "A": 80.98,
+          "B+": 76.2,
+          "B": 65.7,
+          "C+": 57.9,
+          "C": 47.58,
+          "D": 34.17
+        },
+        "note": "Averages: Midterm 68.97%, Final 60.32%.",
+        "source_url": "https://t.me/ICS202/45582"
+      },
+      {
+        "term": 242,
+        "out_of": 100,
+        "grades": {
+          "A+": 85.72,
+          "A": 81.29,
+          "B+": 75.16,
+          "B": 65.6,
+          "C+": 53.94,
+          "C": 48,
+          "D+": 43.6,
+          "D": 40.2
+        },
+        "note": "Averages: Midterm 62%, Final 63.86%.",
+        "source_url": "https://t.me/ICS202/31500"
+      },
+      {
+        "term": 241,
+        "out_of": 100,
+        "grades": {
+          "A+": 89.13,
+          "A": 83.86,
+          "B+": 77.65,
+          "B": 70.5,
+          "C+": 59.71,
+          "C": 52.11,
+          "D+": 49.8
+        },
+        "note": "Averages: Midterm about 62%, Final 68.09%.",
+        "source_url": "https://t.me/ICS202/24568"
+      },
+      {
+        "term": 232,
+        "out_of": 100,
+        "grades": {
+          "A+": 85.55,
+          "A": 81.5,
+          "B+": 73,
+          "B": 67,
+          "C+": 65.1,
+          "C": 51,
+          "D+": 48.11
+        },
+        "note": "Averages: Midterm 64.57%, Final 67.93%.",
+        "source_url": "https://t.me/ICS202/9488"
       }
     ]
   },
@@ -2454,6 +3050,226 @@
         "title": "MATH101 transcription notes and answer review",
         "file": "archive_notes/exam-review.md"
       }
+    ],
+    "cutoffs": [
+      {
+        "term": 261,
+        "out_of": 300,
+        "grades": {
+          "A+": 268,
+          "A": 240,
+          "B+": 211,
+          "B": 174,
+          "C+": 160,
+          "C": 140,
+          "D+": 129,
+          "D": 115
+        },
+        "note": "Averages: Major 1 54.67%, Major 2 69.23%, Final 54.73%, Classwork 67.02%, Midterm Matlab 87.45%, Final Matlab 62.41%.",
+        "source_url": "https://t.me/KFUPMCalc1/1383122"
+      },
+      {
+        "term": 253,
+        "out_of": 300,
+        "grades": {
+          "A+": 279,
+          "A": 249,
+          "B+": 220,
+          "B": 189,
+          "C+": 165,
+          "C": 152,
+          "D+": 140,
+          "D": 120
+        },
+        "note": "Averages: Major 1 59.27%, Major 2 67.41%, Final 56.58%, Classwork 68.44%, Midterm Matlab 92.87%, Final Matlab 62.68%.",
+        "source_url": "https://t.me/KFUPMCalc1/1270398"
+      },
+      {
+        "term": 252,
+        "out_of": 300,
+        "grades": {
+          "A+": 279,
+          "A": 249,
+          "B+": 219,
+          "B": 189,
+          "C+": 165,
+          "C": 150,
+          "D+": 142,
+          "D": 125
+        },
+        "note": "Averages: Major 1 79.66%, Major 2 61.94%, Final 64.35%, Classwork 76.04%, Midterm Matlab 88.65%, Final Matlab 67.37%.",
+        "source_url": "https://t.me/KFUPMCalc1/1197899"
+      },
+      {
+        "term": 251,
+        "out_of": 300,
+        "grades": {
+          "A+": 279,
+          "A": 249,
+          "B+": 219,
+          "B": 189,
+          "C+": 165,
+          "C": 151,
+          "D+": 135,
+          "D": 122
+        },
+        "note": "Averages: Major 1 69.97%, Major 2 62.81%, Final 68.29%, Classwork 71.46%, Midterm Matlab 86.58%, Final Matlab 55.09%.",
+        "source_url": "https://t.me/KFUPMCalc1/1069508"
+      },
+      {
+        "term": 243,
+        "out_of": 300,
+        "grades": {
+          "A+": 279,
+          "A": 257,
+          "B+": 231,
+          "B": 211,
+          "C+": 204,
+          "C": 179,
+          "D+": 159,
+          "D": 151
+        },
+        "note": "Averages: Major 1 83.56%, Major 2 74.95%, Final 77.09%, Midterm Matlab 95.68%, Final Matlab 65.87%.",
+        "source_url": "https://t.me/KFUPMCalc1/928839"
+      },
+      {
+        "term": 242,
+        "out_of": 300,
+        "grades": {
+          "A+": 280,
+          "A": 255,
+          "B+": 231,
+          "B": 213,
+          "C+": 193,
+          "C": 177,
+          "D+": 162,
+          "D": 126
+        },
+        "note": "Averages: Major 1 81.26%, Major 2 68.33%, Final 69.56%, Midterm Matlab 84.28%, Final Matlab 59.74%. The post also lists F as 98 to 128, which overlaps D.",
+        "source_url": "https://t.me/KFUPMCalc1/891796"
+      },
+      {
+        "term": 241,
+        "out_of": 300,
+        "grades": {
+          "A+": 279,
+          "A": 255,
+          "B+": 231,
+          "B": 210,
+          "C+": 192,
+          "C": 174,
+          "D+": 158,
+          "D": 133
+        },
+        "note": "Averages: Major 1 80.81%, Major 2 79.24%, Final 68.09%, Midterm Matlab 70.23%, Final Matlab 56.97%.",
+        "source_url": "https://t.me/KFUPMCalc1/825307"
+      },
+      {
+        "term": 233,
+        "out_of": 300,
+        "grades": {
+          "A+": 270,
+          "A": 240,
+          "B+": 225,
+          "B": 213,
+          "C+": 191,
+          "C": 178
+        },
+        "note": "Averages: Major 1 84.26%, Major 2 85.28%, Final 77.25%.",
+        "source_url": "https://t.me/KFUPMCalc1/658871"
+      },
+      {
+        "term": 232,
+        "out_of": 400,
+        "grades": {
+          "A+": 360,
+          "A": 321,
+          "B+": 302,
+          "B": 276,
+          "C+": 251,
+          "C": 220,
+          "D+": 201,
+          "D": 171
+        },
+        "note": "Averages: Major 1 74.54%, Major 2 74.26%, Final 65.71%. The post states no maximum; 400 is inferred from the ranges.",
+        "source_url": "https://t.me/KFUPMCalc1/614966"
+      },
+      {
+        "term": 231,
+        "out_of": 400,
+        "grades": {
+          "A+": 360,
+          "A": 320,
+          "B+": 300,
+          "B": 281,
+          "C+": 272,
+          "C": 244,
+          "D+": 220,
+          "D": 186
+        },
+        "note": "Averages: Major 1 85.43%, Major 2 70.45%, Final 73.67%. The post states no maximum; 400 is inferred from the ranges.",
+        "source_url": "https://t.me/KFUPMCalc1/552321"
+      },
+      {
+        "term": 223,
+        "out_of": 400,
+        "grades": {
+          "A+": 348,
+          "A": 326,
+          "B+": 298,
+          "B": 275,
+          "C+": 244,
+          "C": 215
+        },
+        "note": "Averages: Major 1 76.73%, Major 2 75.65%, Final 76.2%. The post notes that few students had answered. The post states no maximum; 400 is inferred from the ranges.",
+        "source_url": "https://t.me/KFUPMCalc1/417226"
+      },
+      {
+        "term": 222,
+        "out_of": 400,
+        "grades": {
+          "A+": 350,
+          "A": 325,
+          "B+": 297,
+          "B": 282,
+          "C+": 243,
+          "C": 222,
+          "D+": 190,
+          "D": 166
+        },
+        "note": "Averages: Major 1 60.05%, Major 2 63.74%, Final 62.46%.",
+        "source_url": "https://t.me/KFUPMCalc1/315909"
+      },
+      {
+        "term": 221,
+        "out_of": 400,
+        "grades": {
+          "A+": 348,
+          "A": 325,
+          "B+": 296,
+          "B": 270,
+          "C+": 246,
+          "C": 214,
+          "D+": 204,
+          "D": 158
+        },
+        "note": "Averages: Major 1 58.72%, Major 2 68.43%, Final 61.47%.",
+        "source_url": "https://t.me/KFUPMCalc1/270725"
+      },
+      {
+        "term": 213,
+        "out_of": 400,
+        "grades": {
+          "A+": 374,
+          "A": 350,
+          "B+": 325,
+          "B": 291,
+          "C+": 259,
+          "C": 242
+        },
+        "note": "Averages: Major 1 79.86%, Major 2 84.95%, Final 70%.",
+        "source_url": "https://t.me/KFUPMCalc1/204389"
+      }
     ]
   },
   {
@@ -2686,6 +3502,179 @@
         "id": "math102-exam-review",
         "title": "MATH102 transcription notes and answer review",
         "file": "archive_notes/exam-review.md"
+      }
+    ],
+    "cutoffs": [
+      {
+        "term": 261,
+        "out_of": 300,
+        "grades": {
+          "A+": 270,
+          "A": 240,
+          "B+": 210,
+          "B": 196,
+          "C+": 180,
+          "C": 150,
+          "D+": 139,
+          "D": 118
+        },
+        "note": "Averages: Major 1 63.17%, Major 2 64.27%, Final 65.88%, Classwork 69.2%, Midterm Matlab 84.86%, Final Matlab 81.64%.",
+        "source_url": "https://t.me/KFUPMCalc2/908200"
+      },
+      {
+        "term": 253,
+        "out_of": 300,
+        "grades": {
+          "A+": 270,
+          "A": 250,
+          "B+": 230,
+          "B": 200,
+          "C+": 180,
+          "C": 150
+        },
+        "note": "Averages: Major 1 77.69%, Major 2 64.92%, Final 66.24%, Classwork 74.16%, Midterm Python 81.72%, Final Python 88.82%.",
+        "source_url": "https://t.me/KFUPMCalc2/843595"
+      },
+      {
+        "term": 252,
+        "out_of": 300,
+        "grades": {
+          "A+": 273,
+          "A": 250,
+          "B+": 231,
+          "B": 207,
+          "C+": 180,
+          "C": 156,
+          "D+": 135,
+          "D": 121
+        },
+        "note": "Averages: Major 1 83.27%, Major 2 53.84%, Final 67.77%, Classwork 73.56%, Midterm Python 71.06%, Final Python 81.96%.",
+        "source_url": "https://t.me/KFUPMCalc2/804684"
+      },
+      {
+        "term": 251,
+        "out_of": 300,
+        "grades": {
+          "A+": 278,
+          "A": 258,
+          "B+": 231,
+          "B": 213,
+          "C+": 182,
+          "C": 163,
+          "D+": 138,
+          "D": 125
+        },
+        "note": "Averages: Major 1 75.22%, Major 2 69.2%, Final 69.9%, Classwork 79.1%, Midterm Python 63.86%, Final Python 71.14%.",
+        "source_url": "https://t.me/KFUPMCalc2/675383"
+      },
+      {
+        "term": 243,
+        "out_of": 300,
+        "grades": {
+          "A+": 279,
+          "A": 252,
+          "B+": 223,
+          "B": 203,
+          "C+": 185,
+          "C": 165,
+          "D+": 137,
+          "D": 122
+        },
+        "note": "Averages: Major 1 75.81%, Major 2 71.91%, Final 72.01%.",
+        "source_url": "https://t.me/KFUPMCalc2/632651"
+      },
+      {
+        "term": 242,
+        "out_of": 300,
+        "grades": {
+          "A+": 279,
+          "A": 252,
+          "B+": 222,
+          "B": 201,
+          "C+": 177,
+          "C": 156,
+          "D+": 135,
+          "D": 120
+        },
+        "note": "Averages: Major 1 78.76%, Major 2 62.71%, Final 67.55%.",
+        "source_url": "https://t.me/KFUPMCalc2/622322"
+      },
+      {
+        "term": 241,
+        "out_of": 300,
+        "grades": {
+          "A+": 279,
+          "A": 263,
+          "B+": 234,
+          "B": 198,
+          "C+": 177,
+          "C": 166,
+          "D+": 150,
+          "D": 122
+        },
+        "note": "Averages: Major 1 83.04%, Major 2 74.58%, Final 66.07%.",
+        "source_url": "https://t.me/KFUPMCalc2/501725"
+      },
+      {
+        "term": 233,
+        "out_of": 300,
+        "grades": {
+          "A+": 255,
+          "A": 228,
+          "B+": 211,
+          "B": 196,
+          "C+": 165,
+          "C": 155,
+          "D+": 138,
+          "D": 127
+        },
+        "note": "Averages: Major 1 70.35%, Major 2 67.68%, Final 61.65%.",
+        "source_url": "https://t.me/KFUPMCalc2/435101"
+      },
+      {
+        "term": 232,
+        "out_of": 400,
+        "grades": {
+          "A+": 340,
+          "A": 300,
+          "B+": 260,
+          "B": 240,
+          "C+": 220,
+          "C": 200,
+          "D+": 180,
+          "D": 160
+        },
+        "note": "Averages: Major 1 73.6%, Major 2 62.5%, Final 54.02%.",
+        "source_url": "https://t.me/KFUPMCalc2/409645"
+      },
+      {
+        "term": 231,
+        "out_of": 400,
+        "grades": {
+          "A+": 353,
+          "A": 318,
+          "B+": 280,
+          "B": 254,
+          "C+": 234,
+          "C": 212,
+          "D+": 195,
+          "D": 175
+        },
+        "note": "Averages: Major 1 71.6%, Major 2 72.52%, Final 64.92%. The post says these seem to follow term 222. The post states no maximum; 400 is inferred from the ranges.",
+        "source_url": "https://t.me/KFUPMCalc2/268062"
+      },
+      {
+        "term": 222,
+        "out_of": 400,
+        "grades": {
+          "A+": 353,
+          "A": 317,
+          "B+": 280,
+          "B": 256,
+          "C+": 236
+        },
+        "note": "Averages: Major 1 67%, Major 2 64%, Final 64.07%.",
+        "source_url": "https://t.me/KFUPMCalc2/112321"
       }
     ]
   },
@@ -3193,7 +4182,17 @@
     "title": "Health and Physical Education I",
     "description": "Assess health-related fitness and practice skills and rules for selected sports. Take part in fitness and movement activities.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=PE#accord-1-heading-PE101",
-    "core": true
+    "core": true,
+    "grading_standard": {
+      "A+": 95,
+      "A": 90,
+      "B+": 85,
+      "B": 80,
+      "C+": 75,
+      "C": 70,
+      "D+": 65,
+      "D": 60
+    }
   },
   {
     "credits": 4,
@@ -3323,6 +4322,165 @@
         "id": "phys101-241-major1-short",
         "title": "Term 241 Major 1: the archived file has 4 pages and 15 questions.",
         "file": "old_exams/241_major1_solution.pdf"
+      }
+    ],
+    "cutoffs": [
+      {
+        "term": 261,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 82,
+          "B+": 73,
+          "B": 62,
+          "C+": 57,
+          "C": 48,
+          "D+": 42,
+          "D": 40
+        },
+        "note": "Averages: Major 1 71%, Major 2 69.3%, Final 56.9%. The post lists no grade for 47 or 54 to 56.",
+        "source_url": "https://t.me/PHYS101_KFUPM/681308"
+      },
+      {
+        "term": 252,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 82,
+          "B+": 73,
+          "B": 62,
+          "C+": 54,
+          "C": 48,
+          "D": 40
+        },
+        "note": "Averages: Major 1 83.7%, Major 2 68.3%, Final 71.7%.",
+        "source_url": "https://t.me/PHYS101_KFUPM/607346"
+      },
+      {
+        "term": 251,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 82,
+          "B+": 73,
+          "B": 62,
+          "C+": 54,
+          "C": 48,
+          "D+": 42,
+          "D": 38
+        },
+        "note": "Averages: Major 1 74.2%, Major 2 53.3%, Final 62.1%.",
+        "source_url": "https://t.me/PHYS101_KFUPM/559899"
+      },
+      {
+        "term": 242,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 82,
+          "B+": 70,
+          "B": 60,
+          "C+": 54,
+          "C": 48,
+          "D+": 42,
+          "D": 37
+        },
+        "note": "Averages: Major 1 68.9%, Major 2 64.1%, Final 64.1%.",
+        "source_url": "https://t.me/PHYS101_KFUPM/448004"
+      },
+      {
+        "term": 241,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 82,
+          "B+": 73,
+          "B": 62,
+          "C+": 54,
+          "C": 48,
+          "D+": 42,
+          "D": 37
+        },
+        "note": "Averages: Major 1 80.8%, Major 2 56.39%, Final 63.5%.",
+        "source_url": "https://t.me/PHYS101_KFUPM/411249"
+      },
+      {
+        "term": 232,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 80,
+          "B+": 67,
+          "B": 57,
+          "C+": 50,
+          "C": 45,
+          "D+": 41,
+          "D": 37
+        },
+        "note": "Averages: Major 1 73.5%, Major 2 62%, Final 60.6%.",
+        "source_url": "https://t.me/PHYS101_KFUPM/290099"
+      },
+      {
+        "term": 231,
+        "out_of": 100,
+        "grades": {
+          "A+": 82,
+          "A": 72,
+          "B+": 60,
+          "B": 52,
+          "C+": 48,
+          "C": 44,
+          "D+": 40,
+          "D": 36
+        },
+        "note": "Averages: Major 1 63%, Major 2 55%. No final average was reported.",
+        "source_url": "https://t.me/PHYS101_KFUPM/242770"
+      },
+      {
+        "term": 223,
+        "out_of": 100,
+        "grades": {
+          "A+": 84,
+          "A": 78,
+          "B+": 70,
+          "B": 64,
+          "C+": 59,
+          "C": 54
+        },
+        "note": "Averages: Major 1 72%, Major 2 58%. No final average was reported.",
+        "source_url": "https://t.me/PHYS101_KFUPM/121038"
+      },
+      {
+        "term": 222,
+        "out_of": 100,
+        "grades": {
+          "A+": 83,
+          "A": 75,
+          "B+": 69,
+          "B": 63,
+          "C+": 56,
+          "C": 49,
+          "D+": 44,
+          "D": 38
+        },
+        "note": "Averages: Major 1 61.8%, Major 2 47.3%, Final 50.3%. The poster warns that these may contain errors.",
+        "source_url": "https://t.me/PHYS101_KFUPM/112156"
+      },
+      {
+        "term": 221,
+        "out_of": 100,
+        "grades": {
+          "A+": 83,
+          "A": 78,
+          "B+": 70,
+          "B": 64,
+          "C+": 58,
+          "C": 52,
+          "D+": 46,
+          "D": 41
+        },
+        "note": "Averages: Major 1 75%, Major 2 46%, Final 64%.",
+        "source_url": "https://t.me/PHYS101_KFUPM/46196"
       }
     ]
   },
@@ -3543,6 +4701,158 @@
         "id": "phys102-233-major2-q18",
         "title": "Term 233 Major 2, question 18: the paper gives a dielectric constant of 0.4, which is not physical. The question and its key are kept as printed.",
         "file": "old_exams/233_major2_solution.pdf"
+      }
+    ],
+    "cutoffs": [
+      {
+        "term": 261,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 82,
+          "B+": 73,
+          "B": 62,
+          "C+": 54,
+          "C": 48,
+          "D+": 42,
+          "D": 39
+        },
+        "note": "Averages: Major 1 71.7%, Major 2 65.3%, Final 60.5%. The post gives F as 35 or lower and lists no grade for 36 to 38.",
+        "source_url": "https://t.me/PHYS102_KFUPM/407021"
+      },
+      {
+        "term": 252,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 82,
+          "B+": 73,
+          "B": 62,
+          "C+": 54,
+          "C": 49,
+          "D+": 42,
+          "D": 39
+        },
+        "note": "Averages: Major 1 71.02%, Major 2 66.9%, Final 60%.",
+        "source_url": "https://t.me/PHYS102_KFUPM/360188"
+      },
+      {
+        "term": 251,
+        "out_of": 100,
+        "grades": {
+          "A+": 88,
+          "A": 78,
+          "B+": 68,
+          "B": 59,
+          "C+": 51,
+          "C": 46,
+          "D+": 41,
+          "D": 37
+        },
+        "note": "Averages: Major 1 54.97%, Major 2 55.2%, Final 49.7%.",
+        "source_url": "https://t.me/PHYS102_KFUPM/296190"
+      },
+      {
+        "term": 242,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 81,
+          "B+": 70,
+          "B": 61,
+          "C+": 53,
+          "C": 47,
+          "D+": 40,
+          "D": 37
+        },
+        "note": "Averages: Major 1 66.6%, Major 2 62.3%, Final 60%.",
+        "source_url": "https://t.me/PHYS102_KFUPM/260651"
+      },
+      {
+        "term": 241,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 82,
+          "B+": 72,
+          "B": 62,
+          "C+": 55,
+          "C": 48,
+          "D+": 42,
+          "D": 38
+        },
+        "note": "Averages: Major 1 58.3%, Major 2 62.7%, Final 61.6%.",
+        "source_url": "https://t.me/PHYS102_KFUPM/170540"
+      },
+      {
+        "term": 233,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 82,
+          "B+": 72,
+          "B": 62,
+          "C+": 54,
+          "C": 48,
+          "D+": 42,
+          "D": 37
+        },
+        "note": "Averages: Major 1 70.2%, Major 2 72.5%, Final 60%.",
+        "source_url": "https://t.me/PHYS102_KFUPM/155997"
+      },
+      {
+        "term": 232,
+        "out_of": 100,
+        "grades": {
+          "A+": 90,
+          "A": 82,
+          "B+": 72,
+          "B": 62,
+          "C+": 54,
+          "C": 48,
+          "D+": 42,
+          "D": 37
+        },
+        "note": "Averages: Major 1 70.5%, Major 2 56.33%, Final 66.3%.",
+        "source_url": "https://t.me/PHYS102_KFUPM/130441"
+      },
+      {
+        "term": 231,
+        "out_of": 100,
+        "grades": {},
+        "note": "Averages: Major 1 69.5%, Major 2 53.25%, Final 62.9%. No separate cutoffs: the post says they were much like term 222.",
+        "source_url": "https://t.me/PHYS102_KFUPM/76641"
+      },
+      {
+        "term": 223,
+        "out_of": 100,
+        "grades": {
+          "A+": 86,
+          "A": 79,
+          "B+": 71,
+          "B": 65,
+          "C+": 59,
+          "C": 51,
+          "D+": 45
+        },
+        "note": "Averages: Major 1 68%, Major 2 64.7%. No final average was reported.",
+        "source_url": "https://t.me/PHYS102_KFUPM/52631"
+      },
+      {
+        "term": 222,
+        "out_of": 100,
+        "grades": {
+          "A+": 86,
+          "A": 79,
+          "B+": 71,
+          "B": 65,
+          "C+": 58,
+          "C": 50,
+          "D+": 45,
+          "D": 39
+        },
+        "note": "Averages: Major 1 76.5%, Major 2 58%, Final 61%.",
+        "source_url": "https://t.me/PHYS102_KFUPM/35135"
       }
     ]
   },

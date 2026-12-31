@@ -411,6 +411,10 @@ def course_resources(root, cid, course):
             normalized.append(row)
         if normalized:
             output[key] = sorted(normalized, key=lambda row: (-max(row.get('terms', []) or [row.get('term', 0)]), 'zip_of' not in row, row['title'].casefold()))
+    standard = course.get('grading_standard', {})
+    bounds = list(standard.values()) if isinstance(standard, dict) else [None]
+    require(all(numeric(bound) and 0 <= bound <= 100 for bound in bounds) and bounds == sorted(bounds, reverse=True)
+            and all(re.fullmatch(r'[A-F][+-]?', letter) for letter in standard), f'{cid}: invalid standard grading scale')
     terms = set()
     for cutoff in course.get('cutoffs', []):
         term, maximum, grades = cutoff.get('term'), cutoff.get('out_of'), cutoff.get('grades', {})
@@ -714,9 +718,14 @@ def exam_table(exams):
 
 def cutoffs_panel(course, base):
     entries = sorted(course.get('cutoffs', []), key=lambda entry: -entry['term'])
+    fixed = ''
+    if standard := course.get('grading_standard'):
+        rows = ''.join(f'<tr><th scope="row">{letter}</th><td>{escape(bound)}</td></tr>' for letter, bound in standard.items())
+        fixed = ('<section class="course-section" id="grading-standard"><h2>Standard grading</h2><p class="meta">Fixed cutoffs, not curved. Check your section syllabus.</p>'
+                 f'<div class="cutoff-scale"><table><caption>Out of 100</caption><thead><tr><th scope="col">Grade</th><th scope="col">Minimum</th></tr></thead><tbody>{rows}</tbody></table></div></section>')
     if not entries:
-        return ''
-    out = ['<section class="course-section" id="grade-cutoffs"><div class="section-title"><h2>Grade cutoffs</h2>']
+        return fixed
+    out = [fixed + '<section class="course-section" id="grade-cutoffs"><div class="section-title"><h2>Grade cutoffs</h2>']
     if len(entries) > 1:
         options = ''.join(f'<option value="{row["term"]}">{row["term"]}</option>' for row in entries)
         out.append('<label><span>Term</span><select id="cutoff-term">'+options+'</select></label>')
@@ -923,7 +932,7 @@ def course_page(course, courses, extra=None):
             body.append(resource_box(cid, base, 'other_resources', [topic_row(course, row) for row in topics], 'Old questions by topic'))
         add('exams', 'Old exams', len(old_exams), ''.join(body))
 
-    quiz_files = resources.get('quizzes', []) + resources.get('lab_quizzes', [])
+    quiz_files = resources.get('quizzes', [])
     if quizzes or quiz_files:
         body = [] if old_exams else [progress + practice]
         playable = lambda exam: any(fmt in exam['files'] for fmt in QUESTION_FORMATS)
@@ -931,19 +940,19 @@ def course_page(course, courses, extra=None):
                              ('Old quizzes', [exam for exam in quizzes if not playable(exam)])]:
             if group:
                 body.append(f'<section class="resource-group"><h3>{title}</h3><div class="exam-list">{"".join(exam_row(course, base, exam) for exam in group)}</div></section>')
-        for field, title in [('quizzes', 'Quiz files'), ('lab_quizzes', 'Lab quizzes')]:
-            if resources.get(field):
-                body.append(resource_box(cid, base, field, resources[field], title))
+        if quiz_files:
+            body.append(resource_box(cid, base, 'quizzes', quiz_files, 'Quiz files'))
         add('quizzes', 'Quizzes', len(quizzes) + len(quiz_files), ''.join(body), term_filter('Quizzes', quiz_files))
 
     for key, title, field in [('homeworks', 'Homeworks', 'homeworks'), ('projects', 'Projects', 'projects')]:
         if resources.get(field):
             add(key, title, len(resources[field]), resource_box(cid, base, field, resources[field]), term_filter(title, resources[field]))
 
-    lab_files = resources.get('lab_reports', [])
-    if extra.get('labs') or lab_files:
-        body = (extra.get('labs') or '') + (resource_box(cid, base, 'lab_reports', lab_files, 'Lab reports') if lab_files else '')
-        add('labs', 'Labs', extra.get('lab_count', 0) + len(lab_files), body, term_filter('Labs', lab_files))
+    lab_fields = [field for field in ('lab_reports', 'lab_quizzes') if resources.get(field)]
+    lab_files = [row for field in lab_fields for row in resources[field]]
+    if lab_files:
+        body = ''.join(resource_box(cid, base, field, resources[field], RESOURCE_FIELDS[field]) for field in lab_fields)
+        add('labs', 'Labs', len(lab_files), body, term_filter('Labs', lab_files))
 
     slides = resources.get('slides', []) + resources.get('presentations', [])
     if slides:
@@ -953,8 +962,9 @@ def course_page(course, courses, extra=None):
     if resources.get('books'):
         add('books', 'Books', len(resources['books']), resource_box(cid, base, 'books', resources['books']), term_filter('Books', resources['books']))
 
-    if extra.get('lectures') or extra.get('history'):
-        add('sections', 'Sections', extra.get('lecture_count', 0), (extra.get('lectures') or '') + (extra.get('history') or ''))
+    if extra.get('lectures') or extra.get('labs') or extra.get('history'):
+        add('sections', 'Sections', extra.get('lecture_count', 0) + extra.get('lab_count', 0),
+            ''.join(extra.get(part) or '' for part in ('lectures', 'labs', 'history')))
     if resources.get('archive_notes'):
         add('archive-notes', 'Archive notes', 0, resource_box(cid, base, 'archive_notes', resources['archive_notes']))
 
@@ -1201,7 +1211,20 @@ def course_heatmap(by_department, statuses, departments):
     return f'<svg class="chart heatmap" viewBox="0 0 {width} {len(rows) * (cell + gap + 3)}" width="{width}" role="img" aria-label="Every course colored by status, one row per department">' + ''.join(parts) + '</svg>'
 
 
-def completion_page(courses, departments, plans=(), majors=()):
+def roadmap_lists(path):
+    """The to-do and reminder lists of ROADMAP.md, shown on the completion page."""
+    text = path.read_text(encoding='utf-8') if path.is_file() else ''
+    out = []
+    for heading in ('Next to do', 'Reminders'):
+        match = re.search(rf'^## {heading}\n(.*?)(?=^## |\Z)', text, re.M | re.S)
+        items = [line[2:] for line in (match[1].splitlines() if match else []) if line.startswith('- ')]
+        if items:
+            body = '\n'.join('- ' + item.replace('[ ] ', '').replace('[x] ', 'Done: ') for item in items)
+            out.append(f'<h2>{heading}</h2><div class="markdown">{mdlite.render(body, lambda target: target)}</div>')
+    return f'<section class="course-section completion-todo">{"".join(out)}</section>' if out else ''
+
+
+def completion_page(courses, departments, plans=(), majors=(), todo=''):
     by_department = defaultdict(list)
     for course in courses.values():
         by_department[course['department']].append(course)
@@ -1247,6 +1270,7 @@ def completion_page(courses, departments, plans=(), majors=()):
 <section class="page-intro"><h1>Archive completion</h1></section>
 <dl class="completion-summary">{cards}</dl>
 <p class="meta">Other resources include exams, quizzes, coursework, reading lists, and grade cutoffs. Syllabus totals count courses with their own PDF.</p>
+{todo}
 <section class="course-section completion-levels" aria-labelledby="by-level">
 <h2 id="by-level">By level</h2>
 <div class="setup-fields"><fieldset id="level-toggles"><legend>Levels</legend>{toggles}</fieldset><label><span>Major</span><select id="level-major"><option value="">All majors</option>{major_options}</select></label></div>
@@ -1747,7 +1771,7 @@ def build(root=ROOT):
                 '<div id="mistakes-view"><p class="notice">Loading your mistakes…</p></div>')
     (output/'mistakes/index.html').write_text(shell(root,assets,'mistakes','Mistakes',mistakes,site,'../',{'courses':study},'mistakes/',desc='Review and retake the exam questions you missed.',noindex=True),encoding='utf-8')
     (output/'completion').mkdir()
-    completion = completion_page(courses, departments, plans, majors)
+    completion = completion_page(courses, departments, plans, majors, roadmap_lists(root/'ROADMAP.md'))
     (output/'completion/index.html').write_text(
         shell(root,assets,'completion','Archive completion',completion,site,'../',canonical='completion/',
               desc='Course, syllabus, and study resource coverage by KFUPM department.',noindex=True),
