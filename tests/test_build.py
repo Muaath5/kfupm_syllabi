@@ -357,12 +357,11 @@ class BuildTests(unittest.TestCase):
     def test_completion_page_is_developer_only_with_graphs_and_ranking(self):
         page = (ROOT/'dist/completion/index.html').read_text(encoding='utf-8')
         self.assertIn('data-non-dev', page)
-        for marker in ('class="chart donut"', 'class="chart bars"', 'class="chart heatmap"', 'id="work-table"', '<summary>Show as a table</summary>'):
+        for marker in ('class="chart donut"', 'class="chart bars"', 'class="chart heatmap"', 'id="level-toggles"', '<summary>Show as a table</summary>'):
             self.assertIn(marker, page)
         self.assertEqual(page.count('role="img"'), 3)
-        scores = [int(value) for value in re.findall(r'<td>(\d+)</td><td class="majors-cell">', page)]
-        self.assertEqual(scores, sorted(scores, reverse=True))
-        self.assertTrue(scores and scores[0] > 0)
+        self.assertEqual(re.findall(r'<div class="level-block" data-level="(\d)">', page), ['1', '2', '3', '4'])
+        self.assertNotIn('id="work-table"', page)
 
     def test_cutoff_display_and_validation(self):
         course = {'id':'ics108','cutoffs':[{'term':261,'out_of':120,'grades':{'A+':110,'A':100.5}},{'term':252,'out_of':85,'grades':{'A':78}}]}

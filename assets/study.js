@@ -467,36 +467,30 @@
 
   // ------------------------------------------------------------ Completion (developer view)
   function completionPage() {
-    const table = document.getElementById('work-table');
-    if (!table) return;
-    const select = document.getElementById('work-major');
-    const rows = [...table.tBodies[0].rows];
+    const toggles = document.getElementById('level-toggles');
+    if (!toggles) return;
+    const major = document.getElementById('level-major');
+    const blocks = [...document.querySelectorAll('.level-block')];
     function update() {
-      let rank = 0;
-      for (const row of rows) {
-        const show = !select.value || row.dataset.majors.split(' ').includes(select.value);
-        row.hidden = !show;
-        if (show) row.cells[0].textContent = String(++rank);
+      const levels = [...toggles.querySelectorAll('input:checked')].map(input => input.value);
+      let total = 0, complete = 0;
+      for (const block of blocks) {
+        let count = 0, done = 0;
+        for (const item of block.querySelectorAll('li')) {
+          item.hidden = Boolean(major.value) && !item.dataset.majors.split(' ').includes(major.value);
+          if (item.hidden) continue;
+          count++;
+          if (item.dataset.status === 'complete') done++;
+        }
+        block.hidden = !levels.includes(block.dataset.level) || !count;
+        block.querySelector('.level-count').textContent = `${done} of ${count} complete`;
+        if (!block.hidden) { total += count; complete += done; }
       }
+      document.getElementById('level-total').textContent = total
+        ? `${complete} of ${total} selected courses complete (${Math.round(100 * complete / total)}%)`
+        : 'Select at least one level.';
     }
-    const field = value => `"${String(value).replace(/"/g, '""')}"`;
-    document.getElementById('work-csv').onclick = () => {
-      const lines = [['Rank', 'Course', 'Title', 'Status', 'Plans', 'Missing', 'Score', 'Majors'].map(field).join(',')];
-      for (const row of rows.filter(item => !item.hidden)) {
-        const [rank, course, status, plans, missing, score, majors] = [...row.cells].map(cell => cell.textContent.trim());
-        const link = row.querySelector('a');
-        lines.push([rank, link.textContent, row.querySelector('small').textContent, status, plans, missing, score, majors].map(field).join(','));
-      }
-      const blob = new Blob([lines.join('\n') + '\n'], {type: 'text/csv'});
-      const anchor = document.createElement('a');
-      anchor.href = URL.createObjectURL(blob);
-      anchor.download = `work-on-next${select.value ? '-' + select.value : ''}.csv`;
-      document.body.append(anchor);
-      anchor.click();
-      anchor.remove();
-      setTimeout(() => URL.revokeObjectURL(anchor.href), 1000);
-    };
-    select.onchange = update;
+    toggles.onchange = major.onchange = update;
     update();
   }
 

@@ -3,6 +3,22 @@
 Goal: be the first and main resource for KFUPM students. Everything here is **planned, not built**.
 Ask the maintainer for details before starting any item.
 
+## Next to do
+
+In the order raised; nothing here is built yet.
+
+- [ ] Turn the six EE236 exam PDFs (terms 242 to 261) into interactive practice. The 242 one is headed EE 234.
+- [ ] Schedule planner.
+- [ ] Move the site to `kfupm.muaath.dev` before publicising it, because saved progress is tied to the address (see Domain below).
+- [ ] Get the syllabi for CHEM363 and COE406. COE406 is not in the course list yet.
+- [ ] Explain why some exam questions are pictures rather than text (asked for after the scheduler).
+
+## Reminders
+
+- [ ] SWE216: the term 242 quizzes, which the maintainer may upload.
+- [ ] EE201: the term 201 old final is explained in a YouTube video shared in the "الدرايف الشامل" group.
+- [ ] PHYS101 and PHYS102: collect grades and averages for each term from the Telegram the maintainer will share.
+
 ## Accounts and premium
 
 - Most things stay free and work without logging in.

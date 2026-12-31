@@ -1201,20 +1201,6 @@ def course_heatmap(by_department, statuses, departments):
     return f'<svg class="chart heatmap" viewBox="0 0 {width} {len(rows) * (cell + gap + 3)}" width="{width}" role="img" aria-label="Every course colored by status, one row per department">' + ''.join(parts) + '</svg>'
 
 
-def work_next_rows(courses, statuses, demand):
-    ranked = []
-    for cid, course in courses.items():
-        if special_course(course['title']):
-            continue
-        plans_needing, majors = demand.get(cid, (0, []))
-        status, missing = statuses[cid]
-        if not plans_needing or not missing:
-            continue
-        ranked.append((plans_needing * len(missing), plans_needing, majors, course, status, missing))
-    ranked.sort(key=lambda row: (-row[0], -row[1], row[3]['code']))
-    return ranked
-
-
 def completion_page(courses, departments, plans=(), majors=()):
     by_department = defaultdict(list)
     for course in courses.values():
@@ -1233,38 +1219,45 @@ def completion_page(courses, departments, plans=(), majors=()):
         f'<div><dt>{label}</dt><dd>{value:,}</dd></div>'
         for label, value in zip(labels, (total, syllabi, resources))
     )
-    rows = ''.join(
-        f'<tr><th scope="row"><span class="mini-code">{escape(code)}</span><small>{escape(departments[code])}</small></th>'
-        + ''.join(f'<td>{value}</td>' for value in counts(by_department[code])) + '</tr>'
-        for code in sorted(by_department)
-    )
-    headings = ''.join(f'<th scope="col">{label}</th>' for label in labels)
     status_counts = {key: sum(1 for status, _ in statuses.values() if status == key) for key in STATUS_KEYS}
     status_table = ''.join(f'<tr><th scope="row"><span class="swatch st-{key}"></span>{label}</th><td>{status_counts[key]}</td><td>{escape(rule)}</td></tr>' for key, label, rule in STATUSES)
     dept_rows = ''.join(
         f'<tr><th scope="row"><span class="mini-code">{escape(code)}</span></th>' + ''.join(f'<td>{sum(1 for course in by_department[code] if statuses[course["id"]][0] == key)}</td>' for key in STATUS_KEYS) + '</tr>'
         for code in sorted(by_department))
     dept_heads = ''.join(f'<th scope="col">{label}</th>' for _, label, _ in STATUSES)
-    ranked = work_next_rows(courses, statuses, demand)
     major_names = {major['id']: major['title'] for major in majors}
-    major_options = ''.join(f'<option value="{escape(mid)}">{escape(title)} ({escape(mid.upper())})</option>' for mid, title in sorted(major_names.items(), key=lambda item: item[1]))
-    next_rows = ''.join(
-        f'<tr data-majors="{" ".join(majors_for)}"><td class="rank"></td><th scope="row"><a href="../courses/{course["id"]}/">{course["code"]}</a><small>{escape(course["title"])}</small></th>'
-        f'<td>{STATUS_LABEL[status]}</td><td>{need}</td><td>{escape(", ".join(missing))}</td><td>{score}</td><td class="majors-cell">{escape(" ".join(mid.upper() for mid in majors_for))}</td></tr>'
-        for score, need, majors_for, course, status, missing in ranked)
+    major_options = ''.join(f'<option value="{escape(mid)}">{escape(title)}</option>' for mid, title in sorted(major_names.items(), key=lambda item: item[1]))
+    levels = defaultdict(list)
+    for cid, course in courses.items():
+        levels[course['number'][0]].append((course['code'], cid, course))
+    toggles = ''.join(f'<label><input type="checkbox" value="{level}" checked> Level {level}</label>' for level in sorted(levels))
+    blocks = ''
+    for level in sorted(levels):
+        tiles = ''.join(
+            f'<li data-status="{statuses[cid][0]}" data-majors="{" ".join(demand.get(cid, (0, []))[1])}">'
+            f'<a href="../courses/{cid}/" title="{escape(course["title"])}. {STATUS_LABEL[statuses[cid][0]]}'
+            f'{"; missing " + escape(", ".join(statuses[cid][1])) if statuses[cid][1] else ""}">'
+            f'<span class="swatch st-{statuses[cid][0]}"></span>{code}</a></li>'
+            for code, cid, course in sorted(levels[level], key=lambda item: item[:2]))
+        done = sum(statuses[cid][0] == 'complete' for _, cid, _ in levels[level])
+        blocks += (f'<div class="level-block" data-level="{level}"><h3>Level {level}</h3>'
+                   f'<p class="meta level-count">{done} of {len(levels[level])} complete</p><ul class="level-courses">{tiles}</ul></div>')
     return f'''<section class="page-intro" data-non-dev><h1>Developers only</h1><p>Archive completion is a maintainer view and is not available in the public site.</p></section>
 <div data-dev-only>
 <section class="page-intro"><h1>Archive completion</h1></section>
 <dl class="completion-summary">{cards}</dl>
 <p class="meta">Other resources include exams, quizzes, coursework, reading lists, and grade cutoffs. Syllabus totals count courses with their own PDF.</p>
+<section class="course-section completion-levels" aria-labelledby="by-level">
+<h2 id="by-level">By level</h2>
+<div class="setup-fields"><fieldset id="level-toggles"><legend>Levels</legend>{toggles}</fieldset><label><span>Major</span><select id="level-major"><option value="">All majors</option>{major_options}</select></label></div>
+<p id="level-total" aria-live="polite"></p>
+{legend_html()}
+{blocks}
+</section>
 <section class="course-section completion-status" aria-labelledby="by-status">
 <h2 id="by-status">Course status</h2>
 <div class="chart-row">{donut_svg(status_counts, total)}<div>{legend_html()}
 <div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Status</th><th scope="col">Courses</th><th scope="col">Rule</th></tr></thead><tbody>{status_table}</tbody></table></div></div></div>
-</section>
-<section class="course-section completion-breakdown" aria-labelledby="by-department">
-<h2 id="by-department">By department</h2>
-<div class="table-scroll" tabindex="0"><table class="stats-table"><thead><tr><th scope="col">Department</th>{headings}</tr></thead><tbody>{rows}</tbody></table></div>
 </section>
 <section class="course-section completion-charts" aria-labelledby="charts">
 <h2 id="charts">Status by department</h2>
@@ -1274,12 +1267,6 @@ def completion_page(courses, departments, plans=(), majors=()):
 <h2>Every course</h2>
 <p class="meta">Each square is a course; select one to open it. Rows are departments, largest first.</p>
 <div class="table-scroll chart-scroll" tabindex="0">{course_heatmap(by_department, statuses, departments)}</div>
-</section>
-<section class="course-section work-next" aria-labelledby="work-next" id="work-next-section">
-<h2 id="work-next">Work on next</h2>
-<p class="meta">Score = degree plans that name the course × number of gaps (syllabus, resources, description, interactive exam, chapter tags). {len(ranked)} courses have open gaps.</p>
-<div class="setup-fields"><label><span>Show courses for</span><select id="work-major"><option value="">All majors</option>{major_options}</select></label><button type="button" class="button quiet" id="work-csv">Download CSV</button></div>
-<div class="table-scroll" tabindex="0"><table class="stats-table" id="work-table"><thead><tr><th scope="col">#</th><th scope="col">Course</th><th scope="col">Status</th><th scope="col">Plans</th><th scope="col">Missing</th><th scope="col">Score</th><th scope="col">Majors</th></tr></thead><tbody>{next_rows}</tbody></table></div>
 </section>
 </div>'''
 

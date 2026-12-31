@@ -229,32 +229,24 @@ const practicePage='courses/ics108/exam/index.html';
 
   site=await open('completion/index.html');
   const totals=[...site.d.querySelectorAll('.completion-summary dd')].map(cell=>Number(cell.textContent.replaceAll(',','')));
-  const departmentTotals=[...site.d.querySelectorAll('.completion-breakdown tbody tr')].reduce((sums,row)=>
-    sums.map((sum,index)=>sum+Number(row.cells[index+1].textContent)),[0,0,0]);
-  assert.deepEqual(totals,departmentTotals);
   assert.ok(totals[0]>totals[1] && totals[1]>0 && totals[2]>0);
-  site.close();
-
-  site=await open('completion/index.html');
-  const workRows=()=>[...site.d.querySelectorAll('#work-table tbody tr')];
-  const allRows=workRows().length;
-  assert.ok(allRows>20);
-  assert.equal(workRows()[0].cells[0].textContent,'1');
-  change(site.w,site.d.getElementById('work-major'),'ise');
-  const iseRows=workRows().filter(row=>!row.hidden);
-  assert.ok(iseRows.length>0&&iseRows.length<allRows);
-  assert.ok(iseRows.every(row=>row.dataset.majors.split(' ').includes('ise')));
-  assert.deepEqual(iseRows.slice(0,3).map(row=>row.cells[0].textContent),['1','2','3']);
-  let csv='';
-  site.w.Blob=class{constructor(parts){csv=parts.join('')}};
-  site.w.URL.createObjectURL=()=>'blob:x';
-  site.w.URL.revokeObjectURL=()=>{};
-  site.w.HTMLAnchorElement.prototype.click=function(){site.w.downloaded=this.download};
-  site.d.getElementById('work-csv').click();
-  assert.equal(site.w.downloaded,'work-on-next-ise.csv');
-  const lines=csv.trim().split('\n');
-  assert.equal(lines[0],'"Rank","Course","Title","Status","Plans","Missing","Score","Majors"');
-  assert.equal(lines.length,iseRows.length+1);
+  const blocks=()=>[...site.d.querySelectorAll('.level-block')];
+  const shown=()=>blocks().filter(block=>!block.hidden).map(block=>block.dataset.level);
+  const summary=()=>site.d.getElementById('level-total').textContent;
+  const toggle=value=>{const box=site.d.querySelector(`#level-toggles input[value="${value}"]`);box.checked=!box.checked;box.dispatchEvent(new site.w.Event('change',{bubbles:true}));};
+  assert.deepEqual(shown(),['1','2','3','4']);
+  const all=summary();
+  toggle('3');toggle('4');
+  assert.deepEqual(shown(),['1','2']);
+  assert.notEqual(summary(),all);
+  const before=summary();
+  change(site.w,site.d.getElementById('level-major'),'ise');
+  assert.notEqual(summary(),before);
+  assert.ok(blocks()[0].querySelectorAll('li:not([hidden])').length<blocks()[0].querySelectorAll('li').length);
+  toggle('1');toggle('2');
+  assert.deepEqual(shown(),[]);
+  assert.equal(summary(),'Select at least one level.');
+  assert.equal(site.d.getElementById('work-table'),null);
   site.close();
 
   // Developer mode: completion page, its nav link, and archive notes are developer-only.

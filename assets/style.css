@@ -333,7 +333,17 @@ label > span:first-child { display: block; font-size: .87rem; margin-bottom: 4px
 .completion-summary > div { border: 1px solid var(--line); border-radius: 10px; padding: 13px 16px; background: var(--surface); }
 .completion-summary dt { color: var(--muted); }
 .completion-summary dd { margin: 0; font-size: 1.8rem; font-weight: 700; line-height: 1.2; }
-.completion-breakdown .stats-table :is(td, th):not(:first-child) { text-align: right; }
+#level-toggles { display: flex; flex-wrap: wrap; gap: 4px 16px; border: 0; margin: 0; padding: 0; }
+#level-toggles label { display: inline-flex; grid-template-columns: none; align-items: center; gap: 6px; min-height: 40px; white-space: nowrap; }
+#level-toggles input { width: auto; }
+#level-major { max-width: 100%; min-width: 0; }
+.completion-levels, .completion-status, .completion-charts { min-width: 0; }
+.completion-status .chart-row > div, .completion-status .table-scroll { min-width: 0; max-width: 100%; }
+.level-block { margin-top: 18px; }
+.level-block h3, .level-block p { margin: 0 0 4px; }
+.level-courses { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 6px; }
+.level-courses a { display: flex; align-items: center; gap: 6px; padding: 7px 9px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.level-courses li[hidden] { display: none; }
 .compare-group + .compare-group { margin-top: 14px; }
 .compare-group h3 { background: var(--tint); color: var(--accent); padding: 7px 9px; border-radius: 6px; }
 .compare-list { list-style: none; padding: 0; margin: 0; }
@@ -534,7 +544,6 @@ html[data-dev="1"] [data-non-dev] { display: none !important; }
 .chart-legend li { display: flex; align-items: center; gap: 6px; font-size: .92rem; }
 .swatch { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-inline-end: 6px; border: 1px solid var(--line); }
 .chart-legend .swatch { margin: 0; }
-.work-next tbody { counter-reset: none; }
 .majors-cell { font-size: .8rem; }
 
 /* Profile, My courses and the home strip */
