@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "[![The general solution of the linear differential equation x2 4 y + + 3xy = x is given by](assets/243_final/q01-prompt.2x.webp)](assets/243_final/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/243_final/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/243_final/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/243_final/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/243_final/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/243_final/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The solution of the exact differential equation 3x2y3 y4 dx 3x3y2 y4 4xy3 dy + + + + = 0 is given by](assets/243_final/q02-prompt.2x.webp)](assets/243_final/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/243_final/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/243_final/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/243_final/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/243_final/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/243_final/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![yy y 2 The general solution of the differential equation + = 0 is given by](assets/243_final/q03-prompt.2x.webp)](assets/243_final/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/243_final/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/243_final/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/243_final/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/243_final/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/243_final/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![∞ If y x = c xn is a power series solution about the ordinary point x = 0 of the n n=0 differential equation x2 − 1 y − 8xy + 20y = 0, then](assets/243_final/q04-prompt.2x.webp)](assets/243_final/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/243_final/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/243_final/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/243_final/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/243_final/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/243_final/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![The largest indicial root at x = 0 for the differential equation x2 2 x2 y 6xy − + − 6y = 0 is](assets/243_final/q05-prompt.2x.webp)](assets/243_final/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/243_final/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/243_final/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/243_final/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/243_final/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/243_final/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![The guaranteed radius of converges of the power series solution of the differential equation 3 − x2 y − xy + 9y = 0 about the ordinary point x = 0 is](assets/243_final/q06-prompt.2x.webp)](assets/243_final/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/243_final/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/243_final/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/243_final/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/243_final/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/243_final/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![If the recurrence relation of the Frobenius Series solution of the differential equation 1 4xy 2y + + y = 0 that corresponds to the indicial root r = is given by 2 −c c = n−1 , n = 1,2,3,..., then the](assets/243_final/q07-prompt.2x.webp)](assets/243_final/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/243_final/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/243_final/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/243_final/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/243_final/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/243_final/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![2 5 If A = , then eAt = 0 2](assets/243_final/q08-prompt.2x.webp)](assets/243_final/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/243_final/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/243_final/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/243_final/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/243_final/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/243_final/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![−4 2 A possible fundamental matrix of the system X = X is −3 1](assets/243_final/q09-prompt.2x.webp)](assets/243_final/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/243_final/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/243_final/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/243_final/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/243_final/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/243_final/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![0 X Consider the system = AX, X 0 = where A is a 2 × 2 matrix with −2 real entries. If A has an eigenvalue λ = 5 + 2i with corresponding eigenvector 1 K = , then x π = 1 − 2i](assets/243_final/q10-prompt.2x.webp)](assets/243_final/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/243_final/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/243_final/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/243_final/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/243_final/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/243_final/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![4 −1 −1 The general solution of X = 1 2 −1 X can be written as 1 −1 2 α 1 1 X = c 1 e2t + c β e3t + c 0 e3t. 1 2 3 1 0 γ Then α − β + 2γ =](assets/243_final/q11-prompt.2x.webp)](assets/243_final/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/243_final/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/243_final/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/243_final/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/243_final/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/243_final/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![If y = Ax2 + Bx + C is a particular solution of the differential equation p y − 2y + y = x2 + x, then A + B + C =](assets/243_final/q12-prompt.2x.webp)](assets/243_final/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/243_final/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/243_final/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/243_final/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/243_final/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/243_final/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![5 −4 1 0 For A = , if P is a diagonalizing matrix such that P−1AP = , 3 −2 0 2 then](assets/243_final/q13-prompt.2x.webp)](assets/243_final/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/243_final/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/243_final/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/243_final/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/243_final/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/243_final/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![The general solution of y 4 + 18y + 81y = 0 is given by](assets/243_final/q14-prompt.2x.webp)](assets/243_final/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/243_final/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/243_final/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/243_final/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/243_final/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/243_final/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![1 3 2 4 −1 −3 5 3 If the rank of the matrix is 2, then m = 2 6 5 9 3 9 6 m](assets/243_final/q15-prompt.2x.webp)](assets/243_final/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/243_final/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/243_final/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/243_final/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/243_final/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/243_final/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The three vectors v = 0,3,0 , v = A,2,1 and v = B,1,3 do not form a basis 1 2 3 for R3 if](assets/243_final/q16-prompt.2x.webp)](assets/243_final/q16-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 16](assets/243_final/q16-choice1.2x.webp)",
+      "![Choice 2 of question 16](assets/243_final/q16-choice2.2x.webp)",
+      "![Choice 3 of question 16](assets/243_final/q16-choice3.2x.webp)",
+      "![Choice 4 of question 16](assets/243_final/q16-choice4.2x.webp)",
+      "![Choice 5 of question 16](assets/243_final/q16-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If y x = u x cos 3x + u x sin 3x is a particular solution of the differential p 1 2 1 y equation + 9y = csc3x, then u π = 4 1](assets/243_final/q17-prompt.2x.webp)](assets/243_final/q17-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 17](assets/243_final/q17-choice1.2x.webp)",
+      "![Choice 2 of question 17](assets/243_final/q17-choice2.2x.webp)",
+      "![Choice 3 of question 17](assets/243_final/q17-choice3.2x.webp)",
+      "![Choice 4 of question 17](assets/243_final/q17-choice4.2x.webp)",
+      "![Choice 5 of question 17](assets/243_final/q17-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![4 2 X The general solution of the system = X is given by 3 −1](assets/243_final/q18-prompt.2x.webp)](assets/243_final/q18-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 18](assets/243_final/q18-choice1.2x.webp)",
+      "![Choice 2 of question 18](assets/243_final/q18-choice2.2x.webp)",
+      "![Choice 3 of question 18](assets/243_final/q18-choice3.2x.webp)",
+      "![Choice 4 of question 18](assets/243_final/q18-choice4.2x.webp)",
+      "![Choice 5 of question 18](assets/243_final/q18-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![4 Consider the nonhomogeneous system X = AX+ . If the general solution of −1 1 3 et, the associated homogeneous system is X = c +c then the particular c 1 1 2 2 solution X t at t = 1 equals to p](assets/243_final/q19-prompt.2x.webp)](assets/243_final/q19-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 19](assets/243_final/q19-choice1.2x.webp)",
+      "![Choice 2 of question 19](assets/243_final/q19-choice2.2x.webp)",
+      "![Choice 3 of question 19](assets/243_final/q19-choice3.2x.webp)",
+      "![Choice 4 of question 19](assets/243_final/q19-choice4.2x.webp)",
+      "![Choice 5 of question 19](assets/243_final/q19-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![3 −1 −1 The matrix A = 1 1 −2 has an eigenvalue λ = 2 of defect 2. If we choose 0 0 2 0 2I 3V 2I 2V V 3 = 0 such that A − 3 = 0 and A − 3 = 0, then the general 1 solution of the system X = AX is](assets/243_final/q20-prompt.2x.webp)](assets/243_final/q20-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 20](assets/243_final/q20-choice1.2x.webp)",
+      "![Choice 2 of question 20](assets/243_final/q20-choice2.2x.webp)",
+      "![Choice 3 of question 20](assets/243_final/q20-choice3.2x.webp)",
+      "![Choice 4 of question 20](assets/243_final/q20-choice4.2x.webp)",
+      "![Choice 5 of question 20](assets/243_final/q20-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  }
+]

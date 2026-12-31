@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![erx The sum of all values of r such that y = is a solution of the differential equation 3y 3y + − 4y = 0 is](assets/241_major1/q01-prompt.2x.webp)](assets/241_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/241_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/241_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/241_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/241_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/241_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![dy x2 The explicit particular solution of the initial-value problem +y = xy, y 1 = 2 dx is y x =](assets/241_major1/q02-prompt.2x.webp)](assets/241_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/241_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/241_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/241_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/241_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/241_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![2xy 9x3 The general solution of the linear differential equation −3y = is given by](assets/241_major1/q03-prompt.2x.webp)](assets/241_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/241_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/241_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/241_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/241_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/241_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A general solution of the exact differential equation 3x2 + 2y2 dx + 4xy + 6y2 dy = 0 is](assets/241_major1/q04-prompt.2x.webp)](assets/241_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/241_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/241_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/241_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/241_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/241_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![4 By making a suitable substitution, the differential equation xy +6y = 3xy can be 3 transformed into a linear differential equation](assets/241_major1/q05-prompt.2x.webp)](assets/241_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/241_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/241_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/241_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/241_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/241_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![By making a suitable substitution, the differential equation x4y = x3y−5y4 can be transformed into a separable differential equation](assets/241_major1/q06-prompt.2x.webp)](assets/241_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/241_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/241_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/241_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/241_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/241_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![100◦C 60◦C If a certain substance cools from to in 10 minutes when it is taken 20◦C, outside where the air temperature is then the temperature of the substance 40 minutes after it is taken outside is](assets/241_major1/q07-prompt.2x.webp)](assets/241_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/241_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/241_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/241_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/241_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/241_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![4 t+3 2, A particle is moving in a straight line with acceleration a t = and an initial position x 0 = 1, and an initial velocity v 0 = −1, then the position function x t of the particle is given by](assets/241_major1/q08-prompt.2x.webp)](assets/241_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/241_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/241_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/241_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/241_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/241_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![Find the constant A that makes the differential equation 1 1 Ax + 1 + dx + dy = 0 x2 y2 y3 exact.](assets/241_major1/q09-prompt.2x.webp)](assets/241_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/241_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/241_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/241_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/241_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/241_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A general solution of the differential equation x2y + 2xy = 12x3 is](assets/241_major1/q10-prompt.2x.webp)](assets/241_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/241_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/241_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/241_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/241_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/241_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![dy A general solution of the = x + y + 1 2 is dx](assets/241_major1/q11-prompt.2x.webp)](assets/241_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/241_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/241_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/241_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/241_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/241_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The solution of the system x − 2x − 4x + 8x = 0 1 2 3 4 2x + 3x + 6x + 9x = 0 1 2 3 4 3x + 5x + 4x + x = 0 1 2 3 4 is the set of all scalars multiples of a vector u where u =](assets/241_major1/q12-prompt.2x.webp)](assets/241_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/241_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/241_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/241_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/241_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/241_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![The value of k for which the vectors u = 1,4,5 , v = 4,2,k , w = −3,3,−1 of R3 are linearly dependent is](assets/241_major1/q13-prompt.2x.webp)](assets/241_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/241_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/241_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/241_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/241_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/241_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Which one of the following statements is TRUE about the subset V of R3 defined by V = x ,x ,x : x = 1 1 2 3 2](assets/241_major1/q14-prompt.2x.webp)](assets/241_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/241_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/241_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/241_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/241_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/241_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![R2. Let u = 4,5 , v = −2,7 , w = 8,29 be vectors in If w = au + bv, then a − b =](assets/241_major1/q15-prompt.2x.webp)](assets/241_major1/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/241_major1/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/241_major1/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/241_major1/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/241_major1/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/241_major1/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  }
+]

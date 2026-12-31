@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![1 1 3 3 0 −1 0 −2 −1 1 If the rank of the matrix is equal to 3, then α = 2 3 7 8 α −2 4 0 6 7](assets/251_major2/q01-prompt.2x.webp)](assets/251_major2/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/251_major2/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/251_major2/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/251_major2/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/251_major2/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/251_major2/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![A basis for the subspace of R3 consists of the line of intersection of the planes x − 4y + 7z = 0 and y = −z is given by v = α,−1,1 where α =](assets/251_major2/q02-prompt.2x.webp)](assets/251_major2/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/251_major2/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/251_major2/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/251_major2/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/251_major2/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/251_major2/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If the solution space of the system x − 2x − 3x − 16x = 0 1 2 3 4 2x − 4x + x + 17x = 0 1 2 3 4 x − 2x + 3x + 26x = 0 1 2 3 4 Consists of all linear combination of the vectors v = a,1,0,b and v = c,0,](assets/251_major2/q03-prompt.2x.webp)](assets/251_major2/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/251_major2/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/251_major2/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/251_major2/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/251_major2/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/251_major2/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If W x is the Wronkian of the functions f x = 2x + 3cosx, f x = 5cosx, f x = −3x, thenW x = 1 2 3](assets/251_major2/q04-prompt.2x.webp)](assets/251_major2/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/251_major2/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/251_major2/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/251_major2/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/251_major2/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/251_major2/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![If y x is the solution of the initial-value problem 1 D + 2 2y = 0, y 0 = 1, y 0 = −1, theny = 2](assets/251_major2/q05-prompt.2x.webp)](assets/251_major2/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/251_major2/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/251_major2/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/251_major2/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/251_major2/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/251_major2/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![The general solution of the differential equation D5 − 2D3 − 2D2 − 3D − 2 y = 0 is](assets/251_major2/q06-prompt.2x.webp)](assets/251_major2/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/251_major2/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/251_major2/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/251_major2/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/251_major2/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/251_major2/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![A linear homogeneous differential equation with real coefficients having the solutions xex, 5excos 3x is](assets/251_major2/q07-prompt.2x.webp)](assets/251_major2/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/251_major2/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/251_major2/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/251_major2/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/251_major2/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/251_major2/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![If y = Ax3+Bx2+Cx+D cosx+E sinx is a particular solution of the differential p equation y + 4y = 24 x2 + sinx , thenA + B + C + D + E =](assets/251_major2/q08-prompt.2x.webp)](assets/251_major2/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/251_major2/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/251_major2/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/251_major2/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/251_major2/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/251_major2/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![An appropriate form of a particular solution y for the non-homogeneous differential p equation D2 1 2y ex − = + sinx is given by y x = p](assets/251_major2/q09-prompt.2x.webp)](assets/251_major2/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/251_major2/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/251_major2/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/251_major2/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/251_major2/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/251_major2/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![Given that y = e−xcosx is a solution of the differential equation 9y 3 +11y +4y − 14y = 0. The general solution of the differential equation is](assets/251_major2/q10-prompt.2x.webp)](assets/251_major2/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/251_major2/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/251_major2/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/251_major2/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/251_major2/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/251_major2/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![A particular solution of the differential equation y 3y cos e−x − + 2y = is given byy x = p](assets/251_major2/q11-prompt.2x.webp)](assets/251_major2/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/251_major2/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/251_major2/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/251_major2/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/251_major2/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/251_major2/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![0 1 −1 The characteristic equation of the matrix −3 1 −3 is 1 −4 2](assets/251_major2/q12-prompt.2x.webp)](assets/251_major2/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/251_major2/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/251_major2/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/251_major2/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/251_major2/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/251_major2/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![5 0 An eigenvector associated with the eigenvalue λ = 5 of the matrix A = 4 −1 3 is where α = α](assets/251_major2/q13-prompt.2x.webp)](assets/251_major2/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/251_major2/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/251_major2/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/251_major2/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/251_major2/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/251_major2/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![If the characteristic polynomial of the matrix 0 3 1 A = 1 2 1 isp λ = − λ + 1 2 λ − 4 , 1 3 0 α β then a basis for the eigenspace of λ = −1 is v = 0 , v = −1 , where 1 2 −1 0 α + β =](assets/251_major2/q14-prompt.2x.webp)](assets/251_major2/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/251_major2/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/251_major2/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/251_major2/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/251_major2/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/251_major2/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![−1 3 If the matrix A = is diagonalizable with a diagonalizing matrix P and a −2 4 diagonal matrix D such that P−1AP = D, then](assets/251_major2/q15-prompt.2x.webp)](assets/251_major2/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/251_major2/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/251_major2/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/251_major2/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/251_major2/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/251_major2/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  }
+]

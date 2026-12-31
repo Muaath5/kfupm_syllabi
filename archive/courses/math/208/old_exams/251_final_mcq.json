@@ -1,0 +1,254 @@
+[
+  {
+    "question_text": "[![The general solution of the homogeneous differential equation x2dy y x + y dx − = 0 is](assets/251_final/q01-prompt.2x.webp)](assets/251_final/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/251_final/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/251_final/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/251_final/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/251_final/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/251_final/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The general solution of the exact differential equation ysec2 xy + sinx dx + xsec2 xy + siny dy = 0 is given by](assets/251_final/q02-prompt.2x.webp)](assets/251_final/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/251_final/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/251_final/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/251_final/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/251_final/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/251_final/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The general solution of the linear differential equation dy 3x3 lnx 2, xlnx − y = x 1, is given by dx](assets/251_final/q03-prompt.2x.webp)](assets/251_final/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/251_final/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/251_final/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/251_final/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/251_final/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/251_final/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The three vectors v = 2,−1,4 , v = 0,5,1 and v = 5,0,B of R3 are linearly 1 2 3 dependent if B =](assets/251_final/q04-prompt.2x.webp)](assets/251_final/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/251_final/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/251_final/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/251_final/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/251_final/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/251_final/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![1 4 5 2 −2 −8 −10 −4 The rank of the matrix is 3 12 15 6 0 0 3 0](assets/251_final/q05-prompt.2x.webp)](assets/251_final/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/251_final/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/251_final/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/251_final/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/251_final/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/251_final/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![By using the method of undetermined coefficients, a particular solution of the differential equation y + 4y + 3y = 8ex + 3e−2x is given by](assets/251_final/q06-prompt.2x.webp)](assets/251_final/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/251_final/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/251_final/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/251_final/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/251_final/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/251_final/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![A particular solution of the differential equation y + y = secxtanx is given by y x = p](assets/251_final/q07-prompt.2x.webp)](assets/251_final/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/251_final/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/251_final/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/251_final/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/251_final/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/251_final/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![3 −1 For the matrix A = , if P is a diagonalizing matrix such that −2 4 2 0 P−1AP = , then P = 0 5](assets/251_final/q08-prompt.2x.webp)](assets/251_final/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/251_final/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/251_final/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/251_final/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/251_final/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/251_final/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![The general solution of the differential equation y 6 + 2y 4 + y = 0 is given by](assets/251_final/q09-prompt.2x.webp)](assets/251_final/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/251_final/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/251_final/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/251_final/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/251_final/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/251_final/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![3 −1 The general solution of the system X = X is given by 1 1](assets/251_final/q10-prompt.2x.webp)](assets/251_final/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/251_final/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/251_final/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/251_final/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/251_final/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/251_final/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![−5 Consider the system X = AX, andX 0 = , where A is a 2 × 2 matrix 3 with real entries. If A has an eigenvalue λ = 2 + 2i with corresponding eigenvector −5 π K = , then X = 1 + 2i 2](assets/251_final/q11-prompt.2x.webp)](assets/251_final/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/251_final/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/251_final/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/251_final/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/251_final/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/251_final/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![2 −1 A possible fundamental matrix Φ t of the system X = X is 3 −2](assets/251_final/q12-prompt.2x.webp)](assets/251_final/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/251_final/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/251_final/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/251_final/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/251_final/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/251_final/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![0 3 1 The general solution of X = 1 2 1 X can be written as 1 3 0 1 3 γ X = c 1 e4t + c β e−t + c 0 e−t, 1 2 3 α 0 −1 then α + β + γ =](assets/251_final/q13-prompt.2x.webp)](assets/251_final/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/251_final/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/251_final/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/251_final/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/251_final/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/251_final/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![4 X Consider the non-homogeneous system = AX + . If the general solution −1 of the associated homogeneous system is 1 3 X = c + c et, c 1 2 1 2 then the value of the particular solution X −1 = p](assets/251_final/q14-prompt.2x.webp)](assets/251_final/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/251_final/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/251_final/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/251_final/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/251_final/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/251_final/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![The minimum radius of convergence of a power series solution of the differential x2 −2x+5 y +xy equation −y = 0 about the ordinary point x = −2 is equal to](assets/251_final/q15-prompt.2x.webp)](assets/251_final/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/251_final/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/251_final/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/251_final/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/251_final/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/251_final/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![∞ xn 2x+1 y +y If y = c is a power series solution of the differential equation = 0 n n=0 about the ordinary point x = 0, then the constants c are given according to the n recurrence relation:](assets/251_final/q16-prompt.2x.webp)](assets/251_final/q16-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 16](assets/251_final/q16-choice1.2x.webp)",
+      "![Choice 2 of question 16](assets/251_final/q16-choice2.2x.webp)",
+      "![Choice 3 of question 16](assets/251_final/q16-choice3.2x.webp)",
+      "![Choice 4 of question 16](assets/251_final/q16-choice4.2x.webp)",
+      "![Choice 5 of question 16](assets/251_final/q16-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![∞ xn+r 2xy −y If y = c is a series solution for the differential equation +2y = 0 n n=0 about x = 0, then the non-integer indicial root is equal to](assets/251_final/q17-prompt.2x.webp)](assets/251_final/q17-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 17](assets/251_final/q17-choice1.2x.webp)",
+      "![Choice 2 of question 17](assets/251_final/q17-choice2.2x.webp)",
+      "![Choice 3 of question 17](assets/251_final/q17-choice3.2x.webp)",
+      "![Choice 4 of question 17](assets/251_final/q17-choice4.2x.webp)",
+      "![Choice 5 of question 17](assets/251_final/q17-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![5 k 3 k − + 2 2 If c = 0, c = c , k ≥ 1, is the recurrence relation corresponding 0 k 2k 2k + 1 k−1 1 to the indicial root r = in the series solution of the differential equation 2 x 4 − x y + 2 − x y](assets/251_final/q18-prompt.2x.webp)](assets/251_final/q18-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 18](assets/251_final/q18-choice1.2x.webp)",
+      "![Choice 2 of question 18](assets/251_final/q18-choice2.2x.webp)",
+      "![Choice 3 of question 18](assets/251_final/q18-choice3.2x.webp)",
+      "![Choice 4 of question 18](assets/251_final/q18-choice4.2x.webp)",
+      "![Choice 5 of question 18](assets/251_final/q18-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![3 4 If A = , then eAt = 0 3](assets/251_final/q19-prompt.2x.webp)](assets/251_final/q19-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 19](assets/251_final/q19-choice1.2x.webp)",
+      "![Choice 2 of question 19](assets/251_final/q19-choice2.2x.webp)",
+      "![Choice 3 of question 19](assets/251_final/q19-choice3.2x.webp)",
+      "![Choice 4 of question 19](assets/251_final/q19-choice4.2x.webp)",
+      "![Choice 5 of question 19](assets/251_final/q19-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![1 1 2 1 If K = a is an eigenvector with eigenvalue λ = 0 of A = 6 −1 0 , −13 −1 −2 −1 then a =](assets/251_final/q20-prompt.2x.webp)](assets/251_final/q20-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 20](assets/251_final/q20-choice1.2x.webp)",
+      "![Choice 2 of question 20](assets/251_final/q20-choice2.2x.webp)",
+      "![Choice 3 of question 20](assets/251_final/q20-choice3.2x.webp)",
+      "![Choice 4 of question 20](assets/251_final/q20-choice4.2x.webp)",
+      "![Choice 5 of question 20](assets/251_final/q20-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![1 a −1 If X = e−3t/2 is a solution of the system X = X, then a = 4 2 1 −1](assets/251_final/q21-prompt.2x.webp)](assets/251_final/q21-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 21](assets/251_final/q21-choice1.2x.webp)",
+      "![Choice 2 of question 21](assets/251_final/q21-choice2.2x.webp)",
+      "![Choice 3 of question 21](assets/251_final/q21-choice3.2x.webp)",
+      "![Choice 4 of question 21](assets/251_final/q21-choice4.2x.webp)",
+      "![Choice 5 of question 21](assets/251_final/q21-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![R3 Consider the subspace S of defined by S = x,y,z y = −z . A basis of S consists of the vector s](assets/242_major2/q01-prompt.2x.webp)](assets/242_major2/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/242_major2/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/242_major2/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/242_major2/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/242_major2/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/242_major2/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If the solution space of the system x + 3x − 4x − 8x + 6x = 0 1 2 3 4 5 x + 2x + x + 3x = 0 1 3 4 5 2x + 7x − 10x − 19x + 13x = 0 1 2 3 4 5 consists of all linear combination of the three vectors u = ](assets/242_major2/q02-prompt.2x.webp)](assets/242_major2/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/242_major2/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/242_major2/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/242_major2/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/242_major2/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/242_major2/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![1 2 3 The rank of the matrix 1 5 −9 is equal to 2 5 2](assets/242_major2/q03-prompt.2x.webp)](assets/242_major2/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/242_major2/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/242_major2/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/242_major2/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/242_major2/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/242_major2/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If W x is the Wronskian of the functions x2, f x = x, g x = xlnx, h x = thenW x =](assets/242_major2/q04-prompt.2x.webp)](assets/242_major2/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/242_major2/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/242_major2/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/242_major2/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/242_major2/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/242_major2/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![If y x is the solution of the initial-value problem y 4y y 0 − + 3y = 0, y 0 = 7, = 11, theny 1 =](assets/242_major2/q05-prompt.2x.webp)](assets/242_major2/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/242_major2/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/242_major2/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/242_major2/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/242_major2/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/242_major2/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![The general solution of the differential equation 3y 7y 7y − − + 3y = 0 is](assets/242_major2/q06-prompt.2x.webp)](assets/242_major2/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/242_major2/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/242_major2/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/242_major2/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/242_major2/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/242_major2/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![A linear homogeneous constant-coefficient differential equation which has the general solution Ae3x Bxe3x y x = + + C cos4x + Dsin4x is](assets/242_major2/q07-prompt.2x.webp)](assets/242_major2/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/242_major2/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/242_major2/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/242_major2/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/242_major2/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/242_major2/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![If y = A + Bx + Cx2 is a particular solution of the differential equation p 5y + 4y + 3y = 2 + x2, then 27A + 9B + 3C =](assets/242_major2/q08-prompt.2x.webp)](assets/242_major2/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/242_major2/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/242_major2/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/242_major2/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/242_major2/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/242_major2/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![An appropriate form of a particular solution y for the non-homogeneous differential p 2 3 D2 x2e2x equation D − + 9 = + xsin3x is given by y x = p](assets/242_major2/q09-prompt.2x.webp)](assets/242_major2/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/242_major2/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/242_major2/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/242_major2/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/242_major2/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/242_major2/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![A particular solution of the differential equation y + y = tanx is given by y x = p](assets/242_major2/q10-prompt.2x.webp)](assets/242_major2/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/242_major2/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/242_major2/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/242_major2/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/242_major2/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/242_major2/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![3 0 0 The characteristic polynomial of the matrix −4 6 2 is p λ = 16 −15 −5](assets/242_major2/q11-prompt.2x.webp)](assets/242_major2/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/242_major2/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/242_major2/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/242_major2/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/242_major2/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/242_major2/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![An eigenvector associated with the eigenvalue λ = 3 of the matrix 4 −2 a A = is where a = 1 1 1](assets/242_major2/q12-prompt.2x.webp)](assets/242_major2/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/242_major2/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/242_major2/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/242_major2/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/242_major2/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/242_major2/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![5 −6 3 If the characteristic polynomial of the matrix A = 6 −7 3 is 6 −6 2 p λ = − λ + 1 2 λ − 2 , then a basis for the eigenspace of λ = −1 is 1 −1 v = α and v = 0 , where α + β = 1 2 0 β](assets/242_major2/q13-prompt.2x.webp)](assets/242_major2/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/242_major2/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/242_major2/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/242_major2/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/242_major2/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/242_major2/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![5 −6 If the matrix A = is diagonalizable with a diagonalizing matrix P and a 2 −2 P−1AP diagonal matrix D such that = D, then](assets/242_major2/q14-prompt.2x.webp)](assets/242_major2/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/242_major2/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/242_major2/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/242_major2/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/242_major2/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/242_major2/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![e4x y 8y Given that y = is a solution of the differential equation − − 32y = 0. The general solution of the differential equation is](assets/242_major2/q15-prompt.2x.webp)](assets/242_major2/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/242_major2/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/242_major2/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/242_major2/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/242_major2/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/242_major2/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  }
+]

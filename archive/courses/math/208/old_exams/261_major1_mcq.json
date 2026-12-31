@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![Suppose y = Cemx is a solution of the di↵erential equation y + y 6y = 0. 00 0 If y 0 = 2 and lim y x = 0, then y is x](assets/261_major1/q01-prompt.2x.webp)](assets/261_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/261_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/261_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/261_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/261_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/261_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A particle moves along a straight line with acceleration 1 a t = , t 0. t2 If s t denotes the position of the particle, s 1 = 0, and s 1 = 1, then s t is 0](assets/261_major1/q02-prompt.2x.webp)](assets/261_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/261_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/261_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/261_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/261_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/261_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The solution of the initial-value problem dy 1 + sinx = , y 0 = 2, dx y 1 is](assets/261_major1/q03-prompt.2x.webp)](assets/261_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/261_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/261_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/261_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/261_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/261_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A hot cup of co↵ee is placed in a room whose temperature is 25 C. The temperature of the co↵ee is initially 85 C, and after 10 minutes it is 55 C. Using Newton’s law of cooling, the temperature T t af](assets/261_major1/q04-prompt.2x.webp)](assets/261_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/261_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/261_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/261_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/261_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/261_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The solution of the initial-value problem x2 xex, + 1 y + 2xy = y 0 = 1 0 is](assets/261_major1/q05-prompt.2x.webp)](assets/261_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/261_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/261_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/261_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/261_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/261_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A one-parameter family of solutions of the d↵ierential equation y = 4x2 + 4xy y2 + 2 0 is given by](assets/261_major1/q06-prompt.2x.webp)](assets/261_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/261_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/261_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/261_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/261_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/261_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A general nonzero solution of the d↵ierential equation x2y 3y2 = xy + 0 is](assets/261_major1/q07-prompt.2x.webp)](assets/261_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/261_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/261_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/261_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/261_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/261_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![By an appropriate substitution, the Bernoulli equation x3 x 3 y2y + 5 3 y5 = 0 p p can be transformed into the linear equation](assets/261_major1/q08-prompt.2x.webp)](assets/261_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/261_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/261_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/261_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/261_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/261_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A general nonzero solution of the d↵ierential equation y3e 2x 2xy + = 2xy 0 is given by](assets/261_major1/q09-prompt.2x.webp)](assets/261_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/261_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/261_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/261_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/261_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/261_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![If k 0 = 2 and the di↵erential equation 5x4y2 2x5y 2ycos2x + dx + k x + dy = 0 is exact, then k x is](assets/261_major1/q10-prompt.2x.webp)](assets/261_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/261_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/261_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/261_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/261_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/261_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The general solution of the di↵erential equation y x3 + dx + y2 + lnx dy = 0 x ⇣ ⌘ is](assets/261_major1/q11-prompt.2x.webp)](assets/261_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/261_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/261_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/261_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/261_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/261_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![If a nonconstant solution of the di↵erential equation 2 yy 00 = y 0 + y 0 has tangent line y = 2x + 1 at x = 0, then the solution is given by](assets/261_major1/q12-prompt.2x.webp)](assets/261_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/261_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/261_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/261_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/261_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/261_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![If 1 1 1 0 0 a + b + c + d = , 2 1 0 1 0 and every solution a,b,c,d can be written in the form s 1,0,p,q + t 0,1,r,l , p + r then the value of is q + l](assets/261_major1/q13-prompt.2x.webp)](assets/261_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/261_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/261_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/261_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/261_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/261_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![Which one of the following subsets is a subspace of R 4?](assets/261_major1/q14-prompt.2x.webp)](assets/261_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/261_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/261_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/261_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/261_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/261_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The vectors u = 1,0,k , v = 0,1,1 , and w = 4 k,1,4 in R 3 are linearly independent when](assets/261_major1/q15-prompt.2x.webp)](assets/261_major1/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/261_major1/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/261_major1/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/261_major1/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/261_major1/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/261_major1/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  }
+]

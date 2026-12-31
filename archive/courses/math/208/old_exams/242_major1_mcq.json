@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![R4? Which one of the following subsets is a subspace of](assets/242_major1/q01-prompt.2x.webp)](assets/242_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/242_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/242_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/242_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/242_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/242_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The solution space of the system x − 3x − 7x − 10x = 0 1 2 3 4 x + x + 9x + 2x = 0 1 2 3 4 x − 2x − 3x − 7x = 0 1 2 3 4 is the set of all linear combinations of the form su + tv, where s and t are rea](assets/242_major1/q02-prompt.2x.webp)](assets/242_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/242_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/242_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/242_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/242_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/242_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If the vectors u = 3,−4,5 , and v = 1,−2,3 , and w = 6,−8,a are linearly dependent, then a =](assets/242_major1/q03-prompt.2x.webp)](assets/242_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/242_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/242_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/242_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/242_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/242_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Let u = 2,7 , v= 3,8 and t = 0,5 . If t = au + bv, then a + b =](assets/242_major1/q04-prompt.2x.webp)](assets/242_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/242_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/242_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/242_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/242_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/242_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![x2y 2xy 12x3 The general solution of the differential equation + = is y = A and B are real numbers](assets/242_major1/q05-prompt.2x.webp)](assets/242_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/242_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/242_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/242_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/242_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/242_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![By using a suitable substitution, we can transform the differential equation 3xy2y 3x4 y3 = + into the linear differential equation](assets/242_major1/q06-prompt.2x.webp)](assets/242_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/242_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/242_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/242_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/242_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/242_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![dy A general solution of the homogeneous differential equation 2xy = 4x2 +3y2 is dx where c is a constant](assets/242_major1/q07-prompt.2x.webp)](assets/242_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/242_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/242_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/242_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/242_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/242_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A general solution of the exact differential equation yexy dx xexy dy 1 + + 2y + = 0 where c is constant is](assets/242_major1/q08-prompt.2x.webp)](assets/242_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/242_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/242_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/242_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/242_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/242_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![2xy 9x3 The general solution of the differential equation − 3y = is where c is a constant](assets/242_major1/q09-prompt.2x.webp)](assets/242_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/242_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/242_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/242_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/242_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/242_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The solution of the initial-value problem dy π 1 = y2sinx − y2cosx, y = dx 2 3 is](assets/242_major1/q10-prompt.2x.webp)](assets/242_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/242_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/242_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/242_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/242_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/242_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![When sugar is dissolved in water, the amount A that remains undissolved after t dA minutes satisfies the differential equation = −kA k 0 . If 25% of the sugar dt dissolves after 1 minute, how long doe](assets/242_major1/q11-prompt.2x.webp)](assets/242_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/242_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/242_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/242_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/242_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/242_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![1 If the acceleration of a particle is a t = , the initial velocity is v = 0, and 0 t + 1 3 the initial position is x 0 = 0, then x 1 =](assets/242_major1/q12-prompt.2x.webp)](assets/242_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/242_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/242_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/242_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/242_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/242_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![1 dy Given that y = is a family of solutions of the differential equation = y2. c − x dx The largest interval of existence of the solution for the initial-value problem dy y2 = dx y 1 = 2 is](assets/242_major1/q13-prompt.2x.webp)](assets/242_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/242_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/242_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/242_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/242_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/242_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![If we substitute y = erx into the differential equation 5y − 6y − y = 0, then the product of all values of r is](assets/242_major1/q14-prompt.2x.webp)](assets/242_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/242_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/242_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/242_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/242_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/242_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![If the differential equation 6x2 x2 + kxy dx + − 6y dy = 0 is an exact differential equation, then k =](assets/242_major1/q15-prompt.2x.webp)](assets/242_major1/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/242_major1/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/242_major1/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/242_major1/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/242_major1/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/242_major1/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  }
+]

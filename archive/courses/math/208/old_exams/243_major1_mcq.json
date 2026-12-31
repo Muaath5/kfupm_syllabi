@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![If the differential equation 5x4 4x3y3 dx kx4y2 dy − + 5 + = 0 is an exact differential equation, then k =](assets/243_major1/q01-prompt.2x.webp)](assets/243_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/243_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/243_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/243_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/243_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/243_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The sum of all values of r such that y = xr is a solution of the differential equation 3x2y + 6xy + y = 0 is](assets/243_major1/q02-prompt.2x.webp)](assets/243_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/243_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/243_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/243_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/243_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/243_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![If the acceleration of a particle is a t = 18cos 3t , the initial velocity is v = 4, and 0 π the initial position is x = −7, then x = 0 2](assets/243_major1/q03-prompt.2x.webp)](assets/243_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/243_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/243_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/243_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/243_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/243_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A culture initially has P number of bacteria. At t = 1 hour the number of bacteria 0 3 is measured to be P . If the rate of growth is proportional to the number of bacteria 0 2 P t present at time t, ](assets/243_major1/q04-prompt.2x.webp)](assets/243_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/243_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/243_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/243_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/243_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/243_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![xy x3cosx The general solution of the linear differential equation = 2y + is given by](assets/243_major1/q05-prompt.2x.webp)](assets/243_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/243_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/243_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/243_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/243_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/243_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A general solution of the exact differential equation e2y 2xe2y − ycos xy dx + − xcos xy + 2y dy = 0 is](assets/243_major1/q06-prompt.2x.webp)](assets/243_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/243_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/243_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/243_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/243_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/243_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The solution of the initial-value problem dy x2 − 9 = 12y, y 0 = 4 dx is](assets/243_major1/q07-prompt.2x.webp)](assets/243_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/243_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/243_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/243_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/243_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/243_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![By making a suitable substitution, the differential equation xy = y+ x2 + y2 can be transformed into a separable differential equation](assets/243_major1/q08-prompt.2x.webp)](assets/243_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/243_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/243_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/243_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/243_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/243_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![x2y +2xy 5y4 By making a suitable substitution, the differential equation = can be transformed into a linear differential equation](assets/243_major1/q09-prompt.2x.webp)](assets/243_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/243_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/243_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/243_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/243_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/243_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A general solution of the differential equation y = 9x + 4y 2 is given by](assets/243_major1/q10-prompt.2x.webp)](assets/243_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/243_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/243_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/243_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/243_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/243_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![R4? Which one of the following subset is a subspace of](assets/243_major1/q11-prompt.2x.webp)](assets/243_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/243_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/243_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/243_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/243_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/243_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The value of k for which the vector u = 1,0,2 , v = −1,2,k and w = 0,9,3 of R3 are linearly dependent is](assets/243_major1/q12-prompt.2x.webp)](assets/243_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/243_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/243_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/243_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/243_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/243_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The solution space of the system x − 2x + 2x + x = 0 1 2 3 4 x − x + 2x + 5x = 0 1 2 3 4 x − 4x + 2x − 7x = 0 1 2 3 4 is the set of all linear combinations of the form su + tv, where s and t are real ](assets/243_major1/q13-prompt.2x.webp)](assets/243_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/243_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/243_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/243_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/243_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/243_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![R3. Let v = 2,5,−4 and w = 1,−2,−3 be two vectors in Find v − 2w](assets/243_major1/q14-prompt.2x.webp)](assets/243_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/243_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/243_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/243_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/243_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/243_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![R2. Let u = 2,3 , v = −4,5 , w = −16,42 be vectors in If w = au + bv, then a + b =](assets/243_major1/q15-prompt.2x.webp)](assets/243_major1/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/243_major1/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/243_major1/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/243_major1/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/243_major1/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/243_major1/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  }
+]

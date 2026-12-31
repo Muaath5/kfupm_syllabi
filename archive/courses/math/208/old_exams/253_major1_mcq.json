@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![R3 If the vectors u = 1,k,2 , v = 2,2,0 , and w = 1,2,−2 in are linearly dependent, then k =](assets/253_major1/q01-prompt.2x.webp)](assets/253_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/253_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/253_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/253_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/253_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/253_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If y = y x is the solution of the initial value problem 2 + sinx dy = −cosx, y 0 = 1, y + 1 dx π then y equals 2](assets/253_major1/q02-prompt.2x.webp)](assets/253_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/253_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/253_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/253_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/253_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/253_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![If the function g x with g 0 = 1 makes the differential equation e2x g x − xcos xy dy = + ycos xy dx an exact differential equation, then g x =](assets/253_major1/q03-prompt.2x.webp)](assets/253_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/253_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/253_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/253_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/253_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/253_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A general solution of the exact differential equation 2x 3y2 2y x2 1 − dx + − + √ dy = 0 y x4 x3 y2 y is](assets/253_major1/q04-prompt.2x.webp)](assets/253_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/253_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/253_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/253_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/253_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/253_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The general solution of the differential equation dy + ycotx = sinx, 0 x πis dx](assets/253_major1/q05-prompt.2x.webp)](assets/253_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/253_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/253_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/253_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/253_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/253_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![10◦ A thermometer with an initial reading of is brought into a room maintained at a constant temperature of 30◦. If the thermometer reads 20◦ after 2 minutes, what is the total time required for the t](assets/253_major1/q06-prompt.2x.webp)](assets/253_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/253_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/253_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/253_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/253_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/253_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![x2 y2 dx x2dy The general solution of the differential equation + 3xy + − = 0 is given by](assets/253_major1/q07-prompt.2x.webp)](assets/253_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/253_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/253_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/253_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/253_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/253_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![xy y The general solution of the differential equation + = 4x, x 0 is given by](assets/253_major1/q08-prompt.2x.webp)](assets/253_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/253_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/253_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/253_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/253_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/253_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The solution of the initial-value problem dy 1 y2lnx, x − y = y 1 = dx 2 is given by](assets/253_major1/q09-prompt.2x.webp)](assets/253_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/253_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/253_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/253_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/253_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/253_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The sum of all values of m for which y = xm is a solution of the differential equation x2y − 7xy + 15y = 0 is](assets/253_major1/q10-prompt.2x.webp)](assets/253_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/253_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/253_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/253_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/253_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/253_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![dy By using an appropriate substitution, the differential equation = 1+ y − 4x + 1 dx transforms into the separable differential equation](assets/253_major1/q11-prompt.2x.webp)](assets/253_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/253_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/253_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/253_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/253_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/253_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![R4? Which one of the following subsets is a subspace of](assets/253_major1/q12-prompt.2x.webp)](assets/253_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/253_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/253_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/253_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/253_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/253_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If the solution space of the system x − 2x + x + x = 0 1 2 3 4 x − 2x + 2x − x = 0 1 2 3 4 is the set of all linear combination of the form su + tv,, where s and t are real numbers and a 2 u = a,b,0,0](assets/253_major1/q13-prompt.2x.webp)](assets/253_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/253_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/253_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/253_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/253_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/253_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The solution of the linear differential equation dy y = is given by dx 2ylny + y − x](assets/253_major1/q14-prompt.2x.webp)](assets/253_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/253_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/253_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/253_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/253_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/253_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![1 If a particle is moving in a straight line with an acceleration a t = √ , initial- 1 − t2 position x 0 = 1, and an initial velocity v 0 = 0, then the position of the particle at any time t is given ](assets/253_major1/q15-prompt.2x.webp)](assets/253_major1/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/253_major1/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/253_major1/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/253_major1/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/253_major1/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/253_major1/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  }
+]

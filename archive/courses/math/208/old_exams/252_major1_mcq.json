@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![The sum of all real values of m that makes the equation 1 mx2y y3 dx x2 3xy2 m3x3 dy + 2xy − + − + = 0 3 an Exact differential equation is equal to](assets/252_major1/q01-prompt.2x.webp)](assets/252_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/252_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/252_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/252_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/252_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/252_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The general solution of the exact differential equation 2x + y2exy dx + exy + xyexy dy = 0 is](assets/252_major1/q02-prompt.2x.webp)](assets/252_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/252_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/252_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/252_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/252_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/252_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![dy −2y The general solution of the differential equation x = y+4xe for x = 0 is given x dx by](assets/252_major1/q03-prompt.2x.webp)](assets/252_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/252_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/252_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/252_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/252_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/252_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![By using a suitable substitution, we can transform the differential equation 2 y + y = 4x3y4 into the linear differential equation x](assets/252_major1/q04-prompt.2x.webp)](assets/252_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/252_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/252_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/252_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/252_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/252_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![2−cosx y +ysinx The solution of the initial-value problem = 2+cosx, y 0 = 0 is](assets/252_major1/q05-prompt.2x.webp)](assets/252_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/252_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/252_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/252_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/252_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/252_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The order of the differential equation y 2x y 4 x2 y 6 + + = 0 is](assets/252_major1/q06-prompt.2x.webp)](assets/252_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/252_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/252_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/252_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/252_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/252_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![dy 1 − y2 The general solution of the differential equation = x for x 1 and dx 1 − x2 y 1 is given by](assets/252_major1/q07-prompt.2x.webp)](assets/252_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/252_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/252_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/252_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/252_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/252_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![By using a suitable substitution, we can transform the differential equation yy + y 2 = 0 into the separable differential equation](assets/252_major1/q08-prompt.2x.webp)](assets/252_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/252_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/252_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/252_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/252_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/252_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![emx All values of m such that y = is a solution of the differential equation y 6y − − 7y = 0 are](assets/252_major1/q09-prompt.2x.webp)](assets/252_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/252_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/252_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/252_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/252_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/252_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The sum of all real values of k for which the vectors v = 2,3,0 , v = 4,k,4 , v = −1,1,k 1 2 3 R3 do not form a basis for is](assets/252_major1/q10-prompt.2x.webp)](assets/252_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/252_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/252_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/252_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/252_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/252_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![A particle is moving in a straight line with acceleration a t = ln 5t and 1 4 1 an initial velocity v = . The velocity at any time t is given by 5 5 5](assets/252_major1/q11-prompt.2x.webp)](assets/252_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/252_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/252_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/252_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/252_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/252_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![R3 Which one of the following statements is true about the subset V of defined by V = x , x , x : x = x + x ? 1 2 3 3 1 2](assets/252_major1/q12-prompt.2x.webp)](assets/252_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/252_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/252_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/252_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/252_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/252_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The solution of the system x + 3x + 3x + 3x = 0 1 2 3 4 2x + 7x + 5x − x = 0 1 2 3 4 2x + 7x + 4x − 4x = 0 1 2 3 4 a is the set of all scalars multiples of a vector u where u = a,b,c,d , then = c](assets/252_major1/q13-prompt.2x.webp)](assets/252_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/252_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/252_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/252_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/252_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/252_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "[![The general solution of the differential equation dy x + y + 2 = dx 2x + 2y − 1 is given by](assets/252_major1/q14-prompt.2x.webp)](assets/252_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/252_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/252_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/252_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/252_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/252_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A certain radioactive substance decomposes at a rate directly proportional to the quantity of the substance present. If 50% of a certain quantity has decomposed in 20 years, how many years will it tak](assets/252_major1/q15-prompt.2x.webp)](assets/252_major1/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/252_major1/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/252_major1/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/252_major1/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/252_major1/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/252_major1/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  }
+]

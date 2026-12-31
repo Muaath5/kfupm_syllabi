@@ -1,0 +1,242 @@
+[
+  {
+    "question_text": "[![If y x is the solution of the initial value problem dy 6e2x−y, = y 0 = 0, dx then y ln2 =](assets/233_final/q01-prompt.2x.webp)](assets/233_final/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/233_final/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/233_final/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/233_final/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/233_final/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/233_final/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The solution of the linear differential equation xy = 2y + x3e−x is](assets/233_final/q02-prompt.2x.webp)](assets/233_final/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/233_final/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/233_final/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/233_final/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/233_final/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/233_final/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The solution of the exact differential equation y x + y + lny dx + + x + lnx dy = 0 x y is](assets/233_final/q03-prompt.2x.webp)](assets/233_final/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/233_final/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/233_final/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/233_final/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/233_final/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/233_final/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![By making a suitable substitution, the differential equation y = 9x + 4y 2 can be transformed into a separable differential equation](assets/233_final/q04-prompt.2x.webp)](assets/233_final/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/233_final/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/233_final/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/233_final/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/233_final/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/233_final/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![R3. Let u = 7,−6,4,5 , v = 3,−3,2,3 and w = 1,0,0,−1 be three vectors in If w = c u + c v, then c + c = 1 2 1 2](assets/233_final/q05-prompt.2x.webp)](assets/233_final/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/233_final/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/233_final/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/233_final/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/233_final/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/233_final/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![1 −3 −9 −5 If the rank of the matrix A = 2 1 K 11 is 2, then K = 1 3 3 13](assets/233_final/q06-prompt.2x.webp)](assets/233_final/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/233_final/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/233_final/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/233_final/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/233_final/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/233_final/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The general solution of the differential equation 2 2 D2 D − 1 D + + 9 y = 0 is given by](assets/233_final/q07-prompt.2x.webp)](assets/233_final/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/233_final/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/233_final/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/233_final/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/233_final/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/233_final/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![An appropriate form of particular solution of the differential equation y − 2y + 2y = exsinx is](assets/233_final/q08-prompt.2x.webp)](assets/233_final/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/233_final/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/233_final/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/233_final/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/233_final/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/233_final/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![5 −6 If the matrix A = is diagonalizable with a diagonalizing matrix P and a 2 −2 diagonal matrix D such that P−1AP = D, then](assets/233_final/q09-prompt.2x.webp)](assets/233_final/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/233_final/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/233_final/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/233_final/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/233_final/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/233_final/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![Using variation of parameters, the differential equation 1 y + 9y = csc 3x has particular solution 4 y x = u x cos 3x + u x sin 3x . Then u x = p 1 2 1](assets/233_final/q10-prompt.2x.webp)](assets/233_final/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/233_final/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/233_final/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/233_final/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/233_final/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/233_final/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![1 2 1 The matrix A = 6 −1 0 has −1 −2 −1](assets/233_final/q11-prompt.2x.webp)](assets/233_final/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/233_final/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/233_final/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/233_final/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/233_final/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/233_final/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![∞ xn If y = c is a power series solution about the ordinary point x = 0 of the n n=0 y differential equation + xy = 0, then the coefficients c satisfy n](assets/233_final/q12-prompt.2x.webp)](assets/233_final/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/233_final/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/233_final/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/233_final/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/233_final/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/233_final/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![3xy +y −y The sum of the indicial roots at x = 0 for the differential equation = 0 is](assets/233_final/q13-prompt.2x.webp)](assets/233_final/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/233_final/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/233_final/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/233_final/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/233_final/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/233_final/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![1 2 The general solution of the system X = X is given by 4 3](assets/233_final/q14-prompt.2x.webp)](assets/233_final/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/233_final/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/233_final/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/233_final/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/233_final/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/233_final/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![0 cost −sint Let F t = , eAt = . A particular solution for the system 1 sint cost X = AX + F t is](assets/233_final/q15-prompt.2x.webp)](assets/233_final/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/233_final/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/233_final/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/233_final/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/233_final/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/233_final/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![The guaranteed radius of convergence of the power series solution of the differential y 4xy equation + + 2y = 0 about the ordinary point x = 0 is](assets/233_final/q16-prompt.2x.webp)](assets/233_final/q16-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 16](assets/233_final/q16-choice1.2x.webp)",
+      "![Choice 2 of question 16](assets/233_final/q16-choice2.2x.webp)",
+      "![Choice 3 of question 16](assets/233_final/q16-choice3.2x.webp)",
+      "![Choice 4 of question 16](assets/233_final/q16-choice4.2x.webp)",
+      "![Choice 5 of question 16](assets/233_final/q16-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "11"
+  },
+  {
+    "question_text": "[![1 −4 A general solution of the system X = X is 4 9](assets/233_final/q17-prompt.2x.webp)](assets/233_final/q17-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 17](assets/233_final/q17-choice1.2x.webp)",
+      "![Choice 2 of question 17](assets/233_final/q17-choice2.2x.webp)",
+      "![Choice 3 of question 17](assets/233_final/q17-choice3.2x.webp)",
+      "![Choice 4 of question 17](assets/233_final/q17-choice4.2x.webp)",
+      "![Choice 5 of question 17](assets/233_final/q17-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "[![2 5 If A = , then eAt = 0 2](assets/233_final/q18-prompt.2x.webp)](assets/233_final/q18-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 18](assets/233_final/q18-choice1.2x.webp)",
+      "![Choice 2 of question 18](assets/233_final/q18-choice2.2x.webp)",
+      "![Choice 3 of question 18](assets/233_final/q18-choice3.2x.webp)",
+      "![Choice 4 of question 18](assets/233_final/q18-choice4.2x.webp)",
+      "![Choice 5 of question 18](assets/233_final/q18-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![5 −3 A possible fundamental matrix for the system X = X is 2 0](assets/233_final/q19-prompt.2x.webp)](assets/233_final/q19-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 19](assets/233_final/q19-choice1.2x.webp)",
+      "![Choice 2 of question 19](assets/233_final/q19-choice2.2x.webp)",
+      "![Choice 3 of question 19](assets/233_final/q19-choice3.2x.webp)",
+      "![Choice 4 of question 19](assets/233_final/q19-choice4.2x.webp)",
+      "![Choice 5 of question 19](assets/233_final/q19-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "8"
+  },
+  {
+    "question_text": "[![3 A 2 × 2 real matrix A has a eigenvector associated with the eigenvalue 1 − i λ = 2 + 3i of A. Then the general solution of the system X = AX is](assets/233_final/q20-prompt.2x.webp)](assets/233_final/q20-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 20](assets/233_final/q20-choice1.2x.webp)",
+      "![Choice 2 of question 20](assets/233_final/q20-choice2.2x.webp)",
+      "![Choice 3 of question 20](assets/233_final/q20-choice3.2x.webp)",
+      "![Choice 4 of question 20](assets/233_final/q20-choice4.2x.webp)",
+      "![Choice 5 of question 20](assets/233_final/q20-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![If A is a 15 22 matrix such that its rank is 13, then the dimension of the solution → space of the homogeneous system Ax = 0 is](assets/261_major2/q01-prompt.2x.webp)](assets/261_major2/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/261_major2/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/261_major2/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/261_major2/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/261_major2/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/261_major2/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![Let S = a,b,c,d 4 : a+2b+4c+6d = 0, b+c+d = 0 . If v = 2, 1,1,0 , R ↑ ↓ ↓ then which of the following vectors w makes v,w a basis for S?](assets/261_major2/q02-prompt.2x.webp)](assets/261_major2/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/261_major2/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/261_major2/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/261_major2/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/261_major2/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/261_major2/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![The rank of the matrix 2 1 3 ↓ A = 4 2 1 ↓ 2 7 11 ↓ ↓ is](assets/261_major2/q03-prompt.2x.webp)](assets/261_major2/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/261_major2/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/261_major2/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/261_major2/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/261_major2/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/261_major2/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If W x is the Wronskian of the functions f x = sin 2x , f x = cos 2x , f x = e3x, 1 2 3 then W x =](assets/261_major2/q04-prompt.2x.webp)](assets/261_major2/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/261_major2/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/261_major2/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/261_major2/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/261_major2/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/261_major2/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![The solution of the initial value problem y 5y + 4y = 0, y 0 = 3, and y 0 = 6 ↔↔ ↔ ↔ ↓ is](assets/261_major2/q05-prompt.2x.webp)](assets/261_major2/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/261_major2/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/261_major2/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/261_major2/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/261_major2/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/261_major2/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![The general solution of the di erential equation y 4 2y 3 + y 12y + 20y = 0 ↔↔ ↔ ↓ ↓ is](assets/261_major2/q06-prompt.2x.webp)](assets/261_major2/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/261_major2/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/261_major2/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/261_major2/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/261_major2/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/261_major2/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![A linear homogeneous constant-coe”cient di erential equation which has the general solution Cex De5x y x = Acosx + B sinx + + is](assets/261_major2/q07-prompt.2x.webp)](assets/261_major2/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/261_major2/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/261_major2/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/261_major2/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/261_major2/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/261_major2/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![Given that y = e 3xcosx is a solution of ↓ y 4 + 7y 3 + 14y 2y 20y = 0, ↔↔ ↔ ↓ ↓ the general solution is](assets/261_major2/q08-prompt.2x.webp)](assets/261_major2/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/261_major2/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/261_major2/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/261_major2/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/261_major2/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/261_major2/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![An appropriate form of a particular solution y for y 4y +5y = e2x xcosx+sinx p ↔↔ ↔ ↓ is](assets/261_major2/q09-prompt.2x.webp)](assets/261_major2/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/261_major2/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/261_major2/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/261_major2/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/261_major2/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/261_major2/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![If y = A + Bx + Cxe x is a particular solution of the di erential equation y + p ↓ ↔↔ 3y + 2y = x + 4e x, then 4A + 2B + C = ↔ ↓](assets/261_major2/q10-prompt.2x.webp)](assets/261_major2/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/261_major2/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/261_major2/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/261_major2/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/261_major2/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/261_major2/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![A particular solution of the di erential equation y + 9y = 2sec3x is given by ↔↔ y x = p](assets/261_major2/q11-prompt.2x.webp)](assets/261_major2/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/261_major2/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/261_major2/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/261_major2/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/261_major2/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/261_major2/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "[![2 0 0 The product of all eigenvalues of the matrix A = 1 1 2 is 0 2 1](assets/261_major2/q12-prompt.2x.webp)](assets/261_major2/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/261_major2/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/261_major2/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/261_major2/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/261_major2/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/261_major2/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![A basis for the eigenspace corresponding to the eigenvalue ω = 3 of the matrix 4 1 1 A = 0 3 0 is 0 0 3](assets/261_major2/q13-prompt.2x.webp)](assets/261_major2/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/261_major2/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/261_major2/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/261_major2/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/261_major2/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/261_major2/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![4 1 2 ε ϑ ↓ If the matrix A = 2 p 4 has eigenvectors 2 and 0 corresponding to ↓ 1 1 q 0 1 ↓ ↓ the same eigenvalue ω, then p +q + ω + ε + ϑ =](assets/261_major2/q14-prompt.2x.webp)](assets/261_major2/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/261_major2/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/261_major2/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/261_major2/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/261_major2/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/261_major2/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "[![The matrix 2ε + 1 3 A = 0 7 ε / ↓ is diagonalizable if and only if it has two distinct eigenvalues. This is true only when](assets/261_major2/q15-prompt.2x.webp)](assets/261_major2/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/261_major2/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/261_major2/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/261_major2/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/261_major2/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/261_major2/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  }
+]

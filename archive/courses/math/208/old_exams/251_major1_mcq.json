@@ -1,0 +1,182 @@
+[
+  {
+    "question_text": "[![If the function k x with k 0 = 0 makes dy ycosx + 2xey + 3 = x2ey dx k x − + 2x an exact differential equation, then k x =](assets/251_major1/q01-prompt.2x.webp)](assets/251_major1/q01-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 1](assets/251_major1/q01-choice1.2x.webp)",
+      "![Choice 2 of question 1](assets/251_major1/q01-choice2.2x.webp)",
+      "![Choice 3 of question 1](assets/251_major1/q01-choice3.2x.webp)",
+      "![Choice 4 of question 1](assets/251_major1/q01-choice4.2x.webp)",
+      "![Choice 5 of question 1](assets/251_major1/q01-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![A general solution of the exact differential equation y2 3x2 2xy3 dx 3x2y2 dy + − − 1 − 2xy + = 0 is](assets/251_major1/q02-prompt.2x.webp)](assets/251_major1/q02-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 2](assets/251_major1/q02-choice1.2x.webp)",
+      "![Choice 2 of question 2](assets/251_major1/q02-choice2.2x.webp)",
+      "![Choice 3 of question 2](assets/251_major1/q02-choice3.2x.webp)",
+      "![Choice 4 of question 2](assets/251_major1/q02-choice4.2x.webp)",
+      "![Choice 5 of question 2](assets/251_major1/q02-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The solution of the initial-value problem xcos2y cos2y dx 1 + + x + − xsinydy = 0, y 1 = 0 is](assets/251_major1/q03-prompt.2x.webp)](assets/251_major1/q03-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 3](assets/251_major1/q03-choice1.2x.webp)",
+      "![Choice 2 of question 3](assets/251_major1/q03-choice2.2x.webp)",
+      "![Choice 3 of question 3](assets/251_major1/q03-choice3.2x.webp)",
+      "![Choice 4 of question 3](assets/251_major1/q03-choice4.2x.webp)",
+      "![Choice 5 of question 3](assets/251_major1/q03-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![At 4:00 pm, a thermometer reading 20◦C is put into a freezer where the temperature is −10◦C. If the reading is 5◦C at 4:02 pm, then the reading at 4:06 pm is](assets/251_major1/q04-prompt.2x.webp)](assets/251_major1/q04-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 4](assets/251_major1/q04-choice1.2x.webp)",
+      "![Choice 2 of question 4](assets/251_major1/q04-choice2.2x.webp)",
+      "![Choice 3 of question 4](assets/251_major1/q04-choice3.2x.webp)",
+      "![Choice 4 of question 4](assets/251_major1/q04-choice4.2x.webp)",
+      "![Choice 5 of question 4](assets/251_major1/q04-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The general solution of the linear differential equation dy x2 3x3y 6xe−3x2 + 1 + = 2 dx is](assets/251_major1/q05-prompt.2x.webp)](assets/251_major1/q05-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 5](assets/251_major1/q05-choice1.2x.webp)",
+      "![Choice 2 of question 5](assets/251_major1/q05-choice2.2x.webp)",
+      "![Choice 3 of question 5](assets/251_major1/q05-choice3.2x.webp)",
+      "![Choice 4 of question 5](assets/251_major1/q05-choice4.2x.webp)",
+      "![Choice 5 of question 5](assets/251_major1/q05-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![By using a suitable substitution, we can transform the differential equation √ 2ycos2x − 2 y dx + xcos2xdy = 0 into the linear differential equation](assets/251_major1/q06-prompt.2x.webp)](assets/251_major1/q06-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 6](assets/251_major1/q06-choice1.2x.webp)",
+      "![Choice 2 of question 6](assets/251_major1/q06-choice2.2x.webp)",
+      "![Choice 3 of question 6](assets/251_major1/q06-choice3.2x.webp)",
+      "![Choice 4 of question 6](assets/251_major1/q06-choice4.2x.webp)",
+      "![Choice 5 of question 6](assets/251_major1/q06-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![The general solution of the differential equation 3y2 dx x2 dy 2xy + − 2xy + = 0 is given by](assets/251_major1/q07-prompt.2x.webp)](assets/251_major1/q07-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 7](assets/251_major1/q07-choice1.2x.webp)",
+      "![Choice 2 of question 7](assets/251_major1/q07-choice2.2x.webp)",
+      "![Choice 3 of question 7](assets/251_major1/q07-choice3.2x.webp)",
+      "![Choice 4 of question 7](assets/251_major1/q07-choice4.2x.webp)",
+      "![Choice 5 of question 7](assets/251_major1/q07-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![x2y 3xy The general solution of the differential equation + = 2 is given by Note: A and B are constants, and x 0](assets/251_major1/q08-prompt.2x.webp)](assets/251_major1/q08-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 8](assets/251_major1/q08-choice1.2x.webp)",
+      "![Choice 2 of question 8](assets/251_major1/q08-choice2.2x.webp)",
+      "![Choice 3 of question 8](assets/251_major1/q08-choice3.2x.webp)",
+      "![Choice 4 of question 8](assets/251_major1/q08-choice4.2x.webp)",
+      "![Choice 5 of question 8](assets/251_major1/q08-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![By making a suitable substitution, the differential equation dy ey−x+5 = 1 + can be transformed into a separable differential equation dx](assets/251_major1/q09-prompt.2x.webp)](assets/251_major1/q09-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 9](assets/251_major1/q09-choice1.2x.webp)",
+      "![Choice 2 of question 9](assets/251_major1/q09-choice2.2x.webp)",
+      "![Choice 3 of question 9](assets/251_major1/q09-choice3.2x.webp)",
+      "![Choice 4 of question 9](assets/251_major1/q09-choice4.2x.webp)",
+      "![Choice 5 of question 9](assets/251_major1/q09-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![Let y = xm be a solution of the differential equation xy 4 + 6y = 0, then the sum of all values of m is equal to](assets/251_major1/q10-prompt.2x.webp)](assets/251_major1/q10-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 10](assets/251_major1/q10-choice1.2x.webp)",
+      "![Choice 2 of question 10](assets/251_major1/q10-choice2.2x.webp)",
+      "![Choice 3 of question 10](assets/251_major1/q10-choice3.2x.webp)",
+      "![Choice 4 of question 10](assets/251_major1/q10-choice4.2x.webp)",
+      "![Choice 5 of question 10](assets/251_major1/q10-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![t2lnt A particle is moving in a straight line with acceleration a t = and an initial velocity v 1 = 0. The velocity at any time t 1 is given by](assets/251_major1/q11-prompt.2x.webp)](assets/251_major1/q11-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 11](assets/251_major1/q11-choice1.2x.webp)",
+      "![Choice 2 of question 11](assets/251_major1/q11-choice2.2x.webp)",
+      "![Choice 3 of question 11](assets/251_major1/q11-choice3.2x.webp)",
+      "![Choice 4 of question 11](assets/251_major1/q11-choice4.2x.webp)",
+      "![Choice 5 of question 11](assets/251_major1/q11-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "[![R3 Which one of the following subsets is not a subspace of](assets/251_major1/q12-prompt.2x.webp)](assets/251_major1/q12-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 12](assets/251_major1/q12-choice1.2x.webp)",
+      "![Choice 2 of question 12](assets/251_major1/q12-choice2.2x.webp)",
+      "![Choice 3 of question 12](assets/251_major1/q12-choice3.2x.webp)",
+      "![Choice 4 of question 12](assets/251_major1/q12-choice4.2x.webp)",
+      "![Choice 5 of question 12](assets/251_major1/q12-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![R3. Let v = 5,3,4 , v = 3,2,5 and w = 1,0,−7 be three vectors in 1 2 If w = av + bv , then ab = 1 2](assets/251_major1/q13-prompt.2x.webp)](assets/251_major1/q13-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 13](assets/251_major1/q13-choice1.2x.webp)",
+      "![Choice 2 of question 13](assets/251_major1/q13-choice2.2x.webp)",
+      "![Choice 3 of question 13](assets/251_major1/q13-choice3.2x.webp)",
+      "![Choice 4 of question 13](assets/251_major1/q13-choice4.2x.webp)",
+      "![Choice 5 of question 13](assets/251_major1/q13-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If the solution space of the system x − 4x − 3x − 7x = 0 1 2 3 4 2x − x + x + 7x = 0 1 2 3 4 x + 2x + 3x + 11x = 0 1 2 3 4 is the set of all linear combinations of the form su+tv where s,t are real nu](assets/251_major1/q14-prompt.2x.webp)](assets/251_major1/q14-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 14](assets/251_major1/q14-choice1.2x.webp)",
+      "![Choice 2 of question 14](assets/251_major1/q14-choice2.2x.webp)",
+      "![Choice 3 of question 14](assets/251_major1/q14-choice3.2x.webp)",
+      "![Choice 4 of question 14](assets/251_major1/q14-choice4.2x.webp)",
+      "![Choice 5 of question 14](assets/251_major1/q14-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "[![If the vectors u = 5,−4,3 , v = −2,0,3 and w = a,−8,1 are linearly depen- dent, then 3a =](assets/251_major1/q15-prompt.2x.webp)](assets/251_major1/q15-prompt.2x.webp)",
+    "options": [
+      "![Choice 1 of question 15](assets/251_major1/q15-choice1.2x.webp)",
+      "![Choice 2 of question 15](assets/251_major1/q15-choice2.2x.webp)",
+      "![Choice 3 of question 15](assets/251_major1/q15-choice3.2x.webp)",
+      "![Choice 4 of question 15](assets/251_major1/q15-choice4.2x.webp)",
+      "![Choice 5 of question 15](assets/251_major1/q15-choice5.2x.webp)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  }
+]
