@@ -7,6 +7,9 @@ It does not commit or push. Look through the new files before you commit.
 Old exams and quizzes are listed one by one (Word files become PDF when LibreOffice is
 installed). Slides and code become one ZIP per folder. Identical files in the 251 and 253
 folders are stored once. Files already downloaded are skipped, so run it again after a failure.
+
+Older 251 copies and question-only PDFs were removed from the archive afterwards. Running this again
+would download them again.
 """
 import argparse
 import hashlib

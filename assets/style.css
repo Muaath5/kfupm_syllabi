@@ -216,7 +216,7 @@ main { padding-top: 16px; padding-bottom: 40px; min-height: 70vh; }
 .tag { display: inline-flex; align-items: center; min-height: 30px; padding: 0 9px; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; }
 a.tag:hover { border-color: var(--c); }
 .major-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0 18px; list-style: none; margin: 0 0 8px; padding: 0; }
-.major-list li { display: flex; justify-content: space-between; gap: 8px; padding: 5px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
+.major-list li { padding: 5px 0; border-bottom: 1px solid var(--line); font-size: .9rem; }
 .resource-section > :last-child { margin-bottom: 0; }
 /* Opening an address such as #books shows that tab from the top of the page, not scrolled past the header. */
 [data-course-panel] { scroll-margin-top: 100vh; }

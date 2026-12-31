@@ -122,7 +122,7 @@ Store exams in a course’s `old_exams/` folder. Use `<term>_<midterm|final|majo
 
 MCQs use `question_text`, `options`, and zero-based `correct_index`, with optional `section`, `hints`, `explanation`, and `no_shuffle`. Set `"no_shuffle": true` on any question whose options point at each other by letter ("(a) and (e)", "Both (b) and (d) are correct"). Such questions keep the printed order, and the site also detects them on its own. Options such as "None of the given answers is correct" are shuffled with the rest but always stay last. Written and programming arrays use `question_text`, `solution`, and optional `section`. Text supports Markdown and LaTeX. Keep referenced diagrams in `old_exams/assets/` and use Markdown paths relative to the JSON file. Name an image `*.2x.webp` when it was cut at twice its display size; the site then shows it at half size.
 
-The course `exams` array records optional duration and chapter information. Use the printed duration as `duration_minutes` and cite the paper with `duration_source`. A source exam with no documented duration opens untimed. The custom and chapter exam builders accept an optional duration set by the student. Written and programming questions offer solution review and printing.
+The course `exams` array records optional duration and chapter information. Use the printed duration as `duration_minutes` and cite the paper with `duration_source`. A source exam with no documented duration opens untimed. Give an entry a `title` when its file is a question bank rather than one sitting, for example "Midterm question bank (253)". The custom and chapter exam builders accept an optional duration set by the student. Written and programming questions offer solution review and printing.
 
 ```json
 "exams": [

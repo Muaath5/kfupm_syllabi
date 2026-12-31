@@ -642,208 +642,64 @@
     ],
     "other_resources": [
       {
-        "id": "coe292-drive-drive-251-00-syllabus-251-coe292-syllabus-v3-pdf",
-        "term": 251,
-        "title": "Syllabus · 251-COE292_Syllabus_v3 (251)",
-        "file": "drive/251/00-syllabus/251-coe292-syllabus-v3.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-final-coe292-oldexams-topic-04b-keys-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Final · COE292_OldExams_Topic_04B_Keys (251)",
-        "file": "drive/251/03-old-exams/final/coe292-oldexams-topic-04b-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-final-coe292-oldexams-topic-04b-questions-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Final · COE292_OldExams_Topic_04B_Questions (251)",
-        "file": "drive/251/03-old-exams/final/coe292-oldexams-topic-04b-questions.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-final-coe292-oldexams-topic-05-keys-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Final · COE292_OldExams_Topic_05_Keys (251)",
-        "file": "drive/251/03-old-exams/final/coe292-oldexams-topic-05-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-final-coe292-oldexams-topic-05-questions-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Final · COE292_OldExams_Topic_05_Questions (251)",
-        "file": "drive/251/03-old-exams/final/coe292-oldexams-topic-05-questions.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-final-coe292-oldexams-topic-06-keys-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Final · COE292_OldExams_Topic_06_Keys (251)",
-        "file": "drive/251/03-old-exams/final/coe292-oldexams-topic-06-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-final-coe292-oldexams-topic-06-questions-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Final · COE292_OldExams_Topic_06_Questions (251)",
-        "file": "drive/251/03-old-exams/final/coe292-oldexams-topic-06-questions.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-final-coe292-oldexams-topic-07-keys-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Final · COE292_OldExams_Topic_07_Keys (251)",
-        "file": "drive/251/03-old-exams/final/coe292-oldexams-topic-07-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-final-coe292-oldexams-topic-07-questions-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Final · COE292_OldExams_Topic_07_Questions (251)",
-        "file": "drive/251/03-old-exams/final/coe292-oldexams-topic-07-questions.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-midterm-coe292-oldexams-topic-01-keys-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Midterm · COE292_OldExams_Topic_01_Keys (251)",
-        "file": "drive/251/03-old-exams/midterm/coe292-oldexams-topic-01-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-midterm-coe292-oldexams-topic-01-questions-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Midterm · COE292_OldExams_Topic_01_Questions (251)",
-        "file": "drive/251/03-old-exams/midterm/coe292-oldexams-topic-01-questions.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-midterm-coe292-oldexams-topic-02-keys-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Midterm · COE292_OldExams_Topic_02_Keys (251)",
-        "file": "drive/251/03-old-exams/midterm/coe292-oldexams-topic-02-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-midterm-coe292-oldexams-topic-02-questions-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Midterm · COE292_OldExams_Topic_02_Questions (251)",
-        "file": "drive/251/03-old-exams/midterm/coe292-oldexams-topic-02-questions.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-midterm-coe292-oldexams-topic-03-key-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Midterm · COE292_OldExams_Topic_03_Key (251)",
-        "file": "drive/251/03-old-exams/midterm/coe292-oldexams-topic-03-key.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-midterm-coe292-oldexams-topic-03-questions-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Midterm · COE292_OldExams_Topic_03_Questions (251)",
-        "file": "drive/251/03-old-exams/midterm/coe292-oldexams-topic-03-questions.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-midterm-coe292-oldexams-topic-04a-keys-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Midterm · COE292_OldExams_Topic_04A_Keys (251)",
-        "file": "drive/251/03-old-exams/midterm/coe292-oldexams-topic-04a-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-251-03-old-exams-midterm-coe292-oldexams-topic-04a-questions-pdf",
-        "term": 251,
-        "title": "Old questions by topic · Midterm · COE292_OldExams_Topic_04A_Questions (251)",
-        "file": "drive/251/03-old-exams/midterm/coe292-oldexams-topic-04a-questions.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-253-00-syllabus-t253-coe-292-syllabus-pdf",
-        "term": 253,
-        "title": "Syllabus · T253_COE_292_Syllabus (253)",
-        "file": "drive/253/00-syllabus/t253-coe-292-syllabus.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-253-03-old-exams-01-midterm-material-coe292-oldexams-topic-01-pdf",
-        "term": 253,
-        "title": "Old questions by topic · Midterm Material · COE292_OldExams_Topic_01 (253)",
-        "file": "drive/253/03-old-exams/01-midterm-material/coe292-oldexams-topic-01.pdf"
-      },
-      {
         "id": "coe292-drive-drive-253-03-old-exams-01-midterm-material-coe292-oldexams-topic-01-keys-pdf",
         "term": 253,
-        "title": "Old questions by topic · Midterm Material · COE292_OldExams_Topic_01_Keys (253)",
+        "title": "Old questions with answers · Topic 1: Introduction (253)",
         "file": "drive/253/03-old-exams/01-midterm-material/coe292-oldexams-topic-01-keys.pdf"
       },
       {
         "id": "coe292-drive-drive-253-03-old-exams-01-midterm-material-coe292-oldexams-topic-02-keys-pdf",
         "term": 253,
-        "title": "Old questions by topic · Midterm Material · COE292_OldExams_Topic_02_Keys (253)",
+        "title": "Old questions with answers · Topic 2: Goal trees and problem solving (253)",
         "file": "drive/253/03-old-exams/01-midterm-material/coe292-oldexams-topic-02-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-253-03-old-exams-01-midterm-material-coe292-oldexams-topic-02-questions-pdf",
-        "term": 253,
-        "title": "Old questions by topic · Midterm Material · COE292_OldExams_Topic_02_Questions (253)",
-        "file": "drive/253/03-old-exams/01-midterm-material/coe292-oldexams-topic-02-questions.pdf"
       },
       {
         "id": "coe292-drive-drive-253-03-old-exams-01-midterm-material-coe292-oldexams-topic-03-key-pdf",
         "term": 253,
-        "title": "Old questions by topic · Midterm Material · COE292_OldExams_Topic_03_Key (253)",
+        "title": "Old questions with answers · Topic 3: Machine learning (253)",
         "file": "drive/253/03-old-exams/01-midterm-material/coe292-oldexams-topic-03-key.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-253-03-old-exams-01-midterm-material-coe292-oldexams-topic-03-questions-pdf",
-        "term": 253,
-        "title": "Old questions by topic · Midterm Material · COE292_OldExams_Topic_03_Questions (253)",
-        "file": "drive/253/03-old-exams/01-midterm-material/coe292-oldexams-topic-03-questions.pdf"
       },
       {
         "id": "coe292-drive-drive-253-03-old-exams-01-midterm-material-coe292-oldexams-topic-04a-keys-pdf",
         "term": 253,
-        "title": "Old questions by topic · Midterm Material · COE292_OldExams_Topic_04A_Keys (253)",
+        "title": "Old questions with answers · Topic 4A: Neural networks, part 1 (253)",
         "file": "drive/253/03-old-exams/01-midterm-material/coe292-oldexams-topic-04a-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-253-03-old-exams-01-midterm-material-coe292-oldexams-topic-04a-questions-pdf",
-        "term": 253,
-        "title": "Old questions by topic · Midterm Material · COE292_OldExams_Topic_04A_Questions (253)",
-        "file": "drive/253/03-old-exams/01-midterm-material/coe292-oldexams-topic-04a-questions.pdf"
       },
       {
         "id": "coe292-drive-drive-253-03-old-exams-02-final-material-coe292-oldexams-topic-04b-keys-pdf",
         "term": 253,
-        "title": "Old questions by topic · Final Material · COE292_OldExams_Topic_04B_Keys (253)",
+        "title": "Old questions with answers · Topic 4B: Neural networks, part 2 (253)",
         "file": "drive/253/03-old-exams/02-final-material/coe292-oldexams-topic-04b-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-253-03-old-exams-02-final-material-coe292-oldexams-topic-04b-questions-pdf",
-        "term": 253,
-        "title": "Old questions by topic · Final Material · COE292_OldExams_Topic_04B_Questions (253)",
-        "file": "drive/253/03-old-exams/02-final-material/coe292-oldexams-topic-04b-questions.pdf"
       },
       {
         "id": "coe292-drive-drive-253-03-old-exams-02-final-material-coe292-oldexams-topic-05-keys-pdf",
         "term": 253,
-        "title": "Old questions by topic · Final Material · COE292_OldExams_Topic_05_Keys (253)",
+        "title": "Old questions with answers · Topic 5: Computer vision (253)",
         "file": "drive/253/03-old-exams/02-final-material/coe292-oldexams-topic-05-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-253-03-old-exams-02-final-material-coe292-oldexams-topic-05-questions-pdf",
-        "term": 253,
-        "title": "Old questions by topic · Final Material · COE292_OldExams_Topic_05_Questions (253)",
-        "file": "drive/253/03-old-exams/02-final-material/coe292-oldexams-topic-05-questions.pdf"
       },
       {
         "id": "coe292-drive-drive-253-03-old-exams-02-final-material-coe292-oldexams-topic-06-keys-pdf",
         "term": 253,
-        "title": "Old questions by topic · Final Material · COE292_OldExams_Topic_06_Keys (253)",
+        "title": "Old questions with answers · Topic 6: Search (253)",
         "file": "drive/253/03-old-exams/02-final-material/coe292-oldexams-topic-06-keys.pdf"
-      },
-      {
-        "id": "coe292-drive-drive-253-03-old-exams-02-final-material-coe292-oldexams-topic-06-questions-pdf",
-        "term": 253,
-        "title": "Old questions by topic · Final Material · COE292_OldExams_Topic_06_Questions (253)",
-        "file": "drive/253/03-old-exams/02-final-material/coe292-oldexams-topic-06-questions.pdf"
       },
       {
         "id": "coe292-drive-drive-253-03-old-exams-02-final-material-coe292-oldexams-topic-07-keys-pdf",
         "term": 253,
-        "title": "Old questions by topic · Final Material · COE292_OldExams_Topic_07_Keys (253)",
+        "title": "Old questions with answers · Topic 7: Constraint satisfaction problems (253)",
         "file": "drive/253/03-old-exams/02-final-material/coe292-oldexams-topic-07-keys.pdf"
       },
       {
-        "id": "coe292-drive-drive-253-03-old-exams-02-final-material-coe292-oldexams-topic-07-questions-pdf",
+        "id": "coe292-drive-drive-251-00-syllabus-251-coe292-syllabus-v3-pdf",
+        "term": 251,
+        "title": "Syllabus (251)",
+        "file": "drive/251/00-syllabus/251-coe292-syllabus-v3.pdf"
+      },
+      {
+        "id": "coe292-drive-drive-253-00-syllabus-t253-coe-292-syllabus-pdf",
         "term": 253,
-        "title": "Old questions by topic · Final Material · COE292_OldExams_Topic_07_Questions (253)",
-        "file": "drive/253/03-old-exams/02-final-material/coe292-oldexams-topic-07-questions.pdf"
+        "title": "Syllabus (253)",
+        "file": "drive/253/00-syllabus/t253-coe-292-syllabus.pdf"
       },
       {
         "id": "coe292-drive-drive-253-06-code",
@@ -855,32 +711,6 @@
     ],
     "slides": [
       {
-        "id": "coe292-drive-drive-251-01-my-slides",
-        "term": 251,
-        "title": "Coordinator slides (251)",
-        "file": "drive/251/01-my-slides.zip",
-        "zip_of": "drive/251/01-my-slides"
-      },
-      {
-        "id": "coe292-drive-drive-251-04-department-slides-topic-1-introdcution",
-        "term": 251,
-        "title": "Department Slides · Topic 1 Introdcution (251)",
-        "file": "drive/251/04-department-slides/topic-1-introdcution/topic-1-introduction.pptx"
-      },
-      {
-        "id": "coe292-drive-drive-251-04-department-slides-topic-2-goal-tree-and-problem-solving",
-        "term": 251,
-        "title": "Department Slides · Topic 2 Goal Tree and Problem Solving (251)",
-        "file": "drive/251/04-department-slides/topic-2-goal-tree-and-problem-solving/topic-2-goal-tree-and-problem-solving.pptx"
-      },
-      {
-        "id": "coe292-drive-drive-251-04-department-slides",
-        "term": 251,
-        "title": "Department Slides (251)",
-        "file": "drive/251/04-department-slides.zip",
-        "zip_of": "drive/251/04-department-slides"
-      },
-      {
         "id": "coe292-drive-drive-253-01-my-slides",
         "term": 253,
         "title": "Coordinator slides (253)",
@@ -890,7 +720,7 @@
       {
         "id": "coe292-drive-drive-253-02-departmment-slides-topic-1-introdcution",
         "term": 253,
-        "title": "Department Slides · Topic 1 Introdcution (253)",
+        "title": "Department Slides · Topic 1 Introduction (253)",
         "file": "drive/253/02-departmment-slides/topic-1-introdcution/topic-1-introduction.pdf"
       },
       {
@@ -925,6 +755,40 @@
         "id": "coe292-source",
         "title": "Source of the COE292 collection",
         "file": "archive_notes/source.md"
+      },
+      {
+        "id": "coe292-exam-review",
+        "title": "How the COE292 question banks were made",
+        "file": "archive_notes/exam-review.md"
+      }
+    ],
+    "chapter_sets": {
+      "topics-253": {
+        "title": "Term 253 course topics",
+        "chapters": {
+          "1": "Chapter 1 · Introduction",
+          "2": "Chapter 2 · Goal trees and problem solving",
+          "3": "Chapter 3 · Machine learning",
+          "4": "Chapter 4 · Neural networks",
+          "5": "Chapter 5 · Computer vision",
+          "6": "Chapter 6 · Search",
+          "7": "Chapter 7 · Constraint satisfaction problems"
+        },
+        "source_file": "syllabi/261.pdf"
+      }
+    },
+    "exams": [
+      {
+        "term": 253,
+        "assessment": "midterm",
+        "chapter_set": "topics-253",
+        "title": "Midterm question bank, topics 1 to 4A (253)"
+      },
+      {
+        "term": 253,
+        "assessment": "final",
+        "chapter_set": "topics-253",
+        "title": "Final question bank, topics 4B to 7 (253)"
       }
     ]
   },

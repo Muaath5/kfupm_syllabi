@@ -1,0 +1,3557 @@
+[
+  {
+    "question_text": "What is a rational agent?",
+    "options": [
+      "An entity that perceives an environment, reasons about the action, then takes the easiest action to alter the environment.",
+      "An entity that perceives an environment, then takes any action to alter the environment",
+      "An entity that perceives an environment, reasons about which action to take considering perceived state, then takes the action that maximizes its utility to alter the environment.",
+      "An entity that perceives an environment, then takes an action based on the perceived state to alter the environment.",
+      "The action that would maximize the utility of the agent."
+    ],
+    "correct_index": 2,
+    "section": "1"
+  },
+  {
+    "question_text": "The following information is given for answering questions 2 to 3. A farmer went to a market and purchased a wolf, a goat, and a cabbage. On his way home, the farmer came to the bank of a river and rented a boat. But crossing the river by boat, the farmer could carry only himself and a single one of his purchases: the wolf, the goat, or the cabbage. If left unattended together, the wolf would eat the goat, or the goat would eat the cabbage. The farmer’s challenge was to carry himself and his purchases to the far bank of the river, leaving each purchase intact.\n\nUsing visual representation where each state represents position of objects either to the left or right of the river, the total number of possible states for this problem is:",
+    "options": [
+      "16",
+      "8",
+      "15",
+      "7",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "Consider the above question, starting with the initial state where the boat, wolf, goat and cabbage are on the left of the river (considered as state 1), the third state in the solution is:",
+    "options": [
+      "Boat, wolf and goat on the left while cabbage on the right",
+      "Wolf on the left while Boat, goat and cabbage on the right",
+      "Cabbage on the left while Boat, wolf and goat on the right",
+      "Boat, wolf and cabbage on the left while goat on the right",
+      "Wolf and cabbage on the left while boat and goat on the right"
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "A technique that was developed to infer if a machine could demonstrate some intelligence is:",
+    "options": [
+      "Perception",
+      "Problem reducttion",
+      "Generate and Test",
+      "Turing Test",
+      "Goal tree"
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "Which of the following aids problem solving in AI?",
+    "options": [
+      "Identifying the initial and goal states",
+      "Choosing the best representation for the problem",
+      "Identifying all states",
+      "Exposing all constraints",
+      "All of the above"
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "What is the Turing test intended to establish?",
+    "options": [
+      "Whether machines differ in their capacity to imitate intelligence",
+      "Whether computers can understand language",
+      "Whether humans are smarter than computers",
+      "Whether a particular entity has intelligent behavior",
+      "Whether a particular entity can obtain general intelligence like humans"
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "A computer is playing a game where it will be given the first letter of a word and it attempts to guess the word. The game rules are:\n\n1. All words have a length of 5 letter,\n\n2. All the remining 4 letters must be given once (no guessing letter by letter)\n\n3. There is no penalty on wrong guesses,\n\n4. You can guess infinite number of times.\n\nThe game ends when the computer guesses the word. What AI algorithm (or technique) will you use to guess the word?",
+    "options": [
+      "A\\* Search",
+      "Problem-Reduction",
+      "Generate and Test",
+      "Constraint Satisfaction Problem",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "1"
+  },
+  {
+    "question_text": "Which of the following best describes the rational behavior of an agent?",
+    "options": [
+      "Making decisions based on emotions and intuition",
+      "Randomly selecting one of many available options",
+      "Selecting the option that maximizes the agent’s expected utility",
+      "Choosing the same option regardless of the situation",
+      "Always selecting the option with the highest immediate reward"
+    ],
+    "correct_index": 2,
+    "section": "1"
+  },
+  {
+    "question_text": "Which of the following is true about AI agents.?",
+    "options": [
+      "The rational AI agent will always try to maximize its expected outcome",
+      "A rational AI agent cannot deal with uncertainty",
+      "An AI agent that acts like humans is always considered a rational AI agent",
+      "AI agents will always think and act like humans",
+      "All the given answers are correct"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "What is Artificial intelligence?",
+    "options": [
+      "Making machine that can perform tasks normally requiring human intelligence",
+      "Making computers play games",
+      "Development of computer system in which all programs are produced by intelligent humans",
+      "Technology to transfer human intelligence into computers"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "A function in an agent that maps a numeric value for each input/action/state is called:",
+    "options": [
+      "a primary function",
+      "An optimum function",
+      "a utility function",
+      "a secondary function",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "1"
+  },
+  {
+    "question_text": "An AI agent perceives the environment through ........, and acts upon it using .........",
+    "options": [
+      "rationality, behavior",
+      "actuators, sensors",
+      "utility, behavior",
+      "accuracy, precision",
+      "sensors, actuators"
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "An agent that maximizes its utility is known as a ........ agent.",
+    "options": [
+      "rational",
+      "good",
+      "smart",
+      "reasonable",
+      "robust"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "For a self-driving car, the utility could be considered as the following",
+    "options": [
+      "road, other cars, pedestrians, road signs",
+      "steering, accelerator, brake, signal, horn",
+      "camera, sonar, GPS",
+      "safety, driving time, comfort, abidance by regulations",
+      "speedometer, odometer, engine sensors."
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "There are two bottles, namely a 5-liters and a 3-liters bottles. Moreover, you have a hose with unlimited water supply. You can do the following each time you take an action\n\n-  fill one bottle to its full capacity\n\n-  pour water from one bottle to the other until one is full or the other is empty\n\n-  empty a bottle completely\n\nIf you can only use the subset of possible states that are shown below:\n\nWhat are the series bottles combined.\n\n![Diagram for question 15](assets/253_midterm/q015-figure0.2x.webp)",
+    "options": [
+      "State 1 – State 2 – State 3 – State 4 – State 5 – State 6 – State 9 – State 11",
+      "State 1 – State 3 – State 8 – State 2 – State 10 – State 9 – State 10 – State 11",
+      "State 1 – State 2 – State 4 – State 6 – State 9 – State 10 – State 2 – State 11",
+      "State 1 – State 2 – State 5 – State 6 – State 7 – State 9 – State 10 – State 11",
+      "State 1 – State 3 – State 8 – State 12 – State 4 – State 9 – State 2 – State 11"
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "One of the following statements regarding the human brain is NOT correct:",
+    "options": [
+      "can unroll the consequences without trying them",
+      "has a huge amount of data",
+      "it is easy to copy the bahavior of the human brain to a machine",
+      "very good in making rational decisions",
+      "utilizes inferencing to simulate, compute, or predict the outcome based on available data"
+    ],
+    "correct_index": 2,
+    "section": "1"
+  },
+  {
+    "question_text": "Consider the case of a farmer with his boat and 3 items: Sheep1, Sheep2, and Grass bundle. The farmer must cross a river from the Left side to the Right side. His boat can carry himself and only one item. The farmer cannot leave the sheep with the grass bundle on either side of the river unattended.\n\nFollowing the ”Visual Perception” method to solve this problem, the number of states that do NOT satisfy the above constraint are:",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "7",
+      "10"
+    ],
+    "correct_index": 1,
+    "section": "1"
+  },
+  {
+    "question_text": "Consider the case of a farmer with his boat and 3 items: Sheep1, Sheep2, and Grass bundle. The farmer must cross a river from the Left side to the Right side. His boat can carry himself and only one item. The farmer cannot leave the sheep with the grass bundle on either side of the river unattended.\n\nThe number of distinct solutions for this problem is equal to:",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "none of the above",
+      "2"
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "The Generate-and-Test problem solving strategy requires that the ”generator” should not be redundant. This means the ”generator” should:",
+    "options": [
+      "not produce the same case more than once",
+      "be not informable",
+      "produce the same case more than once",
+      "be informable",
+      "supply knowledge related to the subject in hand"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "An Agent is a thing that takes inputs using sensors and acts based on these inputs. This thing can be:",
+    "options": [
+      "robot",
+      "computer system",
+      "human being",
+      "program/code",
+      "all above"
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "The puzzle of crossing a river with three things was introduced in the course to show:",
+    "options": [
+      "how to solve this particular puzzle",
+      "how to solve general/common puzzles",
+      "an example of using AI in biology",
+      "the importance of representation in problem solving",
+      "how human brain works"
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "The process of checking whether a computer system can behave intelligently is called?",
+    "options": [
+      "Generate and Test",
+      "Rational Agent",
+      "Computer Vision",
+      "Turing Test",
+      "Smart Agent"
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "You have the following three statements about rational agent: 1- The percepts dictate how to select rational actions. 2- The set of possible actions dictates how to select rational actions. 3- The environment dictates how to select rational actions.\n\nThe correct statement(s) is/are:",
+    "options": [
+      "1 & 3 only",
+      "1 only",
+      "1 & 2 only",
+      "2 & 3 only",
+      "all of them"
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "Select the most accurate statement:",
+    "options": [
+      "AI is the theory and development of computer systems that are fast and accurate.",
+      "AI includes any type of system that does activities that usually human do.",
+      "AI includes development of computer systems that can analyze images.",
+      "AI is computer science theories about possible future smart computer systems.",
+      "AI is the science that studies how human brain works."
+    ],
+    "correct_index": 1,
+    "section": "1"
+  },
+  {
+    "question_text": "A rational agent ........",
+    "options": [
+      "acts according to a set of predefined rules",
+      "randomly selects actions to increase its expected utility",
+      "takes actions that minimize its expected utility",
+      "randomly selects actions to decrease its expected utility",
+      "takes actions that maximize its expected utility"
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "Which type of problems is the ”generate and test” strategy particularly suitable for?",
+    "options": [
+      "Only for problems that only have one feasible solution.",
+      "Problems with a small and well-defined solution space.",
+      "Problems that require reasoning and justification.",
+      "Problems with a huge set of solutions to choose from.",
+      "all of the above"
+    ],
+    "correct_index": 1,
+    "section": "1"
+  },
+  {
+    "question_text": "Artificial Intelligence is defined as: the theory and development of ?",
+    "options": [
+      "Computer programs that apply recursion.",
+      "Computer systems that can perform tasks normally requiring human intelligence.",
+      "Computer programs that automate repetitive tasks without human intervention.",
+      "Computer systems that can store large amounts of data and retrieve it efficiently."
+    ],
+    "correct_index": 1,
+    "section": "1"
+  },
+  {
+    "question_text": "The Turing Test is passed when",
+    "options": [
+      "The machine that maximizes its immediate utility.",
+      "The machine responds in less than one millisecond.",
+      "The machine gives consistent answers.",
+      "The human cannot differentiate between the machine and another human."
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "A system is required to generate valid 3-digit codes made of digits from 0 to 9, where all digits must be unique and the sum of digits must be less than 10. Which of the following codes are generated by the best generator?",
+    "options": [
+      "$\\{123, 321, 654, 843\\}$",
+      "$\\{AAA, 151$, \\*!?, $373\\}$",
+      "$\\{208, 105, 208, 130\\}$",
+      "$\\{102, 130, 204, 431\\}$"
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "Consider a drone delivery system. Identify the correct mapping for its Utility function, Environment, Sensors, and Actuators, given the following:\n\n1. delivery time, energy usage, safety, accuracy of delivery\n\n2. wind, buildings, birds, GPS signal strength, other drones\n\n3. GPS, accelerometer, altimeter, camera, obstacle sensors\n\n4. rotors, tilt motors, package release mechanism, stabilizers\n\nWhich of the following choices correctly match each of the agent’s components?",
+    "options": [
+      "(1) is the Utility function, (2) is the Environment, (4) are Sensors, and (3) are Actuators.",
+      "(1) is the Utility function, (2) is the Environment, (3) are Sensors, and (4) are Actuators.",
+      "(3) is the Utility function, (2) is the Environment, (1) are Sensors, and (4) are Actuators.",
+      "(2) is the Utility function, (4) is the Environment, (3) are Sensors, and (2) are Actuators."
+    ],
+    "correct_index": 1,
+    "section": "1"
+  },
+  {
+    "question_text": "What is the main criterion for a machine to pass the Turing Test?",
+    "options": [
+      "The machine must consistently provide factual answers that outperform a human’s responses.",
+      "The machine must communicate using natural language and reveal it is not human.",
+      "The machine must accurately mimic human voice and facial expressions during interaction.",
+      "The machine must convince a human judge that it is intelligent by displaying emotional responses.",
+      "The machine must be indistinguishable from a human in a text-based conversation, according to a human evaluator."
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "Which of the following best distinguishes a rational agent from a general agent in the context of Artificial Intelligence?",
+    "options": [
+      "A rational agent reacts faster than a general agent when given input.",
+      "A general agent perceives its environment, while a rational agent avoids any unpredictable outcomes.",
+      "A rational agent always chooses the action with the highest reward, regardless of uncertainty.",
+      "A rational agent makes decisions to maximize expected utility based on its percepts and preferences, even under uncertainty.",
+      "A general agent uses sensors and actuators, whereas a rational agent does not require sensors to function intelligently."
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "An astronaut needs to transfer three items from Module A to Module B of a space station using a small pressurized transfer pod. The items are:\n\n-  A container of volatile chemicals item A monkey item A crate of delicate food supplies\n\nThe pod can carry only the astronaut and one item at a time. However, the following constraints apply:\n\n-  The monkey will tamper with the food if left alone with it.\n\n-  The chemicals and the monkey cannot be left together unsupervised — it’s dangerous.\n\n-  The astronaut must always escort any item during transfer — no autonomous transport allowed.\n\nIn the Space Station Transfer Problem, where there are three items (monkey, food, chemicals) and one astronaut, and each entity can be in either Module A or Module B, what is the total number of possible states (before applying any constraints)?",
+    "options": [
+      "16",
+      "8",
+      "24",
+      "12"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "An astronaut needs to transfer three items from Module A to Module B of a space station using a small pressurized transfer pod. The items are:\n\n-  A container of volatile chemicals item A monkey item A crate of delicate food supplies\n\nThe pod can carry only the astronaut and one item at a time. However, the following constraints apply:\n\n-  The monkey will tamper with the food if left alone with it.\n\n-  The chemicals and the monkey cannot be left together unsupervised — it’s dangerous.\n\n-  The astronaut must always escort any item during transfer — no autonomous transport allowed.\n\nIn the Space Station Transfer Problem involving an astronaut, a monkey, food, and chemicals (each of which can be in either Module A or Module B), how many of the total possible states are considered invalid due to constraint violations?",
+    "options": [
+      "8",
+      "6",
+      "7",
+      "5",
+      "4"
+    ],
+    "correct_index": 1,
+    "section": "1"
+  },
+  {
+    "question_text": "An astronaut needs to transfer three items from Module A to Module B of a space station using a small pressurized transfer pod. The items are:\n\n-  A container of volatile chemicals item A monkey item A crate of delicate food supplies\n\nThe pod can carry only the astronaut and one item at a time. However, the following constraints apply:\n\n-  The monkey will tamper with the food if left alone with it.\n\n-  The chemicals and the monkey cannot be left together unsupervised — it’s dangerous.\n\n-  The astronaut must always escort any item during transfer — no autonomous transport allowed.\n\nIn the Space Station Transfer Problem involving an astronaut, a monkey, food, and chemicals — where only one item can be moved at a time and specific constraints must be satisfied — how many distinct valid solution paths exist that move all items from Module A to Module B without violating any constraints?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "5",
+      "4"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "Which of the following best characterizes the Generate and Test technique in Artificial Intelligence?",
+    "options": [
+      "It creates solution candidates through heuristic guesses and selects one based on trial without structured evaluation.",
+      "It learns from previous mistakes by backtracking and reinforcing successful paths using labeled feedback data.",
+      "It uses predefined templates to produce deterministic outputs without requiring validation or correction after generation.",
+      "It involves building a complete search tree of all possible actions and selecting the shortest path to a goal using a fixed scoring system.",
+      "It systematically generates candidate solutions and selects those that meet the success criteria after evaluation."
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "In describing an object, the best features to use are",
+    "options": [
+      "the ones that are peculiar to the object, because they carry less information.",
+      "the ones that are common to similar objects, because they carry more information.",
+      "the ones that can be described by a programming language",
+      "the ones that are proper to the object, because they carry most of the information about the object"
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "What is Artificial intelligence?",
+    "options": [
+      "Making machine that can perform tasks normally requiring human intelligence",
+      "Development of computer system in which all programs are produced by intelligent humans",
+      "Making computers play games",
+      "Technology to transfer human intelligence into computers"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "An agent’s behavior is defined by its",
+    "options": [
+      "sensor accuracy",
+      "actions on the environment",
+      "actuator accuracy",
+      "utility",
+      "complexity"
+    ],
+    "correct_index": 1,
+    "section": "1"
+  },
+  {
+    "question_text": "For a self-driving car, the utility could be considered as the following",
+    "options": [
+      "speedometer, odometer, engine sensors.",
+      "camera, sonar, GPS",
+      "road, other cars, pedestrians, road signs",
+      "steering, accelerator, brake, signal, horn",
+      "safety, driving time, comfort, abidance by regulations"
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "There are two bottles, namely a 5-liters and a 3-liters bottles. Moreover, you have a hose with unlimited water supply. You can fill the bottles to their full capacity, empty them completely, or pour water from one bottle to the other until one is full or the other is empty. If you can only use the subset of possible states that are shown below:\n\nWhat are the series bottles combined.\n\n![Diagram for question 41](assets/253_midterm/q041-figure0.2x.webp)",
+    "options": [
+      "State 1 – State 2 – State 5 – State 6 – State 7 – State 9 – State 10 – State 11",
+      "State 1 – State 3 – State 8 – State 2 – State 10 – State 9 – State 10 – State 11",
+      "State 1 – State 2 – State 4 – State 6 – State 9 – State 10 – State 2 – State 11",
+      "State 1 – State 2 – State 3 – State 4 – State 5 – State 6 – State 9 – State 11",
+      "State 1 – State 3 – State 8 – State 12 – State 4 – State 9 – State 2 – State 11"
+    ],
+    "correct_index": 0,
+    "section": "1"
+  },
+  {
+    "question_text": "One of the following statements regarding the human brain is NOT correct:",
+    "options": [
+      "has a huge amount of data",
+      "utilizes inferencing to simulate, compute, or predict the outcome based on available data",
+      "can unroll the consequences without trying them",
+      "very good in making rational decisions",
+      "it is easy to copy the bahavior of the human brain to a machine"
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "The name of the person who developed the symbolic integration program studied in class notes is:",
+    "options": [
+      "Joseph Weizenbaum",
+      "Marvin Minsky",
+      "James Slagle",
+      "Alan Turing",
+      "Patrick Winston"
+    ],
+    "correct_index": 2,
+    "section": "1"
+  },
+  {
+    "question_text": "The puzzle of crossing a river with three things was introduced in the course to show:",
+    "options": [
+      "how to solve general/common puzzles",
+      "how to solve this particular puzzle",
+      "the importance of representation in problem solving",
+      "an example of using AI in biology",
+      "how human brain works"
+    ],
+    "correct_index": 2,
+    "section": "1"
+  },
+  {
+    "question_text": "Select the most accurate statement:",
+    "options": [
+      "AI includes development of computer systems that can analyze images.",
+      "AI is the theory and development of computer systems that are fast and accurate.",
+      "AI is computer science theories about possible future smart computer systems.",
+      "AI includes any type of system that does activities that usually human do.",
+      "AI is the science that studies how human brain works."
+    ],
+    "correct_index": 3,
+    "section": "1"
+  },
+  {
+    "question_text": "A rational agent ........",
+    "options": [
+      "takes actions that minimize its expected utility",
+      "takes actions that maximize its expected utility",
+      "randomly selects actions to decrease its expected utility",
+      "acts according to a set of predefined rules",
+      "randomly selects actions to increase its expected utility"
+    ],
+    "correct_index": 1,
+    "section": "1"
+  },
+  {
+    "question_text": "Artificial Intelligence is defined as: the theory and development of ?",
+    "options": [
+      "Computer programs that apply recursion.",
+      "Computer programs that automate repetitive tasks without human intervention.",
+      "Computer systems that can perform tasks normally requiring human intelligence.",
+      "Computer systems that can store large amounts of data and retrieve it efficiently."
+    ],
+    "correct_index": 2,
+    "section": "1"
+  },
+  {
+    "question_text": "What is the main criterion for a machine to pass the Turing Test?",
+    "options": [
+      "The machine must communicate using natural language and reveal it is not human.",
+      "The machine must accurately mimic human voice and facial expressions during interaction.",
+      "The machine must consistently provide factual answers that outperform a human’s responses.",
+      "The machine must convince a human judge that it is intelligent by displaying emotional responses.",
+      "The machine must be indistinguishable from a human in a text-based conversation, according to a human evaluator."
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "Which of the following best distinguishes a rational agent from a general agent in the context of Artificial Intelligence?",
+    "options": [
+      "A rational agent reacts faster than a general agent when given input.",
+      "A rational agent makes decisions to maximize expected utility based on its percepts and preferences, even under uncertainty.",
+      "A general agent perceives its environment, while a rational agent avoids any unpredictable outcomes.",
+      "A rational agent always chooses the action with the highest reward, regardless of uncertainty.",
+      "A general agent uses sensors and actuators, whereas a rational agent does not require sensors to function intelligently."
+    ],
+    "correct_index": 1,
+    "section": "1"
+  },
+  {
+    "question_text": "Which of the following best characterizes the Generate and Test technique in Artificial Intelligence?",
+    "options": [
+      "It uses predefined templates to produce deterministic outputs without requiring validation or correction after generation.",
+      "It involves building a complete search tree of all possible actions and selecting the shortest path to a goal using a fixed scoring system.",
+      "It creates solution candidates through heuristic guesses and selects one based on trial without structured evaluation.",
+      "It learns from previous mistakes by backtracking and reinforcing successful paths using labeled feedback data.",
+      "It systematically generates candidate solutions and selects those that meet the success criteria after evaluation."
+    ],
+    "correct_index": 4,
+    "section": "1"
+  },
+  {
+    "question_text": "If problem A can be decomposed into three sub-problems, namely B, C and D. Moreover, to solve problem A you need to solve either D or both B and C. Which of the following trees represents the correct solution:\n\n![Diagram for question 51](assets/253_midterm/q051-choices.2x.webp)",
+    "options": [
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D"
+    ],
+    "correct_index": 2,
+    "section": "2",
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Given that solving the Tower of Hanoi problem with $n = 3$ disks (denoted as TOH(3)) requires 7 steps, how many steps are required to solve TOH(5), where $n$ is the number of disks? This will render as: Given that",
+    "options": [
+      "32",
+      "15",
+      "31",
+      "30",
+      "14"
+    ],
+    "correct_index": 2,
+    "section": "2"
+  },
+  {
+    "question_text": "Given five AI programs that were applied for solving **a problem** such that the depth of the goal tree for each of the five programs is as shown in the table below:\n\nWhich of the AI programs is considered more intelligent?\n\n| AI Program | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| Depth of Goal Tree | 7 | 8 | 7 | 6 | 9 |",
+    "options": [
+      "Program 1",
+      "Program 4",
+      "Program 3",
+      "Program 5",
+      "Program 2"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "Given that tree depth represents the minimum number of steps to solve a problem, and the table below shows the maximum depth each of five AI programs could solve, which program is the most intelligent?\n\n| AI Program | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| Depth of Goal Tree | 7 | 8 | 7 | 6 | 9 |",
+    "options": [
+      "Program 1",
+      "Program 3",
+      "Program 5",
+      "Program 2",
+      "Program 4"
+    ],
+    "correct_index": 2,
+    "section": "2"
+  },
+  {
+    "question_text": "The minimum number of moves required to solve the tower of hanoi with n disks is:",
+    "options": [
+      "$2^{n-1}$",
+      "$2^{n} + 1$",
+      "$2^{n} - 1$",
+      "$2^{n}$",
+      "$2^{n} - 2$"
+    ],
+    "correct_index": 2,
+    "section": "2"
+  },
+  {
+    "question_text": "A $- - - - - - - - -$ is a graphical representation of a problem that represents how a complex goal can be broken down into smaller, more manageable sub-goals.",
+    "options": [
+      "Problem reduction",
+      "Generate and Test",
+      "Turing Test",
+      "Goal Tree",
+      "Perception"
+    ],
+    "correct_index": 3,
+    "section": "2"
+  },
+  {
+    "question_text": "In goal trees, the complexity of a problem can be measured by",
+    "options": [
+      "Types of nodes in the goal tree used for solving the problem",
+      "Depth of the goal tree used for solving the problem",
+      "Number of nodes in the goal tree used for solving the problem",
+      "Number of actions in the goal tree used for solving the problem",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "Consider the following goal tree.\n\nThe correct statement is\n\n![Diagram for question 58](assets/253_midterm/q058-figure0.2x.webp)",
+    "options": [
+      "One way to solve problem A is by solving sub-problem C only",
+      "One way to solve problem A is by solving sub-problems E and F",
+      "Sub-problem D is solved only if both sub-problems I and J are solved",
+      "Sub-problem I must always be solved in order to obtain a solution for problem A",
+      "One way to solve problem A is by solving sub-problems F, G, and H"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "Which of the following Tower of Hanoi puzzles requires the least moves to move all disks from the source pin to the destination pin?",
+    "options": [
+      "Problem with 3 pins and 4 disks",
+      "Problem with 4 pins and 3 disks",
+      "Problem with 4 pins and 4 disks",
+      "Problem with 5 pins and 5 disks",
+      "Problem with 3 pins and 3 disks"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "Consider solving the Tower of Hanoi puzzle with n disks and 3 pins: A, B, and C, where the n disks are to be moved from pin A to pin C. At a certain stage of the solution all disks, except the largest disk on pin A, have been moved to pin B. The total number of moves required was 127. What would be the total number of moves required to move all remaining disks, including the largest disk on pin A, to pin C?",
+    "options": [
+      "255",
+      "254",
+      "63",
+      "127",
+      "128"
+    ],
+    "correct_index": 4,
+    "section": "2"
+  },
+  {
+    "question_text": "If the number of disks n is equal to 4, what would be the depth of the generated goal tree required to move all disks from pin A to pin C?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "5",
+      "2"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "Given the Tower of Hanoi problem with $n = 5$ and 3 pins: A, B, and C. Assuming that you cannot place a larger disk onto a smaller disk and that you can move up to 2 disks at a time, then the minimum number of steps required to move the disks from pin A to pin C is:",
+    "options": [
+      "15",
+      "31",
+      "7",
+      "3",
+      "63"
+    ],
+    "correct_index": 2,
+    "section": "2"
+  },
+  {
+    "question_text": "The number of times the basic step, $return 1$, is executed in the shown recursive function that computes fac2(5) is equal to\n\n```\ndef fac2(n):\n  if n == 1:\n    return 1\n  else:\n    return n * fac2(n-1)\n```",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "120",
+      "1"
+    ],
+    "correct_index": 4,
+    "section": "2"
+  },
+  {
+    "question_text": "Solving the Towers of Hanoi problem, explained in class, utilizes the following concept( or concept(s) in Artificial Intelligence:",
+    "options": [
+      "Generate-and-test",
+      "Replacing one complex problem with a set of smaller problems",
+      "Goal-trees",
+      "Problem reduction",
+      "All the above"
+    ],
+    "correct_index": 4,
+    "section": "2"
+  },
+  {
+    "question_text": "The number of leaves in the tree shown on the right is:\n\n![Diagram for question 65](assets/253_midterm/q065-figure0.2x.webp)",
+    "options": [
+      "9",
+      "4",
+      "5",
+      "8",
+      "3"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "The depth of the tree shown on the right is:\n\n![Diagram for question 66](assets/253_midterm/q066-figure0.2x.webp)",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "Consider the tree shown on the right, the node P can be classified as (mark all the are correct):\n\n![Diagram for question 67](assets/253_midterm/q067-figure0.2x.webp)",
+    "options": [
+      "OR Node",
+      "AND Node and OR Node",
+      "AND Node",
+      "neither AND nor OR",
+      "laef node"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "Problem reduction is",
+    "options": [
+      "breaking a complex problem into smaller sub-problems",
+      "a technique used to visualize a problem",
+      "a technique used to replace a problem with another one",
+      "all of the above"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "The depth of a goal tree associated with the solution of a given problem, gives information about",
+    "options": [
+      "the length of the problem",
+      "the mathematics involved in solving the problem",
+      "the complexity of the problem",
+      "none of the above."
+    ],
+    "correct_index": 2,
+    "section": "2"
+  },
+  {
+    "question_text": "If the number of disks n is equal to 4, what would be the total number of nodes in the generated goal tree to move all disks from rod A to rod C?",
+    "options": [
+      "8",
+      "16",
+      "22",
+      "15",
+      "32"
+    ],
+    "correct_index": 2,
+    "section": "2"
+  },
+  {
+    "question_text": "Which of the following is **TRUE**\n\n![Diagram for question 71](assets/253_midterm/q071-figure0.2x.webp)",
+    "options": [
+      "To solve the original problem S, all the leaf problems; H, I, C, E, and F must be solved",
+      "The solving of problems H and I is necessary to solve the original problem S",
+      "The complexity of the given problem depends on the number of nodes in the tree.",
+      "Solving problem S, requires solving both problems B and C, or problem D.",
+      "An intelligent agent would solve the problem at depth 2"
+    ],
+    "correct_index": 3,
+    "section": "2"
+  },
+  {
+    "question_text": "Considering the tree given below, the depth of the tree is equal to ........ and node ..... is an AND node, while node ....... is an OR node\n\n![Diagram for question 72](assets/253_midterm/q072-figure0.2x.webp)",
+    "options": [
+      "6, I, E",
+      "2, E, I",
+      "2, I, E",
+      "5, I, E",
+      "6, E, I"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "An OR node in a tree:",
+    "options": [
+      "shows how simple problems can be made complex",
+      "represents choices of how a problem can be solved. Anyone of the branches lead to the solution but with a different cost.",
+      "represents a dead end on the tree, i.e. when there are no more choices available.",
+      "shows how a problem can be reduced into smaller sets of problem."
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "An AND node in a tree:",
+    "options": [
+      "shows how a problem can be reduced into smaller sets of problems. All of which must be solved to solve the original problem",
+      "shows how simple problems can be made complex",
+      "represents choices of how a problem can be solved.",
+      "represents a dead end on the tree, i.e. when there are no more choices available."
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "Suppose that a student wants to earn a certificate in subject “A”. The goal tree shown below specifies the certificate requirements in terms of courses and course modules. A student can use this tree to decide which course modules he/she can register in order to achieve his goal, i.e. earn the certificate subject “A”. Use the goal tree to find out which of the following modules can a student register in order to earn the certificate in suject ”A”\n\n![Diagram for question 75](assets/253_midterm/q075-figure0.2x.webp)",
+    "options": [
+      "[(B1 and B2) or (D1 and D2)] and C1",
+      "B1 and B2 and C1 and (D1 or D2)",
+      "B1 and B2 and C1 and D1 and D2",
+      "(B1 or B2) and C1 and D1 and D2"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "In a goal tree, which on of the following can be inferred ?",
+    "options": [
+      "the intelligence required to reach a given state by counting the remaining nodes to reach the goal node",
+      "why an action is taken at a given level is answered by going up one level in the tree, and how an action is performed is answered by going one level down the tree.",
+      "how an action is performed at a given level is answered by going up one level in the tree, and why an action is taken is answered by going one level down the tree",
+      "how much complexity is required to reach a specific node by counting the number of nodes to traverse the tree."
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "Which type of problem is most appropriately represented using a tree structure?",
+    "options": [
+      "Problems that involve multiple decision paths, such as those requiring if-then conditions",
+      "Problems that cannot be clearly understood or broken down",
+      "Problems that primarily involve loops, such as those using for or while statements",
+      "Problems that follow a fixed sequence of steps from start to finish"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "Consider the Towers of Hanoi problem with $n = 3$. For the recursive solution using the code shown, the number of times the BASIC STEP is executed is equal to:\n\n![Diagram for question 78](assets/253_midterm/q078-figure0.2x.webp)",
+    "options": [
+      "7",
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "Consider the Towers of Hanoi problem with $n = 4$. If you construct the associated goal-tree following the same procedure explained in the slides, how many leaf nodes will be there?",
+    "options": [
+      "12",
+      "7",
+      "9",
+      "15",
+      "6"
+    ],
+    "correct_index": 3,
+    "section": "2"
+  },
+  {
+    "question_text": "Given five integration problems that were attempted to be solved by three programs. The table below shows the depth of the goal tree required for solving each of the five integration problems and the depth of the goal tree obtained by the three programs in solving each problem.\n\nWhich of the programs is considered more intelligent?\n\n| Integration Problem | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| Problem Depth of Goal Tree | 3 | 4 | 5 | 6 | 7 |\n| Program 1 Depth of Goal Tree | 3 | 4 | 6 | 6 | 8 |\n| Program 2 Depth of Goal Tree | 3 | 4 | 5 | 6 | 8 |\n| Program 3 Depth of Goal Tree | 3 | 5 | 6 | 7 | 7 |",
+    "options": [
+      "Program 1 and 2",
+      "Program 3",
+      "Program 2",
+      "Program 1",
+      "All programs are equally intelligent"
+    ],
+    "correct_index": 2,
+    "section": "2"
+  },
+  {
+    "question_text": "Consider the recursive Python code used in class for solving the Towers of Hanoi problem for 3 pins. The code is shown below. The irreducible problem of moving a SINGLE disk at a time is accomplished/executed by\n\n![Diagram for question 81](assets/253_midterm/q081-figure0.2x.webp)",
+    "options": [
+      "code line 3 and code line 6 only",
+      "code line 5 only",
+      "code line 5 and code line 7 only",
+      "code line 7 only",
+      "code line 3 only"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "Consider the Towers of Hanoi problem for N = 4 disks and three pins: A (source), B (auxiliary), and C (destination), the corresponding goal tree has depth of X and number of leaves Y. The pair (X, Y) is given by:",
+    "options": [
+      "(3, 31)",
+      "(3, 15)",
+      "(2, 7)",
+      "(4, 31)",
+      "none of the above"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "Goal trees can help answer the ”How a goal is solved” and ”Why a goal need to be solved” questions as follows:",
+    "options": [
+      "the ”How” question is answered by going down the tree, while the ”Why” question is answered by going up the tree",
+      "both the ”How” and the ”why” questions can be answered by going down the tree",
+      "the ”How” question is answered by going up the tree, while the ”Why” question is answered by going down the tree",
+      "both the ”How” and the ”why” questions can be answered by going up the tree",
+      "none of the above"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "The number of times the recursive step is executed in the shown recursive function that computes fac2(5) is equal to:\n\n![Diagram for question 84](assets/253_midterm/q084-figure0.2x.webp)",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "1",
+      "120"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "Using the problem reduction method and the corresponding goal tree to solve the symbolic integration problem, the node corresponding to solving the integral $\\int \\frac{P(x)}{G(x)} dx$, where $P(x)$ and $G(x)$ are polynomials and the degree of $P(x)$ is equal to or greater than the degree of $G(x)$, is:",
+    "options": [
+      "always an AND node",
+      "not enough information; i.e. depends on specific $P(x)$ and $G(x)$ polynomials",
+      "can be either AND node or OR node",
+      "always an OR node",
+      "none of the above"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "For a general symbolic integration problem solved using the method of problem reduction/goaltree approach, if the program succeeds in solving the original problem, then the leaf nodes of the resulting goal-tree are:",
+    "options": [
+      "always only one leaf node corresponds to the solution while all rest leaf nodes are not part of the solution",
+      "all leaf nodes correspond to problems that could not be solved by the program",
+      "all leaf nodes constitute the solution",
+      "some of leaf nodes constitute the solution while others maybe not part of the solution",
+      "none of the above"
+    ],
+    "correct_index": 3,
+    "section": "2"
+  },
+  {
+    "question_text": "If solving the Tower of Hanoi puzzle with 3 pegs and 18 disks requires 262,143 moves, then the minimum number of moves to solve the same puzzle with 19 disks is:",
+    "options": [
+      "524291",
+      "524287",
+      "524288",
+      "524290",
+      "524286"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "Considering the same above tree, to solve the original problem (A), which of the following is TRUE:\n\n![Diagram for question 88](assets/253_midterm/q088-figure0.2x.webp)",
+    "options": [
+      "All the above",
+      "G must be solved",
+      "I must be solved",
+      "C must be solved",
+      "J must be solved"
+    ],
+    "correct_index": 3,
+    "section": "2"
+  },
+  {
+    "question_text": "Which of the following can be the correct sequence of moves for Hanoi tower having any number of disks $> 3$ (as solved in the class): (In all the options below: it is shown the first 4 moves and the last move)",
+    "options": [
+      "move disk 1, move disk 2, move disk 3, disk 4 ............................................ , move disk 1",
+      "move disk 1, move disk 2, move disk 1, disk 3 ............................................ , move disk 1",
+      "move disk 1, move disk 2, move disk 3, disk 2 ............................................ , move disk 1",
+      "move disk 1, move disk 2, move disk 3, disk 1 ............................................ , move disk 1",
+      "move disk 1, move disk 2, move disk 4, disk 3 ............................................. , move disk 1"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "In the recursive solution to the Tower of Hanoi with 4 disks, how many total recursive calls are made?",
+    "options": [
+      "7",
+      "16",
+      "14",
+      "4"
+    ],
+    "correct_index": 2,
+    "section": "2"
+  },
+  {
+    "question_text": "In the Tower of Hanoi problem with $N > 2$ disks, how many complete Tower of Hanoi subproblems with exactly $k$ disks (where $2 \\le  k < N)$ are solved recursively during the process?",
+    "options": [
+      "$N$",
+      "$k$",
+      "$2^{(N-k)}$",
+      "$2^{(k-1)}$"
+    ],
+    "correct_index": 2,
+    "section": "2"
+  },
+  {
+    "question_text": "Which of the following best demonstrates the idea of problem reduction in symbolic integration?",
+    "options": [
+      "Transforming an integral to a simpler form by matching it to a known rule from a table of derivatives.",
+      "Transforming an integral to a simpler form so it can be solved in a smaller number of steps.",
+      "Transforming an integral so it can be used to estimate the area under a curve.",
+      "Transforming an integral by approximating its value through numerical plotting"
+    ],
+    "correct_index": 1,
+    "section": "2"
+  },
+  {
+    "question_text": "In the Book Stacking Puzzle, you are given 4 books stacked in size order on Shelf A (largest at the bottom, smallest on top). You must move all books to Shelf C, using Shelf B as an auxiliary shelf, and follow these rules:\n\n-  Only one book may be moved at a time\n\n-  A larger book may never be placed on a smaller one\n\n-  A book must always rest on a shelf — no holding or skipping\n\nWhat is the minimum number of moves required to complete the puzzle?",
+    "options": [
+      "15",
+      "7",
+      "16",
+      "8",
+      "31"
+    ],
+    "correct_index": 0,
+    "section": "2"
+  },
+  {
+    "question_text": "Consider the goal tree given below for solving an integration problem: Which of the following statements is correct about the given goal tree:\n\n![Diagram for question 94](assets/253_midterm/q094-figure0.2x.webp)",
+    "options": [
+      "The depth of the tree is 4",
+      "Problem A is solved by solving problem E",
+      "Problem A is solved by solving problem F",
+      "Problem A is solved by solving problem C",
+      "Problem A is solved by solving problems E and F"
+    ],
+    "correct_index": 4,
+    "section": "2"
+  },
+  {
+    "question_text": "For Tower of Hanoi with 3 pins, if the minimum number of moves required to move $n$ disks is $x$, what is the minimum number of moves required to move $n+1$ disks?",
+    "options": [
+      "$2^{x} - 1$",
+      "$x^{n}$",
+      "$2x$",
+      "$2x + 1$",
+      "$2^{x}$"
+    ],
+    "correct_index": 3,
+    "section": "2"
+  },
+  {
+    "question_text": "Consider the Towers of Hanoi problem for N = 4 disks and FOUR pins:A, B, C, and D, where pin A is the source pin and pin D is the destination pin. The minimum number of moves needed is equal to\n\n![Diagram for question 96](assets/253_midterm/q096-figure0.2x.webp)",
+    "options": [
+      "7",
+      "8",
+      "11",
+      "9",
+      "12"
+    ],
+    "correct_index": 3,
+    "section": "2"
+  },
+  {
+    "question_text": "In the context of $k-NN$, for $k = 1$, consider the following labeled data points where $x$ and $y$ are the input variables. If Euclidean distance is used as a similarity measure, a new data point (-1,2) will be classified as ..........., with the minimum distance equal to .........\n\n| x | y | Label | Distance |\n| --- | --- | --- | --- |\n| -2 | 1 | -1 |   |\n| 0 | 1 | +1 |   |\n| 0 | 2 | -1 |   |\n| 1 | -1 | -1 |   |\n| 1 | 0 | +1 |   |\n| 1 | 2 | +1 |   |",
+    "options": [
+      "-1, 1.41",
+      "+1 , 1",
+      "+1, 2",
+      "-1, 1",
+      "+1, 1,41"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "For the datapoints shown below, which of the following classifiers is best suited for classifying the data?\n\n![Diagram for question 98](assets/253_midterm/q098-figure0.2x.webp)",
+    "options": [
+      "K-Means, K=2",
+      "SVM",
+      "Perceptron",
+      "Q-Learning",
+      "None of the given answers are correct."
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Given the labeled data set shown in table, and using the Perceptron learning algorithm with learning rate $\\alpha  = 1 $, and an initial $w = (w_{0}, w_{1}, w_{2}) = (1, 1, 1)$, the final $w$ vector that classifies all points correctly is given by:\n\n| $x_{1}$ | $x_{2}$ | Label |\n| --- | --- | --- |\n| -2 | 2 | -1 |\n| 4 | 4 | -1 |\n| 2 | 4 | +1 |\n| 4 | 2 | +1 |",
+    "options": [
+      "$w = (-1, -1, 1)$",
+      "$w = (-5, 1, 1)$",
+      "$w = (-3, 0, 1)$",
+      "$w = (-3, 1, 0)$",
+      "None of the given answers is correct"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "Using the Perceptron learning algorithm with $w = (w_{0}, w_{1}, w_{2}, w_{3}) = (-4, 2, 0, -1)$ and 3- dimensional data point $x = (x_{1}, x_{2}, x_{3}) = (3, 2, 2)$, the function $h_{w}(x)$ is evaluated to be",
+    "options": [
+      "1",
+      "0",
+      "-2",
+      "2",
+      "-1"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the confusion matrix obtained from testing 1,000 data points. The values are as follows: True Positives (TP) = 260, False Negatives (FN) = 300, and False Positives (FP) = 130. The accuracy of the model is ........",
+    "options": [
+      "0.56",
+      "0.57",
+      "0.13",
+      "0.26",
+      "0.3"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the two separate classes of data shown in the figure below where the first class of data points are shown as circles and the other class data is shown as a triangle. If point $c_{3}$ and point $t_{3}$ are support vectors, what can be said about points $c_{4}$ and $t_{2}$?\n\n![Diagram for question 102](assets/253_midterm/q102-figure0.2x.webp)",
+    "options": [
+      "Point $c_{4}$ identifies a support vector while point $t_{2}$ does not",
+      "Point $t_{2}$ identifies a support vector while point $c_{4}$ does not",
+      "Either one is a support vector",
+      "Both points do not identify support vectors",
+      "Both points also identify support vectors"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Assume we have two models, (X and Y), that were trained using the same dataset. Model X was trained using k-NN algorithm, while model Y was trained using SVM. When tested using 100 data points, the 0-1 loss functions for both two models are shown in the table below. Which of the following statements is NOT correct?\n\n| Model | $0 - 1$ loss |\n| --- | --- |\n| X | 32 |\n| Y | 25 |",
+    "options": [
+      "The number of TPs is more than the number of TNs in both models",
+      "There are more TPs and TNs in model Y than in model X",
+      "There are more FPs and FNs in Model X than in Model Y",
+      "Model Y has better accuracy than model X",
+      "We cannot tell the exact value of FNs in both models"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider two separate classes of data shown in the figure below, where the first class of data points is represented by circles, and the second class is represented by triangles. If the circular data points are classified with the label +1 and the triangular data points are classified with the label $-1$, what is a possible unit vector W?\n\n![Diagram for question 104](assets/253_midterm/q104-choices.2x.webp)",
+    "options": [
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D",
+      "Diagram E"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "no_shuffle": true
+  },
+  {
+    "question_text": "Which of the following statements about cross-validation is correct?",
+    "options": [
+      "The overall performance of the model is obtained by averaging the error over k folds",
+      "Using 10-fold cross validation, the model will be trained 9 times and tested 1 time only",
+      "5-fold cross validation requires more computations than 6-fold cross validation",
+      "4-fold cross validation gives better estimate of the model’s generalization performance than 10-fold cross validation",
+      "None of the given statements is correct."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "For the following data points and using 2-means clustering algorithm with initial cluster centers $c_{1} = (2, 1)$ and $c_{2} = (4, 6)$, the updated cluster centers are .............. respectively.\n\n| No. | Ponit |\n| --- | --- |\n| 1 | (1,1) |\n| 2 | (3,1) |\n| 3 | (3,6) |\n| 4 | (5,6) |",
+    "options": [
+      "(2, 1) and (4, 6)",
+      "(1.5, 2) and (2.5, 5)",
+      "(2, 1.5) and (5, 2.5)",
+      "$(\\sqrt{2},\\sqrt{2}), (2\\sqrt{2}, 3\\sqrt{2})$",
+      "None of the given statements is correct."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "The cluster center for the following 3 unlabeled points $(1, 1), (3, 3)$, and $(4, 3)$ is equal to",
+    "options": [
+      "(2.333, 1.333)",
+      "(2.667, 2.333)",
+      "(2.666, 1.333)",
+      "(1.333, 2.667)",
+      "None of the above."
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a game with 5 states $A, B, C, D, E$. At each state, there are five possible actions each corresponds to moving to a state. The reward of each action is provided in the reward matrix R. The (\\*) symbol in the matrix indicates that it’s not possible to go from one state to another state. You can start at any state and the game ends when reaching state E, for which the player receives a reward of +10. The reward matrix for each action in the game is shown below . The symbol $A \\to  B$ denotes the action to move from state A to state B. Which of the following sets of actions gives the maximum cumulative reward when starting from State A?\n\n| State/Action | A | B | C | D | E |\n| --- | --- | --- | --- | --- | --- |\n| A | \\* | 4 | -1 | 1 | \\* |\n| B | \\* | \\* | -6 | -6 | \\* |\n| C | 1 | \\* | \\* | \\* | 10 |\n| D | -2 | \\* | 1 | \\* | 10 |\n| E | \\* | \\* | \\* | \\* | 10 |",
+    "options": [
+      "$(A \\to  B), (B \\to  C), (C \\to  E)$",
+      "$(A \\to  D), (D \\to  E)$",
+      "$(A \\to  D), (D \\to  C), (C \\to  E)$",
+      "$(A \\to  B), (B \\to  D), (D \\to  E)$",
+      "R = $(A \\to  C), (C \\to  E)$"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Using the reward matrix R given in Question 12, we executed 11 iterations of Q-learning algorithm and the resulting Q matrix is shown below. Using $Q $, assume that we want to update Q(B,C) with $\\alpha  = 1$ and $\\gamma  = 0.5$. What would be the new value for Q(B,C)?\n\n| State/Action | A | B | C | D | E |\n| --- | --- | --- | --- | --- | --- |\n| A | 0 | 4 | -1 | 1 | 0 |\n| B | 0 | 0 | -6 | -6 | 0 |\n| C | 3 | 0 | 0 | 0 | 4 |\n| D | 0 | 0 | 3 | 0 | 1 |\n| E | 0 | 0 | 0 | 0 | 10 |",
+    "options": [
+      "-4.5",
+      "-6",
+      "-4",
+      "4",
+      "Q = -1.5"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "While updating $Q(B, D)$ using $Q11$ the maximum future reward estimation is:",
+    "options": [
+      "3",
+      "-2",
+      "-1",
+      "1",
+      "4"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Classification accuracy alone can be misleading if the data set contains ....... number of observations in each class.",
+    "options": [
+      "a balanced",
+      "large",
+      "an imbalanced",
+      "an equal",
+      "a small"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements is true about the $k-NN$ (k-Nearest Neighbors) classifier?",
+    "options": [
+      "k-NN does not require an explicit training step",
+      "The decision boundary is smoother with very small values of $k$.",
+      "For small values of $k$, the algorithm is less sensitive to noise",
+      "The classification accuracy is better with very large values of k.",
+      "The decision boundary is linear"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "The sum of the false positives and false negatives represents the total number of samples ...... . (Choose the best answer below to complete the sentence.)",
+    "options": [
+      "that are misclassified",
+      "that are correctly classified",
+      "classified as belonging to the same class",
+      "classified into multiple classes",
+      "predicted negative and are actually positive"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Suppose you train a Support Vector Machine (SVM) on a dataset containing 6 data points, as illustrated in the figure below. This dataset contains three samples with class label -1, and three samples with class label +1\n\n![Diagram for question 114](assets/253_midterm/q114-shared0.2x.webp)\n\nWhich of the following options represents the correct equation of the maximum-margin decision boundary for the Support Vector Machine (SVM)?",
+    "options": [
+      "$\\frac{1}{2}x_{2} - \\frac{1}{2}x_{1} = 0$",
+      "$\\frac{1}{2}x_{2} + \\frac{1}{2}x_{1} = 0$",
+      "$\\frac{1}{2}x_{2} + \\frac{1}{2}x_{1} = 1$",
+      "$\\frac{1}{2}x_{2} - \\frac{1}{2}x_{1} = -1$",
+      "$-\\frac{1}{2}x_{2} - \\frac{1}{2}x_{1} = 0$"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Suppose you train a Support Vector Machine (SVM) on a dataset containing 6 data points, as illustrated in the figure below. This dataset contains three samples with class label -1, and three samples with class label +1\n\n![Diagram for question 115](assets/253_midterm/q115-shared0.2x.webp)\n\nIn the above figure, what would be the width of the maximum margin decision boundary learnt by SVM",
+    "options": [
+      "2.82",
+      "1.41",
+      "2",
+      "4",
+      "1"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Suppose you train a Support Vector Machine (SVM) on a dataset containing 6 data points, as illustrated in the figure below. This dataset contains three samples with class label -1, and three samples with class label +1\n\n![Diagram for question 116](assets/253_midterm/q116-shared0.2x.webp)\n\nIn the above figure, which of the following are the support vectors?",
+    "options": [
+      "(4,2), (6,4), (2,8)",
+      "(4,2), (4,6), (2,8)",
+      "(4,2), (6,4), (4,6), (6,8)",
+      "(6,4), (4,6)",
+      "(4,2), (6,4), (6,1), (6,8)"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a game world that has 6 states: A, B, C, D, E, and F. The agent can take one of four actions at each step: right, left, up, or down. In every new episode, the game starts by choosing a random state and ends when state F is reached, for which the player receives a reward of +10. For all other actions that do not lead to state F, the reward is -1. the Q MATRIX after initial training using the Q-learning algorithm is shown below. The Q-learning update rule is: $h i Q(s, a) \\leftarrow  Q(s, a) + \\alpha  r + \\gamma  \\cdot  m_{a}a_{'}xQ(s^{'}, a^{'}) - Q(s, a)$\n\nwhere $\\alpha  = 0.5$ and $\\gamma  = 0.5$.\n\n$Q =$\n\n| State/Action | RIGHT | LEFT | UP | DOWN |\n| --- | --- | --- | --- | --- |\n| A | \\* | \\* | \\* | 4 |\n| B | 5 | \\* | 3 | 2 |\n| C | \\* | \\* | 4 | \\* |\n| D | 7 | 5 | \\* | \\* |\n| E | \\* | 6 | \\* | 9 |\n| F | \\* | \\* | 9 | \\* |\n\n![Diagram for question 117](assets/253_midterm/q117-shared0.2x.webp)\n\n![Diagram for question 117](assets/253_midterm/q117-shared1.2x.webp)\n\nUsing Q as a starting point, what is the updated Q(B,right) value after taking the action (B, right)?",
+    "options": [
+      "3.75",
+      "2",
+      "2.75",
+      "2.5",
+      "3.5"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a game world that has 6 states: A, B, C, D, E, and F. The agent can take one of four actions at each step: right, left, up, or down. In every new episode, the game starts by choosing a random state and ends when state F is reached, for which the player receives a reward of +10. For all other actions that do not lead to state F, the reward is -1. the Q MATRIX after initial training using the Q-learning algorithm is shown below. The Q-learning update rule is: $h i Q(s, a) \\leftarrow  Q(s, a) + \\alpha  r + \\gamma  \\cdot  m_{a}a_{'}xQ(s^{'}, a^{'}) - Q(s, a)$\n\nwhere $\\alpha  = 0.5$ and $\\gamma  = 0.5$.\n\n$Q =$\n\n| State/Action | RIGHT | LEFT | UP | DOWN |\n| --- | --- | --- | --- | --- |\n| A | \\* | \\* | \\* | 4 |\n| B | 5 | \\* | 3 | 2 |\n| C | \\* | \\* | 4 | \\* |\n| D | 7 | 5 | \\* | \\* |\n| E | \\* | 6 | \\* | 9 |\n| F | \\* | \\* | 9 | \\* |\n\n![Diagram for question 118](assets/253_midterm/q118-shared0.2x.webp)\n\n![Diagram for question 118](assets/253_midterm/q118-shared1.2x.webp)\n\nUsing Q as a starting point and a greedy decision-policy, which action is supposed to be taken from state D?",
+    "options": [
+      "down",
+      "right",
+      "up",
+      "left",
+      "Any of the possible actions"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a game world that has 6 states: A, B, C, D, E, and F. The agent can take one of four actions at each step: right, left, up, or down. In every new episode, the game starts by choosing a random state and ends when state F is reached, for which the player receives a reward of +10. For all other actions that do not lead to state F, the reward is -1. the Q MATRIX after initial training using the Q-learning algorithm is shown below. The Q-learning update rule is: $h i Q(s, a) \\leftarrow  Q(s, a) + \\alpha  r + \\gamma  \\cdot  m_{a}a_{'}xQ(s^{'}, a^{'}) - Q(s, a)$\n\nwhere $\\alpha  = 0.5$ and $\\gamma  = 0.5$.\n\n$Q =$\n\n| State/Action | RIGHT | LEFT | UP | DOWN |\n| --- | --- | --- | --- | --- |\n| A | \\* | \\* | \\* | 4 |\n| B | 5 | \\* | 3 | 2 |\n| C | \\* | \\* | 4 | \\* |\n| D | 7 | 5 | \\* | \\* |\n| E | \\* | 6 | \\* | 9 |\n| F | \\* | \\* | 9 | \\* |\n\n![Diagram for question 119](assets/253_midterm/q119-shared0.2x.webp)\n\n![Diagram for question 119](assets/253_midterm/q119-shared1.2x.webp)\n\nUsing Q as a starting point and a $\\epsilon -greedy$ decision-policy, which action is supposed to be taken from state D?",
+    "options": [
+      "down",
+      "up",
+      "left",
+      "right",
+      "Any of the possible actions"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "Given the following confusion matrix, which of the following is true?\n\n|   |   | Pre | dicted |\n| --- | --- | --- | --- |\n|   | class | + | - |\n| Actual | + | 16 | 2 |\n|   | - | 4 | 14 |",
+    "options": [
+      "accuracy = 0.90",
+      "accuracy = 0.78",
+      "accuracy = 0.89",
+      "accuracy = 0.83",
+      "accuracy = 0.80"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Given the data points shown, which belong to two classes represented by diamonds and circles, two different classification algorithms have generated the decision boundaries labeled Boundary 1 and Boundary 2. In both cases, data points from the diamond class lie above the boundary lines, while those from the circle class lie below.\n\n![Diagram for question 121](assets/253_midterm/q121-shared0.2x.webp)\n\nWhat is the total 0-1 loss function for decision boundary 1?",
+    "options": [
+      "8",
+      "5",
+      "6",
+      "7",
+      "4"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Given the data points shown, which belong to two classes represented by diamonds and circles, two different classification algorithms have generated the decision boundaries labeled Boundary 1 and Boundary 2. In both cases, data points from the diamond class lie above the boundary lines, while those from the circle class lie below.\n\n![Diagram for question 122](assets/253_midterm/q122-shared0.2x.webp)\n\nBased on the ”0-1 loss function”, which decision boundary line is considered to be better?",
+    "options": [
+      "Boundary 2",
+      "The two boundary are the same",
+      "The two boundary can not be compared",
+      "Boundary 1",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the following sample data points shown in the below table that represents two classes, namely class A and class B. The same data points are plotted in the associated graph, where class A is represented by the symbol $(\\bullet )$ while class B is represented by the symbol (◆). We want to classify any new point using the k-NN classifier based on using the Manhattan distance instead of the Euclidean distance as a distance metric, where the Manhattan distance (D) between two points $(x_{1}, y_{1})$ and $(x_{2}, y_{2})$ is defined as:\n\n$D = |x_{1} - x_{2}| + |y_{1} - y_{2}|$\n\nWhat would be the class of the new point $(-1, +1)$ for the following values of $k: 3, 5$, and 10?\n\n1 $x^{2}$ 0\n\n$-1$\n\n$-2$\n\n$-3 -4 -3 -2 -1 0 1 2 3 4 x_{1}$\n\n| **Point** | **X1** | **X2** | **Class** | **Dist.** |\n| --- | --- | --- | --- | --- |\n| P1 | 2 | 2 | A |   |\n| P2 | 1 | 1 | A |   |\n| P3 | -3 | 1 | B |   |\n| P4 | 0 | 3 | A |   |\n| P5 | -1 | 0 | A |   |\n| P6 | 0.5 | 1 | B |   |\n| P7 | -1 | 2 | B |   |\n| P8 | 0 | -2 | A |   |\n| P9 | -2 | 0 | B |   |\n| P10 | 2 | -1 | A |   |\n\n![Diagram for question 123](assets/253_midterm/q123-figure0.2x.webp)",
+    "options": [
+      "A, B, A",
+      "B, B, A",
+      "A, A, A",
+      "B, A, A",
+      "B, B, B"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "A machine learning model was trained on some training data and tested on testing data. The error rate on training set is low and that on testing set was high. Which of the following statements is TRUE?",
+    "options": [
+      "The model is underfitting on training data",
+      "The model is overfitting on training data",
+      "The model is overfitting on testing data",
+      "The model is underfitting on testing data",
+      "None of the options are correct"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "In 10-fold cross validation, the dataset is randomly divided into 10 equal sets, where",
+    "options": [
+      "1 set is used for training and 9 sets are used for testing.",
+      "9 sets are used for training and 1 set is used for testing.",
+      "1 random set is used for training and the same random set is used for testing.",
+      "5 sets are used for training and 5 sets are used for testing.",
+      "1 random set is used for training and a different 1 random set is used for testing."
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements is TRUE when considering the perceptron algorithm?",
+    "options": [
+      "Given a linearly separable dataset, the perceptron algorithm is guaranteed to find a maxmargin hyperplane.",
+      "A single perceptron can compute the XOR function",
+      "A perceptron is guaranteed to learn a separating decision boundary for a separable dataset within a finite number of training steps",
+      "If while running the perceptron algorithm we make one pass through the data and make a single classification mistake, the algorithm has converged.",
+      "All of the above statements are corerct."
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Referring to the graph below, which shows the error rate for different values of k in a k-NN classifier, at which value of k does the classifier perform optimally?\n\n![Diagram for question 127](assets/253_midterm/q127-figure0.2x.webp)",
+    "options": [
+      "4",
+      "10",
+      "3",
+      "40",
+      "20"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Given the following training data samples with two classes (circles and triangles). Which of the following classifiers can we use to separate the two classes with 100accuracy?\n\n![Diagram for question 128](assets/253_midterm/q128-figure0.2x.webp)",
+    "options": [
+      "The Perceptron algorithm (single perceptron)",
+      "K-Nearest Neighbor classifier (K = 20)",
+      "SVM with a polynomial kernel (polynomial degree is 2)",
+      "SVM with a polynomial kernel (polynomial degree is 1)",
+      "The two classes cannot be separated using any of the given classifiers"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "In the figure below, there are 5 samples from a 1-dimensional dataset (i.e., 1 feature only, labeled x). Assume that all the samples belong to two classes only, “triangle” and “square”. The samples are used to train a Support Vector Classifier (SVC). At which point lies the decision boundary obtained by the hard margin?\n\n$x$ -4 -3.5 -3 -2.5 -2 -1.5 -1 -0.5 0 0.5 1 1.5 2 2.5 3\n\n![Diagram for question 129](assets/253_midterm/q129-figure0.2x.webp)",
+    "options": [
+      "x = -1",
+      "x = -0.5",
+      "x = 0",
+      "x = 1",
+      "x = -0.75"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following machine learning applications is considered as unsupervised?",
+    "options": [
+      "Predicting stock market based on historical stock market data.",
+      "Diagnosing cancer patients based on example patients’ including both malignant and benign cases.",
+      "Grouping similar documents together according to their content.",
+      "Identifying types of traffic signs by an autonomous driving car.",
+      "Predicting customers’ service time in a bank based on historical data of service times in this bank."
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "The table below provides a training dataset containing six examples with their labels (Red and Green). These examples are used to train a k-Nearest Neighbor classifier. Using Euclidean distance, identify which class will this classifier predict for the new point “T” when the value of $k = 1$ and $k = 3$, respectively\n\n| **Point** | **X1** | **X2** | **X3** | **Class** | **Dist.** |\n| --- | --- | --- | --- | --- | --- |\n| P1 | 0 | 3 | 0 | Red |   |\n| P2 | 2 | 0 | 0 | Red |   |\n| P3 | 0 | 1 | 3 | Red |   |\n| P4 | 0 | 1 | 2 | Green |   |\n| P5 | -1 | 0 | 1 | Green |   |\n| P6 | 1 | 1 | 1 | Red |   |\n| **T** | **0** | **0** | **0** | **?** |   |",
+    "options": [
+      "Red, Red",
+      "Red, Green",
+      "Green, Green",
+      "Green, Red",
+      "tie"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Machine learning approaches can be categorized as:",
+    "options": [
+      "Deductive and inductive learning",
+      "Supervised, unsupervised and reinforcement learning",
+      "Reinforcement and conductive learning",
+      "Learning by search and learning by doing",
+      "Deep and shallow learning"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "In k-fold cross-validation, the dataset is randomly divided into k equal sets, where .......",
+    "options": [
+      "k-1 sets are used for training and 1 set is used for testing",
+      "2k sets are used for training and 1 set is used for testing",
+      "1 random set is used for training and the same random set is used for testing",
+      "1 random set is used for training and a different 1 random set is used for testing",
+      "1 set is used for training and k-1 sets are used for testing"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Suppose, in order to train and test a machine learning model, you split the dataset into a training and testing sets. You observed that the model yields 30% accuracy on the training set and 30% accuracy on the testing set. Which of the following statements is TRUE about this model?",
+    "options": [
+      "The model is neither overfitting nor underfitting.",
+      "The model is overfitting and underfitting.",
+      "The model is overfitting.",
+      "The model achieves the best fit possible like all machine learning models.",
+      "The model is underfitting."
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements is TRUE when considering k-Means Clustering algorithm?",
+    "options": [
+      "It is an example of unsupervised machine learning algorithms.",
+      "It is equivalent to the K-Nearest Neighbor algorithm",
+      "Increasing the value of k always leads to a better result.",
+      "It is an example of supervised machine learning algorithms",
+      "Training this algorithm takes more time than training other AI algorithms"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Suppose we trained a k-Nearest Neighbor classifier where k = 3. The dataset is divided into a training set of 90 points and a testing set of 10 points. What is the total number of distance calculations carried out during the testing phase?",
+    "options": [
+      "190",
+      "270",
+      "30",
+      "1000",
+      "900"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "Suppose we tested a binary classifier which predicts two classes, namely + and -. Testing result is given in the below confusion matrix. What are the values of precision, recall and accuracy computed based on the given confusion matrix?\n\n|   |   | Pre | dicted |\n| --- | --- | --- | --- |\n|   | class | + | - |\n| Actual | + | 18 | 2 |\n|   | + | 6 | 14 |",
+    "options": [
+      "Precision = 0.80, recall = 0.90, accuracy = 0.75",
+      "Precision = 0.75, recall = 0.90, accuracy = 0.80",
+      "Precision = 0.90, recall = 0.80, accuracy = 0.75",
+      "Precision = 0.80, recall = 0.75, accuracy = 0.90",
+      "Precision = 0.75, recall = 0.80, accuracy = 1.0"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Assume an AI model is not complex enough to accurately capture relationships between a dataset’s features and a target variable (underfitting). What can be concluded when we compare the training set error and the testing set error?",
+    "options": [
+      "The training error is expected to be less than the testing error",
+      "The training error is expected to be equal to the testing error",
+      "The training error is expected to be larger than the testing error",
+      "The relation between the training error and the testing error cannot be concluded."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "In the figure below, there are 10 samples from a 1-dimensional dataset (i.e., 1 feature only). Assume that all the samples belong to two classes only, namely X and O. If we use 1-Nearest Neighbor (1-NN) classifier, and in the case of ties, the classifier defaults to class X. If each point is used once as a test sample, the error rate as the fraction of data points incorrectly classified is ............ .\n\n![Diagram for question 139](assets/253_midterm/q139-figure0.2x.webp)",
+    "options": [
+      "0.3",
+      "1",
+      "0.1",
+      "0.7",
+      "0.5"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Referring to question 43, what is the error rate if we use a 3-Nearest-Neighbor classifier?",
+    "options": [
+      "0.3",
+      "0.7",
+      "0.5",
+      "0.1",
+      "1"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a k-NN classifier. Based on the below graph that shows the error rate vs. value of k, what value of k at which k-NN performs optimally?\n\n![Diagram for question 141](assets/253_midterm/q141-figure0.2x.webp)",
+    "options": [
+      "k = 29",
+      "k = 10",
+      "k = 20",
+      "k = 9",
+      "k = 22"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements is most accurate when considering k-NN algorithm:",
+    "options": [
+      "A very large value of k makes the algorithm highly sensitive to noisy data (e.g., outliers).",
+      "A very small value of k makes the algorithm highly sensitive to noisy data (e.g., outliers)",
+      "None of the above.",
+      "A very small value of k makes the algorithm less sensitive to noisy data (e.g., outliers).",
+      "A very large value of k always leads to a more accurate classification."
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Suppose we have two machine learning models, named Model1 and Model2. These models are trained and tested on a given data set. Model1 has a low error rate on the training set but a high error rate on the testing set. Model2 has a high error rate on both the training and testing sets. Which of the following statements is most likely to be TRUE?",
+    "options": [
+      "Model1 is overfits while Model2 is underfits",
+      "Model1 is underfits while Model2 is overfits",
+      "Both models underfit",
+      "None of them overfits or underfits",
+      "Both models overfit"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Using the k-means algorithm and Euclidean distance for clustering, some training data were grouped into three clusters. Suppose the centroids of the three learned clusters are C1, C2 and C3. Let the current cluster centroids be C1 = (2,10), C2 = (6,6), C3 = (1.5,3.5). If there are three new test points A1 = (2.5, 10), A2 = (2,4), A3 = (4,9), which cluster centroid would each of the given test points be assigned to?",
+    "options": [
+      "A1 to C2, A2 to C3, A3 to C1",
+      "A1 to C1, A2 to C3, A3 to C1",
+      "A1 to C3, A2 to C2, A3 to C3",
+      "A1 to C1, A2 to C1, A3 to C2",
+      "A1 to C2, A2 to C3, A3 to C3"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statement(s) are true about SVM kernels?\n\n1. Kernel functions map low-dimensional data to a higher-dimensional space\n\n2. Kernel functions transform the feature space to help separate different classes\n\n3. Kernel functions always cause SVM overfitting",
+    "options": [
+      "Statements (i) and (ii) are correct",
+      "Statement (i) is correct only",
+      "Statements (i), (ii) and (iii) are correct",
+      "Statements (ii) and (iii) are correct",
+      "Statement (ii) is correct only"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "When are you more likely to consider using SVM over other classifiers?",
+    "options": [
+      "When there is a need to increase the number of training data points",
+      "When there is a need to decrease the number of training data points",
+      "When other classifiers fail due to the lack of hidden structure in the training data",
+      "None of the above",
+      "When additional features are needed to improve classification"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "The Maximum Margin Classifier is described as:",
+    "options": [
+      "The classifier that uses a kernel to find a good line that separates different classes",
+      "The classifier that finds the widest distance among support vectors of different classes",
+      "The classifier that finds the smallest distance among support vectors of different classes",
+      "The classifier that finds some arbitrary line that can classify different sets of data.",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following uses labeled training data?",
+    "options": [
+      "Clustering based learning",
+      "Supervised Learning",
+      "Unsupervised Learning",
+      "Reinforcement Learning",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider performing K-Means Clustering on a one-dimensional dataset containing five sample points: p1=5,p2=7,p3=10,p4=12 and p5=13. Using k=2 and the initial centroids are c1 = 3.0 and c2 = 15.0. What are the initial cluster assignments? (Which sample points are in cluster c1 and which sample points are in cluster c2?)\n\nc1 p1 p2 p3 p4 p5 c2\n\nWhat are the initial cluster assignments? (Which sample points are in cluster c1 and which sample points are in cluster c2?)\n\n![Diagram for question 149](assets/253_midterm/q149-figure0.2x.webp)",
+    "options": [
+      "$C_{1} = \\{P_{1}, P_{2}, P_{3}\\}, C_{2} = \\{P_{4}, P_{5}\\}$",
+      "$C_{1} = \\{P_{1}\\}, C_{2} = \\{P_{2}, P_{3}, P_{4}, P_{5}\\}$",
+      "$C_{1} = \\{P_{1}, P_{2}\\}, C_{2} = \\{P_{3}, P_{4}, P_{5}\\}$",
+      "$C_{1} = ∅, C_{2} = \\{P_{1}, P_{2}, P_{3}, P_{4}, P_{5}\\}$",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "In the figure below there are 12 samples from a 1-dimensional dataset (i.e., 1 feature only). Assume that all the samples belong to two classes only, namely “X” and “O”. In the figure, if more than one samples in the training data have the same feature value, they are drawn vertically stacked as shown in the figure. For example, two samples in the training data have a value equal to 4, 6 and 10 as shown in the figure. Using the given figure as the training data, indicate the correct predictions resulting from the k-NN classification of a new test point at p=7 (Not shown in the figure) when we use k = 1, k = 3 and k =7.\n\n![Diagram for question 150](assets/253_midterm/q150-figure0.2x.webp)",
+    "options": [
+      "X (if k=1), X (if k=3), O (if k=7)",
+      "O (if k=1), O (if k=3), O (if k=7)",
+      "X (if k=1), X (if k=3), X (if k=7)",
+      "X (if k=1), O (if k=3), X (if k=7)",
+      "O (if k=1), X (if k=3), X (if k=7)"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements is true about the k-Nearest Neighbors classifier?",
+    "options": [
+      "k-NN is not a classifier but rather an efficient clustering technique.",
+      "k-NN requires higher computation time in training than in testing.",
+      "k-NN requires higher computation time in testing than in training.",
+      "k-NN requires similar computation time in testing as in training.",
+      "None of the above."
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements is True about AI (Artificial Intelligence) and ML (Machine Learning)?",
+    "options": [
+      "ML is considered to be a subfield of AI",
+      "Artificial Intelligence and Machine Learning are unrelated fields.",
+      "AI cannot deal with structured data, but ML can.",
+      "AI is considered to be a subfield of ML",
+      "ML cannot deal with structured data."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements is TRUE about AI (Artificial Intelligence) and ML (Machine Learning)?",
+    "options": [
+      "AI has a very wide range and scope while ML has limited scope.",
+      "AI and ML are subfields of Deep Learning.",
+      "AI and ML are unrelated fields.",
+      "Like AI, ML has to be explicitly programmed to produce the expected results.",
+      "ML cannot deal with structured data."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "In four-fold cross validation, the dataset is divided into 4 equal sets, where",
+    "options": [
+      "3 sets are used for training and 1 set is used for testing",
+      "4 sets are used for both the training and testing.",
+      "2 sets are used for training and 2 sets are used for testing",
+      "1 set is used for training and 3 sets are used for testing.",
+      "None of the given answer is correct."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "In Support Vector Machine (SVM), transforming data to a higher dimension is done using a:",
+    "options": [
+      "Activation function",
+      "Kernel function",
+      "soft margin",
+      "Loss function",
+      "Margin maximization"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the data shown below, in which there are two classes of data indicated by O and X. A new data point (0,0) is to be classified using the K-NN algorithm. Which of the following is true?\n\n![Diagram for question 156](assets/253_midterm/q156-figure0.2x.webp)",
+    "options": [
+      "5-NN classifies the new data as O",
+      "1-NN classifies the new data as X",
+      "3-NN classifies the new data as X",
+      "1-NN classifies the new data as O",
+      "tie using 1-NN"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Which statements is true when considering k-Nearest Neighbor algorithm?",
+    "options": [
+      "It can be used for classification.",
+      "It is equivalent to the K-means algorithm",
+      "It takes a long time to train the algorithm compared to other AI algorithms",
+      "It is an example of unsupervised learning algorithms.",
+      "Increasing the value of k always leads to a better result."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "If a perceptron has two inputs $x_{1}$ and $x_{2}$ that are associated with weights $w_{1}$ and $w_{2}$ respectively. Moreover, assume that the bias input to the perceptron is $b_{0}$ and the activation function is given by the function $h(x).Then$, the output of the perceptron is given by",
+    "options": [
+      "$y = h(w_{1}x_{1}) + h(w_{2}x_{2}) + h(b_{0})$",
+      "$y = w_{1}x_{1} + w_{2}x_{2} + b_{0}$",
+      "$y = h(w_{1}x_{1} + w_{2}x_{2} - b_{0})$",
+      "$y = h(w_{1}x_{1} + w_{2}x_{2} + b_{0})$",
+      "$y = h(w_{1} + w_{2} + b_{0})$"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "In the below figure, the curve labeled with “Training Error” shows how the error behaves when training an AI model uses gradient decent. The curve labeled “Test Error” shows the corresponding error in the testing set. The dotted line shows the “Best Fit” point. Which of the following statement is true given the figure?\n\n![Diagram for question 159](assets/253_midterm/q159-figure0.2x.webp)",
+    "options": [
+      "Both underfitting and overfitting occur as we move in direction of B",
+      "nderfitting occurs if we move from the “Best Fit” point in the direction of B and overfitting occur if we move from the ‘Best Fit” point in the direction of A",
+      "Both underfitting and overfitting occur as we move in direction of A",
+      "Underfitting occurs if we move from the “Best Fit” point in the direction of A and overfitting occur if we move from the “Best Fit” point in the direction of B",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Given the following data points and labels shown below, identify which class will a 1-NN and 3-NN classifiers predict if the point labeled New is classified\n\n| **No** | **Point** | **Class** | **Dist.** |\n| --- | --- | --- | --- |\n| 1 | $(2, -2)$ | White |   |\n| 2 | $(2, -1)$ | Black |   |\n| 3 | $(0, -1)$ | Black |   |\n| 4 | $(1, 1)$ | Black |   |\n| 5 | $(2.5, 2)$ | Black |   |\n| 6 | $(-1, 3)$ | White |   |\n| 7 | $(-3, 2)$ | White |   |\n| 8 | $(-2, -2)$ | White |   |\n| 9 | $(-2, -1)$ | White |   |\n| 10 | $(-3, 1)$ | White |   |\n| **11** | $(0, 1)$ | **New** |   |\n\n![Diagram for question 160](assets/253_midterm/q160-figure0.2x.webp)",
+    "options": [
+      "Black, Black",
+      "White, Black",
+      "White, white",
+      "Black, White",
+      "tie , tie"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the four labeled data points specified in the table below.\n\nAssume a learning rate $\\alpha  = 1.0$. For the given data set, and with initial $W = (w_{0}, w_{1}, w_{2}) = (-1, 1, -1)$, updating the linear classifier with labeled point $(1, 3)$, the new $W$ vector is given by:\n\n![Diagram for question 161](assets/253_midterm/q161-figure0.2x.webp)",
+    "options": [
+      "(1, -1, 1)",
+      "(0, 2, 2)",
+      "(-2, 0, -4)",
+      "(-1, 1, -1)",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the four labeled data points specified in the table below.\n\nAssume a learning rate $\\alpha  = 1.0$. For the given data set, and with initial $W = (-1, 1, -1)$, updating the linear classifier with labeled point $(3, 1)$, the new $W$ vector is given by:\n\n![Diagram for question 162](assets/253_midterm/q162-figure0.2x.webp)",
+    "options": [
+      "(-4, 1, 1)",
+      "(-5, -2, -2)",
+      "(-3, 4, 4)",
+      "(4, -1, -1)",
+      "None of the above"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "Assume you are given a set of 400 labeled data points. It is desired to implement $k-fold$ crossvalidation using these points, where $k = 4$. Let $A$ be the total number of points used for training the model, while $B$ be the total number of points used for testing the model when the crossvalidation procedure is completed. Then the pair $(A, B)$ is given by:",
+    "options": [
+      "(1200, 400)",
+      "(400, 400)",
+      "(300, 100)",
+      "(1600, 400)",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Considering the figure below, given that (2,2) and (2,4) are support vectors, which of the following statements is correct?\n\n![Diagram for question 164](assets/253_midterm/q164-figure0.2x.webp)",
+    "options": [
+      "(0,2) is a support vector",
+      "(4,4) is a support vector",
+      "(6,4) is a support vector",
+      "(5,4) is a support vector",
+      "There are no additional support vectors"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "For this SVM, the normal vector $W = (W_{1}, W_{2})$ is given by\n\n![Diagram for question 165](assets/253_midterm/q165-figure0.2x.webp)",
+    "options": [
+      "(-0.8, 1.6)",
+      "(-0.4, 0.8)",
+      "(+0.8, -1.6)",
+      "(+0.4, -0.8)",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "The margin (rounded to two decimal places) for this SVM is equal to",
+    "options": [
+      "2.5",
+      "1.12",
+      "2.24",
+      "1.98",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the figure below which shows a data set with 8 labeled points and one unlabeled point $P = (4, 4)$\n\nUsing **5-NN** and utilizing the Manhattan distance as the similarity measure, the point $P = (4, 4)$ is classified as\n\n![Diagram for question 167](assets/253_midterm/q167-figure0.2x.webp)",
+    "options": [
+      "Can be either +1 label or -1 label depending on policy of breaking ties",
+      "+1 Label",
+      "-1 Label",
+      "Cannot be determined",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements represents overfitting, based on the given accuracies of the training and testing samples?",
+    "options": [
+      "Training Accuracy = 98%, Testing Accuracy = 78%",
+      "Training Accuracy = 80%, Testing Accuracy = 78%",
+      "Training Accuracy = 98%, Testing Accuracy = 96%",
+      "Training Accuracy = 78%, Testing Accuracy = 98%",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Considering the figure below which has the 8 data points (2,4), (2,6), (4,4), (4,6), (6,4), (6,6) and the following initial locations of clusters centers (3, 6), (5, 4), the updated computed clusters centers for the 2-Means algorithm after one iteration are equal to\n\n![Diagram for question 169](assets/253_midterm/q169-figure0.2x.webp)",
+    "options": [
+      "(2.667, 5.333), (5.333, 4.667)",
+      "(3.000, 5.000), (5.000, 5.000)",
+      "( 2.667, 5.333), ( 5.333, 4.667)",
+      "(4.000, 6.000), (4.000, 4.000)",
+      "(3.667, 6.333), (4.333, 3.667)"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following represents appropriate classifiers for data sets shown in the figure below?\n\n![Diagram for question 170](assets/253_midterm/q170-figure0.2x.webp)",
+    "options": [
+      "A: SVM, B: K-Means",
+      "A: SVM, B: Perceptron",
+      "A: KNN, B: K-Means",
+      "A: Perceptron, B: SVM",
+      "A: KNN, B: Perceptron"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Considering the figure below with 9 point-samples and the classifier $W = (w_{0}, w_{1}, w_{2}) = (-1, -1, 1)$,\n\nwhich of the following statements is correct?\n\n![Diagram for question 171](assets/253_midterm/q171-figure0.2x.webp)",
+    "options": [
+      "Accuracy = 5/9, FP=1, FN=3",
+      "Accuracy = 4/9, FP=1, FN=3",
+      "Accuracy = 5/9, FP=3, FN=1",
+      "Accuracy = 4/9, FP=3, FN=1",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the following statements regarding the introduction to A.I. and machine learning techniques: S1: Machine learning is a subset of AI. S2: Deep learning encompasses machine learning S3: Reinforcement learning utilizes unlabeled data and discovers hidden patterns in the input\n\nWhich of the following is correct:",
+    "options": [
+      "both S1 and S2 are true, but S3 is false",
+      "S1, S2, and S3 are all false",
+      "S1 is true, but S2 and S3 are false",
+      "S1, S2, and S3 are all true",
+      "S2 is true, but S1 and S3 are false"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the following statements regarding the k-NN algorithm: S1: Simple to implement and does not require training apriori S2: Fast in classifying new point S3: Not efficient for high dimensional data\n\nWhich of the following is correct:",
+    "options": [
+      "S2 is true, but S1 and S3 are false",
+      "S1 is true but S2 and S3 are false",
+      "S1 and S3 are true, but S2 is false",
+      "S1, S2, and S3 are all false",
+      "S3 is true, but S1 and S2 are false"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a set of 8 labeled data points: $p_{1}, p_{2}, p_{3}, p_{4}, p_{5}, p_{6}, p_{7}, p_{8}$. It is desired to classify a new point $x$, using $k-NN$ with Euclidean distance as the similarity measure, such that the new point must be labeled 1. The distance from $x$ to all points were computed and summarized in the table below.\n\n**Point** 1 2 3 4 5 6 7 8\n\n**Label** 1 1 0 0 1 0 1 0\n\n$Dist_{E} 2.449 1.414 3.606 1.414 2.828 2.236 3.162 2.236$\n\nAccording to the given table, then $k$ can be:",
+    "options": [
+      "1 and 7",
+      "3 and 5",
+      "1 and 3",
+      "7",
+      "5"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a set of 8 labeled images: $i_{1}, i_{2}, i_{3}, i_{4}, i_{5}, i_{6}, i_{7}, i_{8}$. It is desired to classify a new image $x$, using $k-NN$ with dot product as the similarity measure, such that the new point must be labeled\n\n1. The dot products of $x$ with all images are:\n\nAccording to the given table, then $k$ can be:\n\n| Image | Label | dotPr |\n| --- | --- | --- |\n| 1 | 1 | 0.449 |\n| 2 | 1 | 0.414 |\n| 3 | 0 | 0.606 |\n| 4 | 0 | 0.414 |\n| 5 | 1 | 0.828 |\n| 6 | 0 | 0.236 |\n| 7 | 1 | 0.162 |\n| 8 | 0 | 0.236 |",
+    "options": [
+      "1, 3, and 5",
+      "1 and 7",
+      "3 only",
+      "7 only",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Assume the following 3 labeled data points, with a learning rate $\\alpha  = 1.0$. Starting with an initial $W = (2, -1, 0)$ and executing the perceptron algorithm using the data points $i = 1, 2, 3$ in this specific order, the final $W$ vector is given by:\n\n| Point | Label |\n| --- | --- |\n| (1,1) | 1 |\n| (1,3) | 1 |\n| (3,3) | 0 |",
+    "options": [
+      "(3, 2, 3)",
+      "(2, -1, 0)",
+      "(-2, 1, 0)",
+      "(3, 0, 1)",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the labeled data set shown in the figure below. Assume learning rate $\\alpha  = 1.0$. The linear classifier $W = (3, 0, -2)$ has the following metrics:\n\n![Diagram for question 177](assets/253_midterm/q177-figure0.2x.webp)",
+    "options": [
+      "TP = 2, FP = 1, TN = 2, FN = 1",
+      "TP = 3, FP = 1, TN = 2, FN = 0",
+      "TP = 1, FP = 1, TN = 2, FN = 2",
+      "TP = 2, FP = 2, TN = 1, FN = 1",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Given the initial vector $W = (3, 0, -2)$ and updating using point $(2, 2)$, the new $W$ is given by:",
+    "options": [
+      "(3, 0, -2)",
+      "(4, 2, 0)",
+      "(-3, 0, 2)",
+      "(2, -2, -4)",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "The Perceptron classifier $W = (w_{0}, w_{1}, w_{2})$ corresponds to:",
+    "options": [
+      "line with slope $-\\frac{^{w}_{1}}{^{w}_{2}}$ and intercept of $-\\frac{^{w}_{0}}{^{w}_{2}}$",
+      "line with slope $-$ and intercept of $-$",
+      "line with slope $-\\frac{w_{w22}}{^{w}_{1}}$ and intercept of $-\\frac{w_{w00}}{^{w}_{1}}$",
+      "line with slope and intercept of $w_{0}$",
+      "line with slope $\\frac{w_{w22}}{^{w}_{1}}$ and intercept of $w_{2}$"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "A bank wants to predict whether a loan applicant will default based on past customer data labeled as “default” or “no default.” What type of machine learning should be used?",
+    "options": [
+      "Supervised learning",
+      "Self-supervised learning",
+      "Unsupervised learning",
+      "Reinforcement learning",
+      "Semi-supervised learning"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "In the Perceptron Learning Algorithm, if the next training point $X$ has a label $y = 1$, the result of such training step, given that $\\alpha  = 1$, is:",
+    "options": [
+      "The weight vector (W) will either be updated by subtracting $X$ from it, or it will stay as it was.",
+      "The weight vector (W) will either be updated by adding $X$ to it, or it will stay as it was.",
+      "The weight vector (W) will be updated by subtracting $X$ from it.",
+      "The weight vector (W) will be updated by adding $X$ to it.",
+      "$X$ will be added to vector $W$ or subtracted from it."
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "In SVM the only two points on $H_{1}$ and $H_{2}$ lines are: $(12, -4)$ and $(6, 4)$. The length of the $W$ vector is:",
+    "options": [
+      "$\\frac{2}{\\sqrt{7}}$",
+      "$\\frac{2}{\\sqrt{14}}$",
+      "0.2",
+      "$\\sqrt{7}$",
+      "2"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Comparing the SVM problems in figures A and B below,\n\n![Diagram for question 183](assets/253_midterm/q183-figure0.2x.webp)",
+    "options": [
+      "In both, all the 3 points are support vectors.",
+      "In B, all 3 points are support vector, But in A, only (2,5) and (5,4)",
+      "In A, all 3 points are support vector, But in B, only (2,5) and (4,3)",
+      "In both, only 2 points are support vectors.",
+      "In B, all 3 points are support vector, But in A, only (1,2) and (5,4)"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the following three statements: **Statement 1:** Every machine algorithm is considered an example of deep learning. **Statement 2:** Deep learning is based entirely on neural networks. **Statement 3:** Expert systems are examples of machine learning.\n\nWhich of the following is correct?",
+    "options": [
+      "Only one of the statements is correct",
+      "Statements 1 & 3 are correct",
+      "Statements 1 & 2 are correct",
+      "Statements 2 & 3 are correct",
+      "All the three statements are correct"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the figures below (A, B, C). The ”O”s are classified as 0, while the ”X”s are classified as 1. Each figure also shows a classifier line and a vector. Which of the three figures correctly represents the weight vector (W) with respect to the classifier?\n\n![Diagram for question 185](assets/253_midterm/q185-figure0.2x.webp)",
+    "options": [
+      "A and C only",
+      "A only",
+      "B only",
+      "C only",
+      "all of them are possible, depending the data"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the linear classifier: $w_{0} = 1.5, w_{1} = -1.5, w_{2} = 1, w_{3} = -0.5, w_{4} = 1$. For a given point, $W \\cdot  X = -14.4$. That means, in the perceptron algorithm $h(x) =$:",
+    "options": [
+      "-1",
+      "0",
+      "1",
+      "0.5",
+      "-14.4"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "For the given data set, using 5-NN and utilizing the Euclidean distance as the similarity measure, the test point $TP1 = (4, 9)$ will be predicted as",
+    "options": [
+      "Class C",
+      "Class A",
+      "Class B",
+      "Tie, either Class A or Class B",
+      "Tie, either Class C or Class B"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "For the given data set, using 3-NN and utilizing the Manhattan distance as the similarity measure, the test point $TP1 = (4, 9)$ will be predicted as .",
+    "options": [
+      "Class C",
+      "Class B",
+      "Class A",
+      "Tie, either Class A or Class C",
+      "Tie, either Class A or Class B"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "When does the perceptron update its weights during training?",
+    "options": [
+      "At random times.",
+      "Only if the prediction is correct.",
+      "Every time a data point is processed.",
+      "Only if the prediction is wrong."
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "What condition must be met for the perceptron algorithm to guarantee convergence?",
+    "options": [
+      "Weights must be initialized to zero.",
+      "Data must be linearly separable.",
+      "Learning rate must be set to 1.",
+      "Input features must be normalized."
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the set of training data points listed in the following table:\n\nSuppose we used the Perceptron algorithm to create a decision boundary that classifies these data points. Assume the initial weights are $w_{0} = 0.5, w_{1} = -1.0, w_{2} = 1.5$, and the learning rate $\\alpha  = 1.0$. The perceptron uses the threshold function: $($ 1 if $w_{0} + w_{1}x_{1} + w_{2}x_{2} \\ge  0 h_{w}(x) =$ 0 otherwise\n\nWhat is the predicted label for Point A before any weight updates?\n\n| **Point** | $x_{1}$ | $x_{2}$ | $y$ |\n| --- | --- | --- | --- |\n| A B C | 2.0 -2.0 1.0 | 3.0 1.0 -2.0 | 1 0 0 |",
+    "options": [
+      "0",
+      "1",
+      "$-1$",
+      "Cannot be determined"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Considering the given initial weights, which of the following statements is true regarding the classification of Point B and the weights update, if any?",
+    "options": [
+      "Point B is misclassified; hence, no weights are updated.",
+      "Point B is misclassified; hence, weights are updated to $(-0.5, 1.0, 0.5)$",
+      "Point B is misclassified; hence, weights are updated to $(1.5, -3.0, 2.5)$",
+      "Point B is correctly classified; hence, weights are updated to $(-0.5, 1.0, -1.5)$",
+      "Point B is correctly classified; hence, no weights are updated."
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "The values of the normal vector **W** $= (W_{1}, W_{2})$ are:",
+    "options": [
+      "$(1, -1)$",
+      "$(\\frac{1}{2}, -\\frac{1}{2})$",
+      "$(-1, 1)$",
+      "$(-\\frac{1}{2}, \\frac{1}{2})$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "The margin is equal to:",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}$",
+      "2",
+      "$\\sqrt{2}$",
+      "1",
+      "$2\\sqrt{2}$"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Considering the four data points given in the table below\n\n| Point | Coordinates | Label |\n| --- | --- | --- |\n| 1 | $(2, 2)$ | 1 |\n| 2 | $(2, 3)$ | 1 |\n| 3 | $(2, 1)$ | 0 |\n| 4 | $(3, 2)$ | 0 |\n\nStarting with an initial weight vector **W** $= (w_{0}, w_{1}, w_{2}) = (0.5, -1.5, 1)$, and executing the perceptron algorithm with learning rate $\\alpha  = 0.25$, for one iteration using the data points $i = 1, 2, 3, 4$ in this specific order, the final weight vector **W** is:",
+    "options": [
+      "$(0.5, -1.5, 1.25)$",
+      "$(0.5, -1.0, 1)$",
+      "$(0.75, -1.0, 1.25)$",
+      "$(0.75, -1.5, 1)$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Using the perceptron learning algorithm for one pass, if **W** $= (w_{0}, w_{1}, w_{2}) = (-0.5, 1.25, -1.25)$, the number of correctly classified points is:",
+    "options": [
+      "3",
+      "0",
+      "1",
+      "2",
+      "4"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "For the given data set, using 5-NN and utilizing the Euclidean distance as the similarity measure, the point $P = (4, 4)$ is classified as:",
+    "options": [
+      "$-1$ Label",
+      "Can be either +1 label or -1 label depending on policy of breaking ties",
+      "+1 Label",
+      "Cannot be determined",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "For the given data set, using 5-NN and utilizing the Manhattan distance as the similarity measure, the point $P = (4, 4)$ is classified as:",
+    "options": [
+      "$-1$ Label",
+      "+1 Label",
+      "Can be either +1 label or -1 label depending on policy of breaking ties",
+      "Cannot be determined",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the support vector machine for labeled data points shown in the figure below. The vector **W** $= (w_{1}, w_{2})$ for the corresponding support vector machine is given by:\n\n![Diagram for question 199](assets/253_midterm/q199-figure0.2x.webp)",
+    "options": [
+      "$(0.5, -0.5)$",
+      "$(\\sqrt{2}, -\\sqrt{2})$",
+      "$(1, -1)$",
+      "$(-1, 1)$",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "The margin for this SVM is equal to:",
+    "options": [
+      "2",
+      "1",
+      "$2\\sqrt{2}$",
+      "$\\sqrt{2}$",
+      "3"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "For the shown linear classifier **W** $= (-2, 2, -1)$ which points South-East, the classifier has the following performance:",
+    "options": [
+      "TP = 2, FP = 2, TN = 2, and FN = 0",
+      "TP = 3, FP = 2, TN = 1, FN = 0",
+      "TP = 4, FP = 1, TN = 1, and FN = 0",
+      "TP = 1, FP = 0, TN = 3, and FN = 2",
+      "TP = 3, FP = 1, TN = 1, and FN = 1"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "For the given data set, consider the following statements:\n\n1. there exists a linear classifier that has accuracy = 1.0\n\n2. there exists a linear classifier that has precision = 1.0\n\n3. there exists a linear classifier that has recall = 1.0",
+    "options": [
+      "statement (1) is not true, statement (2) is true, and statement (3) is not true",
+      "statement (1) is not true, statement (2) is true, and statement (3) is true",
+      "statement (1) is not true, statement (2) is not true, and statement (3) is not true",
+      "statement (1) is true, statement (2) is not true, and statement (3) is not true",
+      "statement (1) is not true, statement (2) is not true, and statement (3) is true"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Assume you are given a set of 1000 labeled data points. It is desired to implement the kfold cross-validation method using these points, where $k = 10$. Then the number of points used for training the model, when the cross-validation procedure is completed, is equal to:",
+    "options": [
+      "900",
+      "1000",
+      "9000",
+      "10000",
+      "100"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "A plant is responsible for manufacturing high tech sensitive items. It is critical that all shipped items are PERFECT (i.e. error-free). An A.I. system is designed to inspect the items and classify items into: positive (i.e. item has error) or negative (i.e. item does not have error). Therefore, the best performance metric for this system is the following:",
+    "options": [
+      "high value for recall metric",
+      "high value for accuracy metric",
+      "high value precision metric",
+      "high values for both accuracy and precision",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the following 4 unlabeled points listed in the table below. $P_{1} = (1, 0), P_{2} = (1, 2)$, $P_{3} = (3, 0), P_{4} = (3, 2)$. It is required to perform the 2-means algorithm using the initial locations of cluster centers $(1, 3)$ and $(3, 1)$. The final cluster centers, when the algorithm completes, are given by:",
+    "options": [
+      "$(1.000, 3.000), (3.000, 1.000)$",
+      "$(1.000, 2.000), (2.333, 0.667)$",
+      "$(1.000, 2.333), (1.000, 0.667)$",
+      "$(2.000, 1.000), (1.000, 2.000)$",
+      "$(1.000, 0.667), (2.000, 3.000)$"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Assume the agent is at state $B$ and chooses the action leading to state $D$, then the updated $Q(B, D)$ is equal to:",
+    "options": [
+      "$3.5$",
+      "$4.0$",
+      "$6.0$",
+      "$4.5$",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "When updating $Q(D, A)$, the maximum future reward estimation (i.e. $max_{a}^{'} Q(s^{'}, a^{'}))$ is equal to:",
+    "options": [
+      "4",
+      "1",
+      "0",
+      "3",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a 2D perceptron training where the weights at a specific iteration are: $w_{0} = 1, w_{1} = 1$, $w_{2} = 1$. Point $X = (1, 1)$ is labeled as 0. Assuming a learning rate $\\alpha  = 0.5$, what are the new values for $(w_{0}, w_{1}, w_{2})$ when point $X$ is used for the next training step?",
+    "options": [
+      "(1, 1, 1)",
+      "(1, 0.5, 0.5)",
+      "(0.5, 0.5, 0.5)",
+      "(1, 1.5, 1.5)",
+      "(1, 2, 2)"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Given a Perceptron classifier in 5D, the equation of the decision boundary is: $3X_{5} + 2X_{4} - 2X_{1} + 5 = 0$ How does this boundary classify the points $(1, 1, 1, 1, 1)$ and $(-1, -1, -1, -1, -1)$?",
+    "options": [
+      "The first will be 0, the second will be 1",
+      "not enough information",
+      "The first will be 1, the second will be 0",
+      "Both will be 0",
+      "Both will be 1"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the unlabeled data points listed in the table below. For the 2-means algorithm using initial cluster centers $(1, 3)$ and $(10, 3)$, the new cluster centers are equal to:\n\nP1 P2 P3 P4 P5 P6 P7 P8 P9 P10 (1,1) (1,3) (1,4) (1,5) (1,7) (10,2) (10,3) (10,4) (10,5) (10,6)",
+    "options": [
+      "(1, 3.5) and (5.5, 6.5)",
+      "(1, 3.5) and (10, 6.5)",
+      "(1, 3.5) and (10, 3.5)",
+      "(6.5, 6.5) and (6.5, 6.5)",
+      "(1, 4) and (10, 4)"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "In a dataset where Class 1 has 5 points and Class 2 has 100 points, which of the following statements is TRUE regarding the classification of new points using the k-NN algorithm on this imbalanced data?",
+    "options": [
+      "It will work fine with any value of $k$, but with different accuracies.",
+      "If $k > 10$, any new point will be always classified as class 2",
+      "If $k < 5$, any new point will be always classified as class 1",
+      "k-NN automatically adjusts for class imbalance during prediction",
+      "Increasing the value of $k$ will always improve the accuracy but increases the computation load"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements is FALSE?",
+    "options": [
+      "High Recall implies High precision",
+      "When the accuracy is 99%, the overall misclassified data points are 1%",
+      "If there are 100 points classified as 1, given that the precision is 95%, that implies the points misclassified (as 1) are 5.",
+      "To get a higher RECALL score, the FN should be decreased.",
+      "To get a higher PRECISION score, the FP should be decreased."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "In the context of a general SVM as maximum margin linear classifier, which of the following statements is NOT correct:",
+    "options": [
+      "support vectors must lie on the margin boundaries",
+      "removing all support vectors may not change the margin",
+      "support vectors determine the margin",
+      "support vectors are unique points",
+      "removing one support vector may not change the margin"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Given the data points $\\{P1, . . . , P5\\}$ and two cluster centers $\\{C1, C2\\}$ with their coordinates as sho $\\frac{wn in the tables below.}{Point X Y Dist(C1) Dist(C2)}$\n\n$\\frac{Class Center X Y}{C1 2 3}$ P1 3 7 4.12 2.24\n\nP2 1 2 1.41 5.66 C2 5 6\n\nP3 6 5 4.47 1.41\n\nP4 4 6 3.61 1.00\n\nAssume the Euclidean Distance is used. Which points will be assigned to Cluster 2, i.e., $C2$, after the first iteration of 2-means clustering?",
+    "options": [
+      "P1, P2, P3",
+      "P2, P4",
+      "P1, P3, P4",
+      "P2, P3, P4"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "After one iteration of 2-means clustering on the points given in Question 119, what are the updated cluster centers?",
+    "options": [
+      "C1 = (1, 2), C2 = (4.33, 6.0)",
+      "C1 = (3, 7), C2 = (3.67, 4.33)",
+      "C1 = (4.5, 6.0), C2 = (2.5, 4.0)",
+      "C1 = (4, 6), C2 = (3.33, 4.67)"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following is a typical task or application of unsupervised learning?",
+    "options": [
+      "Grouping customers based on their purchasing behavior.",
+      "Classifying emails into spam or not spam using labeled training data.",
+      "Predicting housing prices based on features like size and location.",
+      "Predicting whether a patient will develop a disease based on medical history."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Suppose you trained a machine learning classifier on a given dataset. The model achieves a 35% error rate on the training set and a 38% error rate on the testing set. Which of the following statements is TRUE about this model?",
+    "options": [
+      "The model is overfitting",
+      "The model is performing exceptionally well on the training set.",
+      "The model has low bias and high variance.",
+      "The model is underfitting."
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements best distinguishes Reinforcement Learning (RL) from Supervised Learning?",
+    "options": [
+      "In RL, the agent learns by minimizing a loss function.",
+      "In RL, the agent learns by interacting with an environment and receiving rewards based on its actions.",
+      "In RL, the agent learns from a labeled dataset.",
+      "In RL, a Markov Decision Process (MDP) is a formal method to model decision-making in which the next state depends on the current state and the previous state"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "An AI agent is navigating a grid-based environment and is trained using the Q-learning algorithm. Furthermore, it uses the $\\epsilon -greedy$ decision-making policy with $\\epsilon  = 0.80$. If the Q matrix is as given below and the agent is in state $S2$, then the agent’s next action will be:\n\n![Diagram for question 219](assets/253_midterm/q219-figure0.2x.webp)",
+    "options": [
+      "The agent will move to $S3$ with a probability of 20% and explore all states 80% of the time.",
+      "The agent will move to any state with equal probability.",
+      "The agent will move to $S3$ with a probability of 80% and explore all states 20% of the time.",
+      "The agent will always move to $S3$."
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "An AI agent is navigating a grid-based environment and is trained using the Q-learning algorithm. Where $\\alpha  = 0.6, \\gamma  = 0.8$, and both the Reward $(r)$ and the Q matrices are given below. Suppose the agent is currently in state $S2$ and takes an action that leads to state $S3$. What will be the updated Q-value, i.e., $Q(S2, S3)$, after one learning update?\n\n**Reward matrix (r): Q matrix:**\n\n![Diagram for question 220](assets/253_midterm/q220-figure0.2x.webp)\n\n![Diagram for question 220](assets/253_midterm/q220-figure1.2x.webp)",
+    "options": [
+      "12.00",
+      "10.00",
+      "12.85",
+      "9.8",
+      "8.68"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "What is the main purpose of using $k-fold$ cross-validation when training machine learning models?",
+    "options": [
+      "It guarantees the model will have 100% accuracy.",
+      "It is used to balance class distributions in the dataset.",
+      "It reduces the size of the training dataset.",
+      "It provides a better estimate of model performance by averaging results over multiple traintest splits."
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "You trained a classifier to classify the three Iris flower species from the Iris dataset, which we discussed in class, as Setosa, Versicolor, and Virginica. After testing the model on a test set, you obtain the confusion matrix below.\n\n| Actual \\\\ Predicted | Setosa | Versicolor | Virginica |\n| --- | --- | --- | --- |\n| Setosa | 14 | 1 | 0 |\n| Versicolor | 0 | 12 | 3 |\n| Virginica | 0 | 2 | 13 |\n\n![Diagram for question 222](assets/253_midterm/q222-shared0.2x.webp)\n\nWhat is the overall accuracy of the classifier?",
+    "options": [
+      "80.0%",
+      "75.6%",
+      "86.7%",
+      "60.0%"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "You trained a classifier to classify the three Iris flower species from the Iris dataset, which we discussed in class, as Setosa, Versicolor, and Virginica. After testing the model on a test set, you obtain the confusion matrix below.\n\n| Actual \\\\ Predicted | Setosa | Versicolor | Virginica |\n| --- | --- | --- | --- |\n| Setosa | 14 | 1 | 0 |\n| Versicolor | 0 | 12 | 3 |\n| Virginica | 0 | 2 | 13 |\n\n![Diagram for question 223](assets/253_midterm/q223-shared0.2x.webp)\n\nWhat is the recall for the class “Virginica”?",
+    "options": [
+      "86.7%",
+      "80.0%",
+      "92.9%",
+      "76.5%"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "You trained a classifier to classify the three Iris flower species from the Iris dataset, which we discussed in class, as Setosa, Versicolor, and Virginica. After testing the model on a test set, you obtain the confusion matrix below.\n\n| Actual \\\\ Predicted | Setosa | Versicolor | Virginica |\n| --- | --- | --- | --- |\n| Setosa | 14 | 1 | 0 |\n| Versicolor | 0 | 12 | 3 |\n| Virginica | 0 | 2 | 13 |\n\n![Diagram for question 224](assets/253_midterm/q224-shared0.2x.webp)\n\nWhat is the precision for the class “Versicolor”?",
+    "options": [
+      "76.5%",
+      "80.0%",
+      "85.7%",
+      "92.9%"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider the confusion matrix shown below for a machine learning model that classifies data into three classes: C1, C2, and C3. Based on this matrix, what is the number of False Positive (FP) samples for class C1?\n\nPred C1 Pred C2 Pred C3\n\nActual C1\n\nActual C2\n\nActual C3\n\n$\\begin{bmatrix}30 & 1 & 2 \\\\ 3 & 40 & 4 \\\\ 5 & 6 & 50\\end{bmatrix}$",
+    "options": [
+      "3",
+      "100",
+      "90",
+      "8",
+      "30"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "In which of the following scenarios is it most important to prioritize recall over precision? (Precision $= \\frac{TP}{TP+FP}$, Recall $= \\frac{TP}{TP+FN}$)",
+    "options": [
+      "A plagiarism detector that flags potentially copied content in student assignments: false alarms should be avoided.",
+      "A facial recognition system for unlocking smartphones: only the correct user should be recognized.",
+      "A product recommendation system that shows users items they might like: showing too many irrelevant products is annoying.",
+      "A spam filter that blocks emails: you want to minimize the number of important emails being mislabeled as spam.",
+      "A medical screening tool for detecting a rare but treatable disease: missing a case could delay life-saving treatment."
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a given machine learning model that classifies data into either positive or negative. The data samples are 1000, out of which 100 are positive and 900 are negative. Considering that recall was found equal to precision, and that 80 of the positive samples have been correctly predicted, what is the accuracy of the model?",
+    "options": [
+      "80%",
+      "90%",
+      "96%",
+      "85%",
+      "88%"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "You are performing 10-fold cross-validation on a dataset containing 1,000 samples. During the entire cross-validation process, how many times is a single data sample used as a test sample?",
+    "options": [
+      "1",
+      "100",
+      "10",
+      "Depends on the random split",
+      "Cannot be determined without the learning algorithm"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following scenarios is most likely an example of overfitting?",
+    "options": [
+      "Training accuracy: 87%, Test accuracy: 90%",
+      "Training accuracy: 99%, Test accuracy: 94%",
+      "Training accuracy: 93%, Test accuracy: 70%",
+      "Training accuracy: 72%, Test accuracy: 71%",
+      "Training accuracy: 78%, Test accuracy: 65%"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Considering the figure below which has the 6 data points $\\{(2, 4), (2, 6), (4, 4), (4, 6), (6, 4), (6, 6)\\}$ and the following initial locations of cluster centers $\\{(4, 3), (4, 7)\\}$, the updated computed cluster centers for the 2-Means algorithm after one iteration are equal to:\n\n![Diagram for question 230](assets/253_midterm/q230-figure0.2x.webp)",
+    "options": [
+      "(3.667, 6.333), (4.333, 3.667)",
+      "(2.667, 5.333), (5.333, 4.667)",
+      "(3.000, 5.000), (5.000, 5.000)",
+      "(4.000, 6.000), (4.000, 4.000)",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a game with 6 states: $S = \\{0, 1, 2, 3, 4, 5\\}$. We can start from any state, but the game ends when the agent reaches state 5. An AI agent uses the Q-learning algorithm with the following parameters:\n\n$\\alpha  = 0.80, \\gamma  = 0.5$\n\nAssume the agent has already performed some learning and obtained the following Q- matrix and reward matrix $R$.\n\n![Diagram for question 231](assets/253_midterm/q231-shared0.2x.webp)\n\nAssume the agent has finished learning and obtained the Q matrix as shown above. If the current state of the agent is 5, then the maximum expected reward it can achieve is:",
+    "options": [
+      "21.54",
+      "30.28",
+      "10",
+      "20.28",
+      "31.54"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider a game with 6 states: $S = \\{0, 1, 2, 3, 4, 5\\}$. We can start from any state, but the game ends when the agent reaches state 5. An AI agent uses the Q-learning algorithm with the following parameters:\n\n$\\alpha  = 0.80, \\gamma  = 0.5$\n\nAssume the agent has already performed some learning and obtained the following Q- matrix and reward matrix $R$.\n\n![Diagram for question 232](assets/253_midterm/q232-shared0.2x.webp)\n\nAssume the agent wants to update $Q(5, 1)$. The new value will be:",
+    "options": [
+      "20.232",
+      "21.648",
+      "20.736",
+      "9.416",
+      "11.68"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "To what category of machine learning belongs each of the following algorithms: 1 - k-Means, 2 - k-NN, 3 - Q-learning, 4 - Support Vector Machines, 5 - Linear Perceptron",
+    "options": [
+      "1-Supervised, 2-Unsupervised, 3-Reinforcement Learning, 4-Unsupervised, 5-Unsupervised",
+      "1-Reinforcement Learning, 2-Supervised, 3-Supervised, 4-Unsupervised, 5-Supervised",
+      "1-Unsupervised, 2-Supervised, 3-Reinforcement Learning, 4-Supervised, 5-Supervised",
+      "1-Reinforcement Learning, 2-Unsupervised, 3-Supervised, 4-Supervised, 5-Unsupervised",
+      "1-Supervised, 2-Reinforcement Learning, 3-Unsupervised, 4-Unsupervised, 5-Unsupervised"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "The following algorithm is used to group customers into similar subsets based on their purchasing behavior without prior labels?",
+    "options": [
+      "SVM",
+      "Linear perceptron",
+      "K-Means",
+      "Q-Learning"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Given the following points with their labels and distances to a point $x$:\n\nFor which values of $k$ (the number of nearest neighbors considered) will the point $x$ be classified as label 1 using the $k-nearest$ neighbors algorithm?\n\n| Point | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Label | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 |\n| Distance to $x$ | 1 | 1.5 | 2 | 3 | 3.5 | 4 | 5 | 6 |",
+    "options": [
+      "$k = 1, 5$",
+      "$k = 1, 7$",
+      "$k = 1, 3, 5$",
+      "$k = 2, 4, 6$"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following is TRUE regarding the Perceptron Learning Algorithm?",
+    "options": [
+      "It can classify non-linearly separable data",
+      "The perceptron algorithm adjusts weights by using all data points in each iteration",
+      "The weight updates depend only on misclassified points",
+      "It minimizes a loss function based on squared errors.",
+      "The decision boundary can be curved for complex classification problems"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "In a factory, out of 1000 devices manufactured, 100 are defective. A test was conducted to identify the defective devices. The test identified 70 out of the defective devices as actually defective (positive), and 880 of the total non-defective (negative) devices as non-defective. What would be the number of false negatives?",
+    "options": [
+      "30",
+      "20",
+      "70",
+      "100"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "Consider performing K-Means Clustering on a 2-dimensional dataset containing five sample points:\n\n$P_{1} = (2, 3), P_{2} = (3, 5), P_{3} = (8, 7), P_{4} = (9, 6), P_{5} = (10, 8)$\n\nUsing $k = 2$ clusters, with initial centroids:\n\n$C_{1} = (1, 2), C_{2} = (11, 9)$\n\nWhat are the initial cluster assignments? (Which sample points are in cluster $C_{1}$, and which sample points are in cluster $C_{2}?)$\n\n![Diagram for question 238](assets/253_midterm/q238-figure0.2x.webp)",
+    "options": [
+      "$C_{1} = \\{P_{1}, P_{2}, P_{3}\\}, C_{2} = \\{P_{4}, P_{5}\\}$",
+      "$C_{1} = \\{P_{1}, P_{2}\\}, C_{2} = \\{P_{3}, P_{4}, P_{5}\\}$",
+      "$C_{1} = \\{P_{1}, P_{2}, P_{3}, P_{4}\\}, C_{2} = \\{P_{5}\\}$",
+      "$C_{1} = \\{P_{1}\\}, C_{2} = \\{P_{2}, P_{3}, P_{4}, P_{5}\\}$",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Suppose we used SVM to generate the shown maximum margin decision boundary for the given sample points. Which of the following are valid support vectors for this margin? Mark all valid sets.",
+    "options": [
+      "$\\{C, D, F\\}$",
+      "$\\{A, D\\}$ OR $\\{C, D, F\\}$",
+      "$\\{A, D\\}$",
+      "$\\{B, E\\}$",
+      "$\\{C, F\\}$"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "When training a linear SVM, you discover that the maximum margin has a weight vector **W** with $\\|W\\| = 0.5$. In this case, the margin width, i.e., the distance between the two hyperplanes $H_{1}$ and $H_{2}$, is .",
+    "options": [
+      "$0.5$",
+      "2",
+      "4",
+      "$\\sqrt{0.5}$"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following best describes the purpose of the kernel trick in Support Vector Machines (SVMs)?",
+    "options": [
+      "It adjusts the margin width to reduce overfitting.",
+      "It transforms data into a higher-dimensional space to make it linearly separable",
+      "It converts multi-class classification problems into binary classification.",
+      "It speeds up the training process by approximating weights.",
+      "It allows SVM to work with larger datasets by reducing dimensionality."
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "Considering the figure below with the given maximum margin classifier, which of the following are support vectors:\n\n![Diagram for question 242](assets/253_midterm/q242-figure0.2x.webp)",
+    "options": [
+      "$\\{(5, 6), (6, 7), (5, 2)\\}$",
+      "$\\{(2, 3), (4, 1), (4, 5)\\}$",
+      "$\\{(5, 2), (2, 3), (4, 1)\\}$",
+      "$\\{(5, 6), (6, 7), (4, 1)\\}$",
+      "$\\{(5, 2), (2, 3), (4, 5)\\}$"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "The number of support vector sets for this example is:",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1",
+      "5"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "The number of valid sets for support vectors is equal to:",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "2",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "3"
+  },
+  {
+    "question_text": "For the given data set, consider the following statements:\n\n1. there exists a linear classifier that has accuracy = 1.0\n\n2. there exists a linear classifier that has precision = 1.0\n\n3. there exists a linear classifier that has recall = 1.0",
+    "options": [
+      "statement (1) is not true, statement (2) is true, and statement (3) is not true",
+      "statement (1) is not true, statement (2) is not true, and statement (3) is not true",
+      "statement (1) is not true, statement (2) is true, and statement (3) is true",
+      "statement (1) is true, statement (2) is not true, and statement (3) is not true",
+      "statement (1) is not true, statement (2) is not true, and statement (3) is true"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "In a dataset where Class 1 has 5 points and Class 2 has 100 points, which of the following statements is TRUE regarding the classification of new points using the k-NN algorithm on this imbalanced data?",
+    "options": [
+      "Increasing the value of $k$ will always improve the accuracy but increases the computation load",
+      "If $k < 5$, any new point will be always classified as class 1",
+      "k-NN automatically adjusts for class imbalance during prediction",
+      "It will work fine with any value of $k$, but with different accuracies.",
+      "If $k > 10$, any new point will be always classified as class 2"
+    ],
+    "correct_index": 4,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following statements is FALSE?",
+    "options": [
+      "If there are 100 points classified as 1, given that the precision is 95%, that implies the points misclassified (as 1) are 5.",
+      "High Recall implies High precision",
+      "When the accuracy is 99%, the overall misclassified data points are 1%",
+      "To get a higher PRECISION score, the FP should be decreased.",
+      "To get a higher RECALL score, the FN should be decreased."
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "In the context of a general SVM as maximum margin linear classifier, which of the following statements is NOT correct:",
+    "options": [
+      "removing one support vector may not change the margin",
+      "removing all support vectors may not change the margin removing all support vectors may not change the margin",
+      "support vectors are unique points",
+      "support vectors must lie on the decision boundary",
+      "support vectors determine the margin"
+    ],
+    "correct_index": 1,
+    "section": "3"
+  },
+  {
+    "question_text": "To what category of machine learning belongs each of the following algorithms: 1 - k-Means, 2 - k-NN, 3 - Q-learning, 4 - Support Vector Machines, 5 - Linear Perceptron",
+    "options": [
+      "1-Reinforcement Learning, 2-Supervised, 3-Supervised, 4-Unsupervised, 5-Supervised",
+      "1-Reinforcement Learning, 2-Unsupervised, 3-Supervised, 4-Supervised, 5-Unsupervised",
+      "1-Unsupervised, 2-Supervised, 3-Reinforcement Learning, 4-Supervised, 5-Supervised",
+      "1-Supervised, 2-Unsupervised, 3-Reinforcement Learning, 4-Unsupervised, 5-Unsupervised",
+      "1-Supervised, 2-Reinforcement Learning, 3-Unsupervised, 4-Unsupervised, 5-Unsupervised"
+    ],
+    "correct_index": 2,
+    "section": "3"
+  },
+  {
+    "question_text": "Which of the following is TRUE regarding the Perceptron Learning Algorithm?",
+    "options": [
+      "The weight updates depend only on misclassified points",
+      "It minimizes a loss function based on squared errors.",
+      "The perceptron algorithm adjusts weights by using all data points in each iteration",
+      "It can classify non-linearly separable data",
+      "The decision boundary can be curved for complex classification problems"
+    ],
+    "correct_index": 0,
+    "section": "3"
+  },
+  {
+    "question_text": "1. Assuming a simple perceptron: output = 1 if $\\sum_i w_i x_i + b \\ge  0$, the weights and biases for implementing the equation $Y = x_{1} \\wedge \\neg x_{2} \\wedge x_{3}$ using a single perceptron should be equal to:?\n\n![Diagram for question 251](assets/253_midterm/q251-figure0.2x.webp)",
+    "options": [
+      "$w_{1} = 1, w_{2} = 1, w_{3} = 1, b = 2$",
+      "$w_{1} = 1, w_{2} = -1, w_{3} = 1, b = 2$",
+      "$w_{1} = -1, w_{2} = 1, w_{3} = -1, b = -2$",
+      "$w_{1} = 1, w_{2} = -1, w_{3} = 1, b = -2$",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "2. Assuming a simple perceptron: output = 1 if $\\sum_i w_i x_i + b \\ge  0$, the weights and biases for implementing the equation $Y = x_{1} \\vee \\neg x_{2} \\vee \\neg x_{3}$ using a single perceptron should be equal to:\n\n![Diagram for question 252](assets/253_midterm/q252-figure0.2x.webp)",
+    "options": [
+      "$w_{1} = -1, w_{2} = 1, w_{3} = 1, b = 1$",
+      "$w_{1} = 1, w_{2} = -1, w_{3} = -1, b = 1$",
+      "$w_{1} = 1, w_{2} = -1, w_{3} = -1, b = -1$",
+      "$w_{1} = -1, w_{2} = 1, w_{3} = 1, b = -1$",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "What would be the threshold for a perceptron that emulates a logic gate that will output the following Boolean function $f = a¯bc¯de f¯g¯h¯¯ij$",
+    "options": [
+      "-2",
+      "6",
+      "10",
+      "4",
+      "-6"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "In the “real” valued perceptron, which of the following is FALSE",
+    "options": [
+      "Inputs are real values",
+      "Output can be only real",
+      "Weights are real values",
+      "Any real-valued “activation” function can be used",
+      "None of the statements given is correct"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "The Boolean function given in the table below is to be implemented using the multilayer perceptron (MLP) given in the diagram.\n\nWhat are the appropriate values of the weights $W_{1}, W_{2}, ..., W_{6}$ and thresholds $T_{1}, T_{2}, andT_{3}$ to implement the function above?\n\n| **X** | **Y** | **F** |\n| --- | --- | --- |\n| 0 | 0 | 1 |\n| 0 | 1 | 0 |\n| 1 | 0 | 0 |\n| 1 | 1 | 1 |\n\n![Diagram for question 255](assets/253_midterm/q255-figure0.2x.webp)",
+    "options": [
+      "$T_{1} = 0, T_{2} = 2, T_{3} = 2, W_{1} = 1, W_{2} = -1, W_{3} = -1, W_{4} = 1, W_{5} = 1, W_{6} = -1$",
+      "$T_{1} = 0, T_{2} = 2, T_{3} = 1, W_{1} = -1, W_{2} = 1, W_{3} = -1, W_{4} = 1, W_{5} = 1, W_{6} = 1$",
+      "$T_{1} = 0, T_{2} = -2, T_{3} = 2, W_{1} = 1, W_{2} = -1, W_{3} = -1, W_{4} = 1, W_{5} = 1, W_{6} = -1$",
+      "$T_{1} = 2, T_{2} = 0, T_{3} = 1, W_{1} = -1, W_{2} = 1, W_{3} = -1, W_{4} = 1, W_{5} = 1, W_{6} = -1$",
+      "$T_{1} = 0, T_{2} = 2, T_{3} = 2, W_{1} = -1, W_{2} = -1, W_{3} = -1, W_{4} = 1, W_{5} = 1, W_{6} = -2$"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "7. Assuming a simple perceptron: output = 1 if $w_{i}x_{i} + b \\ge  0$. The perceptron weights and bias for implementing $Y = \\neg (x_{1} \\wedge  x_{2} \\wedge  x_{3})$ using a single neuron are: (Hint: use DeMorgan’s Law)\n\n![Diagram for question 256](assets/253_midterm/q256-figure0.2x.webp)",
+    "options": [
+      "$w_{1} = -1, w_{2} = -1, w_{3} = -1, b = 3$",
+      "$w_{1} = 1, w_{2} = 1, w_{3} = 1, b = -3$",
+      "$w_{1} = 1, w_{2} = 1, w_{3} = 1, b = -2$",
+      "$w_{1} = -1, w_{2} = -1, w_{3} = -1, b = 2$",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "8. Assuming a simple perceptron: output = 1 if $w_{i}x_{i} + b \\ge  0$. , the used weights and biases that detect the decision boundary below the given line (i.e., output = 1 for area under the line) are:\n\n![Diagram for question 257](assets/253_midterm/q257-figure0.2x.webp)",
+    "options": [
+      "$w_{1} = -1, w_{2} = -1, b = -2$",
+      "$w_{1} = 1, w_{2} = 1, b = 2$",
+      "$w_{1} = 1, w_{2} = 1, b = -2$",
+      "$w_{1} = -1, w_{2} = -1, b = 2$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Assuming the use of a single simple perceptron where the output is equal to 1 if $w_{i}x_{i} + b \\ge  0$, what will be the correct values of the weights for this perceptron that is classifying any point to the left of line AB to 1:\n\n![Diagram for question 258](assets/253_midterm/q258-figure0.2x.webp)",
+    "options": [
+      "$w_{2} = 1, w_{1} = 1, b = 1 y$",
+      "$w_{2} = 1, w_{1} = 1, b = 0$",
+      "$w_{2} = -1, w_{1} = 1, b = 0$",
+      "$w_{2} = 0, w_{1} = -1, b = 1$",
+      "$w_{2} = 0, w_{1} = 1, b = 1 x$"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "An AI designer came up with the following MLP to classify the area inside the triangle ABC where the following perceptrons are used:\n\n(i) Perceptron $P_{1}$ for line $AB$\n\n(ii) Perceptron $P_{2}$ for line $BC$\n\n(iii) Perceptron $P_{3}$ for line $AC$\n\nWhat will be the values of $b_{1}, b_{2}$ and $b_{3}$ for the MLP to work properly?\n\n![Diagram for question 259](assets/253_midterm/q259-figure0.2x.webp)\n\n![Diagram for question 259](assets/253_midterm/q259-figure1.2x.webp)",
+    "options": [
+      "$b_{1} = 0, b_{2} = 0, b_{3} = 1$",
+      "$b_{1} = 1, b_{2} = 1, b_{3} = 1$",
+      "$b_{1} = 1, b_{2} = 1, b_{3} = 0$",
+      "$b_{1} = 0, b_{2} = 1, b_{3} = 0$",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Suppose that we would like to design a Multi-layer Perceptron MLP network to detect all points in the shaded area shown below, the number of perceptrons needed to achieve 100% accuracy is: (Hint: neurons could be shared)\n\n![Diagram for question 260](assets/253_midterm/q260-figure0.2x.webp)",
+    "options": [
+      "9",
+      "12",
+      "10",
+      "13",
+      "8"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the MLP network below where X, Y, Z, W are Boolean inputs and F is the output which represents a Boolean function $F(X, Y, Z, W)$. Each perceptron uses a Threshold activation function such that the output=1 $w_{i}x_{i} + b \\ge  T$. For each perceptron the threshold value is indicated as an integer within the perceptron. Which of the following Boolean functions, F, is represented by the given MLP?\n\n$( ) ( )$\n\n![Diagram for question 261](assets/253_midterm/q261-figure0.2x.webp)",
+    "options": [
+      "$F = \\neg  (\\neg X \\wedge  \\neg Y ) \\wedge  (X \\wedge  Z) \\vee  (Y \\vee  \\neg Z \\vee  W) \\wedge  \\neg (\\neg Z \\wedge  W) ( ) ( )$",
+      "$F = (\\neg X \\wedge  \\neg Y ) \\wedge  (X \\wedge  Z) \\vee  (Y \\vee  \\neg Z \\vee  W) \\wedge  \\neg (\\neg Z \\wedge  W) ( ) ( )$",
+      "$F = (X \\vee  Y ) \\wedge  (X \\vee  Z) \\wedge  (Y \\wedge  Z \\wedge  W) \\vee  (Z \\vee  W) ( ) ( )$",
+      "$F = \\neg  (X \\vee  Y ) \\wedge  (X \\wedge  \\neg Z) \\wedge  (Y \\vee  \\neg Z \\vee  W) \\vee  (Z \\wedge  W) ( ) ( )$",
+      "$F = (\\neg X \\vee  \\neg Y ) \\wedge  (X \\vee  Z) \\wedge  (Y \\wedge  \\neg Z \\wedge  W) \\vee  \\neg (\\neg Z \\vee  W)$"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "What logic gate is implemented by the following MLP with the given weights and thresholds?\n\n![Diagram for question 262](assets/253_midterm/q262-figure0.2x.webp)",
+    "options": [
+      "$y = X_{1} \\wedge  X_{2}$",
+      "$y = \\neg (X_{1} \\oplus , X_{2})$",
+      "$y = \\neg (X_{1} \\wedge  X_{2})$",
+      "$y = X_{1} \\vee  X_{2}$",
+      "$y = X_{1} \\oplus , X_{2}$"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "What Boolean function is implemented by the below single perceptron with the given weights $W_{1} = 5, W_{2} = 6$, bias $b = -7$, and threshold at 0?\n\n![Diagram for question 263](assets/253_midterm/q263-figure0.2x.webp)",
+    "options": [
+      "XOR gate",
+      "OR gate",
+      "AND gate",
+      "NOT gate"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "What Boolean function is implemented by the following MLP network with the given weights and thresholds?\n\n![Diagram for question 264](assets/253_midterm/q264-figure0.2x.webp)",
+    "options": [
+      "XOR gate",
+      "AND gate",
+      "OR gate",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "What Boolean function is implemented by the following perceptron with weights $w_{1} = w_{2} = 0.6$ and threshold 1?\n\n![Diagram for question 265](assets/253_midterm/q265-figure0.2x.webp)",
+    "options": [
+      "AND gate",
+      "XOR gate",
+      "OR gate",
+      "NOT gate",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "A Boolean function is to be implemented using an MLP with the given truth table:\n\nThe suggested MLP architecture uses two hidden perceptrons (universal OR gates) and one output perceptron (universal AND gate). We want correct thresholds $T_{1}, T_{2}, T_{3}$.\n\n![Diagram for question 266](assets/253_midterm/q266-figure0.2x.webp)",
+    "options": [
+      "$T_{1} = 1, T_{2} = -1, T_{3} = 1$",
+      "$T_{1} = -1, T_{2} = 1, T_{3} = -1$",
+      "$T_{1} = 0, T_{2} = 0, T_{3} = 2$",
+      "$T_{1} = 1, T_{2} = -1, T_{3} = 2$",
+      "$T_{1} = 0, T_{2} = 1, T_{3} = -1$"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Assuming a simple perceptron with output 1 if $\\sum_i w_i x_i+b \\ge  0$, and 0 otherwise, what weights and bias implement the function $Y = x_{1} \\wedge  \\neg x_{2} \\wedge  x_{3}$\n\nusing a single perceptron?\n\n![Diagram for question 267](assets/253_midterm/q267-figure0.2x.webp)",
+    "options": [
+      "$w_{1} = 1, w_{2} = -1, w_{3} = 1, b = 2$",
+      "$w_{1} = 1, w_{2} = -1, w_{3} = 1, b = -2$",
+      "$w_{1} = -1, w_{2} = 1, w_{3} = -1, b = -2$",
+      "$w_{1} = 1, w_{2} = 1, w_{3} = 1, b = 2$",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Assuming a simple perceptron with output 1 if $\\sum_i w_i x_i+b \\ge  0$, and 0 otherwise, what weights and bias implement the function $Y = x_{1} \\vee  \\neg x_{2} \\vee  \\neg x_{3}$ using a single perceptron?\n\n![Diagram for question 268](assets/253_midterm/q268-figure0.2x.webp)",
+    "options": [
+      "$w_{1} = -1, w_{2} = 1, w_{3} = 1, b = 1$",
+      "$w_{1} = -1, w_{2} = 1, w_{3} = -1, b = -1$",
+      "$w_{1} = 1, w_{2} = -1, w_{3} = -1, b = -1$",
+      "$w_{1} = 1, w_{2} = -1, w_{3} = -1, b = 1$",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Assuming a simple perceptron with output 1 if $\\sum_i w_i x_i + b \\ge  0$, and 0 otherwise, determine which weights and bias correctly detect the region under the given line (i.e., output = 1 for the area below the line).\n\n![Diagram for question 269](assets/253_midterm/q269-figure0.2x.webp)",
+    "options": [
+      "$w_{1} = 1, w_{2} = 1, b = 1$",
+      "$w_{1} = -1, w_{2} = -1, b = -1$",
+      "$w_{1} = 1, w_{2} = 1, b = -1$",
+      "$w_{1} = -1, w_{2} = -1, b = 1$",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Suppose that we would like to design a Multi-layer Perceptron (MLP) network to detect all points inside the concave pentagon shape given below, the minimum number of perceptrons needed to achieve 100% accuracy is: (Hint: perceptrons can be shared)\n\n![Diagram for question 270](assets/253_midterm/q270-figure0.2x.webp)",
+    "options": [
+      "10",
+      "6",
+      "5",
+      "8",
+      "9"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the logic function $Y$ defined by the given truth table. The inputs are $x_{1}, x_{2}$, and $x_{3}$. It is required to implement this function, directly from the truth table, using an MLP that has a single hidden layer of neurons that implement AND operations. Then the number of total neurons needed in the entire MLP is equal to:\n\n| $x_{1}$ | $x_{2}$ | $x_{3}$ | $y$ |\n| --- | --- | --- | --- |\n| 0 | 0 | 0 | 0 |\n| 0 | 0 | 1 | 1 |\n| 0 | 1 | 0 | 1 |\n| 0 | 1 | 1 | 0 |\n| 1 | 0 | 0 | 1 |\n| 1 | 0 | 1 | 1 |\n| 1 | 1 | 0 | 0 |\n| 1 | 1 | 1 | 1 |",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "4",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Given a feed-forward fully connected neural network with:\n\n- $5$ inputs,\n\n-  one hidden layer of 10 neurons,\n\n-  and two output neurons,\n\nwhat is the total number of parameters (weights + biases) to be learned during training?",
+    "options": [
+      "70",
+      "50",
+      "80",
+      "82",
+      "60"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "which one of the following function is implemented by the mlp below\n\n![Diagram for question 273](assets/253_midterm/q273-figure0.2x.webp)",
+    "options": [
+      "$Y = (\\neg A \\wedge  B \\wedge  \\neg D) \\vee  \\neg (C \\wedge  D)$",
+      "$Y = (\\neg A \\wedge  B \\wedge  \\neg D) \\wedge  \\neg (C \\wedge  D)$",
+      "$Y = (\\neg A \\wedge  B \\wedge  \\neg D) \\vee  \\neg (C \\vee  D)$",
+      "$Y = (\\neg A \\vee  B \\vee  \\neg D) \\vee  \\neg (C \\wedge  D)$",
+      "$Y = (\\neg A \\vee  B \\vee  \\neg D) \\wedge  \\neg (C \\vee  D)$"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Suppose that we would like to design an MLP to detect all points inside the octagon shape given below, determine the number of perceptrons needed to achieve 100% accuracy.\n\n![Diagram for question 274](assets/253_midterm/q274-figure0.2x.webp)",
+    "options": [
+      "7",
+      "11",
+      "8",
+      "10",
+      "9"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the figure above, what should be the value of $T$ so that the neuron represents a Boolean function of AND:\n\n![Diagram for question 275](assets/253_midterm/q275-figure0.2x.webp)",
+    "options": [
+      "6",
+      "4",
+      "0",
+      "5",
+      "3"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the figure above, what should be the value of $T$ so that the neuron represents a Boolean function of OR:\n\n![Diagram for question 276](assets/253_midterm/q276-figure0.2x.webp)",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "0",
+      "3"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "If we want to use one hidden layer MLP to model the given Boolean function in the table, how many rows from the given truth table will contribute towards the construction of the MLP:\n\n| **A** | **B** | **Y** |\n| --- | --- | --- |\n| T | T | T |\n| T | F | T |\n| F | T | F |\n| F | F | F |",
+    "options": [
+      "0",
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "If we want to use one hidden layer MLP to model the given Boolean function in the table, choose the best expression that can model the given behavior:\n\n| **A** | **B** | **Y** |\n| --- | --- | --- |\n| T | T | T |\n| T | F | T |\n| F | T | F |\n| F | F | F |",
+    "options": [
+      "$AB + A¯B$",
+      "$AB + AB$ ¯",
+      "$A¯B + A¯ B¯$",
+      "$A¯B$ ¯ $+ AB$ ¯",
+      "$AB + A¯ B¯$"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Assuming a simple perceptron with output 1 if $\\sum_i w_i x_i + b \\ge  0$, what weights and bias correctly detect the region \\*under\\* the shown line (i.e., output = 1 below the line)?\n\n![Diagram for question 279](assets/253_midterm/q279-figure0.2x.webp)",
+    "options": [
+      "$w_{2} = -2, w_{1} = -2, b = 0 y$",
+      "$w_{2} = -1, w_{1} = -1, b = 0$",
+      "$w_{2} = -2, w_{1} = -1, b = 0$",
+      "$w_{2} = -1, w_{1} = -2, b = 0$",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "The shown Multi-Layer Perceptron (MLP) has two perceptrons, $p_{1}$ and $p_{2}$, in the hidden layer and one perceptron in the output layer, $p_{3}$. The activation function for $p_{1}$ and $p_{2}$ is ReLU, which is given by:\n\n$ReLU(z) = max(0, z)$\n\nwhile $p_{3}$ has a threshold activation function such that the output is: $( P$ 1 if $\\sum_i w_i x_i \\ge  T$ output = where $T = 3$ 0 otherwise\n\nThe MLP has six weights: $w_{1}, w_{2}, w_{3}, w_{4}, w_{5}$, and $w_{6}$, and two Boolean inputs: $x_{1}$ and $x_{2}$. which Boolean function is implemented by the above MLP? Assume $w_{1} = w_{4} = w_{5} = w_{6} = 1$ and $w_{2} = w_{3} = 2$ and the bias value for $p_{1}$ and $p_{2}$ is set to zero\n\n![Diagram for question 280](assets/253_midterm/q280-figure0.2x.webp)",
+    "options": [
+      "$y = X_{1} \\oplus  X_{2}$",
+      "$y = X_{1} + X_{2}$",
+      "$y = \\neg X_{1}$",
+      "$y = X_{1} \\cdot  X_{2}$"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Page 12\n\nSuppose we designed the shown MLP network to detect all points within the shaded area given below with 100% accuracy, assuming a simple perceptron where the output is $P$ defined as: output = 1if $\\sum_i w_i x_i + b \\ge  T$ In this MLP, all bias values are set to 0. Note that the coordinates of the points of the given shape are: $p_{1} = (0, 1), p_{2} = (2, 1), p_{3} = (1, 0), p_{4} = (0, -1), p_{5} = (2, -1)$.\n\n![Diagram for question 281](assets/253_midterm/q281-shared0.2x.webp)\n\n![Diagram for question 281](assets/253_midterm/q281-shared1.2x.webp)\n\nTo correctly detect all points within the shaded area, the values of the weights $w_{12}, w_{22}$, and threshold $T_{2}$ (as shown in the MLP) must be:",
+    "options": [
+      "$w_{12} = 1, w_{22} = 1, T_{2} = -1$",
+      "$w_{12} = 1, w_{22} = 1, T_{2} = 1$",
+      "$w_{12} = -1, w_{22} = 1, T_{2} = -1$",
+      "$w_{12} = -1, w_{22} = 1, T_{2} = 1$"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Page 12\n\nSuppose we designed the shown MLP network to detect all points within the shaded area given below with 100% accuracy, assuming a simple perceptron where the output is $P$ defined as: output = 1if $\\sum_i w_i x_i + b \\ge  T$ In this MLP, all bias values are set to 0. Note that the coordinates of the points of the given shape are: $p_{1} = (0, 1), p_{2} = (2, 1), p_{3} = (1, 0), p_{4} = (0, -1), p_{5} = (2, -1)$.\n\n![Diagram for question 282](assets/253_midterm/q282-shared0.2x.webp)\n\n![Diagram for question 282](assets/253_midterm/q282-shared1.2x.webp)\n\nTo correctly detect all points within the shaded area, values of thresholds $T_{7} , T_{8}$ and $T_{9}$ (as shown in the MLP) must be:",
+    "options": [
+      "$T_{7} = 1, T_{8} = -1, T_{9} = 2$",
+      "$T_{7} = 3, T_{8} = 3, T_{9} = 1$",
+      "$T_{7} = -1, T_{8} = -1, T_{9} = 1$",
+      "$T_{7} = 3, T_{8} = 3, T_{9} = 2$"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider a fully connected neural network, where each input is connected to every neuron in the first hidden layer, and every neuron in the first hidden layer is connected to the neuron in the output layer. If the network has 10 inputs, the hidden layer has 20 neurons, and the output layer has 1 neuron, the total number of parameters in the network that need to be trained (i.e., weights and biases) are:",
+    "options": [
+      "221",
+      "200",
+      "21",
+      "241",
+      "220"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Which Boolean function is implemented by the following perceptron with the given weight and threshold values?\n\n![Diagram for question 284](assets/253_midterm/q284-figure0.2x.webp)",
+    "options": [
+      "$(x \\vee  y \\vee  \\neg z) \\vee  \\neg (x \\vee  y \\vee  z)$",
+      "$(x \\vee  y \\vee  \\neg z) \\vee  \\neg (x \\wedge  y \\wedge  z)$",
+      "$(x \\vee  y \\vee  \\neg z) \\wedge  \\neg (x \\wedge  y \\wedge  z)$",
+      "$(x \\wedge  y \\wedge  \\neg z) \\wedge  \\neg (x \\vee  y \\vee  z)$",
+      "$(x \\wedge  y \\wedge  \\neg z) \\vee  \\neg (x \\wedge  y \\wedge  z)$"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "What is the output of a perceptron for the inputs $(x_{1}, x_{2}) = (-1, +2)$ if the weights and bias are $w_{1} = 1.0, w_{2} = 1.0$, and $b = 1$, respectively? The perceptron uses the ReLU activation function.",
+    "options": [
+      "2",
+      "0.9",
+      "0",
+      "1",
+      "0.5"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Given a single perceptron with weights $w_{1} = w_{2} = 20$, bias $b = -30$, and threshold at $-10$, the implemented Boolean function is:\n\n![Diagram for question 286](assets/253_midterm/q286-figure0.2x.webp)",
+    "options": [
+      "$x_{1} \\vee  x_{2}$",
+      "$x_{1} * x_{2}$",
+      "$x_{1} \\oplus  x_{2}$",
+      "$x_{1} + x_{2}$",
+      "$x_{1} \\wedge  x_{2}$"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the following MLP with 2 inputs x and y. What is the equations of the line represented by the perceptron $P_{4}$\n\n![Diagram for question 287](assets/253_midterm/q287-figure0.2x.webp)",
+    "options": [
+      "$x - y \\le  -3$",
+      "$y \\ge  x + 3$",
+      "$y \\le  x + 3$",
+      "$-x + y \\ge  3$"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "What is the threshold value in a perceptron that emulates a logic AND gate with 12 inputs, 5 of them are inverted and the others are not?",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "10",
+      "7"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the following Boolean equation: $Y = \\neg A \\vee  \\neg B \\wedge  A \\vee  C \\wedge  B \\vee  \\neg C$. There are three inputs: $A, B$, and $C$. A Multilayer Perceptron (MLP) with one hidden layer is to be designed to implement this Boolean equation. What is the minimum number of neurons this MLP should contain?",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "3",
+      "1"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the perceptron (weights/bias not provided), what values of $X, Y, Z$ make $F =$ 1? ?\n\n![Diagram for question 290](assets/253_midterm/q290-figure0.2x.webp)",
+    "options": [
+      "0 1 0",
+      "0 1 1",
+      "1 1 0",
+      "1 0 1",
+      "1 1 1"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Which of the following Boolean function cannot be represented by a single perceptron:",
+    "options": [
+      "AND",
+      "OR",
+      "XOR",
+      "Both OR and AND"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Which of the following Boolean function is implemented by the perceptron below?\n\n![Diagram for question 292](assets/253_midterm/q292-figure0.2x.webp)",
+    "options": [
+      "$\\neg A \\wedge  \\neg B \\wedge  \\neg C$",
+      "$\\neg A \\vee  \\neg B \\vee  \\neg C$",
+      "$A \\vee  \\neg B \\wedge  \\neg C$",
+      "$A \\wedge  \\neg B \\vee  \\neg C$"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the figure above, what should be the value of $T$ so that the neuron represents a Boolean function of AND:\n\n![Diagram for question 293](assets/253_midterm/q293-figure0.2x.webp)",
+    "options": [
+      "0",
+      "3",
+      "5",
+      "6",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "In an MLP, how many perceptrons are required to be able to classify points inside the square shape as class 1?\n\n![Diagram for question 294](assets/253_midterm/q294-figure0.2x.webp)",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "If we want to use one hidden layer MLP to model the given Boolean function $p\\vee (p\\wedge q)$ shown in the table, how many rows from the truth table will contribute towards the construction of the MLP?\n\n![Diagram for question 295](assets/253_midterm/q295-figure0.2x.webp)",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "3",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Assuming the use of a single simple perceptron: output = 1 if $\\sum_i w_i x_i+b \\ge  0$. What will be the used weights and bias that detect the decision boundary below the given line (i.e., output = 1 for the area under the line)?\n\n![Diagram for question 296](assets/253_midterm/q296-figure0.2x.webp)",
+    "options": [
+      "$w_{2} = -1, w_{1} = -2, b = 0$",
+      "$w_{2} = -2, w_{1} = -1, b = 0$",
+      "$w_{2} = -1, w_{1} = -1, b = 0$",
+      "$w_{2} = -2, w_{1} = -2, b = 0$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Given that a two-input XOR operation can be implemented using the Multi-layer Perceptron (MLP) network shown below, the number of neurons required to implement the equation $y = x_{1} \\oplus  x_{2} \\oplus  x_{3}$ using an MLP network is:\n\n![Diagram for question 297](assets/253_midterm/q297-figure0.2x.webp)",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "6",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Imagine a single perceptron with the configuration as shown in the figure below: Which of the following Boolean expressions represents $Y$ ?\n\n![Diagram for question 298](assets/253_midterm/q298-figure0.2x.webp)",
+    "options": [
+      "$Y = XOR(X_{1}, X_{2}, \\neg X_{3})$",
+      "$Y = OR(X_{1}, X_{2}, \\neg X_{3})$",
+      "$Y = \\neg (X_{1} \\wedge  X_{2} \\wedge  X_{3})$",
+      "$Y = OR(\\neg X_{1}, X_{2}, \\neg X_{3})$",
+      "$Y = AND(X_{1}, X_{2}, \\neg X_{3})$"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "A fully connected ANN has 5 inputs, 3 hidden layers, and 2 outputs. The frist and second hidden layers have 4 neurons each, and the third hidden layer has 6 neurons. What is the total number of weights and total number of biases in the whole ANN?",
+    "options": [
+      "16, 960",
+      "72, 16",
+      "16, 72",
+      "960, 16",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "If we have n inputs MLP, the decision boundary defined by the weights is a hyperplane of dimension:",
+    "options": [
+      "$n + 1$",
+      "$2n$",
+      "$n - 1$",
+      "$n$",
+      "$n^{2}$"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  }
+]

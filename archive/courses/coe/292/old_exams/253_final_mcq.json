@@ -1,0 +1,4228 @@
+[
+  {
+    "question_text": "Which of the following is/are the example(s) of activation function(s) used in MLP?",
+    "options": [
+      "tanh",
+      "Sigmoid",
+      "Threshold",
+      "ReLU",
+      "All of the above"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "For some Neural Network using the Gradient Decent algorithm, the optimum step size $\\eta _{opt}$ was found to be $\\eta _{opt} = 0.4$. Which of the following statements is TRUE",
+    "options": [
+      "If you choose $\\eta  = 0.3$, then the algorithm will oscillate and may converge after many iterations.",
+      "If you choose $\\eta  = 0.9$, then the algorithm will diverge.",
+      "If you choose $\\eta  = 0.1$, then the algorithm will converge quickly.",
+      "If you choose $\\eta  = 0.8$, then the algorithm will converge in two steps.",
+      "None of the given answers is correct."
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider training a neural network that has a single output using 5 training samples. The table below shows the computed\n\nAssuming that $w_{1,1}^{3} = 1$, a learning rate $\\eta  = 0.3$, and we are using gradient decent that updates the weights once after processing all training samples. Then the updated value for $w_{1,1}^{3}$ is:\n\n| **Training Sample** | 1 | 2 | 3 | 4 | 5 |\n| --- | --- | --- | --- | --- | --- |\n| $\\partial Div/\\partial w_{1,1}^{3}$ | $0.2$ | $0.3$ | $0.1$ | $0.2$ | $0.2$ |",
+    "options": [
+      "1.06",
+      "0.70",
+      "1.30",
+      "2",
+      "0.94"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "Which of the following functions can be used as an activation function in the output layer if we wish to predict the probabilities of n classes (p1,p2,...,pn) such that the sum of p over all n outputs is equal to 1?",
+    "options": [
+      "Softmax",
+      "ReLu",
+      "Sigmoid",
+      "Step function",
+      "Tanh"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the function $f(x_1, x_2) = (x_1 - 3)^2 + (x_2 + 1)^2 + 2(x_1 + 1) - 8(x_2 - 2)$, applying the gradient descent algorithm to minimize the function, starting with the initial solution $(x_1, x_2) = (1, 1)$ and using a learning rate $\\eta = 0.3$, will result in the following next value of $(x_1, x_2)$, rounded to one decimal place:",
+    "options": [
+      "$x_{1} = 1.6, x_{2} = 2.2$",
+      "$x_{1} = 1.6, x_{2} = -1.2$",
+      "$x_{1} = 0.4, x_{2} = 2.2$",
+      "$x_{1} = 0.4, x_{2} = -1.2$",
+      "$x_{1} = -1.6, x_{2} = 2.2$"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Suppose you are training a neural network using gradient descent algorithm to minimize a given loss function f. Consider that based on the current iteration, the gradient of f with respect to a weight parameter $w_{1}$ (of a certain connection in the neural network) is positive and the gradient of f with respect to another weight parameter $w_{2}$ (of a different connection in the neural network) is negative. Which of the following statements are correct regarding the updates of $w_{1}$ and $w_{2}$",
+    "options": [
+      "Decreasing $w_{1}$ will increase the loss, increasing $w_{2}$ will decrease the loss.",
+      "Increasing $w_{1}$ will increase the loss, increasing $w_{2}$ will decrease the loss.",
+      "Increasing $w_{1}$ will increase the loss, increasing $w_{2}$ will increase the loss.",
+      "ncreasing $w_{1}$ will decrease the loss, increasing $w_{2}$ will decrease the loss.",
+      "Increasing $w_{1}$ will increase the loss, decreasing $w_{2}$ will decrease the loss."
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Given a feed forward fully connected neural network with 5 inputs, one hidden layer with 10 neurons and two outputs, the number of parameters to be learned by training the neural network is: (Consider both weights and biases in your calculation)",
+    "options": [
+      "70",
+      "80",
+      "50",
+      "60",
+      "82"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "The network below is a neural network with inputs $x_1$ and $x_2$, and outputs $y_1^{(2)}$ and $y_2^{(2)}$. All variables are scalar values. Note that $ReLU(x) = max(0, x)$.\n\n$$z_1 = w_{11}x_1 + w_{21}x_2,\\quad z_2 = w_{12}x_1 + w_{22}x_2,\\quad z_3 = w_{13}x_1 + w_{23}x_2$$\n\n$$y_i^{(1)} = ReLU(z_i),\\quad s_1 = y_1^{(1)} + y_2^{(1)},\\quad s_2 = y_2^{(1)} + y_3^{(1)}$$\n\n$$y_1^{(2)} = \\frac{e^{s_1}}{e^{s_1} + e^{s_2}},\\quad y_2^{(2)} = \\frac{e^{s_2}}{e^{s_1} + e^{s_2}}$$\n\nGiven: $x_1 = 3$, $x_2 = 5$, $w_{11} = -10$, $w_{21} = 7$, $w_{12} = 2$, $w_{22} = 5$, $w_{13} = 4$, $w_{23} = -4$.\n\n![Diagram for question 8](assets/253_final/q008-shared0.2x.webp)\n\nWhat are the values of $z_1$, $s_1$ and $y_1^{(2)}$?",
+    "options": [
+      "$z_{1} = 5, s_{1} = 36, y_{1}^{(2)} = \\frac{exp(31)}{exp(36) + exp(31)}$",
+      "$z_{1} = 5, s_{1} = 36, y_{1}^{(2)} = \\frac{exp(36)}{exp(36) + exp(31)}$",
+      "$z_{1} = -9, s_{1} = 31, y_{1}^{(2)} = \\frac{exp(36)}{exp(36) + exp(31)}$",
+      "$z_{1} = 5, s_{1} = 1, y_{1}^{(2)} = \\frac{exp(1)}{exp(1) + exp(30)}$",
+      "$z_{1} = -30, s_{1} = 31, y_{1}^{(2)} = \\frac{exp(35)}{exp(35) + exp(30)}$"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "The network below is a neural network with inputs $x_1$ and $x_2$, and outputs $y_1^{(2)}$ and $y_2^{(2)}$. All variables are scalar values. Note that $ReLU(x) = max(0, x)$.\n\n$$z_1 = w_{11}x_1 + w_{21}x_2,\\quad z_2 = w_{12}x_1 + w_{22}x_2,\\quad z_3 = w_{13}x_1 + w_{23}x_2$$\n\n$$y_i^{(1)} = ReLU(z_i),\\quad s_1 = y_1^{(1)} + y_2^{(1)},\\quad s_2 = y_2^{(1)} + y_3^{(1)}$$\n\n$$y_1^{(2)} = \\frac{e^{s_1}}{e^{s_1} + e^{s_2}},\\quad y_2^{(2)} = \\frac{e^{s_2}}{e^{s_1} + e^{s_2}}$$\n\nGiven: $x_1 = 3$, $x_2 = 5$, $w_{11} = -10$, $w_{21} = 7$, $w_{12} = 2$, $w_{22} = 5$, $w_{13} = 4$, $w_{23} = -4$.\n\n![Diagram for question 9](assets/253_final/q009-shared0.2x.webp)\n\nCompute the following gradients: $\\frac{\\partial z_2}{\\partial x_1}$, $\\frac{\\partial z_1}{\\partial w_{12}}$, $\\frac{\\partial s_1}{\\partial y_1^{(1)}}$",
+    "options": [
+      "$2, 0, 1$",
+      "$-10, 0, 1$",
+      "$4, 1, 1$",
+      "$7, 1, 0$",
+      "$2, 1, 0$"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "The network below is a neural network with inputs $x_1$ and $x_2$, and outputs $y_1^{(2)}$ and $y_2^{(2)}$. All variables are scalar values. Note that $ReLU(x) = max(0, x)$.\n\n$$z_1 = w_{11}x_1 + w_{21}x_2,\\quad z_2 = w_{12}x_1 + w_{22}x_2,\\quad z_3 = w_{13}x_1 + w_{23}x_2$$\n\n$$y_i^{(1)} = ReLU(z_i),\\quad s_1 = y_1^{(1)} + y_2^{(1)},\\quad s_2 = y_2^{(1)} + y_3^{(1)}$$\n\n$$y_1^{(2)} = \\frac{e^{s_1}}{e^{s_1} + e^{s_2}},\\quad y_2^{(2)} = \\frac{e^{s_2}}{e^{s_1} + e^{s_2}}$$\n\nGiven: $x_1 = 3$, $x_2 = 5$, $w_{11} = -10$, $w_{21} = 7$, $w_{12} = 2$, $w_{22} = 5$, $w_{13} = 4$, $w_{23} = -4$.\n\n![Diagram for question 10](assets/253_final/q010-shared0.2x.webp)\n\nCompute the gradient $\\frac{\\partial y_3^{(1)}}{\\partial w_{13}}$.",
+    "options": [
+      "0",
+      "1",
+      "5",
+      "4",
+      "3"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "An Artificial Neural Network (ANN) has the shown architecture and the given weights and biases:\n\n$w_{1} = 1, b_{1} = 0, w_{2} = -2, b_{2} = 0, w_{3} = 2$, $b_{3} = 0, w_{4} = 1$\n\nAssume that all neurons use the ReLu activation function which is given by $f(x) = max(0, x)$ Which of the following are the correct values of the output y when the inputs are x = 3 and x = -8, respectively?\n\n![Diagram for question 11](assets/253_final/q011-figure0.2x.webp)",
+    "options": [
+      "$y = 3, y = -8$",
+      "$y = -3, y = 8$",
+      "$y = 6, y = -16$",
+      "$y = 6, y = 16$",
+      "$y = 3, y = 8$"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Referring to question 11, which of the following functions represent the output y of the given ANN?",
+    "options": [
+      "$y = 2x$",
+      "$y = 2|x|$",
+      "$y = -x$",
+      "$y = min(0, x)$",
+      "$y = x$"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "The shown 4-input perceptron has weights $w_{1} = 1, w_{2} = 2, w_{3} = 3$, and $w_{4} = 4$, respectively, and a b = 1. The activation function is set as the **Sigmoid** function, which is given by: $f(z) = \\frac{ias_{1} b}{^{1+e}}_{-z}$ Given the inputs $x_{1}, x_{2}, x_{3}$ and $x_{4}$ as, -4, 4, 1 and -2, then the output, y, of this perceptron will be:\n\n![Diagram for question 13](assets/253_final/q013-figure0.2x.webp)",
+    "options": [
+      "1",
+      "-1",
+      "0.5",
+      "$\\frac{1}{1 + e}$",
+      "0"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the below single perceptron with weights $W_{0} = 5, W_{1} = 1, W_{2} = 1$, and $W_{3} = -2$. What will be the output $y$, given the inputs 1, $X_{2} = 2$, and $X_{3} = 4$, and the activation function is sigmoid, which is given by: $f(z) = \\frac{1}{1+e^{-z}}$.\n\n![Diagram for question 14](assets/253_final/q014-figure0.2x.webp)",
+    "options": [
+      "$y = 1$",
+      "$y = 0$",
+      "$y = 11$",
+      "$y = 0.5$",
+      "$y = -0.5$"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Suppose the inputs $x = -2$, $y = 5$ and $z = -4$. You have two neurons with functions $q = x + y$ and $f = q \\cdot z$. What is the gradient of $f$ with respect to $x$, $y$ and $z$ (i.e. $\\frac{\\partial f}{\\partial x}, \\frac{\\partial f}{\\partial y}, \\frac{\\partial f}{\\partial z}$)?\n\n![Diagram for question 15](assets/253_final/q015-figure0.2x.webp)",
+    "options": [
+      "(-4, -4, 3)",
+      "(3, -4, -4)",
+      "(4, 4, 3)",
+      "(-3, 4, 4)",
+      "(-3, 4, -4)"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Which of the following statements is TRUE about the backpropagation algorithm in neural networks?",
+    "options": [
+      "It is used for dynamically changing number of hidden layers in the neural network depending on the gradients computations",
+      "It is used for neural networks learning in which the forward pass involves computing partial derivatives of an error function with respect to the network parameters.",
+      "It is used for neural networks learning in which the error is transmitted back through the network to allow weights and biases to be adjusted.",
+      "It is another name given to the activation functions used in perceptrons.",
+      "All of the above statements are true."
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "A Neural Network Architecture is defined by:",
+    "options": [
+      "The number of neurons in the hidden layers and output layers",
+      "The number of layers in the network",
+      "The number of inputs",
+      "How neurons are connected",
+      "All of the above"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "In the Gradient Descent algorithm, the learning rate $(\\lambda )$ determines how fast the algorithm approaches the minimum. Given an optimal step size $\\lambda _{opt} = 0.2$, which of the following statements is TRUE about $\\lambda $?",
+    "options": [
+      "$\\lambda  = 0.05$ leads to quick convergence.",
+      "$\\lambda  = 0.2$ leads to oscillation and may converge after many steps.",
+      "$\\lambda  = 0.4$ causes one-step convergence.",
+      "$\\lambda  = 0.6$ will cause divergence.",
+      "None of the above statements is true."
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Suppose we have a fully connected neural network with the following architecture:\n\n- $2$ input neurons\n\n- $3$ hidden layers\n\n- $4$ neurons in each hidden layer\n\n- $1$ output neuron\n\nWhat will be the total number of weights and biases that we need to train?",
+    "options": [
+      "13",
+      "15",
+      "45",
+      "57",
+      "29"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "In neural networks, nonlinear activation functions such as sigmoid and ReLU:",
+    "options": [
+      "always output binary values; either 0 or 1",
+      "are the only activation functions used in neural networks",
+      "speed up the gradient calculation in backpropagation, as compared to linear functions",
+      "help to learn nonlinear decision boundaries",
+      "always output real values between 0 and 1"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "The Gradient Descent algorithm helps neural networks reduce output error by adjusting its parameters (weights and biases). Based on the gradient sign, which of the following statements is NOT true?",
+    "options": [
+      "If the gradient is negative, decreasing the weight will increase the error.",
+      "If the gradient is positive, increasing the weight will increase the error.",
+      "If the gradient is negative, increasing the weight will decrease the error.",
+      "Regardless of the gradient sign, decreasing the weight will always decrease the error.",
+      "If the gradient is positive, decreasing the weight will decrease the error."
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Suppose you r gradient descent on the function $f(x)$ for a few ite tions with a step size $\\eta  = 0.2$ and compute $\\frac{u_{d}n_{x}}{^{df}}$ after each iteration. You find that the value of $\\frac{r_{d}a_{x}}{^{df}}$ decreases until it reaches a local minimum at $X_{5}$. Furthermore, assume that $\\eta _{opt} = 0.3$. Based on this, which of the following statements is TRUE?\n\n![Diagram for question 22](assets/253_final/q022-figure0.2x.webp)",
+    "options": [
+      "If we start with step size $\\eta  = 1.0$ rather than $\\eta  = 0.2$, gradient descent guarantees convergence to the global minimum.",
+      "For any step size $\\eta $, the gradient descent cannot find the global minimum once it finds the local minimum at $X_{5}$.",
+      "For step size $\\eta  > 0.6$, the gradient descent can escape the local minimum and attempt to find the global minimum.",
+      "For step size $\\eta  < 0.3$, the gradient descent can guarantee convergence to the global minimum.",
+      "None of the above."
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Suppose we have a neural network with the following architecture:\n\n-  Input layer: 3 perceptrons\n\n-  Hidden layer: 1 layer with 5 perceptrons\n\n-  Output layer: 4 perceptrons\n\nWhat is the total number of weights and biases that need to be trained in this fully connected architecture?",
+    "options": [
+      "15",
+      "60",
+      "44",
+      "20",
+      "35"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Which of the following is NOT true about the backpropagation algorithm in neural networks?",
+    "options": [
+      "Adjusting the neural network parameters depends on the gradients computations.",
+      "The forward pass involves computing partial derivatives of an error function with respect to the network parameters.",
+      "The algorithm uses gradient descent to minimize a divergence function.",
+      "The algorithm is used for neural networks learning.",
+      "The activation functions used must be differentiable."
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the single perceptron with weights $W_{0} = -5, W_{1} = 2, W_{2} = -1$, and $W_{3} = 3$. Given inputs $X_{1} = 3, X_{2} = 2$, and $X_{3} = 4$, determine the output $y$ for each activation function: - Threshold (step) activation with threshold $T = 5$ - ReLU activation: $f(z) = max(0, z)$\n\n![Diagram for question 25](assets/253_final/q025-figure0.2x.webp)",
+    "options": [
+      "11 for Threshold, 11 for ReLU",
+      "1 for Threshold, 11 for ReLU",
+      "0 for Threshold, 0 for ReLU",
+      "0 for Threshold, 1 for ReLU",
+      "1 for Threshold, 16 for ReLU"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "For a convex error function (i.e., with a bowl shape), which of the following is true given the optimal learning rate?",
+    "options": [
+      "Gradient descent is always divergent.",
+      "Gradient descent may converge or diverge if step size is less than the optimal step size.",
+      "Gradient descent is guaranteed to converge to the global minimum.",
+      "Gradient descent is not guaranteed to converge to the global minimum.",
+      "None of the above."
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "An Artificial Neural Network (ANN) has the shown architecture and the given weights and biases:\n\n$w_{1} = 1, b_{1} = 0, w_{2} = -1, b_{2} = 0, w_{3} = 1$, $b_{3} = 0, w_{4} = 1$\n\nAssume that all neurons use the ReLu activation function which is given by $f(x) = max(0, x)$ which of the following functions represent the output y of the given ANN?\n\n![Diagram for question 27](assets/253_final/q027-figure0.2x.webp)",
+    "options": [
+      "$y = x$",
+      "$y = |x|$",
+      "$y = min(0, x)$",
+      "$y = -x$",
+      "$y = max(0, x)$"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Which of the following is NOT true about Back Propagation?",
+    "options": [
+      "The algorithm is used to train a neural network.",
+      "It uses the chain rule.",
+      "The algorithm uses gradient descent to minimize a divergence function.",
+      "The forward pass involves computing partial derivatives of an error function with respect to the network parameters.",
+      "The activation functions used must be differentiable."
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "When using the Gradient Descent algorithm to find the minimum of an error curve:",
+    "options": [
+      "If the derivative is positive, then moving left decreases error.",
+      "If the derivative is negative, then moving right increases error.",
+      "If the derivative is negative, then moving left decreases error.",
+      "If the derivative is positive, then moving left increases error.",
+      "The derivative does not give any indication and we need to use something else."
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "In the Gradient Descent algorithm, a step size $(\\lambda )$ is selected to control how fast or slow the algorithm reaches the minimum. Given an optimal step size $\\lambda _{0}$, which of the following is TRUE about $\\lambda $?",
+    "options": [
+      "If $\\lambda  > \\lambda _{0}$, then the algorithm will converge in one step.",
+      "If $\\lambda  > 2\\lambda _{0}$, then the algorithm will diverge.",
+      "If $\\lambda  = \\lambda _{0}$, then the algorithm will oscillate and may converge after many steps.",
+      "If $\\lambda  < \\lambda _{0}$, then the algorithm will converge quickly.",
+      "None of the given answer is correct."
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "For a neural network, which one of these structural assumptions most affects the trade-off between underfitting and overfitting?",
+    "options": [
+      "The size of the output layer",
+      "The choice of initial weights",
+      "The chosen learning rate $(\\lambda )$",
+      "The architecture of the neural network",
+      "The size of the input layer"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the single perceptron with ReLU activation $f(z) = max(0, z)$, where $f'(z) = 1$ if $z \\ge 0$ and $0$ if $z < 0$, with parameters $W_1 = 2$, $X_1 = 4$, $W_2 = -1$, $X_2 = 3$ and $W_0 = -1$. Use backpropagation to fill this table:\n\n| $z$ | $y$ | $\\frac{\\partial y}{\\partial z}$ | $\\frac{\\partial y}{\\partial x_1}$ | $\\frac{\\partial y}{\\partial w_1}$ | $\\frac{\\partial y}{\\partial x_2}$ | $\\frac{\\partial y}{\\partial w_2}$ | $\\frac{\\partial y}{\\partial w_0}$ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n|   |   | 1 |   |   |   |   |   |\n\n![Diagram for question 32](assets/253_final/q032-shared0.2x.webp)\n\nZ and y are",
+    "options": [
+      "4, 4",
+      "3, 3",
+      "3, 4",
+      "4, 3",
+      "0,0"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the single perceptron with ReLU activation $f(z) = max(0, z)$, where $f'(z) = 1$ if $z \\ge 0$ and $0$ if $z < 0$, with parameters $W_1 = 2$, $X_1 = 4$, $W_2 = -1$, $X_2 = 3$ and $W_0 = -1$. Use backpropagation to fill this table:\n\n| $z$ | $y$ | $\\frac{\\partial y}{\\partial z}$ | $\\frac{\\partial y}{\\partial x_1}$ | $\\frac{\\partial y}{\\partial w_1}$ | $\\frac{\\partial y}{\\partial x_2}$ | $\\frac{\\partial y}{\\partial w_2}$ | $\\frac{\\partial y}{\\partial w_0}$ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n|   |   | 1 |   |   |   |   |   |\n\n![Diagram for question 33](assets/253_final/q033-shared0.2x.webp)\n\nthe values of $\\frac{^{\\partial y}}{^{\\partial x}_{1}} , \\frac{^{\\partial y}}{^{\\partial w}_{1}} , \\frac{^{\\partial y}}{^{\\partial x}_{2}} , \\frac{^{\\partial y}}{^{\\partial w}_{2}} , \\frac{^{\\partial y}}{^{\\partial w}_{0}}$ are",
+    "options": [
+      "4, 4, -1, 3, 1",
+      "2, 4, -1, 3, 1",
+      "2, 4, -1, 1, 3",
+      "2, 4, 1, 3, -1"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the single perceptron with ReLU activation $f(z) = max(0, z)$, where $f'(z) = 1$ if $z \\ge 0$ and $0$ if $z < 0$, with parameters $W_1 = 2$, $X_1 = 4$, $W_2 = -1$, $X_2 = 3$ and $W_0 = -1$. Use backpropagation to fill this table:\n\n| $z$ | $y$ | $\\frac{\\partial y}{\\partial z}$ | $\\frac{\\partial y}{\\partial x_1}$ | $\\frac{\\partial y}{\\partial w_1}$ | $\\frac{\\partial y}{\\partial x_2}$ | $\\frac{\\partial y}{\\partial w_2}$ | $\\frac{\\partial y}{\\partial w_0}$ |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n|   |   | 1 |   |   |   |   |   |\n\n![Diagram for question 34](assets/253_final/q034-shared0.2x.webp)\n\nIn order to decrease the output (Y), w1 should be ........ while x2 should be .........",
+    "options": [
+      "increased, , decreased",
+      "decreased, decreased",
+      "decreased, increased",
+      "increased, increased"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "The correct notations for the shown quantities (in order): a, b, c, and d are: Hint: these quantities may be weights of arcs or outputs of neurons, or even input\n\n![Diagram for question 35](assets/253_final/q035-figure0.2x.webp)",
+    "options": [
+      "$y_3^{(0)}, w_{4,4}^{(2)}, w_{1,1}^{(3)}, y_1^{(3)}$",
+      "$w_{1,2}^{(1)}, w_{2,4}^{(2)}, w_{1,2}^{(3)}, y_2^{(3)}$",
+      "$w_{1,2}^{(1)}, y_4^{(1)}, w_{1,1}^{(2)}, w_{3,1}^{(3)}$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the following neural network.\n\n![Diagram for question 36](assets/253_final/q036-shared0.2x.webp)\n\nFor the above neural network, the numbers $(\\alpha , \\beta , \\gamma )$, where:\n\n- $\\alpha$ is the number of hidden layers,\n\n- $\\beta$ is the total number of trainable parameters (weights + biases),\n\n- $\\gamma$ is the total number of activation functions used\n\nis:",
+    "options": [
+      "(4, 36, 12)",
+      "(4, 61, 13)",
+      "(3, 48, 12)",
+      "(3, 61, 13)",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "It is required to minimize the function $f(X) = x^{2} - 2x + 3$. If $X_{min}$ is the input where $f(X)$ attains its global minimum, then the pair $(X_{min}, f(X_{min}))$ is:",
+    "options": [
+      "$(1, 2)$",
+      "$(2, 1)$",
+      "$(1, 0)$",
+      "$(0, 2)$",
+      "$(0, 1)$"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "The following activation function is the most computationally efficient:",
+    "options": [
+      "binary-step function",
+      "sigmoid function",
+      "softmax function",
+      "ReLU function",
+      "tanh function"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "The following activation function is the most widely used in the last layer of a neural network:",
+    "options": [
+      "binary-step function",
+      "sigmoid function",
+      "softmax function",
+      "ReLU function",
+      "tanh function"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "The following activation function is the most widely used in hidden layers of a neural network:",
+    "options": [
+      "sigmoid function",
+      "ReLU function",
+      "tanh function",
+      "binary-step function",
+      "softmax function"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Comparing the two activation functions: sigmoid and tanh, select the most appropriate statement:",
+    "options": [
+      "sigmoid and tanh are both differentiable and do not suffer from the vanishing gradient problem",
+      "tanh is preferred over sigmoid since it does not suffer from the vanishing gradient problem",
+      "sigmoid and tanh are non-differentiable and both suffer from the vanishing gradient problem",
+      "sigmoid is preferred over tanh since it has probabilistic interpretation of output and does not suffer from the vanishing gradient problem",
+      "tanh is preferred over sigmoid since it has +ve and -ve outputs"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "Comparing the two activation functions sigmoid and tanh, select the most appropriate statement:",
+    "options": [
+      "sigmoid is preferred over tanh since it has probabilistic interpretation of output and does not suffer from the vanishing gradient problem",
+      "tanh is preferred over sigmoid since it has +ve and –ve outputs and avoids some vanishing-gradient issues",
+      "sigmoid and tanh are both differentiable and do not suffer from the vanishing gradient problem",
+      "sigmoid and tanh are both differentiable and both suffer from the vanishing gradient problem",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "What is the major drawback of the sigmoid activation function?",
+    "options": [
+      "It is not differentiable",
+      "It cannot handle binary classification",
+      "It cannot learn complex non-linear patterns",
+      "It causes the vanishing gradient problem",
+      "It is computationally expensive"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "The dying ReLU problem occurs when:",
+    "options": [
+      "Neurons stop updating because they output zero",
+      "The netwrok has more layers",
+      "The gradient is too high or too small",
+      "The learning rate becomes too high"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "The following is an example of one-hot representation:",
+    "options": [
+      "[1 1 0], [1 0 1], and [0 1 1]",
+      "[1 0 0], [1 1 0], and [1 1 1]",
+      "[1 0 0], [0 0 1], and [1 1 1]",
+      "[1 0 0], [0 1 0], and [0 0 1]",
+      "[0 0 0], [0 1 0], and [1 0 1]"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "It is required to minimize the function $f(x) = 2x^{2} - 4x + 5$ using the Gradient Descent (GD) algorithm specified in class. Assume initial $X_{0} = 2$. If $X_{min}$ is the $X$ input at which $f(X)$ attains its global minimum, then the pair $(X_{min}, f(X_{min}))$ is:",
+    "options": [
+      "$(1, 3)$",
+      "$(1, 0)$",
+      "$(1, 4)$",
+      "$(2, 3)$",
+      "$(0, 2)$"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "It is required to minimize the function $f(X) = X^{2}-4X +3$ using the Gradient Descent algorithm specified in class. Assume $X_{init} = 2$. If $X_{min}$ is the $X$ input at which $f(X)$ attains its global minimum, then the pair $(X_{min}, f(X_{min}))$ is:",
+    "options": [
+      "(1,4)",
+      "$(2, -1)$",
+      "(1,0)",
+      "(0,2)",
+      "(2,3)"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider a single perceptron shown below with the Tanh activation function\n\n![Diagram for question 48](assets/253_final/q048-shared0.2x.webp)\n\nIf we perform the forward propagation then the correct values placed in the location ofa, b, c,anddare:",
+    "options": [
+      "a= 0, b= 1, c=-2, d= 0",
+      "a= 2, b= 2, c= 1, d=-1",
+      "a= -2, b=2, c= 0, d= 0",
+      "a=-2, b=-2, c= 0, d= 1",
+      "a= 2, b=-2, c= 0, d= 0"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider a single perceptron shown below with the Tanh activation function\n\n![Diagram for question 49](assets/253_final/q049-shared0.2x.webp)\n\nThe value of e is qual to:",
+    "options": [
+      "= b",
+      "= d",
+      "-1",
+      "0",
+      "1"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider a single perceptron shown below with the Tanh activation function\n\n![Diagram for question 50](assets/253_final/q050-shared0.2x.webp)\n\nThe value of f is equal to:",
+    "options": [
+      "2",
+      "0",
+      "1.4",
+      "1",
+      "2.4"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider a single perceptron shown below with the Tanh activation function\n\n![Diagram for question 51](assets/253_final/q051-shared0.2x.webp)\n\nWhich of the following statement is true if we want to update the weights to lower the overall error:",
+    "options": [
+      "The value of $w_{2}$ should be decreased while $w_{1}$ should be increased.",
+      "The value of $w_{1}$ should be decreased while $w_{2}$ should be increased.",
+      "Both values should be increased",
+      "Both values should be decreased",
+      "Changing the value will have no effect on the error"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider a single perceptron shown below with the Tanh activation function\n\n![Diagram for question 52](assets/253_final/q052-shared0.2x.webp)\n\nGiven a fully connected Neural Network with 5 inputs in the input layer, one hidden layer with 3 perceptrons, and one perceptron in the output layer. How many weights and biases we will need to train?",
+    "options": [
+      "16",
+      "21",
+      "18",
+      "22",
+      "19"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Given a fully connected Neural Network with 11 inputs in the input layer, 5 perceptrons in one hidden layer and 1 perceptron in the output layer. How many weights and biases does it contain?",
+    "options": [
+      "66",
+      "65",
+      "60",
+      "55",
+      "61"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the shown single perceptron with a ReLU activation function: $f(z) = z$ if $z > 0$, and $0$ otherwise. The inputs and weights are $X_1 = 2$, $w_1 = -5$, $X_2 = 3$, $w_2 = 4$, $w_0 = 1$. Compute the values of $z$, $y = f(z)$, $\\frac{dy}{dw_0}$ and $\\frac{dy}{dw_1}$.\n\n![Diagram for question 54](assets/253_final/q054-shared0.2x.webp)\n\nThe values of z and y are",
+    "options": [
+      "1,2",
+      "1,3",
+      "3,1",
+      "3,3",
+      "2,1"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "In gradient descent, if the cost (error) function is convex, then it converges to a ............. .",
+    "options": [
+      "local minimum",
+      "local maximum",
+      "global minimum",
+      "global maximum",
+      "either global global minimum maximum or"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Dropout works by:",
+    "options": [
+      "Increasing neuron connections",
+      "Reducing the number of input features",
+      "Removing neurons permanently from the network",
+      "Randomly deactivating neurons during training",
+      "Eliminating hidden layers from a neural network"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider using gradient descent for training a neural network that has a single output and 4 training samples. The table below shows the computed $\\frac{\\partial D_i}{\\partial w_{1,3}^{(2)}}$ for each of the input samples. Assuming that $w_{1,3}^{(2)} = 1$ and a learning rate $\\eta = 0.2$, what is the updated value for $w_{1,3}^{(2)}$?\n\n| Training sample | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- |\n| $\\frac{\\partial D_i}{\\partial w_{1,3}^{(2)}}$ | -0.2 | -0.25 | -0.1 | 0.15 |",
+    "options": [
+      "1.08",
+      "0.98",
+      "0.92",
+      "1.02",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "While training a neural network with some dataset using the gradient descent algorithm, the optimum step size (i.e., $\\eta _{opt})$ is found to be $\\eta _{opt} = 0.4$. What is the effect of selecting a step size $\\eta  = 0.6$?",
+    "options": [
+      "The algorithm will converge in one step",
+      "The algorithm will converge and may require many steps",
+      "The algorithm will oscillate and may require too many steps to converge",
+      "The algorithm will diverge",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "A neural network is trained using mini-batch gradient descent. The model performs 4,000 parameter updates in one epoch. If the mini-batch size is 32, how many training samples are in the dataset?",
+    "options": [
+      "128",
+      "128000",
+      "1280",
+      "12800"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the following single perceptron network with the sigmoid activation function $f(z) = \\frac{1}{1+e^{-z}}$. Assume a single input sample $(x_1, x_2) = (-1, 1)$ and the initial coefficients $(w_1, w_2, w_3) = (2, -1, 3)$. Let the desired output be $d = 1$. The divergence is $Div(Y, d) = \\frac{1}{2}(Y - d)^2$. Performing the forward computations for the given simple network, the divergence is equal to:\n\n![Diagram for question 60](assets/253_final/q060-figure0.2x.webp)",
+    "options": [
+      "0",
+      "1.0",
+      "0.5",
+      "0.125",
+      "0.25"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the following single perceptron network with the sigmoid activation function $f(z) = \\frac{1}{1+e^{-z}}$. Assume a single input sample $(x_1, x_2) = (-1, 1)$ and the initial coefficients $(w_1, w_2, w_3) = (2, -1, 3)$. Let the desired output be $d = 1$. The divergence is $Div(Y, d) = \\frac{1}{2}(Y - d)^2$. \n\n![Diagram for question 61](assets/253_final/q061-shared0.2x.webp)\n\nPerforming backward gradient computations for the given network, the derivatives $\\left(\\frac{\\partial Div}{\\partial w_1}, \\frac{\\partial Div}{\\partial w_2}, \\frac{\\partial Div}{\\partial w_3}\\right)$ are equal to:",
+    "options": [
+      "$(0.125, -0.125, -0.125)$",
+      "$(-0.125, -0.125, 0.125)$",
+      "$(-0.125, -0.125, -0.125)$",
+      "$(0.125, -0.125, 0.125)$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "What is the total count of neurons, layers, and hidden layers respectively in the below neural networks?\n\n![Diagram for question 62](assets/253_final/q062-figure0.2x.webp)",
+    "options": [
+      "11 neurons, 4 layers, 2 hidden layers",
+      "14 neurons, 3 layers, 2 hidden layers",
+      "11 neurons, 3 layers, 2 hidden layers",
+      "14 neurons, 4 layers, 2 hidden layer"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the function: $f(x) = x^{2} + 4x + 5$. Apply the gradient descent algorithm starting from: $x_{0} = 2$ with a learning rate: $\\eta  = 0.1$. The gradient of the function evaluated at the initial point $x_{0}$ is:",
+    "options": [
+      "4",
+      "8",
+      "2",
+      "6",
+      "10"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the function $f(x) = x^{2} + 4x + 5$, apply the gradient descent algorithm to minimize the function using a learning rate $\\eta  = 0.1$. Let the initial solution be $x_{0} = 2$. After one round of gradient descent, the updated solution $x_{1}$ is equal to:",
+    "options": [
+      "1.8",
+      "(1.2)",
+      "2.0",
+      "0.8",
+      "2.8"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the following statements about using linear activation functions in all hidden layers of a neural network. Which of the following statements is false?",
+    "options": [
+      "The network can only represent linear relationships.",
+      "The network is equivalent to a single layer",
+      "Backpropagation can compute gradients for updating the network’s weights.",
+      "Adding more hidden layers increases the network’s ability to learn non-linear patterns.",
+      "The network cannot learn highly complex patterns"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the following single perceptron network with the sigmoid activation function $f(z) = \\frac{1}{1+e^{-z}}$. Assume a single input sample $(x_1, x_2) = (0, -1)$ and the initial coefficients $(w_1, w_2, w_3) = (1, 1, 1)$. Let the desired output be $d = -1$, and the divergence $Div(Y, d) = 0.5(Y - d)^2$. Note that $f'(z) = f(z)(1 - f(z))$. Performing the forward computations for the given simple network, the pair $(z, Y)$ is:\n\n![Diagram for question 66](assets/253_final/q066-figure0.2x.webp)",
+    "options": [
+      "$(0, 0.5)$",
+      "$(-1, 0.2689)$",
+      "$(1, 0.7311)$",
+      "$(0.5, 0)$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the following single perceptron network with the sigmoid activation function $f(z) = \\frac{1}{1+e^{-z}}$. Assume a single input sample $(x_1, x_2) = (0, -1)$ and the initial coefficients $(w_1, w_2, w_3) = (1, 1, 1)$. Let the desired output be $d = -1$, and the divergence $Div(Y, d) = 0.5(Y - d)^2$. Note that $f'(z) = f(z)(1 - f(z))$. \n\n![Diagram for question 67](assets/253_final/q067-shared0.2x.webp)\n\nPerforming the backpropagation calculations for the given simple network above, the updates are:",
+    "options": [
+      "$w_{1}$ no change, $w_{2}$ decreases, and $w_{3}$ increases",
+      "$w_{1}$ increases, $w_{2}$ increases, and $w_{3}$ decreases",
+      "$w_{1}$ no change, $w_{2}$ increases, and $w_{3}$ increases",
+      "$w_{1}$ no change, $w_{2}$ increases, and $w_{3}$ decreases",
+      "$w_{1}$ no change, $w_{2}$ decreases, and $w_{3}$ decreases"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "A neural network weight $w_{2,1}^{(3)}$ has the following gradients from three training samples:\n\n| Training sample | 1 | 2 | 3 |\n| --- | --- | --- | --- |\n| $\\frac{\\partial Div}{\\partial w_{2,1}^{(3)}}$ | 3 | -3 | -6 |\n\nGiven $w_{2,1}^{(3)} = 5$ and $\\eta = 0.5$, using batch gradient descent, what is the updated value of $w_{2,1}^{(3)}$?",
+    "options": [
+      "6",
+      "4",
+      "10",
+      "2",
+      "12"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "During training, a model randomly ignores some neurons so that it does not depend too heavily on specific pathways. What is the purpose of this approach?",
+    "options": [
+      "To permanently remove unnecessary neurons",
+      "To reduce model complexity and prevent overfitting",
+      "To eliminate the need for backpropagation",
+      "To increase the learning rate significantly",
+      "To reduce the number of layers in the network"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "A neural network is trained for 8 epochs on a dataset of 10,000 examples using a mini-batch size of 50. The number of updates is:",
+    "options": [
+      "10000",
+      "800",
+      "200",
+      "1600",
+      "50"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Why must a multilayer neural network use non-linear activation functions (e.g., ReLU, sigmoid, tanh) in its hidden layers?",
+    "options": [
+      "To eliminate the need for calculating gradients",
+      "To speed up the gradient calculation during the forward pass",
+      "Without non-linearity, multiple stacked layers collapse to a single linear model and cannot learn complex non-linear patterns",
+      "To guarantee that the loss is convex"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Suppose you are building a classifier that must assign exactly one of five classes to each input. Which output activation and loss pair is most appropriate?",
+    "options": [
+      "Activation: Sigmoid, Loss: binary cross-entropy",
+      "Activation: ReLU, Loss: Squared Euclidean distance",
+      "Activation: Tanh, Loss: mean-squared-error",
+      "Activation: Softmax, Loss: categorical cross-entropy"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider using gradient descent for training a neural network that has a single output and four training samples. The table below shows the computed derivative for each of the training samples.\n\n| Training sample | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- |\n| $\\frac{\\partial Div}{\\partial w_{2,2}^{(4)}}$ | 0.6 | -1.0 | 0.2 | -0.4 |\n\nAssuming conventional gradient descent is used, $w_{2,2}^{(4)} = 0.5$, and the learning rate $\\eta = 0.2$, the updated value for $w_{2,2}^{(4)}$ is:",
+    "options": [
+      "-0.5",
+      "0.47",
+      "-0.15",
+      "0.53"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider a neural network with a single output and four training samples, with these computed derivatives:\n\n| Training sample | 1 | 2 | 3 | 4 |\n| --- | --- | --- | --- | --- |\n| $\\frac{\\partial Div}{\\partial w_{2,2}^{(4)}}$ | 0.6 | -1.0 | 0.2 | -0.4 |\n\nAssuming stochastic gradient descent is used, $w_{2,2}^{(4)} = 0.5$, and the learning rate $\\eta = 0.2$, then after processing the first sample the updated value for $w_{2,2}^{(4)}$ is:",
+    "options": [
+      "0.47",
+      "0.38",
+      "0.53",
+      "0.62"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Suppose a neural network has the shown architecture and the $giv(en$ weights and biases: All neurons $z$ if $z > 0$, in the hidden layer use the ReLU activation function $f(z) =$ while the output $0 otherwise$, neuron uses the Sigmoid activation $f(z) = \\frac{^{1}}{^{1+e}}_{-z} $. The weights and biases are:\n\n$w_{1} = 1, b_{1} =$ 0; $w_{2} = -1, b_{2} =$ 0; $w_{3} = 1, b_{3} = -1; w_{4} = -1$.\n\nWhich of the following are the correct values of the output $y$ when the input $x = 5$ and $x = -5$, respectively?\n\n![Diagram for question 75](assets/253_final/q075-figure0.2x.webp)",
+    "options": [
+      "$y = 4, y = -6$",
+      "$y = 0.500, y = 0.500$",
+      "$y = 0.993, y = 0.006$",
+      "$y = 0.880, y = 0.119$",
+      "$y = 0.982, y = 0.002$"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "der the following single perceptron network with the sigmoid activation function $f(z) = \\frac{Co_{1}nsi}{^{1+e}}_{-z} $. Assume a single input sample $(x_{1}, x_{2}) = (3, -1)$ and the initial coefficients $(w_{1}, w_{2}, w_{3}) = (1, 1, -2)$. Let the desired output be $d = 0$. The divergence is $Div(Y, d) = (Y - d)^{2}$. What is the perceptron output $Y$ ?\n\n![Diagram for question 76](assets/253_final/q076-figure0.2x.webp)",
+    "options": [
+      "0.119",
+      "0.269",
+      "0.5",
+      "0.731"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Using $Div(Y, d) = (Y - d)^{2}$, what is the loss for this sample?",
+    "options": [
+      "0.125",
+      "0.25",
+      "0.534",
+      "0.267"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Which of the following is the correct expression for computing $\\frac{\\partial Div}{\\partial w_{1}}$?",
+    "options": [
+      "$\\frac{\\partial Div}{\\partial w_{1}} = \\frac{^{1}}{^{2}}Y f(z)(1 - f(z))x_{1}$",
+      "$\\frac{\\partial Div}{\\partial w_{1}} = 2(Y - d)f(z)(1 - f(z))w_{1}$",
+      "$\\frac{\\partial Div}{\\partial w_{1}} = 2(Y - d)f(z)(1 - f(z))x_{1}$",
+      "$\\frac{\\partial Div}{\\partial w} = 2(Y - d)x_{1}$"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "If a very deep neural network utilizes the sigmoid activation function in all its hidden layers, then training of this neural network becomes difficult because:",
+    "options": [
+      "The output of some neurons might be negative that makes training of neural network harder.",
+      "It is non-differentiable at zero",
+      "It is output gets very large with increasing value of the input.",
+      "vanishing gradient",
+      "It is a non-linear function"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "The vanishing gradient problem refers to the fact that:",
+    "options": [
+      "gradient is not constant with respect to input",
+      "gradient is not defined for a range of input",
+      "gradient is extreme (+ve or -ve values) for most range of input",
+      "gradient is roughly zero for most range of input",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "The vanishing gradient problem refers to the fact that:",
+    "options": [
+      "gradient is not defined for a range of input",
+      "gradient is not constant with respect to input",
+      "gradient is extreme (+ve or -ve values) for most range of input",
+      "gradient is not monotonic (i.e., all increasing or all decreasing) for range of input",
+      "None of the above"
+    ],
+    "correct_index": 4,
+    "section": "4"
+  },
+  {
+    "question_text": "What is meant by dropout in neural networks?",
+    "options": [
+      "During testing, some nodes in the input and hidden layers are removed from the neural network",
+      "During testing, some nodes in the input, hidden, and output layers are removed from the neural network",
+      "During training, some nodes in the input, hidden, and output layers are removed from the neural network",
+      "During training, some nodes in the input and hidden layers are removed from the neural network",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider training a neural network with gradient descent using 64,000 training samples and 20,000 testing samples. The number of parameter updates during training for (1) gradient descent, (2) stochastic gradient descent, and (3) gradient descent with mini-batch size = 32 is given by (in order):",
+    "options": [
+      "64000, 1, 2000",
+      "1, 64000, 2000",
+      "1, 84000, 2625",
+      "84000, 1, 2625",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "The correct notations for the shown quantities (in order): a, b, and c are: Hint: quantity a is an input, while the remaining quantities are weights.\n\n![Diagram for question 84](assets/253_final/q084-figure0.2x.webp)",
+    "options": [
+      "$y_{1}^{0}, w_{5,4}^{2}, w_{3,1}^{3}$",
+      "$x_{1}, w_{4,5}^{1}, w_{1,3}^{2}$",
+      "$y_{1}^{1}, w_{5,4}^{3}, w_{3,1}^{4}$",
+      "$y_{1}^{0}, w_{5,4}^{2}, w_{3,1}^{2}$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "4"
+  },
+  {
+    "question_text": "Given the function $f(x_1, x_2) = x_1^2 + x_1(1 - x_2) + x_2^2$, apply the gradient descent algorithm to minimize the function starting with the initial solution $X_0 = (1, 1)$ using a learning rate $\\eta = 0.5$. The gradient of $f$ evaluated at the initial solution $X_0$ is equal to:",
+    "options": [
+      "2",
+      "(2, 1)",
+      "(1, 2)",
+      "(0.5, 1)",
+      "(0, 1)"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider the following statements regarding the use of the linear activation function (e.g. $f(z) = z)$ for all neurons in hidden layers:\n\nI. All hidden layers collapse into a single layer\n\nII. The derivative of error with respect to the coefficient $w_{i,j}^{(k)}$ is a function of the input $X$\n\nIII. Back-propagation provides an efficient mechanism to update the coefficients $W$\n\nIV. Back-propagation cannot aid to learn complex tasks\n\nThe only statements that are true are:",
+    "options": [
+      "II and III",
+      "I, II, and IV",
+      "I and IV",
+      "I, III and IV",
+      "I and II"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "To avoid overfitting during neural network training, the following is used:",
+    "options": [
+      "Choose a linear activation function for the hidden layers",
+      "Temporarily remove randomly selected nodes from the network to reduce over-reliance",
+      "Select a smaller dataset for training",
+      "Decrease the step size $\\eta$ for training",
+      "Decrease the divergence function of the model during training"
+    ],
+    "correct_index": 1,
+    "section": "4"
+  },
+  {
+    "question_text": "A neural network is trained to recognize digits using 60,000 input-output pairs. The training uses mini-batch gradient descent with a mini-batch size equal to 32 and is run for 10 epochs (i.e., passes). The number of times the network parameters are updated after the 10 epochs are completed is equal to:",
+    "options": [
+      "1,875",
+      "32",
+      "18,750",
+      "60,000",
+      "10"
+    ],
+    "correct_index": 2,
+    "section": "4"
+  },
+  {
+    "question_text": "Consider a CNN that has a convolution layer with 4 input channels (each of size $32 \\times  32)$ and 8 output channels using $4 \\times  4$ filters with stride 2, followed by a max pooling layer with a $2 \\times  2$ filter and stride 2. Ignore biases in your computations. The number of output channels in the max pooling layer is",
+    "options": [
+      "4",
+      "16",
+      "12",
+      "8",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "What will be the output if we perform the Max-pooling on a given $4\\times 4$ channel using $2\\times 2$ kernel and a stride of 2:\n\n$\\begin{bmatrix}8 & 3 & 5 & 9 \\\\ 4 & 7 & 2 & 4 \\\\ 6 & 5 & 2 & 1 \\\\ 1 & 7 & 3 & 6\\end{bmatrix}$",
+    "options": [
+      "$\\begin{bmatrix}9 & 7 & 6 & 6\\end{bmatrix}$",
+      "$\\begin{bmatrix}8 & 9 \\\\ 7 & 6\\end{bmatrix}$",
+      "$\\begin{bmatrix}9 & 9 & 9 & 9 \\\\ 9 & 9 & 9 & 9 \\\\ 9 & 9 & 9 & 9 \\\\ 9 & 9 & 9 & 9\\end{bmatrix}$",
+      "$\\begin{bmatrix}9 & 9 \\\\ 9 & 9\\end{bmatrix}$",
+      "$\\begin{bmatrix}8 & 5 & 9 \\\\ 4 & 7 & 4 \\\\ 6 & 6 & 6\\end{bmatrix}$"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "Given a $128 \\times  128 \\times  3$ image input, a valid filter size for a convolution layer that follows is:",
+    "options": [
+      "$2 \\times  2 \\times  1$",
+      "$5 \\times  5 \\times  4$",
+      "$3 \\times  3 \\times  2$",
+      "$4 \\times  4 \\times  3$",
+      "$6 \\times  6 \\times  5$"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "Given a $5 \\times  5$ image and a $3 \\times  3$ filter as shown below, what is the output of the convolution if we use a stride of 1.\n\n$\\begin{bmatrix}1 & 0 & 1 \\\\ 0 & 1 & 0 \\\\ 1 & 0 & 1\\end{bmatrix}$\n\n$\\begin{bmatrix}1 & 1 & 1 & 0 & 0 \\\\ 0 & 1 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 1 & 1 \\\\ 0 & 0 & 1 & 1 & 0 \\\\ 0 & 1 & 1 & 0 & 0\\end{bmatrix}$",
+    "options": [
+      "$\\begin{bmatrix}4 & 2 & 2 \\\\ 3 & 4 & 3 \\\\ 4 & 3 & 4\\end{bmatrix}$",
+      "$\\begin{bmatrix}4 & 4 \\\\ 2 & 4\\end{bmatrix}$",
+      "$\\begin{bmatrix}4 & 2 \\\\ 4 & 4\\end{bmatrix}$",
+      "$\\begin{bmatrix}4 & 3 & 4 \\\\ 2 & 4 & 3 \\\\ 2 & 3 & 4\\end{bmatrix}$",
+      "$\\begin{bmatrix}4 & 3 & 4 \\\\ 2 & 3 & 4\\end{bmatrix}$"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "Consider a CNN with a convolution layer having 4 input channels (each $32 \\times  32)$ and 8 output channels, with filter size $4\\times 4$ and stride 2, followed by a max-pooling layer. Ignore biases in computations. The number of weight parameters in the convolution layer is:",
+    "options": [
+      "64",
+      "512",
+      "16",
+      "128",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "Given a $5 \\times  5$ image and a $3 \\times  3$ filter with stride 2 in a convolution layer in a CNN, what is the size of the output feature map?",
+    "options": [
+      "$5 \\times  5$",
+      "$4 \\times  4$",
+      "$3 \\times  3$",
+      "$2 \\times  2$",
+      "$1 \\times  1$"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "To detect an object in an image of size $4 \\times  4$, a designer selects a filter of size $2\\times 2$ with a bias of zero as shown below. What will be the output of the convolution if we use a stride of 2?\n\n$\\begin{bmatrix}1 & 0 \\\\ 0 & 1\\end{bmatrix}$\n\n$\\begin{bmatrix}1 & 1 & 0 & 0 \\\\ 0 & 1 & 1 & 0 \\\\ 0 & 0 & 1 & 1 \\\\ 1 & 0 & 0 & 1\\end{bmatrix}$",
+    "options": [
+      "$\\begin{bmatrix}2 & 3 & 1 \\\\ 0 & 3 & 2 \\\\ 0 & 0 & 2\\end{bmatrix}$",
+      "$\\begin{bmatrix}0 & 2 \\\\ 2 & 0\\end{bmatrix}$",
+      "$\\begin{bmatrix}3 & 1 \\\\ 1 & 3\\end{bmatrix}$",
+      "$\\begin{bmatrix}2 & 0 \\\\ 0 & 2\\end{bmatrix}$",
+      "$\\begin{bmatrix}2 & 2 & 0 \\\\ 0 & 2 & 2 \\\\ 0 & 0 & 2\\end{bmatrix}$"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "Consider the the following gray level image. What is the output of applying a $2 \\times  2$ max-pooling filter with a stride of 2?\n\n$\\begin{bmatrix}2 & 2 & 7 & 3 \\\\ 9 & 4 & 6 & 1 \\\\ 8 & 5 & 2 & 4 \\\\ 3 & 1 & 2 & 6\\end{bmatrix}$",
+    "options": [
+      "$\\begin{bmatrix}9 & 9 & 7 & 7 \\\\ 9 & 9 & 7 & 7 \\\\ 8 & 8 & 6 & 6 \\\\ 8 & 8 & 6 & 6\\end{bmatrix}$",
+      "$\\begin{bmatrix}9 & 7 \\\\ 8 & 6\\end{bmatrix}$",
+      "$\\begin{bmatrix}9 & 7 & 7 \\\\ 9 & 6 & 6 \\\\ 8 & 5 & 6\\end{bmatrix}$",
+      "$\\begin{bmatrix}5 & 2 \\\\ 1 & 2\\end{bmatrix}$",
+      "$\\begin{bmatrix}9\\end{bmatrix}$"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "Given that the required stages in a CNN are: (1) Pooling, (2) Flattening, (3) Softmax activation, and (4) Convolution, and each is used exactly once, in which order should these phases logically occur?",
+    "options": [
+      "4, 1, 2, 3",
+      "4, 2, 1, 3",
+      "1, 4, 2, 3",
+      "2, 4, 1, 3",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "To detect an object in an image of size $6 \\times  6$, a designer selects a filter of size $2 \\times  2$ with a bias of zero as shown below. What will be the output of the convolution if we use a stride of 2?\n\n$\\begin{bmatrix}1 & 0 \\\\ 0 & 1\\end{bmatrix}$\n\n$\\begin{bmatrix}1 & 0 & 1 & -1 & 0 & 1 \\\\ -1 & 1 & 0 & 1 & -1 & 1 \\\\ 1 & -1 & 0 & 1 & 0 & 1 \\\\ 1 & -1 & 0 & 1 & 0 & 1 \\\\ 1 & 0 & -1 & -1 & 0 & 0 \\\\ 1 & 1 & 0 & 1 & 0 & -1\\end{bmatrix}$",
+    "options": [
+      "$\\begin{bmatrix}0 & 0 & 1 \\\\ 1 & 0 & 1 \\\\ 0 & -1 & -1\\end{bmatrix}$",
+      "$\\begin{bmatrix}2 & 2 & 1 \\\\ 0 & 1 & 1 \\\\ 2 & 0 & -1\\end{bmatrix}$",
+      "$\\begin{bmatrix}2 & -2 \\\\ 0 & 1\\end{bmatrix}$",
+      "$\\begin{bmatrix}-2 & 0 & 1 \\\\ 2 & 0 & 1 \\\\ 2 & -1 & -1\\end{bmatrix}$",
+      "$\\begin{bmatrix}1 & 1 \\\\ 0 & 1\\end{bmatrix}$"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "Performing a $3 \\times  3$, Max Pooling on the image below input with stride of 3 will result with\n\n$\\begin{bmatrix}14 & 10 & 16 & 1 & 10 & 5 \\\\ 4 & 8 & 5 & 1 & 8 & 9 \\\\ 16 & 6 & 13 & 9 & 0 & 3 \\\\ 6 & 14 & 13 & 13 & 6 & 10 \\\\ 3 & 10 & 6 & 16 & 3 & 4 \\\\ 4 & 9 & 10 & 2 & 14 & 11\\end{bmatrix}$",
+    "options": [
+      "$\\begin{bmatrix}14 & 1 \\\\ 6 & 13\\end{bmatrix}$",
+      "$\\begin{bmatrix}16 & 16 & 16 & 10 \\\\ 14 & 16 & 16 & 16\\end{bmatrix}$",
+      "$\\begin{bmatrix}16 & 10 \\\\ 14 & 16\\end{bmatrix}$",
+      "$\\begin{bmatrix}4 & 0 \\\\ 3 & 3\\end{bmatrix}$",
+      "$\\begin{bmatrix}16 & 10 & 14 & 10 \\\\ 14 & 16 & 10 & 16\\end{bmatrix}$"
+    ],
+    "correct_index": 2,
+    "section": "5"
+  },
+  {
+    "question_text": "Which statement is true when considering computer vision?",
+    "options": [
+      "Computer vision aims to create theories, procedures, and learning algorithms that enable learning.",
+      "Computer vision is the science in which the human visual system is directly interfaced (connected) to a computer.",
+      "Computer vision is the science of studying software that can identify objects and has no relation to hardware.",
+      "Computer vision is concerned with modeling and replicating human vision using computer software and hardware.",
+      "AI is a subset of computer vision since computer vision has convolution layers before the neural networks."
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "Defining a specific filter and then scanning the entire image enables:",
+    "options": [
+      "Reduction in computational complexity by looking at parts of images and classifying each part separately.",
+      "It enables taking the noise out of the image so that the consecutive layers can have clearer image with less noise.",
+      "Reduce the size of the image significantly so we can use a smaller Neural Network to classify the image",
+      "Detecting of an object even if the object is shifted within the picture.",
+      "Enlarge the image so that the object has a better chance of being recognize in the classification stage."
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "Which statement is true about the pooling layer in the Convolutional Neural Network:",
+    "options": [
+      "Max Pooling performs a lot better than Average Pooling since it takes into consideration temporal dependency.",
+      "Average Pooling performs almost equivalent to Max Pooling since the difference between the average and maximum is not high given the special dependency in images.",
+      "Max Pooling performs a lot better than Average Pooling since performs de-noising along with dimensionality reduction.",
+      "Average Pooling performs a lot better than Max Pooling since performs averaging along with dimensionality reduction.",
+      "All the given answers are correct."
+    ],
+    "correct_index": 2,
+    "section": "5"
+  },
+  {
+    "question_text": "What will be the output if we perform convolution with a stride of 2 for the following gray scale\n\n$\\begin{bmatrix}0 & -1 \\\\ 0 & 1\\end{bmatrix}$\n\n$\\begin{bmatrix}8 & 3 & 10 & 8 & 7 & 7 \\\\ 9 & 5 & 5 & 10 & 8 & 0 \\\\ 1 & 10 & 8 & 7 & 7 & 3 \\\\ 9 & 10 & 1 & 0 & 4 & 0 \\\\ 6 & 2 & 4 & 8 & 7 & 1 \\\\ 1 & 10 & 9 & 9 & 2 & 8\\end{bmatrix}$",
+    "options": [
+      "$\\begin{bmatrix}2 & 2 & -7 \\\\ 0 & -1 & -3 \\\\ -8 & 1 & 7\\end{bmatrix}$",
+      "$\\begin{bmatrix}2 & 4 & -7 \\\\ 0 & -7 & -3 \\\\ -8 & 1 & 9\\end{bmatrix}$",
+      "$\\begin{bmatrix}2 & 2 & -7 \\\\ 0 & -7 & -3 \\\\ 8 & 1 & 7\\end{bmatrix}$",
+      "$\\begin{bmatrix}2 & 2 & -7 \\\\ 9 & -7 & -3 \\\\ 8 & -1 & 7\\end{bmatrix}$",
+      "$\\begin{bmatrix}-2 & 2 & -7 \\\\ 0 & -9 & -3 \\\\ 8 & 0 & 7\\end{bmatrix}$"
+    ],
+    "correct_index": 2,
+    "section": "5"
+  },
+  {
+    "question_text": "Given a $4 \\times  4$ gray level image below, what is the result of performing max-pooling with a $2 \\times  2$ filter with a stride of 2.\n\n$\\begin{bmatrix}5 & 9 & 5 & 2 \\\\ 1 & 4 & 3 & 1 \\\\ 3 & 6 & 1 & 1 \\\\ 1 & 3 & 5 & 7\\end{bmatrix}$",
+    "options": [
+      "$\\begin{bmatrix}9 & 7 \\\\ 11 & 14\\end{bmatrix}$",
+      "$\\begin{bmatrix}0 & 1 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 1 & 1\\end{bmatrix}$",
+      "$\\begin{bmatrix}9 & 9 & 5 \\\\ 6 & 6 & 3 \\\\ 6 & 6 & 7\\end{bmatrix}$",
+      "$\\begin{bmatrix}9 & 5 \\\\ 6 & 7\\end{bmatrix}$"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "A convolutional layer takes as input an image of size $32 \\times  32$ with 3 channels. The number of channels in the output feature map of this convolutional layer is 16. The size of each filter used in this layer is $5 \\times  5$ and the stride is 1. Which of the following statements are correct regarding each output feature map’s size:",
+    "options": [
+      "The size of each output feature map is $27 \\times  27$",
+      "The size of each output feature map is $28 \\times  28$",
+      "The size of each output feature map is $14 \\times  14$",
+      "The size of each output feature map is $29 \\times  29$",
+      "The size of each output feature map is $15 \\times  15$"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "A convolutional layer takes as input an image of size $32 \\times  32$ and has 3 channels. The number of channels in the output feature map of this convolutional layer is 16. The size of filters used in this layer is $5 \\times  5$ and the stride used is 1. The total number of network parameters to be learnt (ignoring the biases) for this convolutional layer is:",
+    "options": [
+      "1200",
+      "225",
+      "75",
+      "16",
+      "None of these"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "What will be the output if we perform maxpooling with $2 \\times  2$ with a stride of 2 for the following feature map\n\n$\\begin{bmatrix}1 & 2 & -3 & 4 & 2 & 2 \\\\ 2 & 3 & 6 & 4 & 1 & 4 \\\\ -1 & 2 & -3 & 4 & 2 & -1 \\\\ 4 & -3 & 2 & 1 & 6 & 1 \\\\ 3 & 2 & 1 & 0 & -4 & 6 \\\\ -3 & 4 & 2 & 1 & 0 & 2\\end{bmatrix}$",
+    "options": [
+      "$\\begin{bmatrix}3 & 6 & 4 \\\\ 4 & 4 & 6 \\\\ 4 & 6 & 2\\end{bmatrix}$",
+      "$\\begin{bmatrix}6 & 6 & 6 \\\\ 6 & 6 & 6 \\\\ 6 & 6 & 6\\end{bmatrix}$",
+      "$\\begin{bmatrix}6 & 6 \\\\ 4 & 6\\end{bmatrix}$",
+      "$\\begin{bmatrix}3 & 4 \\\\ 4 & 6\\end{bmatrix}$",
+      "$\\begin{bmatrix}3 & 6 & 4 \\\\ 4 & 4 & 6 \\\\ 4 & 2 & 6\\end{bmatrix}$"
+    ],
+    "correct_index": 4,
+    "section": "5"
+  },
+  {
+    "question_text": "If we want to reduce the size of a $100 \\times  100$ matrix using Average Pooling, which of the following filters will **not** give a $10 \\times  10$ matrix?",
+    "options": [
+      "$64 \\times  64$, with strides of 4",
+      "$91 \\times  91$, with strides of 2",
+      "$91 \\times  91$, with strides of 1",
+      "$82 \\times  82$, with strides of 2",
+      "$73 \\times  73$, with strides of 3"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "The size of the flattened 10 feature maps of size $6 \\times  6$ each has a dimension of:",
+    "options": [
+      "$360 \\times  1$",
+      "$1 \\times  36$",
+      "$36 \\times  1$",
+      "$6 \\times  1$",
+      "$36 \\times  36$"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "Consider the CNN in the figure below with two convolution layers $(C_{1}$ and $C_{2})$ and two pooling layers $(S_{1}$ and $S_{2})$. The size of convolution and pooling filters are shown in the figure. Which of the following statements is correct about the CNN structure?\n\n![Diagram for question 110](assets/253_final/q110-figure0.2x.webp)",
+    "options": [
+      "There are $4 6 \\times  6$ filters in C1 that result in $4 59 \\times  59$ maps.",
+      "There are $10 5 \\times  5$ filters in C2 convolution layer that result in $10 6 \\times  6$ maps.",
+      "There are $10 2 \\times  2$ average pooling layers in S2 that result in $10 3 \\times  3$ maps.",
+      "There are $4 2 \\times  2$ max pooling layers in S1 that result in $4 15 \\times  15$ maps.",
+      "All of the above"
+    ],
+    "correct_index": 4,
+    "section": "5"
+  },
+  {
+    "question_text": "Consider the CNN in the figure below with two convolution layers $(C_{1}$ and $C_{2})$ and two pooling layers $(S_{1}$ and $S_{2})$. The size of convolution and pooling filters are shown in the figure. What are the sizes of the maps at each layer (i.e., $C_{1}, S_{1}, C_{2}$, and $S_{2})$?\n\n![Diagram for question 111](assets/253_final/q111-figure0.2x.webp)",
+    "options": [
+      "C1: $27 \\times  27$, S1: $13 \\times  13$, C2: $9 \\times  9$, S2: $4 \\times  4$",
+      "C1: $27 \\times  27$, S1: $12 \\times  12$, C2: $9 \\times  9$, S2: $4 \\times  4$",
+      "C1: $27 \\times  27$, S1: $13 \\times  13$, C2: $8 \\times  8$, S2: $4 \\times  4$",
+      "C1: $26 \\times  26$, S1: $13 \\times  13$, C2: $9 \\times  9$, S2: $4 \\times  4$",
+      "C1: $27 \\times  27$, S1: $13 \\times  13$, C2: $9 \\times  9$, S2: $5 \\times  5$"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "Flatting the image below will result in\n\n$\\begin{bmatrix}23 & 14 & 5 \\\\ 12 & 11 & 14 \\\\ 5 & 15 & 26\\end{bmatrix}$",
+    "options": [
+      "$\\begin{bmatrix}5 & 14 & 26 & 14 & 11 & 15 & 23 & 12 & 5\\end{bmatrix}$",
+      "$\\begin{bmatrix}23 & 12 & 5 & 14 & 11 & 15 & 5 & 14 & 26\\end{bmatrix}$",
+      "$\\begin{bmatrix}5 & 14 & 23 & 14 & 11 & 12 & 26 & 15 & 5\\end{bmatrix}$",
+      "Image $\\begin{bmatrix}23 & 14 & 5 & 12 & 11 & 14 & 5 & 15 & 26\\end{bmatrix}$"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "Consider two images, one RGB and one grayscale, each of size $30 \\times  30$ pixels. The sizes of the RGB image and the grayscale image, respectively, in bytes, are equal to:",
+    "options": [
+      "3600, 900",
+      "2700, 900",
+      "900, 2700",
+      "2700, 1800"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "An object detector recognizes only the visible portion of a car because a bus blocks the rest. This illustrates:",
+    "options": [
+      "Intraclass Variation",
+      "Deformation",
+      "Background Clutter",
+      "Occlusion",
+      "Viewpoint Variation"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "An image is convolved with 8 filters, each of size $7 \\times  7 \\times  3$ using stride of 1, what would be the size If the output feature maps have a size of $26 \\times  26 \\times  8$, what is the size of the original image??",
+    "options": [
+      "$32 \\times  32 \\times  3$",
+      "$29 \\times  29 \\times  3$",
+      "$30 \\times  30 \\times  3$",
+      "$33 \\times  33 \\times  3$",
+      "$31 \\times  31 \\times  3$"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "Consider the following $4 \\times 4$ grayscale image:\n\n$I =$ $\\begin{bmatrix}1 & 0 & 1 & 0 \\\\ 1 & 0 & 1 & 0 \\\\ 1 & 0 & 1 & 0 \\\\ 1 & 0 & 1 & 0\\end{bmatrix}$\n\nA $2 \\times 2$ filter is applied using a stride of 2. The resulting feature map is\n\n$O =$ $\\begin{bmatrix}2 & 2 \\\\ 2 & 2\\end{bmatrix}$\n\nWhich of the following filters was most likely **not** used?",
+    "options": [
+      "$\\begin{bmatrix}1 & -1 \\\\ 1 & -1\\end{bmatrix}$",
+      "$\\begin{bmatrix}1 & 1 \\\\ 1 & 1\\end{bmatrix}$",
+      "$\\begin{bmatrix}0 & 1 \\\\ 0 & 1\\end{bmatrix}$",
+      "$\\begin{bmatrix}1 & 0 \\\\ 1 & 0\\end{bmatrix}$"
+    ],
+    "correct_index": 2,
+    "section": "5"
+  },
+  {
+    "question_text": "A convolutional layer takes as input an image of size $32 \\times  32$ and has 3 channels. The number of channels in the output feature map of this convolutional layer is 16. Each filter in this layer is of size $5\\times 5$ and the stride used is 1. What is the total number of filter channels in this convolutional layer?",
+    "options": [
+      "16",
+      "48",
+      "19",
+      "32",
+      "9"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "**Part 1 Q1)** A convolutional layer in a CNN has 4 input channels and produces 5 feature maps. The input size is $30 \\times  30$, and the filter size is $3 \\times  3$ with a stride of 2. How many filters does the layer have?",
+    "options": [
+      "0",
+      "25",
+      "20",
+      "5",
+      "4"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "What is the total number of filter channels in this layer?",
+    "options": [
+      "30",
+      "20",
+      "4",
+      "25",
+      "0"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "How many neurons does the layer have?",
+    "options": [
+      "4",
+      "20",
+      "0",
+      "5",
+      "25"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "How many weights $(Ws)$ does the layer have?",
+    "options": [
+      "280",
+      "950",
+      "180",
+      "320",
+      "420"
+    ],
+    "correct_index": 2,
+    "section": "5"
+  },
+  {
+    "question_text": "How many biases $(bs)$ does the layer have?",
+    "options": [
+      "5",
+      "3",
+      "9",
+      "8",
+      "4"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "What is the total number of parameters (weights and biases) to be trained in this layer?",
+    "options": [
+      "284",
+      "423",
+      "953",
+      "324",
+      "185"
+    ],
+    "correct_index": 4,
+    "section": "5"
+  },
+  {
+    "question_text": "What is the size of each feature map?",
+    "options": [
+      "$8\\times 8$",
+      "$10\\times 10$",
+      "$9\\times 9$",
+      "$15\\times 15$",
+      "$14\\times 14$"
+    ],
+    "correct_index": 4,
+    "section": "5"
+  },
+  {
+    "question_text": "**Part 2** Now assume that the above convolution layer is followed by a max pooling of window size of $4\\times 4$ How many input channels for this pooling layer?",
+    "options": [
+      "5",
+      "20",
+      "4",
+      "0",
+      "25"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "How many output channels for this pooling layer?",
+    "options": [
+      "20",
+      "25",
+      "4",
+      "5",
+      "0"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "How many neurons in this pooling layer?",
+    "options": [
+      "0",
+      "25",
+      "5",
+      "20",
+      "4"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "What is the total number of parameters to be trained in this pooling layer?",
+    "options": [
+      "0",
+      "444",
+      "40",
+      "400",
+      "4"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "What is the size of each output channel in the pooling layer (assuming window $4 \\times  4$ and stride 2)?",
+    "options": [
+      "$3\\times 3$",
+      "$11\\times 11$",
+      "$14\\times 14$",
+      "$6\\times 6$",
+      "$4\\times 4$"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "**Part 3** Assume that the pooling layer from the previous questions is flattened and used as input to a fully connected NN (MLP) consisting of one hidden layer with 20 neurons, followed by an output layer with 4 neurons. What is the size of the flattened input of the MLP?",
+    "options": [
+      "$650 \\times  1$",
+      "$180 \\times  1$",
+      "$800 \\times  1$",
+      "$320 \\times  1$",
+      "$210 \\times  1$"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "How many $Ws$ (weights) in the MLP?",
+    "options": [
+      "5840",
+      "4840",
+      "5410",
+      "2800",
+      "3680"
+    ],
+    "correct_index": 4,
+    "section": "5"
+  },
+  {
+    "question_text": "How many biases in the MLP?",
+    "options": [
+      "82",
+      "44",
+      "240",
+      "24",
+      "180"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "How many total trainable parameters in the MLP?",
+    "options": [
+      "3704",
+      "2830",
+      "4216",
+      "3554",
+      "2844"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "How many total trainable parameters in all the 3 layers (convolution, pooling, and MLP)?",
+    "options": [
+      "3510",
+      "3889",
+      "3227",
+      "2998",
+      "3780"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "Consider the code snippet below, which represents an architecture for a CNN. Which of the following statements about this CNN is FALSE?\n\n![Diagram for question 135](assets/253_final/q135-figure0.2x.webp)",
+    "options": [
+      "The number of output feature maps from the first pooling layer is 6.",
+      "The model includes two convolutional layers. Each convolutional layer is followed by a maxpooling layer",
+      "The total number of fully connected layers in the model is 3",
+      "The second convolutional layer uses $16\\times 16$ filters"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "A grayscale image of size $28 \\times  28$ is passed through a CNN that has the following layers:\n\n-  **Convolutional layer 1 (Conv1):** 5 filters of size $(3 \\times  3)$, stride = 1.\n\n-  **Pooling layer (Pool1):** $2 \\times  2$ max-pooling, stride = 2.\n\n-  **Convolutional layer 2 (Conv2):** 8 filters of size $(3 \\times  3)$, stride = 1.\n\n-  **Pooling layer 2 (Pool2):** $2 \\times  2$ max-pooling, stride = 2.\n\nWhat is the output size resulting before flattening, i.e., the output of Pool2?\n\n![Diagram for question 136](assets/253_final/q136-figure0.2x.webp)",
+    "options": [
+      "$5 \\times  5 \\times  8$",
+      "$38 \\times  5 \\times  5$",
+      "$3 \\times  3 \\times  8$",
+      "$8 \\times  5 \\times  5$"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "LeNet-5 is used for digit recognition on the MNIST (32x32 images). It flattens $5 \\times  5 \\times  16$ feature maps before the fully connected MLP. How many values are passed as inputs to the MLP?",
+    "options": [
+      "1024",
+      "400",
+      "12800",
+      "800"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "Suppose a convolutional layer applies ten (10) $5\\times 5$ filters to an input image of size $128 \\times  128 \\times  3$. What is the total number of trainable weights in this convolutional layer (ignoring biases)? $5\\times 5\\times 16$",
+    "options": [
+      "372",
+      "3720",
+      "250",
+      "750"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "Which type of features are most likely captured in the first convolution layer of a CNN?",
+    "options": [
+      "Class probabilities",
+      "Entire object shapes",
+      "Edges or corners",
+      "Fully formed object parts"
+    ],
+    "correct_index": 2,
+    "section": "5"
+  },
+  {
+    "question_text": "Which component of a CNN is responsible for reducing the spatial size of feature maps and extracting dominant features that are rotational and positional invariant?",
+    "options": [
+      "Fully connected layer",
+      "Activation function",
+      "Pooling layer",
+      "Flattening"
+    ],
+    "correct_index": 2,
+    "section": "5"
+  },
+  {
+    "question_text": "Consider a $7 \\times  7$ image $I$ and a $3 \\times  3$ filter $F$ shown below. Compute the resulting feature map obtained by convolving the filter $F$ with the image $I$ using stride = 2.\n\n![Diagram for question 141](assets/253_final/q141-figure0.2x.webp)",
+    "options": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "Given the following $5 \\times 5$ image:\n\n$I =$ $\\begin{bmatrix}2 & 4 & 5 & 3 & 1 \\\\ 7 & 0 & 8 & 2 & 9 \\\\ 6 & 5 & 1 & 3 & 2 \\\\ 4 & 7 & 2 & 5 & 5 \\\\ 3 & 1 & 4 & 4 & 6\\end{bmatrix}$\n\nCompute the output of max-pooling using a $3 \\times 3$ kernel with stride = 2.\n\n(a) $\\begin{bmatrix}7 & 8 & 8 & 9 \\\\ 7 & 8 & 8 & 9 \\\\ 7 & 7 & 5 & 6\\end{bmatrix}$\n\n(b) $\\begin{bmatrix}8 & 8 & 9 \\\\ 8 & 8 & 9 \\\\ 7 & 7 & 6\\end{bmatrix}$\n\n(c) $\\begin{bmatrix}8 & 9 \\\\ 7 & 6\\end{bmatrix}$\n\n(d) $\\begin{bmatrix}8 & 9 \\\\ 8 & 9 \\\\ 7 & 7\\end{bmatrix}$",
+    "options": [
+      "d",
+      "c",
+      "b",
+      "a"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "How many bytes are needed to store an RGB image of size $200 \\times  200$ pixels?",
+    "options": [
+      "80000 bytes",
+      "40000 bytes",
+      "90000 bytes",
+      "120000 bytes",
+      "16000 bytes"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "The job of extracting features is mainly the job of:",
+    "options": [
+      "convolutional layer",
+      "the stride",
+      "pooling layer",
+      "fully connected NN",
+      "flattening stage"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "The job of downsizing the channel size (downsampling) is mainly the job of:",
+    "options": [
+      "the stride",
+      "fully connected NN",
+      "pooling layer",
+      "flattening stage",
+      "convolutional layer"
+    ],
+    "correct_index": 2,
+    "section": "5"
+  },
+  {
+    "question_text": "When a convolution filter is applied on an RGB image, how many channels does the filter have?",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "4",
+      "It cannot be decided from the given info."
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "In a convolutional layer, 10 filters are applied to an RGB image. How many feature maps are produced in the output of this layer?",
+    "options": [
+      "10",
+      "Can’t be calculated from the given information",
+      "24",
+      "RGB can’t have 10 filters (should be 3)",
+      "30"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "If the input of a $2 \\times  2$ convolution filter is $40 \\times  40$ and the output is $10 \\times  10$, what is the stride value?",
+    "options": [
+      "4",
+      "3",
+      "It cannot be decided from the given info",
+      "5",
+      "2"
+    ],
+    "correct_index": 0,
+    "section": "5"
+  },
+  {
+    "question_text": "If the input of a pooling layer is $40 \\times  40$ and the output is $17 \\times  17$, and the stride is 2, what is the pooling window size?",
+    "options": [
+      "It cannot be decided from the given info",
+      "$6 \\times  6$",
+      "$5 \\times  5$",
+      "$3 \\times  3$",
+      "$8 \\times  8$"
+    ],
+    "correct_index": 4,
+    "section": "5"
+  },
+  {
+    "question_text": "In a convolutional layer, consider a filter with 2 channels, having the following weights:\n\n$\\begin{bmatrix}1 & 0 \\\\ 0 & 1\\end{bmatrix}$ $\\quad$ $\\begin{bmatrix}0 & 1 \\\\ 1 & 0\\end{bmatrix}$\n\nSuppose that, at a certain position, the input values at the corresponding positions in both channels are all equal to $X$. What will be the output value?",
+    "options": [
+      "2X",
+      "Can’t be calculated from the given info",
+      "4X",
+      "3X",
+      "X"
+    ],
+    "correct_index": 2,
+    "section": "5"
+  },
+  {
+    "question_text": "Consider an RGB image of size $28 \\times  28$ pixels, saved as a file in raw format (i.e., without compression). The size of the image in bytes is equal to:",
+    "options": [
+      "6272",
+      "2352",
+      "784",
+      "18816"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "One of the challenges for computer vision is occlusion. This refers to:",
+    "options": [
+      "The viewpoint may be different depending on the viewing direction",
+      "Object of interest is not easily distinguished from background",
+      "Object of interest may be present in different forms or shapes",
+      "Object of interest is hidden partially or completely by other objects",
+      "Object of interest may have variety of appearances"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "A $32\\times 32\\times 3$ image is convolved with 6 filters, each having a size of $5\\times 5\\times 3$. If the stride is equal to 2, what would be the size of the output images or feature maps?",
+    "options": [
+      "$15 \\times  15 \\times  3$",
+      "$14 \\times  14 \\times  3$",
+      "$15 \\times  15 \\times  6$",
+      "$14 \\times  14 \\times  6$",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "5"
+  },
+  {
+    "question_text": "Consider a convolution of 2 input channels of size $4 \\times  4$ each and one filter of size $2 \\times  2 \\times  2$ using a stride of 2. Assuming a bias of 0, the top-left corner output value of the resulting feature map is equal to:",
+    "options": [
+      "0",
+      "3",
+      "6",
+      "-3",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "5"
+  },
+  {
+    "question_text": "Given a game with two players such that the average branching factor for each player is 8 (i.e., a player on the average has 8 moves to choose from) and each player plays on the average 15 moves, then the size of the search tree (i.e. number of leaf nodes) on the average is:",
+    "options": [
+      "$8^{15}$",
+      "$16^{15}$",
+      "$30^{8}$",
+      "$8^{30}$",
+      "$15^{8}$"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the shown graph, which of the following heuristics is not admissible?\n\n![Diagram for question 156](assets/253_final/q156-figure0.2x.webp)",
+    "options": [
+      "$H = \\{S = 8, A = 5, B = 2, G = 0\\}$",
+      "$H = \\{S = 10, A = 2, B = 2, G = 0\\}$",
+      "$H = \\{S = 1, A = 1, B = 1, G = 0\\}$",
+      "$H = \\{S = 4, A = 5, B = 1, G = 0\\}$",
+      "$H = \\{S = 5, A = 5, B = 2, G = 0\\}$"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider that you are playing a game against a computer such that the game search tree is as shown below and your turn is next where you are trying to maximize utility. Then the path that will be selected by you and the computer while playing this game is:\n\n![Diagram for question 157](assets/253_final/q157-figure0.2x.webp)",
+    "options": [
+      "ACFL",
+      "ABDH",
+      "ABEJ",
+      "ACFM",
+      "ACGO"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the Depth First Search (DFS) algorithm for finding a path from S to G\n\n![Diagram for question 158](assets/253_final/q158-shared0.2x.webp)\n\nThe content of the stack at the end of step three is:",
+    "options": [
+      "SB, SC, SAD",
+      "SB, SAC, SAD",
+      "SAD, SB, SC",
+      "SAB, SAD, SB, SC",
+      "SB, SC, SAB, SAD"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the Depth First Search (DFS) algorithm for finding a path from S to G\n\n![Diagram for question 159](assets/253_final/q159-shared0.2x.webp)\n\nWhen the search ends, which of the following paths will be in the stack:",
+    "options": [
+      "SABD",
+      "SADEG",
+      "SADE",
+      "SABC",
+      "SBEG"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the Depth First Search (DFS) algorithm for finding a path from S to G\n\n![Diagram for question 160](assets/253_final/q160-shared0.2x.webp)\n\nThe path found when search ends is",
+    "options": [
+      "SABEG",
+      "SBEG",
+      "SCG",
+      "SADEG",
+      "SABCG"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the Depth First Search (DFS) algorithm for finding a path from S to G\n\n![Diagram for question 161](assets/253_final/q161-shared0.2x.webp)\n\nThe cost of the path found when search ends is:",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "12",
+      "7"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the Depth First Search (DFS) algorithm for finding a path from S to G\n\n![Diagram for question 162](assets/253_final/q162-shared0.2x.webp)\n\nThe number of enqueued nodes when the DFS search ends is:",
+    "options": [
+      "12",
+      "6",
+      "4",
+      "10",
+      "5"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "The number of extended nodes when the DFS search ends is:",
+    "options": [
+      "12",
+      "10",
+      "5",
+      "6",
+      "4"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the A\\* search algorithm for finding a path from S to G considering the heuristic distances from a given node to node G given in the table below.\n\n![Diagram for question 164](assets/253_final/q164-shared0.2x.webp)\n\nThe content of queue at the end of step three is:",
+    "options": [
+      "$\\{SAD, SB, SC, SAB\\}$",
+      "$\\{SAB, SAD, SB, SC\\}$",
+      "$\\{SB, SC, SAB, SAD\\}$",
+      "$\\{SAD, SB, SC\\}$",
+      "$\\{SA, SBD, SC, SBE, SBC\\}$"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the A\\* search algorithm for finding a path from S to G considering the heuristic distances from a given node to node G given in the table below.\n\n![Diagram for question 165](assets/253_final/q165-shared0.2x.webp)\n\nThe content of the queue when the A\\* search ends is:",
+    "options": [
+      "$\\{SBEG, SC, SADE, SAB, SBC\\}$",
+      "$\\{SABCG, SABD, SABE, SAD, SB, SC\\}$",
+      "$\\{SCG\\}$",
+      "$\\{SADEG, SB, SC\\}$",
+      "$\\{SBEG, SCG\\}$"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the A\\* search algorithm for finding a path from S to G considering the heuristic distances from a given node to node G given in the table below.\n\n![Diagram for question 166](assets/253_final/q166-shared0.2x.webp)\n\nThe path found when search ends is",
+    "options": [
+      "$\\{SCG\\}$",
+      "$\\{SABCG\\}$",
+      "$\\{SABEG\\}$",
+      "$\\{SBEG\\}$",
+      "$\\{SADEG\\}$"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the A\\* search algorithm for finding a path from S to G considering the heuristic distances from a given node to node G given in the table below.\n\n![Diagram for question 167](assets/253_final/q167-shared0.2x.webp)\n\nThe cost of the path found when search ends is:",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "12",
+      "6"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the A\\* search algorithm for finding a path from S to G considering the heuristic distances from a given node to node G given in the table below.\n\n![Diagram for question 168](assets/253_final/q168-shared0.2x.webp)\n\nThe number of enqueued nodes when the A\\* search ends is:",
+    "options": [
+      "14",
+      "13",
+      "15",
+      "12",
+      "11"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the A\\* search algorithm for finding a path from S to G considering the heuristic distances from a given node to node G given in the table below.\n\n![Diagram for question 169](assets/253_final/q169-shared0.2x.webp)\n\nThe number of extended nodes when the A\\* search ends is:",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "8",
+      "7"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider the A\\* search algorithm for finding a path from S to G considering the heuristic distances from a given node to node G given in the table below.\n\n![Diagram for question 170](assets/253_final/q170-shared0.2x.webp)\n\nThe number of nodes that were dropped and were not extended again because they were previously extended with a lower or equal cost is:",
+    "options": [
+      "4",
+      "0",
+      "3",
+      "2",
+      "1"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the search problem shown below. It has only three states, and three directed edges. $A$ is the start node and $G$ is the goal node. On the right, four different heuristic functions are defined, numbered 1 through 4.\n\nFor each heuristic function, select the correct statement:\n\n![Diagram for question 171](assets/253_final/q171-figure0.2x.webp)",
+    "options": [
+      "Heuristics 1, 3 and 4 are admissible but 2 is not.",
+      "Heuristics 1 and 2 are admissible while 3 and 4 are not.",
+      "Heuristics 2, 3 and 4 are admissible but 1 is not.",
+      "All heuristics are admissible.",
+      "None of the heuristics are admissible."
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "A 2-player game has the following tree. What will be the maximum utility that the Max player can achieve if he plays against an intelligent agent using the Min-Max Algorithm?\n\n![Diagram for question 172](assets/253_final/q172-figure0.2x.webp)",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "9",
+      "7"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Which search algorithm is implemented with a first-in-first-out queue?",
+    "options": [
+      "Breadth-first search",
+      "A\\* search",
+      "Uniform Cost Search",
+      "Depth-first search",
+      "All of the above"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "A person wants to visit some places. He starts from a vertex and then wants to visit every place connected to this vertex and so on. What algorithm should he use?",
+    "options": [
+      "UCS with Extended List",
+      "A\\* search",
+      "Uniform Cost Search (UCS)",
+      "Depth First Search (DFS)",
+      "Breadth First Search (BFS)"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "When using Breadth First Search (BFS) algorithm to find a path from node $S$ to node $G$ in an undirected graph that has equal weights of one on all its edges (i.e., unweighted), what can be said about the path found by the BFS algorithm?",
+    "options": [
+      "BFS always produces the longest path since we go level by level in the respective tree.",
+      "BFS produces the shortest path from node $S$ to node $G$.",
+      "Since BFS does not consider weights, BFS cannot guarantee that it will produce the shortest path.",
+      "There is a 50% chance that the BFS will produce either the shortest path or the longest path.",
+      "BFS produces the longest path from node $S$ to node $G$."
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "What is the path returned when using Depth First Search (DFS) to find a path between $S$ and $B$ below:\n\n![Diagram for question 176](assets/253_final/q176-figure0.2x.webp)",
+    "options": [
+      "$\\{S$, A, D, G, F, C, S, $B\\}$",
+      "$\\{S$, A, D, G, E, $B\\}$",
+      "$\\{S$, C, F, G, E, $B\\}$",
+      "$\\{S, B\\}$",
+      "None of the above."
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "What is meant by an admissible heuristic?",
+    "options": [
+      "An admissible heuristic can over estimate the true cost by a small percentage but not by a large one.",
+      "An admissible heuristic must underestimate or be equal to the true cost.",
+      "An admissible heuristic produces a cost that is on the average closest to the true cost.",
+      "An admissible heuristic must overestimate the true cost.",
+      "An admissible heuristic must strictly underestimate the true cost."
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the following graph. Which of the following statements is true when we are finding a path between node 1 and 4 and assuming all edges have cost of 1?\n\n![Diagram for question 178](assets/253_final/q178-figure0.2x.webp)",
+    "options": [
+      "BFS will always produce the highest cost path when compared to DFS.",
+      "DFS will produce a lower cost path than BFS.",
+      "UCS will always produce a higher cost path when compared to BFS.",
+      "Both DFS and BFS will produce the same path cost.",
+      "BFS will produce a path that is lower cost than DFS."
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "In Uniform Cost Search, when a node is chosen for expansion, the node selected is the one with the ............. of the path from the start node to a specific node",
+    "options": [
+      "Maximum cost",
+      "Shortest path",
+      "Average cost",
+      "Minimum cost",
+      "Longest path"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "The correct utility values of states $A, B, C$ in the shown Minimax tree below are:\n\n![Diagram for question 180](assets/253_final/q180-figure0.2x.webp)",
+    "options": [
+      "$A = -5, B = -5, C = 1$",
+      "$A = 1, B = 6, C = 5$",
+      "$A = 1, B = -5, C = 1$",
+      "$A = 8, B = 6, C = 8$",
+      "$A = 6, B = 6, C = 8$"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider finding a path from S to G. The table on the right shows the heuristic distance from the node to the goal node G:\n\n![Diagram for question 181](assets/253_final/q181-shared0.2x.webp)\n\nUsing the Breadth First Search (BFS), what is the path from S to G when the algorithm finishes execution and the cost of that path? S to G:",
+    "options": [
+      "path = SABCG and Cost is 13",
+      "path = SBG and Cost is 15",
+      "path = SABG and Cost is 14",
+      "path = SBCG and Cost is 14"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider finding a path from S to G. The table on the right shows the heuristic distance from the node to the goal node G:\n\n![Diagram for question 182](assets/253_final/q182-shared0.2x.webp)\n\nUsing the Depth First Search (DFS), the content of the stack when the algorithm ends is",
+    "options": [
+      "SABCG, SABG, SB",
+      "SAB, SB",
+      "SABG, SABCG, SB",
+      "AB, SB",
+      "SABC, SABG, SB"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider finding a path from S to G. The table on the right shows the heuristic distance from the node to the goal node G:\n\n![Diagram for question 183](assets/253_final/q183-shared0.2x.webp)\n\nUsing the A\\* Algorithm, the content of the queue at the end of step 4 is",
+    "options": [
+      "SABC, SABG",
+      "SABG, SABCG, SB",
+      "SAB, SB",
+      "SB, SABC, SABG",
+      "SABC, SABG, SB"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, consider finding a path from S to G. The table on the right shows the heuristic distance from the node to the goal node G:\n\n![Diagram for question 184](assets/253_final/q184-shared0.2x.webp)\n\nIn the A\\* search, indicate the path NOT EXTNED ?",
+    "options": [
+      "SABG",
+      "SAB",
+      "SB",
+      "SABCG",
+      "BOTH SB and SAB"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the following weighted graph, in which it is required to find a path from ’a’ to ’g’. Note that lexical order is based on the last node in a path, e.g. ’agb’ comes before ’abg’, because ’b’ ¡ ’g’.\n\n![Diagram for question 185](assets/253_final/q185-shared0.2x.webp)\n\nWhich of the following will be the correct content of the queue when the Breadth-First Search algorithm finds the goal (i.e., last step):",
+    "options": [
+      "abcdg, abg, ad",
+      "adg, abcd, abg",
+      "abcdg, abg, adg",
+      "abg, adg, abcd",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the following weighted graph, in which it is required to find a path from ’a’ to ’g’. Note that lexical order is based on the last node in a path, e.g. ’agb’ comes before ’abg’, because ’b’ ¡ ’g’.\n\n![Diagram for question 186](assets/253_final/q186-shared0.2x.webp)\n\nWhich of the following will be the correct content of the queue when the Depth-First Search algorithm finds the goal (i.e., last step):",
+    "options": [
+      "abcdg, abg, ad",
+      "abg, adg, abcd",
+      "adg, abcd, abg",
+      "abcdg, abg, adg",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the following weighted graph, in which it is required to find a path from ’a’ to ’g’. Note that lexical order is based on the last node in a path, e.g. ’agb’ comes before ’abg’, because ’b’ ¡ ’g’.\n\n![Diagram for question 187](assets/253_final/q187-shared0.2x.webp)\n\nWhich of the following will be the correct content of the queue when the Uniform-Cost Search algorithm finds the goal (i.e., last step):",
+    "options": [
+      "abcdg, abg, ad",
+      "adg, abcd, abg",
+      "abg, adg, abcd",
+      "abcdg, abg, adg",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the following weighted graph, in which it is required to find a path from ’a’ to ’g’. Note that lexical order is based on the last node in a path, e.g. ’agb’ comes before ’abg’, because ’b’ ¡ ’g’.\n\n![Diagram for question 188](assets/253_final/q188-shared0.2x.webp)\n\nWhen expanding a tree in breadth-first search, where is the newly extended path added in the queue?",
+    "options": [
+      "to the beginning",
+      "into the middle",
+      "in an empty place",
+      "to the end",
+      "based on how fast we want the algorithm to run we can put it at the beginning or at the end"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "For a given graph where breadth-first search is used, the content of the queue at (Step $i)$ is shown below: Step $i$: SA, SB Which of the following is a possible content of the queue in (Step $i +$ 1)?",
+    "options": [
+      "SB , SA , SC",
+      "SA , SB , SC",
+      "SA , SBC , SBD",
+      "SB , SAC, SAD",
+      "SA , SB , SAD"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Which algorithm makes use of backtracking to reach the goal?",
+    "options": [
+      "Depth-first search algorithm",
+      "Breadth-first search algorithm",
+      "British Museum search algorithm",
+      "All of the mentioned",
+      "None of the mentioned"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "In the A\\* search, indicate the NODE NOT EXTENDED (path removed due to extended list condition)?\n\n![Diagram for question 191](assets/253_final/q191-figure0.2x.webp)",
+    "options": [
+      "SAEF",
+      "SAE",
+      "SBD",
+      "SCD",
+      "SBEF"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the following tree and the depth-first search algorithm discussed in class. Which node from the following will produce the worst time (TAKE THE LARGEST TIME) when searching using depth-first search?\n\n![Diagram for question 192](assets/253_final/q192-figure0.2x.webp)",
+    "options": [
+      "Node L",
+      "Node O",
+      "Node H",
+      "Node K",
+      "Node N"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the map on the right, what will be the sequence of nodes visited by the depth-first search algorithm if the search starts from node A and ends at node F? Note: when branching, use lexical order.\n\n![Diagram for question 193](assets/253_final/q193-figure0.2x.webp)",
+    "options": [
+      "A, B, C, E, D, F",
+      "A, B, C, F",
+      "A, B, C, D, E, F",
+      "A, B, F",
+      "A, B, C, E, C, F"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the map on the right (where the number on the connecting line represents the distance between nodes). If we use UCS (the branch and bound) algorithm only to go from A to F, the content of the queue when the algorithm stops will be: .\n\n![Diagram for question 194](assets/253_final/q194-figure0.2x.webp)",
+    "options": [
+      "ABDF: 12, ABEF: 13, ABCD: 17, ACE: 12, ACD: 15, ABEC: 16",
+      "ABDF: 12, ACE: 12, ABEF: 13, ACD: 15, ABEC: 16, ABCD: 17",
+      "ABDF: 10, ACE: 12, ABEF: 12, ACD: 15, ABEC: 16, ABCD: 18",
+      "ABEF: 13, ACD: 15, ABEC: 16, ABCD: 18",
+      "None of the above"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the tree on the right where the actual distances are shown on the connecting arrows. The heuristic distance from a chosen node to the goal node (SG) is written beside the node (i.e., the heuristic distance from S0 to SG is 3 and is written as $h = 3$, similarly the heuristic distance from S2 to SG is $h = 2$ and so on). If we use the A\\* search with lexical order to find the best path between S0 and SG, what is the path chosen: .\n\n![Diagram for question 195](assets/253_final/q195-figure0.2x.webp)",
+    "options": [
+      "S0, S1, S2, S4, SG",
+      "S0, S2, S3, SG",
+      "S0, S1, S2, S4, S3, SG",
+      "S0, S1, S3, SG",
+      "None of the given answers are correct"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "In A\\* search, a heuristic function represents:",
+    "options": [
+      "Estimated path cost of the cheapest path from a node to the goal node.",
+      "Estimated path cost of the cheapest path from the root to the goal node.",
+      "Average path cost from the root to the goal node.",
+      "Average path cost from a node to the goal node.",
+      "None of the above."
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "In the given map below, the sloid black lines show the cost incurred to go from one node to its neighbor. The dotted lines represent an estimate of a certain heuristic function h(n) to go from a node to the goal node (G). If we use UCS with admissible heuristic, what is the weight at each node and the subtree that will be generated by the algorithm?\n\n![Diagram for question 197](assets/253_final/q197-choices.2x.webp)",
+    "options": [
+      "Diagram A",
+      "Diagram B",
+      "Diagram C",
+      "Diagram D",
+      "Diagram E"
+    ],
+    "correct_index": 3,
+    "section": "6",
+    "no_shuffle": true
+  },
+  {
+    "question_text": "| Node | S | A | B | C | D | E | G |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| H | 10 | 4 | 9 | 1 | 3 | 5 | 0 |\n\n![Diagram for question 198](assets/253_final/q198-shared0.2x.webp)\n\n![Diagram for question 198](assets/253_final/q198-shared1.2x.webp)\n\nApply the Depth First Search (DFS) algorithm for finding a path from S to G. The content of the statck at the end of step 3 is",
+    "options": [
+      "SB, SAC, SAD",
+      "SACD, SAD, SB",
+      "SA, SB",
+      "SACDG, SAD, SB",
+      "SAC, SAD, SB"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "| Node | S | A | B | C | D | E | G |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| H | 10 | 4 | 9 | 1 | 3 | 5 | 0 |\n\n![Diagram for question 199](assets/253_final/q199-shared0.2x.webp)\n\n![Diagram for question 199](assets/253_final/q199-shared1.2x.webp)\n\nNumber of extended nodes when search ends and Number of enqueued nodes when DFS search ends are",
+    "options": [
+      "4, 12",
+      "5, 11",
+      "5, 7",
+      "5, 12",
+      "4, 7"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "| Node | S | A | B | C | D | E | G |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| H | 10 | 4 | 9 | 1 | 3 | 5 | 0 |\n\n![Diagram for question 200](assets/253_final/q200-shared0.2x.webp)\n\n![Diagram for question 200](assets/253_final/q200-shared1.2x.webp)\n\nApply the Breadth First Search (BFS) algorithm for finding a path from S to G. The content of the statck at the end of step 4 is",
+    "options": [
+      "SAC, SAD, SBC, SBE",
+      "SA, SB",
+      "SAC, SAD, SBE",
+      "SAC, SAD, SB",
+      "SB, SAC, SAD"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "| Node | S | A | B | C | D | E | G |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| H | 10 | 4 | 9 | 1 | 3 | 5 | 0 |\n\n![Diagram for question 201](assets/253_final/q201-shared0.2x.webp)\n\n![Diagram for question 201](assets/253_final/q201-shared1.2x.webp)\n\nNumber of enqueued nodes at the end of step 4 is",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "6",
+      "10"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "| Node | S | A | B | C | D | E | G |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| H | 10 | 4 | 9 | 1 | 3 | 5 | 0 |\n\n![Diagram for question 202](assets/253_final/q202-shared0.2x.webp)\n\n![Diagram for question 202](assets/253_final/q202-shared1.2x.webp)\n\nApply the Uniform Cost Search (UCS) algorithm for finding a path from S to G. The content of the statck at the end of step 4 is",
+    "options": [
+      "SA, SB",
+      "SBC, SAC, SBE, SAD",
+      "SA, SBC, SBE",
+      "SBC, SBE, SAC, SAD",
+      "SAC, SBC, SBE, SAD"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "| Node | S | A | B | C | D | E | G |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| H | 10 | 4 | 9 | 1 | 3 | 5 | 0 |\n\n![Diagram for question 203](assets/253_final/q203-shared0.2x.webp)\n\n![Diagram for question 203](assets/253_final/q203-shared1.2x.webp)\n\nNumber of enqueued nodes using UCS at end of step 4 is",
+    "options": [
+      "10",
+      "9",
+      "7",
+      "8",
+      "6"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "| Node | S | A | B | C | D | E | G |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| H | 10 | 4 | 9 | 1 | 3 | 5 | 0 |\n\n![Diagram for question 204](assets/253_final/q204-shared0.2x.webp)\n\n![Diagram for question 204](assets/253_final/q204-shared1.2x.webp)\n\nAapply the A\\* Search algorithm for finding a path from S to G. Which of the following is not True",
+    "options": [
+      "The content of the queue at the end of step 3 is SAC, SB, SAD",
+      "The content of the queue at the end of step 6 is SBCD, SBE, SAD, SACD",
+      "The content of the queue at the end of step 5 is SBE, SAD",
+      "The content of the queue at the end of step 4 is SB, SAD, SACD",
+      "The content of the queue at the end of step 2 is SA, SB"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "| Node | S | A | B | C | D | E | G |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| H | 10 | 4 | 9 | 1 | 3 | 5 | 0 |\n\n![Diagram for question 205](assets/253_final/q205-shared0.2x.webp)\n\n![Diagram for question 205](assets/253_final/q205-shared1.2x.webp)\n\nNumber of extended nodes when search ends and Number of enqueued nodes when A\\* search ends are",
+    "options": [
+      "6, 10",
+      "5, 10",
+      "5, 11",
+      "6, 9",
+      "6, 11"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 206](assets/253_final/q206-shared0.2x.webp)\n\nApply the Depth First Search (DFS) algorithm for finding a path from S to G. The content of the statck at the end of step 4 is",
+    "options": [
+      "SSAC, SAD, SB",
+      "SA, SB",
+      "SAD, SB, SACB, SACE",
+      "SB, SA",
+      "SACB, SACE, SAD, SB"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 207](assets/253_final/q207-shared0.2x.webp)\n\nNumber of extended nodes when search ends and Number of enqueued nodes when DFS search ends are",
+    "options": [
+      "5, 9",
+      "5, 7",
+      "6, 8",
+      "6, 9",
+      "5, 8"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 208](assets/253_final/q208-shared0.2x.webp)\n\nApply the Breadth First Search (BFS) algorithm for finding a path from S to G. The content of the statck at the end of step 4 is",
+    "options": [
+      "SACB, SACE, SAD, SB",
+      "SSAC, SAD, SB",
+      "SB, SA",
+      "SAC, SAD, SBE",
+      "SAD, SB, SACB, SACE"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 209](assets/253_final/q209-shared0.2x.webp)\n\nNumber of enqueued nodes USING BFS search AT THE END OF STEP 4 IS",
+    "options": [
+      "9",
+      "6",
+      "5",
+      "8",
+      "7"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 210](assets/253_final/q210-shared0.2x.webp)\n\nApply the Uniform Cost Search (UCS) algorithm for finding a path from S to G. The content of the statck at the end of step 4 is",
+    "options": [
+      "SB, SAD, SACB, SACE",
+      "SACE, SB, SAD, SACB",
+      "SACB, SACE, SAD, SB",
+      "SAC, SAD, SBE",
+      "SACE, SAD, SB, SACB"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 211](assets/253_final/q211-shared0.2x.webp)\n\nNumber of enqueued nodes USING UCS search at the end of step 4 is",
+    "options": [
+      "9",
+      "8",
+      "10",
+      "11",
+      "7"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 212](assets/253_final/q212-shared0.2x.webp)\n\nApply the A\\* Search algorithm for finding a path from S to G. Which of the following is not True",
+    "options": [
+      "The content of the queue at the end of step 3 is SAD, SAC, SB",
+      "The content of the queue at the end of step 6 is SACEG, SB, SACB, SADG",
+      "The content of the queue at the end of step 4 is SACE, SAD, SB, SACB",
+      "The content of the queue at the end of step 5 is SAD, SACEG, SB, SACB",
+      "The content of the queue at the end of step 2 SA, SB"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 213](assets/253_final/q213-shared0.2x.webp)\n\nNumber of extended nodes when search ends and Number of enqueued nodes when A\\* search ends are",
+    "options": [
+      "6, 11",
+      "5, 9",
+      "6, 9",
+      "6, 10",
+      "5, 10"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 214](assets/253_final/q214-shared0.2x.webp)\n\nApply the Depth First Search (DFS) algorithm for finding a path from S to G. The content of the statck when the search ends",
+    "options": [
+      "SG, SBD, SA",
+      "SG, SAC, SBD",
+      "SACG, SB, SG",
+      "SACG, SG, SB",
+      "SACG, SBDG, SG"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 215](assets/253_final/q215-shared0.2x.webp)\n\nNumber of extended nodes and Number of enqueued nodes when DFS search ends are",
+    "options": [
+      "4, 6",
+      "4, 9",
+      "3, 6",
+      "4, 10",
+      "3, 10"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 216](assets/253_final/q216-shared0.2x.webp)\n\nApply the Breadth First Search (BFS) algorithm for finding a path from S to G. The content of the queue when the search ends is",
+    "options": [
+      "SACG, SBDG, SG",
+      "SG, SBD, SA",
+      "SACG, SB, SG",
+      "SACG, SG, SB",
+      "SG, SAC, SBD"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 217](assets/253_final/q217-shared0.2x.webp)\n\nNumber of extended nodes and Number of enqueued nodes when BFS search ends are",
+    "options": [
+      "3, 10",
+      "4, 9",
+      "4, 6",
+      "4, 10",
+      "3, 6"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 218](assets/253_final/q218-shared0.2x.webp)\n\nApply the Uniform Cost Search (UCS) algorithm for finding a path from S to G. The content of the queue when search ends is",
+    "options": [
+      "SACG, SG, SB",
+      "SACG, SB, SG",
+      "SACG, SBDG, SG",
+      "SG, SAC, SBD",
+      "SG, SBD, SA"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 219](assets/253_final/q219-shared0.2x.webp)\n\nNumber of extended nodes when search ends and Number of enqueued nodes when UCS search ends are",
+    "options": [
+      "6, 12",
+      "6, 8",
+      "5, 16",
+      "5, 14",
+      "5, 8"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 220](assets/253_final/q220-shared0.2x.webp)\n\nApply the A\\* Search algorithm for finding a path from S to G. The content of the queue when search ends is",
+    "options": [
+      "SACG, SBDG, SG",
+      "SACG, SG, SB",
+      "SACG, SB, SG",
+      "SACG, SBD, SG",
+      "SG, SAC, SBD"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 221](assets/253_final/q221-shared0.2x.webp)\n\nNumber of extended nodes when search ends and Number of enqueued nodes when A\\* search ends are",
+    "options": [
+      "5, 7",
+      "4, 7",
+      "5, 13",
+      "4, 6",
+      "4, 13"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Using the mini-max algorithm, What is the value assigned to the root node?\n\n![Diagram for question 222](assets/253_final/q222-figure0.2x.webp)",
+    "options": [
+      "8",
+      "9",
+      "3",
+      "4",
+      "1"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Using the mini-max algorithm, What is the value assigned to the root node?\n\n![Diagram for question 223](assets/253_final/q223-figure0.2x.webp)",
+    "options": [
+      "A= 5, B = 5, C= 7",
+      "A= 6, B = 6, C= 4",
+      "A= 5, B = 5, C= 4",
+      "A= 6, B = 5, C= 7",
+      "A= 6, B = 5, C= 4"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Using the same tree in question 69, which of the following edges can be pruned without affecting result generated by the minimax algorithm:",
+    "options": [
+      "Edge connecting the node A and C",
+      "Edge connecting the nodes C and H",
+      "Edge connecting the nodes B and D",
+      "Edge connecting the nodes B and E",
+      "Edge connecting the nodes C and F"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "In breadth first search, assume that each node has 2 branches, and the depth of the search tree is d. The total number of branches would be:",
+    "options": [
+      "$d^{2}$",
+      "$2^{d}$",
+      "$2d$",
+      "$D/2$",
+      "$2^{d} - 1$"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Which of the following techniques are considered informed searches?",
+    "options": [
+      "UCS",
+      "BFS",
+      "A\\*",
+      "DFS"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the search tree shown below in a game played using Min-Max algorithm. Which of these nodes does not need to be computed to cut the search space:\n\n**MAX**\n\n**MIN**\n\n**3 6 2 5**\n\n![Diagram for question 227](assets/253_final/q227-figure0.2x.webp)",
+    "options": [
+      "F",
+      "C",
+      "D",
+      "E",
+      "None"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Which of the following search algorithm visits nodes in a similar method to the Mini-Max algorithm?",
+    "options": [
+      "Depth First Search (DFS).",
+      "Uniform Cost Search (UCS)",
+      "Breadth First Search (BFS)",
+      "UCS with Extended List",
+      "A\\* search"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "For the minimax tree shown, the best achievable utility of the maximizer A is\n\n![Diagram for question 229](assets/253_final/q229-figure0.2x.webp)",
+    "options": [
+      "6",
+      "7",
+      "1",
+      "-2",
+      "4"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 230](assets/253_final/q230-shared0.2x.webp)\n\nApply the Depth First Search (DFS) algorithm for finding a path from S to G. The content of the statck when the search ends",
+    "options": [
+      "SABCG, SAC, SG",
+      "SABCDG, SABCG, SAC, SG",
+      "SABCG, SABCDG, SACG, SACDG, SG",
+      "SG, SAB, SAC",
+      "SABCG, SG, SABCD"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 231](assets/253_final/q231-shared0.2x.webp)\n\nNumber of extended nodes and Number of enqueued nodes when DFS search ends are",
+    "options": [
+      "5, 9",
+      "6, 17",
+      "5, 13",
+      "6, 9",
+      "5, 17"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 232](assets/253_final/q232-shared0.2x.webp)\n\nApply the Breadth First Search (BFS) algorithm for finding a path from S to G. The content of the queue when the search ends is",
+    "options": [
+      "SABCDG, SABCG, SAC, SG",
+      "SG, SAB, SAC",
+      "SABCG, SABCDG, SACG, SACDG, SG",
+      "SABCG, SG, SABCD",
+      "SABCG, SAC, SG"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 233](assets/253_final/q233-shared0.2x.webp)\n\nNumber of extended nodes and Number of enqueued nodes when BFS search ends are",
+    "options": [
+      "2, 5",
+      "3, 6",
+      "3, 5",
+      "2, 4",
+      "2, 6"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 234](assets/253_final/q234-shared0.2x.webp)\n\nApply the Uniform Cost Search (UCS) algorithm for finding a path from S to G. The content of the queue when search ends is",
+    "options": [
+      "SABCG, SG, SABCD",
+      "SABCG, SABCDG, SACG, SACDG, SG",
+      "SABCG, SAC, SG",
+      "SG, SAB, SAC",
+      "SABCDG, SABCG, SAC, SG"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 235](assets/253_final/q235-shared0.2x.webp)\n\nNumber of extended nodes when search ends and Number of enqueued nodes when UCS search ends are",
+    "options": [
+      "6, 12",
+      "7, 14",
+      "8, 12",
+      "7, 12",
+      "8, 14"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 236](assets/253_final/q236-shared0.2x.webp)\n\nApply the A\\* Search algorithm for finding a path from S to G. The content of the queue when search ends is",
+    "options": [
+      "SABCG, SAC, SG",
+      "SG, SAB, SAC",
+      "SABCG, SG, SABCD",
+      "SABCG, SABCDG, SACG, SACDG, SG",
+      "SABCDG, SABCG, SAC, SG"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Number of extended nodes when search ends and Number of enqueued nodes when A\\* search ends are",
+    "options": [
+      "4, 8",
+      "4, 16",
+      "5, 8",
+      "6, 8",
+      "5, 16"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "| S | A | B | C | D | G |\n| --- | --- | --- | --- | --- | --- |\n| 5 | 3 | 5 | 1 | 2 | 0 |\n\n![Diagram for question 238](assets/253_final/q238-shared0.2x.webp)\n\n![Diagram for question 238](assets/253_final/q238-shared1.2x.webp)\n\nApply the Depth First Search (DFS) algorithm for finding a path from S to G.Which of the following path(s) will be in the queue at the end of step 4",
+    "options": [
+      "SAD",
+      "SAC",
+      "SA",
+      "SBC",
+      "All of the above"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "| S | A | B | C | D | G |\n| --- | --- | --- | --- | --- | --- |\n| 5 | 3 | 5 | 1 | 2 | 0 |\n\n![Diagram for question 239](assets/253_final/q239-shared0.2x.webp)\n\n![Diagram for question 239](assets/253_final/q239-shared1.2x.webp)\n\nWhat is the number of enqueued nodes when the search ends?",
+    "options": [
+      "6",
+      "10",
+      "14",
+      "8",
+      "12"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "| S | A | B | C | D | G |\n| --- | --- | --- | --- | --- | --- |\n| 5 | 3 | 5 | 1 | 2 | 0 |\n\n![Diagram for question 240](assets/253_final/q240-shared0.2x.webp)\n\n![Diagram for question 240](assets/253_final/q240-shared1.2x.webp)\n\nWhat is the found path when the search ends?",
+    "options": [
+      "SADG",
+      "SACDG",
+      "SBCG",
+      "SACG",
+      "None of teh above"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "| S | A | B | C | D | G |\n| --- | --- | --- | --- | --- | --- |\n| 5 | 3 | 5 | 1 | 2 | 0 |\n\n![Diagram for question 241](assets/253_final/q241-shared0.2x.webp)\n\n![Diagram for question 241](assets/253_final/q241-shared1.2x.webp)\n\nApply the Unifrom Cost Search (UCS) algorithm for finding a path from S to G. Path found ......... AND THE cost of the path IS ...........,",
+    "options": [
+      "SADG, 6",
+      "SACDG, 14",
+      "SACG, 9",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "| S | A | B | C | D | G |\n| --- | --- | --- | --- | --- | --- |\n| 5 | 3 | 5 | 1 | 2 | 0 |\n\n![Diagram for question 242](assets/253_final/q242-shared0.2x.webp)\n\n![Diagram for question 242](assets/253_final/q242-shared1.2x.webp)\n\nWhat is the number of enqueued nodes when the search ends?",
+    "options": [
+      "12",
+      "6",
+      "9",
+      "7",
+      "11"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "| S | A | B | C | D | G |\n| --- | --- | --- | --- | --- | --- |\n| 5 | 3 | 5 | 1 | 2 | 0 |\n\n![Diagram for question 243](assets/253_final/q243-shared0.2x.webp)\n\n![Diagram for question 243](assets/253_final/q243-shared1.2x.webp)\n\nApply A\\* algorithm for finding a path from S to G. Path found ......... AND THE cost of the path IS ...........,",
+    "options": [
+      "SACG, 9",
+      "SADG, 6",
+      "SACDG, 14",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "| S | A | B | C | D | G |\n| --- | --- | --- | --- | --- | --- |\n| 5 | 3 | 5 | 1 | 2 | 0 |\n\n![Diagram for question 244](assets/253_final/q244-shared0.2x.webp)\n\n![Diagram for question 244](assets/253_final/q244-shared1.2x.webp)\n\nWhat is the number of enqueued nodes when the search ends?",
+    "options": [
+      "12",
+      "9",
+      "6",
+      "3"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 245](assets/253_final/q245-shared0.2x.webp)\n\nWhat is the path RETURNED by the Depth First Search (DFS) algorithm ?",
+    "options": [
+      "ABDF",
+      "ABDCEF",
+      "ACDF",
+      "ABEF",
+      "ACDBEF"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 246](assets/253_final/q246-shared0.2x.webp)\n\nWhat is the path RETURNED by the Breadth First Search (BFS) algorithm ?",
+    "options": [
+      "ACDF",
+      "ABDCEF",
+      "ABDF",
+      "ABEF",
+      "ACDBEF"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 247](assets/253_final/q247-shared0.2x.webp)\n\nWhat is the path RETURNED by the Depth First Search (DFS) algorithm ?",
+    "options": [
+      "ABCG",
+      "ADFG",
+      "ADEBCG"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 248](assets/253_final/q248-shared0.2x.webp)\n\nWhat is the path RETURNED by the Breadth First Search (BFS) algorithm ?",
+    "options": [
+      "ADFG",
+      "ABCG",
+      "ADEBCG"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 249](assets/253_final/q249-shared0.2x.webp)\n\nWhat is the path RETURNED by the Uniform Cost Search (UCS) algorithm ?",
+    "options": [
+      "ADFG",
+      "ABCG",
+      "ADEBCG"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 250](assets/253_final/q250-shared0.2x.webp)\n\nWhat is the path RETURNED by the Depth First Search (DFS) algorithm ?",
+    "options": [
+      "SAEDG",
+      "SADG",
+      "SBG",
+      "SCHBG"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 251](assets/253_final/q251-shared0.2x.webp)\n\nWhat is the path RETURNED by the Breadth First Search (BFS) algorithm ?",
+    "options": [
+      "SADG",
+      "SAEDG",
+      "SBG",
+      "SCHBG"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 252](assets/253_final/q252-shared0.2x.webp)\n\nWhat is the path RETURNED by the Uniform Cost Search (UCS) algorithm ?",
+    "options": [
+      "SACBG",
+      "SABG",
+      "SACG",
+      "SG"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 253](assets/253_final/q253-shared0.2x.webp)\n\nWhat is the path RETURNED by the Breadth First Search (BFS) algorithm ?",
+    "options": [
+      "SACG",
+      "SABG",
+      "SG",
+      "SACBG"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the following table representing the heuristics $h_{1}(x)$ and $h_{2}(x)$ for estimating the distance from the node $x$ to the goal node $G$ in the above graph, i.e., the heuristic distance from $S$ to $G$ using $h_{1}$ is $h_{1}(S) = 11$, similarly the heuristic distance from $A$ to $G$ is $h_{1}(A) = 2$, and so on.\n\n| Node | S | A | B | C | G |\n| --- | --- | --- | --- | --- | --- |\n| $h_{1}(Node)$ | 11 | 4 | 1 | 2 | 0 |\n| $h_{2}(Node)$ | 4 | 2 | 1 | 1 | 0 |",
+    "options": [
+      "Both $h_{1}$ and $h_{2}$ are admissible",
+      "Both $h_{1}$ and $h_{2}$ are not admissible",
+      "$h_{1}$ is admissible while $h_{2}$ is not",
+      "$h_{2}$ is admissible while $h_{1}$ is not"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 255](assets/253_final/q255-shared0.2x.webp)\n\nWhat is the path RETURNED by the Depth First Search (BFS) algorithm ?",
+    "options": [
+      "SDG",
+      "SABCG",
+      "SABG"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "![Diagram for question 256](assets/253_final/q256-shared0.2x.webp)\n\nWhat is the path RETURNED by the Breadth First Search (BFS) algorithm ?",
+    "options": [
+      "SDG",
+      "SABCG",
+      "SABG"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the following tree with estimated utility values of the leaf nodes, indicate in the tree above which nodes which will be pruned\n\n**MA**\n\n**-1 3 1 5 -6 -4 0 9**\n\n![Diagram for question 257](assets/253_final/q257-figure0.2x.webp)",
+    "options": [
+      "E K L",
+      "D I J",
+      "F M N",
+      "only J L and N"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, apply the A\\* Search algorithm for finding a path from S to G considering the heuristic distances (H) from a given node to node G given in the table below\n\n| Node | S | A | B | C | G |\n| --- | --- | --- | --- | --- | --- |\n| Value | 7 | 6 | 2 | 2 | 0 |\n\n![Diagram for question 258](assets/253_final/q258-shared0.2x.webp)\n\n![Diagram for question 258](assets/253_final/q258-shared1.2x.webp)\n\nThe content of the queue at the end of step four is: (Note that the content of the queue at end of step 1 is S",
+    "options": [
+      "SB, SAC, SABC, SAG, SABG",
+      "SABC, SABG, SAC, SAG, SB",
+      "SAC, SBC, SAG, SBG",
+      "SAC, SAG",
+      "SAB, SAC, SAG, SBC, SBG)"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, apply the A\\* Search algorithm for finding a path from S to G considering the heuristic distances (H) from a given node to node G given in the table below\n\n| Node | S | A | B | C | G |\n| --- | --- | --- | --- | --- | --- |\n| Value | 7 | 6 | 2 | 2 | 0 |\n\n![Diagram for question 259](assets/253_final/q259-shared0.2x.webp)\n\n![Diagram for question 259](assets/253_final/q259-shared1.2x.webp)\n\nThe path found by A\\* when search ends is",
+    "options": [
+      "SBG",
+      "SAG",
+      "SACG",
+      "SABCG",
+      "SBCG"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, apply the A\\* Search algorithm for finding a path from S to G considering the heuristic distances (H) from a given node to node G given in the table below\n\n| Node | S | A | B | C | G |\n| --- | --- | --- | --- | --- | --- |\n| Value | 7 | 6 | 2 | 2 | 0 |\n\n![Diagram for question 260](assets/253_final/q260-shared0.2x.webp)\n\n![Diagram for question 260](assets/253_final/q260-shared1.2x.webp)\n\nThe number of extended nodes by A\\* when search ends is:",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3",
+      "7"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Given a game with three players such that the average branching factor for each player is 5 (i.e., a player on average has 5 choices to choose from) and each player plays on the average 10 moves, the size of the search tree (i.e. number of leaf nodes) on the average is:",
+    "options": [
+      "$5^{30}$",
+      "$3^{5}$",
+      "$5^{10}$",
+      "$15^{10}$",
+      "$3^{10}$"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, apply the Depth First Search (DFS) algorithm for finding a path from S to G. Then G\n\n![Diagram for question 262](assets/253_final/q262-shared0.2x.webp)\n\nThe content of the stack at the end of step four is: (Note that the content of the stack at end of step 1 is S)",
+    "options": [
+      "SBA, SBD, SBE, SC, SAD",
+      "SC, SAD, SBA, SBD, SBE",
+      "SC, SBD, SA, SBAD, SBE",
+      "SC, SAD, SBE",
+      "SADE, SB, SC"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below, apply the Depth First Search (DFS) algorithm for finding a path from S to G. Then G\n\n![Diagram for question 263](assets/253_final/q263-shared0.2x.webp)\n\nThe path found by DFS when search ends is:",
+    "options": [
+      "SADEG",
+      "SBEG",
+      "SCG",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Which of the following is correct?",
+    "options": [
+      "BFS finds the shortest path.",
+      "DFS generally requires more memory.",
+      "BFS explores the deepest node first.",
+      "Both Consider edge weights.",
+      "BFS is best When goal is far from the source."
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 265](assets/253_final/q265-shared0.2x.webp)\n\nApply the Depth First Search (DFS) algorithm for finding a path from S to G . The content of the stack at the end of step four is: (Note that the content of the stack at end of step 1 is S)",
+    "options": [
+      "SAC, SBA, SBG",
+      "SACD, SACG, SB",
+      "SBAC, SBG, SA",
+      "SACD, SBAC, SBG",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 266](assets/253_final/q266-shared0.2x.webp)\n\nFor the given graph, the path found when the DFS search ends is:",
+    "options": [
+      "SACDG",
+      "SBACDG",
+      "SBACG",
+      "SBG",
+      "SACG"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 267](assets/253_final/q267-shared0.2x.webp)\n\nThe number of enqueued when the DFS search ends is:",
+    "options": [
+      "10",
+      "7",
+      "11",
+      "8",
+      "9"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 268](assets/253_final/q268-shared0.2x.webp)\n\nApply the Breadth First Search (BFS) algorithm for finding a path from S to G . The content of the QUEUE at the end of step four is: (Note that the content of the QUEUE at end of step 1 is S)",
+    "options": [
+      "SAC, SBA, SBG",
+      "SACD, SBAC, SBG",
+      "SB, SAC",
+      "SB, SC, SAD",
+      "SAC, SBA, SBAC"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 269](assets/253_final/q269-shared0.2x.webp)\n\nFor the given graph, the path found when the BFS search ends is:",
+    "options": [
+      "SACDG",
+      "SBACDG",
+      "SBACG",
+      "SACG",
+      "SBG"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 270](assets/253_final/q270-shared0.2x.webp)\n\nThe number of enqueued when the BFS search ends is:",
+    "options": [
+      "16",
+      "10",
+      "12",
+      "14",
+      "9"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 271](assets/253_final/q271-shared0.2x.webp)\n\nApply the UNIFORM COST Search (UCS) algorithm for finding a path from S to G . The content of the QUEUE at the end of step four is: (Note that the content of the QUEUE at end of step 1 is S)",
+    "options": [
+      "SACD, SACG, SB",
+      "SAC, SBA, SBG",
+      "SBA, SAC, SBG",
+      "SACD, SBAC, SBG",
+      "SBAC, SBG, SA"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 272](assets/253_final/q272-shared0.2x.webp)\n\nFor the given graph, the path found when the UCD search ends is:",
+    "options": [
+      "SBACDG",
+      "SBACG",
+      "SACG",
+      "SACDG",
+      "SBG"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 273](assets/253_final/q273-shared0.2x.webp)\n\nThe number of enqueued when the UCS search ends is:",
+    "options": [
+      "15",
+      "13",
+      "11",
+      "9",
+      "17"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 274](assets/253_final/q274-shared0.2x.webp)\n\nApply the A\\* Search algorithm algorithm for finding a path from S to G . The content of the QUEUE at the end of step four is: (Note that the content of the QUEUE at end of step 1 is S)",
+    "options": [
+      "SACD, SBAC, SBG",
+      "SB, SC, SAD",
+      "SB, SACG",
+      "SACD, SB, SBG",
+      "SACD, SB, SACG"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 275](assets/253_final/q275-shared0.2x.webp)\n\nFor the given graph, the path found when the A\\* search ends is:",
+    "options": [
+      "SBACDG",
+      "SBG",
+      "SBACG",
+      "SACG"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 276](assets/253_final/q276-shared0.2x.webp)\n\nFor the given graph, the number of extended nodes when the A\\* search ends is:",
+    "options": [
+      "4",
+      "7",
+      "5",
+      "3",
+      "6"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 277](assets/253_final/q277-shared0.2x.webp)\n\nFor the given graph, one the followings is NOT an admissable heuristic H:",
+    "options": [
+      "(S,3), (A,3), (B,3), (C,3), (D,1), (G,0)",
+      "(S,6), (A,3), (B,4), (C,2), (D,1), (G,0)",
+      "(S,6), (A,3), (B,3), (C,2), (D,0), (G,0)",
+      "(S,0), (A,0), (B,0), (C,0), (D,0), (G,0)",
+      "(S,5), (A,3), (B,4), (C,2), (D,1), (G,0)"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below to find a path from S to G\n\n![Diagram for question 278](assets/253_final/q278-shared0.2x.webp)\n\nIn a two-player game, each player has an average of 9 possible ACTIONS at each stage. On average, each player makes 4 moves before the game ends. What is the total number of possible move sequences (i.e., the number of leaf nodes in the game tree)?",
+    "options": [
+      "$4^{18}$",
+      "$8^{9}$",
+      "$9^{8}$",
+      "$4^{9}$",
+      "$9^{4}$"
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "At a certain point during the execution of the A\\* algorithm, we have the following nodes and their associated costs in the extended list. , Use that to solve the next 4 questions independently. 125 and 128\n\nAgain, each of the following questions should be treated independently. That is, assume each question is asked in isolation and does not depend on the previous ones. Also note that total cost means: path extended + remaining estimated distance.\n\n| Node | A | B | D | E | F |\n| --- | --- | --- | --- | --- | --- |\n| Value | 10 | 8 | 6 | 11 | 12 |\n\n![Diagram for question 279](assets/253_final/q279-shared0.2x.webp)\n\nIf the head of the priority queue is the path ABC with a total cost of 9, which of the following actions is correct?",
+    "options": [
+      "Don’t extend node C because its cost is higher than all the costs in the extended list.",
+      "Don’t extend node C because its cost is higher than recorded cost in the extended list.",
+      "Extend node C and Add C to the extended list.",
+      "Remove A and B from the extended list because that path was removed from the queue.",
+      "Extend node C without changing anything in the extended list."
+    ],
+    "correct_index": 2,
+    "section": "6"
+  },
+  {
+    "question_text": "At a certain point during the execution of the A\\* algorithm, we have the following nodes and their associated costs in the extended list. , Use that to solve the next 4 questions independently. 125 and 128\n\nAgain, each of the following questions should be treated independently. That is, assume each question is asked in isolation and does not depend on the previous ones. Also note that total cost means: path extended + remaining estimated distance.\n\n| Node | A | B | D | E | F |\n| --- | --- | --- | --- | --- | --- |\n| Value | 10 | 8 | 6 | 11 | 12 |\n\n![Diagram for question 280](assets/253_final/q280-shared0.2x.webp)\n\nIf the head of the priority queue is the path ABD with a total cost of 9, which of the following actions is correct?",
+    "options": [
+      "Extend node D without changing anything in the extended list.",
+      "Don’t extend node D because its cost is higher than recorded cost in the extended list.",
+      "Don’t extend node D because its cost is higher than all the costs in the extended list.",
+      "Add D (again) to the extended list with new second cost of 9.",
+      "Update the extended list by changing the cost of D to 9."
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "At a certain point during the execution of the A\\* algorithm, we have the following nodes and their associated costs in the extended list. , Use that to solve the next 4 questions independently. 125 and 128\n\nAgain, each of the following questions should be treated independently. That is, assume each question is asked in isolation and does not depend on the previous ones. Also note that total cost means: path extended + remaining estimated distance.\n\n| Node | A | B | D | E | F |\n| --- | --- | --- | --- | --- | --- |\n| Value | 10 | 8 | 6 | 11 | 12 |\n\n![Diagram for question 281](assets/253_final/q281-shared0.2x.webp)\n\nIf the head of the priority queue is the path ABD with a total cost of 5.5, which of the following actions is correct?",
+    "options": [
+      "Don’t extend node D because its cost is lower than recorded cost in the extended list.",
+      "Update the extended list by changing the cost of D to 5.5.",
+      "Don’t extend node D because its cost is lower than all the costs in the extended list.",
+      "Extend node D without changing anything in the extended list.",
+      "Add D (again) to the extended list with new second cost of 5.5."
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "At a certain point during the execution of the A\\* algorithm, we have the following nodes and their associated costs in the extended list. , Use that to solve the next 4 questions independently. 125 and 128\n\nAgain, each of the following questions should be treated independently. That is, assume each question is asked in isolation and does not depend on the previous ones. Also note that total cost means: path extended + remaining estimated distance.\n\n| Node | A | B | D | E | F |\n| --- | --- | --- | --- | --- | --- |\n| Value | 10 | 8 | 6 | 11 | 12 |\n\n![Diagram for question 282](assets/253_final/q282-shared0.2x.webp)\n\nIf the head of the priority queue is the path ABD with a total cost of $5.5$, and the children of $D$ (in the ABD path) are $C, E, F$ with total costs 11, $10.5, 12.5$ respectively, then which of the nodes will be enqueued?",
+    "options": [
+      "ABDC and ABDE only",
+      "ABDC only",
+      "All of them (ABDC, ABDE, and ABDF)",
+      "ABDE and ABDF only",
+      "ABDC and ABDF only"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below,, Use that to solve questions ?? to 132\n\n![Diagram for question 283](assets/253_final/q283-shared0.2x.webp)\n\nApply the Breadth First Search (BFS). The content of the queue at the end of step four is: (Note that the content of the queue at the end of step 1 is S)",
+    "options": [
+      "SAB, SAC, SAD, SBC, SBG",
+      "SAB, SAC, SAD, SBCG, SBG",
+      "SBC, SBG, SAB, SAC, SAD",
+      "SABC, SABG, SAC, SAD, SBC, SBG",
+      "SAC, SAD, SBG"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below,, Use that to solve questions ?? to 132\n\n![Diagram for question 284](assets/253_final/q284-shared0.2x.webp)\n\nThe path found when the BFS search ends is:",
+    "options": [
+      "SACG",
+      "SBG",
+      "SDG",
+      "SBCG",
+      "SADG"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below,, Use that to solve questions ?? to 132\n\n![Diagram for question 285](assets/253_final/q285-shared0.2x.webp)\n\npply the Depth First Search (DFS). The content of the stack when the search ends is: (Note that the content of the stack at the end of step 1 is S)",
+    "options": [
+      "SACG, SAD, SB",
+      "SABCG, SABG, SAC, SAD, SB",
+      "SABC, SABG, SAC, SAD, SB",
+      "SBG, SABC, SABG, SACG, SADG, SBCG",
+      "SBG, SAD, SABCG"
+    ],
+    "correct_index": 1,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the graph shown below,, Use that to solve questions ?? to 132\n\n![Diagram for question 286](assets/253_final/q286-shared0.2x.webp)\n\nThe path found when the DFS search ends is:",
+    "options": [
+      "SDG",
+      "SBG",
+      "SACG",
+      "SADG",
+      "SABCG"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider a two-player board game where each player can choose one of four (4) moves on their turn. In a full game, each player makes 3 moves. What is the branching factor $b$ and the depth $d$ of the corresponding game tree?",
+    "options": [
+      "b = 4, d = 3",
+      "b = 3, d = 24",
+      "b = 3, d = 6",
+      "b = 4, d = 6",
+      "b = 2, d = 6"
+    ],
+    "correct_index": 3,
+    "section": "6"
+  },
+  {
+    "question_text": "Given the large size of the search tree in chess, which of the following techniques is typically used by AI to manage this complexity?",
+    "options": [
+      "Search Pruning.",
+      "None of the above.",
+      "Searching the entire tree using uniform cost search.",
+      "Searching the entire tree using depth first search.",
+      "Reducing the branching factor to 1."
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "A person wants to visit some places. He starts from a vertex and then wants to visit every place connected to this vertex and so on. What algorithm should he use?",
+    "options": [
+      "Branch and Bound with Extended List",
+      "A\\* search",
+      "Uniform Cost Search (UCS)",
+      "Depth First Search (DFS)",
+      "Breadth First Search (BFS)"
+    ],
+    "correct_index": 4,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the following statements regarding the Breadth-First Search (BFS) and Depth-First Search (DFS) algorithms:\n\nI. BFS is more suitable when the solution is deep in the tree or memory is limited.\n\nII. DFS is less memory-intensive, requiring space proportional to the depth of the tree.\n\nIII. BFS can be used to find single-source shortest paths in an unweighted graph.\n\nIV. DFS is more suitable for searching vertices that are closer to the given source.\n\nThe statements that are **CORRECT** are:",
+    "options": [
+      "II and III",
+      "III and IV",
+      "I, II, and IV",
+      "II and IV",
+      "I and II"
+    ],
+    "correct_index": 0,
+    "section": "6"
+  },
+  {
+    "question_text": "Consider the figure shown below. Suppose a computer program attempts to color nodes such that nodes having an edge connecting them must be colored differently. The program can select colors from the domain $C1, C2, C3$. Furthermore, the computer program is written to select nodes in lexical order for coloring.\n\nSuppose we used Backtracking search with filtering (Forward Checking) and Minimum-Remaining- Variable (MRV). Which of the following is the correct sequence of color assignment to all nodes starting by the assignment $A = C1$?\n\n![Diagram for question 291](assets/253_final/q291-figure0.2x.webp)",
+    "options": [
+      "A, B, E, D, F, C, G, H, I",
+      "A, B, C, D, E, F, G, H, I",
+      "A, D, E, B, F, C, H, G, I",
+      "A, B, E, D, F, C, H, G, I",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "Let us formulate a CSP with variables A, B, C, D, and domains of $\\{5, 6, 7, 8\\}$ for each of these variables. A valid assignment in this CSP is defined as a complete assignment of values to variables which satisfies the following constraints:\n\n- $B = A + 2$\n\n- $B < D$\n\n- $C >= A, C >= B, C >= D$\n\nSuppose we modeled this CSP using a constraint graph. The number of arcs in the graph would be:",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "5",
+      "3"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "Let us formulate a CSP with variables A, B, C, D, and domains of $\\{5, 6, 7, 8\\}$ for each of these variables. A valid assignment in this CSP is defined as a complete assignment of values to variables which satisfies the following constraints:\n\n- $B = A + 2$\n\n- $B < D$\n\n- $C >= A, C >= B, C >= D$\n\nSuppose we are using the AC-3 algorithm for arc consistency. How many variable pairs (i.e., arcs) will be enqueued when the algorithm is executed?",
+    "options": [
+      "9",
+      "15",
+      "5",
+      "8",
+      "10"
+    ],
+    "correct_index": 4,
+    "section": "7"
+  },
+  {
+    "question_text": "Let us formulate a CSP with variables A, B, C, D, and domains of $\\{5, 6, 7, 8\\}$ for each of these variables. A valid assignment in this CSP is defined as a complete assignment of values to variables which satisfies the following constraints:\n\n- $B = A + 2$\n\n- $B < D$\n\n- $C >= A, C >= B, C >= D$\n\nSuppose you run the AC-3 algorithm for arc consistency on only the arc $(A, B)$. What values would remain in the domain of $A$ after this operation?",
+    "options": [
+      "5, 6, 7, 8",
+      "7, 6",
+      "6, 7",
+      "5, 6",
+      "No values will remain"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "Suppose we enforce arc consistency on all arcs of this CSP. Which of the following statements is true?",
+    "options": [
+      "If a variable has more than one value in its domain, then the CSP may have a solution and it is guaranteed that backtracking search will return one.",
+      "If each variable has one value in its domain, then the CSP may or may not have a solution.",
+      "If all variables have empty domains, then the CSP has one solution.",
+      "If a variable has more than one value in its domain, then the CSP may have a solution and backtracking search may or may not find one.",
+      "If each variable has one value in its domain, then the CSP has one solution and we have to run backtracking search to find this solution."
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the figure shown below. Suppose a computer program attempts to color nodes such that nodes having an edge connecting them must be colored differently. The program can select colors from the domain C1, C2, C3. Furthermore, the computer program is written to select nodes in lexical order for coloring. Suppose we used Backtracking search with Forward checking and Minimum-Remaining-Variable (MRV)\n\n![Diagram for question 296](assets/253_final/q296-shared0.2x.webp)\n\nSuppose a color is assigned to $A$. Which of the variables’ domains might be changed as a result of running forward checking for $A$?",
+    "options": [
+      "B, C, D, E, F",
+      "B, C, D",
+      "B, C only",
+      "B only",
+      "None of the domains will change"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the figure shown below. Suppose a computer program attempts to color nodes such that nodes having an edge connecting them must be colored differently. The program can select colors from the domain C1, C2, C3. Furthermore, the computer program is written to select nodes in lexical order for coloring. Suppose we used Backtracking search with Forward checking and Minimum-Remaining-Variable (MRV)\n\n![Diagram for question 297](assets/253_final/q297-shared0.2x.webp)\n\nSuppose a color is assigned to $A$, and then forward checking is run for $A$. Then a color is assigned to $B$. Which domains might be changed as a result of running forward checking for $B$?",
+    "options": [
+      "Either A or D",
+      "D only",
+      "A and D",
+      "A only",
+      "None of the variable domains will change"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the figure shown below. Suppose a computer program attempts to color nodes such that nodes having an edge connecting them must be colored differently. The program can select colors from the domain C1, C2, C3. Furthermore, the computer program is written to select nodes in lexical order for coloring. Suppose we used Backtracking search with Forward checking and Minimum-Remaining-Variable (MRV)\n\n![Diagram for question 298](assets/253_final/q298-shared0.2x.webp)\n\nSuppose a color is assigned to $A$, and then forward checking is run for $A$. Then a color is assigned to $B$. Which variable will be selected next for assignment?",
+    "options": [
+      "D or F",
+      "E",
+      "D",
+      "C or D",
+      "C"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Given the Sudoku Puzzle in the figure with assigned values to some of the squares. Each square can have any number from 1 to 9 inclusive such that A row, a column or a $3 \\times  3$ grid cannot have duplicate numbers. Choose which of the following statements are correct regarding the reduced domains of the specified cells\n\n**1 2 3 4 5 6 7 8 9**\n\n![Diagram for question 299](assets/253_final/q299-figure0.2x.webp)",
+    "options": [
+      "The reduced domain of cell $A6 = \\{4, 5, 6, 7, 8, 9\\}$ and that of $H5 = \\{1, 2, 3, 9, 6\\}$",
+      "The reduced domain of cell $G3 = \\{1, 3, 4\\}$ and that of $E5 = \\{3, 4, 5, 6, 9\\}$",
+      "The reduced domain of cell $G3 = \\{1, 2, 3, 4, 7\\}$ and that of $E5 = \\{3, 5, 6, 9\\}$",
+      "The reduced domain of cell $A6 = \\{4, 5, 9\\}$ and that of $H5 = \\{4, 5, 7, 8\\}$",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Which of the following are the three key components of a Constraint Satisfaction Problem:",
+    "options": [
+      "Assigned Values for each variable, Restrictions, Nodes",
+      "Variables, Assigned Values for each variable, Constraints",
+      "Assigned Values for each variable, Scope, Constraints",
+      "Variables, Assigned Values for each variable, Scope",
+      "Variables, Domains for each variable, Constraints"
+    ],
+    "correct_index": 4,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the figure shown below. Suppose a computer program attempts to color nodes such that nodes having an edge connecting them must be colored differently. The program can select colors from the domain C1, C2, C3. Furthermore, the computer program is written to select nodes in lexical order for coloring.\n\n**F E D**\n\n**A B C**\n\nSuppose we used Backtracking search with filtering (Forward checking) and Minimum-Remaining- Variable (MRV), which of the following is the correct sequence of color assignment to all nodes starting by the assignment A = C1?\n\n![Diagram for question 301](assets/253_final/q301-figure0.2x.webp)",
+    "options": [
+      "A, B, E, F, C, D",
+      "A, B, F, C, D, E",
+      "A, B, C, D, E, F",
+      "A, B, E, C, D, F",
+      "None of the above"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "In a CSP problem, you have the following variables: $V = \\{P, B, C, K, I, M\\}$. The domain of all variables is $\\{1, 2, 3, 4, 5, 6\\}$. The constraints are:\n\n1. $P > 3$\n\n2. $M$ is either 5 or 6\n\n3. $B$ is even\n\n4. $I$ is not 1 or 6\n\n5. All variables must have distinct values\n\nAssume we choose to assign $P$ first, and assign it the value $P = \\{6\\}$. What are the resulting domains after enforcing the above constraints and running forward checking (i.e. propagating this constraint)? Then the domains of the remaining variables when $P = \\{6\\}$ will be:",
+    "options": [
+      "$B = \\{2, 3, 4\\}, C = K = \\{1, 2\\}, I = \\{2\\}, M = \\{5, 6\\}$",
+      "$B = \\{2, 4\\}, C = K = \\{1, 2, 3, 4, 5\\}, I = \\{2, 3, 4, 5\\}, M = \\{5\\}$",
+      "$B = \\{4, 5\\}, C = K = \\{1, 2, 3\\}, I = \\{2, 4\\}, M = \\{5\\}$",
+      "$B = C = K = \\{4, 5\\}, I = \\{2, 3\\}, M = \\{5, 6\\}$",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the following Sudoku Puzzle\n\n**1 2 3 4 5 6 7 8 9**\n\nEach square can have any number from 1 to 9 inclusive such that a row, a column or a $3 \\times  3$ grid cannot have duplicate numbers. Which of the following is NOT true?\n\n![Diagram for question 303](assets/253_final/q303-figure0.2x.webp)",
+    "options": [
+      "The domain of $B8 = \\{2, 7, 8\\}$",
+      "The domain of $F2 = \\{1, 4, 5, 9\\}$",
+      "The domain of $E5 = \\{3, 4, 5, 6, 9\\}$",
+      "The domain of $G6 = \\{9\\}$",
+      "None of the above"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the figure shown below. A computer program attempts to color nodes such that nodes having a line connecting them must be colored differently. The program can use only three colors, namely Red, Green, and Blue. Furthermore, the program selects nodes in lexical order: A, B, C, then D. Suppose that:\n\n-  Node A is colored Red,\n\n-  Node B is colored Blue,\n\n-  Node C is colored Green.\n\nWhat is the possible reduced domain of node D after coloring the other nodes before backtracking?\n\n![Diagram for question 304](assets/253_final/q304-figure0.2x.webp)",
+    "options": [
+      "Domain of node D $= \\{R, G\\}$",
+      "Domain of node D $= \\{R, B\\}$",
+      "Domain of node D $= ∅$",
+      "Domain of node D $= \\{G, B\\}$"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the Map Coloring problem discussed in class. We have four regions that must be colored such that no two adjacent regions share the same color. The domains of each region are fixed as:\n\n-  A $= \\{Red$, Green, $Blue\\}$\n\n-  B $= \\{Green$, Blue, $Red\\}$\n\n-  C $= \\{Blue$, Red, $Green\\}$\n\n-  D $= \\{Red$, Green, $Blue\\}$\n\nAssume that:\n\n-  Regions are selected in lexical order: A, B, C, D.\n\n-  The algorithm assigns: A = Red, B = Green, and C = Blue.\n\nUsing the standard backtracking algorithm discussed in class, what will be the final color of each region after the program finishes?\n\n![Diagram for question 305](assets/253_final/q305-figure0.2x.webp)",
+    "options": [
+      "A= Green, B= Red, C = Green, D = Blue",
+      "A= Blue, B= Red, C = Blue, D = Green",
+      "A= Red, B= Green, C = Blue, D = Red",
+      "A= Green, B= Blue, C = Red, D = Green",
+      "A= Red, B =Green, C=Red, D = Blue"
+    ],
+    "correct_index": 4,
+    "section": "7"
+  },
+  {
+    "question_text": "Given the map shown below with variable set $V = V 1, V 2, V 3, V 4, V 5, V 6$ and domains of each variable as shown below: if you started coloring this graph by coloring V3 first with the first color i.e. Blue, and applied forward checking, Whci of the following ic not true?\n\n![Diagram for question 306](assets/253_final/q306-figure0.2x.webp)",
+    "options": [
+      "$D4 = R, G, Y$",
+      "$D2 = R, G, Y$",
+      "$D5 = Y, G, R$,",
+      "$D6 = R, G, Y$",
+      "$D1 = R, G, Y, B$"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Suppose that you colored V2 next. What will the color of V2 be? Which variable will be colored next using minimum remaining values (MRV)?",
+    "options": [
+      "V2:Red, V6",
+      "V2:Red, V1",
+      "V2:Green, V6",
+      "V2:Red, V4",
+      "V2:Green, V4"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "Given a constraint satisfaction problem defined as shown below:\n\n-  **Variables:** $V = \\{V_{1}, V_{2}, V_{3}\\}$\n\n-  **Domains:** $D_{V1} = \\{1, 2, 3\\}, D_{V2} = \\{1, 2, 3\\}, D_{V3} = \\{1, 2, 3\\}$\n\n-  **Constraints:**\n\n$C_{1} : V_{1} > V_{2} C_{2} : V_{2} < V_{3} C_{3} : V_{1} \\ne  V_{3}$\n\nWhich of the following is not true after applying AC3?",
+    "options": [
+      "$D_{V2} = \\{1, 2\\}$",
+      "$D_{V3} = \\{3\\}$",
+      "$D_{V3} = \\{2, 3\\}$",
+      "$D_{V1} = \\{2, 3\\}$"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "![Diagram for question 309](assets/253_final/q309-shared0.2x.webp)\n\nWhat type of constrains is/are stated in this CSP? A. Only unary constrai",
+    "options": [
+      "Quadruple constrains",
+      "Only unary constrains",
+      "Only binary constrains",
+      "triple constrains",
+      "Unary and binary constrains"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "![Diagram for question 310](assets/253_final/q310-shared0.2x.webp)\n\nWhat is the domain of $V_{1}$ after running the AC-3 algorithm?",
+    "options": [
+      "$\\{4,5\\}$",
+      "$\\{3,4\\}$",
+      "$\\{2,3\\}$",
+      "$\\{1,2\\}$",
+      "None of the above"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "![Diagram for question 311](assets/253_final/q311-shared0.2x.webp)\n\nWhat is the domain of $V_{4}$ after running the AC-3 algorithm?",
+    "options": [
+      "$\\{4,5\\}$",
+      "$\\{3,4\\}$",
+      "$\\{1,2\\}$",
+      "$\\{2,3\\}$",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "![Diagram for question 312](assets/253_final/q312-shared0.2x.webp)\n\nFor all possible solutions, what is/are the possible assignment(s) of $V_{2}$? Choose all that apply.",
+    "options": [
+      "3",
+      "2 or 3",
+      "1 or 3",
+      "1",
+      "4"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the following constraint graph where each node represents a region, and each edge represents the fact that these two nodes are adjacent. Adjacent regions in the graph must be colored differently\n\nIf the available colors are R=Red, G=Green and B=Blue answer the following questions (all questions are independent, i.e., do not use the result of one part into the other question):\n\n![Diagram for question 313](assets/253_final/q313-shared0.2x.webp)\n\nIf all regions have the domain of R, G, B and node 2 is colored B and 7 is colored R. Perform forward checking on the domain of the remaining nodes and cross out any color that will be removed due to this constraint\n\n| **Node:** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **domain:** | RGB | B | RGB | RGB | RGB | RGB | R | RGB |",
+    "options": [
+      "| **Node:** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **domain:** | RG | B | G | RG | RG | G | R | GB |",
+      "| **Node:** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **domain:** | GB | B | GB | GB | GB | GB | R | GB |",
+      "| **Node:** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **domain:** | RGB | B | GB | RGB | RGB | GB | R | GB |",
+      "| **Node:** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **domain:** | RG | B | RG | RG | RG | RG | R | RG |",
+      "| **Node:** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **domain:** | RG | B | RG | RG | RG | RG | R | RGB |"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the following constraint graph where each node represents a region, and each edge represents the fact that these two nodes are adjacent. Adjacent regions in the graph must be colored differently\n\nIf the available colors are R=Red, G=Green and B=Blue answer the following questions (all questions are independent, i.e., do not use the result of one part into the other question):\n\n![Diagram for question 314](assets/253_final/q314-shared0.2x.webp)\n\nSuppose that node 5 was colored B and forward checking has been performed. List all unassigned variables that might be selected next by the Minimum-Remaining-Value (MRV) algorithm (use lexical ordering to arrange selected nodes if a tie occurs)\n\n| **Node:** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| **domain:** | RGB | RGB | RGB | RGB | B | RGB | RGB | RGB |",
+    "options": [
+      "4, 6",
+      "1, 2, 4, 6, 7",
+      "2, 4",
+      "2, 4, 6, 7",
+      "2, 4, 6"
+    ],
+    "correct_index": 4,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the following constraint graph where each node represents a region, and each edge represents the fact that these two nodes are adjacent. Adjacent regions in the graph must be colored differently\n\nIf the available colors are R=Red, G=Green and B=Blue answer the following questions (all questions are independent, i.e., do not use the result of one part into the other question):\n\n![Diagram for question 315](assets/253_final/q315-shared0.2x.webp)\n\nWhich of the following search algorithms is generally used in CSP?",
+    "options": [
+      "Depth-first search algorithm",
+      "Minimax algortihm",
+      "Breadth-first search algorithm",
+      "Uniform-cost search"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the following map coloring problem.\n\nVariables: $V = \\{A, B, C, D, E, F\\}$ **Domains:** All variables have domain $[R, G, B]$. Using MRV with forward checking, assume we start with the following assignments:\n\n-  **Assignment 1:** $A = R$\n\n-  **Assignment 2:** $B = G$\n\nWhich of the follwoing is False?\n\n![Diagram for question 316](assets/253_final/q316-figure0.2x.webp)",
+    "options": [
+      "Domain of D is R, B",
+      "Domain of C is R, B",
+      "Domain of E is R, B",
+      "Domain of F is B"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Based on your answers above (i.e., updated domains) after assignment of A=Red(R) and B=Green(G), what would be the 3rd variable to be assigned?",
+    "options": [
+      "E",
+      "B",
+      "F",
+      "C",
+      "D"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the Map coloring problem discussed in class. Assume that the domains of all regions are fixed and specified as shown in the picture on the right. Furthermore, assume that regions are selected in lexical order when coloring them.\n\nUsing backtracking, what will be the reduced domain of D after coloring regions A, B, and C?\n\n![Diagram for question 318](assets/253_final/q318-figure0.2x.webp)",
+    "options": [
+      "BG",
+      "G",
+      "RG",
+      "B",
+      "R"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Using backtracking algorithm only, how many backtracking steps are needed to finish coloring all the regions",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "0",
+      "4"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Using backtracking algorithm with forward checking, how many backtracking steps are needed to finish coloring all the regions",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1",
+      "4"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "What will be the color of regions A, B, C, and D using MRV when the algorithm finishes coloring?",
+    "options": [
+      "A= B, B = B, C = B, D = G",
+      "A= B, B = R, C = B, D = B",
+      "A= R, B = B, C = B, D = G",
+      "A= B, B = R, C = R, D = G",
+      "A= B, B = R, C = B, D = G"
+    ],
+    "correct_index": 4,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the following Constraint Satisfaction Problem (CSP):\n\n-  Variables: $V 1, V 2, V 3$\n\n-  Domains: $D_{V1} = \\{1, 2\\}, D_{V2} = \\{2, 3, 4\\}, D_{V3} = \\{2, 3\\}$\n\n-  Constraints:\n\n**–** $C1 : V 1 < V 2$\n\n**–** $C2 : V 2 > V 3$\n\n**–** $C3 : V 1 \\ne  V 3$\n\nUsing backtacking algorithm, what are all possible variable assignments (solutions) $\\{V 1, V 2, V 3\\}$ to the problem above?",
+    "options": [
+      "1,4,2; 1,4,3; 2,4,3",
+      "1,3,2; 1,4,2",
+      "1,3,2; 1,4,2; 2,3,2; 2,4,3",
+      "1,3,2; 1,4,2; 1,4,3; 2,4,3",
+      "1,3,2; 1,4,2; 1,4,3"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the following Constraint Satisfaction Problem (CSP):\n\n-  Variables: $V 1, V 2, V 3, V 4, V 5$\n\n-  Domains:\n\n**–** $D_{V1} = \\{1, 2, 3\\}$\n\n**–** $D_{V2} = \\{3, 2, 1\\}$\n\n**–** $D_{V3} = \\{3, 1, 2\\}$\n\n**–** $D_{V4} = \\{1, 2, 3\\}$\n\n**–** $D_{V5} = \\{2, 3, 1\\}$\n\n-  Constraints: $C_{i,j} : V_{i} \\ne  V_{j}, \\forall i, j$ except for $(v_{1}, v_{3})$ and $(v_{2}, v_{4})$ which are unconstrained.\n\nUsing backtracking alone, what would be the last assignment of variables? Assume that when backtracking to a variable, the next value assignment continues from the current value (not from the beginning of the domain).",
+    "options": [
+      "3,1,3,1,2",
+      "2,1,2,1,3",
+      "1,3,1,3,2",
+      "1,2,1,2,3",
+      "2,3,2,3,1"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "In the CSP problem above , at which variable assignment does the first backtracking occur, and at what step does backtracking to the previous variable occur?",
+    "options": [
+      "V4, between V4 and V3",
+      "V3, between V4 and V3",
+      "V5, between V5 and V4",
+      "V3, between V5 and V4",
+      "V4, between V5 and V4"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "If Backtracking with Forward Checking is used, what will be the reduced domains of the variables $V 4$, and $V 5$, after variables $V 1, V 2$, and $V 3$ have been assigned values?",
+    "options": [
+      "DV $4 = \\{1, 2\\}$, DV $5 = \\{2\\}$",
+      "DV $4 = \\{2, 3\\}$, DV $5 = \\{3\\}$",
+      "DV $4 = \\{3, 1\\}$, DV $5 = \\{1\\}$",
+      "DV $4 = \\{2, 3\\}$, DV $5 = \\{2, 3\\}$",
+      "DV4 $= \\{2, 3\\}$, DV5 $= \\{2\\}$"
+    ],
+    "correct_index": 4,
+    "section": "7"
+  },
+  {
+    "question_text": "If Backtracking with Forward Checking is used, at which variable assignment does the first backtracking occur, and at what step does backtracking to the previous variable occur? Assume that when assigning variable $V_{i}$, and $D_{i+1}$ becomes empty, i.e. $D_{i+1} = ∅$, backtracking is considered to occur at variable $V_{i}$.",
+    "options": [
+      "$V_{5}$, between $V_{3}$ and $V_{4}$",
+      "$V_{4}$, between $V_{3}$ and $V_{4}$",
+      "$V_{4}$, between $V_{5}$ and $V_{4}$",
+      "$V_{3}$, between $V_{4}$ and $V_{3}$",
+      "$V_{5}$, between $V_{5}$ and $V_{4}$"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "If the Minimum Remaining Values (MRV) algorithm is used, in what order will the variables be assigned values?",
+    "options": [
+      "$V_{1}, V_{5}, V_{3}, V_{2}, V_{4}$",
+      "$V_{1}, V_{2}, V_{5}, V_{3}, V_{4}$",
+      "$V_{1}, V_{5}, V_{2}, V_{3}, V_{4}$",
+      "$V_{1}, V_{2}, V_{3}, V_{4}, V_{5}$",
+      "$V_{1}, V_{2}, V_{4}, V_{5}, V_{3}$"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Considering the graph shown below. Using the constraint satisfaction problem (CSP) to color the nodes of the graph assuming having only three colors, namely R=Red, G=Green and B= Blue. In all the question, uses lexical order to break the tie and selecting next node whenever possible assuming that the domain of each node is R,G,B.\n\n![Diagram for question 328](assets/253_final/q328-shared0.2x.webp)\n\nUsing the backtracking algorithm only, how many times will the algorithm backtrack?",
+    "options": [
+      "2",
+      "11",
+      "10",
+      "0",
+      "1"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Considering the graph shown below. Using the constraint satisfaction problem (CSP) to color the nodes of the graph assuming having only three colors, namely R=Red, G=Green and B= Blue. In all the question, uses lexical order to break the tie and selecting next node whenever possible assuming that the domain of each node is R,G,B.\n\n![Diagram for question 329](assets/253_final/q329-shared0.2x.webp)\n\nUsing the backtracking algorithm only, what will be the color of each node after the algorithm finishes execution?",
+    "options": [
+      "$1 = R, 2 = G, 3 = B, 4 = G, 5 = B$",
+      "$1 = R, 2 = G, 3 = B, 4 = R, 5 = B$",
+      "$1 = R, 2 = G, 3 = B, 4 = R, 5 = G$",
+      "$1 = B, 2 = G, 3 = R, 4 = G, 5 = B$",
+      "$1 = R, 2 = B, 3 = G, 4 = R, 5 = B$"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Considering the graph shown below. Using the constraint satisfaction problem (CSP) to color the nodes of the graph assuming having only three colors, namely R=Red, G=Green and B= Blue. In all the question, uses lexical order to break the tie and selecting next node whenever possible assuming that the domain of each node is R,G,B.\n\n![Diagram for question 330](assets/253_final/q330-shared0.2x.webp)\n\nUsing the backtracking algorithm with forward checking, how many times will the algorithm backtrack?",
+    "options": [
+      "0",
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "Considering the graph shown below. Using the constraint satisfaction problem (CSP) to color the nodes of the graph assuming having only three colors, namely R=Red, G=Green and B= Blue. In all the question, uses lexical order to break the tie and selecting next node whenever possible assuming that the domain of each node is R,G,B.\n\n![Diagram for question 331](assets/253_final/q331-shared0.2x.webp)\n\nUsing the backtracking with forward checking algorithm only, what will be the color of each node after the algorithm finishes execution?",
+    "options": [
+      "$1 = R, 2 = G, 3 = B, 4 = R, 5 = B$",
+      "$1 = R, 2 = G, 3 = B, 4 = R, 5 = G$",
+      "$1 = B, 2 = G, 3 = R, 4 = G, 5 = B$",
+      "$1 = R, 2 = G, 3 = B, 4 = G, 5 = B$",
+      "$1 = R, 2 = B, 3 = G, 4 = R, 5 = B$"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "Considering the graph shown below. Using the constraint satisfaction problem (CSP) to color the nodes of the graph assuming having only three colors, namely R=Red, G=Green and B= Blue. In all the question, uses lexical order to break the tie and selecting next node whenever possible assuming that the domain of each node is R,G,B.\n\n![Diagram for question 332](assets/253_final/q332-shared0.2x.webp)\n\nUsing the Minimum Remining Value (MRV), how many times will the algorithm backtrack?",
+    "options": [
+      "3",
+      "0",
+      "4",
+      "1",
+      "2"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Considering the graph shown below. Using the constraint satisfaction problem (CSP) to color the nodes of the graph assuming having only three colors, namely R=Red, G=Green and B= Blue. In all the question, uses lexical order to break the tie and selecting next node whenever possible assuming that the domain of each node is R,G,B.\n\n![Diagram for question 333](assets/253_final/q333-shared0.2x.webp)\n\nUsing the backtracking algorithm with forward checking and MRV, what will be the color of each node after the algorithm finishes execution?",
+    "options": [
+      "$1 = R, 2 = G, 3 = B, 4 = R, 5 = G$",
+      "$1 = R, 2 = G, 3 = B, 4 = G, 5 = B$",
+      "$1 = B, 2 = G, 3 = R, 4 = G, 5 = B$",
+      "$1 = R, 2 = G, 3 = B, 4 = R, 5 = B$",
+      "$1 = R, 2 = B, 3 = G, 4 = R, 5 = B$"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "given that It is required to color the vertices with only three colors.\n\nV2 $\\{GB\\}$ V3 $\\{RGB\\}$\n\nV1 $\\{RGB\\}$\n\nV5 $\\{RG\\}$ V4 $\\{RGB\\}$\n\n![Diagram for question 334](assets/253_final/q334-shared0.2x.webp)\n\nUsing the backtracking search algorithm with forward checking only, what will be the color of each node after the algorithm finishes execution?",
+    "options": [
+      "V1=G, V2 = B, V3=G, V4 = B, V5 = R",
+      "V1=R, V2 = B, V3=B, V4 = R, V5 = G",
+      "V1=B, V2 = G, V3=B, V4 = G, V5 = R",
+      "V1=R, V2 = B, V3=R, V4 = B, V5 = G",
+      "V1=G, V2 = B, V3=B, V4 = G, V5 = R"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "given that It is required to color the vertices with only three colors.\n\nV2 $\\{GB\\}$ V3 $\\{RGB\\}$\n\nV1 $\\{RGB\\}$\n\nV5 $\\{RG\\}$ V4 $\\{RGB\\}$\n\n![Diagram for question 335](assets/253_final/q335-shared0.2x.webp)\n\nUsing the backtracking search algorithm with forward checking and MRV, what will be the color of each node after the algorithm finishes execution?",
+    "options": [
+      "V1=G, V2=B, V3=G, V4=B, V5=R",
+      "V1=R, V2=B, V3=R, V4=B, V5=G",
+      "V1=B, V2=G, V3=B, V4=G, V5=R",
+      "V1=R, V2=B, V3=B, V4=R, V5=G",
+      "V1=G, V2=B, V3=B, V4=G, V5=R"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "onsider a Constraint Satisfaction Problem (CSP) with three variables: V1, V2, and V3. Each variable has the domain 1, 2, 3. The CSP is subject to the following constraints: $V 1 > V 2$ and $V 2 > V 3$. Assume the use of lexical order in both the variables and their domain values.\n\nUsing the backtracking search algorithm only, how many times will the algorithm backtrack before finding a solution?",
+    "options": [
+      "12",
+      "15",
+      "11",
+      "13",
+      "14"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "onsider a Constraint Satisfaction Problem (CSP) with three variables: V1, V2, and V3. Each variable has the domain 1, 2, 3. The CSP is subject to the following constraints: $V 1 > V 2$ and $V 2 > V 3$. Assume the use of lexical order in both the variables and their domain values.\n\nUsing the backtracking search algorithm with forward checking, how many times will the algorithm backtrack before finding a solution?",
+    "options": [
+      "6",
+      "7",
+      "4",
+      "5",
+      "3"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "onsider a Constraint Satisfaction Problem (CSP) with three variables: V1, V2, and V3. Each variable has the domain 1, 2, 3. The CSP is subject to the following constraints: $V 1 > V 2$ and $V 2 > V 3$. Assume the use of lexical order in both the variables and their domain values.\n\nAfter applying AC-3 algorithm, what will be the reduced domains of V1, V2 and V3?",
+    "options": [
+      "Dv1 =2,3, Dv2 =1,2,3, Dv3 = 1,2,3",
+      "Dv1 =3, Dv2 =2, Dv3 = 1",
+      "Dv1 =2,3, Dv2 =1,2, Dv3 = 1,2,3",
+      "v1 =2,3, Dv2 =2, Dv3 = 1,2,3",
+      "Dv1 =2,3, Dv2 =2, Dv3 = 1"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "If we have a constraint that four variables must all have different values (i.e., $X \\ne  Y \\ne  Z \\ne  W)$, how many binary constraints are needed to represent this constraint?",
+    "options": [
+      "4",
+      "6",
+      "10",
+      "12",
+      "8"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "If we have 7 binary constraints, how many arcs do we have in the arc queue at the start of the AC3 algorithm?",
+    "options": [
+      "14",
+      "7",
+      "21",
+      "The number of binary constraints should be EVEN",
+      "No relation between arcs and constraints"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "Suppose you have a set of variables $V_{1}, V_{2}, V_{3}$ with domains $D_{V1} = \\{1, 2, 3\\}, D_{V2} = \\{1, 2\\}$, $D_{V3} = \\{2, 3, 4\\}$, and constraints $C = \\{V_{1} > V_{2}, V_{2} \\ne  V_{3}, V_{3} > V_{1}\\}$. Find the result of applying the backtracking algorithm (using lexicographic ordering).",
+    "options": [
+      "V1=2, V2=1, V3=3",
+      "V1=3, V2=2, V3=4",
+      "V1=3, V2=1, V3=4",
+      "V1=1, V2=2, V3=4",
+      "V1=2, V2=1, V3=4"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "If the AC3 algorithm is used on a problem, and the arc $(Y, W)$ is checked for consistency and as a result the domain of $Y$ was not modified, the next step includes re-enqueuing",
+    "options": [
+      "all $(i, Y )$ except $(W, Y )$",
+      "all $(i, Y )$ including $(W, Y )$",
+      "all $(i, W)$ except $(Y, W)$",
+      "all $(i, W)$ including $(Y, W)$",
+      "No re-enqueued nodes"
+    ],
+    "correct_index": 4,
+    "section": "7"
+  },
+  {
+    "question_text": "If the AC3 algorithm is used on a problem, and the arc $(Z, W)$ is checked for consistency and as a result the domain of $Z$ was modified, the next step includes re-enqueuing",
+    "options": [
+      "all $(i, Z)$ including $(W, Z)$",
+      "No re-enqueued nodes",
+      "all $(i, Z)$ except $(W, Z)$",
+      "all $(i, W)$ including $(Z, W)$",
+      "all $(i, W)$ except $(Z, W)$"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider a CSP with 4 variables: $V ar1, V ar2, V ar3, V ar4$. Domains:\n\n$D_{Var1} = \\{2, 3, 4, 5, 7\\} D_{Var2} = \\{1, 6, 5, 7\\} D_{Var3} = \\{6, 5, 1\\} D_{Var4} = \\{6, 5\\}$\n\nConstraints:\n\n1. All variables must take different values.\n\n2. $V ar1 < V ar2$\n\nIf the backtracking algorithm is applied alone, how many backtracks would take place?",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "5",
+      "6"
+    ],
+    "correct_index": 4,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider a CSP with 4 variables: $V ar1, V ar2, V ar3, V ar4$. Domains:\n\n$D_{Var1} = \\{2, 3, 4, 5, 7\\} D_{Var2} = \\{1, 6, 5, 7\\} D_{Var3} = \\{6, 5, 1\\} D_{Var4} = \\{6, 5\\}$\n\nConstraints:\n\n1. All variables must take different values.\n\n2. $V ar1 < V ar2$\n\nIf forward checking is applied , how many backtracks would take place?",
+    "options": [
+      "6",
+      "1",
+      "4",
+      "5",
+      "2"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider a CSP with 4 variables: $V ar1, V ar2, V ar3, V ar4$. Domains:\n\n$D_{Var1} = \\{2, 3, 4, 5, 7\\} D_{Var2} = \\{1, 6, 5, 7\\} D_{Var3} = \\{6, 5, 1\\} D_{Var4} = \\{6, 5\\}$\n\nConstraints:\n\n1. All variables must take different values.\n\n2. $V ar1 < V ar2$\n\nIf MRV (Minimum Remaining Values) and forward checking are applied, how many backtracks would take place?",
+    "options": [
+      "1",
+      "4",
+      "6",
+      "5",
+      "2"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider a CSP with 4 variables: $V ar1, V ar2, V ar3, V ar4$. Domains:\n\n$D_{Var1} = \\{2, 3, 4, 5, 7\\} D_{Var2} = \\{1, 6, 5, 7\\} D_{Var3} = \\{6, 5, 1\\} D_{Var4} = \\{6, 5\\}$\n\nConstraints:\n\n1. All variables must take different values.\n\n2. $V ar1 < V ar2$\n\nIf the backtracking algorithm is applied alone on the CSP with variables $V ar1, V ar2, V ar3, V ar4$, what is the final assignment in the form $(V ar1, V ar2, V ar3, V ar4)$?",
+    "options": [
+      "(3, 5, 1, 6)",
+      "(2, 7, 5, 6)",
+      "(2, 1, 6, 5)",
+      "(2, 6, 1, 5)",
+      "(2, 5, 1, 6)"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider a CSP with 4 variables: $V ar1, V ar2, V ar3, V ar4$. Domains:\n\n$D_{Var1} = \\{2, 3, 4, 5, 7\\} D_{Var2} = \\{1, 6, 5, 7\\} D_{Var3} = \\{6, 5, 1\\} D_{Var4} = \\{6, 5\\}$\n\nConstraints:\n\n1. All variables must take different values.\n\n2. $V ar1 < V ar2$\n\nIf the backtracking algorithm is applied with forward checking on the CSP with variables $V ar1, V ar2, V ar3, V ar4$, what is the final assignment in the form $(V ar1, V ar2, V ar3, V ar4)$?",
+    "options": [
+      "(2, 6, 1, 5)",
+      "(2, 1, 6, 5)",
+      "(3, 5, 1, 6)",
+      "(2, 7, 5, 6)",
+      "(2, 5, 1, 6)"
+    ],
+    "correct_index": 0,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider a CSP with 4 variables: $V ar1, V ar2, V ar3, V ar4$. Domains:\n\n$D_{Var1} = \\{2, 3, 4, 5, 7\\} D_{Var2} = \\{1, 6, 5, 7\\} D_{Var3} = \\{6, 5, 1\\} D_{Var4} = \\{6, 5\\}$\n\nConstraints:\n\n1. All variables must take different values.\n\n2. $V ar1 < V ar2$\n\nIf the backtracking algorithm is applied with MRV (Minimum Remaining Values) only on the CSP with variables $V ar1, V ar2, V ar3, V ar4$, what is the final assignment in the form $(V ar1, V ar2, V ar3, V ar4)$?",
+    "options": [
+      "(2, 6, 1, 5)",
+      "(3, 5, 1, 6)",
+      "(2, 7, 5, 6)",
+      "(2, 1, 6, 5)",
+      "(2, 5, 1, 6)"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the Figure shown below. Suppose we want to color nodes such that nodes having an edge connecting them must be colored differently. We can select colors from the domain R, G, B. Furthermore, we select variables in lexical order for coloring\n\n![Diagram for question 350](assets/253_final/q350-shared0.2x.webp)\n\nSuppose we use backtracking search with forward checking for a map coloring problem, and start by assigning $A = R$. Which of the following is the correct order of variables selected for assignments for the first time?",
+    "options": [
+      "B, then D, then C, then E, then F",
+      "B, then F, then E, then C, then D",
+      "B, then C, then D, then E, then F",
+      "B, then E, then F, then C, then D"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the Figure shown below. Suppose we want to color nodes such that nodes having an edge connecting them must be colored differently. We can select colors from the domain R, G, B. Furthermore, we select variables in lexical order for coloring\n\n![Diagram for question 351](assets/253_final/q351-shared0.2x.webp)\n\nSuppose we use backtracking search with forward checking and Minimum Remaining Value (MRV), and start by assigning $A = R$. Which of the following is the correct order of variables selected for assignments for the first time?",
+    "options": [
+      "B, then F, then E, then D, then C",
+      "C, then B, then D, then E, then F",
+      "B, then C, then D, then E, then F",
+      "B, then F, then C, then D, then E"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the Figure shown below. Suppose we want to color nodes such that nodes having an edge connecting them must be colored differently. We can select colors from the domain R, G, B. Furthermore, we select variables in lexical order for coloring\n\n![Diagram for question 352](assets/253_final/q352-shared0.2x.webp)\n\nSuppose we use backtracking search with forward checking and Minimum Remaining Value (MRV), and start by assigning $A = R$. Which of the following shows the final variable assignments?",
+    "options": [
+      "B = G, C = B, D = G, E = B, F = R",
+      "B = G, C = R, D = G, E = B, F = B",
+      "B = R, C = G, D = B, E = R, F = G",
+      "B = G, C = B, D = R, E = G, F = B"
+    ],
+    "correct_index": 3,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider a Constraint Satisfaction Problem (CSP) defined as follows: Variables: $V = \\{V_{1}, V_{2}, V_{3}\\}$\n\nDomains: $D_{V1} = \\{2, 3, 4, 5, 6, 7, 8, 9\\} D_{V2} = \\{4, 5, 6, 7, 8, 9\\} D_{V3} = \\{6, 7, 8, 9\\}$\n\nConstraints: $C_{1} : V_{1} > V_{2} C_{2} : V_{2} < V_{3} C_{3} : V_{1} < V_{3}$\n\nSuppose we modeled this CSP using a constraint graph and ran the AC-3 algorithm for arc consistency. How many total arcs will be enqueued when the algorithm begins execution?",
+    "options": [
+      "4",
+      "8",
+      "3",
+      "5",
+      "6"
+    ],
+    "correct_index": 4,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider a Constraint Satisfaction Problem (CSP) defined as follows: Variables: $V = \\{V_{1}, V_{2}, V_{3}\\}$\n\nDomains: $D_{V1} = \\{2, 3, 4, 5, 6, 7, 8, 9\\} D_{V2} = \\{4, 5, 6, 7, 8, 9\\} D_{V3} = \\{6, 7, 8, 9\\}$\n\nConstraints: $C_{1} : V_{1} > V_{2} C_{2} : V_{2} < V_{3} C_{3} : V_{1} < V_{3}$\n\nWhat are the resulting domains after applying the AC-3 algorithm on all arcs in the constraint graph of the CSP?",
+    "options": [
+      "$D_{V1} = \\{2, 3, 4, 5, 6, 7, 8\\}, D_{V2} = \\{4, 5, 6, 7, 8, 9\\}, D_{V3} = \\{6, 7, 8, 9\\}$",
+      "$D_{V1} = \\{5, 6, 7, 8, 9\\}, D_{V2} = \\{4, 5, 6, 7, 8\\}, D_{V3} = \\{6, 7, 8, 9\\}$",
+      "$D_{V1} = \\{5, 6, 7, 8\\}, D_{V2} = \\{4, 5, 6, 7\\}, D_{V3} = \\{6, 7, 8, 9\\}$",
+      "$D_{V1} = \\{5, 6, 7, 8\\}, D_{V2} = \\{4, 5\\}, D_{V3} = \\{6, 7, 8, 9\\}$"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider a CSP defined as follows:\n\n-  Variables: $V = \\{X, Y, Z\\}$\n\n-  Domains: $D_{X} = \\{1, 2, 3, 4, 5, 6\\}, D_{Y} = \\{1, 2, 3, 4, 5, 6\\}, D_{Z} = \\{1, 2, 3, 4, 5, 6\\}$\n\n-  Constraints: $C_{1} : X > 2, C_{2} : Y$ is odd, $C_{3} : Z$ is divisible by 3\n\nWhat are the resulting domains after enforcing node consistency on all variables?",
+    "options": [
+      "$D_{X} = \\{4, 6\\}, D_{Y} = \\{1, 3, 5\\}, D_{Z} = \\{1, 3, 6\\}$",
+      "$D_{X} = \\{3, 4, 5, 6\\}, D_{Y} = \\{1, 3, 5\\}, D_{Z} = \\{3, 6\\}$",
+      "$D_{X} = \\{1, 2, 3, 4, 5, 6\\}, D_{Y} = \\{3, 5\\}, D_{Z} = \\{6\\}$",
+      "$D_{X} = \\{3, 4, 5\\}, D_{Y} = \\{1, 3, 5\\}, D_{Z} = \\{6\\}$"
+    ],
+    "correct_index": 1,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider a CSP with two variables $A$ and $B$ having domains $D_{A} = \\{1, 2, 3\\}$ and $D_{B} = \\{2, 3\\}$. The CSP has the constraint $A \\ne  B$. After assigning $A = 2$, what is the domain of $B$ after applying forward checking?",
+    "options": [
+      "DB does not change",
+      "DB $= \\{2\\}$",
+      "DB $= \\{3\\}$",
+      "DB becomes empty",
+      "None of the above"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  },
+  {
+    "question_text": "Consider the following map coloring problem.\n\nVariables: $V = \\{V_{1}, V_{2}, V_{3}, V_{4}, V_{5}, V_{6}\\}$ such that $V_{1} = A, V_{2} = B, V_{3} = C, V_{4} = D, V_{5} = E, V_{6} = F$ Colors: Red (R), Green (G), Blue (B)\n\n**Initial Domains:** All variables have domain $[R, G, B]$. Assume we start with the following assignments:\n\n-  **Assignment 1:** $A = R$\n\n-  **Assignment 2:** $B = G$\n\nWhich of the follwoing is False?\n\n![Diagram for question 357](assets/253_final/q357-figure0.2x.webp)\n\n![Diagram for question 357](assets/253_final/q357-figure1.2x.webp)",
+    "options": [
+      "Domain of D is R, B",
+      "Domain of C is R, B",
+      "Domain of E is R, B",
+      "Domain of F is B"
+    ],
+    "correct_index": 2,
+    "section": "7"
+  }
+]

@@ -300,7 +300,8 @@ def discover_course(root, cid, course):
         require(valid_exam(term, assessment), f'{cid}: invalid exam metadata {entry}')
         key = (term, assessment)
         require(key not in exam_records, f'{cid}: duplicate exam metadata {key}')
-        record = {**entry, 'title': exam_title(*key), 'files': {}}
+        require(isinstance(entry.get('title', ''), str), f'{cid} {key}: title must be text')
+        record = {**entry, 'title': entry.get('title') or exam_title(*key), 'files': {}}
         if 'duration_minutes' in entry:
             duration = entry['duration_minutes']
             require(type(duration) is int and duration > 0, f'{cid} {key}: duration_minutes must be a positive integer')
@@ -825,9 +826,6 @@ def overview_panel(course, courses, extra, other_files, progress):
     note = f'<p class="meta">{escape(course["requirements_note"])}</p>' if course.get('requirements_note') else ''
     body = f'<dl class="facts">{listing}</dl>' if listing else ''
     main.append(f'<section class="course-section" id="requirements">{body}{note}<p class="source-links">{source_link(course)}<a class="text-link" href="statistics/">Course statistics</a></p></section>')
-    if extra.get('majors'):
-        items = ''.join(f'<li><span>{escape(title)}</span><span class="meta">{escape(when)}</span></li>' for title, when in extra['majors'])
-        main.append(f'<section class="course-section" id="majors-taking"><h3>Majors taking this course</h3><ul class="major-list">{items}</ul></section>')
     syllabi = course['syllabus_links']
     if syllabi:
         rows = []
@@ -835,6 +833,12 @@ def overview_panel(course, courses, extra, other_files, progress):
             selection = [row for row in syllabi if row['term'] == term]
             rows.append(f'<div class="file-row" id="syllabus-{term}" data-bookmark-title="Syllabus ({term})"><h3>{term}</h3><div class="file-actions">{syllabus_buttons(cid, selection, base)}</div></div>')
         main.append(f'<section class="course-section" id="syllabus-history"><h3>Syllabus history</h3>{"".join(rows)}</section>')
+    if extra.get('majors'):
+        if extra.get('all_majors'):
+            listed = '<p>All majors on this website take this.</p>'
+        else:
+            listed = f'<ul class="major-list">{"".join(f"<li>{escape(title)}</li>" for title in extra["majors"])}</ul>'
+        main.append(f'<section class="course-section" id="majors-taking"><h3>Majors taking this course</h3>{listed}</section>')
     cutoffs = cutoffs_panel(course, base)
     if cutoffs:
         main.append(cutoffs)
@@ -982,8 +986,8 @@ def statistics_page(course, plans, history=''):
         rows = []
         for plan, item in matches:
             details = f'{plan["option"]} · {plan["revision_label"]}'
-            rows.append(f'<tr><th scope="row"><a href="{escape(plan["source_url"])}">{escape(plan["title"])}</a><small>{escape(details)}</small></th><td>{escape(item["semester"])}</td><td>{escape(item["credits"])}</td></tr>')
-        parts.append('<div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Major and plan</th><th scope="col">Scheduled term</th><th scope="col">Credits</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>')
+            rows.append(f'<tr><th scope="row"><a href="{escape(plan["source_url"])}">{escape(plan["title"])}</a><small>{escape(details)}</small></th><td>{escape(item["credits"])}</td></tr>')
+        parts.append('<div class="table-scroll"><table class="stats-table"><thead><tr><th scope="col">Major and plan</th><th scope="col">Credits</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>')
     else:
         parts.append('<p class="meta">This course does not appear as a named requirement in the plans covered by this archive.</p>')
     parts.append('</section>')
@@ -1651,12 +1655,9 @@ def fingerprint_assets(output):
 def course_extra(cid, plans, opens, current, checked, offerings, current_sections, history, directory):
     """Everything on a course page that does not come from the course itself."""
     base = '../../'
-    majors = {}
-    for plan in plans:
-        for item in plan['courses']:
-            if item['id'] == cid:
-                majors.setdefault(plan['title'], item['semester'].replace(' · Semester ', ', semester '))
-    extra = {'term': current, 'opens': opens.get(cid, []), 'majors': sorted(majors.items())}
+    listing = [plan for plan in plans if any(item['id'] == cid for item in plan['courses'])]
+    extra = {'term': current, 'opens': opens.get(cid, []), 'majors': sorted({plan['title'] for plan in listing}),
+             'all_majors': {plan['major_id'] for plan in listing} == {plan['major_id'] for plan in plans}}
     if current in offerings:
         now = current_sections.get(cid, [])
         labs = [row for row in now if 'Lab' in (row.get('type') or '')]
