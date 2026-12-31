@@ -117,7 +117,7 @@
       "items": [
         {
           "kind": "course",
-          "course_id": "stat319",
+          "course_id": "stat201",
           "credits": 3
         },
         {
@@ -202,7 +202,7 @@
         },
         {
           "kind": "course",
-          "course_id": "cgs392",
+          "course_id": "bus300",
           "credits": 1
         }
       ]

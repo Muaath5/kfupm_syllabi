@@ -487,15 +487,20 @@ def load(root=ROOT):
         require(isinstance(original.get('description', ''), str), f'{code}: invalid description')
         for field in ('has_lab','has_recitation','core','old'):
             require(field not in original or type(original[field]) is bool, f'{code}: {field} must be a boolean')
-        for field in ('prerequisites','corequisites','linked_lectures','equivalents'):
+        for field in ('prerequisites','corequisites','linked_lectures','equivalents','replaces'):
             refs = original.get(field, [])
             require(isinstance(refs,list) and all(isinstance(ref,str) and ref != cid for ref in refs) and len(set(refs))==len(refs), f'{code}: invalid {field}')
         syllabi, exams = discover_course(root, cid, original)
         resources = course_resources(root, cid, original)
         courses[cid] = {**original, 'id': cid, 'code': code, 'syllabi': syllabi, 'exams': exams, 'resources': resources}
     for cid, course in courses.items():
-        for ref in course.get('prerequisites', []) + course.get('corequisites', []) + course.get('linked_lectures', []) + course.get('equivalents', []):
+        for ref in course.get('prerequisites', []) + course.get('corequisites', []) + course.get('linked_lectures', []) + course.get('equivalents', []) + course.get('replaces', []):
             require(ref in courses, f'{cid}: unknown course requirement {ref}')
+        # A replacement is the same course under a new code; an equivalent is a different course that counts.
+        for ref in course.get('replaces', []):
+            require(ref not in course.get('equivalents', []) and cid not in courses[ref].get('equivalents', []), f'{cid}: {ref} is both replaced and equivalent')
+            require('replaced_by' not in courses[ref], f'{ref}: replaced twice')
+            courses[ref]['replaced_by'] = cid
         for ref in course.get('linked_lectures', []):
             require(not courses[ref].get('linked_lectures'), f'{cid}: {ref} must be a lecture course')
     for department in (root/'archive'/'courses').iterdir():
@@ -508,7 +513,7 @@ def load(root=ROOT):
     old = {cid for cid, course in courses.items() if course.get('old')}
     courses = {cid: course for cid, course in courses.items() if cid not in old}
     for course in courses.values():
-        for field in ('prerequisites','corequisites','linked_lectures','equivalents'):
+        for field in ('prerequisites','corequisites','linked_lectures','equivalents','replaces'):
             if field in course:
                 course[field] = [ref for ref in course[field] if ref not in old]
     link_lab_courses(root, courses)
@@ -533,6 +538,7 @@ def load(root=ROOT):
                     cid = item['course_id']
                     require(cid not in old, f'{path}: {cid} is marked old but the plan still requires it')
                     require(cid in courses and cid not in named, f'{path}: unknown or duplicate course {cid}')
+                    require('replaced_by' not in courses[cid], f'{path}: {cid} was replaced by {courses[cid].get("replaced_by")}; list the new code')
                     course = courses[cid]
                     named[cid] = {key: course[key] for key in ('id','code','title')}
                     named[cid].update(credits=hours, core=course.get('core', False), semester=semester['label'], special=special_course(course['title']))
@@ -554,6 +560,7 @@ def load(root=ROOT):
                 if not ids:
                     continue
             require(isinstance(label, str) and label.strip() and label not in seen_labels and web_url(pool.get('source_url')), f'{path}: invalid or duplicate elective pool')
+            require(all('replaced_by' not in courses.get(cid, {}) for cid in ids or []), f'{path}: {label} lists a replaced course code')
             require(isinstance(ids, list) and ids and all(isinstance(cid,str) and cid in courses and cid not in named and not special_course(courses[cid]['title']) for cid in ids) and len(set(ids)) == len(ids), f'{path}: invalid elective course list in {label}')
             seen_labels.add(label)
             pools.append({'label':label,'source_url':pool['source_url'],'courses':[{key:courses[cid][key] for key in ('id','code','title')} for cid in ids]})
@@ -808,6 +815,10 @@ def overview_panel(course, courses, extra, other_files, progress):
         facts.append(('Linked lectures' if course.get('linked_lectures') else 'Linked labs', tags(course['linked_courses'])))
     if course.get('equivalents'):
         facts.append(('Equivalent', tags(course['equivalents'])))
+    if course.get('replaces'):
+        facts.append(('Replaces', tags(course['replaces'])))
+    if course.get('replaced_by'):
+        facts.append(('Replaced by', tags([course['replaced_by']])))
     if extra.get('opens'):
         facts.append(('Opens', tags(extra['opens'])))
     listing = ''.join(f'<dt>{label}</dt><dd>{value}</dd>' for label, value in facts)
@@ -837,6 +848,22 @@ def overview_panel(course, courses, extra, other_files, progress):
     layout = 'course-overview-grid' if side else 'course-overview-grid solo'
     aside = f'<aside>{"".join(side)}</aside>' if side else ''
     return f'<div class="{layout}"><div>{"".join(main)}</div>{aside}</div>'
+
+
+def replacement_notice(course, courses):
+    """A code change, stated at the top of both course pages."""
+    def link(ref):
+        return f'<a href="../{ref}/">{courses[ref]["code"]}</a>'
+    if course.get('replaced_by'):
+        new = course['replaced_by']
+        return (f'<div class="replace-notice old-code" role="note"><strong>{course["code"]} is an old course code. It has been replaced by {link(new)}.</strong>'
+                f'<p>It is the same course under a new code. Degree plans now list {courses[new]["code"]}.</p></div>')
+    if course.get('replaces'):
+        old = ' and '.join(link(ref) for ref in course['replaces'])
+        codes = ' and '.join(courses[ref]['code'] for ref in course['replaces'])
+        return (f'<div class="replace-notice new-code" role="note"><strong>{course["code"]} is the replacement for {old}.</strong>'
+                f'<p>It is the same course under a new code, so material filed under {codes} still applies.</p></div>')
+    return ''
 
 
 def course_page(course, courses, extra=None):
@@ -937,7 +964,7 @@ def course_page(course, courses, extra=None):
         f'<section class="resource-section" data-course-panel{dev(key)} id="{key}"><div class="panel-head"><h2>{title}</h2>{filters}</div>{body}'
         + ('<p class="meta term-empty" hidden>No files match this term.</p>' if filters else '') + '</section>'
         for key, title, _, body, filters in tabs)
-    return head + nav + panels
+    return head + replacement_notice(course, courses) + nav + panels
 
 
 def statistics_page(course, plans, history=''):
@@ -1036,6 +1063,10 @@ def catalog_page(courses, departments, majors, plans):
         index[cid] = {**{key:course[key] for key in ('code','title','department')},'description':course.get('description',''),'groups':sorted(set(groups)),'majors':sorted(memberships[cid]),'resources':titles}
         summary = card_summary(course)
         has = f'<span class="card-has">{escape(summary)}</span>' if summary else ''
+        if course.get('replaced_by'):
+            has = f'<span class="code-mark old-code">Replaced by {courses[course["replaced_by"]]["code"]}</span>' + has
+        elif course.get('replaces'):
+            has = f'<span class="code-mark">Replaces {", ".join(courses[ref]["code"] for ref in course["replaces"])}</span>' + has
         cards.append(f'<a class="course-card dpt" data-dept="{course["department"]}" data-course="{cid}" href="courses/{cid}/"><span class="course-code">{course["code"]}</span><span class="card-title">{escape(course["title"])}</span>{has}</a>')
 
     major_chips = filter_chip('major', 'all', 'All majors', checked=True) + ''.join(

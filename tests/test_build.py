@@ -42,6 +42,17 @@ class BuildTests(unittest.TestCase):
         self.assertIn('STAT319 or STAT201', self.courses['ics381']['requirements_note'])
         self.assertEqual({p['id']:p['credits'] for p in self.plans if p['id'] in {'cs_summer_2026','swe_summer_2026','coe_summer_2026'}}, {'cs_summer_2026':129,'swe_summer_2026':129,'coe_summer_2026':128})
 
+    def test_replaced_course_codes(self):
+        for new, old in [('stat201', 'stat319'), ('bus300', 'cgs392')]:
+            self.assertEqual(self.courses[new]['replaces'], [old])
+            self.assertEqual(self.courses[old]['replaced_by'], new)
+            self.assertNotIn(old, self.courses[new].get('equivalents', []))
+            listed = {item['id'] for plan in self.plans for item in plan['courses']}
+            listed |= {item['id'] for plan in self.plans for pool in plan['elective_pools'] for item in pool['courses']}
+            self.assertNotIn(old, listed)
+            self.assertIn('has been replaced by', build.course_page(self.courses[old], self.courses))
+            self.assertIn('is the replacement for', build.course_page(self.courses[new], self.courses))
+
     def test_old_courses_are_not_published(self):
         records = json.loads((ROOT/'data'/'courses.json').read_text(encoding='utf-8'))
         old = {(row['department']+row['number']).lower() for row in records if row.get('old')}

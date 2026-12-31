@@ -10,7 +10,7 @@ Checked 10 December 2026. Degree years only; preparatory year excluded. Each pla
 
 The COE PDF is linked from the [department's program-plan page](https://coe.kfupm.edu.sa/academics/undergraduate-programs/b.s.-in-computer-engineering/program-plan-(new)). Its revision date is not stated; the metadata describes it as the published plan checked on the date above.
 
-The CS guide's explicit semester table was used rather than conflicting older flow-chart details: ICS253 appears in the table. CS/SWE use STAT201 in this revision; COE uses STAT319. These are distinct course IDs, with no inferred substitution. COE399 is zero credit hours in the linked plan; the total is preserved.
+The CS guide's explicit semester table was used rather than conflicting older flow-chart details: ICS253 appears in the table. CS/SWE use STAT201 in this revision; COE uses STAT319. STAT201 is the replacement code for STAT319, so every plan here lists STAT201 even where the published plan still prints STAT319. COE399 is zero credit hours in the linked plan; the total is preserved.
 
 Course names/credits added for the degree plans come from the named plan tables. The existing catalog's descriptions and bulletin links were preserved. New plan-only course records leave descriptions empty pending a bulletin transcription; the site links to the official source instead of inventing descriptions.
 
@@ -39,7 +39,7 @@ The imported plans use KFUPM Bulletin semester tables checked 12 December 2026. 
 
 Named choices are sourced in each plan’s `elective_pools`. The EE department’s new summer-training plan provides major, lab, science, and additional general options. CS and SWE use their November 2026 student guides. COE, DSE, and Bioengineering use their department elective lists. CHE has a published range-based policy. The AICS, SDE, and ME bulletin schedules specify elective slots without naming a complete set of options.
 
-Course codes are preserved as published, including AISC codes for Artificial Intelligence and Cybersecurity. DATA211 and ISE291, and BUS300 and CGS392, retain their separate bulletin codes.
+Course codes are preserved as published, including AISC codes for Artificial Intelligence and Cybersecurity. DATA211 and ISE291 retain their separate bulletin codes. BUS300 replaces CGS392, and STAT201 replaces STAT319: plans list the new codes even where the published plan prints the old one.
 
 Aerospace Engineering uses the KFUPM Bulletin’s [Summer Training plan](https://bulletin.kfupm.edu.sa/program?program_id=86) and [Internship plan](https://bulletin.kfupm.edu.sa/program?program_id=87). The semester tables total 129 and 128 credit hours respectively. The schedules identify elective requirements by category. Individual electives are compared only where a published source names the course codes.
 

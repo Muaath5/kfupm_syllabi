@@ -19,10 +19,7 @@
     "title": "Career Essentials",
     "description": "Develops problem-solving and critical-thinking skills for work. Covers job searches, applications, interviews, workplace culture, performance expectations, and continuing professional development.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=CGS#accord-1-heading-CGS392",
-    "core": true,
-    "equivalents": [
-      "bus300"
-    ]
+    "core": true
   },
   {
     "credits": 4,
@@ -3249,7 +3246,7 @@
     "title": "Probability and Statistics for Engineers and Scientists",
     "description": "Uses probability distributions, estimation, hypothesis tests, and regression to analyze data. Software-based exercises apply these methods to practical problems.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT#accord-1-heading-STAT201",
-    "equivalents": [
+    "replaces": [
       "stat319"
     ]
   },
@@ -3262,10 +3259,7 @@
     "number": "319",
     "title": "Probability and Statistics for Engineers and Scientists",
     "description": "Applies probability models, statistical inference, and linear regression to engineering problems. Covers one-sample testing and software-based data analysis.",
-    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT#accord-1-heading-STAT319",
-    "equivalents": [
-      "stat201"
-    ]
+    "source_url": "https://bulletin.kfupm.edu.sa/course-details?level=Undergraduate&subject_code=STAT#accord-1-heading-STAT319"
   },
   {
     "credits": 3,
@@ -3579,9 +3573,10 @@
     "prerequisites": [
       "engl214"
     ],
-    "equivalents": [
+    "replaces": [
       "cgs392"
-    ]
+    ],
+    "core": true
   },
   {
     "credits": 3,
