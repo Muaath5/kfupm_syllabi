@@ -1,0 +1,22 @@
+[
+  {
+    "question_text": "**10 points.** Write a function `modify(word)`. A word with fewer than 3 letters is returned unchanged. Otherwise:\n\n- If it ends with `ing`, add `ly`.\n- If it ends with a vowel (upper or lower case), replace the vowel with `ing`.\n- In all other cases, add `ing`.\n\nDo not print inside the function.\n\n```python\nword_list = ['test', 'string', 'ice', 'CanadA', 'rd']\nfor word in word_list:\n    print(modify(word), end=\" \")  # testing stringly icing Canading rd\n```",
+    "solution": "```python\ndef modify(word):\n    if len(word) >= 3:\n        if word.endswith('ing'):\n            word = word + 'ly'\n        elif word[-1] in 'aeiouAEIOU':\n            word = word[:-1] + 'ing'\n        else:\n            word = word + 'ing'\n    return word\n```",
+    "section": "6"
+  },
+  {
+    "question_text": "**9 points.** Write a function `sum_odd_digits` that receives a string and returns the sum of its odd digits, or 0 if it has none. Do not print inside the function.\n\n```python\nprint(sum_odd_digits(\"hg5,?2km3\"))    # 8\nprint(sum_odd_digits(\"an6bdg4f&^%\"))  # 0\n```",
+    "solution": "```python\ndef sum_odd_digits(st):\n    total = 0\n    for char in st:\n        if char.isdigit():\n            dig = int(char)\n            if dig % 2 != 0:\n                total = total + dig\n    return total\n```",
+    "section": "6"
+  },
+  {
+    "question_text": "**12 points.** Write a function `separate_zeros` that receives a list and returns a new list of the same size with all non-zero values first, followed by the zeros. Do not print inside the function.\n\n```python\nprint(separate_zeros([3, 4, 0, 0, 6, 2, 0, 6, 7, 3]))  # [3, 4, 6, 2, 6, 7, 3, 0, 0, 0]\nprint(separate_zeros([0, -5, 2, 0, 0, 9, 0, 0, 8]))     # [-5, 2, 9, 8, 0, 0, 0, 0, 0]\n```",
+    "solution": "```python\ndef separate_zeros(original):\n    non_zeros = []\n    zeros = []\n    for elt in original:\n        if elt != 0:\n            non_zeros.append(elt)\n        else:\n            zeros.append(elt)\n    return non_zeros + zeros\n```",
+    "section": "7"
+  },
+  {
+    "question_text": "**14 points.** Write a program that reads words from `text.txt`. If the file does not exist, use exception handling to print `file text.txt not found` and stop. Otherwise, build a dictionary whose keys are word lengths and whose values are the lists of words with that length, then print it.\n\n`text.txt`:\n\n```text\nThe elements of solving\nPython a nice language\nthis exam is easy\n```\n\nOutput:\n\n```text\n{3: ['The'], 8: ['elements', 'language'], 2: ['of', 'is'], 7: ['solving'], 6: ['Python'], 1: ['a'], 4: ['nice', 'this', 'exam', 'easy']}\n```",
+    "solution": "```python\ntry:\n    file = open(\"text.txt\", 'r')\n    dic = {}\n    for line in file:\n        words = line.split()\n        for word in words:\n            length = len(word)\n            if length in dic:\n                dic[length].append(word)\n            else:\n                dic[length] = [word]\n    print(dic)\n    file.close()\nexcept:\n    print(\"file text.txt not found\")\n```",
+    "section": "9"
+  }
+]

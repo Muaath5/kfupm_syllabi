@@ -1,0 +1,142 @@
+[
+  {
+    "question_text": "What does the following code do?\n\n```python\nwith open(\"output.txt\", \"w\") as f:\n    f.write(\"S: \" + 85)\n```",
+    "options": [
+      "Writes S: 85 to a file",
+      "Writes None to a file",
+      "Raises TypeError",
+      "Raises FileNotFoundError"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "A string and an integer cannot be added."
+    ]
+  },
+  {
+    "question_text": "Select the option that gets the temperature from the dictionary `my_dict`.\n\n```python\nmy_dict = {'Country':'KSA', 'State': {'City':'Khobar', 'Temperature':40}}\n```",
+    "options": [
+      "`my_dict['Temperature']['State']`",
+      "`my_dict['Temperature']`",
+      "`my_dict['State']['Temperature']`",
+      "`my_dict[1][1]`"
+    ],
+    "correct_index": 2,
+    "section": "8",
+    "explanation": [
+      "The temperature is inside the inner dictionary under `State`."
+    ]
+  },
+  {
+    "question_text": "Which of the following is the correct syntax for a multiple exception handler in Python?",
+    "options": [
+      "`except (NameError, TypeError):`",
+      "`except [NameError, TypeError]:`",
+      "`except NameError, TypeError:`",
+      "`except NameError TypeError:`"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "The exception types go in a tuple."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\nint i = 3;\nwhile(i>0) {\n    int j = i;\n    while(j>0)\n        printf(\"%d \", j);\n        j = j-1;\n    i = i-1;\n}\n```",
+    "options": [
+      "`3 2 1`",
+      "`3 2 1 2 1 1`",
+      "`1 1 2 1 2 3`",
+      "`Infinite Loop`"
+    ],
+    "correct_index": 3,
+    "section": "11",
+    "explanation": [
+      "The inner `while` has no braces, so its body is only the `printf`. `j` never changes inside it, and 3 prints forever. The supplied key highlights `3 2 1 2 1 1`, which would need braces around `printf` and `j = j-1`."
+    ]
+  },
+  {
+    "question_text": "What will be the final value of `x` after this code executes?\n\n```python\nx = 5\ntry:\n    x = x / 0\nexcept ZeroDivisionError:\n    x = 10\nfinally:\n    x = x + 5\nprint(x)\n```",
+    "options": [
+      "`5`",
+      "`15`",
+      "`10`",
+      "`0`"
+    ],
+    "correct_index": 1,
+    "section": "10",
+    "explanation": [
+      "`except` sets 10 and `finally` adds 5."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\ndouble x = 2.5;\nprintf(\"%d %.1f\", (int)(x + 0.6), (int)x + 0.6);\n```",
+    "options": [
+      "`2 2.6`",
+      "`3 3.1`",
+      "`3 2.6`",
+      "`2 3.1`"
+    ],
+    "correct_index": 2,
+    "section": "11",
+    "explanation": [
+      "The first cast applies to 3.1. The second applies to 2.5 only."
+    ]
+  },
+  {
+    "question_text": "Suppose `myfile.txt` has two lines: the first has `3` and the second has `15`. What will be the output?\n\n```python\nwith open('myfile.txt', 'r') as f2:\n    num1 = int(f2.readline())\n    num2 = f2.readline()\n    print(num1 * num2)\n```",
+    "options": [
+      "`45`",
+      "`151515`",
+      "`18`",
+      "`Error`"
+    ],
+    "correct_index": 1,
+    "section": "9",
+    "explanation": [
+      "`num2` stays a string, so it is repeated 3 times."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nd = {1: \"a\", 2: \"b\"}\nfor i in range(3):\n    d[i] = d.get(i+1, \"x\")\nprint(d)\n```",
+    "options": [
+      "`{1: 'b', 2: 'x', 0: 'a'}`",
+      "`{1: 'a', 2: 'b', 0: 'a'}`",
+      "`{1: 'a', 2: 'b', 3: 'x'}`",
+      "`{1: 'b', 2: 'x', 0: 'b'}`"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "The loop sets keys 0, 1 and 2 in turn from the next key."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\nint x = 5, *y, *z;\ny = &x; z = &x;\n*z= 2; x+=1;\nprintf(\"%d \", x);\nprintf(\"%d\", *y * *z);\n```",
+    "options": [
+      "`Error`",
+      "`5 2`",
+      "`3 6`",
+      "`3 9`"
+    ],
+    "correct_index": 3,
+    "section": "11",
+    "explanation": [
+      "Both pointers refer to `x`, which becomes 3."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nd = {\"x\": 4}\ntry:\n    d[\"x\"] += d[\"y\"]\nexcept KeyError:\n    d[\"y\"] = 10\nprint(sum(d.values()))\n```",
+    "options": [
+      "`4`",
+      "`10`",
+      "`14`",
+      "`Error`"
+    ],
+    "correct_index": 2,
+    "section": "10",
+    "explanation": [
+      "Reading `d[\"y\"]` raises `KeyError`. The dictionary then holds 4 and 10."
+    ]
+  }
+]

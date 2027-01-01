@@ -1,0 +1,142 @@
+[
+  {
+    "question_text": "What is the result of `not (True == 1 or False == 0) and (2 * 2 == 4)`?",
+    "options": [
+      "`False`",
+      "`4`",
+      "`True`",
+      "`Error`"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The bracket is true, so `not` makes it false."
+    ]
+  },
+  {
+    "question_text": "Order the operators as they are evaluated in `w > 3 or not x < 2 and y > z`.",
+    "options": [
+      "`<, >, >, not, and, or`",
+      "`>, >, not, <, and, or`",
+      "`>, <, >, not, and, or`",
+      "`>, not, <, >, and, or`"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "The comparisons run left to right before `not`, `and` and `or`."
+    ]
+  },
+  {
+    "question_text": "Suppose that a Boolean variable `x` is `False` and an integer variable `z` is `0`. Which of the following expressions evaluates to `True`?",
+    "options": [
+      "`x or z == -1`",
+      "`not x or x`",
+      "`z == 1 or z == -1`",
+      "`z == 0 and x`"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "`not x` is true."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nprint( not True >= 0 )\n```",
+    "options": [
+      "`1`",
+      "`True`",
+      "`False`",
+      "`Error`"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "The comparison runs first, and `not True` is `False`."
+    ]
+  },
+  {
+    "question_text": "Which option is equivalent to the following Python code?\n\n```python\np < 7 <= q\n```",
+    "options": [
+      "`p > 7 < q`",
+      "`7 <= q and p < 7`",
+      "`q < 7 and  p > 7`",
+      "`p < 7 or 7 > q`"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "A chained comparison means both parts joined with `and`."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nL=[2,4,6,8,10]\nfor i in range(-2, -len(L)-1, -2):\n    print(L[i] - i, end=' ')\n```",
+    "options": [
+      "`6 0`",
+      "`10 8`",
+      "`3 7`",
+      "`No output`"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "i is -2 and then -4: 8 + 2 and 4 + 4."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nx = [10, 5, 15, 2]\ni = 1\n\nwhile i < len(x):\n    if x[i] < x[i - 1]:\n        print(x[i - 1] - x[i], end=\" \")\n    i += 1\n```",
+    "options": [
+      "`5 13`",
+      "`4 1`",
+      "`9 4`",
+      "`9 4 14 1`"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Values drop at 10 to 5 and at 15 to 2."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nd = {1: 2, 2: 5, 3: 6}\ns = 0\nfor k in d:\n    if d[k] % 2 == 0:\n        s += k + d[k]\nprint(s)\n```",
+    "options": [
+      "`7`",
+      "`19`",
+      "`5`",
+      "`12`"
+    ],
+    "correct_index": 3,
+    "section": "8",
+    "explanation": [
+      "Keys 1 and 3 have even values: 3 + 9."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nL = ['a', 'b', 'c']\nfor i in range(len(L)):\n    for j in range(i, len(L)-1):\n        print(L[j+1], end=\" \")\n```",
+    "options": [
+      "`a b c`",
+      "`b c c`",
+      "`a a b`",
+      "`a b b`"
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "The first pass prints b c, the second prints c, and the third prints nothing."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\ns = \"123\"\nfor a in s:\n    for b in reversed(s):\n        if a >= b:\n            print(a, end=\"\")\n```",
+    "options": [
+      "`122333`",
+      "`233`",
+      "`112233`",
+      "`322111`"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "Each digit is printed once for every digit not larger than it."
+    ]
+  }
+]

@@ -17,6 +17,8 @@ In the order raised; nothing here is built yet. The size item is urgent.
 
 ## Reminders
 
+- [ ] ICS104: upload the lab tests.
+- [ ] ICS104: the term 261 midterm Part 2 question pages are missing.
 - [ ] SWE216: the term 242 quizzes, which the maintainer may upload.
 - [ ] EE201: the term 201 old final is explained in a YouTube video shared in the "الدرايف الشامل" group.
 

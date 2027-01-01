@@ -1,0 +1,562 @@
+[
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nlst = [[5, 3, 9],[3, 8, 4, 1], [6, 7]]\nfor i in range(len(lst)):\n    for j in range(len(lst[i]) - 1):\n        if lst[i][j] > lst[i][j+1]:\n            print(lst[i][j], end=\" \")\n```",
+    "options": [
+      "`5 8 6`",
+      "`5 8 4`",
+      "`3 3 6`",
+      "`9 8 7`"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "An item is printed when it is larger than the one after it: 5, then 8 and 4."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = [10, 20, 30]\ntry:\n    print(a[3] / 0)\nexcept ZeroDivisionError:\n    print(\"Division\",end=\" \")\nexcept IndexError:\n    print(\"Index\",end=\" \")\n```",
+    "options": [
+      "`Division`",
+      "`Index Division`",
+      "`Division Index`",
+      "`Index`"
+    ],
+    "correct_index": 3,
+    "section": "10",
+    "explanation": [
+      "`a[3]` fails before the division happens."
+    ]
+  },
+  {
+    "question_text": "Given `s = \"Python 3\"`, which of the following evaluates to `False`?",
+    "options": [
+      "`s[:-2].isalpha() and s[-1].isdigit()`",
+      "`s.isalnum() or s[0].isupper()`",
+      "`s[1:3].islower() and s[0].isupper()`",
+      "`s.isalnum() or s.islower()`"
+    ],
+    "correct_index": 3,
+    "section": "6",
+    "explanation": [
+      "The space makes `isalnum` false, and the capital P makes `islower` false."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nst = \"achgdacmh\"\nfor i in range(4,-1,-1):\n    if st[:i] in st[i:]:\n        print( st[i:] )\n        break\n```",
+    "options": [
+      "`dacmh`",
+      "`gdacmh`",
+      "`hgdacmh`",
+      "`chgdacmh`"
+    ],
+    "correct_index": 2,
+    "section": "6",
+    "explanation": [
+      "The first prefix that appears again later is \"ac\", at i = 2."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = [3, 1, 2]\nb = a\nb.append(4)\na.extend([5])\nb.insert(0, a.pop())\nprint(a)\n```",
+    "options": [
+      "`[3, 1, 2]`",
+      "`[3, 1, 2, 4, 5]`",
+      "`[5, 3, 1, 2, 4]`",
+      "`[5, 3, 1, 2, 4, 5]`"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "`a` and `b` are one list. The popped 5 is inserted at the front."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\n#include <stdio.h>\nvoid confusing(int x, int *y, int *z);\nint main(void) {\n    int a = 1;\n    int b = 2;\n    confusing(a, &a, &b);\n    printf(\"%d %d\", a, b);\n    return 0;}\nvoid confusing(int x, int *y, int *z) {\n    x = x + 3;\n    *y = *y + 2;\n    *z = *z + 4;}\n```",
+    "options": [
+      "`1 2`",
+      "`6 6`",
+      "`6 3`",
+      "`3 6`"
+    ],
+    "correct_index": 3,
+    "section": "11",
+    "explanation": [
+      "`x` is a copy. The two pointers change `a` to 3 and `b` to 6."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ntry:\n    raise TypeError()\nexcept ValueError:\n    print(\"V\",end=\" \")\nexcept :\n    print(\"E\",end=\" \")\nfinally:\n    print(\"F\",end=\" \")\n```",
+    "options": [
+      "`E F`",
+      "`V F`",
+      "`F`",
+      "`An unhandled TypeError occurs.`"
+    ],
+    "correct_index": 0,
+    "section": "10",
+    "explanation": [
+      "The bare `except` catches the `TypeError`, then `finally` runs."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ngrid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]\nresult = [row[2] for row in grid if sum(row) % 2 == 1]\nprint(result)\n```",
+    "options": [
+      "`[6]`",
+      "`[4]`",
+      "`[6, 9]`",
+      "`[3, 6, 9]`"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "Only the middle row has an odd sum."
+    ]
+  },
+  {
+    "question_text": "Given `string1 = \"butterfly\"` and `string2 = \"pancake\"`, which of the following displays the word \"buttercake\"?",
+    "options": [
+      "`print(string1[:5] + string2[3:])`",
+      "`print(string1[:6] + string2[-4:])`",
+      "`print(string1[:6] + string2[4:])`",
+      "`print(string1[:-4]+(string2[-4:]))`"
+    ],
+    "correct_index": 1,
+    "section": "6",
+    "explanation": [
+      "`string1[:6]` is \"butter\" and `string2[-4:]` is \"cake\"."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\nint x = 5, y = 2;\nif (x > 3)\n    if (y > 3)\n        x += 2;\nelse\n    y += x;\n    x += y;\nprintf(\"%d %d\\n\", x, y);\n```",
+    "options": [
+      "`7 2`",
+      "`5 2`",
+      "`9 2`",
+      "`12 7`"
+    ],
+    "correct_index": 3,
+    "section": "11",
+    "explanation": [
+      "The `else` belongs to the inner `if`, whatever the indentation suggests. y becomes 7 and then x becomes 12."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nd = {\"x\": \"4\", \"y\": 7}\na = d.pop(\"x\")\nb = d.pop(\"x\", '9')\nd[\"z\"] = a + b\nprint(d)\n```",
+    "options": [
+      "`{'y': 7, 'z': '49'}`",
+      "`{'x': '4', 'y': 7, 'z':'x9'}`",
+      "`{'y': 7, 'z': 13}`",
+      "`The code raises a KeyError.`"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "The second `pop` returns the default '9'. Two strings are joined."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nnums = [3, 8, 5, 2, 7, 4]\nresult = [x * 2 for x in nums[1::2] if x > 3]\nprint(result)\n```",
+    "options": [
+      "`[16, 4, 8]`",
+      "`[6, 10, 14]`",
+      "`[8, 16]`",
+      "`[16, 8]`"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "`nums[1::2]` is [8, 2, 4], and 2 is filtered out."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ntemp = {14: 3, 5: 9, 12: 2}\nvar = 0\nfor i, j in temp.items():\n    var += j\nprint(var, temp.get(var, \"None\") )\n```",
+    "options": [
+      "`14 None`",
+      "`14 3`",
+      "`31 None`",
+      "`14 31`"
+    ],
+    "correct_index": 1,
+    "section": "8",
+    "explanation": [
+      "The values add up to 14, which is also a key with value 3."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ntry:\n    age = -2\n    if age < 0:\n        raise ValueError(\"Invalid age\")\n    print(age)\nexcept ValueError as e:\n    print(e)\n```",
+    "options": [
+      "`No output`",
+      "`-2`",
+      "`ValueError`",
+      "`Invalid age`"
+    ],
+    "correct_index": 3,
+    "section": "10",
+    "explanation": [
+      "Printing the exception shows its message."
+    ]
+  },
+  {
+    "question_text": "What will be the content of `result.txt` after executing the following code? The file already exists and contains the word OLD.\n\n```python\nf = open (\"result.txt\", \"w\")\nf.write(\"AB\\n\")\nf.write(\"C\")\nf.write(str(len(\"DE\")))\nf.close()\n```",
+    "options": [
+      "AB on the first line, then C2 on the second line",
+      "OLDAB on the first line, then C2 on the second line",
+      "AB on the first line, then CDE on the second line",
+      "AB C 2 on one line"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "Mode \"w\" erases the old content. Only `\\n` starts a new line."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\nContents of `data.txt`:\n\n```text\nics 104 108\nce 101 202\nise 291\n```\n\n```python\nwith open('data.txt', 'r') as f:\n    y = f.readline().strip()\n    c = len(y)\n    for line in f:\n        tk = line.split()\n        c += len(tk)\n    print(c)\n```",
+    "options": [
+      "`8`",
+      "`17`",
+      "`16`",
+      "`9`"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "The first line has 11 characters. The other two lines add 3 and 2 words."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\nprintf(\"%d %d\",1 + 9 / 4 * 4 % 5 , 8 > 3 > 1 );\n```",
+    "options": [
+      "`0 1`",
+      "`2 0`",
+      "`4 0`",
+      "`5 1`"
+    ],
+    "correct_index": 2,
+    "section": "11",
+    "explanation": [
+      "`9 / 4 * 4 % 5` is 3. `8 > 3` is 1, and `1 > 1` is 0."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ncount = 5\ndef update():\n    count = 20\n    print(count,end=\" \")\nupdate()\nprint(count,end=\" \")\n```",
+    "options": [
+      "`20 20`",
+      "`20 5`",
+      "`5 20`",
+      "`5 5`"
+    ],
+    "correct_index": 1,
+    "section": "5",
+    "explanation": [
+      "The `count` inside the function is local."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = [4, 2, 6]\na.insert(1, 8)\na.pop(2)\na.reverse()\nprint(a)\n```",
+    "options": [
+      "`[4, 8, 6]`",
+      "`[6, 8, 4]`",
+      "`[6, 2, 4]`",
+      "`[4, 2, 6]`"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "After the insert, `pop(2)` removes the 2. The list is then reversed."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ntry:\n    print(int(\"3.5\") ,end=\" \")\nexcept ValueError:\n    print(\"Invalid\",end=\" \")\nprint(\"Done\",end=\" \")\n```",
+    "options": [
+      "`Invalid`",
+      "`Invalid Done`",
+      "`3.5 Done`",
+      "`Done`"
+    ],
+    "correct_index": 1,
+    "section": "10",
+    "explanation": [
+      "`int(\"3.5\")` raises `ValueError`, and the program continues after the handler."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nmydict = {'monday': [3, 2, 5],\n          'tuesday': [4, 1, 6]}\nmydict['sunday'] = [0, 0, 11]\nmydict['wednesday'] = []\nmydict['wednesday'].extend([7, 9])\nvar = 0\nfor i in mydict.values():\n    var += len(i)\nprint(var)\n```",
+    "options": [
+      "`11`",
+      "`48`",
+      "`12`",
+      "`32`"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "The list lengths are 3, 3, 3 and 2."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nx = 3\ntry:\n    y = 12 // (x - 3)\n    y = 1\nexcept ZeroDivisionError:\n    x += 3\n    y = 9\nfinally:\n    x += 1\nprint (x, y)\n```",
+    "options": [
+      "`7 1`",
+      "`7 9`",
+      "`6 1`",
+      "`7 4`"
+    ],
+    "correct_index": 1,
+    "section": "10",
+    "explanation": [
+      "The division by zero jumps to `except`, and `finally` adds 1 more to x."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nk1 = 'a'\nk2 = 'b'\nmydict = {k1: 14, k2: 13}\nmydict['b'] = mydict['a']\ndel mydict[k1]\nprint(mydict)\n```",
+    "options": [
+      "`{'b': 14}`",
+      "`{k2:13, 'b':14}`",
+      "`{'a': 14}`",
+      "`{k2: 13}`"
+    ],
+    "correct_index": 0,
+    "section": "8",
+    "explanation": [
+      "`k2` is 'b', so that entry is overwritten with 14 before 'a' is deleted."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\nint m = 1;\nint total = 0;\nwhile (m - 5) {\n    if (m % 2 == 0)\n        total += m;\n    m++;\n}\nprintf(\"%d\", total);\n```",
+    "options": [
+      "`10`",
+      "`9`",
+      "`15`",
+      "`6`"
+    ],
+    "correct_index": 3,
+    "section": "11",
+    "explanation": [
+      "The loop runs while m is not 5, adding 2 and 4."
+    ]
+  },
+  {
+    "question_text": "Consider the following function definition. Which of the function calls below will generate an error?\n\n```python\ndef book_flight(name, seat=\"Economy\", bags=1, city=\"Riyadh\"):\n    print(f\"{name} | {seat} | bags={bags} | from {city}\")\n```",
+    "options": [
+      "`book_flight(\"Faisal\", \"Business\", city=\"Dammam\")`",
+      "`book_flight(bags=2, name=\"Noura\")`",
+      "`book_flight(\"Khalid\", seat=\"First\", 3)`",
+      "`book_flight(\"Lama\", 2)`"
+    ],
+    "correct_index": 2,
+    "section": "5",
+    "explanation": [
+      "A positional argument cannot follow a keyword argument."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\npath = \"usr/bin/python\"\nprint('-'.join( path.split('/')[::-1]  ) )\n```",
+    "options": [
+      "`usr-bin-python`",
+      "`python-bin-usr`",
+      "`nohtyp-nib-rsu`",
+      "`python/bin/usr`"
+    ],
+    "correct_index": 1,
+    "section": "6",
+    "explanation": [
+      "The parts are reversed and then joined with `-`."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndef divide(a, b):\n    return a / b\ntry:\n    print(divide(8, 2), end = \" \")\n    print(divide(8, 0))\nexcept ZeroDivisionError:\n    print(\"Error\",end=\" \")\nfinally:\n    print(\"Finished\")\n```",
+    "options": [
+      "`4.0 Finished`",
+      "`4.0 Finished Error Finished`",
+      "`Error Finished`",
+      "`4.0 Error Finished`"
+    ],
+    "correct_index": 3,
+    "section": "10",
+    "explanation": [
+      "The first call prints 4.0, the second raises, and `finally` runs once."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nd = {\"A\": {\"score\": 5}, \"B\": {\"score\": 8}}\nx = d[\"A\"]\nx[\"score\"] += 3\nd[\"B\"][\"score\"] = x[\"score\"] + 2\nprint(d[\"A\"][\"score\"], d[\"B\"][\"score\"])\n```",
+    "options": [
+      "`5 10`",
+      "`8 8`",
+      "`5 8`",
+      "`8 10`"
+    ],
+    "correct_index": 3,
+    "section": "8",
+    "explanation": [
+      "`x` is the same inner dictionary as `d[\"A\"]`."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndata = [\"kiwi\", \"fig\", \"banana\", \"apple\"]\ndata.sort(key = len,  reverse = True)\nprint(data[0], data[3])\n```",
+    "options": [
+      "`apple kiwi`",
+      "`fig banana`",
+      "`banana fig`",
+      "`kiwi apple`"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "Sorted by length, longest first: banana, apple, kiwi, fig."
+    ]
+  },
+  {
+    "question_text": "Consider `x = [\"Ice\",\"Cream\"]`. Which of the following print statements displays `ice-cream`?",
+    "options": [
+      "`print( '-'.join(x).lower() )`",
+      "`print( '-'.join( [ x.lower() for i in x] ) )`",
+      "`print( '-'.join( x.lower() ) )`",
+      "`print( '-'.join(x).capitalize() )`"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "Join first, then lower the whole string. A list has no `lower` method."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ndef hours_to_minutes(hours):\n    return hours * 60\ndef days_to_minutes(days):\n    return hours_to_minutes(days * 24)\ndef seconds_to_minutes(seconds):\n    minutes = seconds / 60\nprint(days_to_minutes(2), end=\" \")\nprint(seconds_to_minutes(300))\n```",
+    "options": [
+      "`2880 5.0`",
+      "`48 5.0`",
+      "`2880 None`",
+      "`48 None`"
+    ],
+    "correct_index": 2,
+    "section": "5",
+    "explanation": [
+      "`seconds_to_minutes` has no `return`, so it returns `None`."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\nint total = 0;\nint i, j;\nfor (i = 7; i >= 4; i = i - 3) {\n    for (j = 1; j < i; j += 2) {\n        total += i + j;\n    }\n}\nprintf(\"%d %d \\n\", i, j);\n```",
+    "options": [
+      "`4 3`",
+      "`1 5`",
+      "`1 3`",
+      "`4 5`"
+    ],
+    "correct_index": 1,
+    "section": "11",
+    "explanation": [
+      "i goes 7, 4, 1. The last inner loop, with i = 4, leaves j = 5."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\nint i, j, total = 0;\nfor (i = 1; i <= 2; i++) {\n    for (j = 1; j <= i; j++) {\n        if ((i + j) % 2 == 0)\n            total += i;\n        else\n            total += j;\n    }\n}\nprintf(\"%d %d\", total, j);\n```",
+    "options": [
+      "`4 2`",
+      "`4 3`",
+      "`3 3`",
+      "`3 2`"
+    ],
+    "correct_index": 1,
+    "section": "11",
+    "explanation": [
+      "The additions are 1, 1 and 2. j ends at 3."
+    ]
+  },
+  {
+    "question_text": "What will be written in `nums.txt` after running the following code?\n\nContents of `nums.txt`:\n\n```text\n10 25\n30\n2 5\n```\n\n```python\nwith open('nums.txt', 'r') as f:\n    data = f.read()\nwith open('nums.txt', 'w') as file:\n    tk = data.split()\n    v  = sum([int(x) for x in tk])\n    st = f'{v} {len(tk)}'\n    file.write(st)\n```",
+    "options": [
+      "`42 3`",
+      "`35 2`",
+      "`72 5`",
+      "`None of the above.`"
+    ],
+    "correct_index": 2,
+    "section": "9",
+    "explanation": [
+      "The five numbers add up to 72."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\nint a = 4;\nint b = 7;\nint *p = &a;\nint *q = &b;\n*p = *p + *q;\n*q = *p - *q;\nprintf(\"%d %d\", a, b);\n```",
+    "options": [
+      "`7 11`",
+      "`4 7`",
+      "`11 7`",
+      "`11 4`"
+    ],
+    "correct_index": 3,
+    "section": "11",
+    "explanation": [
+      "a becomes 11, then b becomes 11 - 7 = 4."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nitem = \"Coffee\"\nprice = 4.5\nprint(f'{item:.<8}{price:0>5.2f}')\n```",
+    "options": [
+      "`Coffee..04.50`",
+      "`..Coffee04.50`",
+      "`Coffee..04.500`",
+      "`Coffee..004.50`"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "The name is padded on the right with dots to 8 characters, and 4.50 on the left with 0 to 5."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ntext = \"Computer\"\nprint(text[1:-1:2])\n```",
+    "options": [
+      "`opt`",
+      "`Cmue`",
+      "`Optr`",
+      "`Copt`"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "Take every second character of \"ompute\"."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ntotal = 20\ndef add_points(points):\n    global total\n    total = total + points\ndef reset(total):\n    total = 0\nreset(total)\nprint(total , end=\" \")\nadd_points(50)\nprint(total)\n```",
+    "options": [
+      "`0 50`",
+      "`20 50`",
+      "`20 70`",
+      "`0 70`"
+    ],
+    "correct_index": 2,
+    "section": "5",
+    "explanation": [
+      "`reset` changes only its own parameter. `add_points` changes the global."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following C code?\n\n```c\n#include <stdio.h>\nint update(int *p, int q) {\n    q += 2;\n    *p += q;\n    return q;}\nint main(void) {\n    int a = 3, b = 4;\n    int c = update(&a, b);\n    b = update(&c, a);\n    printf(\"%d %d %d\\n\", a, b, c);\n    return 0;}\n```",
+    "options": [
+      "`9 11 6`",
+      "`9 5 11`",
+      "`9 11 17`",
+      "`11 11 17`"
+    ],
+    "correct_index": 2,
+    "section": "11",
+    "explanation": [
+      "The first call gives a = 9 and c = 6. The second gives b = 11 and c = 17."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\nContents of `data.txt`:\n\n```text\nics 104 108\ncoe 292 202\nise 291\n```\n\n```python\nwith open('data.txt', 'r') as f:\n    data = {}\n    for line in f:\n        tk = line.split()\n        data[tk[0]] = sorted(tk[1:])[0]\nprint(list(data.values()))\n```",
+    "options": [
+      "`['104', '202', '291']`",
+      "`['108', '292', '291']`",
+      "`['104', '202']`",
+      "`None of the above.`"
+    ],
+    "correct_index": 0,
+    "section": "9",
+    "explanation": [
+      "Each line stores its smallest number string."
+    ]
+  }
+]

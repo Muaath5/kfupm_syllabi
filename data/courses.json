@@ -1527,7 +1527,8 @@
         "duration_source": {
           "file": "old_exams/241_final_solution.pdf",
           "page": 1
-        }
+        },
+        "chapter_set": "ics104-topics"
       },
       {
         "term": 241,
@@ -1536,16 +1537,8 @@
         "duration_source": {
           "file": "old_exams/241_midterm_solution.pdf",
           "page": 1
-        }
-      },
-      {
-        "term": 242,
-        "assessment": "midterm",
-        "duration_minutes": 120,
-        "duration_source": {
-          "file": "old_exams/242_midterm_solution.pdf",
-          "page": 1
-        }
+        },
+        "chapter_set": "ics104-topics"
       },
       {
         "term": 242,
@@ -1554,16 +1547,23 @@
         "duration_source": {
           "file": "old_exams/242_final_solution.pdf",
           "page": 1
-        }
+        },
+        "chapter_set": "ics104-topics"
       },
       {
-        "term": 251,
+        "term": 242,
         "assessment": "midterm",
         "duration_minutes": 120,
         "duration_source": {
-          "file": "old_exams/251_midterm_solution.pdf",
+          "file": "old_exams/242_midterm_solution.pdf",
           "page": 1
-        }
+        },
+        "chapter_set": "ics104-topics"
+      },
+      {
+        "term": 243,
+        "assessment": "final",
+        "chapter_set": "ics104-topics"
       },
       {
         "term": 251,
@@ -1572,16 +1572,18 @@
         "duration_source": {
           "file": "old_exams/251_final_solution.pdf",
           "page": 1
-        }
+        },
+        "chapter_set": "ics104-topics"
       },
       {
-        "term": 252,
+        "term": 251,
         "assessment": "midterm",
         "duration_minutes": 120,
         "duration_source": {
-          "file": "old_exams/252_midterm_solution.pdf",
+          "file": "old_exams/251_midterm_solution.pdf",
           "page": 1
-        }
+        },
+        "chapter_set": "ics104-topics"
       },
       {
         "term": 252,
@@ -1590,7 +1592,57 @@
         "duration_source": {
           "file": "old_exams/252_final_solution.pdf",
           "page": 1
-        }
+        },
+        "chapter_set": "ics104-topics"
+      },
+      {
+        "term": 252,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/252_midterm_solution.pdf",
+          "page": 1
+        },
+        "chapter_set": "ics104-topics"
+      },
+      {
+        "term": 261,
+        "assessment": "final",
+        "chapter_set": "ics104-topics"
+      },
+      {
+        "term": 261,
+        "assessment": "midterm",
+        "duration_minutes": 120,
+        "duration_source": {
+          "file": "old_exams/261_midterm_source.pdf",
+          "page": 1
+        },
+        "chapter_set": "ics104-topics"
+      },
+      {
+        "term": 261,
+        "assessment": "quiz1",
+        "title": "Quiz 1 (261) · Dr. Muhammad Faisal",
+        "chapter_set": "ics104-topics"
+      },
+      {
+        "term": 261,
+        "assessment": "quiz2",
+        "title": "Quiz 2 (261) · Dr. Muhammad Faisal",
+        "chapter_set": "ics104-topics"
+      },
+      {
+        "term": 261,
+        "assessment": "quiz3",
+        "title": "Quiz 3 (261) · Dr. Muhammad Faisal",
+        "chapter_set": "ics104-topics"
+      },
+      {
+        "term": 261,
+        "assessment": "quiz4",
+        "title": "Quiz 4 (261) · Dr. Muhammad Faisal",
+        "chapter_set": "ics104-topics"
       }
     ],
     "archive_notes": [
@@ -1782,7 +1834,27 @@
         "note": "Averages: Midterm 70.5%, Final 64.16%.",
         "source_url": "https://t.me/ics_104_kfupm/100786"
       }
-    ]
+    ],
+    "chapter_sets": {
+      "ics104-topics": {
+        "title": "Term 261 syllabus topics",
+        "source_file": "syllabi/261.pdf",
+        "source_page": 2,
+        "chapters": {
+          "1": "1 · Variables and expressions",
+          "2": "2 · Types, sets and classes",
+          "3": "3 · Branching",
+          "4": "4 · Loops",
+          "5": "5 · Functions",
+          "6": "6 · Strings",
+          "7": "7 · Lists",
+          "8": "8 · Dictionaries",
+          "9": "9 · Files",
+          "10": "10 · Exceptions",
+          "11": "11 · Introduction to C"
+        }
+      }
+    }
   },
   {
     "credits": 4,

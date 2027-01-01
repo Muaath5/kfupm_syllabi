@@ -1,0 +1,17 @@
+[
+  {
+    "question_text": "**16 points.** Write a function `analyze_digits(text)` that takes a string, extracts its digits and returns a string:\n\n- With no digits, return `No digit`.\n- With exactly one digit, return `One digit` followed by that digit.\n- With more than one, return the digits in order joined by `+`, then `=`, then their sum.\n\nUse `return` inside the function, not `print`.\n\n```python\nprint(analyze_digits(\"hello\"))\nprint(analyze_digits(\"ab7c\"))\nprint(analyze_digits(\"a2b3c5\"))\nprint(analyze_digits(\"Room 404\"))\n```\n\nSample output:\n\n```text\nNo digit\nOne digit 7\n2+3+5=10\n4+0+4=8\n```",
+    "solution": "```python\ndef analyze_digits(text):\n    digits = []\n    total = 0\n    for ch in text:\n        if ch.isdigit():\n            digits.append(ch)\n            total += int(ch)\n    if len(digits) == 0:\n        return \"No digit\"\n    if len(digits) == 1:\n        return \"One digit \" + digits[0]\n    return \"+\".join(digits) + \"=\" + str(total)\n\nprint(analyze_digits(\"hello\"))\nprint(analyze_digits(\"ab7c\"))\nprint(analyze_digits(\"a2b3c5\"))\nprint(analyze_digits(\"Room 404\"))\n```",
+    "section": "6"
+  },
+  {
+    "question_text": "**14 points.** Write a function `group_by_first_letter(list_of_lists)` that takes a list of lists of words and returns a dictionary. Each key is the first letter of a word in lowercase. Each value is the list of words starting with that letter, in their original case.\n\n```python\nwords = [[\"Apple\", \"banana\", \"Cherry\"],\n         [\"avocado\", \"Blueberry\"],\n         [\"cherry\", \"Apricot\"]]\nresult = group_by_first_letter(words)\nprint(result)\n```\n\nSample output:\n\n```text\n{'a': ['Apple', 'avocado', 'Apricot'], 'b': ['banana', 'Blueberry'], 'c': ['Cherry', 'cherry']}\n```",
+    "solution": "```python\ndef group_by_first_letter(list_of_lists):\n    groups = {}\n    for words in list_of_lists:\n        for word in words:\n            letter = word[0].lower()\n            if letter not in groups:\n                groups[letter] = []\n            groups[letter].append(word)\n    return groups\n\nwords = [[\"Apple\", \"banana\", \"Cherry\"],\n         [\"avocado\", \"Blueberry\"],\n         [\"cherry\", \"Apricot\"]]\nresult = group_by_first_letter(words)\nprint(result)\n```",
+    "section": "8"
+  },
+  {
+    "question_text": "**15 points.** Write a program that reads `data.txt`, which has one number on each line, and writes to `result.txt`.\n\n- If a value is above 100 or below 0, `raise ValueError`, handle it, and write the value followed by `out of range`.\n- Store the valid values (0 to 100) in a list.\n- After reading all lines, write `Valid values:` followed by the list, then close both files.\n\n`data.txt`:\n\n```text\n85\n120\n0\n-5\n100\n47\n```\n\n`result.txt`:\n\n```text\n120 out of range\n-5 out of range\nValid values: [85, 0, 100, 47]\n```",
+    "solution": "```python\ndata_file = open(\"data.txt\", \"r\")\nresult_file = open(\"result.txt\", \"w\")\nvalid = []\nfor line in data_file:\n    value = int(line)\n    try:\n        if value < 0 or value > 100:\n            raise ValueError\n        valid.append(value)\n    except ValueError:\n        result_file.write(f\"{value} out of range\\n\")\nresult_file.write(f\"Valid values: {valid}\\n\")\ndata_file.close()\nresult_file.close()\n```",
+    "section": "10"
+  }
+]

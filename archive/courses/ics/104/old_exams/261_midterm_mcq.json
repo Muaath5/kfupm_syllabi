@@ -1,0 +1,534 @@
+[
+  {
+    "question_text": "Which of the following is a valid variable name in Python?",
+    "options": [
+      "`for`",
+      "`2nd_total`",
+      "`_2`",
+      "`total-cost`"
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "A name may start with an underscore. `for` is a keyword, a name cannot start with a digit, and `-` is the minus operator."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nlst = [14, 5, 3, 2, 10]\nfor elt in lst:\n    print(elt, end=\" \")\n    if elt > 4:\n        continue\n    break\n```",
+    "options": [
+      "`14 5 10`",
+      "`3 2`",
+      "`14 5`",
+      "`14 5 3`"
+    ],
+    "correct_index": 3,
+    "section": "4",
+    "explanation": [
+      "14 and 5 are greater than 4, so `continue` skips the `break`. 3 is printed and then the loop breaks."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nx = 2\nt = 'ICS'\nprint(str(x) + t , ',' , t)\n```",
+    "options": [
+      "`2 ICS, ICS`",
+      "`2ICS,ICS`",
+      "`2ICS , ICS`",
+      "`2 ICS , ICS`"
+    ],
+    "correct_index": 2,
+    "section": "2",
+    "explanation": [
+      "`str(x) + t` joins without a space. The commas in `print` put one space between the three arguments."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ncount = 0\ni = 1\nwhile i <= 3:\n    j = 1\n    while j <= i:\n        count += 1\n        j += 1\n    i += 1\nprint(count)\n```",
+    "options": [
+      "`3`",
+      "`5`",
+      "`6`",
+      "`9`"
+    ],
+    "correct_index": 2,
+    "section": "4",
+    "explanation": [
+      "The inner loop runs 1, 2 and 3 times, which adds up to 6."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nd = {2: 10, 6: 20, 10: 30}\nd[6] = d[2] + 5\ndel d[10]\nd[4] = d[6] - 3\nprint(d)\n```",
+    "options": [
+      "`{2: 10, 6: 20, 4: 17}`",
+      "`{2: 10, 6: 15, 10: 30, 4: 12}`",
+      "`{6: 15, 4: 12}`",
+      "`{2: 10, 6: 15, 4: 12}`"
+    ],
+    "correct_index": 3,
+    "section": "8",
+    "explanation": [
+      "Key 6 becomes 15, key 10 is deleted and the new key 4 gets 12."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nlst = [5, -2, 0, 7, -1, 9]\ncount = 0\ntotal = 0\nwhile lst[count] != -1:\n    if lst[count] > 0:\n        total = total + lst[count]\n    count = count + 1\nprint(count,total)\n```",
+    "options": [
+      "`3 12`",
+      "`4 12`",
+      "`4 21`",
+      "`5 21`"
+    ],
+    "correct_index": 1,
+    "section": "4",
+    "explanation": [
+      "The loop stops at index 4, where the value is -1. Only 5 and 7 are positive."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nprices = [1.5, 5 , 6]\nprices[-2] = 2.5\nprint (prices[1] + prices[-1])\n```",
+    "options": [
+      "`8.5`",
+      "`11`",
+      "`7.5`",
+      "`6.5`"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "`prices[-2]` is the middle item, so the sum is 2.5 + 6."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nst = \"AbH123z\"\nres = \"\"\nfor ch in st:\n    if ch < 'A' or ch > 'Z':\n        res += ch\nprint(res)\n```",
+    "options": [
+      "`AbH123z`",
+      "`b123z`",
+      "`AbH`",
+      "`123z`"
+    ],
+    "correct_index": 1,
+    "section": "6",
+    "explanation": [
+      "Only uppercase letters fall between A and Z, so A and H are dropped."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nage = 20\nhas_id = False\nif age >= 18:\n    if has_id:\n        print(\"Entry allowed\")\n    else:\n        print(\"ID required\")\nelse:\n    print(\"Too young\")\n```",
+    "options": [
+      "`Entry allowed`",
+      "`ID required`",
+      "`Too young`",
+      "`No output`"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "The outer condition is true and `has_id` is false."
+    ]
+  },
+  {
+    "question_text": "What happens when the following Python code is executed?\n\n```python\nlist_a = [10, 20, \"30\"]\nlist_b = [40, 50]\ncombined_list = list_a + list_b\nsum_list = sum (combined_list)\nprint (sum_list)\n```",
+    "options": [
+      "It generates runtime error",
+      "It prints 150",
+      "It prints [120, \"30\"]",
+      "It prints [10, 20, \"30\", 40, 50]"
+    ],
+    "correct_index": 0,
+    "section": "7",
+    "explanation": [
+      "`sum` cannot add the string \"30\" to a number, so it raises `TypeError`."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nleft = \"ics\"\nright = \"104261\"\nst1 = left + right\nst2 = right + left\nprint(st1[len(left)] , st2[len(right)])\n```",
+    "options": [
+      "`s 1`",
+      "`1 i`",
+      "`i 1`",
+      "`1 s`"
+    ],
+    "correct_index": 1,
+    "section": "6",
+    "explanation": [
+      "`st1[3]` is \"1\" and `st2[6]` is \"i\"."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nfirst = \"ICS\"\nsecond = first\nfirst = first + \"104\"\nprint(first, second, len(first))\n```",
+    "options": [
+      "`ICS104 ICS 6`",
+      "`ICS104 ICS104 6`",
+      "`ICS ICS104 3`",
+      "`It generates an error because strings are immutable`"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "`+` makes a new string for `first`. `second` still refers to \"ICS\"."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nx = 15\nif x % 2 != 0:\n    print(\"Odd\",end=\"\")\nelif x % 2 == 0:\n    print(\"Even\",end=\"\")\nelif x > 10 and x < 20:\n    print(\"Middle\",end=\"\")\nelse:\n    print(\"Other\")\n```",
+    "options": [
+      "`OddMiddle`",
+      "`EvenMiddle`",
+      "`Odd`",
+      "`Even`"
+    ],
+    "correct_index": 2,
+    "section": "3",
+    "explanation": [
+      "Only the first true branch of an `if`/`elif` chain runs."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nscore = 78\nif score >= 90:\n    print(\"A\",end=\"\")\nelif score >= 70:\n    print(\"B\",end=\"\")\nelif score >= 60:\n    print(\"C\",end=\"\")\nelse:\n    print(\"D\")\n```",
+    "options": [
+      "`A`",
+      "`B`",
+      "`BC`",
+      "`C`"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "78 fails the first test and passes the second. The later branches are skipped."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nn = 4\ntotal = 0\nwhile n > 1:\n    product = 1\n    for val in range(1, n):\n        product *= val\n    total += product\n    n -= 2\nprint(total)\n```",
+    "options": [
+      "`7`",
+      "`8`",
+      "`25`",
+      "`26`"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "For n = 4 the product is 6. For n = 2 it is 1."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nset1 = set([\"CS\", \"101\", \"MATH\", \"201\"])\nset2 = {\"ENG\", \"202\", \"CS\"}\nset1.update(set2)\nset1.add(\"101\")\nprint(len(set1))\n```",
+    "options": [
+      "`6`",
+      "`7`",
+      "`8`",
+      "`5`"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "A set keeps one copy of each value, so \"CS\" and \"101\" are not repeated."
+    ]
+  },
+  {
+    "question_text": "Consider `num = 847291`. Which of the following print statements displays 7?",
+    "options": [
+      "`print( (num // 100) % 10 )`",
+      "`print( num % 1000 )`",
+      "`print( (num % 1000) // 10 )`",
+      "`print( (num // 1000) % 10 )`"
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "`num // 1000` is 847, and its last digit is 7."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nx = 5\ncount = 0\nfor j in range(1, 7, 2):\n    if x > j:\n        x = x - j\n        count = count + 1\nprint(x, count)\n```",
+    "options": [
+      "`1 2`",
+      "`1 3`",
+      "`2 2`",
+      "`2 3`"
+    ],
+    "correct_index": 0,
+    "section": "4",
+    "explanation": [
+      "j = 1 and j = 3 reduce x to 1. The test fails for j = 5."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nx = 5\ny = 7\nx = x + y\ny = x - y\nx = x - y\nprint(x, y)\n```",
+    "options": [
+      "`5 7`",
+      "`7 5`",
+      "`12 5`",
+      "`7 12`"
+    ],
+    "correct_index": 1,
+    "section": "1",
+    "explanation": [
+      "The three assignments swap x and y."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nx = '1.5'\ny = 2\nprint(float(x) * y, int(float(x)) + y)\n```",
+    "options": [
+      "`3.0 4`",
+      "`It will generate runtime error.`",
+      "`1.51.5 3`",
+      "`3.0 3`"
+    ],
+    "correct_index": 3,
+    "section": "2",
+    "explanation": [
+      "`float(x) * y` is 3.0. `int(1.5)` is 1, and 1 + 2 is 3."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = [1, 2]\nb = [1, 0, 6]\ntext1 = \"Hello\"\ntext2 = \"Well\"\nprint(a < b, text1 > text2)\n```",
+    "options": [
+      "`True False`",
+      "`True True`",
+      "`False False`",
+      "`False True`"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "Sequences compare item by item: 2 < 0 is false, and \"H\" comes before \"W\"."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nscores = [2.5, 2, 2.5, 1]\nscores.append(6)\nscores.pop(1)\nscores.remove(2.5)\nfrequency = scores.count(2.5)\nprint (scores, frequency)\n```",
+    "options": [
+      "`[1, 6] 0`",
+      "`[2, 2.5, 6] 1`",
+      "`[2.5, 1, 6] 1`",
+      "`[2, 1, 6] 0`"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "`pop(1)` removes the 2 and `remove` deletes only the first 2.5."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = {5, 3, 4, 3}\nd = {3, 4, 4, 5}\nb = \"10\"\nc = \"7\"\nprint(a != d, b < c)\n```",
+    "options": [
+      "`True True`",
+      "`False True`",
+      "`False False`",
+      "`True False`"
+    ],
+    "correct_index": 1,
+    "section": "2",
+    "explanation": [
+      "The two sets hold the same values. Strings compare character by character, and \"1\" comes before \"7\"."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ns = \"aabbCCD1123\"\ncount = 0\nfor i in range(1, len(s)):\n    if s[i] == s[i-1]:\n        count += 1\nprint(count)\n```",
+    "options": [
+      "`8`",
+      "`6`",
+      "`4`",
+      "`5`"
+    ],
+    "correct_index": 2,
+    "section": "6",
+    "explanation": [
+      "The equal neighbours are aa, bb, CC and 11."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nnumber = 4\nif number < 0:\n    print(\"Negative\",end=\" \")\nelse:\n    if number == 0:\n        print(\"Zero\",end=\" \")\n    else:\n        if number % 2 == 0:\n            number = number + 2\n            print(\"Even\",end=\" \")\n        else:\n            number = number + 1\n            print(\"Odd\",end=\" \")\nprint(number)\n```",
+    "options": [
+      "`Even 4`",
+      "`Even 6`",
+      "`Odd 5`",
+      "`Odd 7`"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "4 is even, so 2 is added and \"Even\" is printed first."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ninventory = {\"apple\": 4, \"banana\": 3, \"cherry\": 7}\nitems = [\"apple\", \"kiwi\", 3, 7]\ncount = 0\nfor item in items:\n    if item in inventory:\n        count += 1\nprint(count)\n```",
+    "options": [
+      "`4`",
+      "`3`",
+      "`2`",
+      "`1`"
+    ],
+    "correct_index": 3,
+    "section": "8",
+    "explanation": [
+      "`in` checks the dictionary keys, not the values."
+    ]
+  },
+  {
+    "question_text": "Consider the following Python statements. What will be the output if the user types `42.0` as input?\n\n```python\nx = input('Enter value: ')  # 1\nprint(int(x)) # 2\n```",
+    "options": [
+      "42",
+      "The code will generate syntax error.",
+      "The code will generate runtime error in statement 1",
+      "The code will generate runtime error in statement 2"
+    ],
+    "correct_index": 3,
+    "section": "2",
+    "explanation": [
+      "`int` cannot read a string with a decimal point, so it raises `ValueError`."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ntotal = 0\nfor number in range(20, 4, -3):\n    if number % 2 == 0:\n        total += number\n    else:\n        total -= number\nprint(total)\n```",
+    "options": [
+      "`6`",
+      "`14`",
+      "`9`",
+      "`4`"
+    ],
+    "correct_index": 2,
+    "section": "4",
+    "explanation": [
+      "The loop visits 20, 17, 14, 11, 8 and 5: 20 - 17 + 14 - 11 + 8 - 5 = 9."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nnum1 = 12\nnum2 = 7\nif num1 > num2:\n    difference = num1 - num2\n    if difference % 2 == 0:\n        print(\"Result 1\")\n    else:\n        print(\"Result 2\")\nelse:\n    print(\"Result 3\")\n```",
+    "options": [
+      "`Result 1`",
+      "`Result 3`",
+      "`No output`",
+      "`Result 2`"
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "The difference is 5, which is odd."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nset1 = set([1, 3, 3, 5, 7, 1])\nset2 = {3, 5, 5, 8, 3}\nset3 = set1.intersection(set2)\nprint(len(set1), len(set2), len(set3 ))\n```",
+    "options": [
+      "`6 5 2`",
+      "`4 3 1`",
+      "`4 3 2`",
+      "`4 4 3`"
+    ],
+    "correct_index": 2,
+    "section": "2",
+    "explanation": [
+      "The sets are {1, 3, 5, 7}, {3, 5, 8} and {3, 5}."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = 3\nb = 8\nc = 2\nresult = ((a + (c * 3)) > b) and (not((b // a) == c))\nprint(result)\n```",
+    "options": [
+      "`True`",
+      "`False`",
+      "`2`",
+      "`It will generate runtime Error.`"
+    ],
+    "correct_index": 1,
+    "section": "3",
+    "explanation": [
+      "9 > 8 is true, but `b // a` equals c, so the `not` part is false."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nnumber = 17\namount = 23.67\nprint(f\"{{{number:04d}}}-{amount:.1f}\")\n```",
+    "options": [
+      "`{0017}-23.7`",
+      "`{{0017}}-23.7`",
+      "`{{0017}}-23.67`",
+      "`{  17}-23.7`"
+    ],
+    "correct_index": 0,
+    "section": "2",
+    "explanation": [
+      "`{{` prints one brace, `04d` pads with zeros and `.1f` rounds to one decimal."
+    ]
+  },
+  {
+    "question_text": "According to Python precedence rules, what is the order of evaluation of the following expression?\n\n```python\n81 * ((5 + 2) ** 2) % 45 // 3 - 9\n```",
+    "options": [
+      "`+, -, **, *, //, %`",
+      "`*, +, **, %, //, -`",
+      "`+, **, *, %, //, -`",
+      "`+, **, *, //, %, -`"
+    ],
+    "correct_index": 2,
+    "section": "1",
+    "explanation": [
+      "Parentheses come first, then `**`. `*`, `%` and `//` share one level and run left to right, and `-` is last."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nscore = 59\nbonus = 3\nif score >= 80:\n    status = \"Excellent\"\nelse:\n    score = score + bonus\n    if score >= 60:\n        status = \"Pass\"\n    else:\n        status = \"Fail\"\nprint(status, score)\n```",
+    "options": [
+      "`Pass 62`",
+      "`Fail 59`",
+      "`Fail 62`",
+      "`Excellent 62`"
+    ],
+    "correct_index": 0,
+    "section": "3",
+    "explanation": [
+      "The score becomes 62, which passes."
+    ]
+  },
+  {
+    "question_text": "Consider the expression `not (x == 2) or (y > 1) and not z`. Which of the following shows the actual order of evaluation using parentheses?",
+    "options": [
+      "`not ((x == 2) or (y > 1)) and not z`",
+      "`(not x) == 2 or (not y) > (1 and z)`",
+      "`not (x == 2 or y > 1 and not z)`",
+      "`not (x == 2) or (y > 1) and not z`"
+    ],
+    "correct_index": 3,
+    "section": "3",
+    "explanation": [
+      "`not` binds first, then `and`, then `or`. The grouping in choice D keeps that order."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ntext = \"KFUPM\"\ni = len(text) - 5//2\nprint(text[i] + text[-i] )\n```",
+    "options": [
+      "`PU`",
+      "`UU`",
+      "`UP`",
+      "`PP`"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "i = 5 - 2 = 3, so the result is `text[3] + text[-3]`."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\na = [1, 2, 3]\nb = a\nc = [1, 2, 3]\nb.append(4)\nprint(a == c, a is b, c is not a)\n```",
+    "options": [
+      "`True True False`",
+      "`False True True`",
+      "`False True False`",
+      "`True False True`"
+    ],
+    "correct_index": 1,
+    "section": "7",
+    "explanation": [
+      "`b` is the same list as `a`, so appending changes both. `c` is a separate list."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\nb = 10\nb = c\nprint(\"Total is\", b + c)\n```",
+    "options": [
+      "`Total is20`",
+      "`Total is 20`",
+      "`It will generate syntax error.`",
+      "`It will generate runtime error.`"
+    ],
+    "correct_index": 3,
+    "section": "1",
+    "explanation": [
+      "`c` was never defined, so the second line raises `NameError`."
+    ]
+  }
+]

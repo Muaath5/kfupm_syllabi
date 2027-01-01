@@ -10,7 +10,8 @@
     "correct_index": 2,
     "explanation": [
       "Concatenation creates a separate list for alist. Appending to blist later leaves alist unchanged."
-    ]
+    ],
+    "section": "7"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nprint(f'{2=} + {3=} = {2+3=}')\n```",
@@ -23,7 +24,8 @@
     "correct_index": 2,
     "explanation": [
       "In a debug f-string, the equals sign prints the expression as written and then its value."
-    ]
+    ],
+    "section": "6"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\nx = 5\ny = 15\nif x < y:\n    if y % x == 0:\n        z = y // x\n    elif x < y:\n        z = y % x\n    else:\n        z = y\nelse:\n    z = x * y\nprint(z)\n```",
@@ -36,7 +38,8 @@
     "correct_index": 1,
     "explanation": [
       "The divisibility test succeeds because 15 is divisible by 5. Its floor quotient is 3."
-    ]
+    ],
+    "section": "3"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\ndict={5:'X', 'Y':6}\ndict[6]='T'\ndict['Y']='W'\nprint(dict)\n```",
@@ -49,7 +52,8 @@
     "correct_index": 1,
     "explanation": [
       "Adding key 6 appends an entry to the dictionary. Updating existing key Y changes its value without moving it."
-    ]
+    ],
+    "section": "8"
   },
   {
     "question_text": "What will be the output of the following Python code, given that the user enters 3.7 for x and 5 for y?\n\n```python\nx = input(\"x = \")\ny = int(input(\"y = \"))\nx = int(float(x))\ny = y * 1.0\nz = int(3.9) + 7.0\nprint(x, y, z)\n```",
@@ -62,7 +66,8 @@
     "correct_index": 2,
     "explanation": [
       "The first input is converted to a float and then truncated to 3. Multiplying 5 by 1.0 gives 5.0, and int(3.9) + 7.0 gives 10.0."
-    ]
+    ],
+    "section": "1"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\nday = 23\nif day % 10 == 1:\n    ending = \"st\"\nelif day % 10 == 2:\n    ending = \"nd\"\nelif day % 10 == 3:\n    ending = \"rd\"\nelse:\n    ending = \"th\"\nprint(str(day) + ending)\n```",
@@ -75,7 +80,8 @@
     "correct_index": 3,
     "explanation": [
       "23 modulo 10 is 3, so the selected suffix is rd."
-    ]
+    ],
+    "section": "3"
   },
   {
     "question_text": "Which of the following statements create a dictionary?",
@@ -88,7 +94,8 @@
     "correct_index": 3,
     "explanation": [
       "A dictionary can be made with dict(), a literal, or the other constructions shown in the choices."
-    ]
+    ],
+    "section": "8"
   },
   {
     "question_text": "Which of the following statements will generate an error?",
@@ -101,7 +108,8 @@
     "correct_index": 1,
     "explanation": [
       "The error comes from assigning to a character by index. Python strings are immutable."
-    ]
+    ],
+    "section": "6"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\nstring = \"Ics 104\"\nc1 = 0\nc2 = 0\nfor char in string:\n    if char >= 'A' and char <= 'Z':\n        c1 = c1 + 1\n    elif char in [\"0\",\"4\"]:\n        c2 = c2 +1\nprint(c1,c2)\n```",
@@ -114,7 +122,8 @@
     "correct_index": 1,
     "explanation": [
       "Only I satisfies the uppercase condition. The characters 0 and 4 satisfy the second condition."
-    ]
+    ],
+    "section": "4"
   },
   {
     "question_text": "Using precedence rules, what will be the order of evaluation of the following Python expression?\n\n```python\n(x  * -y) + y ** (z  //  3)\n```",
@@ -127,7 +136,8 @@
     "correct_index": 0,
     "explanation": [
       "In the left parenthesis negate y before multiplying. In the right operand floor-divide z by 3, then exponentiate. Addition combines the two results."
-    ]
+    ],
+    "section": "1"
   },
   {
     "question_text": "What is the output after executing the following python code?\n\n```python\nvalues = { \"FOX\": 55, \"MTV\": 81, \"BBC\": 16, \"CTV\": 22 }\nprint(values[1])\n```",
@@ -140,7 +150,8 @@
     "correct_index": 3,
     "explanation": [
       "The dictionary has string keys. Accessing the missing integer key 1 raises KeyError."
-    ]
+    ],
+    "section": "8"
   },
   {
     "question_text": "What is the possible output after executing the following Python statements?\n\n```python\nd = {1, 2, 5, 3, 2}\nd.add(5)\nd.remove(2)\nd.add(1)\nd.pop()\nprint(len(d))\n```",
@@ -153,7 +164,8 @@
     "correct_index": 3,
     "explanation": [
       "Duplicate insertions have no effect. After removing 2 there are three values, and pop removes one regardless of which value it selects."
-    ]
+    ],
+    "section": "2"
   },
   {
     "question_text": "Which of the following is the correct variable name in Python?",
@@ -166,7 +178,8 @@
     "correct_index": 1,
     "explanation": [
       "An underscore is allowed at the start. The selected name avoids a keyword and contains no disallowed punctuation."
-    ]
+    ],
+    "section": "1"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\nalphabet_subset=\"abcdefghijklmno\"\nch='h'\nfor i in range(3):\n    ch=chr(ord(ch)-i)\n    print(ch,end=\" \")\n```",
@@ -179,7 +192,8 @@
     "correct_index": 2,
     "explanation": [
       "The ordinal offsets for the three iterations are 0, 1, and 2, applied cumulatively. The characters are h, g, and e."
-    ]
+    ],
+    "section": "4"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\ns = \"abcde\" + \"b\" * 2\nif len(s) % 2 == 0:\n    print(s[4], s[-3])\nelse:\n    print(s[-4], s[1])\n```",
@@ -192,7 +206,8 @@
     "correct_index": 1,
     "explanation": [
       "The string length is seven, so the else branch runs. Index −4 is d and index 1 is b."
-    ]
+    ],
+    "section": "6"
   },
   {
     "question_text": "What is the output of the following Python code?\n\n```python\nx = 20; y = 6\nresult = (x%y)//(y % 4)%3//2\nprint(result)\n```",
@@ -205,7 +220,8 @@
     "correct_index": 0,
     "explanation": [
       "The two initial remainders are both 2. The rest evaluates left to right as ((2 // 2) % 3) // 2, which is 0."
-    ]
+    ],
+    "section": "1"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\na = [1, 2, 3]\nb = a\nc = [1, 2, 3]\nprint(a is b, a is c)\n```",
@@ -218,7 +234,8 @@
     "correct_index": 2,
     "explanation": [
       "b aliases a, while c is a separate list with equal contents. The identity comparisons give True and False."
-    ]
+    ],
+    "section": "7"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\nwords = [\"apple\", \"banana\", \"cherry\", \"date\"]\nfor word in words:\n    if \"a\" not in word:\n        break\n    print(word, end=\" \")\n```",
@@ -231,7 +248,8 @@
     "correct_index": 0,
     "explanation": [
       "apple and banana contain a. cherry does not, so break ends the loop before date."
-    ]
+    ],
+    "section": "4"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\nf = 1\nfor z in range(1,7,2):\n    f = f + z\nf = f - 5\nprint(f)\n```",
@@ -244,7 +262,8 @@
     "correct_index": 0,
     "explanation": [
       "The loop adds 1, 3, and 5 to the starting value of 1. Subtracting 5 gives 5."
-    ]
+    ],
+    "section": "4"
   },
   {
     "question_text": "How many times is the string 'ics' printed after executing the following Python statements?\n\n```python\nfor x in range(12,1,-3):\n    print('ics')\n    x -= 11\n```",
@@ -257,7 +276,8 @@
     "correct_index": 1,
     "explanation": [
       "The range produces 12, 9, 6, and 3. Reassigning x in the loop body does not change the next range value."
-    ]
+    ],
+    "section": "4"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nx = [10, 30, 70]\nx[len(x) - 1] = x[sum(x) % 10]\nprint(x)\n```",
@@ -270,7 +290,8 @@
     "correct_index": 0,
     "explanation": [
       "The sum is 110, so sum(x) % 10 is zero. The last entry is replaced by the first entry, 10."
-    ]
+    ],
+    "section": "7"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\ndict1={1:'A', 'C':3, 4:5}\ndict2={1:'Z', 3:'A'}\nfor k in dict2:\n    if k in dict1:\n        dict1.pop(k)\nprint(dict1)\n```",
@@ -283,7 +304,8 @@
     "correct_index": 1,
     "explanation": [
       "The integer key 1 occurs in both dictionaries, so it is removed. Key 3 is absent from dict1."
-    ]
+    ],
+    "section": "8"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\ns = \"trace\"\nif \"ace\" in s:\n    print(s[len(s)-len(\"ace\")]+s[-len(s)])\nelse:\n    print(\"not found\")\n```",
@@ -296,7 +318,8 @@
     "correct_index": 0,
     "explanation": [
       "The substring exists. The first index is 5 − 3 = 2, and the second is −5, which points to the first character."
-    ]
+    ],
+    "section": "6"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\nx = 1\nwhile x <= 2:\n    y = 1\n    while y <= 2:\n        print(f'({x},{y})', end=' ')\n        y += 1\n    x += 1\n```",
@@ -309,7 +332,8 @@
     "correct_index": 0,
     "explanation": [
       "The inner y loop restarts at 1 for each x. It prints both y values for x = 1, then for x = 2."
-    ]
+    ],
+    "section": "4"
   },
   {
     "question_text": "Which Python expression is equivalent to the following formula?\n\n$$m=\\frac{-9|x-y|+xy}{(xy)^2}$$",
@@ -322,7 +346,8 @@
     "correct_index": 2,
     "explanation": [
       "The numerator needs parentheses around the entire sum. Multiplication and exponentiation are written explicitly with * and **."
-    ]
+    ],
+    "section": "1"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\na = \"Java\"\nb = \"Python\"\nc = \"Julia\"\nif a < b:\n    if b < c:\n        print(\"BC\", end=\"\")\n    else:\n        print(\"AB\", end=\"\")\nif a < c:\n    print(\"CD\", end=\"\")\nelse:\n    print(\"DE\", end=\"\")\n```",
@@ -335,7 +360,8 @@
     "correct_index": 3,
     "explanation": [
       "Java sorts before Python and Julia. Python does not sort before Julia, so the nested else prints AB, then the separate if prints CD."
-    ]
+    ],
+    "section": "3"
   },
   {
     "question_text": "What will be the output after executing the following Python code?\n\n```python\ncount  = 0\nfor i in range(30, 0, -5):\n    if i % 2 != 0 or i % 3 == 0:\n        count  = count  + 1\nprint(count )\n```",
@@ -348,7 +374,8 @@
     "correct_index": 2,
     "explanation": [
       "Of 30, 25, 20, 15, 10, and 5, the values 30, 25, 15, and 5 are odd or divisible by 3."
-    ]
+    ],
+    "section": "4"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\na=5\ny=4\ny=b\nb=2*a\na=y\nprint(a,y,b)\n```",
@@ -361,7 +388,8 @@
     "correct_index": 3,
     "explanation": [
       "The name b is read in y = b before it is assigned, so Python raises NameError."
-    ]
+    ],
+    "section": "1"
   },
   {
     "question_text": "Given that the user enters 11 for a and 12 for b, what will be the output of the following Python code?\n\n```python\na = input(\"Enter a number a: \")\nb = input(\"Enter a number b: \")\nc = a + b\nprint(f\"Sum: {int(a)} + {int(b)} = {c}\")\n```",
@@ -374,7 +402,8 @@
     "correct_index": 0,
     "explanation": [
       "input returns text. Concatenation creates '1112', and the int conversions in the f-string affect only the two displayed operands."
-    ]
+    ],
+    "section": "1"
   },
   {
     "question_text": "Which value is input by the user so that the following while loop becomes infinite?\n\n```python\nx = int(input())\nwhile x != 0:\n    x = x - 2\n    print(x)\n```",
@@ -387,7 +416,8 @@
     "correct_index": 3,
     "explanation": [
       "Starting from 7, repeatedly subtracting 2 leaves an odd integer. The value passes from 1 to −1 and never reaches 0."
-    ]
+    ],
+    "section": "4"
   },
   {
     "question_text": "What will be the output of the following code?\n\n```python\nd = {1:'a', 3:'b', 2:'c'}\nfor key in d:\n    if key < 3:\n        key += 1\nprint(d)\n```",
@@ -400,6 +430,7 @@
     "correct_index": 3,
     "explanation": [
       "Reassigning the loop variable key changes only the local name. It does not rename any dictionary keys."
-    ]
+    ],
+    "section": "8"
   }
 ]

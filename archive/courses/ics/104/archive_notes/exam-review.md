@@ -6,7 +6,10 @@
 | Midterm (242) | 31 | 9 | 2 | 120 min |
 | Final (242) | 35 | 16 | — | 120 min |
 | Midterm (252) | 37 | — | — | 120 min |
-| Final (252) | 40 | — | — | 100 min |
+| Final (252) | 40 | — | 4 | 100 min |
+| Midterm (261) | 38 | — | — | 120 min |
+| Final (261) | 40 | — | 3 | MCQ not stated; programming 100 min |
+| Quizzes 1–4 (261) | 40 | — | — | — |
 
 The supplied versions contain the keys and are archived in full under **Solution PDF**. Interactive answers follow the highlighted choices. The typed MCQs include explanations.
 
@@ -16,3 +19,11 @@ The supplied versions contain the keys and are archived in full under **Solution
 - **Midterm (252)** ends after MCQ 37. Its cover lists a second part, but the pages containing that part were absent from the supplied PDF.
 - The interactive choices for **Midterm (242)**, MCQ 7 and **Final (242)**, MCQ 22 refer to the other choices so shuffling preserves their meaning.
 - For questions with input prompts, explanations describe the computed result in the answer choices. The source code still shows the input prompts.
+- **Midterm (261)** is a scan with a student's handwritten marks; the name on the cover is blanked. No answer key was supplied. All 38 MCQ answers were checked independently, by running the code where possible. Part 2 (24 points) is not interactive: its question pages were not supplied, only a student's handwritten answers.
+- **Final (261)**: the 40 highlighted MCQ answers match an independent check. The programming paper came without a key, so its three model solutions were written for this archive and run against the sample outputs.
+- **Final (252)**, programming: question 2 asks for `sum_odd_digits`, but the supplied key names the function `sum_digits`. The model solution uses the name in the question.
+- **Quizzes (261)** are from section 16, Dr. Muhammad Faisal. Two highlighted answers are wrong and the interactive versions use the correct ones: Quiz 3 question 1 prints `-1 True False`, and Quiz 4 question 4 is an infinite loop as printed because the inner `while` has no braces.
+
+## Topics for Exam by Chapter
+
+Questions are tagged with topic numbers that follow the weekly order of the term 261 syllabus. They are not textbook chapter numbers. A question that uses several topics is tagged with its main one.

@@ -1,0 +1,142 @@
+[
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nstr = \"#AbCdEf987\"\nprint(str[-7:].lower().find(\"a\"), str[-3].isdigit( ), str.isalnum())\n```",
+    "options": [
+      "`-1 True False`",
+      "`1 False True`",
+      "`0 True False`",
+      "`-1 False True`"
+    ],
+    "correct_index": 0,
+    "section": "6",
+    "explanation": [
+      "The last 7 characters are \"CdEf987\", which has no \"a\". `str[-3]` is \"9\", and `#` is not alphanumeric. The supplied key highlights `-1 False True`, which running the code does not give."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nprint(f'{'Alice':3}{6:*>5.1f}')\n```",
+    "options": [
+      "`Ali**6.0`",
+      "`Alice**6.0`",
+      "`Alice*6.0*`",
+      "`It will generate an error`"
+    ],
+    "correct_index": 1,
+    "section": "2",
+    "explanation": [
+      "A width never cuts a string short. `6.0` is padded to 5 characters with `*`. Quotes nested like this need Python 3.12 or newer."
+    ]
+  },
+  {
+    "question_text": "For `print(f'{\"Code\":XXX}{1:YYY}')`, which `XXX` and `YYY` give `Code=1`?",
+    "options": [
+      "`*>4, =>3`",
+      "`*>4, =>2`",
+      "`*>4, <2`",
+      "`*<5, =<2`"
+    ],
+    "correct_index": 1,
+    "section": "2",
+    "explanation": [
+      "`=>2` pads the 1 to width 2 with an `=` on the left."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nwords = ['who', 'what', 'why', 'whose']\nprint([w + \"?\" for w in words if len(w) > 3])\n```",
+    "options": [
+      "`['who?', 'what?', 'why?', 'whose?']`",
+      "`['who?', 'why?']`",
+      "`['whose?']`",
+      "`['what?', 'whose?']`"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "Only words longer than 3 letters are kept."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nmy_list = [1, 2, 3, 2, 4, 1]\nprint([my_list.count(num) for num in [2,1]])\n```",
+    "options": [
+      "`[2, 1]`",
+      "`[1, 3, 0, 5]`",
+      "`[2, 2]`",
+      "`[2, 2, 1, 1]`"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "2 and 1 each appear twice."
+    ]
+  },
+  {
+    "question_text": "What is the result of `a, _, c = (10, 20, 30)`?",
+    "options": [
+      "`a is 20 and c is 10`",
+      "`a is 30 and c is 10`",
+      "`a is 10 and c is 20`",
+      "`a is 10 and c is 30`"
+    ],
+    "correct_index": 3,
+    "section": "7",
+    "explanation": [
+      "The middle value goes to `_`."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nz = 10\ndef chg(y=2):\n    global z\n    z = 5\n    return y+z\nprint(chg(z), chg(), z)\n```",
+    "options": [
+      "`10 7 5`",
+      "`15 7 5`",
+      "`7 7 5`",
+      "`15 7 10`"
+    ],
+    "correct_index": 1,
+    "section": "5",
+    "explanation": [
+      "The first call receives 10 before `z` changes to 5."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nmy_list = [1,2,3]\nmy_num = 10\ndef update_data(lst, num):\n    lst += [4]\n    num += 4\n    return num\nupdate_data(my_list, my_num)\nprint(my_list, my_num)\n```",
+    "options": [
+      "`[1,2,3,4] 10`",
+      "`[1,2,3] 10`",
+      "`[1,2,3,4] 14`",
+      "`[1,2,3] 14`"
+    ],
+    "correct_index": 0,
+    "section": "5",
+    "explanation": [
+      "`+=` changes the list in place. The number is local and the returned value is not used."
+    ]
+  },
+  {
+    "question_text": "What will be the output after executing the following Python code?\n\n```python\ns = \"python@is@@fun@\"\nx = s.split(\"@\")\ny = \"#\".join(x)\nprint(len(x), y)\n```",
+    "options": [
+      "`5 python#is#fun#`",
+      "`4 python#is##fun#`",
+      "`5 python#is##fun#`",
+      "`3 python#is#fun`"
+    ],
+    "correct_index": 2,
+    "section": "6",
+    "explanation": [
+      "Splitting gives empty strings between and after the `@` signs, so there are 5 parts."
+    ]
+  },
+  {
+    "question_text": "What will be the output of the following code?\n\n```python\nnums = [10, 20, 30, -4, 40, 50]\nfor i in nums:\n    if i > 20:\n        nums.remove(i)\nprint(nums)\n```",
+    "options": [
+      "`[10, 30, -4, 50]`",
+      "`[10, 20, -4]`",
+      "`[10, 20, -4, 50]`",
+      "`[10, 30, -4, 40]`"
+    ],
+    "correct_index": 2,
+    "section": "7",
+    "explanation": [
+      "Removing while looping skips the next item, so 50 survives."
+    ]
+  }
+]

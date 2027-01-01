@@ -7,7 +7,8 @@
       "`4`",
       "`-5`"
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "section": "6"
   },
   {
     "question_text": "What will be the value of variable s after executing the following Python code?\n\n```python\ns = \"\"\nwith open(\"inp.txt\", \"r\") as f:\n    for line in f.readlines():\n        s = s + line.upper().strip()\n```\n\nContents of `inp.txt`:\n\n```text\none\ntwo\nthree\n```",
@@ -17,7 +18,8 @@
       "`\"ONETWOTHREE\"`",
       "All given answers are wrong."
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "section": "9"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\ns = \"Hello, World!\"\nfor char in s:\n    if char.isupper():\n        char = char.lower()\n    if char.islower():\n        char = char.upper()\n    print(char, end=\"\")\n```",
@@ -27,7 +29,8 @@
       "`hello, world!`",
       "`hELLO, wORLD!`"
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "section": "6"
   },
   {
     "question_text": "What will be the output after executing the following C code?\n\n```c\nvoid f1(int *x, int a, int b);\nint main (void){\nint x = 10, i, a = 3, b = 2;\nf1(&x, a, b);\nprintf(\"%d %d\", x, b);\nreturn 0;\n}\nvoid f1(int *x, int a, int b){\n    *x = a + b;\n    b = b + 1;\n}\n```",
@@ -37,7 +40,8 @@
       "`10 2`",
       "`5 3`"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "11"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nfun = {'A':1, 'C':3, 5:'B'}\nfun['D'] = fun.get(1,4)\nfun['A'] = fun.pop('C',6)\nfun.pop('C',50)\nprint(fun)\n```",
@@ -47,7 +51,8 @@
       "`{'A': 6, 5: 'B', 'D': 4, 'A': 3}`",
       "`{'A': 3, 5: 'B', 'D': 4}`"
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "section": "8"
   },
   {
     "question_text": "How many times will the following code fragment print \"hello\"?\n\n```c\nint i= 0;\nfor (i = 2; i<100; i = i*i)\n    printf(\"hello\");\n```",
@@ -57,7 +62,8 @@
       "`5`",
       "`2`"
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "section": "11"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nwith open(\"data.txt\",\"w\") as file:\n    file.write(\"Workstation costs 100 K$\")\n    file.write(\" determined from project budget\")\n    file.write(\"\\n budget for project is four million dollars\")\nwith open(\"data.txt\",\"r\") as file:\n    data = file.readlines()\nprint(len(data), end=\" \")\nfor line in data:\n   print(len(line.split('$')), end=\" \")\n```",
@@ -67,7 +73,8 @@
       "`3 1 2 1`",
       "`3 1 1 1`"
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "section": "9"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\ndef f1(a, b):\n    return a + b\ndef f2(a, b):\n    return f1(a , b) - f1( f1(b, a) , a)\nresult = f2(3 , 1)\nprint(result)\n```",
@@ -77,7 +84,8 @@
       "`0`",
       "It will generate syntax Error."
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "5"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\na = [1, 5, 3, 5, 6, 2]\ns = 0\nfor i in a:\n    if (i%2==0) or (i%3==0):\n        s += i\nprint(s)\n```",
@@ -87,7 +95,8 @@
       "`9`",
       "`11`"
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "section": "7"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nmat = [[1,2], [3,4,5], [6]]\nprint(mat[1][1] + mat[-1][0] - mat[0][-1])\n```",
@@ -97,7 +106,8 @@
       "`8`",
       "`6`"
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "section": "7"
   },
   {
     "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint x = 5, y = 3;\nint *p1, *p2;\np1 = &x;\np2 = &y;\n*p1 = *p1 + *p2;\ny = x + y;\nx = *p1 + *p2;\nprintf(\"%d %d\",x,y);\n```",
@@ -107,7 +117,8 @@
       "`11 19`",
       "`19 8`"
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "section": "11"
   },
   {
     "question_text": "What will be the contents of file `out.txt` after executing the following Python code?\n\n```python\nst = \"ABC\"\nf = open ( \"out.txt\" , \"w\")\nfor i in [0, 1, 2]:\n    if i == 0:\n        f.write(st[i])\n    else:\n        f.write(\",\"+st[i])\nf.close()\n```\n\nNote that \"\\n\" means writing continues on next line.",
@@ -117,7 +128,8 @@
       "`A,B,C`",
       "`A\\n,B\\n,C\\n`"
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "section": "9"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nmsg = \"Hello\"\ndef func():\n    msg = msg + \" World\"\n    print(msg)\nfunc()\n```",
@@ -127,7 +139,8 @@
       "`World`",
       "It will generate runtime error."
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "section": "5"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nword = \"Python\"\nnum = 9.3457\nprint(f'{word:*^8}{num:6.3f}')\n```",
@@ -137,7 +150,8 @@
       "`Python** 9.346`",
       "`*Python*9.3457`"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "6"
   },
   {
     "question_text": "Given the Python statement below.\n\n```python\ns = \"Hello2025\"\n```\n\nWhich of the following evaluates to False?",
@@ -147,7 +161,8 @@
       "`s[-1].isalnum()`",
       "`s.isalpha()`"
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "section": "6"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\ntry:\n    m = 0\n    print(m, end =\",\")\n    if m == 0:\n        raise ZeroDivisionError(\"Zero\")\n    print(m + 6, end =\",\")\nexcept:\n    m = 4\nfinally:\n    m = 8\nprint(m)\n```",
@@ -157,7 +172,8 @@
       "`0,4`",
       "`0,6,8`"
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "section": "10"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nd = dict(m=5, y=10, t=15)\nfor k in list(d.keys()):\n    d[k] += 3\n    if k == \"y\":\n        del d[\"m\"]\nprint(d)\n```",
@@ -167,7 +183,8 @@
       "`{'y': 13, 't': 18}`",
       "It raises KeyError."
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "section": "8"
   },
   {
     "question_text": "Given the Python statements shown below:\n\n```python\nstring1 = \"yellow\"\nstring2 = \"screaming\"\n```\n\nWhich of the following displays the word \"yelling\"?",
@@ -177,7 +194,8 @@
       "`print( string1[:3] + string2[6:-1] )`",
       "`print( string1[:4] + string2[-3:] )`"
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "section": "6"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nx = [2, 3, 4]\ny = x * 3\nodds = [n+1 for n in y if n%2 != 0]\nprint(odds)\n```",
@@ -187,7 +205,8 @@
       "`[9]`",
       "`[]`"
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "section": "7"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nmy_list = [1, 2]\nfor v in range(2):\n    my_list.insert(-1, my_list[v])\nprint(my_list)\n```",
@@ -197,7 +216,8 @@
       "`[1, 1, 0, 1]`",
       "`[1, 1, 2, 1]`"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "7"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nnums = [5, 10, 15, 20]\nx = nums.pop()\ny = nums.pop(0)\nprint(x,y,nums)\n```",
@@ -207,7 +227,8 @@
       "`20 10 [5, 15]`",
       "`15 5 [10, 20]`"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "7"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nst = 'Python'\nind = 0\nwhile ind <= len(st)//2:\n    print(st[ind:len(st)//2+ind] ,end=\" \")\n    ind += 2\n```",
@@ -217,7 +238,8 @@
       "`Pyt tho on`",
       "`Pyt tho`"
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "section": "6"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nalist = ['ics104', 'Final' , 'exam']\nm = sorted (alist, key = len )\nprint(m)\n```",
@@ -227,7 +249,8 @@
       "`['exam', 'Final', 'ics104']`",
       "`['exam', 'ics104', 'Final']`"
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "section": "7"
   },
   {
     "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint x = 5, y = 2;\ndouble z,d;\nz = x / y;\nd = (double)x / y;\nprintf(\"%.1f %.1f\", z, d);\n```",
@@ -237,7 +260,8 @@
       "`2.5 2.5`",
       "`2.5 2.0`"
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "section": "11"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nD={3.5: \"3\", 2: \"2\", 1: \"1\"}\ntry:\n    x = D[\"3\"]\n    y = int(x)\n    print(y ,end=' ')\n    print(y/0,end=' ')\nexcept ZeroDivisionError:\n    print(\"Z\")\nexcept ValueError:\n    print(\"V\")\nexcept KeyError:\n    print(\"K\")\nexcept :\n    print(\"N\")\n```",
@@ -247,7 +271,8 @@
       "`K`",
       "`N`"
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "section": "10"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\ndc = {'x':4, 'y':6, 'z':0, 'a':1, 'b':2, 'c': 6}\nx = -1\nfor key,val in dc.items():\n    if val >= x:\n        x = val\n        k = key\nprint(k, x, end=\" \")\n```",
@@ -257,7 +282,8 @@
       "`z 0`",
       "`y 6`"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "8"
   },
   {
     "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint x = 7;\nif (x > 0 || x < 5)\n   printf(\"X\");\n   printf(\"Y\");\nelse\n   print(\"W\");\n```",
@@ -267,7 +293,8 @@
       "`W`",
       "It will generate an error."
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "section": "11"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nwith open(\"a.txt\", \"w\") as f:\n    f.write(\"ics\\n104\\n251\")\n    f.write(\"Final\")\nwith open(\"a.txt\", \"r\") as f:\n    print(len(f.readlines()))\n```",
@@ -277,7 +304,8 @@
       "`2`",
       "`Error`"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "9"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nd1 = {\n  \"X1\": {\"nums1\": [1, 2, 3], \"nums2\": [4, 5]},\n  \"Y2\": {\"nums3\": [6, 7],    \"nums4\": [8, 9, 10]}\n}\nfor k1, v1 in d1.items():\n    for k2 in list(v1.keys()):\n        if sum(v1[k2]) > 6:\n            del v1[k2]\nprint(d1)\n```",
@@ -287,7 +315,8 @@
       "`{'X1': {'nums1': [1, 2, 3]}, 'Y2': {'nums3': [6, 7]}}`",
       "It raises KeyError."
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "section": "8"
   },
   {
     "question_text": "Consider the following function definition:\n\n```python\ndef calc(a, b, c=3):\n    return a + b * c\n```\n\nWhich of the following calls will generate an error?",
@@ -297,7 +326,8 @@
       "`calc (1 , a = 2)`",
       "`calc (5 , 7)`"
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "section": "5"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\ndc = {}\ninp = [('ics', 104) , ('ise', 291) , \"\" , ('coe', 292)]\ntry:\n    for item in inp:\n        if item == \"\":\n            raise ValueError('Error')\n        dc[item[0]] = item[1]\nexcept ValueError as e:\n    print(e, end = ' ')\nprint(dc)\n```",
@@ -307,7 +337,8 @@
       "`{'ics': 104, 'ise': 291}`",
       "`Error {'ics': 104, 'ise': 291}`"
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "section": "10"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nmsg = \"Learning Python Is Cool\"\ndata = msg.split()\nres = data[::-2]\nprint('_'.join(res))\n```",
@@ -317,7 +348,8 @@
       "`looC_nohtyP`",
       "`Cool_Python`"
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "section": "6"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\ncount = 10\ndef func1():\n    global count\n    count += 5\n    func2()\nprint(count,end=\" \")\ndef func2():\n    count = 20\nfunc1()\nprint(count)\n```",
@@ -327,7 +359,8 @@
       "`10 20`",
       "`10 10`"
     ],
-    "correct_index": 1
+    "correct_index": 1,
+    "section": "5"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\ntry:\n    val = 5\n    print('4.5' + 5)\n    z = val / (val-5)\n    val += 10\nexcept TypeError:\n    print('TypeError', end=' , ')\n    val += 5\nexcept ZeroDivisionError:\n    print('Divide by Zero', end=' , ')\n    val = 0\nprint(val)\n```",
@@ -337,7 +370,8 @@
       "`Divide by Zero , 0`",
       "`TypeError , 10`"
     ],
-    "correct_index": 3
+    "correct_index": 3,
+    "section": "10"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\na = [1, 2]\nb = a\na.extend( [4, 2])\nb.append(6)\nprint(a,b)\n```",
@@ -347,7 +381,8 @@
       "`[1, 2, 4, 2, 6] [1, 2, 4, 2, 6]`",
       "`[1, 2, [4, 2]] [1, 2, 6]`"
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "section": "7"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\ndef combine(a, b):\n    return a + b\nprint(combine(3, 4),end=\" \")\nprint(combine(\"3\", \"4\"), end=\" \")\nprint(combine([3], [4]))\n```",
@@ -357,7 +392,8 @@
       "`7 34 [3, 4]`",
       "`7 34 Error`"
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "section": "5"
   },
   {
     "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint i ;\nint sum = 0;\nfor (i = 1; i <= 3; i++) {\n    sum = sum + i * i;\n}\nprintf(\"%d %d\", sum, i);\n```",
@@ -367,7 +403,8 @@
       "`13 4`",
       "`13 3`"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "11"
   },
   {
     "question_text": "What will be the output after executing the following C code fragment?\n\n```c\nint x = 6;\nif (x > 3) {\n    if ((x - 2) != 4)\n        printf(\"K\");\n    else\n        printf(\"L\");\n}\nelse\n    printf(\"M\");\n    printf(\"N\");\n```",
@@ -377,7 +414,8 @@
       "`L`",
       "`MN`"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "11"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\na = [[1, 4, 6], [2, 9, 8], [7, 5, 3]]\ns = 0\nfor i in range(len(a)):\n    for j in range(len(a[i])):\n        s = s + 1\ns = s + a[i][i]\nprint(s)\n```",
@@ -387,7 +425,8 @@
       "`9`",
       "`54`"
     ],
-    "correct_index": 0
+    "correct_index": 0,
+    "section": "7"
   },
   {
     "question_text": "What will be the output of the following Python code?\n\n```python\nwords = [\"one\", \"two\", \"three\"]\nresult = words[1].join(words)\nprint (result)\n```",
@@ -397,6 +436,7 @@
       "`onetwotwotwothree`",
       "It will generate a runtime error."
     ],
-    "correct_index": 2
+    "correct_index": 2,
+    "section": "6"
   }
 ]
