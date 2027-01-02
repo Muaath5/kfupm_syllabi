@@ -39,6 +39,11 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Test exam and catalog behavior
         run: npm test
+      - name: Add unlisted pages
+        if: github.event_name != 'pull_request'
+        env:
+          STATS_PATH: ${{ secrets.STATS_PATH }}
+        run: python builder/stats.py
       - name: Configure Pages
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
@@ -47,6 +52,7 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: dist
+          retention-days: 1
 
   deploy:
     if: github.event_name != 'pull_request'
@@ -55,6 +61,7 @@ jobs:
     permissions:
       pages: write
       id-token: write
+      actions: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -62,3 +69,11 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      # The uploaded copy of the site lists every file, so remove it once it is deployed.
+      - name: Remove the uploaded site artifact
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" --jq '.artifacts[] | select(.name == "github-pages") | .id' |
+            while read -r id; do gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id"; done

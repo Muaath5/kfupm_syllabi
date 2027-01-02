@@ -1,0 +1,77 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Sections per term</title>
+<style>
+:root{color-scheme:light;--bg:#f3f4f7;--card:#fff;--text:#15181d;--muted:#545e6e;--line:#dce0e6;--solid:#2f3a4c;--on:#fff;--male:#2a78d6;--fem:#d1527a;--mer:#c98500;--l1:#2a78d6;--l2:#0f8f6f;--l3:#c98500;--l4:#3f8f1f;--l5:#6a55c8;--l6:#d14444;--l7:#d2651f}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#111215;--card:#1a1c21;--text:#e9eaee;--muted:#a6acb8;--line:#30343c;--solid:#d5dae4;--on:#14161b;--male:#5b9ee8;--fem:#e57a9c;--mer:#e0a62c;--l1:#5b9ee8;--l2:#33b594;--l3:#e0a62c;--l4:#6cbb48;--l5:#9d8cf0;--l6:#ee7070;--l7:#ee8c4a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 'IBM Plex Sans',system-ui,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:14px}h1{font-size:1.3rem;margin:0}h2{font-size:1rem;margin:0}p{margin:4px 0}.m{color:var(--muted);font-size:.85rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:12px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
+button,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 13px;min-height:36px;cursor:pointer}
+button[aria-pressed=true]{background:var(--solid);color:var(--on);border-color:var(--solid)}
+button i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;background:var(--c)}
+button[aria-pressed=false] i{opacity:.35}:focus-visible{outline:2px solid var(--male);outline-offset:2px}
+svg{display:block;width:100%;touch-action:pan-y;cursor:crosshair}svg text{fill:var(--muted);font-size:11px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 12px}.tile b{display:block;font-size:1.45rem;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:5px 6px;border-top:1px solid var(--line);text-align:right}td:first-child,th:first-child{text-align:left}
+</style></head><body><div class="w">
+<h1>Sections per term</h1><p class="m">Terms 101 to 262 without summers and summer training. Tap or hover a graph to pick a term.</p>
+<div class="row" id="levels" role="group" aria-label="Levels"></div>
+<div class="row"><button id="male" aria-pressed="true"><i style="--c:var(--male)"></i>Male</button><button id="female" aria-pressed="true"><i style="--c:var(--fem)"></i>Female</button><button id="merge" aria-pressed="false">Merge male and female</button><button id="res" aria-pressed="true">Thesis and research</button>
+<select id="from" aria-label="First term shown"><option value="101">From 101</option><option value="191">From 191, first female sections</option><option value="211">From 211</option></select></div>
+<div class="card"><h2>By level</h2><p class="m" id="h1"></p><div id="a"></div></div>
+<div class="card"><h2>Totals for the selected levels</h2><p class="m" id="h2"></p><div id="b"></div></div>
+<div class="card"><h2>Merged classes</h2><p class="m">Number of classes taught to male and female sections together.</p><div id="c"></div></div>
+<div class="row" style="justify-content:space-between"><h2 id="sel"></h2><span><button id="prev" aria-label="Previous term">‹</button> <button id="next" aria-label="Next term">›</button></span></div>
+<div class="row tiles" id="tiles"></div>
+<div class="card" style="overflow-x:auto"><table id="tbl"></table></div>
+<p class="m">A merged class is a male and a female section of the same course that share a meeting with the same days, time, building and room. Sections with no time or room listed can't be matched.</p>
+</div>
+<script>
+const D=__DATA__, ALL=Object.keys(D).sort(), $=id=>document.getElementById(id);
+const on=id=>$(id).getAttribute('aria-pressed')==='true', lv=new Set([1,2,3,4,5,6,7]);
+let sel=ALL.at(-1);
+$('levels').innerHTML=[1,2,3,4,5,6,7].map(l=>`<button data-l="${l}" aria-pressed="true"><i style="--c:var(--l${l})"></i>Level ${l}</button>`).join('')+'<button id="all">All</button><button id="ug">Levels 1–4</button>';
+const vec=(t,l)=>D[t][l][0].map((v,i)=>v+(on('res')?D[t][l][1][i]:0));
+const sum=(t,ls)=>[...ls].reduce((a,l)=>a.map((v,i)=>v+vec(t,l)[i]),[0,0,0,0,0]);
+// parts of one total: male only, female only, merged
+function parts([m,f,mm,fm,c]){const M=on('male'),F=on('female');
+  if(M&&F)return[m-mm,f-fm,on('merge')?c:mm+fm];
+  return[M?m-mm:0,F?f-fm:0,M?mm:F?fm:0]}
+const total=v=>parts(v).reduce((a,b)=>a+b,0);
+function chart(el,terms,series,stacked){
+  const W=Math.max(320,el.clientWidth),H=W<600?220:270,L=40,R=8,T=8,B=22;
+  const tops=terms.map((_,i)=>stacked?series.reduce((a,s)=>a+s.v[i],0):Math.max(0,...series.map(s=>s.v[i])));
+  const raw=Math.max(1,...tops), step=[1,2,5,10,20,50,100,200,500,1000,2000].find(s=>raw/s<=5)||5000, max=Math.ceil(raw/step)*step;
+  const dx=(W-L-R)/terms.length, x=i=>L+dx*(i+.5), y=v=>T+(H-T-B)*(1-v/max);
+  let s=`<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="Graph, values for the chosen term are listed below">`;
+  for(let v=0;v<=max;v+=step)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+  const every=Math.ceil(34/dx);terms.forEach((t,i)=>{if((terms.length-1-i)%every===0)s+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle">${t}</text>`});
+  const k=terms.indexOf(sel);s+=`<rect x="${x(k)-dx/2}" y="${T}" width="${dx}" height="${H-T-B}" fill="var(--muted)" opacity=".14"/>`;
+  if(stacked){const base=terms.map(()=>0);for(const se of series)se.v.forEach((v,i)=>{if(v)s+=`<rect x="${x(i)-dx*.38}" width="${dx*.76}" y="${y(base[i]+v)}" height="${y(base[i])-y(base[i]+v)}" fill="${se.c}"/>`;base[i]+=v})}
+  else for(const se of series){s+=`<polyline fill="none" stroke="${se.c}" stroke-width="2" points="${se.v.map((v,i)=>x(i)+','+y(v)).join(' ')}"/><circle cx="${x(k)}" cy="${y(se.v[k])}" r="3.5" fill="${se.c}"/>`}
+  el.innerHTML=s+'</svg>';
+  const svg=el.firstChild, pick=e=>{const r=svg.getBoundingClientRect(),i=Math.floor(((e.clientX-r.left)*W/r.width-L)/dx);if(terms[i]&&terms[i]!==sel){sel=terms[i];draw()}};
+  svg.onpointerdown=pick;svg.onpointermove=e=>{if(e.pointerType==='mouse')pick(e)};
+}
+function draw(){
+  const terms=ALL.filter(t=>t>=$('from').value); if(!terms.includes(sel))sel=terms.at(-1);
+  const ls=[...lv].sort(), M=on('male'),F=on('female'), merged=on('merge');
+  $('h1').textContent=!M&&!F?'Turn on Male or Female.':merged&&M&&F?'Each merged class is counted once.':M&&F?'Male and female sections, each counted.':M?'Male sections only.':'Female sections only.';
+  $('h2').textContent=merged&&M&&F?'Bars: male only, female only and merged classes counted once.':'Bars: sections on their own, and sections that are part of a merged class.';
+  chart($('a'),terms,ls.map(l=>({c:`var(--l${l})`,v:terms.map(t=>total(vec(t,l)))})));
+  const p=terms.map(t=>parts(sum(t,ls)));
+  chart($('b'),terms,[['var(--male)',0],['var(--fem)',1],['var(--mer)',2]].map(([c,i])=>({c,v:p.map(a=>a[i])})),true);
+  chart($('c'),terms,[{c:'var(--mer)',v:terms.map(t=>sum(t,ls)[4])}]);
+  const v=sum(sel,ls), q=parts(v);
+  $('sel').textContent='Term '+sel;
+  $('tiles').innerHTML=[['Total',total(v)],...(M?[['Male only',q[0]]]:[]),...(F?[['Female only',q[1]]]:[]),['Merged classes',v[4]],['Sections inside them',v[2]+v[3]]].map(([n,x])=>`<div class="tile"><span class="m">${n}</span><b>${x.toLocaleString()}</b></div>`).join('');
+  $('tbl').innerHTML='<tr><th>Level</th><th>Male</th><th>Female</th><th>Merged classes</th><th>Total shown</th></tr>'+ls.map(l=>{const v=vec(sel,l);return `<tr><td>Level ${l}</td><td>${M?v[0]:'–'}</td><td>${F?v[1]:'–'}</td><td>${v[4]}</td><td>${total(v)}</td></tr>`}).join('');
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.l){const l=+b.dataset.l;lv.has(l)?lv.delete(l):lv.add(l)}
+  else if(b.id==='all'||b.id==='ug'){lv.clear();(b.id==='all'?[1,2,3,4,5,6,7]:[1,2,3,4]).forEach(l=>lv.add(l))}
+  else if(b.id==='prev'||b.id==='next'){const t=ALL.filter(t=>t>=$('from').value);sel=t[Math.max(0,Math.min(t.length-1,t.indexOf(sel)+(b.id==='next'?1:-1)))]}
+  else b.setAttribute('aria-pressed',!on(b.id));
+  document.querySelectorAll('[data-l]').forEach(x=>x.setAttribute('aria-pressed',lv.has(+x.dataset.l)));draw()});
+$('from').onchange=draw;let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;draw()}});draw();
+</script></body></html>

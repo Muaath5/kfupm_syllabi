@@ -16,6 +16,7 @@ from pathlib import Path, PurePosixPath
 from urllib.parse import quote, urlencode, urlsplit, unquote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import planner
 import instructors  # noqa: E402
 import mdlite  # noqa: E402
 import seo  # noqa: E402
@@ -1637,8 +1638,10 @@ def navigation(page, site, base):
 
     instructors_link = link('instructors', base + 'instructors/', 'Instructors') if site.get('has_instructors') else ''
     courses = link('catalog', base or './', 'Courses')
-    top = courses + instructors_link + link('compare', base + 'compare/', 'Compare majors')
+    planner_link = link('planner', base + 'planner/', 'Schedule planner')
+    top = courses + instructors_link + planner_link + link('compare', base + 'compare/', 'Compare majors')
     menu = ''.join((
+        link('planner', base + 'planner/', 'Schedule planner', ' class="menu-phone"'),
         link('compare', base + 'compare/', 'Compare majors', ' class="menu-phone"'),
         link('saved', base + 'saved/', 'Saved'),
         link('mistakes', base + 'mistakes/', 'Mistakes', ' hidden data-needs-mistakes'),
@@ -1654,15 +1657,19 @@ def navigation(page, site, base):
     return top, menu, tabs
 
 
+def analytics_tag(site):
+    if not (ga := site.get('google_analytics_id')):
+        return ''
+    return f'<script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{ga}");</script>'
+
+
 def shell(root, assets, page, title, content, site, base='', data=None, canonical='', desc=None, noindex=False, crumbs=None, nodes=()):
     canonical = site['url'].rstrip('/') + '/' + canonical
     desc = desc or site['description']
     metadata = seo.graph(site, page=page, title=title, description=desc, url=canonical, crumbs=crumbs, nodes=nodes)
     if crumbs and len(crumbs) > 1:
         content = seo.crumbs_html(crumbs, base) + content
-    analytics = ''
-    if ga := site.get('google_analytics_id'):
-        analytics = f'<script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag("js",new Date());gtag("config","{ga}");</script>'
+    analytics = analytics_tag(site)
     verification = f'<meta name="google-site-verification" content="{escape(site["google_site_verification"])}">' if site.get('google_site_verification') else ''
     scripts = ''
     if page == 'exam-static':
@@ -1922,6 +1929,11 @@ def build(root=ROOT):
             nodes=[{'@type':'CollectionPage','@id':f'{site_url}majors/{major["id"]}/#page','name':f'{major["title"]} degree plan','url':f'{site_url}majors/{major["id"]}/','description':body_desc,
                     'mainEntity':item_list(named, site_url)}]),encoding='utf-8')
         sitemap.append((f'majors/{major["id"]}/', data_date))
+    (output/'planner').mkdir()
+    (output/'planner/index.html').write_text(planner.page(root, site, departments, analytics_tag(site), json_script(seo.graph(
+        site, page='planner', title='Schedule Planner', description='Build KFUPM schedules from registrar sections.',
+        url=site['url'].rstrip('/') + '/planner/', crumbs=None, nodes=()))), encoding='utf-8')
+    sitemap.append(('planner/', data_date))
     entries = ''.join(f'<url><loc>{escape(site_url + path)}</loc>{f"<lastmod>{date}</lastmod>" if date else ""}</url>' for path, date in sitemap)
     (output/'search-index.json').write_text(json.dumps([[course['code'], course['title'], f'courses/{cid}/'] for cid, course in sorted(courses.items())]
         + [['', person['name'], f'instructors/{slug}/'] for slug, person in directory.people.items()], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
