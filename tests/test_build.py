@@ -181,21 +181,12 @@ class BuildTests(unittest.TestCase):
         self.assertEqual([item['file'] for item in self.courses['ics202']['resources']['quizzes']],
                          [f'quizzes/261_Quiz{n}.pdf' for n in range(1, 6)])
 
-    def test_ics202_slides_zip_is_built_from_archived_pdfs(self):
-        import zipfile
-        slides = self.courses['ics202']['resources']['slides']
-        self.assertEqual(slides[0]['zip_of'], 'slides/261')
-        self.assertEqual(len(slides), 15)
-        folder = ROOT / 'archive' / 'courses' / 'ics' / '202' / 'slides' / '261'
-        self.assertFalse((ROOT / 'archive' / 'courses' / 'ics' / '202' / slides[0]['file']).exists())
-        target = Path(tempfile.mkdtemp()) / 'out.zip'
-        build.write_zip(folder, target)
-        first = target.read_bytes()
-        build.write_zip(folder, target)
-        self.assertEqual(first, target.read_bytes(), 'the ZIP is deterministic')
-        with zipfile.ZipFile(target) as archive:
-            self.assertEqual(sorted(archive.namelist()), sorted(path.name for path in folder.iterdir()))
-            self.assertEqual(archive.testzip(), None)
+    def test_downloads_are_named_after_course_term_and_kind(self):
+        name = build.download_name
+        self.assertEqual(name('ics104', 'syllabi/261.pdf'), 'ICS104_261_Syllabus_MKA.pdf')
+        self.assertEqual(name('coe202', 'old_exams/242_midterm_solution.pdf'), 'COE202_242_Midterm_Solved_MKA.pdf')
+        self.assertEqual(name('ics202', 'slides/261/261_ICS202_13_Graphs.pdf'), 'ICS202_261_13_Graphs_MKA.pdf')
+        self.assertEqual(len(self.courses['ics202']['resources']['slides']), 14)
 
     def test_letter_referencing_options_are_marked_no_shuffle(self):
         import json, re
@@ -250,7 +241,8 @@ class BuildTests(unittest.TestCase):
         output = ROOT/'dist/courses'
         original = output/'coe202/syllabi/261_lab.pdf'
         copy = output/'coe203/syllabi/261.pdf'
-        self.assertEqual(original.read_bytes(), copy.read_bytes())
+        self.assertEqual((ROOT/'archive/courses/coe/202/syllabi/261_lab.pdf').read_bytes(), (ROOT/'archive/courses/coe/203/syllabi/261.pdf').read_bytes())
+        self.assertTrue(original.is_file() and copy.is_file())
         self.assertEqual(self.courses['coe203']['linked_lectures'], ['coe202'])
         self.assertIn('bioe202', self.courses['bioe201']['linked_courses'])
         self.assertFalse(self.courses['bioe202']['syllabi'])

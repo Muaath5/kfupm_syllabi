@@ -274,6 +274,7 @@
           <label><span>Name</span><input id="pf-name" maxlength="40" autocomplete="given-name" value="${escape(profile.name || '')}"></label>
           <label><span>Batch</span><input id="pf-entry" inputmode="numeric" maxlength="3" placeholder="251" value="${escape(profile.entryTerm || '')}"></label>
           <label><span>Major</span><select id="pf-major"><option value="">Choose</option>${majors.map(item => `<option value="${item.id}" ${item.id === profile.major ? 'selected' : ''}>${escape(item.title)}</option>`).join('')}</select></label>
+          <label><span>Sections</span><select id="pf-gender"><option value="">Choose</option><option value="male" ${profile.gender === 'male' ? 'selected' : ''}>Male</option><option value="female" ${profile.gender === 'female' ? 'selected' : ''}>Female</option></select></label>
           <label id="pf-plan-row" ${major && major.plans.length > 1 ? '' : 'hidden'}><span>Plan</span><select id="pf-plan">${(major?.plans || []).map(id => `<option value="${id}" ${id === plan()?.id ? 'selected' : ''}>${escape(plans[id].option)}</option>`).join('')}</select></label>
           <label><span>Semester</span><select id="pf-semester"><option value="">Choose</option>${[1, 2, 3, 4, 5, 6, 7, 8].map(n => `<option value="${n}" ${Number(profile.semester) === n ? 'selected' : ''}>${n} · ${semesterLabel(n)}</option>`).join('')}</select></label>
         </div>
@@ -281,6 +282,7 @@
       </form><div id="pf-plan-view"></div>`;
       document.getElementById('profile-form').onsubmit = event => event.preventDefault();
       document.getElementById('pf-name').onchange = event => save({name: event.target.value.trim()});
+      document.getElementById('pf-gender').onchange = event => { save({gender: event.target.value}); };
       document.getElementById('pf-major').onchange = event => { save({major: event.target.value, plan: '', passed: undefined}); render(); };
       const planSelect = document.getElementById('pf-plan');
       if (planSelect) planSelect.onchange = event => { save({plan: event.target.value}); render(); };

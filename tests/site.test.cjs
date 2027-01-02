@@ -59,7 +59,7 @@ const practicePage='courses/ics108/exam/index.html';
   site.close();
 
   site=await open('courses/ias111/index.html');
-  assert.equal(site.d.querySelector('a[download="IAS111_261.pdf"]').textContent,'Syllabus (261)');
+  assert.equal(site.d.querySelector('a[download="IAS111_261_Syllabus_MKA.pdf"]').textContent,'Syllabus (261)');
   assert.equal(site.d.querySelectorAll('#exams article.filter-row').length,14);
   assert.equal(site.d.querySelectorAll('#exams article.filter-row .exam-actions > .primary').length,14);
   assert.ok([...site.d.querySelectorAll('#exams article .meta')].every(p=>p.textContent.includes('45 min')));
@@ -71,7 +71,7 @@ const practicePage='courses/ics108/exam/index.html';
   site.close();
 
   site=await open('courses/ias121/index.html');
-  assert.equal(site.d.querySelector('a[download="IAS121_261.pdf"]').textContent,'Syllabus (261)');
+  assert.equal(site.d.querySelector('a[download="IAS121_261_Syllabus_MKA.pdf"]').textContent,'Syllabus (261)');
   assert.equal(site.d.querySelectorAll('#exams article.filter-row').length,32);
   assert.equal(site.d.querySelectorAll('#exams article.filter-row .exam-actions > .primary').length,32);
   assert.ok([...site.d.querySelectorAll('#exams article .meta')].every(p=>p.textContent.includes('45 min')));
@@ -139,7 +139,7 @@ const practicePage='courses/ics108/exam/index.html';
   assert.match(site.d.querySelector('#books').textContent,/Absolute Java/);
   assert.ok(site.d.querySelector('a[href="statistics/"]'));
   assert.ok(site.d.querySelector('#overview #syllabus-history'));
-  assert.equal(site.d.querySelector('#syllabus-252 a[download]').download,'ICS108_252.pdf');
+  assert.equal(site.d.querySelector('#syllabus-252 a[download]').download,'ICS108_252_Syllabus_MKA.pdf');
   assert.ok(site.d.querySelector('#archive-notes .file-row'));
   assert.equal(site.d.querySelector('#course-resource-nav a[href="#overview"]').getAttribute('aria-current'),'location');
   site.d.querySelector('#course-resource-nav a[href="#exams"]').click();
@@ -216,14 +216,14 @@ const practicePage='courses/ics108/exam/index.html';
   site.close();
 
   site=await open('courses/coe202/index.html');
-  const labSyllabus=site.d.querySelector('.course-intro .card-actions a[download="COE203_261.pdf"]');
+  const labSyllabus=site.d.querySelector('.course-intro .card-actions a[download="COE203_261_Syllabus_MKA.pdf"]');
   assert.equal(labSyllabus.textContent,'Linked Course Syllabus (261)');
   assert.match(labSyllabus.href,/courses\/coe203\/syllabi\/261\.pdf$/);
   assert.ok(site.d.querySelector('#overview a[href="../../courses/coe203/"]'));
   site.close();
 
   site=await open('courses/coe203/index.html');
-  assert.equal(site.d.querySelector('.course-intro a[download="COE203_261.pdf"]').textContent,'Syllabus (261)');
+  assert.equal(site.d.querySelector('.course-intro a[download="COE203_261_Syllabus_MKA.pdf"]').textContent,'Syllabus (261)');
   assert.ok(site.d.querySelector('#overview a[href="../../courses/coe202/"]'));
   site.close();
 
@@ -336,7 +336,7 @@ const practicePage='courses/ics108/exam/index.html';
 
   site=await open(practicePage,{query:'?exam=252-final'});
   const examSyllabus=site.d.querySelector('.exam-references a[download]');
-  assert.equal(examSyllabus.download,'ICS108_252.pdf');
+  assert.equal(examSyllabus.download,'ICS108_252_Syllabus_MKA.pdf');
   assert.equal(examSyllabus.textContent,'Syllabus (252)');
   site.close();
 

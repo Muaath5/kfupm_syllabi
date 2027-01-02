@@ -13,7 +13,7 @@ import sys
 import unicodedata
 from collections import defaultdict
 from pathlib import Path, PurePosixPath
-from urllib.parse import quote, urlencode, urlsplit
+from urllib.parse import quote, urlencode, urlsplit, unquote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import instructors  # noqa: E402
@@ -119,16 +119,33 @@ def slug(value):
     return re.sub(r'[^a-z0-9]+', '-', value.lower()).strip('-')
 
 
-def write_zip(folder, target):
-    """Deterministic ZIP of the files directly inside folder (PDFs are already compressed)."""
-    import zipfile
-    target.parent.mkdir(parents=True, exist_ok=True)
-    with zipfile.ZipFile(target, 'w', zipfile.ZIP_STORED) as archive:
-        for member in sorted(path for path in folder.iterdir() if path.is_file() and not path.name.startswith('.')):
-            info = zipfile.ZipInfo(member.name, date_time=(2026, 1, 1, 0, 0, 0))
-            info.compress_type = zipfile.ZIP_STORED
-            info.external_attr = 0o644 << 16
-            archive.writestr(info, member.read_bytes())
+def stamp_pdfs(folder, site_url):
+    """Mark every published PDF copy with hidden metadata. Archived originals are not touched."""
+    try:
+        import pikepdf
+    except ImportError:
+        print('WARNING: pikepdf is not installed, so published PDFs are not marked (pip install -r requirements.txt)')
+        return
+    skipped = []
+    for path in sorted(folder.rglob('*.pdf')):
+        relative = path.relative_to(folder).as_posix()
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()[:12]
+        temporary = path.with_name(path.name + '.tmp')
+        try:
+            with pikepdf.open(path) as pdf:
+                if pdf.is_encrypted:
+                    skipped.append(relative)
+                    continue
+                pdf.docinfo['/MKASource'] = site_url
+                pdf.docinfo['/MKAFile'] = relative
+                pdf.docinfo['/MKAID'] = digest
+                pdf.save(temporary, deterministic_id=True)
+            temporary.replace(path)
+        except pikepdf.PdfError:
+            temporary.unlink(missing_ok=True)
+            skipped.append(relative)
+    if skipped:
+        print(f'WARNING: {len(skipped)} PDFs could not be marked: {", ".join(skipped[:10])}')
 
 
 def course_file_url(cid, path):
@@ -139,8 +156,34 @@ def archive_course_dir(root, cid):
     return root/'archive'/'courses'/cid[:-3]/cid[-3:]
 
 
+def download_name(cid, path, term=None):
+    """Name a downloaded copy gets, e.g. COE202_242_Midterm_Solved_MKA.pdf."""
+    relative = PurePosixPath(path)
+    folder = relative.parts[0]
+    code = cid.upper()
+    stem = re.sub(re.escape(cid), ' ', relative.stem, flags=re.IGNORECASE)
+    found = re.search(r'(?<!\d)(\d{2}[123])(?!\d)', stem)
+    if found:
+        term, stem = found[1], stem[:found.start()] + stem[found.end():]
+    words = [word for word in re.split(r'[\s_\-]+', stem) if word]
+    renamed = {'solution': 'Solved', 'solved': 'Solved', 'key': 'Key', 'source': 'Original', 'paper': ''}
+    words = [renamed.get(word.lower(), word[:1].upper() + word[1:]) for word in words]
+    words = [part.replace('-', '').title() for part in relative.parts[1:-1] if part.startswith('part-')] + words
+    if folder == 'syllabi':
+        words.append('Syllabus')
+    parts = [code, str(term or ''), *words, 'MKA']
+    return '_'.join(part for part in parts if part) + relative.suffix.lower()
+
+
+def named_download(url, term=None):
+    match = re.search(r'courses/([a-z]+\d{3}[a-z]?)/(.+)$', url)
+    return download_name(match[1], unquote(match[2]), term) if match else True
+
+
 def action(url, label, download: bool | str = False, primary=False, *, course_code=None):
     classes = 'button primary' if primary else 'button quiet'
+    if download is True:
+        download = named_download(url)
     target = ' download' if download else ''
     if isinstance(download, str):
         target = f' download="{escape(download)}"'
@@ -346,14 +389,6 @@ def discover_course(root, cid, course):
 
 
 def check_link(folder, record, label, optional=False):
-    if 'zip_of' in record:
-        # A ZIP built from a folder of archived files; it is created in dist at build time.
-        require(isinstance(record.get('file'), str) and record['file'].endswith('.zip') and not record['file'].startswith('/'),
-                f'{label}: zip_of needs a "file" ending in .zip')
-        members = sorted(path for path in file_path(folder, record['zip_of'], directory=True).iterdir() if path.is_file())
-        require(members, f'{label}: zip_of folder {record["zip_of"]!r} has no files')
-        require(not (folder/record['file']).exists(), f'{label}: {record["file"]} is generated; remove the stored copy')
-        return
     if 'file' in record:
         file_path(folder, record['file'])
     if 'url' in record:
@@ -410,7 +445,7 @@ def course_resources(root, cid, course):
             seen.add(row['anchor'])
             normalized.append(row)
         if normalized:
-            output[key] = sorted(normalized, key=lambda row: (-max(row.get('terms', []) or [row.get('term', 0)]), 'zip_of' not in row, row['title'].casefold()))
+            output[key] = sorted(normalized, key=lambda row: (-max(row.get('terms', []) or [row.get('term', 0)]), row['title'].casefold()))
     standard = course.get('grading_standard', {})
     bounds = list(standard.values()) if isinstance(standard, dict) else [None]
     require(all(numeric(bound) and 0 <= bound <= 100 for bound in bounds) and bounds == sorted(bounds, reverse=True)
@@ -588,7 +623,7 @@ def source_link(course):
 
 
 def syllabus_download_name(cid, item):
-    return f'{cid.upper()}_{PurePosixPath(item["file"]).name}'
+    return download_name(cid, item['file'], item.get('term'))
 
 
 def syllabus_label(item):
@@ -616,10 +651,10 @@ def syllabus_buttons(cid, items, base, latest=False, placeholder=False):
     return ''.join(buttons)
 
 
-def local_link(cid, base, record, title):
+def local_link(cid, base, record, title, term=None):
     links = []
     if 'file' in record:
-        links.append(action(base + course_file_url(cid, record['file']), title, download=True))
+        links.append(action(base + course_file_url(cid, record['file']), title, download=download_name(cid, record['file'], record.get('term') or term)))
     if 'url' in record:
         links.append(action(record['url'], 'Open link' if links else title))
     return ''.join(links)
@@ -639,9 +674,9 @@ def resource_row(cid, base, key, entry):
     if key in {'projects', 'lab_reports'}:
         for index, file in enumerate(entry.get('requirements', []), 1):
             label = 'Requirements' if index == 1 else Path(file).name
-            links.append(action(base + course_file_url(cid, file), label, download=True))
+            links.append(action(base + course_file_url(cid, file), label, download=download_name(cid, file, entry.get('term'))))
         for sample in entry.get('samples', []):
-            links.append(local_link(cid, base, sample, sample.get('title') or f'Sample by {sample["author"]}'))
+            links.append(local_link(cid, base, sample, sample.get('title') or f'Sample by {sample["author"]}', entry.get('term')))
     detail = ' · '.join(escape(item) for item in metadata if item)
     return f'<article class="file-row filter-row" id="{entry["anchor"]}" data-terms="{" ".join(map(str, terms))}"><div><h3>{title}</h3>{f"<p class=meta>{detail}</p>" if detail else ""}</div><div class="file-actions">{"".join(links)}</div></article>'
 
@@ -1569,7 +1604,7 @@ def exam_static_page(root, course, exam, base):
     pdfs = []
     for fmt, label in [('paper', 'Exam PDF'), ('source', 'Original PDF'), ('solution', 'Solution PDF')]:
         if fmt in exam['files']:
-            pdfs.append(f'<a class="button quiet" href="{base}{course_file_url(cid, exam["files"][fmt]["file"])}" download>{label}</a>')
+            pdfs.append(f'<a class="button quiet" href="{base}{course_file_url(cid, exam["files"][fmt]["file"])}" download="{download_name(cid, exam["files"][fmt]["file"])}">{label}</a>')
     description = seo.trim(f'{course["code"]} {exam["title"]}: {seo.plural(total, "question")} with answers from the KFUPM old exam archive. Read them here or practice interactively.', 158)
     content = (f'<section class="page-intro"><h1>{course["code"]} {escape(exam["title"])} questions and answers</h1><p>{escape(description)}</p>'
                f'<div class="card-actions"><a class="button primary" href="../../exam/?{escape(urlencode({"exam": key, "format": first}))}">Practice this old exam</a>{"".join(pdfs)}<a class="button quiet" href="../">All {course["code"]} exams</a></div></section>{"".join(sections)}')
@@ -1784,10 +1819,6 @@ def build(root=ROOT):
             shutil.copytree(source, path, ignore=shutil.ignore_patterns('.*','__pycache__'))
         else:
             path.mkdir(parents=True)
-        for rows in course['resources'].values():
-            for row in rows:
-                if 'zip_of' in row:
-                    write_zip(source/row['zip_of'], path/row['file'])
         extra = course_extra(cid, plans, opens, current, checked, offerings, current_sections, history, directory)
         content = course_page(course, courses, extra)
         title = course['code']+' · '+course['title']
@@ -1895,6 +1926,7 @@ def build(root=ROOT):
     (output/'search-index.json').write_text(json.dumps([[course['code'], course['title'], f'courses/{cid}/'] for cid, course in sorted(courses.items())]
         + [['', person['name'], f'instructors/{slug}/'] for slug, person in directory.people.items()], ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     (output/'majors.json').write_text(json.dumps({'current_term': current_term(courses, site), 'majors': [{'id': major['id'], 'title': major['title']} for major in majors]}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    stamp_pdfs(output/'courses', site_url)
     shutil.copyfile(output/'assets'/'favicon.ico', output/'favicon.ico')
     stamp = hashlib.sha256(''.join(sorted(assets.values())).encode()).hexdigest()[:12]
     (output/'sw.js').write_text(service_worker(root, assets, stamp), encoding='utf-8')

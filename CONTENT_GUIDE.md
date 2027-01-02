@@ -148,9 +148,13 @@ The leading numeric component of a `section` such as `7.8` identifies chapter `7
 
 The timed viewer saves an absolute deadline, answer choices, and option order in the same browser. It grades on submission or expiry. Model-solution printing puts the correct answer first. Position-dependent options retain their source labels in print and their source order during the exam. This keeps answers such as “Both A and C” tied to the original labels.
 
-## Slides and ZIP downloads
+## Slides
 
-Store slides in the course folder, for example `slides/261/`, and list each file as a `slides` entry with `term`, `title` and `file`. To offer the whole folder as one download, add an entry with `"zip_of": "slides/261"` and a `"file"` that ends in `.zip` (for example `slides/261_ICS202_slides.zip`). The builder creates that ZIP in the published site from the files in the folder. Do not commit the ZIP itself. Prefix titles with the lecture number (`01 — Review`) so they sort in order.
+Store slides in the course folder, for example `slides/261/`, and list each file as a `slides` entry with `term`, `title` and `file`. Prefix titles with the lecture number (`01 — Review`) so they sort in order. There are no ZIP bundles.
+
+## Downloaded file names
+
+The builder names downloads like `COE202_242_Midterm_Solved_MKA.pdf` and writes `MKASource`, `MKAFile` and `MKAID` into each published PDF. Archived originals are not changed.
 
 ## Student-collected grade cutoffs
 

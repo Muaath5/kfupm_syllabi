@@ -814,13 +814,6 @@
           "projects/261/requirements.pdf",
           "projects/261/report-rubric.pdf"
         ]
-      },
-      {
-        "id": "coe292-drive-drive-253-code-for-the-project-data-as-excel-file",
-        "term": 253,
-        "title": "Project · Data as Excel File (253)",
-        "file": "drive/253/code-for-the-project/data-as-excel-file.zip",
-        "zip_of": "drive/253/code-for-the-project/data-as-excel-file"
       }
     ],
     "other_resources": [
@@ -885,20 +878,111 @@
         "file": "drive/253/00-syllabus/t253-coe-292-syllabus.pdf"
       },
       {
-        "id": "coe292-drive-drive-253-06-code",
         "term": 253,
-        "title": "Code (253)",
-        "file": "drive/253/06-code.zip",
-        "zip_of": "drive/253/06-code"
+        "title": "Code · cnn-digitsrecognition.ipynb",
+        "file": "drive/253/06-code/cnn-digitsrecognition.ipynb"
+      },
+      {
+        "term": 253,
+        "title": "Code · cnn-fashionmnist.ipynb",
+        "file": "drive/253/06-code/cnn-fashionmnist.ipynb"
+      },
+      {
+        "term": 253,
+        "title": "Code · iris.csv",
+        "file": "drive/253/06-code/iris.csv"
+      },
+      {
+        "term": 253,
+        "title": "Code · knn-v2.ipynb",
+        "file": "drive/253/06-code/knn-v2.ipynb"
+      },
+      {
+        "term": 253,
+        "title": "Code · nncircle.ipynb",
+        "file": "drive/253/06-code/nncircle.ipynb"
+      },
+      {
+        "term": 253,
+        "title": "Code · perceptron-v2.ipynb",
+        "file": "drive/253/06-code/perceptron-v2.ipynb"
+      },
+      {
+        "term": 253,
+        "title": "Code · recipes-muffins-cupcakes.csv",
+        "file": "drive/253/06-code/recipes-muffins-cupcakes.csv"
+      },
+      {
+        "term": 253,
+        "title": "Code · svm-v2.ipynb",
+        "file": "drive/253/06-code/svm-v2.ipynb"
+      },
+      {
+        "term": 253,
+        "title": "Project · Data as Excel File · banknotes.csv",
+        "file": "drive/253/code-for-the-project/data-as-excel-file/banknotes.csv"
+      },
+      {
+        "term": 253,
+        "title": "Project · Data as Excel File · knn-for-data-in-excell-file.ipynb",
+        "file": "drive/253/code-for-the-project/data-as-excel-file/knn-for-data-in-excell-file.ipynb"
+      },
+      {
+        "term": 253,
+        "title": "Project · Data as Excel File · mlp-for-data-in-excell-file-2-classes-0-and-1.ipynb",
+        "file": "drive/253/code-for-the-project/data-as-excel-file/mlp-for-data-in-excell-file-2-classes-0-and-1.ipynb"
+      },
+      {
+        "term": 253,
+        "title": "Project · Data as Excel File · mlp-for-data-in-excell-file-2-or-more-classes-categorical.ipynb",
+        "file": "drive/253/code-for-the-project/data-as-excel-file/mlp-for-data-in-excell-file-2-or-more-classes-categorical.ipynb"
+      },
+      {
+        "term": 253,
+        "title": "Project · Data as Excel File · svm-for-data-in-excell-file.ipynb",
+        "file": "drive/253/code-for-the-project/data-as-excel-file/svm-for-data-in-excell-file.ipynb"
       }
     ],
     "slides": [
       {
-        "id": "coe292-drive-drive-253-01-my-slides",
         "term": 253,
-        "title": "Coordinator slides (253)",
-        "file": "drive/253/01-my-slides.zip",
-        "zip_of": "drive/253/01-my-slides"
+        "title": "Coordinator slides · 253coe292-topic-01-introduction.pdf",
+        "file": "drive/253/01-my-slides/253coe292-topic-01-introduction.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Coordinator slides · 253coe292-topic-02-gool-trees.pdf",
+        "file": "drive/253/01-my-slides/253coe292-topic-02-gool-trees.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Coordinator slides · 253coe292-topic-03-machine-learning.pdf",
+        "file": "drive/253/01-my-slides/253coe292-topic-03-machine-learning.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Coordinator slides · 253coe292-topic-04-ann-part1.pdf",
+        "file": "drive/253/01-my-slides/253coe292-topic-04-ann-part1.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Coordinator slides · 253coe292-topic-04-ann-part2.pdf",
+        "file": "drive/253/01-my-slides/253coe292-topic-04-ann-part2.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Coordinator slides · 253coe292-topic-05-computer-vision.pdf",
+        "file": "drive/253/01-my-slides/253coe292-topic-05-computer-vision.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Coordinator slides · 253coe292-topic-06-search.pdf",
+        "file": "drive/253/01-my-slides/253coe292-topic-06-search.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Coordinator slides · 253coe292-topic-07-csp.pdf",
+        "file": "drive/253/01-my-slides/253coe292-topic-07-csp.pdf"
       },
       {
         "id": "coe292-drive-drive-253-02-departmment-slides-topic-1-introdcution",
@@ -919,18 +1003,54 @@
         "file": "drive/253/02-departmment-slides/topic-3-machine-learning/topic-3-ml.pdf"
       },
       {
-        "id": "coe292-drive-drive-253-02-departmment-slides-topic-4-neural-networks",
         "term": 253,
-        "title": "Department Slides · Topic 4 Neural Networks (253)",
-        "file": "drive/253/02-departmment-slides/topic-4-neural-networks.zip",
-        "zip_of": "drive/253/02-departmment-slides/topic-4-neural-networks"
+        "title": "Department Slides · Topic 4 Neural Networks · topic-4-part1-multilayer-perceptron-v2.pptx",
+        "file": "drive/253/02-departmment-slides/topic-4-neural-networks/topic-4-part1-multilayer-perceptron-v2.pptx"
       },
       {
-        "id": "coe292-drive-drive-253-04-summary-slides",
         "term": 253,
-        "title": "Summary Slides (253)",
-        "file": "drive/253/04-summary-slides.zip",
-        "zip_of": "drive/253/04-summary-slides"
+        "title": "Department Slides · Topic 4 Neural Networks · topic-4-part2-nn-learning.pptx",
+        "file": "drive/253/02-departmment-slides/topic-4-neural-networks/topic-4-part2-nn-learning.pptx"
+      },
+      {
+        "term": 253,
+        "title": "Summary Slides · 251coe292-topic-01-introduction-summary.pdf",
+        "file": "drive/253/04-summary-slides/251coe292-topic-01-introduction-summary.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Summary Slides · 251coe292-topic-02-gool-trees-summary.pdf",
+        "file": "drive/253/04-summary-slides/251coe292-topic-02-gool-trees-summary.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Summary Slides · 251coe292-topic-03-machine-learning-summary.pdf",
+        "file": "drive/253/04-summary-slides/251coe292-topic-03-machine-learning-summary.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Summary Slides · 251coe292-topic-04-ann-part1-summary.pdf",
+        "file": "drive/253/04-summary-slides/251coe292-topic-04-ann-part1-summary.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Summary Slides · 251coe292-topic-04-ann-part2-summary.pdf",
+        "file": "drive/253/04-summary-slides/251coe292-topic-04-ann-part2-summary.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Summary Slides · 251coe292-topic-05-computer-vision-summary.pdf",
+        "file": "drive/253/04-summary-slides/251coe292-topic-05-computer-vision-summary.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Summary Slides · 251coe292-topic-06-search-summary.pdf",
+        "file": "drive/253/04-summary-slides/251coe292-topic-06-search-summary.pdf"
+      },
+      {
+        "term": 253,
+        "title": "Summary Slides · 251coe292-topic-07-csp-summary.pdf",
+        "file": "drive/253/04-summary-slides/251coe292-topic-07-csp-summary.pdf"
       }
     ],
     "archive_notes": [
@@ -2226,12 +2346,6 @@
       }
     ],
     "slides": [
-      {
-        "term": 261,
-        "title": "All lecture slides (ZIP)",
-        "zip_of": "slides/261",
-        "file": "slides/261_ICS202_slides.zip"
-      },
       {
         "term": 261,
         "title": "01 — Review",
@@ -5177,12 +5291,6 @@
       }
     ],
     "slides": [
-      {
-        "term": 251,
-        "title": "All lecture slides (ZIP)",
-        "zip_of": "slides/251",
-        "file": "slides/251_SWE206_slides.zip"
-      },
       {
         "term": 251,
         "title": "01 — Introduction",
@@ -10054,12 +10162,6 @@
     "description": "Introduces binary analysis, software vulnerability assessment, and defensive mitigations for low-level software.",
     "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ICS480",
     "slides": [
-      {
-        "term": 261,
-        "title": "All lecture slides (ZIP)",
-        "zip_of": "slides/261",
-        "file": "slides/261_ICS480_slides.zip"
-      },
       {
         "term": 261,
         "title": "01 — Course introduction",

@@ -68,6 +68,7 @@
       <label><span>Name</span><input name="name" autocomplete="given-name" maxlength="40" value="${escape(profile.name || '')}" required></label>
       <label><span>Batch</span><input name="batch" inputmode="numeric" maxlength="3" placeholder="251" value="${escape(profile.entryTerm || '')}" required><small>The term you started, like 251</small></label>
       <label><span>Major</span><select name="major" required><option value="">Choose your major</option>${(info?.majors || []).map(major => `<option value="${escape(major.id)}" ${major.id === profile.major ? 'selected' : ''}>${escape(major.title)}</option>`).join('')}</select></label>
+      <label><span>Sections</span><select name="gender" required><option value="">Male or female</option><option value="male" ${profile.gender === 'male' ? 'selected' : ''}>Male</option><option value="female" ${profile.gender === 'female' ? 'selected' : ''}>Female</option></select></label>
       <p class="notice" role="alert" hidden></p>
       <div class="card-actions"><button type="submit" class="button primary">Continue</button><button type="button" class="button quiet" data-cancel>Cancel</button></div>`;
     const dialog = UI.modal({title: 'Log in', body: form});
@@ -83,8 +84,10 @@
       if (!name) return fail('Enter your name.');
       if (!/^\d{2}[123]$/.test(batch)) return fail('Batch is a three-digit term code such as 251.');
       if (!major) return fail('Choose your major.');
+      const gender = form.elements.gender.value;
+      if (!gender) return fail('Choose male or female sections.');
       const semester = UI.suggestSemester(batch, info.current_term);
-      store.setProfile({name, entryTerm: batch, major, plan: '', passed: undefined, ...(semester ? {semester} : {})});
+      store.setProfile({name, entryTerm: batch, major, gender, plan: '', passed: undefined, ...(semester ? {semester} : {})});
       location.href = abs('profile/');
     };
     return dialog;

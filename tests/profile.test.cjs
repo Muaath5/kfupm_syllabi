@@ -117,10 +117,14 @@ const inDays=days=>{const d=new Date();d.setDate(d.getDate()+days);return iso(d)
   const form2=site.d.querySelector('.login-form');
   form2.elements.name.value='  Muaath ';form2.elements.batch.value='251';form2.elements.major.value='ise';
   form2.dispatchEvent(new site.w.Event('submit',{cancelable:true,bubbles:true}));
+  assert.match(form2.querySelector('.notice').textContent,/male or female/);
+  form2.elements.gender.value='female';
+  form2.dispatchEvent(new site.w.Event('submit',{cancelable:true,bubbles:true}));
   const stored=site.w.KfupmStore.profile();
   assert.equal(stored.name,'Muaath');
   assert.equal(stored.entryTerm,'251');
   assert.equal(stored.major,'ise');
+  assert.equal(stored.gender,'female');
   assert.equal(stored.semester,4);
   assert.equal(site.w.KfupmStore.loggedIn(),true);
   const blob=site.w.localStorage.getItem('kfupm-user-data');
