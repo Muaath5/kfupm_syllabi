@@ -1,0 +1,330 @@
+{
+  "id": "mine_summer_2026",
+  "major_id": "mine",
+  "title": "Mining Science and Engineering",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=1132",
+  "checked_on": "2027-01-02",
+  "scope": "Degree program; preparatory year excluded",
+  "credits": 129,
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "geol102",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "geol103",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "geop102",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Summer",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "cpg199",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mine200",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "ce202",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ce261",
+          "credits": 2
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mine201",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "geol204",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mine202",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs",
+          "code": "GS xxx"
+        },
+        {
+          "kind": "course",
+          "course_id": "me312",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "geol314",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mine304",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "mine306",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mine334",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mine305",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mine348",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mine353",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Summer",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "mine399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "mse436",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Engineering Elective",
+          "credits": 3,
+          "group": "engineering",
+          "code": "XE xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "MINE Elective I",
+          "credits": 3,
+          "group": "mine",
+          "code": "MINE 4xx"
+        },
+        {
+          "kind": "course",
+          "course_id": "mine402",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "pete407",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "mine411",
+          "credits": 0
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "elective",
+          "label": "Technical Elective",
+          "credits": 3,
+          "group": "technical",
+          "code": "XXX xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias",
+          "code": "IAS xxx"
+        },
+        {
+          "kind": "elective",
+          "label": "MINE Elective II",
+          "credits": 3,
+          "group": "mine",
+          "code": "MINE 4xx"
+        },
+        {
+          "kind": "course",
+          "course_id": "mine405",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "mine409",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "mine412",
+          "credits": 3
+        }
+      ]
+    }
+  ]
+}

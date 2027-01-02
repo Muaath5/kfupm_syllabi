@@ -11279,5 +11279,474 @@
     "prerequisites": [
       "me201"
     ]
+  },
+  {
+    "credits": 2,
+    "department": "GEOL",
+    "number": "102",
+    "title": "Principles of Geology",
+    "description": "Origin and structure of the Earth, the rock cycle, mineral and rock identification, plate tectonics, geologic time, earthquakes, structures and natural resources.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOL102"
+  },
+  {
+    "credits": 1,
+    "department": "GEOL",
+    "number": "103",
+    "title": "Principles of Geology Lab",
+    "description": "Lab for GEOL102: mineral and rock identification, map interpretation and geological processes, with a field trip.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOL103",
+    "has_lab": true
+  },
+  {
+    "credits": 3,
+    "department": "GEOL",
+    "number": "204",
+    "title": "Mining Geoscience I",
+    "description": "Geology of ore deposits with a focus on the Arabian Shield: distribution, genesis, geometry and alteration, with sample classification and an introduction to deposit modeling.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOL204"
+  },
+  {
+    "credits": 3,
+    "department": "GEOL",
+    "number": "314",
+    "title": "Mining Geoscience II",
+    "description": "The mine life cycle: exploration geology, resource and reserve reporting, deposit genesis, reclamation, mine planning and an introduction to mineral processing.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOL314"
+  },
+  {
+    "credits": 3,
+    "department": "GEOL",
+    "number": "345",
+    "title": "Integrated Petroleum Geology",
+    "description": "Sedimentary rocks and basins, hydrocarbon origin and migration, petroleum systems and reservoir quality, including Saudi petroleum systems. Not open to Geology majors.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOL345"
+  },
+  {
+    "credits": 2,
+    "department": "GEOP",
+    "number": "102",
+    "title": "Essentials of Geophysics",
+    "description": "Principles of the main geophysical methods, their data acquisition, processing and interpretation, and their uses.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=GEOP102"
+  },
+  {
+    "credits": 1,
+    "department": "CPG",
+    "number": "199",
+    "title": "Summer Camp",
+    "description": "Eight weeks of geological, geophysical and petroleum engineering field work, with visits to drill sites and company offices.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CPG199"
+  },
+  {
+    "credits": 2,
+    "department": "CPG",
+    "number": "498",
+    "title": "Integrated Reservoir Studies",
+    "description": "Teams of petroleum engineering and geoscience students build a geological model and plan the development of a hydrocarbon field.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=CPG498",
+    "has_lab": true
+  },
+  {
+    "credits": 2,
+    "department": "PETE",
+    "number": "101",
+    "title": "Introduction to the Petroleum Industry",
+    "description": "Petroleum technology and history, exploration, drilling and production, energy supply and demand, oil economics and engineering ethics.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE101"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "202",
+    "title": "Phase Behavior",
+    "description": "Thermodynamics applied to the phase behavior of hydrocarbon systems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE202"
+  },
+  {
+    "credits": 4,
+    "department": "PETE",
+    "number": "206",
+    "title": "Rock and Fluid Properties",
+    "description": "Reservoir rock and fluid properties, flow in porous media and vapor-liquid equilibria, with laboratory measurements.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE206",
+    "has_lab": true
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "301",
+    "title": "Reservoir Engineering",
+    "description": "Material balance, hydrocarbons in place, water influx, immiscible displacement and waterflood performance.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE301"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "302",
+    "title": "Well Completion",
+    "description": "Preparing a drilled well for production: completion design, perforation, sand control and stimulation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE302"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "306",
+    "title": "Well Testing",
+    "description": "The diffusivity equation and well test analysis.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE306"
+  },
+  {
+    "credits": 4,
+    "department": "PETE",
+    "number": "311",
+    "title": "Drilling Engineering",
+    "description": "Rotary drilling systems, drilling fluids, drill string and casing design, well control, directional drilling and drilling economics.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE311",
+    "has_lab": true
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "315",
+    "title": "Reservoir Description",
+    "description": "Describing reservoirs from geological and engineering data, with statistics, kriging, simulation and reserve estimation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE315"
+  },
+  {
+    "credits": 1,
+    "department": "PETE",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "Eight weeks of industry training, followed by a report.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE399"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "402",
+    "title": "Reservoir Simulation",
+    "description": "Flow equations, finite difference methods and black oil simulator applications.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE402"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "403",
+    "title": "Petroleum Production Engineering",
+    "description": "Well inflow and outflow performance, multiphase flow, nodal analysis, artificial lift and separation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE403"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "406",
+    "title": "Improved Oil Recovery",
+    "description": "Thermal, chemical and miscible gas methods, their performance prediction and reservoir selection.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE406"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "407",
+    "title": "Natural Resources Economics",
+    "description": "Investment decisions, time value of money, cash flow and risk analysis for oil, gas and mineral resources.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE407",
+    "requirements_note": "Senior standing in Petroleum or Mining Engineering, or the instructor's permission."
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "409",
+    "title": "Artificial Lift",
+    "description": "Design and performance of gas lift, electric submersible pumps and sucker-rod pumping.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE409"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "410",
+    "title": "Natural Gas Engineering",
+    "description": "Gas reserves, well testing and deliverability, gas treatment and compression, and field development.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE410"
+  },
+  {
+    "credits": 0,
+    "department": "PETE",
+    "number": "411",
+    "title": "Senior Design Project I",
+    "description": "First part of the capstone design project: team formation, project definition and management.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE411"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "412",
+    "title": "Senior Design Project II",
+    "description": "Second part of the capstone design project: design, development and final presentation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE412"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "417",
+    "title": "Surface Facilities",
+    "description": "Gathering, treating, transporting, measuring and storing produced oil, gas and water.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE417"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "418",
+    "title": "Modern Petroleum Production",
+    "description": "Deliverability of vertical, horizontal and multilateral wells, performance diagnosis, stimulation and artificial lift.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE418"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "421",
+    "title": "Directional Drilling",
+    "description": "Design and control of directional, horizontal and multilateral wells, and offshore drilling.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE421"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "424",
+    "title": "Rock Mechanics for Petroleum Engineers",
+    "description": "Rock properties, in-situ stresses, failure, borehole stability, sand production and an introduction to hydraulic fracturing.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE424"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "431",
+    "title": "Reservoir Management",
+    "description": "Using geological, geophysical and engineering data to predict and manage reservoir behavior.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE431"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "432",
+    "title": "Water Flooding",
+    "description": "Theory and design of waterflooding, performance prediction and scaling problems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE432"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "452",
+    "title": "Naturally-Fractured Reservoirs",
+    "description": "Characteristics of fractured reservoirs and their effect on performance, testing and flooding.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE452"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "453",
+    "title": "Production Logging",
+    "description": "Diagnosing well performance problems with production logging tools.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE453"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "490",
+    "title": "Special Topics in Petroleum Engineering I",
+    "description": "A petroleum engineering topic chosen from faculty expertise and student interest.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE490"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "491",
+    "title": "Special Topics in Petroleum Engineering II",
+    "description": "A second special topics course in petroleum engineering.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE491"
+  },
+  {
+    "credits": 3,
+    "department": "PETE",
+    "number": "495",
+    "title": "Directed Undergraduate Research",
+    "description": "A faculty-supervised research project. Requires the consent of the instructor.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=PETE495",
+    "requirements_note": "Consent of the instructor."
+  },
+  {
+    "credits": 1,
+    "department": "MINE",
+    "number": "200",
+    "title": "Introduction to Mining Industry",
+    "description": "Exploration, extraction, mining methods, reclamation, environmental standards and safety.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE200"
+  },
+  {
+    "credits": 1,
+    "department": "MINE",
+    "number": "201",
+    "title": "Intro to Mine Design Platform",
+    "description": "Using design software to lay out mine structures, blast holes, slopes and roads.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE201",
+    "prerequisites": [
+      "mine200"
+    ]
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "202",
+    "title": "Introductory Statistics and Grade Estimation",
+    "description": "Basic statistics, hypothesis testing, regression and grade estimation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE202"
+  },
+  {
+    "credits": 2,
+    "department": "MINE",
+    "number": "304",
+    "title": "Electricity in Mines",
+    "description": "Electric circuit fundamentals and mine electrical equipment and power systems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE304"
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "305",
+    "title": "Mine Plant Design",
+    "description": "Mine infrastructure: conveyors, hoists, pumps, compressed air and communications.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE305"
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "306",
+    "title": "Mining Geomechanics",
+    "description": "Rock mechanics and classification applied to pillars, openings, subsidence, roof support and slope stability.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE306",
+    "has_lab": true
+  },
+  {
+    "credits": 1,
+    "department": "MINE",
+    "number": "334",
+    "title": "Mine Surveying",
+    "description": "Underground surveying, control networks and shaft depth measurement.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE334"
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "348",
+    "title": "Surface Mine Design",
+    "description": "Surface mining methods, blast design, pit optimization and grade control.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE348"
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "353",
+    "title": "Underground Mine Design",
+    "description": "Underground mining methods and their design with software.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE353"
+  },
+  {
+    "credits": 1,
+    "department": "MINE",
+    "number": "399",
+    "title": "Summer Training",
+    "description": "Eight weeks of industry training, followed by a report.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE399"
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "402",
+    "title": "Mine Ventilation",
+    "description": "Air properties, airflow networks, fans, gases, heat, dust and health standards underground.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE402"
+  },
+  {
+    "credits": 2,
+    "department": "MINE",
+    "number": "405",
+    "title": "Sustainable Mining",
+    "description": "Environmentally responsible mining in Saudi Arabia: laws, impact reduction and reclamation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE405"
+  },
+  {
+    "credits": 2,
+    "department": "MINE",
+    "number": "409",
+    "title": "Mine Health & Safety",
+    "description": "Accident causes, hazard identification, risk assessment, occupational health and regulations.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE409"
+  },
+  {
+    "credits": 0,
+    "department": "MINE",
+    "number": "411",
+    "title": "Senior Design Project I",
+    "description": "First part of the capstone design project: project management in multidisciplinary teams.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE411"
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "412",
+    "title": "Senior Design Project II",
+    "description": "Second part of the capstone design project, ending in a pre-feasibility report.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE412"
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "481",
+    "title": "Resource Estimation",
+    "description": "Resource estimation with geostatistics and machine learning, following international standards.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE481"
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "482",
+    "title": "Mine Systems Analysis",
+    "description": "Discrete event simulation of underground and surface mining systems.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE482"
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "491",
+    "title": "Database Systems and Utilization in Mining",
+    "description": "Mine database systems, data extraction and data quality.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE491"
+  },
+  {
+    "credits": 3,
+    "department": "MINE",
+    "number": "492",
+    "title": "Drilling and Blasting",
+    "description": "Drilling equipment, explosives, initiation, blast design and fragmentation.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MINE492"
+  },
+  {
+    "credits": 3,
+    "department": "ME",
+    "number": "312",
+    "title": "Thermofluids Engineering",
+    "description": "Engineering thermodynamics and an introduction to fluid mechanics. Cannot be taken for credit with ME203 or ME311.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=ME312"
+  },
+  {
+    "credits": 3,
+    "department": "MSE",
+    "number": "436",
+    "title": "Mineral Processing",
+    "description": "Crushing, grinding, classification, separation, flotation and dewatering of ores, with an overview of extractive metallurgy.",
+    "source_url": "https://bulletin.kfupm.edu.sa/course-detail?course_code=MSE436",
+    "prerequisites": [
+      "chem101"
+    ]
   }
 ]

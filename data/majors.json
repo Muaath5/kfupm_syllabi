@@ -152,5 +152,23 @@
       "eeph_summer_2026"
     ],
     "source_url": "https://bulletin.kfupm.edu.sa/program?program_id=120"
+  },
+  {
+    "id": "pete",
+    "title": "Petroleum Engineering",
+    "department": "PETE",
+    "plan_ids": [
+      "pete_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=117"
+  },
+  {
+    "id": "mine",
+    "title": "Mining Science and Engineering",
+    "department": "PETE",
+    "plan_ids": [
+      "mine_summer_2026"
+    ],
+    "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=1132"
   }
 ]

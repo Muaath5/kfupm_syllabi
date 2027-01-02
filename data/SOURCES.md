@@ -65,6 +65,20 @@ Added 28 December 2026 from the KFUPM Bulletin 2026–2027 semester tables, with
 - **Physics and Chemistry:** the Bulletin names no list for the PHYS, CHEM, or XE elective slots, apart from the Chemistry Math/STAT options.
 - The bulletin course listing gives PHYS399 2 credit hours; the Physics plan counts it as 1, and the course record follows the plan. The listing for ARE420 carries another course's description, so its description here comes from the title only.
 
+## Petroleum Engineering and Mining Science and Engineering
+
+Added 2 January 2027 from the KFUPM Bulletin 2026–2027 degree plan tabs. Both total 129 credit hours and the semester credits add up.
+
+| Program | Published plan |
+| --- | --- |
+| Petroleum Engineering (no concentration) | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=117) |
+| Mining Science and Engineering | [KFUPM Bulletin](https://bulletin.kfupm.edu.sa/main/program?program_id=1132) |
+
+- The PETE elective list comes from the [college's program page](https://cpg.kfupm.edu.sa/program/b-s-in-petroleum-engineering/). The concentration option on that page is not imported.
+- No source names the eligible MINE, geology or geophysics electives, so those are slots only.
+- The Mining year-by-year tabs do not add up to 129; the plan follows the combined semester table.
+- The bulletin pages for the new courses do not list prerequisites reliably, so only MINE201 and MSE436 have one.
+
 ## Course offerings
 
 `data/offerings/` holds the sections listed by [KFUPM's Banner class search](https://banner9-registration.kfupm.edu.sa/StudentRegistrationSsb/ssb/term/termSelection?mode=search), one file per term, plus `courses.json` (section counts per course and term) and `index.json` (fetch date and totals). It is internal data and is not published. Refresh it with `python3 tools/archive_offerings.py`. A course missing from recent terms is a candidate for review, not proof that it was retired.

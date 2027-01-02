@@ -1,0 +1,352 @@
+{
+  "id": "pete_summer_2026",
+  "major_id": "pete",
+  "title": "Petroleum Engineering",
+  "option": "Summer training",
+  "revision_label": "KFUPM Bulletin 2026–2027",
+  "source_url": "https://bulletin.kfupm.edu.sa/main/program?program_id=117",
+  "checked_on": "2027-01-02",
+  "scope": "Degree program; preparatory year excluded",
+  "credits": 129,
+  "semesters": [
+    {
+      "label": "Year 1 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "engl101",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "geol102",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pe101",
+          "credits": 1
+        },
+        {
+          "kind": "course",
+          "course_id": "pete101",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "phys101",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "chem101",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "engl102",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "geop102",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math102",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "phys102",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 1 · Summer",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "cpg199",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "ce202",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias121",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "ics104",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "math201",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "pete202",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "GS Elective",
+          "credits": 3,
+          "group": "gs",
+          "code": "GS xxx"
+        }
+      ]
+    },
+    {
+      "label": "Year 2 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "che204",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "engl214",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ise291",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias111",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "math208",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "pete206",
+          "credits": 4
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "geol345",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "ias212",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "pete301",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "pete311",
+          "credits": 4
+        },
+        {
+          "kind": "course",
+          "course_id": "pete313",
+          "credits": 3
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "pete302",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "coe292",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "pete315",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "pete306",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus200",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "bus300",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 3 · Summer",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "pete399",
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 1",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "pete411",
+          "credits": 0
+        },
+        {
+          "kind": "course",
+          "course_id": "cpg498",
+          "credits": 2
+        },
+        {
+          "kind": "course",
+          "course_id": "pete402",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "pete407",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "Geology Elective",
+          "credits": 3,
+          "group": "geol",
+          "code": "GEOL 3xx"
+        },
+        {
+          "kind": "elective",
+          "label": "Geophysics Elective",
+          "credits": 3,
+          "group": "geop",
+          "code": "GEOP xxx"
+        }
+      ]
+    },
+    {
+      "label": "Year 4 · Semester 2",
+      "items": [
+        {
+          "kind": "course",
+          "course_id": "pete412",
+          "credits": 3
+        },
+        {
+          "kind": "course",
+          "course_id": "pete403",
+          "credits": 3
+        },
+        {
+          "kind": "elective",
+          "label": "PETE Elective I",
+          "credits": 3,
+          "group": "pete",
+          "code": "PETE 4xx"
+        },
+        {
+          "kind": "elective",
+          "label": "PETE Elective II",
+          "credits": 3,
+          "group": "pete",
+          "code": "PETE 4xx"
+        },
+        {
+          "kind": "elective",
+          "label": "Islamic/Arabic Elective",
+          "credits": 2,
+          "group": "ias",
+          "code": "IAS xxx"
+        }
+      ]
+    }
+  ],
+  "elective_pools": [
+    {
+      "label": "PETE Elective I",
+      "source_url": "https://cpg.kfupm.edu.sa/program/b-s-in-petroleum-engineering/",
+      "course_ids": [
+        "pete406",
+        "pete409",
+        "pete410",
+        "pete417",
+        "pete418",
+        "pete421",
+        "pete424",
+        "pete431",
+        "pete432",
+        "pete452",
+        "pete453",
+        "pete490",
+        "pete491",
+        "pete495"
+      ]
+    },
+    {
+      "label": "PETE Elective II",
+      "source_url": "https://cpg.kfupm.edu.sa/program/b-s-in-petroleum-engineering/",
+      "course_ids": [
+        "pete406",
+        "pete409",
+        "pete410",
+        "pete417",
+        "pete418",
+        "pete421",
+        "pete424",
+        "pete431",
+        "pete432",
+        "pete452",
+        "pete453",
+        "pete490",
+        "pete491",
+        "pete495"
+      ]
+    }
+  ]
+}

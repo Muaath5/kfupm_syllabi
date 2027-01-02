@@ -1508,7 +1508,7 @@ def major_page(major, plans, courses, base):
             f'<section class="semester-block"><h3>{escape(label)}</h3><ul class="compare-list">' + ''.join(
                 f'<li><a href="{base}courses/{course["id"]}/"><span class="mini-code">{course["code"]}</span><span>{escape(course["title"])}</span></a><small>{course["credits"]} cr.</small></li>'
                 for course in rows) + '</ul></section>'
-            for label, rows in semesters.items())
+            for label, rows in sorted(semesters.items()))
         slots = [f'{slot["code"]} {slot["label"]}' for slot in plan['elective_slots']]
         electives = f'<p class="meta">Elective slots: {escape("; ".join(slots))}.</p>' if slots else ''
         sections.append(f'<section class="course-section"><h2>{escape(plan["option"])} · {escape(plan["revision_label"])}</h2><p class="meta">{plan["credits"]} credit hours · <a href="{escape(plan["source_url"])}">Official plan</a></p>{blocks}{electives}</section>')
